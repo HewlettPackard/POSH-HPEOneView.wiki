@@ -1,1 +1,38 @@
-Welcome to the POSH-HPOneView wiki!
+## Introduction
+HP OneView is a fresh approach to converged infrastructure management, inspired by the way you expect to work, with a single integrated view of your IT infrastructure. While HP OneView provides an easy and intuitive web user interface, not all administrators like to manage their infrastructure with a GUI.
+
+This library provides HP OneView management capabilities for Windows PowerShell. The library can be used as either a CLI or using the core cmdlets to call from wrapper scripts. The core cmdlets are:
+
+This PowerShell module provides access into the HP OneView REST API with CMDLETs that can be used like a CLI, or scripting interface to automate certain functions. To begin, make sure you have the [latest version](https://github.com/HewlettPackard/POSH-HPOneView/releases).
+
+This PowerShell module requires the following minimum versions:
+
+Table 1. Requirements | Version
+---------------------|-----
+Windows Management Framework (WMF) |     3.0
+.Net Client Framework |     4.0
+
+**NOTE:**  We have tested this module with Windows Management Framework 4 that ships with Windows 8.1/8.1 Update and have found no issues.
+
+The installer will verify if your system does not meet the minimum requirements, and provides method to obtain them.
+
+Once the package has been installed, you can launch the HP OneView CLI shotcut from your Start Menu. Or you can choose to import the module dynamically in your PowerShell runtime by simply calling
+
+Table 2. HP OneView POSH Library | Command
+---------------------|-----
+1.06 Library | import-module HPOneView 
+1.10 Library | import-module HPOneView.110
+
+There are 5 primary CMDLETs to interact with the HP OneView appliance:
+
+* Connect-HPOVMgmt
+* Send-HPOVRequest
+* New-HPOVResource
+* Set-HPOVResource
+* Remove-HPOVResource
+
+The Connect-HPOVmgmt CMDLET will authenticate you to the requested appliance. From there, a sessionID is stored in your PowerShell runtime environment that other CMDLETs will use.
+
+Once completed, you can either close out of your PowerShell console, or issue the Disconnect-HPOVmgmt CMDLET to terminate your session, and return you back to your PowerShell consoles prior state.
+
+***
