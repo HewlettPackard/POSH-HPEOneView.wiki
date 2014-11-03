@@ -1,4 +1,5 @@
-## Introduction <a name="top"></a>
+<a name="top"></a>
+## Introduction 
 HP OneView is a fresh approach to converged infrastructure management, inspired by the way you expect to work, with a single integrated view of your IT infrastructure. While HP OneView provides an easy and intuitive web user interface, not all administrators like to manage their infrastructure with a GUI.
 
 This library provides HP OneView management capabilities for Windows PowerShell. The library can be used as either a CLI or using the core cmdlets to call from wrapper scripts. The core cmdlets are:
@@ -35,5 +36,35 @@ The Connect-HPOVmgmt CMDLET will authenticate you to the requested appliance. Fr
 
 Once completed, you can either close out of your PowerShell console, or issue the Disconnect-HPOVmgmt CMDLET to terminate your session, and return you back to your PowerShell consoles prior state.
 
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+
+## Additional Resources <a name="additional_resources"></a>
+
+https://github.com/HewlettPackard/python-hpOneView
+* HP OneView Python library source code, updates and issues tracker 
+
+http://www.hp.com/go/OneView/docs
+* HP OneView Online Help 
+* HP OneView Release Notes 
+* HP OneView Support Matrix 
+* HP OneView Installation Guide 
+* HP OneView User Guide 
+* HP OneView REST API Reference 
+* HP OneView Firmware Management White Paper 
+* HP OneView Deployment and Management White Paper 
+
+http://www.hp.com/go/VirtualConnect
+* Virtual Connect Command Line User Guide 
+* Virtual Connect Enterprise Manager User Guide 
+* Virtual Connect Enterprise Manager Command Line User Guide 
+
+http://www.hp.com/go/oneviewcommunity
+* HP OneView Community Forums 
+
+Learn more about HP OneView at  hp.com/go/HPOneView
 ***
 <div align=right><a href="#Top">Top</a></div>
