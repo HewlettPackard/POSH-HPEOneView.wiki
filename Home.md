@@ -74,6 +74,6 @@ Sample Scripts location for **Just Me** installation (Click on image for larger 
 <a href="http://www.hp.com/go/oneviewcommunity" target="_blank">http://www.hp.com/go/oneviewcommunity</a>
 * HP OneView Community Forums 
 
-Learn more about HP OneView at <a href="hp.com/go/HPOneView" target="_blank">hp.com/go/HPOneView</a>
+Learn more about HP OneView at <a href="http://hp.com/go/HPOneView" target="_blank">hp.com/go/HPOneView</a>
 ***
 <div align=right><a href="#Top">Top</a></div>
