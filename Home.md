@@ -57,19 +57,19 @@ Sample Scripts location for **Just Me** installation (Click on image for larger 
 * <a href="https://github.com/HewlettPackard/python-hpOneView" target="_blank">HP OneView Python library source code, updates and issues tracker</a>
 
 #### HP OneView Documentation on the HP Enterprise Information Library
-* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Online Help</a>
 * <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Release Notes</a>
 * <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Support Matrix</a>
 * <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Installation Guide</a> 
 * <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView User Guide</a>
+* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Online Help</a>
 * <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView REST API Reference</a>
 * <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Firmware Management White Paper</a>
 * <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Deployment and Management White Paper</a>
 
 #### HP Virtual Connect Documentation
-* Virtual Connect Command Line User Guide 
-* Virtual Connect Enterprise Manager User Guide 
-* Virtual Connect Enterprise Manager Command Line User Guide 
+* <a href="http://www.hp.com/go/VirtualConnect" target="_blank">Virtual Connect Command Line User Guide</a>
+* <a href="http://www.hp.com/go/VirtualConnect" target="_blank">Virtual Connect Enterprise Manager User Guide</a>
+* <a href="http://www.hp.com/go/VirtualConnect" target="_blank">Virtual Connect Enterprise Manager Command Line User Guide</a>
 
 #### HP OneView Community
 * <a href="http://www.hp.com/go/oneviewcommunity" target="_blank">HP OneView Community Forums</a>
