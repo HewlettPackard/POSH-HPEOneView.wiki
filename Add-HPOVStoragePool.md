@@ -1,0 +1,124 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+Add-HPOVStoragePool
+
+#### SYNOPSIS
+
+Add managed Storage Pools.
+
+#### SYNTAX
+<pre><code>
+Add-HPOVStoragePool [-StorageSystem] &lt;Object&gt; [-poolName] &lt;Array&gt; [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes to be provisioned from.  The Storage System must be imported prior to adding Storage Pools.
+
+#### PARAMETERS
+`-StorageSystem <Object>`
+
+ 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-poolName <Array>`
+
+Aliases: [Pool, spName, CPG] 
+
+ REQUIRED. An array containing the name(s) of the specific storage pool resource(s) to be added during storage system import. 
+  
+ Example: $pools = "cpg1","cpg2" 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Storage System resource object from Get-HPOVStorageSystem
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Async task resource
+
+    
+ 
+_Async Task to monitor storage pool import._
+#### RELATED LINKS
+
+* [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
+* [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStoragePool) 
+* [Add-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStorageSystem)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Add-HPOVStoragePool -StorageSystem "HP3PAR_1" -PoolName "HP_CPG1"
+
+</pre></code>
+Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.  PoolName parameter data type will be converted from System.String to System.Array.
+ 
+<pre><code>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> $myPools = "cpg1","cpg2"
+PS C:\> Add-HPOVStoragePool "HP3PAR_1" $myPools
+
+</pre></code>
+Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

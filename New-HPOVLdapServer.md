@@ -1,0 +1,145 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+New-HPOVLdapServer
+
+#### SYNOPSIS
+
+Define LDAP Directory Server object.
+
+#### SYNTAX
+<pre><code>
+New-HPOVLdapServer [-Name] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [-Certificate] &lt;Object&gt; [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+A helper cmdlet that will define an LDAP Directory Server object to be used with the New-HPOVLdap cmdlet.
+
+#### PARAMETERS
+`-Name <String>`
+
+Directory server name to add. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-SSLPort [<Int32>]`
+
+Aliases [-port] 
+
+ Directory Server's LDAP SSL Port. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>636 </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-Certificate <Object>`
+
+Aliases [-cert] 
+
+ Directory Server SSL Certificate, either location to Base64 Cert or multi-line string value. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Collections.Hashtable_
+
+       New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
+
+    
+
+#### RELATED LINKS
+
+* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdap) 
+* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Certificate C:\dir\servera.cer
+
+</pre></code>
+Define a new Directory Server, ServerA, specifying the Base64 Public Certificate and using the default LDAP SSL port 636.
+ 
+<pre><code>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Port 2636 -Certificate C:\dir\servera.cer
+
+</pre></code>
+Define a new Directory Server, ServerA, specifying the Base64 Public Certificate, using a custom LDAP SSL port.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

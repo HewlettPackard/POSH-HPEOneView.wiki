@@ -1,0 +1,139 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+Remove-HPOVUser
+
+#### SYNOPSIS
+
+Remove a user account.
+
+#### SYNTAX
+<pre><code>
+Remove-HPOVUser [-userName] &lt;String&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+Remove a specific local user account from the management appliance
+
+#### PARAMETERS
+`-userName <String>`
+
+The name of the new user account to be created. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-WhatIf [<SwitchParameter>]`
+
+ 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-Confirm [<SwitchParameter>]`
+
+ 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.String_
+
+    Success message if user was deleted.
+
+    
+
+#### RELATED LINKS
+
+* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
+* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
+* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUser) 
+* [Set-HPOVUserPassword] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserPassword) 
+* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVRole) 
+* [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 
+* [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVUserSession)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Remove-HPOVUser Sally
+
+</pre></code>
+Remove Sally's user account.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

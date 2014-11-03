@@ -1,0 +1,177 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+Set-HPOVServerPower
+
+#### SYNOPSIS
+
+Set the power state of a server.
+
+#### SYNTAX
+<pre><code>
+Set-HPOVServerPower [-server] &lt;Object&gt; [[-powerState] &lt;String&gt;] [[-powerControl] &lt;String&gt;] [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+Set the power state of the server using the virtual power button.
+
+#### PARAMETERS
+`-server <Object>`
+
+Aliases [-name, -uri, -serverUri] 
+
+ The server object, URI or Name, or can be a Server Profile object. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-powerState [<String>]`
+
+Optional power state.  Default is On, other option is Off 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>On </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-powerControl [<String>]`
+
+Optional setting to control the virtual power button.  Default is MomentaryPress, other options are PressAndHold, ColdBoot and Reset 
+
+  
+ Current state powerState powerControl   Result 
+ ------------- ---------- ------------   ------ 
+ OnOn MomentaryPress Exception: cannot achieve desired power state via the specified power control 
+ OnOn PressAndHold   Exception: cannot achieve desired power state via the specified power control 
+ OnOn ColdBoot   OK 
+ OnOn Reset  OK 
+ OnOffMomentaryPress OK (just have to assume that there’s an OS on the server and it will power off the server someday…) 
+ OnOffPressAndHold   OK 
+ OnOffColdBoot   Exception: cannot achieve desired power state via the specified power control 
+ OnOffReset  Exception: cannot achieve desired power state via the specified power control 
+ Off   On MomentaryPress OK 
+ Off   On PressAndHold   Exception: cannot achieve desired power state via the specified power control 
+ Off   On ColdBoot   Exception: cannot achieve desired power state via the specified power control 
+ Off   On Reset  Exception: cannot achieve desired power state via the specified power control 
+ Off   OffMomentaryPress Exception: cannot achieve desired power state via the specified power control 
+ Off   OffPressAndHold   Exception: cannot achieve desired power state via the specified power control 
+ Off   OffColdBoot   Exception: cannot achieve desired power state via the specified power control 
+ Off   OffReset  Exception: cannot achieve desired power state via the specified power control 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>MomentaryPress </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.String_
+
+    Server Hardware Name 
+_System.Management.Automation.PSCustomObject_
+
+    Server Hardware Resource
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+        Async task that tracks the power state change
+
+    
+
+#### RELATED LINKS
+
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
+* [Get-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVProfile)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVServer "Encl1, Bay 1" | Set-HPOVServerPower
+
+</pre></code>
+Power on the specific server device by passing the Server Object via pipeline to Set-HPOVServerPower.
+ 
+<pre><code>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVServer "Encl1, Bay 1" | Set-HPOVServerPower -powerState off -powerControl PressAndHold
+
+</pre></code>
+Power off the specific server device by passing the Server Object via pipeline to Set-HPOVServerPower.
+ 
+<pre><code>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $pro = Get-HPOVProfile "Profile1"
+PS C:\> Set-HPOVServerPower -serverUri $pro.configuration.assignedToServerUri -powerState On -powerControl MomentaryPress
+
+
+</pre></code>
+Power on the specific server hardware by using the Server Profiles assignedToServerUri property.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

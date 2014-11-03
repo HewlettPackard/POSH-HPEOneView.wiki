@@ -1,0 +1,174 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+Get-HPOVStoragePool
+
+#### SYNOPSIS
+
+Retrieve Storage Pool resource(s).
+
+#### SYNTAX
+<pre><code>
+Get-HPOVStoragePool [[-poolName] &lt;String&gt;] [[-storageSystem] &lt;Object&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+Obtain a collection of storage pools (i.e. CPG's) from discovered and managed storage systems.
+
+#### PARAMETERS
+`-poolName [<String>]`
+
+The name of the specific storage pool resource to be returned.  All storage pool resources will be returned if omitted. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-storageSystem [<Object>]`
+
+The name or Storage System object of the specific storage system to return storage pool resource from.  Can be combined with the PoolName parameter to single out a specific storage pool in a specific storage system. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-List [<SwitchParameter>]`
+
+ 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Single Storage Pool resource
+
+    
+ 
+_System.Array_
+
+    Multiple Storage Pool resources
+
+    
+ 
+_The matching storage pool resources._
+#### RELATED LINKS
+
+* [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStoragePool) 
+* [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStoragePool)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> $myPool = Get-HPOVStoragePool -name "HP_CPG1"
+
+</pre></code>
+Return the storage pool resource(s) with the name "HP_CPG1"
+ 
+<pre><code>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> $myPools = Get-HPOVStoragePool
+
+</pre></code>
+Return all the storage pool resources
+ 
+<pre><code>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> Get-HPOVStoragePool -StorageSystem "HP_3PAR_1"
+
+</pre></code>
+Returns all managed storage pool resources on the storage system "HP_3PAR_1"
+ 
+<pre><code>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> Get-HPOVStoragePool -poolName "HP_CPG1" -systemName "HP_3PAR_1"
+
+</pre></code>
+Returns the storage pool resource "HP_CPG1" on the storage system "HP_3PAR_1"
+ 
+<pre><code>-------------------------- EXAMPLE 5 --------------------------
+        
+PS C:\> Get-HPOVStoragePool -List
+Status Name     Storage System    Storage Domain Drive Type RAID  Total          Allocated   Free           Volumes Volume Templates
+------ ----     --------------    -------------- ---------- ----  --------       ----------- -------        ------- ----------------
+OK     FC_NO_DN ThreePAR7200-5706 NoDomain       FC         RAID5 1,048,576.00GB 22.13GB     1,048,553.88GB       0                2
+OK     FC_NO_DN ThreePAR7200-2870 NoDomain       FC         RAID5 1,048,576.00GB 22.13GB     1,048,553.88GB       8                1
+
+
+</pre></code>
+Get all available storage pools, and display a report.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

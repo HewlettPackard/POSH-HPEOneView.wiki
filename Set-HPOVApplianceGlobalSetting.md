@@ -1,0 +1,102 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+Set-HPOVApplianceGlobalSetting
+
+#### SYNOPSIS
+
+(Reserved for future use) Update appliance global settings.
+
+#### SYNTAX
+<pre><code>
+Set-HPOVApplianceGlobalSetting [-name] &lt;String&gt; [-value] &lt;String&gt; [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+(Reserved for future use) Updates the value for an existing global parameter.
+
+#### PARAMETERS
+`-name <String>`
+
+The name of the global parameter. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-value <String>`
+
+The updated value for the global parameter. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_The setting object with updated parameters._
+#### RELATED LINKS
+
+* [Get-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVApplianceGlobalSetting)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Set-HPOVApplianceGlobalSetting alertMax 75000
+
+</pre></code>
+Returns the 'alertMax' setting object with the updated value of 75000
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

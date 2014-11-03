@@ -1,0 +1,163 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+Remove-HPOVResource
+
+#### SYNOPSIS
+
+Remove existing resource(s).
+
+#### SYNTAX
+<pre><code>
+Remove-HPOVResource [-nameOruri] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
+</code></pre> <pre><code>
+Remove-HPOVResource [-resource] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+Removes a resource identified by either the resource uri or a resource object.  Remove-HPOVResource can be called with either -nameOrUri or -resource.  
+
+*** This cmdlet will not prompt for delete confirmation. Please use with caution. ***
+
+#### PARAMETERS
+`-resource <Object>`
+
+Aliases [-ro] 
+
+ A resource object to be deleted. The resource object should first be retrieved by a call to a Get-HPOVxxx call. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-nameOruri <String>`
+
+Aliases [-name, -uri] 
+
+ The name or uri of the resource to be deleted. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-force [<SwitchParameter>]`
+
+Optional. Invoke switch force-delete the resource when OneView can no longer communicate with the resource and removal is needed.  -Force is not a PowerShell option, rather an HP OneView API feature.  This does not override the -Confirm PowerShell option. 
+
+ Not all resources support force-delete. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Removal async task.
+
+    
+
+#### RELATED LINKS
+
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
+* [New-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVResource) 
+* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVResource)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Remove-HPOVResource -nameOrUri "/rest/resource/1234-5678-9123"
+
+</pre></code>
+Removes the resource specified by the URI.
+ 
+<pre><code>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Remove-HPOVResource -nameOrUri "ServerProfile-A"
+
+</pre></code>
+Removes the resource named "ServerProfile-A".  If multiple resources exist with the name "ServerProfile-A", an error is returned.
+ 
+<pre><code>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $MyResourceObject = send-hpovrequest "/rest/resource/1234-5678-9123"
+PS C:\> Remove-HPOVResource -resource $MyResourceObject
+
+
+</pre></code>
+Removes the resource $MyReSourceObject.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

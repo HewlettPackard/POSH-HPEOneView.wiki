@@ -1,0 +1,118 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+New-HPOVLicense
+
+#### SYNOPSIS
+
+Install license on the appliance
+
+#### SYNTAX
+<pre><code>
+New-HPOVLicense [-LicenseKey] &lt;String&gt; [&lt;CommonParameters&gt;]
+</code></pre> <pre><code>
+New-HPOVLicense [-File] &lt;String&gt; [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+This cmdlet will install licenses on the appliance.
+
+#### PARAMETERS
+`-LicenseKey <String>`
+
+Used for adding license keys one at a time, or if only a single license key needs to be added. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-File <String>`
+
+A text file with each license key on a new line that will be installed on the appliance. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+          The License resource just added to the apliance.
+
+    
+
+#### RELATED LINKS
+
+* [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLicense)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> $license = "FC9E D9MA H9PA GTVZ C7B5 HWWB Y9JL KHPL B89H MZVU DXAU 9CSM GHTG L762 2F25 HJF9 KJVT D5TM EFVW TZNJ FGTM NQ6G 2P2J 9G82 ZJKZ EWLR VW8A Y5A4 N2SK H1MQ XJJL LUQH ZUWD 9ATC NJ79 CEJC 5S86 FC4X EKSZ X4CP XZLU FSXS FKS6 KKCE 4NMU FPN5 N82E Z2RX 3QTM EFQC 29JK 29MC `"ORDER_101613 E1Y94A HP_OV_3yr_24x7_Supp_Phys_1_Svr_Lic EONEJTCDT4FJ`"_35HZP-CYMTH-W414S-2DGKZ-S6MPH"
+PS C:\> New-HPOVlicense $license
+
+
+</pre></code>
+Install license.  Please note that you will need to use the escape character to use the quotation marks for the comment field in the license key.
+ 
+<pre><code>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> New-HPOVlicense -file c:\licenses.txt
+
+</pre></code>
+Install licenses from a file
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

@@ -1,0 +1,405 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+Get-HPOVProfile
+
+#### SYNOPSIS
+
+Retrieve Server Profile resource(s).
+
+#### SYNTAX
+<pre><code>
+Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
+</code></pre> <pre><code>
+Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [-export] &lt;SwitchParameter&gt; [-location] &lt;String&gt; [&lt;CommonParameters&gt;]
+</code></pre> <pre><code>
+Get-HPOVProfile [[-name] &lt;String&gt;] [-List] &lt;SwitchParameter&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+This cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
+
+This will also provide the ability to export Server Profile objects to their own JSON encoded file.  All appliance unique properties (minus the Server Hardware Type, Enclosure Group, and Connection Network assignment) are removed.  Connection layout, assigned addresses, networks, bandwidth, BIOS, Boot Order, Firmware settings will all be retained.  Assigned Address types will change from Virtual to UserDefined in order to retain their assignment.
+
+#### PARAMETERS
+`-name [<String>]`
+
+The name of the server profile resource to be returned.  All server profile resources will be returned if omitted.  Supports * wildcard character. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-List <SwitchParameter>`
+
+Aliases [-report] 
+
+ Display report list of Server Profiles 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-Unassigned [<SwitchParameter>]`
+
+Optional parameter that can be included with the List switch parameter to only display unassigned Server Profiles.  Can also be combined with the name parameter for Server Profile wildcard name search. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-export <SwitchParameter>`
+
+Aliases [-x] 
+
+ Switch used to export Server Profile object to JSON encoded file. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-location <String>`
+
+Aliases [-save] 
+
+ Location where to save the Server Profile 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Single Server Profile
+
+    
+ 
+_System.Array_
+
+    Multiple Server Profiles
+
+    
+ 
+_The matching server profile resources._
+#### RELATED LINKS
+
+* [New-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVProfile) 
+* [Copy-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Copy-HPOVProfile) 
+* [Remove-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVProfile)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> $profiles = Get-HPOVProfile
+
+</pre></code>
+Return all the server profiles managed by the appliance.
+ 
+<pre><code>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> $profile = Get-HPOVProfile "SA"
+
+</pre></code>
+Return the server profile resource with name "SA".
+ 
+<pre><code>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $profiles = Get-HPOVProfile profile*
+
+</pre></code>
+Return server profile resources that match 'profile*'.
+ 
+<pre><code>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> Get-HPOVProfile -list
+Profile Name   Managing BIOS Managing Firmware Assigned      State
+------------   ------------- ----------------- --------      -----
+Copy of test 2         False             False Unassigned    Normal
+Profile 11              True              True Encl1, bay 11 Normal
+Profile 12             False             False Encl1, bay 12 Normal
+Profile 13             False             False Encl1, bay 13 Normal
+Profile 14             False             False Encl1, bay 14 Normal
+Profile 15             False             False Encl1, bay 15 Normal
+Profile 16             False             False Encl1, bay 16 Normal
+Test 1                 False             False Unassigned    Normal
+test 2                 False             False Encl1, bay 3  Normal
+test 3                 False             False Unassigned    Normal
+
+
+</pre></code>
+Generate a list of all server profiles.
+ 
+<pre><code>-------------------------- EXAMPLE 5 --------------------------
+        
+PS C:\> get-hpovprofile -name 'test 1' -list
+Profile Name   Managing BIOS Managing Firmware Assigned      State
+------------   ------------- ----------------- --------      -----
+Test 1                 False             False Unassigned    Normal
+
+
+</pre></code>
+Generate a report of a specific server profile.
+ 
+<pre><code>-------------------------- EXAMPLE 6 --------------------------
+        
+PS C:\> Get-HPOVProfile -list -unassigned
+Profile Name   Managing BIOS Managing Firmware Assigned      State
+------------   ------------- ----------------- --------      -----
+Copy of test 2         False             False Unassigned    Normal
+Test 1                 False             False Unassigned    Normal
+test 3                 False             False Unassigned    Normal
+
+
+</pre></code>
+Generate a list of all Unassigned server profiles.
+ 
+<pre><code>-------------------------- EXAMPLE 7 --------------------------
+        
+C:\PS> Name         Server Hardware Type Enclosure Group Assigned    Server Affinity State  Status
+----         -------------------- --------------- --------    --------------- -----  ------
+HyperV Bay 2 BL460c Gen8 1        Lab EG 1        SB-1, bay 2 Device bay      Normal OK
+
+
+
+Manage BIOS Manage Boot Order Manage Firmware Serial Number  UUID
+----------- ----------------- --------------- -------------  ----
+True        True              True            VCGN803005 (v) 2af632e8-c3a6-45c7-8f29-c8b7bda6b23d (v)
+
+
+
+Firmware Baseline
+-----------------
+HP Service Pack for ProLiant version 2014.06.0
+
+
+ID Type         Address                          Network        Port ID   Requested BW Maximum BW Boot
+-- ----         -------                          -------        -------   ------------ ---------- ----
+1  Ethernet     MAC 16:34:FE:00:00:24 (V)        VLAN_10        Flb 1:1-a 1 Gbps       10 Gbps    NotBootable
+2  Ethernet     MAC 16:34:FE:00:00:25 (V)        VLAN_10        Flb 1:2-a 1 Gbps       10 Gbps    NotBootable
+3  Ethernet     MAC 16:34:FE:00:00:26 (V)        VLAN_20        Flb 1:1-c 2.5 Gbps     10 Gbps    NotBootable
+4  Ethernet     MAC 16:34:FE:00:00:27 (V)        VLAN_20        Flb 1:2-c 2.5 Gbps     10 Gbps    NotBootable
+5  Ethernet     MAC 16:34:FE:00:00:28 (V)        VM DC Networks Flb 1:1-d 2.5 Gbps     10 Gbps    NotBootable
+6  Ethernet     MAC 16:34:FE:00:00:29 (V)        VM DC Networks Flb 1:2-d 2.5 Gbps     10 Gbps    NotBootable
+7  FibreChannel MAC 16:34:FE:00:00:2A (V)        DirectAttach A Flb 1:1-b 4 Gbps       10 Gbps    NotBootable
+        WWNN 10:00:96:3b:25:00:00:15 (v)                                                  
+        WWPN 10:00:96:3b:25:00:00:14 (v)                                                  
+8  FibreChannel MAC 16:34:FE:00:00:2B (V)        DirectAttach B Flb 1:2-b 4 Gbps       10 Gbps    NotBootable
+        WWNN 10:00:96:3b:25:00:00:17 (v)                                                  
+        WWPN 10:00:96:3b:25:00:00:16 (v)                                                  
+
+
+Manage Local Storage Initialize Disk Logical Disk
+-------------------- --------------- ------------
+True                 False           Drive {0} RAID1 (Bootable)
+
+
+
+Manage SAN Storage Host OS Type
+------------------ ------------
+True               Windows 2012 / WS2012 R2
+
+
+
+Volume ID Status Volume Name             LUN  Pool               Size   Provisioning Sharing
+--------- ------ -----------             ---  ----               ----   ------------ -------
+1         OK     Hypervisor Shared Vol 1 Auto HPNetworking_R1_FC 500 GB Thin         Shared
+
+
+
+Connection ID Fabric         Initiator               Target                  Enabled
+------------- ------         ---------               ------                  -------
+7             DirectAttach A 10:00:96:3b:25:00:00:14 20:23:00:02:AC:00:15:2C True
+8             DirectAttach B 10:00:96:3b:25:00:00:16 21:23:00:02:AC:00:15:2C True
+
+
+
+
+Volume ID Status Volume Name             LUN  Pool               Size   Provisioning Sharing
+--------- ------ -----------             ---  ----               ----   ------------ -------
+2         OK     Hypervisor Shared Vol 2 Auto HPNetworking_R1_FC 500 GB Thin         Shared
+
+
+
+Connection ID Fabric         Initiator               Target                  Enabled
+------------- ------         ---------               ------                  -------
+7             DirectAttach A 10:00:96:3b:25:00:00:14 20:23:00:02:AC:00:15:2C True
+8             DirectAttach B 10:00:96:3b:25:00:00:16 21:23:00:02:AC:00:15:2C True
+
+
+
+
+Volume ID Status Volume Name             LUN  Pool               Size   Provisioning Sharing
+--------- ------ -----------             ---  ----               ----   ------------ -------
+3         OK     Hypervisor Shared Vol 3 Auto HPNetworking_R1_FC 500 GB Thin         Shared
+
+
+
+Connection ID Fabric         Initiator               Target                  Enabled
+------------- ------         ---------               ------                  -------
+7             DirectAttach A 10:00:96:3b:25:00:00:14 20:23:00:02:AC:00:15:2C True
+8             DirectAttach B 10:00:96:3b:25:00:00:16 21:23:00:02:AC:00:15:2C True
+
+
+
+Boot Order
+----------
+1 CD
+2 Floppy
+3 USB
+4 HardDisk
+5 PXE
+
+
+BIOS Category    : Power Management Options
+Setting Name     : HP Power Profile
+Configured Value : Maximum Performance
+
+BIOS Category    : Power Management Options
+Setting Name     : HP Power Regulator
+Configured Value : HP Static High Performance Mode
+
+BIOS Category    : Power Management Options/Advanced Power Management Options
+Setting Name     : DIMM Voltage Preference
+Configured Value : Optimized for Performance
+
+BIOS Category    : Power Management Options/Advanced Power Management Options
+Setting Name     : Energy/Performance Bias
+Configured Value : Maximum Performance
+
+BIOS Category    : Power Management Options/Advanced Power Management Options
+Setting Name     : Intel QPI Link Power Management
+Configured Value : Disabled
+
+BIOS Category    : Power Management Options/Advanced Power Management Options
+Setting Name     : Minimum Processor Idle Power Core State
+Configured Value : No C-states
+
+BIOS Category    : Power Management Options/Advanced Power Management Options
+Setting Name     : Minimum Processor Idle Power Package State
+
+</pre></code>
+Configured Value : No Package State
+ 
+<pre><code>-------------------------- EXAMPLE 8 --------------------------
+        
+PS C:\> Get-HPOVProfile -export -location c:\profiles
+
+</pre></code>
+Save all Server Profile objects to their own backup file to C:\profiles.
+ 
+<pre><code>-------------------------- EXAMPLE 9 --------------------------
+        
+PS C:\> Get-HPOVProfile -name Profile1 -export -location c:\profiles
+
+</pre></code>
+Save Profile1 Server Profile object to its own backup file in C:\profiles.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

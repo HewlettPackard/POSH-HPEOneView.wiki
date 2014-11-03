@@ -1,0 +1,136 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+Wait-HPOVTaskComplete
+
+#### SYNOPSIS
+
+Wait for a task to complete.
+
+#### SYNTAX
+<pre><code>
+Wait-HPOVTaskComplete [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;] [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+HP OneView utilizes a task subsystem for operations that will take longer than 200ms, and will execute them Asyncrounously.  An async task resource object is created and returned to the caller once the request has passed validation.
+
+This blocking cmdlet assists a caller with monitoring a specific task resource, and will wait for the given task to "complete" (get to a terminal state, including error) or timeout.  The cmdlet accepts either the task URI or resource object via pipeline.  
+
+Once the task is no longer in a running state, the cmlet will return the task resource object.  The caller should examine the taskState property/key for the final task status.
+
+#### PARAMETERS
+`-task <Object>`
+
+Aliases [-taskUri] 
+
+ The uri of the task resource to wait for. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-timeout [<TimeSpan>]`
+
+The timespan to wait for the task to complete.  Default is to wait for 20 minutes. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>$script:defaultTimeout </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.String_
+
+    Task URI 
+_System.Management.Automation.PSCustomObject_
+
+    Task resource object.
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    The finished Task object that includes the task result.
+
+    
+
+#### RELATED LINKS
+
+* [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskStart) 
+* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVTask)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Wait-HPOVTaskComplete /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
+PS C:\> Waiting for task to complete...Task completed successfully!
+
+</pre></code>
+Wait for task to complete.
+ 
+<pre><code>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Wait-HPOVTaskComplete $task -timeout (New-TimeSpan -minute 10)
+PS C:\> Waiting for task to complete...Task completed successfully!
+
+</pre></code>
+Wait for task to complete, modifying the default timeout to 10 minutes.
+ 
+<pre><code>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $svr = Get-HPOVServer "ServerA"
+PS C:\> $taskResults = New-HPOVProfile -name "Profile 1" -server $svr | Wait-HPOVTaskComplete
+
+</pre></code>
+Retreive the server details for ServerA, create a Server Profile and pass via pipeline the task resource object.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

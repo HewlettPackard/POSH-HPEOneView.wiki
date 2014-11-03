@@ -1,0 +1,132 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+Get-HPOVLogicalInterconnectGroup
+
+#### SYNOPSIS
+
+Retrieve Logical Interconnect Group resource(s).
+
+#### SYNTAX
+<pre><code>
+Get-HPOVLogicalInterconnectGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+Retrieves a list of all Logical Interconnect Groups or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the exportFile parameter.
+
+#### PARAMETERS
+`-name [<String>]`
+
+The name of the Logical Interconnect Group to retrieve. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-exportFile [<String>]`
+
+Aliases [-x, -export] 
+
+ The full path and file name to export the contents retrieved from the call to Get-HPOVLogicalInterconnectGroup. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Array_
+
+          A Logical Interconnect Group or collection of Logical Interconnect Groups.
+
+    
+
+#### RELATED LINKS
+
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVLogicalInterconnectGroup
+
+</pre></code>
+Returns all Logical Interconnect Groups defined on the appliance to standard output.
+ 
+<pre><code>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVLogicalInterconnectGroup "Production"
+
+</pre></code>
+Returns just the Production Logical Interconnect Group object to standard output.
+ 
+<pre><code>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $myLigs = Get-HPOVLogicalInterconnectGroup
+
+</pre></code>
+Returns the Get-HPOVLogicalInterconnectGroup query and stores it in the object $myLigs
+ 
+<pre><code>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> Get-HPOVLogicalInterconnectGroup -exportFile "c:\myApplianceConfig\LogicaICGs.json"
+
+</pre></code>
+Returns the Get-HPOVLogicalInterconnectGroup query results to the file c:\myApplianceConfig\LogicaICGs.json
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

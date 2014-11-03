@@ -1,0 +1,76 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+Set-HPOVSnmpReadCommunity
+
+#### SYNOPSIS
+
+Set SNMP Read Community.
+
+#### SYNTAX
+<pre><code>
+Set-HPOVSnmpReadCommunity [-name] &lt;String&gt; [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+Set a new SNMP Read Community value on the appliance.  Updating this value will cause the appliance to refresh the managed devices with the updated Read-Only SNMP Community string.  This does not update the SNMP trap destination(s) for Logical Interconnects or Logical Interconnect Groups.
+
+#### PARAMETERS
+`-name <String>`
+
+The name of the new SNMP Read-Only Community 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_None._
+#### RELATED LINKS
+
+* [Get-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSnmpReadCommunity)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Set-HPOVSnmpReadCommunity -name "MySNMPC0mmunity"
+
+</pre></code>
+Set the appliance SNMP Read Community string to the new value.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

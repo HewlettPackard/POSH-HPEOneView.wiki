@@ -1,0 +1,134 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+Update-HPOVStorageSystem
+
+#### SYNOPSIS
+
+Update/Refresh available Storage Systems
+
+#### SYNTAX
+<pre><code>
+Update-HPOVStorageSystem [[-StorageSystem] &lt;Object&gt;] [&lt;CommonParameters&gt;]
+</code></pre> <pre><code>
+Update-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+This cmdlet will update or refresh all or a specific storage system configured on the HP OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.
+
+#### PARAMETERS
+`-StorageSystem [<Object>]`
+
+Aliases [-Name] 
+
+ Optional. The Name, URI or Resource Object of the specific Storage System to update/refresh. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-SerialNumber [<String>]`
+
+Optional. The Serial Number of the specific Storage System to update/refresh. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Single Storage System
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Single Storage System
+
+    
+ 
+_System.Array_
+
+    Multiple Storage Systems
+
+    
+
+#### RELATED LINKS
+
+* [Get-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageSystem) 
+* [Add-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStorageSystem) 
+* [Remove-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStorageSystem) 
+* [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
+* [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStoragePool) 
+* [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStoragePool) 
+* [Get-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolumeTemplate) 
+* [New-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolumeTemplate) 
+* [Remove-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStorageVolumeTemplate)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Update-HPOVStorageSystem -name HP3PAR_1
+
+</pre></code>
+Get all storage system resource objects managed by the appliance.
+ 
+<pre><code>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVStorageSystem | Update-HPOVStorageSystem
+
+</pre></code>
+Get all managed Storage Systems and refresh them.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+

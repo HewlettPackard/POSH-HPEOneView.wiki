@@ -1,0 +1,82 @@
+﻿<a name="1.10"></a>
+
+### <u>HP OneView 1.10 Library</u>
+
+#### NAME
+
+Get-HPOVEulaStatus
+
+#### SYNOPSIS
+
+Retrieve EULA status.
+
+#### SYNTAX
+<pre><code>
+Get-HPOVEulaStatus [[-appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]
+</code></pre>
+
+#### DESCRIPTION
+Determine if the EULA for the specified appliance needs to be accepted.  This is typically called during First Time Setup of the appliance.
+
+#### PARAMETERS
+`-appliance [<String>]`
+
+The hostname or IP address of the HP OneView appliance. If not specified, a connection must already be established with Connect-HPOVMgmt. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Boolean_
+
+    True if the appliance requires the EULA to be accepted, otherwise False.
+
+    
+
+#### RELATED LINKS
+
+* [Set-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVEulaStatus) 
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt)
+
+#### EXAMPLES
+        
+<pre><code>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVEulaStatus -appliance "myappliance.acme.com"
+
+</pre></code>
+Get the EULA status from myappliance.acme.com
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+
