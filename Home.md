@@ -53,7 +53,7 @@ Sample Scripts location for **Just Me** installation (Click on image for larger 
 <div align=right><a href="#Top">Top</a></div>
 ## Additional Resources
 
-<a href="https://github.com/HewlettPackard/python-hpOneView" target="_blank">https://github.com/HewlettPackard/python-hpOneView</a>
+<a href="https://github.com/HewlettPackard/python-hpOneView" target="_blank">[https://github.com/HewlettPackard/python-hpOneView]</a>
 * HP OneView Python library source code, updates and issues tracker 
 
 <a href="http://www.hp.com/go/OneView/docs" target="_blank">http://www.hp.com/go/OneView/docs</a>
