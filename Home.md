@@ -39,10 +39,20 @@ Once completed, you can either close out of your PowerShell console, or issue th
 ***
 <div align=right><a href="#Top">Top</a></div>
 
+## Sample Scripts
 
+To ease the use of the HP OneView PowerShell library, we have included a number of sample scripts administrators can use to quickly get familiar with the capabilities of the library.  The sample scripts are part of the Source Code and installer.  Depending on which installation selection you chose (Just You, or For Everyone), there is a Samples directory that contain all of the sample scripts.  By no means are they exhaustive, but will help you get more familiar with the library.
 
+Sample Scripts location for **All Users** installation (Click on image for larger view):
+<a href="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/HPOneView_POSH_All_Users_Samples.png" target="_blank">
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/HPOneView_POSH_All_Users_Samples.png" alt="" width="615" height="470" /></a>
 
-## Additional Resources <a name="additional_resources"></a>
+Sample Scripts location for **Just Me** installation (Click on image for larger view):
+<a href="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/HPOneView_POSH_Just_Me_Samples.png" target="_blank">
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/HPOneView_POSH_Just_Me_Samples.png" alt="" width="615" height="470" /></a>
+***
+<div align=right><a href="#Top">Top</a></div>
+## Additional Resources
 
 https://github.com/HewlettPackard/python-hpOneView
 * HP OneView Python library source code, updates and issues tracker 
