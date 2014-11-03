@@ -53,10 +53,10 @@ Sample Scripts location for **Just Me** installation (Click on image for larger 
 <div align=right><a href="#Top">Top</a></div>
 ## Additional Resources
 
-https://github.com/HewlettPackard/python-hpOneView
+<a href="https://github.com/HewlettPackard/python-hpOneView" target="_blank">https://github.com/HewlettPackard/python-hpOneView</a>
 * HP OneView Python library source code, updates and issues tracker 
 
-http://www.hp.com/go/OneView/docs
+<a href="http://www.hp.com/go/OneView/docs" target="_blank">http://www.hp.com/go/OneView/docs</a>
 * HP OneView Online Help 
 * HP OneView Release Notes 
 * HP OneView Support Matrix 
@@ -66,14 +66,14 @@ http://www.hp.com/go/OneView/docs
 * HP OneView Firmware Management White Paper 
 * HP OneView Deployment and Management White Paper 
 
-http://www.hp.com/go/VirtualConnect
+<a href="http://www.hp.com/go/VirtualConnect" target="_blank">http://www.hp.com/go/VirtualConnect</a>
 * Virtual Connect Command Line User Guide 
 * Virtual Connect Enterprise Manager User Guide 
 * Virtual Connect Enterprise Manager Command Line User Guide 
 
-http://www.hp.com/go/oneviewcommunity
+<a href="http://www.hp.com/go/oneviewcommunity" target="_blank">http://www.hp.com/go/oneviewcommunity</a>
 * HP OneView Community Forums 
 
-Learn more about HP OneView at  hp.com/go/HPOneView
+Learn more about HP OneView at <a href="hp.com/go/HPOneView" target="_blank">hp.com/go/HPOneView</a>
 ***
 <div align=right><a href="#Top">Top</a></div>
