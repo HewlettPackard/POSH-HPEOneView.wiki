@@ -53,25 +53,26 @@ Sample Scripts location for **Just Me** installation (Click on image for larger 
 <div align=right><a href="#Top">Top</a></div>
 ## Additional Resources
 
-<a href="https://github.com/HewlettPackard/python-hpOneView" target="_blank">* HP OneView Python library source code, updates and issues tracker</a>
+#### HP OneView Python Library
+* <a href="https://github.com/HewlettPackard/python-hpOneView" target="_blank">HP OneView Python library source code, updates and issues tracker</a>
 
-<a href="http://www.hp.com/go/OneView/docs" target="_blank">http://www.hp.com/go/OneView/docs</a>
-* HP OneView Online Help 
-* HP OneView Release Notes 
-* HP OneView Support Matrix 
-* HP OneView Installation Guide 
-* HP OneView User Guide 
-* HP OneView REST API Reference 
-* HP OneView Firmware Management White Paper 
-* HP OneView Deployment and Management White Paper 
+#### HP OneView Documentation on the HP Enterprise Information Library
+* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Online Help</a>
+* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Release Notes</a>
+* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Support Matrix</a>
+* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Installation Guide</a> 
+* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView User Guide</a>
+* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView REST API Reference</a>
+* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Firmware Management White Paper</a>
+* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Deployment and Management White Paper</a>
 
-<a href="http://www.hp.com/go/VirtualConnect" target="_blank">http://www.hp.com/go/VirtualConnect</a>
+#### HP Virtual Connect Documentation
 * Virtual Connect Command Line User Guide 
 * Virtual Connect Enterprise Manager User Guide 
 * Virtual Connect Enterprise Manager Command Line User Guide 
 
-<a href="http://www.hp.com/go/oneviewcommunity" target="_blank">http://www.hp.com/go/oneviewcommunity</a>
-* HP OneView Community Forums 
+#### HP OneView Community
+* <a href="http://www.hp.com/go/oneviewcommunity" target="_blank">HP OneView Community Forums</a>
 
 Learn more about HP OneView at <a href="http://hp.com/go/HPOneView" target="_blank">hp.com/go/HPOneView</a>
 ***
