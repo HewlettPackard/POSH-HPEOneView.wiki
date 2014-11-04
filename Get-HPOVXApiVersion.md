@@ -11,14 +11,15 @@ Get-HPOVXApiVersion
 Get appliance API version
 
 #### SYNTAX
-<pre><code>
-Get-HPOVXApiVersion [[-appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVXApiVersion [[-appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Returns the API versions supported by the appliance.  You do not need to authenticate, or call Connect-HPOVMgmt, to an appliance in order to retrieve the supported REST API Versions by the appliance.
 
 #### PARAMETERS
+
 `-appliance [<String>]`
 
 Optional:  The hostname or IP Address of the appliance.  If you do not authenticate to the appliance with Connect-HPOVMgmt, this parameter is required. 
@@ -57,9 +58,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    The current and minimum supported API versions on the appliance.
+The current and minimum supported API versions on the appliance.
 
-    
 
 #### RELATED LINKS
 
@@ -68,18 +68,18 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> (Get-HPOVXApiVersion myAppliance.acme.com).minimumversion
 
-</pre></code>
+</pre>
 This example retrieves the minimum XApi version supported by the appliance.  An existing connection is not needed since the appliance name is provided.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> (Get-HPOVXApiVersion).minimumversion
 
-</pre></code>
+</pre>
 This example retrieves the minimum XApi version supported by the appliance and requires that a connection has been established by using Connect-HPOVMgmt.
 
             

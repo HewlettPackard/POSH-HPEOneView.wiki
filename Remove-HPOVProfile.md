@@ -11,14 +11,15 @@ Remove-HPOVProfile
 Delete profile(s).
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVProfile [-profile] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVProfile [-profile] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Delete one or multiple profiles.
 
 #### PARAMETERS
+
 `-profile <Object>`
 
 The server profile object(s), name(s) or URI(s) to be removed. 
@@ -143,9 +144,8 @@ _System.String_
 
 _System.Management.Automation.PSCustomObject_
 
-    A task resource that can be monitored for status of the profile deletion.
+A task resource that can be monitored for status of the profile deletion.
 
-    
 
 #### RELATED LINKS
 
@@ -156,29 +156,29 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Remove-HPOVProfile -profile "Profile6"
 PS C:\> Wait-HPOVTaskComplete $task.uri
             
 
-</pre></code>
+</pre>
 Remove the profile specifed by name. Wait for remove to complete.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $profile = Get-HPOVProfile -name "Profile2"
 PS C:\> Remove-HPOVProfile $profile -confirm:$false
 
 
-</pre></code>
+</pre>
 Remove the profile specifed by $profile. Disable confirmation prompt.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVProfile | Remove-HPOVProfile
 
-</pre></code>
+</pre>
 Search for all profiles and remove them from appliance.
 
             

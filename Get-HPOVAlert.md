@@ -11,16 +11,17 @@ Get-HPOVAlert
 List alerts logged.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVAlert [[-resource] &lt;Object&gt;] [[-severity] &lt;String&gt;] [[-healthCategory] &lt;String&gt;] [[-assignedToUser] &lt;String&gt;] [[-alertState] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVAlert [[-resource] &lt;Object&gt;] [[-severity] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVAlert [[-resource] &lt;Object&gt;] [[-severity] &lt;String&gt;] [[-healthCategory] &lt;String&gt;] [[-assignedToUser] &lt;String&gt;] [[-alertState] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVAlert [[-resource] &lt;Object&gt;] [[-severity] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Obtain all the alerts for the specified resource and/or with the specified severity.
 
 #### PARAMETERS
+
 `-resource [<Object>]`
 
 Aliases [-resourceUri] 
@@ -199,9 +200,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Array_
 
-    The matching alerts.
+The matching alerts.
 
-    
 
 #### RELATED LINKS
 
@@ -209,39 +209,39 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $alerts = Get-HPOVAlert -severity CRITICAL
 
-</pre></code>
+</pre>
 Return all the critical alerts.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVServer 'Encl1, Bay 2' | Get-HPOVAlert -severity CRITICAL
 
-</pre></code>
+</pre>
 Return all the critical alerts for server 'Encl1, Bay 2'.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVProfile 'Profile 1' | Get-HPOVAlert
 
-</pre></code>
+</pre>
 Return all the alerts for server profile 'Profile 1'.
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert
 
-</pre></code>
+</pre>
 Get all alerts for 'Encl1, interconnect 2' interconnect module.
  
-<pre><code>-------------------------- EXAMPLE 5 --------------------------
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert -severity Critical
 
-</pre></code>
+</pre>
 Get 'critical' severity alerts for 'Encl1, interconnect 2' interconnect module.
 
             

@@ -11,14 +11,15 @@ Get-HPOVSanManager
 Retrieve SAN Manager resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVSanManager [[-SanManager] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVSanManager [[-SanManager] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will return the configured SAN Manager(s).
 
 #### PARAMETERS
+
 `-SanManager [<String>]`
 
  
@@ -83,15 +84,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Single SAN Manager resource
+Single SAN Manager resource
 
-    
  
 _System.Array_
 
-    Multiple SAN Manager resources
+Multiple SAN Manager resources
 
-    
 
 #### RELATED LINKS
 
@@ -103,14 +102,14 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVSanManager
 
-</pre></code>
+</pre>
 Get all SAN Manager resource objects.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVSanManager -list
 Name                        SAN Manager Type          Version  State Managed SANs         Unimported SANs
@@ -119,7 +118,7 @@ bna.contoso.com             Brocade Network Advisor   12.1.5.5 Ready {Fabric A, 
 Local Direct Attach Manager Direct Attach SAN Manager 1.0.0    Ready None                 None
 
 
-</pre></code>
+</pre>
 Display all SAN Managers in a list.
 
             

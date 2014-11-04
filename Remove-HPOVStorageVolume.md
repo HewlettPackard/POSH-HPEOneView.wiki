@@ -11,14 +11,15 @@ Remove-HPOVStorageVolume
 Remove a Storage Volume
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVStorageVolume [-storageVolume] &lt;Object&gt; [[-exportOnly] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVStorageVolume [-storageVolume] &lt;Object&gt; [[-exportOnly] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will remove storage volumes from the HP OneView appliance.  Volumes must first be removed from attached Server Profiles prior to deleting the Storage Volume.
 
 #### PARAMETERS
+
 `-storageVolume <Object>`
 
 Aliases [-Name, -URI] 
@@ -144,9 +145,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Async removal task
+Async removal task
 
-    
 
 #### RELATED LINKS
 
@@ -161,18 +161,18 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Remove-HPOVStorageVolume TestVol1
 
-</pre></code>
+</pre>
 Remove export and delete volume named 'TestVol1'.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Remove-HPOVStorageVolume TestVol1 -exportonly
 
-</pre></code>
+</pre>
 Remove export of volume named 'TestVol1' only, which leaves the volume still provisioned on the array and is added back to the HP OneView Storage Volumes pool.
 
             

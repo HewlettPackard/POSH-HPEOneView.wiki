@@ -11,14 +11,15 @@ Remove-HPOVLogicalInterconnectGroup
 Remove a Logical Interconnect Group.
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVLogicalInterconnectGroup [-lig] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVLogicalInterconnectGroup [-lig] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Removes a Logical Interconnect Group from appliance management
 
 #### PARAMETERS
+
 `-lig <Object>`
 
 Aliases [-name, -uri] 
@@ -142,9 +143,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Removal Task.
+Removal Task.
 
-    
 
 #### RELATED LINKS
 
@@ -154,28 +154,28 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = HPOVLogicalInterconnectGroup -lig "My-LIG" -force
 PS C:\> Wait-HPOVTaskComplete $task.uri
             
 
-</pre></code>
+</pre>
 Force-remove the logical interconnect group specifed by name. Wait for remove to complete.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $lig = Get-HPOVLogicalInterconnectGroup -name "My-LIG"
 PS C:\> Remove-HPOVLogicalInterconnectGroup $lig -confirm:$false
 
-</pre></code>
+</pre>
 Remove the logical interconnect group specifed by $lig. Disable confirmation prompt.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVLogicalInterconnectGroup | Remove-HPOVLogicalInterconnectGroup
 
-</pre></code>
+</pre>
 Search for all logical interconnect groups and remove them from appliance.
 
             

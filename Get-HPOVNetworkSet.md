@@ -11,17 +11,18 @@ Get-HPOVNetworkSet
 Retrieve Network Set resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVNetworkSet [[-name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVNetworkSet [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVNetworkSet [[-name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVNetworkSet [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Retrieves a list of all Network Sets or just specific Networks Sets via a query if the name
 parameter is provided.  The Network Set output can be sent to a file using the exportFile parameter.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 The name of the Network Set to retrieve. 
@@ -114,17 +115,16 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-          Single Network Set
+      Single Network Set
 
-    
  
 _System.Array_
 
-    Multiple Network Sets
+Multiple Network Sets
 
-    
  
 _A Network Set or Network Sets collection object._
+
 #### RELATED LINKS
 
 * [New-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetworkSet) 
@@ -132,32 +132,32 @@ _A Network Set or Network Sets collection object._
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVNetworkSet
 
-</pre></code>
+</pre>
 Returns all Network Sets defined on the appliance to standard output.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVNetworkSet "Production"
 
-</pre></code>
+</pre>
 Returns just the Production Network Set object to standard output.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $myNetSets = Get-HPOVNetworkSet
 
-</pre></code>
+</pre>
 Returns the Get-HPOVNetworkSet query and stores it in the object $myNetSets
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVNetworkSet -exportFile "c:\myApplianceConfig\Network-Sets.json"
 
-</pre></code>
+</pre>
 Returns the Get-HPOVNetworkSet query results to the file c:\myApplianceConfig\Network-Sets.json
 
             

@@ -11,14 +11,15 @@ New-HPOVUnmanagedDevice
 Create an Unmanaged Device.
 
 #### SYNTAX
-<pre><code>
-New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-model] &lt;String&gt; [-height] &lt;Int32&gt; [-maxPower] &lt;Int32&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-model] &lt;String&gt; [-height] &lt;Int32&gt; [-maxPower] &lt;Int32&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 HP OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  Creating a device does not provide the ability to manage it from HP Oneview.  The administrator will need to specify static characteristics of the device being added.  The unmanaged device can then be assigned into the appropriate rack manually.
 
 #### PARAMETERS
+
 `-Name <String>`
 
 The name of the Unmanaged Device. 
@@ -135,9 +136,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-        Newly created Unmanaged Device resource.
+    Newly created Unmanaged Device resource.
 
-    
 
 #### RELATED LINKS
 
@@ -146,18 +146,18 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> New-HPOVUnmanagedDevice -name "Unmanaged-SRVR1" -model "ProLiant DL380 G6" -height 2 -maxpower 750
 
-</pre></code>
+</pre>
 Create a new unmanaged server device.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> New-HPOVUnmanagedDevice -name "HPN5900CP1" -model "HPN 5900CP" -height 1 -maxpower 260
 
-</pre></code>
+</pre>
 Create a new unmanaged switch device.
 
             

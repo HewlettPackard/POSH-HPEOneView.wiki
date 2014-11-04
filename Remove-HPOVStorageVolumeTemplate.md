@@ -11,14 +11,15 @@ Remove-HPOVStorageVolumeTemplate
 Delete storage volume template(s) from appliance configuration.
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVStorageVolumeTemplate [-templateName] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVStorageVolumeTemplate [-templateName] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Delete one or more storage volume templates from the appliance configuration.
 
 #### PARAMETERS
+
 `-templateName <Object>`
 
 Aliases [-name, -uri] 
@@ -119,9 +120,8 @@ _System.Array_
 
 _System.Management.Automation.PSCustomObject_
 
-    Removal async task.
+Removal async task.
 
-    
 
 #### RELATED LINKS
 
@@ -131,27 +131,27 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Remove-HPOVStorageVolumeTemplate -storagePool "yellow"
 PS C:\> Wait-HPOVTaskComplete $task.uri
 
-</pre></code>
+</pre>
 Remove the storage volume template specifed by name.  Wait for remove to complete.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $svt = Get-HPOVStorageVolumeTemplate -name "yellow"
 PS C:\> REMOVE-HPOVStorageVolumeTemplate -name $svt -confirm:$false
 
-</pre></code>
+</pre>
 Remove the network specifed by $svt, and do not prompt for confirmation.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVStoragVolumeTemplate | Remove-HPOVStorageVolumeTemplate
 
-</pre></code>
+</pre>
 Search for all storage volume templates and remove them from appliance.
 
             

@@ -11,14 +11,15 @@ New-HPOVLdapGroup
 Add a new Directory Group to appliance.
 
 #### SYNTAX
-<pre><code>
-New-HPOVLdapGroup [-authProvider] &lt;String&gt; [-GroupName] &lt;String&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVLdapGroup [-authProvider] &lt;String&gt; [-GroupName] &lt;String&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet provides the ability to add a new Directory Group to the appliance.  You can use the Show-HPOVLdapGroups to retrieve a list of avialable Directory Groups from the specified Directory.
 
 #### PARAMETERS
+
 `-authProvider <String>`
 
 Aliases [-d, -domain, -directory] 
@@ -182,9 +183,8 @@ _System.SecureString_
 
 _System.Management.Automation.PSCustomObject_
 
-       New LDAP Group object with role assignment(s).
+   New LDAP Group object with role assignment(s).
 
-    
 
 #### RELATED LINKS
 
@@ -196,20 +196,20 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> New-HPOVLdapGroup -d Domain1 -GroupName "MY Directory Group1" -roles @("Server administrator") -u 'Sarah Peterson'
 
-</pre></code>
+</pre>
 Add "MY Directory Group1" from Domain1 with Server Administrator role and prompt for password for group validation.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $roles = "Server administrator","Backup administrator"
 PS C:\> $password = convertto-securestring -asplaintext "password123890" -force
 PS C:\> New-HPOVLdapGroup -d Domain1 -GroupName "MY Directory Group1" -roles $roles -u 'Sarah Peterson' -p $password
 
-</pre></code>
+</pre>
 Add "MY Directory Group1" from Domain1 with Server and Backup administrator roles, and specify password for group validation.
 
             

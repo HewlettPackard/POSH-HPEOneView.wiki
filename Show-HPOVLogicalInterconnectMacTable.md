@@ -11,13 +11,13 @@ Show-HPOVLogicalInterconnectMacTable
 Show the MAC Table for Logical Interconnect resource(s).
 
 #### SYNTAX
-<pre><code>
-Show-HPOVLogicalInterconnectMacTable [[-LogicalInterconnect] &lt;Object&gt;] [[-network] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Show-HPOVLogicalInterconnectMacTable [[-LogicalInterconnect] &lt;Object&gt;] [[-MacAddress] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Show-HPOVLogicalInterconnectMacTable [[-LogicalInterconnect] &lt;Object&gt;] [[-network] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Show-HPOVLogicalInterconnectMacTable [[-LogicalInterconnect] &lt;Object&gt;] [[-MacAddress] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will help show the MAC Table of Logical Interconnect resources.  The REST API currently limits the first 100 MAC addresses from the MAC table, regardless of the number of MAC Addresses learned in the table.
 
 Use the -Network parameter to specify the Network Name to display learned MAC Addresses.  You can export the results to a CSV file, by providing the full path and filename to export to, using the -ExportFile parameter.
@@ -25,6 +25,7 @@ Use the -Network parameter to specify the Network Name to display learned MAC Ad
 To display the results in a formatted list, use the -List parameter.
 
 #### PARAMETERS
+
 `-LogicalInterconnect [<Object>]`
 
 Aliases [-name, -li] 
@@ -179,9 +180,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Array_
 
-    Collection of MAC Address Table entries.
+Collection of MAC Address Table entries.
 
-    
 
 #### RELATED LINKS
 
@@ -189,14 +189,14 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Show-HPOVLogicalInterconnectMacTable
 
-</pre></code>
+</pre>
 Return as many MAC Addresses allowed by the API for all Logical Interconnect resources.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100 -list
 Done. 1 logical interconnect group(s) found.
@@ -212,10 +212,10 @@ Encl1      interconnect 1 LAG 26    78:AC:C0:72:E5:D9 Learned VLAN100  30
 Done. 3 mac table entry(ies) found.
 
 
-</pre></code>
+</pre>
    Display all available MAC Addresses learned in 'VLAN100' network in all Logical Interconnect resources, and display in a formatted table.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100 -exportfile C:\reports\Encl1-LI_vlan100_mactable.csv
 Done. 1 logical interconnect group(s) found.
@@ -223,7 +223,7 @@ Done. 1 network resource(s) found.
 Done. 3 mac table entry(ies) found.
 
 
-</pre></code>
+</pre>
 Retrieve the available MAC Addresses learned in 'VLAN100' network, and export to C:\reports\Encl1-LI_vlan100_mactable.csv
 
             

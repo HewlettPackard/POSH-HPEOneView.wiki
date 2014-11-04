@@ -1,4 +1,4 @@
-<a name="1.10"></a>
+﻿<a name="1.10"></a>
 
 ### <u>HP OneView 1.10 Library</u>
 
@@ -11,16 +11,17 @@ Add-HPOVEnclosure
 Import an enclosure.
 
 #### SYNTAX
-<pre><code>
-Add-HPOVEnclosure [-hostname] &lt;String&gt; [-enclGroupName] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-licensingIntent] &lt;String&gt; [[-fwBaselineIsoFilename] &lt;String&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Add-HPOVEnclosure [-hostname] &lt;String&gt; [-enclGroupName] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-licensingIntent] &lt;String&gt; [[-fwBaselineIsoFilename] &lt;String&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will import an enclosure for HP OneView management.  The Onboard Administrator needs to have at least an IP Address for each OA module, and a valid Administrator account.  An Enclosure Group must also be created.
 	
 Add-HPOVEnclosure will attempt a connection to the XML Reply interface to examine if an existing VC Domain is present.  If so, you are prompted if you wish to continue and force import the enclosure.  FORCE IMPORT OF AN ENCLOSURE WILL DELETE ANY EXISTING VC DOMAIN CONFIGURATION, AND NOT PERFORM ANY VC DOMAIN CONFIGURATION MIGRATION.  PLEASE BACKUP YOUR VC DOMAIN IF YOU WISH TO RESTORE TO ITS ORIGINAL CONFIGURATION.
 
 #### PARAMETERS
+
 `-hostname <String>`
 
 Aliases [-oa] 
@@ -284,9 +285,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Async task Resource object for monitoring the enclosure import process.
+Async task Resource object for monitoring the enclosure import process.
 
-    
 
 #### RELATED LINKS
 
@@ -297,18 +297,19 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Add-HPOVEnclosure -oa "192.168.1.1" -enclGroupName EG1 -user admin -pass hpinvent -license OneView
-</pre></code>
+
+</pre>
 Add a new enclosure to the appliance, using the EG1 Enclosure Group.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Add-HPOVEnclosure -oa "192.168.1.1" -enclGroupName EG1 -user admin -pass hpinvent -license OneView -confirm:$false
-</pre></code>
 Add a new enclosure to the appliance, using the EG1 Enclosure Group, and force add the target enclosure.
 
+</pre>
 THIS IS A DISTRUCTIVE PROCESS IF AN EXISTING VC DOMAIN EXISTS.
 
             

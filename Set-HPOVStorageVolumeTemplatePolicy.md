@@ -11,18 +11,19 @@ Set-HPOVStorageVolumeTemplatePolicy
 Set Storage Volume Template Global Policy
 
 #### SYNTAX
-<pre><code>
-Set-HPOVStorageVolumeTemplatePolicy [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Set-HPOVStorageVolumeTemplatePolicy [-Enable] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Set-HPOVStorageVolumeTemplatePolicy [-Disable] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVStorageVolumeTemplatePolicy [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Set-HPOVStorageVolumeTemplatePolicy [-Enable] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Set-HPOVStorageVolumeTemplatePolicy [-Disable] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 By default, Storage Volumes can be created without reference to a Storage Volume Template.  This cmdlet will allow the administrator to change the global policy setting.  Use with caution, as this will prevent copying Server Profiles that contain attached Storage Volumes.
 
 #### PARAMETERS
+
 `-Enable <SwitchParameter>`
 
 Switch to enable the policy 
@@ -87,9 +88,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Boolean_
 
-        Returned boolean value after changing policy.
+    Returned boolean value after changing policy.
 
-    
 
 #### RELATED LINKS
 
@@ -103,14 +103,14 @@ _System.Boolean_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVStorageVolumeTemplatePolicy
 True
 
 PS C:\> Set-HPOVStorageVolumeTemplatePolicy -disable
 
-</pre></code>
+</pre>
 Get the Storage Volume Template Global Policy setting, then disable it.
 
             

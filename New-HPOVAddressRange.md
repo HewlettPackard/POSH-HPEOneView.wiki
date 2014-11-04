@@ -11,13 +11,13 @@ New-HPOVAddressRange
 Create an Address Range.
 
 #### SYNTAX
-<pre><code>
-New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will assist with creating a new Address Pool Range.  The support Address Pool Types are MAC Addresses (VMAC), Fibre Channel/FCoE World Wide Name (VWWN), and Server Serial Number (VSN).
 
 When creating new Address Pool Ranges, the Generated Range Type will allocate 1,048,576 MAC or WWN addresses, whereas it will allocate 46,656 Serial Numbers.
@@ -41,6 +41,7 @@ Custom Address Ranges must adhere to the following format rules:
       Example:  VCU1234567
 
 #### PARAMETERS
+
 `-PoolType <String>`
 
 Specify the Pool Type the new Range will be assinged to.  Accepted values are: 
@@ -166,9 +167,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-        Newly created and assigned Address Pool Range resource object.
+    Newly created and assigned Address Pool Range resource object.
 
-    
 
 #### RELATED LINKS
 
@@ -176,21 +176,21 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:> New-HPOVAddressRange -PoolType vmac -RangeType Generated
 
-</pre></code>
+</pre>
 Create a new Appliance generated VMAC Pool Range.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:> New-HPOVAddressRange vwwn Custom 10:00:6C:9F:06:B0:00:00 10:00:6C:9F:06:BF:FF:FF
 
-</pre></code>
+</pre>
 Create a new VWWN Address Pool Range with the custom addresses.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:> New-HPOVAddressRange vmac Custom 12:22:33:44:55:00 12:22:33:44:66:FF
 type                 : Range
@@ -216,7 +216,7 @@ created              : 2014-03-07 20:04:34.319
 modified             : 2014-03-07 20:04:34.319
 
 
-</pre></code>
+</pre>
 Create a new VMAC Address Pool Range with the custom addresses, and the returned new Address Range resource object created.
 
             

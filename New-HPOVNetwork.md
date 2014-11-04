@@ -11,20 +11,21 @@ New-HPOVNetwork
 Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
 #### SYNTAX
-<pre><code>
-New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanId] &lt;Int32&gt; [[-VLANType] &lt;String&gt;] [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanRange] &lt;String&gt; [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVNetwork [-Name] &lt;String&gt; [-type] &lt;String&gt; [[-fcUplinkBandwidth] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-fabricType] &lt;String&gt;] [[-managedSan] &lt;Object&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVNetwork [-importFile] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanId] &lt;Int32&gt; [[-VLANType] &lt;String&gt;] [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanRange] &lt;String&gt; [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-type] &lt;String&gt; [[-fcUplinkBandwidth] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-fabricType] &lt;String&gt;] [[-managedSan] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVNetwork [-importFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Create a new network resource, including its default connection type.  Network definitions can be supplied as direct CmdLet parameters or as input from a file containing the network definition in JSON format.
 
 #### PARAMETERS
+
 `-Name <String>`
 
 Required object to provide a display name for the network being created. 
@@ -477,9 +478,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Array_
 
-    A custom status object or array of objects containing the following PsCustomObject keys:
+A custom status object or array of objects containing the following PsCustomObject keys:
 
-    
 
 #### RELATED LINKS
 
@@ -489,57 +489,57 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500
 
-</pre></code>
+</pre>
 Creates new Ethernet Network type, with "MyNetwork1" name, VLAN ID 100, and specifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_" -vlanid $_ }
 
-</pre></code>
+</pre>
 Create multiple Ethernet Networks.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-A" -vlanid $_ }
 PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-B" -vlanid $_ }
 
 
-</pre></code>
+</pre>
 Create Ethernet Networks for an Active/Active configuration.
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> New-HPOVNetwork -name "VLAN A Side" -vlanRange "10,20,30,40,50,60"
 PS C:\> New-HPOVNetwork -name "VLAN B Side" -VlanRange "10,20,30,40,50,60"
 
 
-</pre></code>
+</pre>
 Create Ethernet Networks for an Active/Active configuration using the -VlanRange parameter.
  
-<pre><code>-------------------------- EXAMPLE 5 --------------------------
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000
 
-</pre></code>
+</pre>
 Creates a new FC network type, called 'Fabric A' and preferred bandwidth is 2Gb/s and max is 4Gb/s.
  
-<pre><code>-------------------------- EXAMPLE 6 --------------------------
+<pre>-------------------------- EXAMPLE 6 --------------------------
         
 PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000 -fabricType FabricAttach -managedSAN Fabric_A
 
-</pre></code>
+</pre>
 Creates a new FC network type, called 'Fabric A', preferred bandwidth is 2Gb/s and max is 4Gb/s, and is associated with a Managed SAN Fabric.
  
-<pre><code>-------------------------- EXAMPLE 7 --------------------------
+<pre>-------------------------- EXAMPLE 7 --------------------------
         
 PS C:\> New-HPOVNetwork -importFile "c:\OneViewInput\myNewNets.json"
 
-</pre></code>
+</pre>
 Creates the network(s) defined in the input file myNewNets.json
 
             

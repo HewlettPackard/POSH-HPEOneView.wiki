@@ -11,14 +11,15 @@ Wait-HPOVTaskStart
 Wait for a task to start.
 
 #### SYNTAX
-<pre><code>
-Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Wait for the given task to "start" (get beyond validation phase) or timeout
 
 #### PARAMETERS
+
 `-task <Object>`
 
 Aliases [-taskuri] 
@@ -85,9 +86,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Task completion or error message.
+Task completion or error message.
 
-    
 
 #### RELATED LINKS
 
@@ -96,11 +96,11 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Wait-HPOVTaskstart /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
 
-</pre></code>
+</pre>
 Wait for task to start
 
             

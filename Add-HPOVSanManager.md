@@ -11,14 +11,15 @@ Add-HPOVSanManager
 Add a supported SAN Manager
 
 #### SYNTAX
-<pre><code>
-Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-UseSsl] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-UseSsl] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Add a new SAN Manager to the appliance.configuration.  Can update the hostname/IP Address and credentials.  At least one optional parameter must be provided.
 
 #### PARAMETERS
+
 `-Type <String>`
 
 SAN Manager type to add.  Currently HP OneView support Brocade Network Advisor.  Accepted value: 
@@ -193,9 +194,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Async task.
+Async task.
 
-    
 
 #### RELATED LINKS
 
@@ -207,13 +207,13 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Add-HPOVSanManager -type BNA -hostanem BNA.contoso.com -username Administrator -password password -usessl
 PS C:\> Wait-HPOVTaskComplete $task
                 
 
-</pre></code>
+</pre>
 Add a new Brocade Network Advisor SAN Manager.
 
             

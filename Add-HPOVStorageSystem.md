@@ -11,16 +11,17 @@ Add-HPOVStorageSystem
 Import a supported Storage System
 
 #### SYNTAX
-<pre><code>
-Add-HPOVStorageSystem [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-Domain] &lt;String&gt;] [[-Ports] &lt;Hashtable&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Add-HPOVStorageSystem [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-Domain] &lt;String&gt;] [[-Ports] &lt;Hashtable&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will assist with importing a supported Storage System. In order for the Storage Ports to be mapped to Expected Networks, either a Supported SAN Manager will need to be configured, or 3PAR Direct Attach networks will have to exist.
 
 When adding supported HP 3PAR storage systems, please make sure "startwsapi" has been executed from the HP 3PAR CLI, which enables the HP 3PAR REST API that is required by HP OneView.
 
 #### PARAMETERS
+
 `-hostname <String>`
 
 REQUIRED.  IP Address of FQDN of the storage systems. 
@@ -163,9 +164,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Add Storage System Async Task.
+Add Storage System Async Task.
 
-    
 
 #### RELATED LINKS
 
@@ -181,22 +181,22 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Add-HPOVStorageSystem -hostname "3par-array.consoto.com" -username 3paradm -password 3pardata
 PS C:\> Wait-HPOVTaskComplete $task
 
 
-</pre></code>
+</pre>
 Add the Storage System using default settings, and let the appliance detect the connected Storage System Ports.  (A supported SAN Manager must first be added, and Managed SANs mapped to the specific FC Network resources.)
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $storageSystemPorts = @{"1:1:1" = "Fabric A"; "2:1:1" = "FabricA"; "1:1:2" = "Fabric B"; "2:1:2" = "Fabric B"}
 PS C:\> Add-HPOVStorageSystem -hostname "3par-array.consoto.com" -username 3paradm -password 3pardata -Domain VirtaulDomain1 -Ports $storageSystemPorts | Wait-HPOVTaskComplete
     
 
-</pre></code>
+</pre>
 Add the Storage System using default settings, and specify the Storage System Ports that will be assigned to the Expected Networks.
 
             

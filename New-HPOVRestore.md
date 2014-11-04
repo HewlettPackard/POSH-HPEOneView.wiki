@@ -11,11 +11,11 @@ New-HPOVRestore
 Upload appliance backup file to restore its configuration.
 
 #### SYNTAX
-<pre><code>
-New-HPOVRestore [-FileName] &lt;String&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVRestore [-FileName] &lt;String&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Using this cmdlet will initiate a restore of the appliance to the backup file specified.  Starts a restore operation from the backup file already uploaded to the appliance. Only one restore operation can run at a time. There is no way to cancel a restore once it has been started. The restore operation is destructive. Any configuration changes not included in the backup file will be lost. The appliance will raise alerts for any inconsistencies detected after the restore. If an unrecoverable error is detected during the restore, then the appliance will be set to the factory reset mode.
 
 Restoring from a backup is a disruptive action:
@@ -33,6 +33,7 @@ Restoring from a backup is a disruptive action:
       address and identifier ranges.
 
 #### PARAMETERS
+
 `-FileName <String>`
 
 Aliases [-File] 
@@ -125,9 +126,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    The restore task.
+The restore task.
 
-    
 
 #### RELATED LINKS
 
@@ -135,11 +135,11 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> New-HPOVRestore "C:\Users\me\Documents\appliance_backup_2013-11-01_110203.bkp"
 
-</pre></code>
+</pre>
 Upload a backup file to restore in the appliance.
 
             

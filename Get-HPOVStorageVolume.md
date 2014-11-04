@@ -11,14 +11,15 @@ Get-HPOVStorageVolume
 Retrieve Storage Volume resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVStorageVolume [[-VolumeName] &lt;String&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVStorageVolume [[-VolumeName] &lt;String&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will display all or a specific storage volume(s) created on the HP OneView appliance.  A specific storage volume can be searched for by using the Name.  Use the List switch to display a report of the requested volume(s), including any assignments to Server Profiles.
 
 #### PARAMETERS
+
 `-VolumeName [<String>]`
 
 Aliases [-Name] 
@@ -113,15 +114,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-    Multiple storage volume resources
+Multiple storage volume resources
 
-    
  
 _System.Object_
 
-    Formatted table view of storage volume resources
+Formatted table view of storage volume resources
 
-    
 
 #### RELATED LINKS
 
@@ -130,14 +129,14 @@ _System.Object_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVStorageVolume
 
-</pre></code>
+</pre>
 Return all storage volume resource objects.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVStorageVolume -List
 Name [Device Name]         Provisioned Type  Sharing RAID  Allocated Provisioned  Storage Pool (System)        Used By              Status  
@@ -147,7 +146,7 @@ Boot Vol 1 (1) [BootVol11] Thin              Private RAID5 0.03GB    60.00GB    
 Shared Vol 1 [SharedVol1]  Thin              Shared  RAID5 0.03GB    250.00GB     FC_NO_DN (ThreePAR7200-2870) {Profile Template 1, OK      
                                                                                                                 Profile Template 2}
 
-</pre></code>
+</pre>
 Generate list of storage volumes OneView is managing, and their properties.
 
             

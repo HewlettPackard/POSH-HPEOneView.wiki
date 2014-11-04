@@ -11,14 +11,15 @@ Get-HPOVManagedSan
 Retrieve Managed SAN resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVManagedSan [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVManagedSan [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet is used to display or list the available Managed SAN resources in the appliance.
 
 #### PARAMETERS
+
 `-Name [<String>]`
 
 OPTIONAL. Managed SAN Name to retrieve. 
@@ -83,15 +84,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-        Single Resource
+    Single Resource
 
-    
  
 _System.Array_
 
-        Multiple Resources
+    Multiple Resources
 
-    
 
 #### RELATED LINKS
 
@@ -104,21 +103,21 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVManagedSan -list
 Name     State Status Network              Zoned Automated Zoning
 ----     ----- ------ -------              ----- ----------------
 Fabric A Ready OK     BNA Managed Fabric A Zoned             True
 
-</pre></code>
+</pre>
 Fabric B Ready OK     BNA Managed Fabric B Zoned             True
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVManagedSan "Fabric A"
 
-</pre></code>
+</pre>
 Show the 'Fabric A' Managed SAN resource object.
 
             

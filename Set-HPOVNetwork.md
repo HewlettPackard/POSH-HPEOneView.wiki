@@ -15,16 +15,17 @@ Set-HPOVNetwork [[-Name] <string>] [[-typicalBandwidth] <int>] [[-maximumBandwid
 
 
 #### SYNTAX
-<pre><code>
-Set-HPOVNetwork [-network] &lt;Object&gt; [[-Name] &lt;string&gt;] [[-Purpose] &lt;string&gt;] [[-typicalBandwidth] &lt;int&gt;] [[-maximumBandwidth] &lt;int&gt;] [[-smartLink] &lt;bool&gt;] [[-privateNetwork] &lt;bool&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Set-HPOVNetwork [[-Name] &lt;string&gt;] [[-typicalBandwidth] &lt;int&gt;] [[-maximumBandwidth] &lt;int&gt;] [[-linkStabilityTime] &lt;int&gt;] [[-autoLoginRedistribution] &lt;bool&gt;] [[-managedSan] &lt;Object&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVNetwork [-network] &lt;Object&gt; [[-Name] &lt;string&gt;] [[-Purpose] &lt;string&gt;] [[-typicalBandwidth] &lt;int&gt;] [[-maximumBandwidth] &lt;int&gt;] [[-smartLink] &lt;bool&gt;] [[-privateNetwork] &lt;bool&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Set-HPOVNetwork [[-Name] &lt;string&gt;] [[-typicalBandwidth] &lt;int&gt;] [[-maximumBandwidth] &lt;int&gt;] [[-linkStabilityTime] &lt;int&gt;] [[-autoLoginRedistribution] &lt;bool&gt;] [[-managedSan] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
 
+
 #### PARAMETERS
+
 `-Name [<string>]`
 
  
@@ -298,16 +299,17 @@ _System.Object_
 #### OUTPUTS
 
 _System.Object_
+
 #### RELATED LINKS
 * _None._
 
 #### EXAMPLES
         
-<pre><code>
+<pre>
         
  
 
-</pre></code>
+</pre>
 
 
             

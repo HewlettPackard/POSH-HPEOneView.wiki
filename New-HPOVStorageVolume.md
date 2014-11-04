@@ -11,18 +11,19 @@ New-HPOVStorageVolume
 Create a Storage Volume resource.
 
 #### SYNTAX
-<pre><code>
-New-HPOVStorageVolume [-volumeName] &lt;String&gt; [[-description] &lt;String&gt;] [-poolName] &lt;String&gt; [-capacity] &lt;Int64&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVStorageVolume [-volumeName] &lt;String&gt; [-VolumeTemplate] &lt;Object&gt; [[-capacity] &lt;Int64&gt;] [[-shared] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVStorageVolume [-volumeName] &lt;String&gt; [[-description] &lt;String&gt;] [-poolName] &lt;String&gt; [-capacity] &lt;Int64&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVStorageVolume [-volumeName] &lt;String&gt; [-VolumeTemplate] &lt;Object&gt; [[-capacity] &lt;Int64&gt;] [[-shared] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will display all or a specific storage volumes created on the HP OneView appliance.  A specific storage volume can be searched for by using the Name.  Use the List switch to display a report of the requested volume(s).
 
 If the Storage Volume Template Global Policy is enabled, a valid Storage Volume Template must be provided.
 
 #### PARAMETERS
+
 `-volumeName <String>`
 
 Aliases [-Name] 
@@ -234,9 +235,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-        Async create task
+    Async create task
 
-    
 
 #### RELATED LINKS
 
@@ -251,19 +251,19 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> New-HPOVStorageVolume -name TestVol1 -PoolName PoolR1 -Size 60
 
-</pre></code>
+</pre>
 Create a 60GB private, thin provisioned volume named 'TestVol1' from the 'PoolR1' Storage Pool.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $svt = Get-HPOVStorageVolumeTemplate SVT_120GB_R5
 PS C:\> $svt | New-HPOVStorageVolume testvol3 -capacity 90 | Wait-HPOVTaskComplete
 
-</pre></code>
+</pre>
 Create a 90GB volume named 'TestVol1', using the 'SVT_120GB_R5' Storage Volume Template, then wait for volume to be provisioned.
 
             

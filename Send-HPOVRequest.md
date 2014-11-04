@@ -11,16 +11,17 @@ Send-HPOVRequest
 Sends a request to the management appliance
 
 #### SYNTAX
-<pre><code>
-Send-HPOVRequest [-uri] &lt;String&gt; [[-method] &lt;String&gt;] [[-body] &lt;Object&gt;] [[-start] &lt;Int32&gt;] [[-count] &lt;Int32&gt;] [[-addHeader] &lt;Hashtable&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [[-method] &lt;String&gt;] [[-body] &lt;Object&gt;] [[-start] &lt;Int32&gt;] [[-count] &lt;Int32&gt;] [[-addHeader] &lt;Hashtable&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Receives the request input, properly constructs and formats the request header and body and sends the request to the management appliance.  This is the main cmdlet that interacts with the appliance.
 
 The message body can contain valid JSON data, with the correct URI and accepted HTTP method accepted by the target resource manager.  Please see the on-appliance Resource Model for more information (https://[appliance_IP]/help/cic/en/content/images/api/.)
 
 #### PARAMETERS
+
 `-uri <String>`
 
 The uri that identifies the required resource on the appliance. 
@@ -199,21 +200,18 @@ _None. You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-    If collection of resources (.i.e. GET /rest/ethernet-networks)
+If collection of resources (.i.e. GET /rest/ethernet-networks)
 
-    
  
 _System.Management.Automation.PSCustomObject_
 
-    Single object returned from appliance
+Single object returned from appliance
 
-    
  
 _System.Management.Automation.PSCustomObject_
 
-    If no resources are found, a PsCustomObject is returned that contains:
+If no resources are found, a PsCustomObject is returned that contains:
 
-    
 
 #### RELATED LINKS
 
@@ -221,21 +219,21 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Send-HPOVRequest "/rest/enclosures"
 
-</pre></code>
+</pre>
 Returns all the enclosure objects managed by the appliance.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $e = Send-HPOVRequest "/rest/enclosures/SGH2X6J1"
 PS C:\> $e.name = "New Name"
 PS C:\> Send-HPOVRequest $e.uri "PUT" $e
 
 
-</pre></code>
+</pre>
 Updates the name of the enclosure object specified by the uri.
 
             

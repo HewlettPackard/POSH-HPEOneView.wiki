@@ -11,16 +11,17 @@ New-HPOVProfileAttachVolume
 Create volume attachment object for a server profile.
 
 #### SYNTAX
-<pre><code>
-New-HPOVProfileAttachVolume [-VolumeID] &lt;Int32&gt; [-Volume] &lt;Object&gt; [[-LunIdType] &lt;String&gt;] [[-LunID] &lt;Int32&gt;] [[-ProfileConnectionID] &lt;Int32&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVProfileAttachVolume [-VolumeID] &lt;Int32&gt; [-Volume] &lt;Object&gt; [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [[-ProfileConnectionID] &lt;Int32&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVProfileAttachVolume [-VolumeID] &lt;Int32&gt; [-Volume] &lt;Object&gt; [[-LunIdType] &lt;String&gt;] [[-LunID] &lt;Int32&gt;] [[-ProfileConnectionID] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVProfileAttachVolume [-VolumeID] &lt;Int32&gt; [-Volume] &lt;Object&gt; [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [[-ProfileConnectionID] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 A helper CMDLET to assist with attaching Storage Volumes when creating (New-HPOVProfile) a server profile.  The returned resource will contain a volume storage PowerShell resource to attach to a Server Profile.
 
 #### PARAMETERS
+
 `-VolumeID [<Int32>]`
 
 Aliases [-id] 
@@ -172,9 +173,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Returns a storage volume attachment object which may be used during profile creation.  Returned resource:
+Returns a storage volume attachment object which may be used during profile creation.  Returned resource:
 
-    
 
 #### RELATED LINKS
 
@@ -184,42 +184,42 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $attachVolume = New-HPOVProfileAttachVolume -volumeid 1 -volume Volume1
 
-</pre></code>
+</pre>
 Create a Volume Attach object that maps to the 'Volume1' storage volume with an Auto assigned Host LUN ID.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $attachVolume = Get-HPOVStorageVolume Volume1 | New-HPOVProfileAttachVolume -volumeid 1
 
-</pre></code>
+</pre>
 Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume cmdlet, and pipe the resource object to the Get-HPOVProfileAttachVolume cmdlet.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $attachVolume = Get-HPOVStorageVolume Volume1 | New-HPOVProfileAttachVolume -volumeid 1 -lunidtype manual -lunid 1
 
-</pre></code>
+</pre>
 Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume cmdlet, and pipe the resource object to the Get-HPOVProfileAttachVolume cmdlet, providing a manual Host LUN ID.
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> $attachVolume = New-HPOVStorageVolume Volume1 | Get-HPOVProfileAttachVolume -volumeid 1 -lunidtype manual -lunid 1 -evenpathdisabled\
 
-</pre></code>
+</pre>
 Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume cmdlet, and pipe the resource object to the Get-HPOVProfileAttachVolume cmdlet, providing a manual Host LUN ID and disabling FC Even Path.
  
-<pre><code>-------------------------- EXAMPLE 5 --------------------------
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> $volume1 = Get-HPOVStorageVolume Volume1 | New-HPOVProfileAttachVolume -volumeid 1
 PS C:\> $volume2 = Get-HPOVStorageVolume SharedVolume1 | New-HPOVProfileAttachVolume -volumeid 2
 PS C:\> $attachVolumes = @($volume1,$volume2)
 
 
-</pre></code>
+</pre>
 Get the 'Volume1' and 'SharedVolume1' Storage Volumes via the Get-HPOVStorageVolume cmdlet, and pipe the resource objects to the Get-HPOVProfileAttachVolume cmdlet, saving to $attachVolumes array.
 
             

@@ -11,14 +11,15 @@ Get-HPOVProfileConnectionList
 Retrieve Server Profile Connections
 
 #### SYNTAX
-<pre><code>
-Get-HPOVProfileConnectionList [[-name] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVProfileConnectionList [[-name] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Obtain a formatted list of server profile connection IDs, include hardware address, device mapping, and boot settings.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 The name of the server profile resource to be returned.  All server profile resources will be returned if name is omitted. 
@@ -57,9 +58,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-          Formatted table of Server Profile Connections.
+      Formatted table of Server Profile Connections.
 
-    
 
 #### RELATED LINKS
 
@@ -68,7 +68,7 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVProfileConnectionList "test"
 serverProfile   portId    cid networkType macAddress        wwpn             boot      arrayTarget lun
@@ -77,7 +77,7 @@ test            Flb 1:1-a   1 Ethernet    36:37:6B:90:00:08 1000378079e00011 Pri
 test            Flb 1:1-b   2 Ethernet    36:37:6B:90:00:06 1000378079e0000d Secondary                
 
 
-</pre></code>
+</pre>
 List Server Profile connections for Test.
 
             

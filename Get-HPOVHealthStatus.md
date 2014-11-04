@@ -11,14 +11,15 @@ Get-HPOVHealthStatus
 Display appliance health.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVHealthStatus [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVHealthStatus [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Display the HP OneView appliance health status.  This includes CPU, Memory and Disk Space.
 
 #### PARAMETERS
+
 `- <>`
 
  
@@ -56,16 +57,17 @@ _None.  You cannot pipe objects to this cmdlet._
 #### OUTPUTS
 
 _Appliance health report in table format._
+
 #### RELATED LINKS
 
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVHealthStatus
 
-</pre></code>
+</pre>
 Get the HP OneView appliance health.
 
             

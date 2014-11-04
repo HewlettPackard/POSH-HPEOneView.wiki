@@ -11,18 +11,19 @@ Set-HPOVApplianceNetworkConfig
 Updates the configuration parameters for the primary network interface on the appliance.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVApplianceNetworkConfig [[-hostname] &lt;String&gt;] [[-ipv4Type] &lt;String&gt;] [[-ipv4Addr] &lt;String&gt;] [[-ipv4Subnet] &lt;String&gt;] [[-ipv4Gateway] &lt;String&gt;] [[-ipv6Type] &lt;String&gt;] [[-ipv6Addr] &lt;String&gt;] [[-ipv6Subnet] &lt;String&gt;] [[-ipv6Gateway] &lt;String&gt;] [[-overrideIpv4DhcpDns] &lt;SwitchParameter&gt;] [[-overrideIpv6DhcpDns] &lt;SwitchParameter&gt;] [[-domainName] &lt;String&gt;] [[-searchDomains] &lt;Array&gt;] [[-ipV4nameServers] &lt;Array&gt;] [[-ipV6nameServers] &lt;Array&gt;] [[-ntpServers] &lt;Array&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Set-HPOVApplianceNetworkConfig [-device] &lt;String&gt; [-interfaceName] &lt;String&gt; [-hostname] &lt;String&gt; [[-ipv4Type] &lt;String&gt;] [[-ipv4Addr] &lt;String&gt;] [[-ipv4Subnet] &lt;String&gt;] [[-ipv4Gateway] &lt;String&gt;] [[-ipv6Type] &lt;String&gt;] [[-ipv6Addr] &lt;String&gt;] [[-ipv6Subnet] &lt;String&gt;] [[-ipv6Gateway] &lt;String&gt;] [[-overrideIpv4DhcpDns] &lt;SwitchParameter&gt;] [[-overrideIpv6DhcpDns] &lt;SwitchParameter&gt;] [[-domainName] &lt;String&gt;] [[-searchDomains] &lt;Array&gt;] [[-ipV4nameServers] &lt;Array&gt;] [[-ipV6nameServers] &lt;Array&gt;] [[-ntpServers] &lt;Array&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Set-HPOVApplianceNetworkConfig [-importFile] &lt;Object&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVApplianceNetworkConfig [[-hostname] &lt;String&gt;] [[-ipv4Type] &lt;String&gt;] [[-ipv4Addr] &lt;String&gt;] [[-ipv4Subnet] &lt;String&gt;] [[-ipv4Gateway] &lt;String&gt;] [[-ipv6Type] &lt;String&gt;] [[-ipv6Addr] &lt;String&gt;] [[-ipv6Subnet] &lt;String&gt;] [[-ipv6Gateway] &lt;String&gt;] [[-overrideIpv4DhcpDns] &lt;SwitchParameter&gt;] [[-overrideIpv6DhcpDns] &lt;SwitchParameter&gt;] [[-domainName] &lt;String&gt;] [[-searchDomains] &lt;Array&gt;] [[-ipV4nameServers] &lt;Array&gt;] [[-ipV6nameServers] &lt;Array&gt;] [[-ntpServers] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Set-HPOVApplianceNetworkConfig [-device] &lt;String&gt; [-interfaceName] &lt;String&gt; [-hostname] &lt;String&gt; [[-ipv4Type] &lt;String&gt;] [[-ipv4Addr] &lt;String&gt;] [[-ipv4Subnet] &lt;String&gt;] [[-ipv4Gateway] &lt;String&gt;] [[-ipv6Type] &lt;String&gt;] [[-ipv6Addr] &lt;String&gt;] [[-ipv6Subnet] &lt;String&gt;] [[-ipv6Gateway] &lt;String&gt;] [[-overrideIpv4DhcpDns] &lt;SwitchParameter&gt;] [[-overrideIpv6DhcpDns] &lt;SwitchParameter&gt;] [[-domainName] &lt;String&gt;] [[-searchDomains] &lt;Array&gt;] [[-ipV4nameServers] &lt;Array&gt;] [[-ipV6nameServers] &lt;Array&gt;] [[-ntpServers] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Set-HPOVApplianceNetworkConfig [-importFile] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Updates any or all configuration parameters for the primary network interface on the appliance. All parameters are optional.  Current settings will be retained for any parameters NOT specified.
 
 #### PARAMETERS
+
 `-device <String>`
 
 Name of the Ethernet device to be configured. Not applicable when configuring the primary Appliance network interface.  Ex. eth1, eth2 
@@ -533,9 +534,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Final Task status (for asynchronous appliance config).
+Final Task status (for asynchronous appliance config).
 
-    
 
 #### RELATED LINKS
 
@@ -543,18 +543,18 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Set-HPOVApplianceNetworkConfig -hostname "appliance1.my.com" -ipv4Type "DHCP" -ipv6Type "UNCONFIGURE" -domainName "my.com"
 
-</pre></code>
+</pre>
 This example passes in updated values to set for the appliance networking configuration.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Set-HPOVApplianceNetworkConfig -importFile "c:\myNetworkInput.json"
 
-</pre></code>
+</pre>
 This example passes the name of an input file containing JSON formatted properties and values for the appliance network configuration.
 
             

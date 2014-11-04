@@ -11,14 +11,15 @@ Get-HPOVPowerDevice
 Retrieve Power Device (iPDU) resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVPowerDevice [[-name] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVPowerDevice [[-name] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Obtain a collection of power device resources which have the specified name, and display the information about the power device.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 The name of the power device resource to be returned.  All power device resources will be returned if omitted. 
@@ -57,9 +58,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-    The matching power device resources.
+The matching power device resources.
 
-    
 
 #### RELATED LINKS
 
@@ -68,18 +68,18 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $powerDevices = Get-HPOVPowerDevice
 
-</pre></code>
+</pre>
 Return all the power devices managed by this appliance.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $powerDeviceA = Get-HPOVPowerDevice "iPDU_A"
 
-</pre></code>
+</pre>
 Return the power device resource with name "iPDU_A".
 
             

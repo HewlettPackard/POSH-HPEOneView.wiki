@@ -11,14 +11,15 @@ Get-HPOVUnmanagedDevice
 Get Unmanaged Devices.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVUnmanagedDevice [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVUnmanagedDevice [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 HP OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  This cmdlet will retrieve all or a specified Unmanaged Device.  A report switch is provided to display the output in an easier to read format.
 
 #### PARAMETERS
+
 `-Name [<String>]`
 
 The name of the Unmanaged Device. 
@@ -85,15 +86,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-        Single Unmanaged Device resource object.
+    Single Unmanaged Device resource object.
 
-    
  
 _System.Array_
 
-        Multiple Unmanaged Device resource objects.
+    Multiple Unmanaged Device resource objects.
 
-    
 
 #### RELATED LINKS
 
@@ -102,11 +101,11 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVUnmanagedDevice
 
-</pre></code>
+</pre>
 Get all unmanaged devices.
 
             

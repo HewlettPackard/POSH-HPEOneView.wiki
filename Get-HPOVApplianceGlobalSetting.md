@@ -11,14 +11,15 @@ Get-HPOVApplianceGlobalSetting
 (Reserved for future use) Retrieve appliance global settings.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVApplianceGlobalSetting [[-name] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVApplianceGlobalSetting [[-name] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 (Reserved for future use) Retrives the list of global settings or a specific global setting by name.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 Optional.  Name of the global setting to be retrieved. 
@@ -57,9 +58,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-    Name, value, description, and uri for the global setting(s)
+Name, value, description, and uri for the global setting(s)
 
-    
 
 #### RELATED LINKS
 
@@ -67,11 +67,11 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVApplianceGlobalSetting
 
-</pre></code>
+</pre>
 Return appliance Global Settings and their values.
 
             

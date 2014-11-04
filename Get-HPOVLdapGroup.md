@@ -11,14 +11,15 @@ Get-HPOVLdapGroup
 List Directory Group role assignment.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVLdapGroup [[-GroupName] &lt;String&gt;] [[-Export] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVLdapGroup [[-GroupName] &lt;String&gt;] [[-Export] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will display the configured directory groups on the appliance, and display their assigned role(s).  The default display will include the URI of each configured group. Use the Report switch to display only the Directory Group Name, Login Domain and assigned role(s).
 
 #### PARAMETERS
+
 `-GroupName [<String>]`
 
 Aliases [-group, -name] 
@@ -113,9 +114,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-       Formatted table displaying configured directory groups.
+   Formatted table displaying configured directory groups.
 
-    
 
 #### RELATED LINKS
 
@@ -128,7 +128,7 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVLdapGroup
 type        : Group2RolesMappingPerGroupDto
@@ -152,10 +152,10 @@ modified    : 2014-01-15T00:20:18.848Z
 eTag        : 2014-01-15T00:20:18.848Z
 
 
-</pre></code>
+</pre>
 Get list of configured Directory Groups.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVLdapGroup -Group "My Directory Group1"
 type        : Group2RolesMappingPerGroupDto
@@ -169,17 +169,17 @@ modified    : 2014-01-15T00:20:18.848Z
 eTag        : 2014-01-15T00:20:18.848Z
 
 
-</pre></code>
+</pre>
 Display My Directroy Group1 and the assigned roles
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVLdapGroup -export C:\dir\directorygroups.json
 
-</pre></code>
+</pre>
 Export configured Directory Groups to c:\dir\directorygroups.json
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVLdapGroup -report
 Group Name          Directory Name Roles
@@ -188,7 +188,7 @@ My Directory Group1 directory1     {Server administrator}
 My Directory Group2 directory1     {Network administrator}
 
 
-</pre></code>
+</pre>
 Display list of Directory Groups without displaying the URI, for reporting purposes.
 
             

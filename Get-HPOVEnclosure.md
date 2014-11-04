@@ -11,20 +11,21 @@ Get-HPOVEnclosure
 Retrieve Enclosure resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVEnclosure [[-name] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVEnclosure [[-name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVEnclosure [[-name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVEnclosure [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVEnclosure [[-name] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVEnclosure [[-name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVEnclosure [[-name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVEnclosure [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Obtain a collection of enclosure hardware resources which have the specified name.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 The name of the enclosure hardware resource to be returned.  All enclosure hardware resources will be returned if omitted. 
@@ -143,15 +144,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Object_
 
-    Enclosure Report
+Enclosure Report
 
-    
  
 _System.Management.Automation.PSCustomObject_
 
-    The matching enclosure hardware resources.
+The matching enclosure hardware resources.
 
-    
 
 #### RELATED LINKS
 
@@ -161,21 +160,21 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $enclosures = Get-HPOVEnclosure
 
-</pre></code>
+</pre>
 Return all the enclosure hardware managed by this appliance.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $enclosure = Get-HPOVEnclosure "A"
 
-</pre></code>
+</pre>
 Return the enclosure hardware resource with name "A".
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVEnclosure -list
 Enclosure Name Serial Number Enclosure Model                Rack Name State      EG          Populated Bays
@@ -184,10 +183,10 @@ Encl1          SGH100X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored 
 Encl2          SGH102X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 9/16
 
 
-</pre></code>
+</pre>
 Display a brief list of the managed enclosures.
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVEnclosure Encl1 -report
 Enclosure Name Serial Number Enclosure Model                Rack Name FW Managed Baseline Name
@@ -232,7 +231,7 @@ Encl1, interconnect 2 HP VC FlexFabric 10Gb/24-Port Module WECFSED101    4.10
         
         
 
-</pre></code>
+</pre>
 Generate a report of Encl1.
 
             

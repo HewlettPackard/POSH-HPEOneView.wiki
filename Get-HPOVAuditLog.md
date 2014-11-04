@@ -11,14 +11,15 @@ Get-HPOVAuditLog
 Download appliance audit log.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVAuditLog [[-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVAuditLog [[-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Use this cmdlet to download the on appliance audit log.
 
 #### PARAMETERS
+
 `-Location [<String>]`
 
 OPTIONAL. The full path to where the audit log will be saved to.  If omitted, current directory location will be used. 
@@ -56,16 +57,17 @@ _None.  You cannot pipe objects to this cmdlet._
 #### OUTPUTS
 
 _The generated audit log File_
+
 #### RELATED LINKS
 
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVAuditLog c:\temp
 
-</pre></code>
+</pre>
 Save the Appliance bacaudit log to C:\Temp
 
             

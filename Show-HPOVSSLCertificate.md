@@ -11,14 +11,15 @@ Show-HPOVSSLCertificate
 Display appliance SSL Certificate if untrusted.
 
 #### SYNTAX
-<pre><code>
-Show-HPOVSSLCertificate [[-Appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Show-HPOVSSLCertificate [[-Appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet displays the HP OneView SSL Certificate if it is untrusted.  Could also be used to verify certificate, as cert object is stored, which is stored in the [bool]PKI.Web.WebSSL.CertificateIsValid property.
 
 #### PARAMETERS
+
 `-Appliance [<String>]`
 
 Used to specify the applinace to connect to, if an existing connection isn't established from the Connect-HPOVMgmt cmdlet. 
@@ -57,9 +58,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _PKI.HPOneView.Certificate_
 
-    If Certificate is untrusted, the cert object will be displayed to the user.
+If Certificate is untrusted, the cert object will be displayed to the user.
 
-    
 
 #### RELATED LINKS
 
@@ -67,11 +67,11 @@ _PKI.HPOneView.Certificate_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Show-HPOVSslCertificate
 
-</pre></code>
+</pre>
 Show the appliance SSL Certificate status if untrusted.
 
             

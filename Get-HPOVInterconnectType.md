@@ -11,16 +11,17 @@ Get-HPOVInterconnectType
 Retrieve Interconnect Type resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVInterconnectType [[-name] &lt;String&gt;] [[-list] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVInterconnectType [-partNumber] &lt;String&gt; [[-list] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVInterconnectType [[-name] &lt;String&gt;] [[-list] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVInterconnectType [-partNumber] &lt;String&gt; [[-list] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Retrieves a list of all Interconnect Types or just specific ones via a query if the name or partnumber parameters are provided.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 The name of the interconnect type model name to retrieve. 
@@ -111,17 +112,16 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Interconnect Type resource.
+Single Interconnect Type resource.
 
-    
  
 _System.Array_
 
-    Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
+Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
 
-    
  
 _An Interconnect Type or collection of Interconnect Types._
+
 #### RELATED LINKS
 
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
@@ -129,25 +129,25 @@ _An Interconnect Type or collection of Interconnect Types._
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVInterconnectType
 
-</pre></code>
+</pre>
 Returns all Interconnect Types available by the appliance to standard output.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVInterconnect -name "HP VC FlexFabric 10Gb/24-Port Module"
 
-</pre></code>
+</pre>
 Returns just the 'HP VC FlexFabric 10Gb/24-Port Module' Interconnect Type object to standard output.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVInterconnect -name "571956-B21"
 
-</pre></code>
+</pre>
 Returns just the partnumber '571956-B21' Interconnect Type object to standard output.
 
             

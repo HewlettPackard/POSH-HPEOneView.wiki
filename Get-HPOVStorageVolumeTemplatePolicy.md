@@ -11,14 +11,15 @@ Get-HPOVStorageVolumeTemplatePolicy
 Retreive Storage Volume Template Global Policy.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVStorageVolumeTemplatePolicy [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVStorageVolumeTemplatePolicy [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 By default, Storage Volumes can be created without reference to a Storage Volume Template.  This cmdlet will display the global policy setting.  Use Set-HPOVStorageVolumeTemplatePolicy to modify the global policy setting.
 
 #### PARAMETERS
+
 `- <>`
 
  
@@ -57,11 +58,10 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Boolean_
 
-    True if the global setting is enabled
+True if the global setting is enabled
 
-    <pre>False if the global setting is disabled
+<pre>False if the global setting is disabled
 </pre>
-
 #### RELATED LINKS
 
 * [Set-HPOVStorageVolumeTemplatePolicy] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVStorageVolumeTemplatePolicy) 
@@ -74,11 +74,11 @@ _System.Boolean_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVStorageVolumeTemplatePolicy
 
-</pre></code>
+</pre>
 Get the Storage Volume Template Global Policy setting.
 
             

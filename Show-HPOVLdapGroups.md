@@ -11,14 +11,15 @@ Show-HPOVLdapGroups
 List Directory Groups from the configured LDAP Directory.
 
 #### SYNTAX
-<pre><code>
-Show-HPOVLdapGroups [-UserName] &lt;String&gt; [-password] &lt;SecureString&gt; [-authProvider] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Show-HPOVLdapGroups [-UserName] &lt;String&gt; [-password] &lt;SecureString&gt; [-authProvider] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will display the groups found when specifying the appropriate configured directory.  The displayed Directory Groups can then be used to define new Directory Group Role assignment on the appliance with the New-HPOVLdapGroup cmdlet.
 
 #### PARAMETERS
+
 `-UserName <String>`
 
 Aliases [-u] 
@@ -117,9 +118,8 @@ _System.Security.SecureString_
 
 _System.Array_
 
-    Formatted table displaying found directory groups.
+Formatted table displaying found directory groups.
 
-    
 
 #### RELATED LINKS
 
@@ -133,20 +133,20 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Show-HPOVLdapGroups -u 'Sarah Peterson' -d Domain1
 
-</pre></code>
+</pre>
 Get list of Directory Groups from Domain1 and prompt for password.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $password = convertto-securestring -asplaintext "password123890" -force
 PS C:\> Show-HPOVLdapGroups -u 'Sarah Peterson' -p $password -d Domain99
 
 
-</pre></code>
+</pre>
 Automate list of Directory Groups from Domain99 with the provided password.
 
             

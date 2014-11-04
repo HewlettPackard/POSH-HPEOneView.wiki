@@ -11,16 +11,17 @@ Get-HPOVStorageSystem
 Retrieve Storage System resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVStorageSystem [[-SystemName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVStorageSystem [[-SystemName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will display all or a specific storage system configured on the HP OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.  Use the List switch to display a report of the requested storage system(s).
 
 #### PARAMETERS
+
 `-SystemName [<String>]`
 
 Aliases [-Name] 
@@ -115,15 +116,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Stroage System
+Single Stroage System
 
-    
  
 _System.Array_
 
-    Multiple Storage Systems
+Multiple Storage Systems
 
-    
 
 #### RELATED LINKS
 
@@ -138,21 +137,21 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVStorageSystem
 
-</pre></code>
+</pre>
 Get all storage system resource objects managed by the appliance.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVStorageSystem HP3Par_1
 
-</pre></code>
+</pre>
 Get 'HP3Par_1' storage system resource object managed by the appliance.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVStorageSystem HP3Par_1 -report
 Status   Name     Serial Number Model        Storage Domain WWN                     Firmware
@@ -185,7 +184,7 @@ Ok       HP3Par_1 TXQ1020307    HP_3PAR 7200 NoDomain       28:11:00:02:AC:00:08
      Ok      0:2:2   01:02:4A:2B:21:E1:00:12 Fabric A (DA)    Fabric A (DA)  Auto        
 
 
-</pre></code>
+</pre>
 Show a report of the managed storage system(s).
 
             

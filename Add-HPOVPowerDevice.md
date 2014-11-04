@@ -11,14 +11,15 @@ Add-HPOVPowerDevice
 Import a power device.
 
 #### SYNTAX
-<pre><code>
-Add-HPOVPowerDevice [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Add-HPOVPowerDevice [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Import a power device (iPDU)
 
 #### PARAMETERS
+
 `-hostname <String>`
 
 REQUIRED. Hostname of the server's iLO, either IP Address or FQDN. 
@@ -135,9 +136,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Async Task resource to monitor progress.
+Async Task resource to monitor progress.
 
-    
 
 #### RELATED LINKS
 
@@ -147,11 +147,11 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Add-HPOVPowerDevice ipdu24.example.com admin password
 
-</pre></code>
+</pre>
 Add the iPDU to the appliance.
 
             

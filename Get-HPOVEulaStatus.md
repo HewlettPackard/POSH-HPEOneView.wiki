@@ -11,14 +11,15 @@ Get-HPOVEulaStatus
 Retrieve EULA status.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVEulaStatus [[-appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVEulaStatus [[-appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Determine if the EULA for the specified appliance needs to be accepted.  This is typically called during First Time Setup of the appliance.
 
 #### PARAMETERS
+
 `-appliance [<String>]`
 
 The hostname or IP address of the HP OneView appliance. If not specified, a connection must already be established with Connect-HPOVMgmt. 
@@ -57,9 +58,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Boolean_
 
-    True if the appliance requires the EULA to be accepted, otherwise False.
+True if the appliance requires the EULA to be accepted, otherwise False.
 
-    
 
 #### RELATED LINKS
 
@@ -68,11 +68,11 @@ _System.Boolean_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVEulaStatus -appliance "myappliance.acme.com"
 
-</pre></code>
+</pre>
 Get the EULA status from myappliance.acme.com
 
             

@@ -11,14 +11,15 @@ Remove-HPOVLdap
 Remove authentication Directory.
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVLdap [-Directory] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVLdap [-Directory] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Remove authentication Directory from the appliance. Can provide Directory Name or Object for removal.
 
 #### PARAMETERS
+
 `-Directory <Object>`
 
 Aliases ['d'] 
@@ -116,9 +117,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Async removal task
+Async removal task
 
-    
 
 #### RELATED LINKS
 
@@ -130,18 +130,18 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Remove-HPOVLdap -Directory "My Directory1"
 
-</pre></code>
+</pre>
 Remove "My Directroy Group1" from the appliance
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVLdap | Remove-HPOVLdap
 
-</pre></code>
+</pre>
 Get all Directories and remove them from the appliance
 
             

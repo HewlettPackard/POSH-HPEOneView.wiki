@@ -11,15 +11,16 @@ Get-HPOVLicense
 Gets the installed licenses on the appliance.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVLicense [[-Type] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Summary] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVLicense [[-Type] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Summary] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will retrieve licenses installed on the appliance.  You can use this to get an inventory of what's installed
 and what licenses are consumed.
 
 #### PARAMETERS
+
 `-Type [<String>]`
 
 Specify the type of License to retrieve.  Valid options are "HP_ONE_VIEW" or "HP_ONE_VIEW_WO_ILO". 
@@ -110,9 +111,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-    HP OneView License report or summary.
+HP OneView License report or summary.
 
-    
 
 #### RELATED LINKS
 
@@ -120,14 +120,14 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> get-HPOVlicense
 
-</pre></code>
+</pre>
 Get installed licenses.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> get-HPOVlicense -summary
 Displaying Summary Report
@@ -137,7 +137,7 @@ License Name         Available        Consumed        Total   Unlicensed
 HP OneView                  16              16           32            0
 
 
-</pre></code>
+</pre>
 Get a summary report of licenses
 
             

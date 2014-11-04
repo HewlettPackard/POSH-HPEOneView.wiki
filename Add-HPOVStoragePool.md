@@ -11,14 +11,15 @@ Add-HPOVStoragePool
 Add managed Storage Pools.
 
 #### SYNTAX
-<pre><code>
-Add-HPOVStoragePool [-StorageSystem] &lt;Object&gt; [-poolName] &lt;Array&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Add-HPOVStoragePool [-StorageSystem] &lt;Object&gt; [-poolName] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes to be provisioned from.  The Storage System must be imported prior to adding Storage Pools.
 
 #### PARAMETERS
+
 `-StorageSystem <Object>`
 
  
@@ -89,11 +90,11 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Async task resource
+Async task resource
 
-    
  
 _Async Task to monitor storage pool import._
+
 #### RELATED LINKS
 
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
@@ -102,19 +103,19 @@ _Async Task to monitor storage pool import._
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Add-HPOVStoragePool -StorageSystem "HP3PAR_1" -PoolName "HP_CPG1"
 
-</pre></code>
+</pre>
 Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.  PoolName parameter data type will be converted from System.String to System.Array.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $myPools = "cpg1","cpg2"
 PS C:\> Add-HPOVStoragePool "HP3PAR_1" $myPools
 
-</pre></code>
+</pre>
 Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.
 
             

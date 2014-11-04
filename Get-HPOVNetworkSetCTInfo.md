@@ -11,15 +11,16 @@ Get-HPOVNetworkSetCTInfo
 Helper function to retrieve the Connection Template for a specific Network Set or collection of Network Sets.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVNetworkSetCTInfo [-netsets] &lt;Object&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVNetworkSetCTInfo [-netsets] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Add the default connection information to the network set resource. 
 Note that the connection information is already included in objects returned from New-HPOVNetworkSet or Get-HPOVNetworkSet; this call is normally only needed when the network resource has been returned from a call to Send-HPOVRequest.
 
 #### PARAMETERS
+
 `-netsets <Object>`
 
 A collection of network set resources. 
@@ -58,29 +59,28 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-       Single Network Set
+   Single Network Set
 
-    
  
 _System.Array_
 
-    Multiple Network Sets
+Multiple Network Sets
 
-    
  
 _The network set resources with included default connection information._
+
 #### RELATED LINKS
 
 * [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSet)
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $netset = Send-HPOVRequest /rest/network-sets/fbfd5640-552e-4f2c-818d-7c7c60837665
 PS C:\> Get-HPOVNetworkSetCTInfo $netset
 
-</pre></code>
+</pre>
 Get the network set resource & connection information for /rest/network-sets/fbfd5640-552e-4f2c-818d-7c7c60837665
 
             

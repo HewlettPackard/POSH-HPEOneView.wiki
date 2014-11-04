@@ -11,28 +11,29 @@ New-HPOVProfileConnection
 Create network connection for a server profile.
 
 #### SYNTAX
-<pre><code>
-New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [-wwnn] &lt;String&gt; [-wwpn] &lt;String&gt; [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [-arrayWwpn] &lt;String&gt; [-lun] &lt;Int32&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [-arrayWwpn] &lt;String&gt; [-lun] &lt;Int32&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [-wwnn] &lt;String&gt; [-wwpn] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [-wwnn] &lt;String&gt; [-wwpn] &lt;String&gt; [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [-arrayWwpn] &lt;String&gt; [-lun] &lt;Int32&gt; [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [-arrayWwpn] &lt;String&gt; [-lun] &lt;Int32&gt; [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [-wwnn] &lt;String&gt; [-wwpn] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 A helper function to assist with connections when creating (New-HPOVProfile) or editing (Set-HPOVProfile) a server profile.
 
 #### PARAMETERS
+
 `-connectionID [<Int32>]`
 
 Aliases ['id'] 
@@ -403,9 +404,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Returns a connection object which may be used during profile creation with the New-HPOVProfile CMDLET.
+Returns a connection object which may be used during profile creation with the New-HPOVProfile CMDLET.
 
-    
 
 #### RELATED LINKS
 
@@ -414,43 +414,43 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $net41 = Get-HPOVNetwork "Net-41"
 PS C:\> $con41 = New-HPOVProfileConnection 1 Ethernet $net41
 
-</pre></code>
+</pre>
 Create a Network Connection ID 1, that is assigned to Net41 network, with Auto Port assignment.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $con41 = Get-HPOVNetwork "Net-41" | New-HPOVProfileConnection -connectionId 1 -connectionType Ethernet -network $_
 
-</pre></code>
+</pre>
 Create a Network Connection ID 1, that is assigned to Net41 network, with Auto Port assignment.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $net42 = Get-HPOVNetwork "Net-42"
 PS C:\> $con42 = New-HPOVProfileConnection -connectionId 2 -connectionType Ethernet -network $net42 -bootable -priority Primary
 
-</pre></code>
+</pre>
 Create a Server Profile Connection ID 2, assigned to Net42 that is PXE Primary bootable.
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> $FabricA = Get-HPOVNetwork "Fabric A"
 PS C:\> $conFabricA = New-HPOVProfileConnection -connectionId 3 -connectionType FibreChannel -network $FabricA -bootable -priority Primary -arrayWwpn '20:21:00:02:AC:00:15:2C' -lun 1
 
-</pre></code>
+</pre>
 Create a Server Profile Connection ID 3, assigned to Fabric A that is FC BfS Primary bootable.
  
-<pre><code>-------------------------- EXAMPLE 5 --------------------------
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> $net41 = Get-HPOVNetwork "Net-41"
 PS C:\> $con41 = New-HPOVProfileConnection -connectionId 1 -connectionType Ethernet -network $net41 -userdefined -mac 11:22:33:44:55:66
 
-</pre></code>
+</pre>
 Create a Network Connection ID 1, that is assigned to Net41 network, with Auto Port assignment and custom MAC Address.
 
             

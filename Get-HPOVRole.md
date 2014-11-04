@@ -11,14 +11,15 @@ Get-HPOVRole
 Get role of user.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVRole [-Name] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVRole [-Name] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Display the role the specified user account is assigned to.
 
 #### PARAMETERS
+
 `-Name <String>`
 
 The name of the user account to have a role assigned. 
@@ -57,15 +58,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Role
+Single Role
 
-    
  
 _System.Array_
 
-          Multiple Roles
+      Multiple Roles
 
-    
 
 #### RELATED LINKS
 
@@ -76,11 +75,11 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVRole Sally
 
-</pre></code>
+</pre>
 Get the assigned role(s) for Sally's user account.
 
             

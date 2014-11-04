@@ -11,14 +11,15 @@ Get-HPOVVersion
 Display library component versions.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Display either the HP OneView PowerShell library or appliance version.  Displaying the Appliance version will provide the Major, Minor, full version, and X-API Version information.
 
 #### PARAMETERS
+
 `-ApplianceVer [<SwitchParameter>]`
 
 Aliases [-appliance] 
@@ -59,23 +60,22 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Collections.SortedList_
 
-          The HP OneView PowerShell Library or Appliance version information.
+      The HP OneView PowerShell Library or Appliance version information.
 
-    
 
 #### RELATED LINKS
 
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVVersion
 
-</pre></code>
+</pre>
 Get the HP OneView PowerShell library version
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVVersion -appliance
 Name                           Value
@@ -87,7 +87,7 @@ Name                           Value
    OneViewPowerShellLibrary       1.10.1314
 
 
-</pre></code>
+</pre>
 Get the HP OneView PowerShell library, Appliance and X-API version information
 
             

@@ -11,14 +11,15 @@ Set-HPOVAlertAssignToUser
 Assign an alert to a user.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVAlertAssignToUser [-alertUri] &lt;String&gt; [[-assignedToUser] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVAlertAssignToUser [-alertUri] &lt;String&gt; [[-assignedToUser] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Assign the specifed alert to the specified user
 
 #### PARAMETERS
+
 `-alertUri <String>`
 
 The alert to be modified 
@@ -83,9 +84,8 @@ _None. You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    The updated alert.
+The updated alert.
 
-    
 
 #### RELATED LINKS
 
@@ -95,11 +95,11 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Set-AlertAssignToUser /rest/alerts/11 John
 
-</pre></code>
+</pre>
 Assign alert to user John using the URI of the account.
 
             

@@ -11,14 +11,15 @@ Set-HPOVResource
 Update existing resource(s).
 
 #### SYNTAX
-<pre><code>
-Set-HPOVResource [-resource] &lt;Object&gt; [[-force] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVResource [-resource] &lt;Object&gt; [[-force] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This CMDLET will assist the user to update an existing resource.  The resource should first be retrieved with a 'Get-HPOV[resourcename]' CMDLET.  The PowerShell resource may then be modified, followed by this 'Set-HPOVResource' cmdlet.
 
 #### PARAMETERS
+
 `-resource <Object>`
 
 The modified resource that is to be updated 
@@ -85,9 +86,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    The modified resource or async task depending on the resource being modified.
+The modified resource or async task depending on the resource being modified.
 
-    
 
 #### RELATED LINKS
 
@@ -97,14 +97,14 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $profile = Get-HPOVProfile 'Profile 1'
 PS C:\> $profile.name = "New Name"
 PS C:\> Set-HPOVResource $profile
 
 
-</pre></code>
+</pre>
 Updates the name of the Server Profile resource.
 
             

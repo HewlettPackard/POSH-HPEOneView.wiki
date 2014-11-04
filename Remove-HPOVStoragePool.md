@@ -11,16 +11,17 @@ Remove-HPOVStoragePool
 Delete storage pool resource(s).
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVStoragePool [-storagePool] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Remove-HPOVStoragePool [-storagePool] &lt;Object&gt; [-storageSystem] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVStoragePool [-storagePool] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Remove-HPOVStoragePool [-storagePool] &lt;Object&gt; [-storageSystem] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Delete one or more storage pools from the appliance configuration.
 
 #### PARAMETERS
+
 `-storagePool <Object>`
 
 Aliases [-name, -uri] 
@@ -146,9 +147,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Removal task.
+Removal task.
 
-    
 
 #### RELATED LINKS
 
@@ -158,29 +158,29 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Remove-HPOVStoragePool -storagePool "yellow"
 PS C:\> Wait-HPOVTaskComplete $task.uri
 
 
-</pre></code>
+</pre>
 Remove the storage pool specifed by name.  Wait for remove to complete.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $pool = Get-HPOVStoragePool -name "yellow"
 PS C:\> REMOVE-HPOVSTORAGEPOOL -storagePool $pool -confirm:$false
 
 
-</pre></code>
+</pre>
 Remove the network specifed by $pool, and do not prompt for confirmation.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVStoragePool | Remove-HPOVStoragePool
 
-</pre></code>
+</pre>
 Search for all storage pools and remove them from appliance.
 
             

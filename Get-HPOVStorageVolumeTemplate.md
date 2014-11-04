@@ -11,14 +11,15 @@ Get-HPOVStorageVolumeTemplate
 Retrieve Storage Volume Template (SVT) resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVStorageVolumeTemplate [[-templateName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVStorageVolumeTemplate [[-templateName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Retrieve configured Storage Volume Template(s) from the appliance.
 
 #### PARAMETERS
+
 `-templateName [<String>]`
 
 Aliases [-name] 
@@ -85,17 +86,16 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Storage Volume Template
+Single Storage Volume Template
 
-    
  
 _System.Array_
 
-    Multiple Storage Volume Template
+Multiple Storage Volume Template
 
-    
  
 _The matching Storage Volume Template resource(s)._
+
 #### RELATED LINKS
 
 * [New-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolumeTemplate) 
@@ -105,18 +105,18 @@ _The matching Storage Volume Template resource(s)._
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVStorageVolumeTemplate
 
-</pre></code>
+</pre>
 Get all available Storage Volume Templates.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVStorageVolumeTemplate -templateName R5SVT-1
 
-</pre></code>
+</pre>
 Get the 'R5SVT-1' template.
 
             

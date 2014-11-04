@@ -11,14 +11,15 @@ Set-HPOVNetworkSet
 Modify an existing network set.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVNetworkSet [-netSet] &lt;Object&gt; [[-name] &lt;String&gt;] [[-networks] &lt;Object&gt;] [[-untaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVNetworkSet [-netSet] &lt;Object&gt; [[-name] &lt;String&gt;] [[-networks] &lt;Object&gt;] [[-untaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Modify a network set and/or its connection information.
 
 #### PARAMETERS
+
 `-netSet <Object>`
 
 The name of the network set resource to be modified. 
@@ -191,9 +192,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Update Network Set resource task.
+Update Network Set resource task.
 
-    
 
 #### RELATED LINKS
 
@@ -203,21 +203,21 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $netset = Get-HPOVNetworkSet "Set-1"
 PS C:\> $netset.maximumBandwidth = 5000
 PS C:\> $netset.typicalBandwidth = 3000
 PS C:\> Set-HPOVNetworkSet $netset
 
-</pre></code>
+</pre>
 Modify "Set-1" to be maximum bandwidth of 5000.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVNetworkSet NetSet-1 | Set-HPOVNetworkSet -name NewNetSet-1 -networks @(bluenet,rednet,greennet) -untagged bluenet
 
-</pre></code>
+</pre>
 Update 'NetSet-1' with a new name, adjust the networks, and set 'bluenet' as the Untagged Network.
 
             

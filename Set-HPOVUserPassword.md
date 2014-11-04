@@ -11,14 +11,15 @@ Set-HPOVUserPassword
 Update current user account password.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVUserPassword [[-currentPassword] &lt;String&gt;] [[-newPassword] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVUserPassword [[-currentPassword] &lt;String&gt;] [[-newPassword] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet provides the ability to update the current user account password.  Only HP OneView appliance local account passwords will be changed.  This cmdlet does not assist with modifying or updating an LDAP or Active Directory user account's password.
 
 #### PARAMETERS
+
 `-currentPassword [<String>]`
 
 The current password of the user account. If omitted, the cmdlet will prompt for the users password as a secure string. 
@@ -82,6 +83,7 @@ __
 #### OUTPUTS
 
 __
+
 #### RELATED LINKS
 
 * [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
@@ -91,11 +93,11 @@ __
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Set-HPOVUserPassword MyCurrentPass NewP@ssw0rd
 
-</pre></code>
+</pre>
 Update your HP OneView account password to the new value.
 
             

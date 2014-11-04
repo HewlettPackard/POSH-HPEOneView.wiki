@@ -11,16 +11,17 @@ Get-HPOVSppFile
 Retrieve available SPP Baseline information.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVSppFile [[-isoFileName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVSppFile [[-SppName] &lt;String&gt;] [[-version] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVSppFile [[-isoFileName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVSppFile [[-SppName] &lt;String&gt;] [[-version] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Retrieves the list of SPPs that have been uploaded to the appliance, and their detail.  You can examine the included components and their versions reported by the baseline.
 
 #### PARAMETERS
+
 `-isoFileName [<String>]`
 
 Optional.  The ISO file name of an SPP. 
@@ -137,42 +138,41 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-          Single SPP resource object
+      Single SPP resource object
 
-    
  
 _System.Array_
 
-          Multiple SPP resource objects
+      Multiple SPP resource objects
 
-    
  
 _The firmware-baseline object or collection of firmware-baseline objects if no sppFile is provided in the command._
+
 #### RELATED LINKS
 
 * [Add-HPOVSppFile] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSppFile)
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $sppCollection = Get-HPOVSppFile
 
-</pre></code>
+</pre>
 Retrieves all SPP objects from the appliance and stores them in the sppCollection object
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $sppObject = Get-HPOVSppFIle SPP2012060B.2012_0525.1.iso
 
-</pre></code>
+</pre>
 Retrieves an SPP object with the filename SPP2012060B.2012_0525.1.iso
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $sppObject = Get-HPOVSppFIle -SppName "HP Service Pack for ProLiant"
 
-</pre></code>
+</pre>
 Retrieves an SPP object with the SPP Name 'HP Service Pack for ProLiant'
 
             

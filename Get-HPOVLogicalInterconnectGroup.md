@@ -11,14 +11,15 @@ Get-HPOVLogicalInterconnectGroup
 Retrieve Logical Interconnect Group resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVLogicalInterconnectGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVLogicalInterconnectGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Retrieves a list of all Logical Interconnect Groups or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the exportFile parameter.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 The name of the Logical Interconnect Group to retrieve. 
@@ -85,9 +86,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-          A Logical Interconnect Group or collection of Logical Interconnect Groups.
+      A Logical Interconnect Group or collection of Logical Interconnect Groups.
 
-    
 
 #### RELATED LINKS
 
@@ -97,32 +97,32 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVLogicalInterconnectGroup
 
-</pre></code>
+</pre>
 Returns all Logical Interconnect Groups defined on the appliance to standard output.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVLogicalInterconnectGroup "Production"
 
-</pre></code>
+</pre>
 Returns just the Production Logical Interconnect Group object to standard output.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $myLigs = Get-HPOVLogicalInterconnectGroup
 
-</pre></code>
+</pre>
 Returns the Get-HPOVLogicalInterconnectGroup query and stores it in the object $myLigs
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVLogicalInterconnectGroup -exportFile "c:\myApplianceConfig\LogicaICGs.json"
 
-</pre></code>
+</pre>
 Returns the Get-HPOVLogicalInterconnectGroup query results to the file c:\myApplianceConfig\LogicaICGs.json
 
             

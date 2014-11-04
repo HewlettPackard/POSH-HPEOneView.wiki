@@ -11,11 +11,11 @@ Wait-HPOVTaskComplete
 Wait for a task to complete.
 
 #### SYNTAX
-<pre><code>
-Wait-HPOVTaskComplete [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Wait-HPOVTaskComplete [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 HP OneView utilizes a task subsystem for operations that will take longer than 200ms, and will execute them Asyncrounously.  An async task resource object is created and returned to the caller once the request has passed validation.
 
 This blocking cmdlet assists a caller with monitoring a specific task resource, and will wait for the given task to "complete" (get to a terminal state, including error) or timeout.  The cmdlet accepts either the task URI or resource object via pipeline.  
@@ -23,6 +23,7 @@ This blocking cmdlet assists a caller with monitoring a specific task resource, 
 Once the task is no longer in a running state, the cmlet will return the task resource object.  The caller should examine the taskState property/key for the final task status.
 
 #### PARAMETERS
+
 `-task <Object>`
 
 Aliases [-taskUri] 
@@ -94,9 +95,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    The finished Task object that includes the task result.
+The finished Task object that includes the task result.
 
-    
 
 #### RELATED LINKS
 
@@ -105,28 +105,28 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Wait-HPOVTaskComplete /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
 PS C:\> Waiting for task to complete...Task completed successfully!
 
-</pre></code>
+</pre>
 Wait for task to complete.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Wait-HPOVTaskComplete $task -timeout (New-TimeSpan -minute 10)
 PS C:\> Waiting for task to complete...Task completed successfully!
 
-</pre></code>
+</pre>
 Wait for task to complete, modifying the default timeout to 10 minutes.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $svr = Get-HPOVServer "ServerA"
 PS C:\> $taskResults = New-HPOVProfile -name "Profile 1" -server $svr | Wait-HPOVTaskComplete
 
-</pre></code>
+</pre>
 Retreive the server details for ServerA, create a Server Profile and pass via pipeline the task resource object.
 
             

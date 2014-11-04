@@ -11,16 +11,17 @@ Get-HPOVScmbCertificates
 Get State Change Message Bus certificates.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVScmbCertificates [-Location] &lt;String&gt; [[-ConvertToPFx] &lt;SwitchParameter&gt;] [-Password] &lt;SecureString&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVScmbCertificates [-Location] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt; [[-ConvertToPFx] &lt;SwitchParameter&gt;] [-Password] &lt;SecureString&gt; [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Retrieve and store the certificates necessary to register with the State Change Message Bus.  The SCMB only supports a single read-only "account".
 
 #### PARAMETERS
+
 `-Location <String>`
 
 Aliases [-Save] 
@@ -116,25 +117,26 @@ _SecureString_
 #### OUTPUTS
 
 _3 files will be created:      • ca.pem - Appliance Root Certificate Authority     • cert.pem - Appliance managed rabbitmq_readonly user Public Key     • privateKey.pem - Appliance managed rabbitmq_readonly user Client Certificate_
+
 #### RELATED LINKS
 
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $directory = 'C:\scmbcerts'
 PS C:\> Get-HPOVScmbCertificates $directory
 
 
-</pre></code>
+</pre>
 Get the HP OneView appliance SCMB SSL certificates, and save them in C:\scmbcerts.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> read-host -AsSecureString | Get-HPOVScmbCertificates C:\scmbcerts -pfx
 
-</pre></code>
+</pre>
 Prompt for secure password input and pipe the value to Get-HPOVScmbCertificates to convert the cert.pem to PFX format with the pipeline secure password.
 
             

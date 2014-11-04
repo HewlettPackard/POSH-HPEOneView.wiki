@@ -11,14 +11,15 @@ Remove-HPOVPowerDevice
 Remove power device (iPDU)
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVPowerDevice [-powerDevice] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVPowerDevice [-powerDevice] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Removes a power device (iPDU) from appliance management.
 
 #### PARAMETERS
+
 `-powerDevice <Object>`
 
 The Power Device object(s), name(s) or uri(s) to be removed from management. 
@@ -139,9 +140,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-        Async remove task.
+    Async remove task.
 
-    
 
 #### RELATED LINKS
 
@@ -151,29 +151,29 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Remove-HPOVPowerDevice -powerDevice "iPDU16"
 PS C:\> Wait-HPOVTaskComplete $task.uri
                 
 
-</pre></code>
+</pre>
 Remove the power device specifed by name. Wait for remove to complete.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $ipdu = Get-HPOVPowerDevice -name "iPDU24"
 PS C:\> Remove-HPOVPowerDevice $ipdu -force -confirm:$false
 
 
-</pre></code>
+</pre>
 Force-Remove the profile specifed by $ipdu. Disable confirmation prompt.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVPowerDevice | Remove-HPOVPowerDevice
 
-</pre></code>
+</pre>
 Search for all power devices and remove them from appliance.
 
             

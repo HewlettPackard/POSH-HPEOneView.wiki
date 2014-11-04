@@ -11,16 +11,17 @@ Update-HPOVLogicalInterconnect
 Updates a Logical Interconnect.
 
 #### SYNTAX
-<pre><code>
-Update-HPOVLogicalInterconnect [[-name] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Update-HPOVLogicalInterconnect [[-name] &lt;Object&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Update-HPOVLogicalInterconnect [[-name] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Update-HPOVLogicalInterconnect [[-name] &lt;Object&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 When a Logical Interconnect is inconsistent with its parent Logical Interconnect Group, it can be made consistent with this CMDLET.  Updating the Logical Interconnect with its parent could cause an network outage depending on the changes about to be applied.
 
 #### PARAMETERS
+
 `-name [<Object>]`
 
 Aliases [-li, -uri] 
@@ -147,9 +148,8 @@ _System.Array_
 
 _System.Array_
 
-    Single or Multiple async Update Task(s).
+Single or Multiple async Update Task(s).
 
-    
 
 #### RELATED LINKS
 
@@ -161,28 +161,28 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Update-HPOVLogicalInterconnect -name Encl1-LI
 PS C:\> Wait-HPOVTaskComplete $task
 	            
 
-</pre></code>
+</pre>
 Perform an update of the Encl1-LI Logical Interconnect.  Will be prompted for confirmation.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $task = Update-HPOVLogicalInterconnect -name Encl1-LI -confirm:$false
 PS C:\> Wait-HPOVTaskComplete $task
 
-</pre></code>
+</pre>
 Perform an update of the Encl1-LI Logical Interconnect.  Disable confirmation prompt.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVLogicalInterconnect | Update-HPOVLogicalInterconnect
 
-</pre></code>
+</pre>
 Search for all Logical Interconnects and update them.
 
             

@@ -11,16 +11,17 @@ Get-HPOVTask
 Retrieve Task resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-Resource] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-Resource] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Obtain a collection of task resources which have the specified name and/or state.  The returned data will include the task name, owner, state and status.
 
 #### PARAMETERS
+
 `-TaskName [<String>]`
 
 Aliases [-Name] 
@@ -227,17 +228,16 @@ _System.Management.Automation.PSCustomObject _
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Task resource.
+Single Task resource.
 
-    
  
 _System.Array_
 
-    Multiple Task resources or formatted table list of tasks.
+Multiple Task resources or formatted table list of tasks.
 
-    
  
 _The matching task resources._
+
 #### RELATED LINKS
 
 * [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskAccepted) 
@@ -246,21 +246,21 @@ _The matching task resources._
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $tasks = Get-HPOVTask -state Error
 
-</pre></code>
+</pre>
 Return all the tasks with a taskState='Error'
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVProfile "Server 1" | Get-HPOVTask -State Completed
 
-</pre></code>
+</pre>
 Return completed (successful) tasks associated with the 'Server 1' Server Profile.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVTask -count 10 -list
 Name                     State                    Resource                               % Complete Started                  Last Updated
@@ -286,7 +286,7 @@ Create                   Error                    profile2                      
 Done. 10 task resource(s) found.
 
 
-</pre></code>
+</pre>
 Display formatted table of the 10 most recent tasks.
 
             

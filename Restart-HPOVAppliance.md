@@ -11,16 +11,17 @@ Restart-HPOVAppliance
 Restart an HP OneView appliance.
 
 #### SYNTAX
-<pre><code>
-Restart-HPOVAppliance [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Restart-HPOVAppliance [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will allow the administrator to restart/reboot the appliance.  Restarting the appliance will cause all users to be disconnected and all ongoing tasks to be interrupted.
 
 Only the Inrfrastructure (Full) Administrator may restart the appliance.
 
 #### PARAMETERS
+
 `-WhatIf [<SwitchParameter>]`
 
  
@@ -85,15 +86,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.String_
 
-    Warning message the appliance is stopping
+Warning message the appliance is stopping
 
-    
  
 _Management.Automation.ErrorRecord_
 
-    Generated error message
+Generated error message
 
-    
 
 #### RELATED LINKS
 
@@ -101,19 +100,19 @@ _Management.Automation.ErrorRecord_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Connect-HPOVMgmt appliance.contoso.com Administrator P@ssw0rd
 PS C:\> Restart-HPOVAppliance
 
-</pre></code>
+</pre>
 Restart the appliance
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Restart-HPOVAppliance -confirm:$false
 
-</pre></code>
+</pre>
 Restart the appliance without confirmation.
 
             

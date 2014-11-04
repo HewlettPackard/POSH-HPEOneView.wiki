@@ -11,14 +11,15 @@ Set-HPOVSnmpReadCommunity
 Set SNMP Read Community.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVSnmpReadCommunity [-name] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVSnmpReadCommunity [-name] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Set a new SNMP Read Community value on the appliance.  Updating this value will cause the appliance to refresh the managed devices with the updated Read-Only SNMP Community string.  This does not update the SNMP trap destination(s) for Logical Interconnects or Logical Interconnect Groups.
 
 #### PARAMETERS
+
 `-name <String>`
 
 The name of the new SNMP Read-Only Community 
@@ -56,17 +57,18 @@ _None.  You cannot pipe objects to this cmdlet._
 #### OUTPUTS
 
 _None._
+
 #### RELATED LINKS
 
 * [Get-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSnmpReadCommunity)
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Set-HPOVSnmpReadCommunity -name "MySNMPC0mmunity"
 
-</pre></code>
+</pre>
 Set the appliance SNMP Read Community string to the new value.
 
             

@@ -11,14 +11,15 @@ Remove-HPOVEnclosure
 Removes an enclosure and associated devices.
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVEnclosure [-enclosure] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVEnclosure [-enclosure] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Removes an enclosure, its servers, and interconnects from appliance management
 
 #### PARAMETERS
+
 `-enclosure <Object>`
 
 Aliases [-name, -uri] 
@@ -144,9 +145,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Removal task.
+Removal task.
 
-    
 
 #### RELATED LINKS
 
@@ -156,29 +156,29 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Remove-HPOVEnclosure -enclosure "Enclosure-1234" -force
 PS C:\> Wait-HPOVTaskComplete $task.uri
                 
 
-</pre></code>
+</pre>
 Force-remove the enclosure specifed by name. Wait for remove to complete.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $enclosure = Get-HPOVEnclosure -name "Profile2"
 PS C:\> Remove-HPOVEnclosure $enclosure -confirm:$false
 
 
-</pre></code>
+</pre>
 Remove the enclosure specifed by $enclosure. Disable confirmation prompt.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVEnclosure | Remove-HPOVEnclosure
 
-</pre></code>
+</pre>
 Search for all enclosures and remove them from appliance.
 
             

@@ -11,14 +11,15 @@ Get-HPOVServer
 Retrieve Server Hardware resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVServer [[-name] &lt;String&gt;] [[-list] &lt;SwitchParameter&gt;] [[-NoProfile] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVServer [[-name] &lt;String&gt;] [[-list] &lt;SwitchParameter&gt;] [[-NoProfile] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Obtain a collection of server hardware resources, or a specific server with the specified name.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 The name or URI of the server hardware resource to be returned.  All server hardware resources will be returned if omitted. 
@@ -109,15 +110,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-          Single Server Hardware
+      Single Server Hardware
 
-    
  
 _System.Array_
 
-          Multiple Server Hardware
+      Multiple Server Hardware
 
-    
 
 #### RELATED LINKS
 
@@ -126,21 +125,21 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $servers = Get-HPOVServer
 
-</pre></code>
+</pre>
 Return all the server hardware managed by this appliance.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $serverA = Get-HPOVServer "SvrA"
 
-</pre></code>
+</pre>
 Return the server hardware resource with name "SvrA".
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVServer -report
 Server Name   Serial Number Model       System ROM     iLO Firmware Version  Server Profile Status   Licensing
@@ -163,7 +162,7 @@ Encl1, bay 7  SGH104X8RN    BL460c Gen8 I27 09/30/2011 iLO4 1.30 Jul 02 2013 No 
 Encl1, bay 8  SGH105X8RN    BL460c Gen8 I27 09/30/2011 iLO4 1.30 Jul 02 2013 No Profile     Disabled OneView
 
 
-</pre></code>
+</pre>
 Display a summary report about managed server devices.
 
             

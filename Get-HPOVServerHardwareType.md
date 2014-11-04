@@ -11,14 +11,15 @@ Get-HPOVServerHardwareType
 Retrieve Server Hardware Type resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVServerHardwareType [[-name] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVServerHardwareType [[-name] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Obtain a collection of server hardware types.  This includes information about the type of server, adapter layout and features, and possible server BIOS settings.  This cmdlet is also used with the New-HPOVProfile cmdlet to retrieve the list of BIOS settings and adapters to configure.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 The name or URI of the server hardware type resource to be returned.  All server hardware type resources will be returned if omitted. 
@@ -57,15 +58,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-          Single Server Hardware type
+      Single Server Hardware type
 
-    
  
 _System.Array_
 
-          Multiple Server Hardware types.
+      Multiple Server Hardware types.
 
-    
 
 #### RELATED LINKS
 
@@ -74,18 +73,18 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $sht = Get-HPOVServerHardwareType
 
-</pre></code>
+</pre>
 Return all the server hardware types on the appliance.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $shtBL460Gen81 = Get-HPOVServerHardwareType -name "BL460 Gen8 1"
 
-</pre></code>
+</pre>
 Return the "BL460 Gen8 1" server hardware type on the appliance.
 
             

@@ -11,18 +11,19 @@ Get-HPOVLdap
 List configured LDAP or Active Directory configuration.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVLdap [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVLdap [-Export] &lt;SwitchParameter&gt; [-Save] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVLdap [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVLdap [-Export] &lt;SwitchParameter&gt; [-Save] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 List the configured LDAP or Active Directory configuration on the appliance.  Provide a Directory Name to view only its specific configuration.
 
    Directory information can be exported to a file in order to save the configuration.
 
 #### PARAMETERS
+
 `-Name [<String>]`
 
 Aliases [-directory, -domain] 
@@ -145,15 +146,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-          Single LDAP Directory
+      Single LDAP Directory
 
-    
  
 _System.Array_
 
-    Multiple LDAP Directories
+Multiple LDAP Directories
 
-    
 
 #### RELATED LINKS
 
@@ -167,7 +166,7 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVLdap -Name 'Domain1'
 type             : LoginDomainConfigVersion2Dto
@@ -220,10 +219,10 @@ modified         : Thu Jan 02 05:37:41 GMT 2014
 eTag             : Thu Jan 02 05:37:41 GMT 2014
 
 
-</pre></code>
+</pre>
 View the Domain1 directory configuration
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVLdap -report
 Local Login Default Directory Configured Directories
@@ -239,7 +238,7 @@ Server Hostname\IP  SSL Port
 server.domain.local 636
 
 
-</pre></code>
+</pre>
 View detailed directory information.
 
             

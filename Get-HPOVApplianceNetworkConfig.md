@@ -11,14 +11,15 @@ Get-HPOVApplianceNetworkConfig
 Retrieves the configuration of the primary NIC of the appliance
 
 #### SYNTAX
-<pre><code>
-Get-HPOVApplianceNetworkConfig [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVApplianceNetworkConfig [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Retrieves the configuration parameters of the primary network interface on the appliance, which can be captured into a customer object for further operation, or captured to a text file in json format.
 
 #### PARAMETERS
+
 `-exportFile [<String>]`
 
 Aliases [-x, -export] 
@@ -59,9 +60,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    A collection object containing the properties and values of the primary network interface of the appliance.
+A collection object containing the properties and values of the primary network interface of the appliance.
 
-    
 
 #### RELATED LINKS
 
@@ -69,25 +69,25 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVApplianceNetworkConfig
 
-</pre></code>
+</pre>
 Outputs the configuration of the primary network interface to standard output.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $myAppNetConfig = Get-HPOVApplianceNetworkConfig
 
-</pre></code>
+</pre>
 Outputs the configuration of the primary network interface of the appliance to the object variable $myAppNetConfig
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVApplianceNetworkConfig -exportFile "c:\myApplianceConfig\applianceNetworkConfig.json"
 
-</pre></code>
+</pre>
 Outputs the configuration of the primary network interface of the appliance to the file applianceNetworkConfig.json
 
             

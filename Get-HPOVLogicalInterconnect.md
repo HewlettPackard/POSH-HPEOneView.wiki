@@ -11,16 +11,17 @@ Get-HPOVLogicalInterconnect
 Retrieve Logical Interconnect resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVLogicalInterconnect [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVLogicalInterconnect [[-name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVLogicalInterconnect [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVLogicalInterconnect [[-name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Retrieves a list of all Logical Interconnect or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the exportFile parameter.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 The name of the Logical Interconnect to retrieve. 
@@ -115,17 +116,16 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Logical Interconnect
+Single Logical Interconnect
 
-    
  
 _System.Array		_
 
-    Multiple Logical Interconnects
+Multiple Logical Interconnects
 
-    
  
 _A Logical Interconnect or collection of Logical Interconnects_
+
 #### RELATED LINKS
 
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
@@ -134,35 +134,35 @@ _A Logical Interconnect or collection of Logical Interconnects_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVLogicalInterconnect
 
-</pre></code>
+</pre>
 Returns all Logical Interconnect defined on the appliance to standard output.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVLogicalInterconnect "Production"
 
-</pre></code>
+</pre>
 Returns just the Production Logical Interconnect object to standard output.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $myLogicalICs = Get-HPOVLogicalInterconnect
 
-</pre></code>
+</pre>
 Returns the Get-HPOVLogicalInterconnect query and stores it in the object $myLogicalICs
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVLogicalInterconnect -exportFile "c:\myApplianceConfig\LogicaICs.json"
 
-</pre></code>
+</pre>
 Returns the Get-HPOVLogicalInterconnect query results to the file c:\myApplianceConfig\LogicaICs.json
  
-<pre><code>-------------------------- EXAMPLE 5 --------------------------
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> Get-HPOVLogicalInterconnect -report
 Name     Status Stacking health       LIG   Consistency state
@@ -186,7 +186,7 @@ Encl2-LI OK     Redundantly Connected MyLIG Consistent
         Encl2, interconnect 2 HP VC FlexFabric 10Gb/24-Port Module WECFSED101    4.10
 
 
-</pre></code>
+</pre>
 Generate a report of all Logical Interconnects
 
             

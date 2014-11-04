@@ -11,14 +11,15 @@ Set-HPOVEulaStatus
 Accept the EULA and set support access for the specified appliance.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVEulaStatus [-supportAccess] &lt;String&gt; [[-appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVEulaStatus [-supportAccess] &lt;String&gt; [[-appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Accept the EULA and set support access for the specified appliance.
 
 #### PARAMETERS
+
 `-supportAccess <String>`
 
 Set to 'yes' to allow HP suport access to the appliance, otherwise set to 'no'. 
@@ -83,9 +84,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Version and current support access state.
+Version and current support access state.
 
-    
 
 #### RELATED LINKS
 
@@ -94,13 +94,13 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Connect-HPOVMgmt appliance.contoso.com administrator MyPassw0rd
 PS C:\> Set-HPOVEulaStatus -supportAccess "yes"
 
 
-</pre></code>
+</pre>
 Connects to a specific appliance, accepting the EULA and enable Support Access.
 
             

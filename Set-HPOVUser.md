@@ -11,14 +11,15 @@ Set-HPOVUser
 Modify an existing user account.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVUser [-userName] &lt;String&gt; [[-password] &lt;String&gt;] [[-fullName] &lt;String&gt;] [[-roles] &lt;Array&gt;] [[-emailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;] [[-disabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVUser [-userName] &lt;String&gt; [[-password] &lt;String&gt;] [[-fullName] &lt;String&gt;] [[-roles] &lt;Array&gt;] [[-emailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;] [[-disabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Modify or update an existing local user account on the management appliance.  This cmdlet will not update the password or roles of the currently logged in user account.  To update your HP OneView appliance local account's password, please use the Set-HPOVUserPassword cmdlet.
 
 #### PARAMETERS
+
 `-userName <String>`
 
 The name of the new user account to be modified. 
@@ -275,9 +276,8 @@ _None. You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    If successful, returns a user resource.
+If successful, returns a user resource.
 
-    
 
 #### RELATED LINKS
 
@@ -291,18 +291,18 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Set-HPOVUser -username Sally -roles @("server administrator","network administrator")
 
-</pre></code>
+</pre>
 Update the user account 'Sally' with new roles.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Set-HPOVUser -username Sally -password NewP@ssw0rd
 
-</pre></code>
+</pre>
 Update the user account 'Sally' with a new password.
 
             

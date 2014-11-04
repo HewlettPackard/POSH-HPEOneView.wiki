@@ -11,14 +11,15 @@ Get-HPOVUser
 Retrieve user account resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVUser [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVUser [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Get a local user account on the management appliance, and display it's properties.  The account password will not be displayed.
 
 #### PARAMETERS
+
 `-Name [<String>]`
 
 The name of the new user account to display. 
@@ -83,17 +84,16 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-          Single User resource.
+      Single User resource.
 
-    
  
 _System.Array_
 
-          Multiple User resourses, or formatted table displaying a report of user accounts.
+      Multiple User resourses, or formatted table displaying a report of user accounts.
 
-    
  
 _User Account Information_
+
 #### RELATED LINKS
 
 * [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
@@ -104,18 +104,18 @@ _User Account Information_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVUser
 
-</pre></code>
+</pre>
 List all user accounts
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVUser "Sally"
 
-</pre></code>
+</pre>
 List Sally's user account
 
             

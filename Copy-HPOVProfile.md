@@ -11,14 +11,15 @@ Copy-HPOVProfile
 Copy Server Profile
 
 #### SYNTAX
-<pre><code>
-Copy-HPOVProfile [-SourceName] &lt;Object&gt; [[-DestinationName] &lt;String&gt;] [[-assign] &lt;Object&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Copy-HPOVProfile [-SourceName] &lt;Object&gt; [[-DestinationName] &lt;String&gt;] [[-assign] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will copy a source Server Profile to a new instance  You can assign the copy to an existing Server Device, or specify 'unassigned'.
 
 #### PARAMETERS
+
 `-SourceName <Object>`
 
 Aliases [-sname] 
@@ -118,9 +119,8 @@ _System.String_
 
 _System.Management.Automation.PSCustomObject_
 
-    Profile Create async task
+Profile Create async task
 
-    
 
 #### RELATED LINKS
 
@@ -131,39 +131,39 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Copy-HPOVProfile "Profile 1"
 
-</pre></code>
+</pre>
 Copy "Profile 1" to a new Server Profile that is unassigned and named "Copy of Profile 1".
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Copy-HPOVProfile "Profile 1" "Profile 2"
 
-</pre></code>
+</pre>
 Copy "Profile 1" to a new Server Profile that is unassigned and named "Profile 2".
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Copy-HPOVProfile "Profile 1" "Profile 2" -assign "Encl1, Bay 9"
 
-</pre></code>
+</pre>
 Copy "Profile 1" to a new Server Profile that is assigned to "Encl1, Bay 9" named "Profile 2".
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVProfile "Profile 1" | Copy-HPOVProfile
 
-</pre></code>
+</pre>
 Use the Get-HPOVProfile CMDLET and pipe to Copy-HPOVProfile, where the copied profile name will be "Copy of Profile 1" and unassigned.
  
-<pre><code>-------------------------- EXAMPLE 5 --------------------------
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> 11..16 | % { Copy-HPOVProfile "Profile Template" "Profile $_" "Encl1, bay $_" }
 
-</pre></code>
+</pre>
 Copy 5 Server Profiles from "Profile Template" that will be assigned to bays 11 - 16 of Encl1.
 
             

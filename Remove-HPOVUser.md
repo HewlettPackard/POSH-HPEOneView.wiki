@@ -11,14 +11,15 @@ Remove-HPOVUser
 Remove a user account.
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVUser [-userName] &lt;String&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVUser [-userName] &lt;String&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Remove a specific local user account from the management appliance
 
 #### PARAMETERS
+
 `-userName <String>`
 
 The name of the new user account to be created. 
@@ -109,9 +110,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.String_
 
-    Success message if user was deleted.
+Success message if user was deleted.
 
-    
 
 #### RELATED LINKS
 
@@ -125,11 +125,11 @@ _System.String_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Remove-HPOVUser Sally
 
-</pre></code>
+</pre>
 Remove Sally's user account.
 
             

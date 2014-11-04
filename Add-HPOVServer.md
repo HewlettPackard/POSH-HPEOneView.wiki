@@ -11,14 +11,15 @@ Add-HPOVServer
 Import a physical server.
 
 #### SYNTAX
-<pre><code>
-Add-HPOVServer [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-licensingIntent] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Add-HPOVServer [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-licensingIntent] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Import a physical server.  This cmdlet is not used to add a Blade Server to the appliance, only supported DL Gen 8 servers.  A BL server will automatically be discovered once it inserted into an enclosure being managed by the appliance.
 
 #### PARAMETERS
+
 `-hostname <String>`
 
 REQUIRED. Hostname of the server's iLO, either IP Address or FQDN. 
@@ -220,9 +221,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Async Task
+Async Task
 
-    
 
 #### RELATED LINKS
 
@@ -232,11 +232,11 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Add-HPOVServer serverilo.contoso.com Administrator password OneView
 
-</pre></code>
+</pre>
 Add serverilo.contoso.com into the appliance, with the OneView license.
 
             

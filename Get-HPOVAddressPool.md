@@ -11,11 +11,11 @@ Get-HPOVAddressPool
 Retrieve Address Pool information.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVAddressPool [[-Type] &lt;Array&gt;] [[-Ranges] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVAddressPool [[-Type] &lt;Array&gt;] [[-Ranges] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will get the avilable and configured Address Pools, and their associated Ranges from the appliance.  Currently, the appliance supports the following Address Pools:
 
     * VMAC
@@ -25,6 +25,7 @@ This cmdlet will get the avilable and configured Address Pools, and their associ
 You can specify one, some or all of the Pool types.  A Range switch is provided to include the associated Range objects.  A report switch is provided to display a report of each Address Pool type.
 
 #### PARAMETERS
+
 `-Type [<Array>]`
 
 The Address Pool type.  Accepted values are VMAC, VWWN, VSN, or All. 
@@ -115,15 +116,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-    Collection of Address Pools and their contents.
+Collection of Address Pools and their contents.
 
-    
  
 _System.Management.Automation.PSCustomObject_
 
-    Single Address Pool and its contents.
+Single Address Pool and its contents.
 
-    
 
 #### RELATED LINKS
 
@@ -131,25 +130,25 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVAddressPool
 
-</pre></code>
+</pre>
 Get the address pools.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVAddressPool -ranges
 
-</pre></code>
+</pre>
 Get the address pools, and associated ranges.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVAddressPool -type vmac -ranges
 
-</pre></code>
+</pre>
 Get the vmac address pool, and associated ranges.
 
             

@@ -11,14 +11,15 @@ New-HPOVEnclosureGroup
 Create an Enclosure Group.
 
 #### SYNTAX
-<pre><code>
-New-HPOVEnclosureGroup [-name] &lt;String&gt; [-logicalInterconnectGroup] &lt;Object&gt; [[-interconnectBayMappingCount] &lt;String&gt;] [[-configurationScript] &lt;String&gt;] [[-stackingMode] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVEnclosureGroup [-name] &lt;String&gt; [-logicalInterconnectGroup] &lt;Object&gt; [[-interconnectBayMappingCount] &lt;String&gt;] [[-configurationScript] &lt;String&gt;] [[-stackingMode] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Create a new Enclosure Group.  An existing Logical Interconnect Group must be created prior to creating an Enclosure Group.
 
 #### PARAMETERS
+
 `-name <String>`
 
 A name for the new enclosure group. 
@@ -165,9 +166,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-        The newly created enclosure group resource
+    The newly created enclosure group resource
 
-    
 
 #### RELATED LINKS
 
@@ -177,12 +177,12 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $mylig = Get-HPOVLogicalInterconnectGroup -name "myLogicalInterconnectGroup"
 PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -logicalInterConnectGroup $mylig.uri
 
-</pre></code>
+</pre>
 Get the "myLogicalInterconnectGroup" object and pass it to create the "MyGroup" Enclosure Group.
 
             

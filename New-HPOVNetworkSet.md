@@ -11,14 +11,15 @@ New-HPOVNetworkSet
 Create a new Network Set.
 
 #### SYNTAX
-<pre><code>
-New-HPOVNetworkSet [-name] &lt;String&gt; [-networks] &lt;Array&gt; [[-untaggedNetwork] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVNetworkSet [-name] &lt;String&gt; [-networks] &lt;Array&gt; [[-untaggedNetwork] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Create a new Network Set and connection type resource.
 
 #### PARAMETERS
+
 `-name <String>`
 
 The name of the new Network Set resource to be created. 
@@ -165,15 +166,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-    If bandwidth settings are specified, the newly created Network Set resource and its associated Connection Template are returned.
+If bandwidth settings are specified, the newly created Network Set resource and its associated Connection Template are returned.
 
-    
  
 _System.Management.Automation.PSCustomObject_
 
-    If no bandwidth settings specified, an async task object is returned.
+If no bandwidth settings specified, an async task object is returned.
 
-    
 
 #### RELATED LINKS
 
@@ -183,14 +182,14 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $newNetworkSet = New-HPOVNetworkSet -name "My Ethernet Networks" -networkUris @("/rest/ethernet-networks/f0aa47e7-f90c-4165-ac69-56030ae36800","/rest/ethernet-networks/6363f572-15b3-4c52-a1dc-29e5f692fb9d", "/rest/ethernet-networks/eb0cadc8-2102-47f0-b00e-31dd9a30b140") -untaggedNetworkUri "/rest/ethernet-networks/f0aa47e7-f90c-4165-ac69-56030ae36800" -typicalBandwidth 2500 -maximumbandwidth 5000
 
-</pre></code>
+</pre>
 Return the newly created Network Set resource.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $network20 = Get-HPOVNetwork -name "blue" -type "Ethernet"
 PS C:\> $network30 = Get-HPOVNetwork -name "green" -type "Ethernet"
@@ -198,14 +197,14 @@ PS C:\> $network40 = Get-HPOVNetwork -name "yellow" -type "Ethernet"
 PS C:\> New-HPOVNetworkSet -name "Production Networks" -untaggedNetworkUri $network20.uri -networkUris @($network20.uri,$network30.uri,$network40.uri)
 
 
-</pre></code>
+</pre>
 Get Ethernet Networks 'blue', 'green', and 'yellow', then create a new Network Set.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> New-HPOVNetworkSet -name "Production Networks" -untaggedNetwork yellow -networks blue, green, yellow
 
-</pre></code>
+</pre>
 Create a new Network Set called "Production Networks", adding Ethernet Networks 'blue', 'green', and 'yellow'.
 
             

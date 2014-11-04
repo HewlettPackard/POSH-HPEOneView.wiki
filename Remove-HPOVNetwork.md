@@ -11,14 +11,15 @@ Remove-HPOVNetwork
 Delete network from appliance configuration.
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVNetwork [-network] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVNetwork [-network] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Delete a network and its corresponding default connection type.
 
 #### PARAMETERS
+
 `-network <Object>`
 
 Aliases [-name, -uri] 
@@ -116,9 +117,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Async Removal task.
+Async Removal task.
 
-    
 
 #### RELATED LINKS
 
@@ -128,29 +128,29 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Remove-HPOVNetwork -network "yellow"
 PS C:\> Wait-HPOVTaskComplete $task.uri
 
 
-</pre></code>
+</pre>
 Remove the network specifed by name.  Wait for remove to complete.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $Net = Get-HPOVNetwork -name "yellow"
 PS C:\> Remove-HPOVNetwork -network $net -confirm:$false
 
 
-</pre></code>
+</pre>
 Remove the network specifed by $net, and do not prompt for confirmation.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVNetwork | Remove-HPOVNetwork
 
-</pre></code>
+</pre>
 Search for all networks and remove them from appliance.
 
             

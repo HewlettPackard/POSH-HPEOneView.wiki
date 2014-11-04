@@ -11,14 +11,15 @@ New-HPOVUplinkSet
 Create a new Uplink Set in a Logical Interconnect Group.
 
 #### SYNTAX
-<pre><code>
-New-HPOVUplinkSet [-ligName] &lt;String&gt; [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-Networks] &lt;Array&gt;] [[-nativeEthNetwork] &lt;String&gt;] [[-UplinkPorts] &lt;Array&gt;] [[-EthMode] &lt;String&gt;] [[-lacpTimer] &lt;String&gt;] [[-fcUplinkSpeed] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVUplinkSet [-ligName] &lt;String&gt; [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-Networks] &lt;Array&gt;] [[-nativeEthNetwork] &lt;String&gt;] [[-UplinkPorts] &lt;Array&gt;] [[-EthMode] &lt;String&gt;] [[-lacpTimer] &lt;String&gt;] [[-fcUplinkSpeed] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Create a new Uplink Set in a Logical Interconnect Group. The Logical Interconnect Group must already exist.  Multiple networks and multiple uplink ports can be assigned to the uplink set during creation.
 
 #### PARAMETERS
+
 `-ligName <String>`
 
 Logical Interconnect Group Name to create the Uplink set for. 
@@ -298,9 +299,8 @@ _None. You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Async Task Resource object.
+Async Task Resource object.
 
-    
 
 #### RELATED LINKS
 
@@ -311,25 +311,25 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> New-HPOVUplinkSet -ligName "LIG Prod" -Name "US1" -Type "Ethernet" -Networks "RED,BLUE,GREEN" -NativeEthNetwork "RED" -UplinkPorts "BAY1:X5","BAY1:X6","BAY2:X5","BAY2:X6", -EthMode "Auto"
 
-</pre></code>
+</pre>
 To Create an Ethernet Uplink Template
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> New-HPOVUplinkSet -ligName "LIG Prod" -Name "Fabric A" -Type "FibreChannel" -Networks "FABRIC_A" -UplinkPorts "BAY1:X1","BAY1:X2"
 
-</pre></code>
+</pre>
 To Create a Fibre Channel Uplink Template for VC FlexFabric modules.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> New-HPOVUplinkSet -ligName "LIG Prod" -Name "VCFC Fabric A" -Type "FibreChannel" -Networks "VCFC FABRIC A" -UplinkPorts "BAY3:1","BAY3:2"
 
-</pre></code>
+</pre>
 To Create a Fibre Channel Uplink Template for VC Fibre Channel modules.
 
             

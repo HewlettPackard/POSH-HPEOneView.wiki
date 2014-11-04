@@ -11,14 +11,15 @@ Show-HPOVUserSession
 Display user logon sessions.
 
 #### SYNTAX
-<pre><code>
-Show-HPOVUserSession [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Show-HPOVUserSession [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will display the currently logged in users and their session information.
 
 #### PARAMETERS
+
 `- <>`
 
  
@@ -57,9 +58,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-    Formatted table output showing the current user sessions to the appliance.
+Formatted table output showing the current user sessions to the appliance.
 
-    
 
 #### RELATED LINKS
 
@@ -70,11 +70,11 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Show-HPOVUserSession
 
-</pre></code>
+</pre>
 Display all current user session information from the appliance.
 
             

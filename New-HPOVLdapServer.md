@@ -11,14 +11,15 @@ New-HPOVLdapServer
 Define LDAP Directory Server object.
 
 #### SYNTAX
-<pre><code>
-New-HPOVLdapServer [-Name] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [-Certificate] &lt;Object&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVLdapServer [-Name] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [-Certificate] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 A helper cmdlet that will define an LDAP Directory Server object to be used with the New-HPOVLdap cmdlet.
 
 #### PARAMETERS
+
 `-Name <String>`
 
 Directory server name to add. 
@@ -113,9 +114,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Collections.Hashtable_
 
-       New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
+   New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
 
-    
 
 #### RELATED LINKS
 
@@ -124,18 +124,18 @@ _System.Collections.Hashtable_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Certificate C:\dir\servera.cer
 
-</pre></code>
+</pre>
 Define a new Directory Server, ServerA, specifying the Base64 Public Certificate and using the default LDAP SSL port 636.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Port 2636 -Certificate C:\dir\servera.cer
 
-</pre></code>
+</pre>
 Define a new Directory Server, ServerA, specifying the Base64 Public Certificate, using a custom LDAP SSL port.
 
             

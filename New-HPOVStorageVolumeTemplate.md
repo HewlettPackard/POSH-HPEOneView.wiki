@@ -11,14 +11,15 @@ New-HPOVStorageVolumeTemplate
 Create storage volume template.
 
 #### SYNTAX
-<pre><code>
-New-HPOVStorageVolumeTemplate [-templateName] &lt;String&gt; [[-description] &lt;String&gt;] [-storagePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [-capacity] &lt;Int32&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVStorageVolumeTemplate [-templateName] &lt;String&gt; [[-description] &lt;String&gt;] [-storagePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [-capacity] &lt;Int32&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet supports creating Storage Volume Templates, which are then used to provision Storage Volumes.
 
 #### PARAMETERS
+
 `-templateName <String>`
 
 Aliases [-name] 
@@ -217,9 +218,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Created Storage Volume Template resource.
+Created Storage Volume Template resource.
 
-    
 
 #### RELATED LINKS
 
@@ -229,26 +229,26 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> New-HPOVStorageVolumeTemplate -templateName yellow-svt -storagePool yellow -capacity 40
 
-</pre></code>
+</pre>
 Create a new Storage Volume Template, setting the max size to 40GB, Thin Provisioning and Private.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $storageVolTemplate = New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -storagePool R5-CPG12 -capacity 250 -shared
 
-</pre></code>
+</pre>
 Create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning and Shareable.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $storagePool = Get-HPOVStoragePool R5-CPG12
 PS C:\> $storageVolTemplate = New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -storagePool $storagePool -capacity 250 -shared
 
-</pre></code>
+</pre>
 Use the Get-HPOVStoragePool cmdlet to get the 'R5-CPG12' pool, and create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning and Shareable.
 
             

@@ -11,18 +11,19 @@ Remove-HPOVResource
 Remove existing resource(s).
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVResource [-nameOruri] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Remove-HPOVResource [-resource] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVResource [-nameOruri] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Remove-HPOVResource [-resource] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Removes a resource identified by either the resource uri or a resource object.  Remove-HPOVResource can be called with either -nameOrUri or -resource.  
 
 *** This cmdlet will not prompt for delete confirmation. Please use with caution. ***
 
 #### PARAMETERS
+
 `-resource <Object>`
 
 Aliases [-ro] 
@@ -121,9 +122,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Removal async task.
+Removal async task.
 
-    
 
 #### RELATED LINKS
 
@@ -133,27 +133,27 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Remove-HPOVResource -nameOrUri "/rest/resource/1234-5678-9123"
 
-</pre></code>
+</pre>
 Removes the resource specified by the URI.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Remove-HPOVResource -nameOrUri "ServerProfile-A"
 
-</pre></code>
+</pre>
 Removes the resource named "ServerProfile-A".  If multiple resources exist with the name "ServerProfile-A", an error is returned.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $MyResourceObject = send-hpovrequest "/rest/resource/1234-5678-9123"
 PS C:\> Remove-HPOVResource -resource $MyResourceObject
 
 
-</pre></code>
+</pre>
 Removes the resource $MyReSourceObject.
 
             

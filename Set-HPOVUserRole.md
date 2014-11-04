@@ -11,14 +11,15 @@ Set-HPOVUserRole
 Assign or change roles for an existing user.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVUserRole [-userName] &lt;String&gt; [-roles] &lt;Array&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVUserRole [-userName] &lt;String&gt; [-roles] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Changes current roles of a user with a given set of roles. It is not possible to modify roles of the built-in administrator, or your own user account.
 
 #### PARAMETERS
+
 `-userName <String>`
 
 The name of the user account to have a role assigned. 
@@ -90,6 +91,7 @@ _None.  You cannot pipe objects to this cmdlet._
 #### OUTPUTS
 
 _Updated user account with new role(s)._
+
 #### RELATED LINKS
 
 * [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVRole) 
@@ -98,11 +100,11 @@ _Updated user account with new role(s)._
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Set-HPOVUserRole -user Sally -roleName "Server Administrator"
 
-</pre></code>
+</pre>
 Set the Server Administrator role for Sally's user account.
 
             

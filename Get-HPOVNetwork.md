@@ -11,14 +11,15 @@ Get-HPOVNetwork
 Retrieve Network resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVNetwork [[-name] &lt;String&gt;] [[-type] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVNetwork [[-name] &lt;String&gt;] [[-type] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Obtain a collection of network resources which have the specified type and/or name.  The default connection information is included in the returned network resources.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 The name of the network resource to be returned.  All network resources will be returned if omitted.  Supports '*' wildcard character. 
@@ -137,15 +138,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Network
+Single Network
 
-    
  
 _System.Array_
 
-    Multiple Networks
+Multiple Networks
 
-    
 
 #### RELATED LINKS
 
@@ -155,42 +154,42 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $net41 = Get-HPOVNetwork -name "Net-41"
 
-</pre></code>
+</pre>
 Return the network resource with the name "Net-41"
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $ethNets = Get-HPOVNetwork -type Ethernet
 
-</pre></code>
+</pre>
 Return all the Ethernet network resources
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $ethNets = Get-HPOVNetwork VLAN_19*
 
-</pre></code>
+</pre>
 Return all Ethernet Networks that match 'VLAN_19*'.
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVNetwork -exportFile "c:\myApplianceConfig\myNets.json"
 
-</pre></code>
+</pre>
 Exports all networks to the file myNets.json in JSON format.
  
-<pre><code>-------------------------- EXAMPLE 5 --------------------------
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> Get-HPOVNetwork -x "c:\myApplianceConfig\myNets.json" -type Ethernet
 
-</pre></code>
+</pre>
 Exports only the ethernet networks to the file myNets.json.
  
-<pre><code>-------------------------- EXAMPLE 6 --------------------------
+<pre>-------------------------- EXAMPLE 6 --------------------------
         
 PS C:\> Get-HPOVNetwork -Report
 Ethernet Networks
@@ -224,7 +223,7 @@ Production Fabric A   FabricAttach Auto                                    30   
 Production Fabric B   FabricAttach Auto                                    30                      True OK
 
 
-</pre></code>
+</pre>
 Get all available networks, and display a report.
 
             

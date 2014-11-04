@@ -11,14 +11,15 @@ Disconnect-HPOVMgmt
 Disconnect from the appliance.
 
 #### SYNTAX
-<pre><code>
-Disconnect-HPOVMgmt [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Disconnect-HPOVMgmt [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet disconnects the session to the HP OneView appliance.
 
 #### PARAMETERS
+
 `- <>`
 
  
@@ -56,17 +57,18 @@ _None. You cannot pipe objects to this cmdlet._
 #### OUTPUTS
 
 _None._
+
 #### RELATED LINKS
 
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt)
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Disconnect-HPOVMgmt
 
-</pre></code>
+</pre>
 Disconnect from the appliance.
 
             

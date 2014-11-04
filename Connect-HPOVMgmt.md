@@ -11,16 +11,17 @@ Connect-HPOVMgmt
 Initiate a connection to an HP OneView appliance.
 
 #### SYNTAX
-<pre><code>
-Connect-HPOVMgmt [-appliance] &lt;String&gt; [[-authProvider] &lt;String&gt;] [-User] &lt;String&gt; [-password] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Connect-HPOVMgmt [-appliance] &lt;String&gt; [[-authProvider] &lt;String&gt;] [-User] &lt;String&gt; [-password] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Establish a connection with the specified HP OneView appliance.  Logs the user into the appliance and establishes a session for use with subsequent requests.  Prompts will be displayed for any omitted values.
 
 Appliance hostname or IP can include an alternate TCP port number.  While the appliance does not allow the default TCP port 443 to be changed, the appliance could reside behind a firewall, which is redirecting an alternate TCP port number.
 
 #### PARAMETERS
+
 `-appliance <String>`
 
 The hostname or IP address of the appliance. 
@@ -141,15 +142,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _None._
 
-    On successful auth, command prompt will display [username]@[appliance].  If console prompt is disabled via the Set-HPOVPrompt cmdlet, Show-HPOVAppliance can be used.
+On successful auth, command prompt will display [username]@[appliance].  If console prompt is disabled via the Set-HPOVPrompt cmdlet, Show-HPOVAppliance can be used.
 
-    
  
 _System.Management.Automation.PSCustomObject_
 
-    On error, appliance response is returned.
+On error, appliance response is returned.
 
-    
 
 #### RELATED LINKS
 
@@ -157,18 +156,18 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Connect-HPOVMgmt -appliance myappliance.acme.com
 
-</pre></code>
+</pre>
 Connect to a specific appliance FQDN.  The user will be prompted for authentication provider, user name and password.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Connect-HPOVMgmt -appliance myappliance.acme.com:11223
 
-</pre></code>
+</pre>
 Connect to a specific appliance, where the target TCP port isn't the default.  The user will be prompted for authentication provider, user name and password.
 
             

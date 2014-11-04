@@ -11,15 +11,16 @@ Remove-HPOVEnclosureGroup
 Remove an enclosure group.
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVEnclosureGroup [-enclosureGroup] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVEnclosureGroup [-enclosureGroup] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Deletes an enclosure group from the appliance.
 An enclosure group cannot be deleted if any enclosures are currently part of that enclosure group.
 
 #### PARAMETERS
+
 `-enclosureGroup <Object>`
 
 The Enclosure Group object(s), name(s) or uri(s) to be removed from management. 
@@ -141,9 +142,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-        Async removal Task.
+    Async removal Task.
 
-    
 
 #### RELATED LINKS
 
@@ -153,27 +153,27 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Remove-HPOVEnclosureGroup -enclosureGroup "My-EG" -force
 
-</pre></code>
+</pre>
 Force-remove the enclosure group specifed by name. Wait for remove to complete.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $eg = Get-HPOVEnclosureGroup -name "My-EG"
 PS C:\> Remove-HPOVEnclosureGroup $enclosureGroup -confirm:$false
 
 
-</pre></code>
+</pre>
 Remove the enclosure group specifed by $eg. Disable confirmation prompt.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVEnclosureGroup | Remove-HPOVEnclosureGroup
 
-</pre></code>
+</pre>
 Search for all enclosure groups and remove them from appliance.
 
             

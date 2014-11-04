@@ -11,14 +11,15 @@ Set-HPOVInitialPassword
 Change the initial password of the Administrator user account.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVInitialPassword [-userName] &lt;String&gt; [-oldPassword] &lt;String&gt; [-newPassword] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVInitialPassword [-userName] &lt;String&gt; [-oldPassword] &lt;String&gt; [-newPassword] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Changes the initial default password of the Administrator local appliance account to the supplied new password during first time setup (FTS.)
 
 #### PARAMETERS
+
 `-userName <String>`
 
 The name of the user account to be updated.  Normally Administrator. 
@@ -108,17 +109,18 @@ _None.  You cannot pipe objects to this cmdlet._
 #### OUTPUTS
 
 _None._
+
 #### RELATED LINKS
 
 * [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceNetworkConfig)
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Set-HPOVInitialPassword Administrator
 
-</pre></code>
+</pre>
 Change the Administrator password, and prompted for both the original and new password.
 
             

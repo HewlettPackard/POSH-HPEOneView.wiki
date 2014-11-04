@@ -11,14 +11,15 @@ Show-HPOVAppliance
 Display HP OneView appliance connected to.
 
 #### SYNTAX
-<pre><code>
-Show-HPOVAppliance [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Show-HPOVAppliance [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will show the connected appliance information.  Will contain the connected user account and the appliance address.  Can be used when the default prompt has been disabled with the Set-HPOVPrompt cmdlet.
 
 #### PARAMETERS
+
 `- <>`
 
  
@@ -57,9 +58,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Object_
 
-    With a valid session ID, the Connected To appliance information is displayed.
+With a valid session ID, the Connected To appliance information is displayed.
 
-    
 
 #### RELATED LINKS
 
@@ -67,14 +67,14 @@ _System.Object_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Show-HPOVAppliance
 User      : administrator
 Appliance : hpov.contoso.com
 
 
-</pre></code>
+</pre>
 Display what appliance the library is connected to.
 
             

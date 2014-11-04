@@ -11,20 +11,21 @@ Install-HPOVUpdate
 Install or stage an appliance update.
 
 #### SYNTAX
-<pre><code>
-Install-HPOVUpdate [-File] &lt;String&gt; [[-Eula] &lt;String&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Install-HPOVUpdate [-File] &lt;String&gt; [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-Stage] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Install-HPOVUpdate [[-Eula] &lt;String&gt;] [-InstallNow] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Install-HPOVUpdate [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ListPending] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [[-Eula] &lt;String&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-Stage] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Install-HPOVUpdate [[-Eula] &lt;String&gt;] [-InstallNow] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Install-HPOVUpdate [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ListPending] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 The Install-HPOVUpdate installs an appliance update package to upgrade the platform to the specified version.  Use the -Stage switch to stage an update on the appliance.
 
 #### PARAMETERS
+
 `-File <String>`
 
 Aliases [-f] 
@@ -249,23 +250,22 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _Write-Progress_
 
-          Will display a progress bar indicating the Appliance Update status.
+      Will display a progress bar indicating the Appliance Update status.
 
-    
 
 #### RELATED LINKS
 
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Install-HPOVUpdate -file C:\Path\update.bin
 
-</pre></code>
+</pre>
 Install the Update.bin package to the appliance.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage
 Stage the Update.bin package to the appliance.
@@ -273,14 +273,14 @@ Stage the Update.bin package to the appliance.
    PS C:\> Install-HPOVUpdate -StageInstall
 
 
-</pre></code>
+</pre>
    After update has been staged, install the update now.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Install-HPOVUpdate -List
 
-</pre></code>
+</pre>
 List any pending, staged updates on the appliance.
 
             

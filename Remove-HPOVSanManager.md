@@ -11,14 +11,15 @@ Remove-HPOVSanManager
 Remove SAN Manager.
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVSanManager [-SanManager] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVSanManager [-SanManager] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet is used to remove the specified SAN Manager from the appliance.
 
 #### PARAMETERS
+
 `-SanManager <Object>`
 
  
@@ -111,9 +112,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-       Removal async task resource
+   Removal async task resource
 
-    
 
 #### RELATED LINKS
 
@@ -124,11 +124,11 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Remove-HPOVSanManager bna.contoso.com
 
-</pre></code>
+</pre>
 Remove the bna.contoso.com SAN Manager from the appliance.
 
             

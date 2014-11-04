@@ -11,15 +11,15 @@ New-HPOVProfile
 Create or Import a Server Profile
 
 #### SYNTAX
-<pre><code>
-New-HPOVProfile [-name] &lt;String&gt; [[-server] &lt;Object&gt;] [[-description] &lt;String&gt;] [[-connections] &lt;Array&gt;] [[-enclosureGroup] &lt;Object&gt;] [[-serverHardwareType] &lt;Object&gt;] [[-firmware] &lt;SwitchParameter&gt;] [[-baseline] &lt;Object&gt;] [[-forceInstallFirmware] &lt;SwitchParameter&gt;] [[-bios] &lt;SwitchParameter&gt;] [[-biosSettings] &lt;Array&gt;] [[-manageBoot] &lt;Boolean&gt;] [[-bootOrder] &lt;Array&gt;] [[-localstorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [[-Affinity] &lt;String&gt;] [[-macAssignment] &lt;String&gt;] [[-wwnAssignment] &lt;String&gt;] [[-snAssignment] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVProfile [-name] &lt;String&gt; [[-server] &lt;Object&gt;] [[-description] &lt;String&gt;] [[-connections] &lt;Array&gt;] [[-enclosureGroup] &lt;Object&gt;] [[-serverHardwareType] &lt;Object&gt;] [[-firmware] &lt;SwitchParameter&gt;] [[-baseline] &lt;Object&gt;] [[-forceInstallFirmware] &lt;SwitchParameter&gt;] [[-bios] &lt;SwitchParameter&gt;] [[-biosSettings] &lt;Array&gt;] [[-manageBoot] &lt;Boolean&gt;] [[-bootOrder] &lt;Array&gt;] [[-localstorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [-SANStorage] &lt;SwitchParameter&gt; [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt; [[-EvenPathDisabled] &lt;SwitchParameter&gt;] [[-OddPathDisabled] &lt;SwitchParameter&gt;] [[-Affinity] &lt;String&gt;] [[-macAssignment] &lt;String&gt;] [[-wwnAssignment] &lt;String&gt;] [[-snAssignment] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVProfile [-Import] &lt;SwitchParameter&gt; [-ProfileObj] &lt;Object&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVProfile [-name] &lt;String&gt; [[-server] &lt;Object&gt;] [[-description] &lt;String&gt;] [[-connections] &lt;Array&gt;] [[-enclosureGroup] &lt;Object&gt;] [[-serverHardwareType] &lt;Object&gt;] [[-firmware] &lt;SwitchParameter&gt;] [[-baseline] &lt;Object&gt;] [[-forceInstallFirmware] &lt;SwitchParameter&gt;] [[-bios] &lt;SwitchParameter&gt;] [[-biosSettings] &lt;Array&gt;] [[-manageBoot] &lt;Boolean&gt;] [[-bootOrder] &lt;Array&gt;] [[-localstorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [[-Affinity] &lt;String&gt;] [[-macAssignment] &lt;String&gt;] [[-wwnAssignment] &lt;String&gt;] [[-snAssignment] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVProfile [-name] &lt;String&gt; [[-server] &lt;Object&gt;] [[-description] &lt;String&gt;] [[-connections] &lt;Array&gt;] [[-enclosureGroup] &lt;Object&gt;] [[-serverHardwareType] &lt;Object&gt;] [[-firmware] &lt;SwitchParameter&gt;] [[-baseline] &lt;Object&gt;] [[-forceInstallFirmware] &lt;SwitchParameter&gt;] [[-bios] &lt;SwitchParameter&gt;] [[-biosSettings] &lt;Array&gt;] [[-manageBoot] &lt;Boolean&gt;] [[-bootOrder] &lt;Array&gt;] [[-localstorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [-SANStorage] &lt;SwitchParameter&gt; [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt; [[-EvenPathDisabled] &lt;SwitchParameter&gt;] [[-OddPathDisabled] &lt;SwitchParameter&gt;] [[-Affinity] &lt;String&gt;] [[-macAssignment] &lt;String&gt;] [[-wwnAssignment] &lt;String&gt;] [[-snAssignment] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVProfile [-Import] &lt;SwitchParameter&gt; [-ProfileObj] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet is used to create or import an HP OneView Server Profile.
 
 A server profile is the configuration for a server instance. Server profiles capture the entire server configuration in one place, enabling you to consistently replicate new server profiles and to rapidly modify them to reflect changes in your data center.
@@ -40,6 +40,7 @@ You can create an unassigned server profile that serves as a template. Typically
 When you create a server profile, it is designated for a server hardware type and enclosure group (for server blades), whether the profile is assigned or unassigned.
 
 #### PARAMETERS
+
 `-name <String>`
 
 The name of the server profile resource to be created. 
@@ -914,9 +915,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
+If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
 
-    
 
 #### RELATED LINKS
 
@@ -932,16 +932,16 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $svr = Get-HPOVServer "ServerA"
 PS C:\> New-HPOVProfile -name "Profile 1" -server $svr | Wait-HPOVTaskComplete
 
 
-</pre></code>
+</pre>
 Create a simple profile for 'ServerA', and wait for it to be applied.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $profileName = "HP ProLiant BL460 Gen8 Profile Template"
 PS C:\> $net1 = Get-HPOVNetwork "Net-41-A"
@@ -962,10 +962,10 @@ PS C:\> $params = @{
 PS C:\> New-HPOVProfile @params | Wait-HPOVTaskComplete
 
 
-</pre></code>
+</pre>
 Create a BL Gen8 Server Profile template, and pipe to Wait-HPOVTaskComplete.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $net41 = Get-HPOVNetwork "Net-41"
 PS C:\> $con41 = New-HPOVProfileConnection -network $net41 -connectionType Ethernet -connectionId 1
@@ -976,10 +976,10 @@ PS C:\> $task = New-HPOVProfile -name $profileName -server "unassigned" -serverH
 PS C:\> Wait-HPOVTaskComplete -taskUri $task.uri
 
 
-</pre></code>
+</pre>
 Create a profile which includes networks 'Net-41' and 'Net-42'.
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen8 1"
 PS C:\> $enclosuregroup = Get-HPOVEnclosureGroup "Production EG1"
@@ -994,10 +994,10 @@ PS C:\> $con4 = New-HPOVProfileConnection -id 4 -type FibreChannel -network $fcn
 PS C:\> $conList = @($con41, $con42, $fcneta, $fcnetb)
 
 
-</pre></code>
+</pre>
 Create a profile which includes networks 'Net-41' and 'Net-42', adds FC Connections for BfS.
  
-<pre><code>-------------------------- EXAMPLE 5 --------------------------
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> $bl460SHT = Get-HPOVServerHardwareType -name "BL460c Gen8 1"
 PS C:\> $enclosuregroup = Get-HPOVEnclosureGroup "Production EG1"
@@ -1012,10 +1012,10 @@ PS C:\> $attachVolumes = @($volume1,$volume2)
 PS C:\> $task = New-HPOVProfile -name $profileName -server 'unassigned' -connections $conList -SANStorage -ostype VMware -StorageVolume $attachVolumes -sht $sht -eg $enclosuregroup
 
 
-</pre></code>
+</pre>
 Create a profile which includes networks 'Net-41' and 'Net-42', and attaches two storage volumes.
  
-<pre><code>-------------------------- EXAMPLE 6 --------------------------
+<pre>-------------------------- EXAMPLE 6 --------------------------
         
 PS C:\> $bl460SHT = Get-HPOVServerHardwareType -name "BL460c Gen8 1"
 PS C:\> #display the BL460 Gen8 BIOS Settings
@@ -1031,30 +1031,30 @@ PS C:\> $task = New-HPOVProfile -name $profileName -server $server -connections 
 PS C:\> Wait-HPOVTaskComplete -taskUri $task.uri
 
 
-</pre></code>
+</pre>
 Create a profile which includes networks 'Net-41' and 'Net-42', sets the boot order, and sets the BIOS.
  
-<pre><code>-------------------------- EXAMPLE 7 --------------------------
+<pre>-------------------------- EXAMPLE 7 --------------------------
         
 PS C:\> New-HPOVProfile -import -file C:\profiles\ServerProfile1.json
 
-</pre></code>
+</pre>
 Basic Server Profile import.
  
-<pre><code>-------------------------- EXAMPLE 8 --------------------------
+<pre>-------------------------- EXAMPLE 8 --------------------------
         
 PS C:\> (Get-Content C:\profiles\ServerProfile1.json) -join "`n" | New-HPOVProfile -import
 
-</pre></code>
+</pre>
 Read the contents from ServerProfile1.json, join each line into a single object, and pipe to New-HPOVProfile to import.
  
-<pre><code>-------------------------- EXAMPLE 9 --------------------------
+<pre>-------------------------- EXAMPLE 9 --------------------------
         
 PS C:\> $jsonProfiles = Get-ChildItem C:\profiles\*.json
 PS C:\> $jsonProfiles | foreach-object { New-HPOVProfile -import -file $_.fullname }
 
 
-</pre></code>
+</pre>
 Retrieve list of all JSON files in C:\profiles, then pass each file and its full path to New-HPOVProfile.
 
             

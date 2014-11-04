@@ -11,11 +11,11 @@ Wait-HPOVApplianceStart
 Wait for Appliance services to start.
 
 #### SYNTAX
-<pre><code>
-Wait-HPOVApplianceStart [[-Appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Wait-HPOVApplianceStart [[-Appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Internal module helper function to wait for the appliance services to start.  This helper function will be called by Send-HPOVRequest
 when the [System.Net.WebRequest] GetResponse() client generates an [Net.WebException] exception.  Then, this function will be called
 to provide the caller with an indication that the appliance is starting its services.  This will display two prompts:
@@ -30,6 +30,7 @@ console to get more information about the startup error.
 When the appliance successfully starts, this function will return.
 
 #### PARAMETERS
+
 `-Appliance [<String>]`
 
 Specify the appliance FQDN or IP Address without a valid connection by using Connect-HPOVMgmt exists. 
@@ -68,9 +69,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _Write-Progress_
 
-    The Write-Progress cmdlet is used to display the startup progress.
+The Write-Progress cmdlet is used to display the startup progress.
 
-    
 
 #### RELATED LINKS
 
@@ -79,11 +79,11 @@ _Write-Progress_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Wait-HPOVApplianceStart -Appliance appliance.contoso.com
 
-</pre></code>
+</pre>
 Wait for the appliance to start, and specify the appliance name.
 
             

@@ -11,14 +11,15 @@ Search-HPOVAssociations
 Search the association index.
 
 #### SYNTAX
-<pre><code>
-Search-HPOVAssociations [[-associationName] &lt;String&gt;] [[-startObjUri] &lt;String&gt;] [[-endObjUri] &lt;String&gt;] [[-count] &lt;Int32&gt;] [[-start] &lt;Int32&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Search-HPOVAssociations [[-associationName] &lt;String&gt;] [[-startObjUri] &lt;String&gt;] [[-endObjUri] &lt;String&gt;] [[-count] &lt;Int32&gt;] [[-start] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Search the association index for any associations that match the specified name or uri.
 
 #### PARAMETERS
+
 `-associationName [<String>]`
 
 The association name to be matched, if specified.  Valid association names are  
@@ -179,15 +180,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-        Single association index entry.
+    Single association index entry.
 
-    
  
 _System.Array_
 
-        Multiple association index entries.
+    Multiple association index entries.
 
-    
 
 #### RELATED LINKS
 
@@ -195,11 +194,11 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Search-HPOVAssociations BLADE_TO_PROFILE -endObjUri /rest/server-profiles/1ab4c031-a631-4288-9e7d-3cfca24d30cf
 
-</pre></code>
+</pre>
 Return any BLADE_TO_PROFILE associations that have an end object with the specified uri
 
             

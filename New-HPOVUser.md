@@ -11,14 +11,15 @@ New-HPOVUser
 Create a new user account.
 
 #### SYNTAX
-<pre><code>
-New-HPOVUser [-userName] &lt;String&gt; [-password] &lt;String&gt; [[-fullName] &lt;String&gt;] [-roles] &lt;Array&gt; [[-emailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVUser [-userName] &lt;String&gt; [-password] &lt;String&gt; [[-fullName] &lt;String&gt;] [-roles] &lt;Array&gt; [[-emailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Create a new local user account on the management appliance
 
 #### PARAMETERS
+
 `-userName <String>`
 
 The name of the new user account to be created. 
@@ -251,9 +252,8 @@ _None. You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    If successful, returns a user resource.
+If successful, returns a user resource.
 
-    
 
 #### RELATED LINKS
 
@@ -267,11 +267,11 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> New-HPOVUser -username Sally -fullName "Sally Smith" -password SallysPassword -roles @("server administrator","network administrator")
 
-</pre></code>
+</pre>
 Create the Sally user account, and assigning to the Server Administrator and Network Administrator roles.
 
             

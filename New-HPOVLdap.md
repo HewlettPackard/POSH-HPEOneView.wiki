@@ -11,16 +11,17 @@ New-HPOVLdap
 Add a new Directory for Authentication
 
 #### SYNTAX
-<pre><code>
-New-HPOVLdap [-Name] &lt;String&gt; [-AD] &lt;SwitchParameter&gt; [-RootDN] &lt;String&gt; [-SearchContext] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVLdap [-Name] &lt;String&gt; [-LDAP] &lt;SwitchParameter&gt; [-RootDN] &lt;String&gt; [-SearchContext] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVLdap [-Name] &lt;String&gt; [-AD] &lt;SwitchParameter&gt; [-RootDN] &lt;String&gt; [-SearchContext] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVLdap [-Name] &lt;String&gt; [-LDAP] &lt;SwitchParameter&gt; [-RootDN] &lt;String&gt; [-SearchContext] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will create a new Directory for appliance authentication.  HP OneView currently supports either Active Directory or LDAP (e.g. OpenLDAP) for user authentication.  The New-HPOVLdapServer cmdlet is used to assist defining directory servers address, public SSL certificate and LDAP over SSL TCP port.
 
 #### PARAMETERS
+
 `-Name <String>`
 
 Directory name to add.  Does not need to match LDAP/AD Directory Name, but should. 
@@ -258,6 +259,7 @@ _System.Security.SecureString_
 #### OUTPUTS
 
 _System.String_
+
 #### RELATED LINKS
 
 * [New-HPOVLdapServer] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapServer) 
@@ -269,23 +271,23 @@ _System.String_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Certificate C:\dir\servera.cer
 PS C:\> $ServerB = New-HPOVLdapServer -Name serverb.domain.com -Certificate C:\dir\serverb.cer
 PS C:\> New-HPOVLdap -name Domain1 -AD -rootdn 'dc=domain,dc=com' -SearchContext 'ou=admins,ou=contoso' -servers @($ServerA,$ServerB)
 
-</pre></code>
+</pre>
 Add a new directory with two directory servers.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Certificate C:\dir\servera.cer
 PS C:\> $ServerB = New-HPOVLdapServer -Name serverb.domain.com -Certificate C:\dir\serverb.cer
 PS C:\> $password = ConvertTo-SecureString -asplaintext "password123890" -force
 PS C:\> New-HPOVLdap -name Domain1 -AD -rootdn 'dc=domain,dc=com' -SearchContext 'ou=admins,ou=contoso+ou=groups,ou=contoso' -servers @($ServerA,$ServerB) -user Administrator -password $password
 
-</pre></code>
+</pre>
 Create and validate a new Directory with multiple Search Contexts.
 
             

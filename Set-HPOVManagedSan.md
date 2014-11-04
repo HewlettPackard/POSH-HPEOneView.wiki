@@ -11,16 +11,17 @@ Set-HPOVManagedSan
 Enable or Disable Automated SAN Zoning.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVManagedSan [-ManagedSan] &lt;Object&gt; [-DisableAutomatedZoning] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Set-HPOVManagedSan [-ManagedSan] &lt;Object&gt; [-EnableAutomatedZoning] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVManagedSan [-ManagedSan] &lt;Object&gt; [-DisableAutomatedZoning] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Set-HPOVManagedSan [-ManagedSan] &lt;Object&gt; [-EnableAutomatedZoning] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet is used to Enable or Disable a Managed SAN resource on the appliance.  Disabling a Managed SAN will prevent the appliance from configuring FC Zones.
 
 #### PARAMETERS
+
 `-ManagedSan <Object>`
 
 Managed SAN Name, URI or Object. 
@@ -119,15 +120,13 @@ _System.String_
 
 _System.Management.Automation.PSCustomObject_
 
-        Single Resource
+    Single Resource
 
-    
  
 _System.Array_
 
-        Multiple Resources
+    Multiple Resources
 
-    
 
 #### RELATED LINKS
 
@@ -140,25 +139,25 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Set-HPOVManagedSan Fabric_A -EnableAutomatedZoning
 
-</pre></code>
+</pre>
 Enable Automated SAN Zoning for 'Fabric_A'
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Set-HPOVManagedSan Fabric_A -DisableAutomatedZoning
 
-</pre></code>
+</pre>
 Disable Automated SAN Zoning for 'Fabric_A'
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVManagedSan | Set-HPOVManagedSan -EnableAutomatedZoning
 
-</pre></code>
+</pre>
 Enable Automated SAN Zoning for all managed SAN Fabrics
 
             

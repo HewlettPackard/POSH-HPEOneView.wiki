@@ -11,16 +11,17 @@ Update-HPOVStorageSystem
 Update/Refresh available Storage Systems
 
 #### SYNTAX
-<pre><code>
-Update-HPOVStorageSystem [[-StorageSystem] &lt;Object&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Update-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Update-HPOVStorageSystem [[-StorageSystem] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Update-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will update or refresh all or a specific storage system configured on the HP OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.
 
 #### PARAMETERS
+
 `-StorageSystem [<Object>]`
 
 Aliases [-Name] 
@@ -89,15 +90,13 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Storage System
+Single Storage System
 
-    
  
 _System.Array_
 
-    Multiple Storage Systems
+Multiple Storage Systems
 
-    
 
 #### RELATED LINKS
 
@@ -113,18 +112,18 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Update-HPOVStorageSystem -name HP3PAR_1
 
-</pre></code>
+</pre>
 Get all storage system resource objects managed by the appliance.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVStorageSystem | Update-HPOVStorageSystem
 
-</pre></code>
+</pre>
 Get all managed Storage Systems and refresh them.
 
             

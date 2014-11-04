@@ -11,14 +11,15 @@ Clear-HPOVAlert
 Clear an alert.
 
 #### SYNTAX
-<pre><code>
-Clear-HPOVAlert [-alertUri] &lt;String&gt; [[-cleared] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Clear-HPOVAlert [-alertUri] &lt;String&gt; [[-cleared] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Clear the specifed alert
 
 #### PARAMETERS
+
 `-alertUri <String>`
 
 The alert to be cleared 
@@ -83,9 +84,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    The updated alert.
+The updated alert.
 
-    
 
 #### RELATED LINKS
 
@@ -94,11 +94,11 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Clear-HPOVAlert /rest/alerts/11
 
-</pre></code>
+</pre>
 Clears the alert.
 
             

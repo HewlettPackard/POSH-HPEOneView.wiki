@@ -11,14 +11,15 @@ Set-HPOVSanManager
 Update SAN Manager configuration
 
 #### SYNTAX
-<pre><code>
-Set-HPOVSanManager [-Name] &lt;String&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVSanManager [-Name] &lt;String&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Updates an existing SAN Manager configuration.  Can update the hostname/IP Address and credentials.  At least one optional parameter must be provided.
 
 #### PARAMETERS
+
 `-Name <String>`
 
 Name of the SAN Manager to update. 
@@ -161,9 +162,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Update async task.
+Update async task.
 
-    
 
 #### RELATED LINKS
 
@@ -174,22 +174,22 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Set-HPOVSanManager -name BNA.contoso.com -hostname bna.newdomain.com
 PS C:\> Wait-HPOVTaskComplete $task
                 
 
-</pre></code>
+</pre>
 Update the existing Brocade Network Advisor SAN Manager's hostname with the new value.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $task = Set-HPOVSanManager -name BNA.contoso.com -username newadmin -password updatedpassword
 PS C:\> Wait-HPOVTaskComplete $task
 
 
-</pre></code>
+</pre>
 Update the existing Brocade Network Advisor SAN Manager's username and password.
 
             

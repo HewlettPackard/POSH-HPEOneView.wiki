@@ -11,14 +11,15 @@ Remove-HPOVStorageSystem
 Remove a Storage System
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVStorageSystem [-storageSystem] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVStorageSystem [-storageSystem] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will assist with removing a discovered and managed storage system from the appliance.
 
 #### PARAMETERS
+
 `-storageSystem <Object>`
 
 REQUIRED. Name or URI of the managed storage system. 
@@ -143,9 +144,8 @@ _System.Array_
 
 _System.Management.Automation.PSCustomObject_
 
-    Async Task
+Async Task
 
-    
 
 #### RELATED LINKS
 
@@ -160,11 +160,11 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Remove-HPOVStorageSystem HP3PAR_2
 
-</pre></code>
+</pre>
 Remove 'HP3PAR_2' storage system from the appliance.
 
             

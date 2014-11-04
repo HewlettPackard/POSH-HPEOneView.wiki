@@ -11,16 +11,17 @@ New-HPOVLogicalInterconnectGroup
 Create new Logical Interconnect Group.
 
 #### SYNTAX
-<pre><code>
-New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [[-enableIgmpSnooping] &lt;Boolean&gt;] [[-igmpIdleTimeoutInterval] &lt;Int32&gt;] [[-enableFastMacCacheFailover] &lt;Boolean&gt;] [[-macRefreshInterval] &lt;Int32&gt;] [[-enableNetworkLoopProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Hashtable&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-New-HPOVLogicalInterconnectGroup [[-Name] &lt;String&gt;] [[-Bays] &lt;Hashtable&gt;] [[-enableIgmpSnooping] &lt;Boolean&gt;] [[-igmpIdleTimeoutInterval] &lt;Int32&gt;] [[-enableFastMacCacheFailover] &lt;Boolean&gt;] [[-macRefreshInterval] &lt;Int32&gt;] [[-enableNetworkLoopProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Hashtable&gt;] [-Import] &lt;Object&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [[-enableIgmpSnooping] &lt;Boolean&gt;] [[-igmpIdleTimeoutInterval] &lt;Int32&gt;] [[-enableFastMacCacheFailover] &lt;Boolean&gt;] [[-macRefreshInterval] &lt;Int32&gt;] [[-enableNetworkLoopProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Hashtable&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVLogicalInterconnectGroup [[-Name] &lt;String&gt;] [[-Bays] &lt;Hashtable&gt;] [[-enableIgmpSnooping] &lt;Boolean&gt;] [[-igmpIdleTimeoutInterval] &lt;Int32&gt;] [[-enableFastMacCacheFailover] &lt;Boolean&gt;] [[-macRefreshInterval] &lt;Int32&gt;] [[-enableNetworkLoopProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Hashtable&gt;] [-Import] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1 and 2 are required, and need to be identical.
 
 #### PARAMETERS
+
 `-Name [<String>]`
 
 Required. The Logical Interconnect Group Name 
@@ -348,9 +349,8 @@ _System.Collections.Hashtable_
 
 _System.Management.Automation.PSCustomObject_
 
-        Logical Interconnect Group creation async task
+    Logical Interconnect Group creation async task
 
-    
 
 #### RELATED LINKS
 
@@ -360,28 +360,28 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $SNMP = @{readCommunity = "MyTr@p1"; enabled=$True; systemContact = "Network Admin"; snmpAccess = @("192.168.1.2/32","10.1.1.0/24");trapDestinations = @(@{trapDestination="myhost.local";communityString="MyTr@p2";trapFormat="snmpv1";trapSeverities=@("critical", "major", "minor", "warning", "normal", "info", "unknown");fcTrapCategories=@("PortStatus", "Other")})}
 PS C:\> $Bays = @{1 = "FlexFabric";2 = "FlexFabric"}
 PS C:\> New-HPOVLogicalInterconnectGroup "FlexFabric Production 1" -bays $Bays -snmp $SNMP
 
 
-</pre></code>
+</pre>
 Create a Logical Interconnect Group with VC FlexFabric modules in Bays 1 and 2, and SNMP Settings
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -enableIgmpSnooping $True -igmpIdleTimeoutInterval 300 -LoopProtect $True
 
-</pre></code>
+</pre>
 Create a Logical Interconnect Group with VC Flex10/10D in Bays 1 and 2, FlexFabric modules in Bays 3 and 4, Enable IGMP Snooping, IGMP Idle timeout and LoopProtect
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> New-HPOVLogicalInterconnectGroup -import c:\dir\mylig.json
 
-</pre></code>
+</pre>
 Create a Logical Interconnect Group by using a JSON formatted input file.
 
             

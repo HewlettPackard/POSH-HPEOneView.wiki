@@ -11,14 +11,15 @@ Get-HPOVEnclosureGroup
 Retrieve Enclosure Group resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVEnclosureGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVEnclosureGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Obtain a collection of Enclosure Group resources, or a single Enclosure Group with the specified name.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 The name of the Enclosure Group resource to be returned.  All enclosure group resources will be returned if omitted. 
@@ -85,15 +86,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Enclosure Group
+Single Enclosure Group
 
-    
  
 _System.Array_
 
-    Multiple Enclosure Groups
+Multiple Enclosure Groups
 
-    
 
 #### RELATED LINKS
 
@@ -102,18 +101,18 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $enclosures = Get-HPOVEnclosureGroup
 
-</pre></code>
+</pre>
 Return all the enclosure groups managed by this appliance.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $enclosure = Get-HPOVEnclosureGroup "A"
 
-</pre></code>
+</pre>
 Return the enclosure group resource with name "A".
 
             

@@ -11,14 +11,15 @@ New-HPOVResource
 Create a new resource.
 
 #### SYNTAX
-<pre><code>
-New-HPOVResource [-uri] &lt;String&gt; [-resource] &lt;Object&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>New-HPOVResource [-uri] &lt;String&gt; [-resource] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Create a new resource by passing the URI and the resource details in the form of a PowerShell hashtable.
 
 #### PARAMETERS
+
 `-uri <String>`
 
 The location where the new object is to be created, using the HTTP POST method. 
@@ -83,9 +84,8 @@ _None. You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    The newly created resource, or async task.
+The newly created resource, or async task.
 
-    
 
 #### RELATED LINKS
 
@@ -95,11 +95,11 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> New-HPOVResource /rest/ethernet-networks @{vlanId=2000; purpose="General"; name="VLAN 2000"; smartLink=$true; privateNetwork=$false; type="ethernet-networkV2"}
 
-</pre></code>
+</pre>
 Create a new Ethernet Network, "VLAN 2000".
 
             

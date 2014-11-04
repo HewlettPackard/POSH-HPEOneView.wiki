@@ -11,11 +11,11 @@ Remove-HPOVServer
 Remove a rackmount server from the appliance.
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVServer [-server] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVServer [-server] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Removes a physical server object from appliance management.
 
 The server object can be specified by its name or its full URI on the appliance by using the -nameOrUri parameter. It can also be supplied as an object by using the -resource parameter the object variable can be piped to Remove-HPOVServer.
@@ -23,6 +23,7 @@ The server object can be specified by its name or its full URI on the appliance 
 Blade servers can only be removed by removing the enclosure, of phyhsically removing the blade from the enclosure.
 
 #### PARAMETERS
+
 `-server <Object>`
 
 Aliases ['uri','name'] 
@@ -147,9 +148,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-        Async removal task.
+    Async removal task.
 
-    
 
 #### RELATED LINKS
 
@@ -159,38 +159,38 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Remove-HPOVServer -name "Server-1234" -force
 PS C:\> Wait-HPOVTaskComplete $task.uri
                 
 
-</pre></code>
+</pre>
 Force-remove the server specifed by name. Wait for remove to complete.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $server = Get-HPOVServer -name "Server-1234"
 PS C:\> Remove-HPOVServer $server -confirm:$false
 
 
-</pre></code>
+</pre>
 Remove the server specifed by $server. Disable confirmation prompt.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $server = Get-HPOVServer -name "Server-1234"
 PS C:\> Remove-HPOVServer $server -confirm:$false -force
 
 
-</pre></code>
+</pre>
 Remove the server specifed by $server. Disable confirmation prompt, and force remove the server.
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVServer | Remove-HPOVServer
 
-</pre></code>
+</pre>
 Search for all rackmount servers and remove them from appliance.
 
             

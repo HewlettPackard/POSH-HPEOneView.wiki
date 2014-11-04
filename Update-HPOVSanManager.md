@@ -11,14 +11,15 @@ Update-HPOVSanManager
 Refresh SAN Manager and it's configuration.
 
 #### SYNTAX
-<pre><code>
-Update-HPOVSanManager [-SANManager] &lt;Object&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Update-HPOVSanManager [-SANManager] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet is used to refresh a SAN Managers configuration.  You can provide the Name, URI or Object of a single or multiple SAN Managers.
 
 #### PARAMETERS
+
 `-SANManager <Object>`
 
 Aliases [-Name] 
@@ -64,9 +65,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Array_
 
-    Single or Multiple Resources
+Single or Multiple Resources
 
-    
 
 #### RELATED LINKS
 
@@ -77,18 +77,18 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Update-HPOVSanManager -name bna.contoso.com
 
-</pre></code>
+</pre>
 Refreshes the SAN Manager
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVSanManager | Update-HPOVSanManager
 
-</pre></code>
+</pre>
 Refreshes all SAN Managers on the appliance.
 
             

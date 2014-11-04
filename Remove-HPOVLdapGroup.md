@@ -11,14 +11,15 @@ Remove-HPOVLdapGroup
 Remove Directory Group.
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVLdapGroup [-Group] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVLdapGroup [-Group] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Remove Directory Group(s) from the appliance. Can provide Group Name or Object for removal.
 
 #### PARAMETERS
+
 `-Group <Object>`
 
 Aliases [-g] 
@@ -116,9 +117,8 @@ _System.Array_
 
 _System.Management.Automation.PSCustomObject_
 
-    Removal Async task.
+Removal Async task.
 
-    
 
 #### RELATED LINKS
 
@@ -130,18 +130,18 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Remove-HPOVLdapGroup -Group "My Directory Group1"
 
-</pre></code>
+</pre>
 Remove "My Directroy Group1" from the appliance.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVLdapGroup | Remove-HPOVLdapGroup
 
-</pre></code>
+</pre>
 Get all groups and remove them from the appliance.
 
             

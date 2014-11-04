@@ -11,14 +11,15 @@ Set-HPOVApplianceGlobalSetting
 (Reserved for future use) Update appliance global settings.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVApplianceGlobalSetting [-name] &lt;String&gt; [-value] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVApplianceGlobalSetting [-name] &lt;String&gt; [-value] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 (Reserved for future use) Updates the value for an existing global parameter.
 
 #### PARAMETERS
+
 `-name <String>`
 
 The name of the global parameter. 
@@ -82,17 +83,18 @@ _None.  You cannot pipe objects to this cmdlet._
 #### OUTPUTS
 
 _The setting object with updated parameters._
+
 #### RELATED LINKS
 
 * [Get-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVApplianceGlobalSetting)
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Set-HPOVApplianceGlobalSetting alertMax 75000
 
-</pre></code>
+</pre>
 Returns the 'alertMax' setting object with the updated value of 75000
 
             

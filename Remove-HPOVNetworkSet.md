@@ -11,14 +11,15 @@ Remove-HPOVNetworkSet
 Remove a network set.
 
 #### SYNTAX
-<pre><code>
-Remove-HPOVNetworkSet [-networkSet] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Remove-HPOVNetworkSet [-networkSet] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Delete a network set and its corresponding default connection type.
 
 #### PARAMETERS
+
 `-networkSet <Object>`
 
 Aliases [-name, -uri] 
@@ -116,9 +117,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Removal task.
+Removal task.
 
-    
 
 #### RELATED LINKS
 
@@ -128,29 +128,29 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Remove-HPOVNetworkSet -networkSet "MyNetSet"
 PS C:\> Wait-HPOVTaskComplete $task.uri
 
 
-</pre></code>
+</pre>
 Remove the network set specifed by name.  Wait for remove to complete.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $netSet = Get-HPOVNetworkSet -name "MyNetSet"
 PS C:\> Remove-HPOVNetwork -networkSet $netSet
 
 
-</pre></code>
+</pre>
 Remove the network specifed by $netSet.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVNetworkSet | Remove-HPOVNetworkSet
 
-</pre></code>
+</pre>
 Search for all network sets and remove them from appliance.
 
             

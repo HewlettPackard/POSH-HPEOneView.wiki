@@ -11,13 +11,13 @@ Set-HPOVPrompt
 Modify the HPOneView POSH Prompt.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVPrompt [-Enable] &lt;SwitchParameter&gt; [[-Global] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Set-HPOVPrompt [-Disable] &lt;SwitchParameter&gt; [[-Global] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVPrompt [-Enable] &lt;SwitchParameter&gt; [[-Global] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Set-HPOVPrompt [-Disable] &lt;SwitchParameter&gt; [[-Global] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 By default, the HP OneView POSH Library will change the prompt to display the following in the prompt:
 
 [HPONEVIEW] user@appliance PS C:\>
@@ -27,6 +27,7 @@ The first part designates the module is currently loaded into the users PowerShe
 Using the -Disable switch, the default prompt will not be displayed when the module is loaded for the current user.  This setting is configured on a per-user basis.  When the prompt is disabled, you an use the Show-HPOVAppliance cmdlet to get the connected to information.
 
 #### PARAMETERS
+
 `-Enable <SwitchParameter>`
 
 Enable the default prompt display for the current user. 
@@ -168,19 +169,20 @@ _None._
 #### OUTPUTS
 
 _None._
+
 #### RELATED LINKS
 
 * [Show-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVAppliance)
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 [HPONEVIEW]: [Not Connected] PS C:\Users\User> Set-HPOVPrompt -Disable
 PS C:\Users\User>
 
 
-</pre></code>
+</pre>
 Disable the HPOneView POSH Library prompt for the current user, and return to original value.
 
             

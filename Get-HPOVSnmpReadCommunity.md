@@ -11,14 +11,15 @@ Get-HPOVSnmpReadCommunity
 GRetrieve Appliance SNMP Read Community.
 
 #### SYNTAX
-<pre><code>
-Get-HPOVSnmpReadCommunity [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVSnmpReadCommunity [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Get the configured appliance SNMP Read Community string.
 
 #### PARAMETERS
+
 `- <>`
 
  
@@ -57,9 +58,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    The SNMP Read Community.
+The SNMP Read Community.
 
-    
 
 #### RELATED LINKS
 
@@ -67,11 +67,11 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVSnmpReadCommunity
 
-</pre></code>
+</pre>
 Retrieve the SNMP Read Community string the appliance is configured to use.
 
             

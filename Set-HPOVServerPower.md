@@ -11,14 +11,15 @@ Set-HPOVServerPower
 Set the power state of a server.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVServerPower [-server] &lt;Object&gt; [[-powerState] &lt;String&gt;] [[-powerControl] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVServerPower [-server] &lt;Object&gt; [[-powerState] &lt;String&gt;] [[-powerControl] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Set the power state of the server using the virtual power button.
 
 #### PARAMETERS
+
 `-server <Object>`
 
 Aliases [-name, -uri, -serverUri] 
@@ -136,9 +137,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-        Async task that tracks the power state change
+    Async task that tracks the power state change
 
-    
 
 #### RELATED LINKS
 
@@ -147,27 +147,27 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVServer "Encl1, Bay 1" | Set-HPOVServerPower
 
-</pre></code>
+</pre>
 Power on the specific server device by passing the Server Object via pipeline to Set-HPOVServerPower.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVServer "Encl1, Bay 1" | Set-HPOVServerPower -powerState off -powerControl PressAndHold
 
-</pre></code>
+</pre>
 Power off the specific server device by passing the Server Object via pipeline to Set-HPOVServerPower.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $pro = Get-HPOVProfile "Profile1"
 PS C:\> Set-HPOVServerPower -serverUri $pro.configuration.assignedToServerUri -powerState On -powerControl MomentaryPress
 
 
-</pre></code>
+</pre>
 Power on the specific server hardware by using the Server Profiles assignedToServerUri property.
 
             

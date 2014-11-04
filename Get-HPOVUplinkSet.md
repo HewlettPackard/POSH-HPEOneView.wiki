@@ -11,16 +11,17 @@ Get-HPOVUplinkSet
 Retreive Uplink Set resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVUplinkSet [[-name] &lt;String&gt;] [[-liName] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVUplinkSet [[-liName] &lt;String&gt;] [[-type] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Get-HPOVUplinkSet [[-name] &lt;String&gt;] [[-liName] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVUplinkSet [[-liName] &lt;String&gt;] [[-type] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  The cmdlet will only display provisioned Uplink Sets that are members of a Logical Interconnect resource.  To view Uplink Sets of a Logical Interconnect Group, use the Get-HPOVLogicalInterconnectGroup CMDLET.
 
 #### PARAMETERS
+
 `-name [<String>]`
 
 Name of Uplink Set 
@@ -141,49 +142,48 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-          Single Uplink Set
+      Single Uplink Set
 
-    
  
 _System.Array_
 
-          Multiple Uplink Sets
+      Multiple Uplink Sets
 
-    
  
 _Collection of Uplink Sets_
+
 #### RELATED LINKS
 
 * [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUplinkSet)
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $UplinkSets = Get-HPOVUplinkSet
 
-</pre></code>
+</pre>
 Get list of all Uplink Sets.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVUplinkSet -name "Production Networks"
 
-</pre></code>
+</pre>
 Get the 'Production Networks' Uplink Set(s).
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Get-HPOVUplinkSet -name "Production Networks" -report
 
-</pre></code>
+</pre>
 Get the 'Production Networks' Uplink Set(s), and generate a report.
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVUplinkSet -name "Production Networks" -liname "Encl1-LI" -report
 
-</pre></code>
+</pre>
 Get the 'Production Networks' Uplink Set that is associated with 'Encl1-LI' Logical Interconnect and generate a report.
 
             

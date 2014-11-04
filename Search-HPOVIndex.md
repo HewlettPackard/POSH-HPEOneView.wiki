@@ -11,14 +11,15 @@ Search-HPOVIndex
 Search the resource index.
 
 #### SYNTAX
-<pre><code>
-Search-HPOVIndex [[-search] &lt;String&gt;] [[-category] &lt;String&gt;] [[-count] &lt;Int32&gt;] [[-start] &lt;Int32&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Search-HPOVIndex [[-search] &lt;String&gt;] [[-category] &lt;String&gt;] [[-count] &lt;Int32&gt;] [[-start] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Search the resource index for any objects that match the specified search string or category
 
 #### PARAMETERS
+
 `-search [<String>]`
 
 The search query, text to be found in the index. 
@@ -155,9 +156,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-    The matching index entries.
+The matching index entries.
 
-    
 
 #### RELATED LINKS
 
@@ -165,18 +165,18 @@ _System.Array_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Search-HPOVIndex "Profile1"
 
-</pre></code>
+</pre>
 Return all the index entries which include this string.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Search-HPOVIndex -categroy uplink-sets
 
-</pre></code>
+</pre>
 Search for all Uplink Set resources.
 
             

@@ -11,14 +11,15 @@ Add-HPOVSppFile
 Upload new SPP Baseline to appliance firmware repository.
 
 #### SYNTAX
-<pre><code>
-Add-HPOVSppFile [-sppFile] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Add-HPOVSppFile [-sppFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet provides the ability to upload a new SPP Baseline into the appliance.  It will return after the upload has completed but before the SPP file has been imported into the firmware repository.
 
 #### PARAMETERS
+
 `-sppFile <String>`
 
 The full path and file name of the SPP file.  The function returns an error if the file path cannot be validated. 
@@ -57,9 +58,8 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    The progress of uploading the file to the appliance, and completion result.
+The progress of uploading the file to the appliance, and completion result.
 
-    
 
 #### RELATED LINKS
 
@@ -67,11 +67,11 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Add-HPOVSppFile "C:\Users\me\Documents\SPP2012060B.2012_0525.1.iso"
 
-</pre></code>
+</pre>
 Upload SPP ISO into appliance.
 
             

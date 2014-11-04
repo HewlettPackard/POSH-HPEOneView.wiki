@@ -11,20 +11,21 @@ Update-HPOVEnclosure
 Update or Refresh an enclosure.
 
 #### SYNTAX
-<pre><code>
-Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-Refresh] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-UpdateFromEG] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-Refresh] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-UpdateFromEG] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 This cmdlet will update or refresh an enclosure.  An Enclosure Refresh will instruct HP OneView to go inventory the enclosure and update any missing management configurations.  An Enclosure Update from EG will re-apply the Enclosure Group configuration for compliance.
 
 Use the -Refresh switch for scenarios where adding an enclosure results in a warning or critical error when a BL server cannot be managed due to an existing _HPOneViewAdmin account that cannot be reset or too many HP SSO Certificates are configured (iLO supports no more than 5) and you have manually cleared the HP SSO list and/or removed the _HPOneViewAdmin account.
 
 #### PARAMETERS
+
 `-Enclosure [<Object>]`
 
 Optional. Provide the Enclosure name or [System.Array] of names to refresh/update. 
@@ -174,9 +175,8 @@ _System.Array_
 
 _System.Management.Automation.PSCustomObject_
 
-    Async task Resource object for monitoring the enclosure import process.
+Async task Resource object for monitoring the enclosure import process.
 
-    
 
 #### RELATED LINKS
 
@@ -187,32 +187,32 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Update-HPOVEnclosure -Refresh
 
-</pre></code>
+</pre>
 Refresh all available enclosures.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Update-HPOVEnclosure Enclosure1 -Refresh
 
-</pre></code>
+</pre>
 Refresh 'Enclosure1' enclosure.
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Update-HPOVEnclosure -UpdateFromEG
 
-</pre></code>
+</pre>
 Re-apply Enclosure Group settings all available enclosures.
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Update-HPOVEnclosure Enclosure1 -UpdateFromEG
 
-</pre></code>
+</pre>
 Re-apply Enclosure Group settings 'Enclosure1' enclosure.
 
             

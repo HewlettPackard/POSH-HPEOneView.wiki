@@ -11,14 +11,15 @@ Show-HPOVFirmwareReport
 Generate firmware report
 
 #### SYNTAX
-<pre><code>
-Show-HPOVFirmwareReport [-Resource] &lt;String&gt; [[-Name] &lt;String&gt;] [[-Baseline] &lt;Object&gt;] [[-Export] &lt;SwitchParameter&gt;] [[-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Show-HPOVFirmwareReport [-Resource] &lt;String&gt; [[-Name] &lt;String&gt;] [[-Baseline] &lt;Object&gt;] [[-Export] &lt;SwitchParameter&gt;] [[-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Generate firmware report
 
 #### PARAMETERS
+
 `-Resource <String>`
 
 The managed resource type to generate the report for.  Accepted values are: 
@@ -174,9 +175,8 @@ _System.String_
 
 _System.Object_
 
-        Firmware report.
+    Firmware report.
 
-    
 
 #### RELATED LINKS
 
@@ -185,11 +185,11 @@ _System.Object_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Show-HPOVFirmwareReport
 
-</pre></code>
+</pre>
 
 
             

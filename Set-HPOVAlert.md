@@ -11,18 +11,19 @@ Set-HPOVAlert
 Change status of an alert.
 
 #### SYNTAX
-<pre><code>
-Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [[-cleared] &lt;SwitchParameter&gt;] [-active] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [-cleared] &lt;SwitchParameter&gt; [[-active] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+
+<pre><code>Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [[-cleared] &lt;SwitchParameter&gt;] [-active] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [-cleared] &lt;SwitchParameter&gt; [[-active] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
+
 Alerts can be in one of two administratively controlled states: Active or Cleared.  This CMDLET allows the administrator to change the status of an alert to either Active or Cleared.
 
 In order for an Administrator to change the status of an Alert, the Administrator must be assigned to the respective resource role (Network, Server, Storage, or Infrastructure.)
 
 #### PARAMETERS
+
 `-alert <Object>`
 
 The alert to be cleared.  Can be URI or resource object. 
@@ -144,9 +145,8 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    The updated alert.
+The updated alert.
 
-    
 
 #### RELATED LINKS
 
@@ -155,18 +155,18 @@ _System.Management.Automation.PSCustomObject_
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Clear-HPOVAlert /rest/alerts/11 -cleared
 
-</pre></code>
+</pre>
 Clears the alert.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVAlert
 
-</pre></code>
+</pre>
 
 
             
