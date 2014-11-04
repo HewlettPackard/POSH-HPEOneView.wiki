@@ -11,15 +11,10 @@ Get-HPOVProfile
 Retrieve Server Profile resource(s).
 
 #### SYNTAX
-<pre><code>
-Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [-export] &lt;SwitchParameter&gt; [-location] &lt;String&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVProfile [[-name] &lt;String&gt;] [-detailed] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]
-</code></pre> <pre><code>
-Get-HPOVProfile [[-name] &lt;String&gt;] [-List] &lt;SwitchParameter&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
-</code></pre>
+`Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]`
+`Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [-export] &lt;SwitchParameter&gt; [-location] &lt;String&gt; [&lt;CommonParameters&gt;]`
+`Get-HPOVProfile [[-name] &lt;String&gt;] [-detailed] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]`
+`Get-HPOVProfile [[-name] &lt;String&gt;] [-List] &lt;SwitchParameter&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]`
 
 #### DESCRIPTION
 This cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
@@ -189,7 +184,7 @@ Aliases [-save]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- <pre><CommonParameters></pre>
+`<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
