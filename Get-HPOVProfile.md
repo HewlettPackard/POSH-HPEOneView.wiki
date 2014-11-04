@@ -11,10 +11,10 @@ Get-HPOVProfile
 Retrieve Server Profile resource(s).
 
 #### SYNTAX
-`Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]`
-`Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [-export] &lt;SwitchParameter&gt; [-location] &lt;String&gt; [&lt;CommonParameters&gt;]`
-`Get-HPOVProfile [[-name] &lt;String&gt;] [-detailed] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]`
-`Get-HPOVProfile [[-name] &lt;String&gt;] [-List] &lt;SwitchParameter&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]`
+<code>Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code>
+<code>Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [-export] &lt;SwitchParameter&gt; [-location] &lt;String&gt; [&lt;CommonParameters&gt;]</code>
+<code>Get-HPOVProfile [[-name] &lt;String&gt;] [-detailed] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code>
+<code>Get-HPOVProfile [[-name] &lt;String&gt;] [-List] &lt;SwitchParameter&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code>
 
 #### DESCRIPTION
 This cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
