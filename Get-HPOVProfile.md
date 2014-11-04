@@ -11,13 +11,22 @@ Get-HPOVProfile
 Retrieve Server Profile resource(s).
 
 #### SYNTAX
-<pre><code>Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-<pre><code>Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [-export] &lt;SwitchParameter&gt; [-location] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>
+Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
+</code></pre> 
 
-<pre><code>Get-HPOVProfile [[-name] &lt;String&gt;] [-detailed] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>
+Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [-export] &lt;SwitchParameter&gt; [-location] &lt;String&gt; [&lt;CommonParameters&gt;]
+</code></pre> 
 
-<pre><code>Get-HPOVProfile [[-name] &lt;String&gt;] [-List] &lt;SwitchParameter&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>
+Get-HPOVProfile [[-name] &lt;String&gt;] [-detailed] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]
+</code></pre> 
+
+<pre><code>
+Get-HPOVProfile [[-name] &lt;String&gt;] [-List] &lt;SwitchParameter&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
+</code></pre>
 
 #### DESCRIPTION
 This cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
@@ -187,7 +196,7 @@ Aliases [-save]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
-`<CommonParameters>`
+ `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
@@ -217,28 +226,28 @@ _The matching server profile resources._
 
 #### EXAMPLES
         
-<pre><code>-------------------------- EXAMPLE 1 --------------------------
+<pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $profiles = Get-HPOVProfile
 
-</pre></code>
+</pre>
 Return all the server profiles managed by the appliance.
  
-<pre><code>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $profile = Get-HPOVProfile "SA"
 
-</pre></code>
+</pre>
 Return the server profile resource with name "SA".
  
-<pre><code>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $profiles = Get-HPOVProfile profile*
 
-</pre></code>
+</pre>
 Return server profile resources that match 'profile*'.
  
-<pre><code>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVProfile -list
 Profile Name   Managing BIOS Managing Firmware Assigned      State
@@ -255,10 +264,10 @@ test 2                 False             False Encl1, bay 3  Normal
 test 3                 False             False Unassigned    Normal
 
 
-</pre></code>
+</pre>
 Generate a list of all server profiles.
  
-<pre><code>-------------------------- EXAMPLE 5 --------------------------
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> get-hpovprofile -name 'test 1' -list
 Profile Name   Managing BIOS Managing Firmware Assigned      State
@@ -266,10 +275,10 @@ Profile Name   Managing BIOS Managing Firmware Assigned      State
 Test 1                 False             False Unassigned    Normal
 
 
-</pre></code>
+</pre>
 Generate a report of a specific server profile.
  
-<pre><code>-------------------------- EXAMPLE 6 --------------------------
+<pre>-------------------------- EXAMPLE 6 --------------------------
         
 PS C:\> Get-HPOVProfile -list -unassigned
 Profile Name   Managing BIOS Managing Firmware Assigned      State
@@ -279,7 +288,7 @@ Test 1                 False             False Unassigned    Normal
 test 3                 False             False Unassigned    Normal
 
 
-</pre></code>
+</pre>
 Generate a list of all Unassigned server profiles.
  
 <pre>-------------------------- EXAMPLE 7 --------------------------
@@ -418,18 +427,18 @@ Configured Value : No Package State
 </pre>
 Get detailed report of the 'HyperV Bay 1' Server Profile.
  
-<pre><code>-------------------------- EXAMPLE 8 --------------------------
+<pre>-------------------------- EXAMPLE 8 --------------------------
         
 PS C:\> Get-HPOVProfile -export -location c:\profiles
 
-</pre></code>
+</pre>
 Save all Server Profile objects to their own backup file to C:\profiles.
  
-<pre><code>-------------------------- EXAMPLE 9 --------------------------
+<pre>-------------------------- EXAMPLE 9 --------------------------
         
 PS C:\> Get-HPOVProfile -name Profile1 -export -location c:\profiles
 
-</pre></code>
+</pre>
 Save Profile1 Server Profile object to its own backup file in C:\profiles.
 
             
