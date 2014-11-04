@@ -284,7 +284,7 @@ test 3                 False             False Unassigned    Normal
 </pre></code>
 Generate a list of all Unassigned server profiles.
  
-<pre><code>-------------------------- EXAMPLE 7 --------------------------
+<pre>-------------------------- EXAMPLE 7 --------------------------
         
 PS C:\> Get-HPOVProfile "HyperV Bay 1" -detailed
 Name         Server Hardware Type Enclosure Group Assigned      Server Affinity State  Status
@@ -417,7 +417,7 @@ Configured Value : No Package State
 ----------------------------------------------------------------------
 
 
-</pre></code>
+</pre>
 Get detailed report of the 'HyperV Bay 1' Server Profile.
  
 <pre><code>-------------------------- EXAMPLE 8 --------------------------
