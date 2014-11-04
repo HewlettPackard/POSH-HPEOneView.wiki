@@ -16,6 +16,8 @@ Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;]
 </code></pre> <pre><code>
 Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [-export] &lt;SwitchParameter&gt; [-location] &lt;String&gt; [&lt;CommonParameters&gt;]
 </code></pre> <pre><code>
+Get-HPOVProfile [[-name] &lt;String&gt;] [-detailed] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]
+</code></pre> <pre><code>
 Get-HPOVProfile [[-name] &lt;String&gt;] [-List] &lt;SwitchParameter&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]
 </code></pre>
 
@@ -56,6 +58,32 @@ The name of the server profile resource to be returned.  All server profile reso
 Aliases [-report] 
 
  Display report list of Server Profiles 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-detailed <SwitchParameter>`
+
+Optional. Display a detailed report for all, filtered or a specific Server Profile resource. 
 
 
 <table>
@@ -173,17 +201,16 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Server Profile
+Single Server Profile
 
-    
  
 _System.Array_
 
-    Multiple Server Profiles
+Multiple Server Profiles
 
-    
  
 _The matching server profile resources._
+
 #### RELATED LINKS
 
 * [New-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVProfile) 
@@ -259,15 +286,16 @@ Generate a list of all Unassigned server profiles.
  
 <pre><code>-------------------------- EXAMPLE 7 --------------------------
         
-C:\PS> Name         Server Hardware Type Enclosure Group Assigned    Server Affinity State  Status
-----         -------------------- --------------- --------    --------------- -----  ------
-HyperV Bay 2 BL460c Gen8 1        Lab EG 1        SB-1, bay 2 Device bay      Normal OK
+PS C:\> Get-HPOVProfile "HyperV Bay 1" -detailed
+Name         Server Hardware Type Enclosure Group Assigned      Server Affinity State  Status
+----         -------------------- --------------- --------      --------------- -----  ------
+HyperV Bay 1 BL460c Gen8 1        Lab EG 1        POD-21, bay 1 Device bay      Normal OK
 
 
 
 Manage BIOS Manage Boot Order Manage Firmware Serial Number  UUID
 ----------- ----------------- --------------- -------------  ----
-True        True              True            VCGN803005 (v) 2af632e8-c3a6-45c7-8f29-c8b7bda6b23d (v)
+True        True              True            VCGN803004 (v) 9ae33180-8f0d-40bd-9987-b5b3584d9341 (v)
 
 
 
@@ -276,25 +304,27 @@ Firmware Baseline
 HP Service Pack for ProLiant version 2014.06.0
 
 
-ID Type         Address                          Network        Port ID   Requested BW Maximum BW Boot
--- ----         -------                          -------        -------   ------------ ---------- ----
-1  Ethernet     MAC 16:34:FE:00:00:24 (V)        VLAN_10        Flb 1:1-a 1 Gbps       10 Gbps    NotBootable
-2  Ethernet     MAC 16:34:FE:00:00:25 (V)        VLAN_10        Flb 1:2-a 1 Gbps       10 Gbps    NotBootable
-3  Ethernet     MAC 16:34:FE:00:00:26 (V)        VLAN_20        Flb 1:1-c 2.5 Gbps     10 Gbps    NotBootable
-4  Ethernet     MAC 16:34:FE:00:00:27 (V)        VLAN_20        Flb 1:2-c 2.5 Gbps     10 Gbps    NotBootable
-5  Ethernet     MAC 16:34:FE:00:00:28 (V)        VM DC Networks Flb 1:1-d 2.5 Gbps     10 Gbps    NotBootable
-6  Ethernet     MAC 16:34:FE:00:00:29 (V)        VM DC Networks Flb 1:2-d 2.5 Gbps     10 Gbps    NotBootable
-7  FibreChannel MAC 16:34:FE:00:00:2A (V)        DirectAttach A Flb 1:1-b 4 Gbps       10 Gbps    NotBootable
-        WWNN 10:00:96:3b:25:00:00:15 (v)                                                  
-        WWPN 10:00:96:3b:25:00:00:14 (v)                                                  
-8  FibreChannel MAC 16:34:FE:00:00:2B (V)        DirectAttach B Flb 1:2-b 4 Gbps       10 Gbps    NotBootable
-        WWNN 10:00:96:3b:25:00:00:17 (v)                                                  
-        WWPN 10:00:96:3b:25:00:00:16 (v)                                                  
+
+ID Type         Network        Requested BW Maximum BW Boot        Port ID   Address
+-- ----         -------        ------------ ---------- ----        -------   -------
+1  Ethernet     VLAN_10        1 Gbps       10 Gbps    Primary     Flb 1:1-a MAC 16:34:FE:00:00:1C (V)
+2  Ethernet     VLAN_10        1 Gbps       10 Gbps    Secondary   Flb 1:2-a MAC 16:34:FE:00:00:1D (V)
+3  Ethernet     VLAN_20        2.5 Gbps     10 Gbps    NotBootable Flb 1:1-c MAC 16:34:FE:00:00:1E (V)
+4  Ethernet     VLAN_20        2.5 Gbps     10 Gbps    NotBootable Flb 1:2-c MAC 16:34:FE:00:00:1F (V)
+5  Ethernet     VM DC Networks 2.5 Gbps     10 Gbps    NotBootable Flb 1:1-d MAC 16:34:FE:00:00:20 (V)
+6  Ethernet     VM DC Networks 2.5 Gbps     10 Gbps    NotBootable Flb 1:2-d MAC 16:34:FE:00:00:21 (V)
+7  FibreChannel DirectAttach A 4 Gbps       10 Gbps    NotBootable Flb 1:1-b MAC 16:34:FE:00:00:22 (V)
+                                                                             WWNN 10:00:96:3b:25:00:00:11 (v)
+                                                                             WWPN 10:00:96:3b:25:00:00:10 (v)
+8  FibreChannel DirectAttach B 4 Gbps       10 Gbps    NotBootable Flb 1:2-b MAC 16:34:FE:00:00:23 (V)
+                                                                             WWNN 10:00:96:3b:25:00:00:13 (v)
+                                                                             WWPN 10:00:96:3b:25:00:00:12 (v)
+
 
 
 Manage Local Storage Initialize Disk Logical Disk
 -------------------- --------------- ------------
-True                 False           Drive {0} RAID1 (Bootable)
+True                 False
 
 
 
@@ -310,10 +340,10 @@ Volume ID Status Volume Name             LUN  Pool               Size   Provisio
 
 
 
-Connection ID Fabric         Initiator               Target                  Enabled
-------------- ------         ---------               ------                  -------
-7             DirectAttach A 10:00:96:3b:25:00:00:14 20:23:00:02:AC:00:15:2C True
-8             DirectAttach B 10:00:96:3b:25:00:00:16 21:23:00:02:AC:00:15:2C True
+     Connection ID Fabric         Initiator               Target                  Enabled
+     ------------- ------         ---------               ------                  -------
+     7             DirectAttach A 10:00:96:3b:25:00:00:10 20:23:00:02:AC:00:15:2C True
+     8             DirectAttach B 10:00:96:3b:25:00:00:12 21:23:00:02:AC:00:15:2C True
 
 
 
@@ -324,10 +354,10 @@ Volume ID Status Volume Name             LUN  Pool               Size   Provisio
 
 
 
-Connection ID Fabric         Initiator               Target                  Enabled
-------------- ------         ---------               ------                  -------
-7             DirectAttach A 10:00:96:3b:25:00:00:14 20:23:00:02:AC:00:15:2C True
-8             DirectAttach B 10:00:96:3b:25:00:00:16 21:23:00:02:AC:00:15:2C True
+     Connection ID Fabric         Initiator               Target                  Enabled
+     ------------- ------         ---------               ------                  -------
+     7             DirectAttach A 10:00:96:3b:25:00:00:10 20:23:00:02:AC:00:15:2C True
+     8             DirectAttach B 10:00:96:3b:25:00:00:12 21:23:00:02:AC:00:15:2C True
 
 
 
@@ -338,10 +368,10 @@ Volume ID Status Volume Name             LUN  Pool               Size   Provisio
 
 
 
-Connection ID Fabric         Initiator               Target                  Enabled
-------------- ------         ---------               ------                  -------
-7             DirectAttach A 10:00:96:3b:25:00:00:14 20:23:00:02:AC:00:15:2C True
-8             DirectAttach B 10:00:96:3b:25:00:00:16 21:23:00:02:AC:00:15:2C True
+     Connection ID Fabric         Initiator               Target                  Enabled
+     ------------- ------         ---------               ------                  -------
+     7             DirectAttach A 10:00:96:3b:25:00:00:10 20:23:00:02:AC:00:15:2C True
+     8             DirectAttach B 10:00:96:3b:25:00:00:12 21:23:00:02:AC:00:15:2C True
 
 
 
@@ -380,9 +410,15 @@ Configured Value : No C-states
 
 BIOS Category    : Power Management Options/Advanced Power Management Options
 Setting Name     : Minimum Processor Idle Power Package State
+Configured Value : No Package State
+
+
+
+----------------------------------------------------------------------
+
 
 </pre></code>
-Configured Value : No Package State
+Get detailed report of the 'HyperV Bay 1' Server Profile.
  
 <pre><code>-------------------------- EXAMPLE 8 --------------------------
         
