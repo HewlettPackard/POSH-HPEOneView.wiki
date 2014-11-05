@@ -136,7 +136,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Newly created Unmanaged Device resource.
+Newly created Unmanaged Device resource.
 
 
 #### RELATED LINKS

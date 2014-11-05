@@ -26,7 +26,7 @@ Delete one or more storage pools from the appliance configuration.
 
 Aliases [-name, -uri] 
 
-    The network object(s), name(s) or URI(s) to be deleted. 
+ The network object(s), name(s) or URI(s) to be deleted. 
 
 
 <table>

@@ -142,12 +142,12 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-      Single Uplink Set
+Single Uplink Set
 
  
 _System.Array_
 
-      Multiple Uplink Sets
+Multiple Uplink Sets
 
  
 _Collection of Uplink Sets_

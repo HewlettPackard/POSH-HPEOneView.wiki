@@ -160,13 +160,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Management.Automation.PSCustomObject_
 
-        Logical Interconnect Group resource object
+    Logical Interconnect Group resource object
 
 #### OUTPUTS
 
 _System.Management.Automation.PSCustomObject_
 
-    The newly created enclosure group resource
+The newly created enclosure group resource
 
 
 #### RELATED LINKS
@@ -181,6 +181,7 @@ _System.Management.Automation.PSCustomObject_
         
 PS C:\> $mylig = Get-HPOVLogicalInterconnectGroup -name "myLogicalInterconnectGroup"
 PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -logicalInterConnectGroup $mylig.uri
+
 
 </pre>
 Get the "myLogicalInterconnectGroup" object and pass it to create the "MyGroup" Enclosure Group.

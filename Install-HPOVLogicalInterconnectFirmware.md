@@ -18,7 +18,7 @@ Install Logical Interconnect Firmware.
 
 Use this cmdlet to install/update the Logical Interconnect (i.e. Virtual Connect) firmware.  You can provide the Logical Interconnect Name, URI or Object and must specify a valid SPP Baseline present on the appliance.
 
-   This cmdlet will default to performing an Update (Stage + Activate), which will cause an outage.  If you wish to avoid an outage, first stage the update usind -method stage, then -method activate.  Interconnect activation can be controlled with the -ActivateOrder parameter, which defaults to Odd interconnects.  Once the specified interconnect activation is complete, you must then call the cmdlet again with the alternate ActivateOrder value (i.e. even.)
+This cmdlet will default to performing an Update (Stage + Activate), which will cause an outage.  If you wish to avoid an outage, first stage the update usind -method stage, then -method activate.  Interconnect activation can be controlled with the -ActivateOrder parameter, which defaults to Odd interconnects.  Once the specified interconnect activation is complete, you must then call the cmdlet again with the alternate ActivateOrder value (i.e. even.)
 
 #### PARAMETERS
 
@@ -254,9 +254,10 @@ PS C:\> $spp = Get-HPOVSppFile "HP Service Pack for ProLiant"
 PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Stage $li $spp
 PS C:\> Wait-HPOVTaskComplete $task
 PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Activate $li 
-   PS C:\> Wait-HPOVTaskComplete $task
-   PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Activate $li -Order Even
-   PS C:\> Wait-HPOVTaskComplete $task
+PS C:\> Wait-HPOVTaskComplete $task
+PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Activate $li -Order Even
+PS C:\> Wait-HPOVTaskComplete $task
+
 
 </pre>
 Perform a firmware update of the Encl1-LI Logical Interconnect by first staging the firmware. Then Acitate the firmware using the default Odd Interconnect Bay order, and then Activate the Even bays.

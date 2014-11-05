@@ -108,24 +108,24 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Management.Automation.PSCustomObject_
 
-        Single Resource 
+    Single Resource 
 _System.Array_
 
-        Multiple Resources 
+    Multiple Resources 
 _System.String_
 
-        Single resource Name or URI
+    Single resource Name or URI
 
 #### OUTPUTS
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Resource
+Single Resource
 
  
 _System.Array_
 
-    Multiple Resources
+Multiple Resources
 
 
 #### RELATED LINKS

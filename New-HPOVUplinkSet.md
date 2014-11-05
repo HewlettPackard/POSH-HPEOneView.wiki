@@ -170,6 +170,7 @@ Aliases [-usUplinkPorts]
  Array of uplink ports with "BAYID:FacePlatePortID".   
   
  FlexFabric e.g. @("BAY1:X1","BAY1:X2") or "BAY1:X5","BAY2:X5" 
+  
  VC Fibre Channel e.g. @("BAY3:1","BAY3:2") or "BAY3:1","BAY3:2" 
 
 

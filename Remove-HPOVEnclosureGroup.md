@@ -17,6 +17,7 @@ Remove an enclosure group.
 #### DESCRIPTION
 
 Deletes an enclosure group from the appliance.
+
 An enclosure group cannot be deleted if any enclosures are currently part of that enclosure group.
 
 #### PARAMETERS
@@ -142,7 +143,7 @@ _System.Management.Automation.PSCustomObject_
 
 _System.Management.Automation.PSCustomObject_
 
-    Async removal Task.
+Async removal Task.
 
 
 #### RELATED LINKS

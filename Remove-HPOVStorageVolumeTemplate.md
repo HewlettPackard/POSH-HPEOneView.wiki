@@ -24,7 +24,7 @@ Delete one or more storage volume templates from the appliance configuration.
 
 Aliases [-name, -uri] 
 
-    The Storage Volume Template object(s), name(s) or URI(s) to be deleted. 
+ The Storage Volume Template object(s), name(s) or URI(s) to be deleted. 
 
 
 <table>
@@ -136,6 +136,7 @@ Removal async task.
 PS C:\> $task = Remove-HPOVStorageVolumeTemplate -storagePool "yellow"
 PS C:\> Wait-HPOVTaskComplete $task.uri
 
+
 </pre>
 Remove the storage volume template specifed by name.  Wait for remove to complete.
  
@@ -143,6 +144,7 @@ Remove the storage volume template specifed by name.  Wait for remove to complet
         
 PS C:\> $svt = Get-HPOVStorageVolumeTemplate -name "yellow"
 PS C:\> REMOVE-HPOVStorageVolumeTemplate -name $svt -confirm:$false
+
 
 </pre>
 Remove the network specifed by $svt, and do not prompt for confirmation.

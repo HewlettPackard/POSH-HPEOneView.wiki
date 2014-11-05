@@ -194,7 +194,7 @@ Add the Storage System using default settings, and let the appliance detect the 
         
 PS C:\> $storageSystemPorts = @{"1:1:1" = "Fabric A"; "2:1:1" = "FabricA"; "1:1:2" = "Fabric B"; "2:1:2" = "Fabric B"}
 PS C:\> Add-HPOVStorageSystem -hostname "3par-array.consoto.com" -username 3paradm -password 3pardata -Domain VirtaulDomain1 -Ports $storageSystemPorts | Wait-HPOVTaskComplete
-    
+        
 
 </pre>
 Add the Storage System using default settings, and specify the Storage System Ports that will be assigned to the Expected Networks.

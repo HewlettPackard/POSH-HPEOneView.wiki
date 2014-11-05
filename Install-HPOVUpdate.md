@@ -250,7 +250,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _Write-Progress_
 
-      Will display a progress bar indicating the Appliance Update status.
+Will display a progress bar indicating the Appliance Update status.
 
 
 #### RELATED LINKS
@@ -270,11 +270,11 @@ Install the Update.bin package to the appliance.
 PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage
 Stage the Update.bin package to the appliance.
 
-   PS C:\> Install-HPOVUpdate -StageInstall
+PS C:\> Install-HPOVUpdate -StageInstall
 
 
 </pre>
-   After update has been staged, install the update now.
+After update has been staged, install the update now.
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         

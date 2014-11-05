@@ -175,7 +175,7 @@ Encl1-LI OK     Redundantly Connected MyLIG Consistent
         Encl1, interconnect 2 HP VC FlexFabric 10Gb/24-Port Module WECFSED101    4.10
 
 ==================================================================================================================
-    
+        
 Name     Status Stacking health       LIG   Consistency state
 ----     ------ ---------------       ---   -----------------
 Encl2-LI OK     Redundantly Connected MyLIG Consistent

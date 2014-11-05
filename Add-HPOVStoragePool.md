@@ -115,6 +115,7 @@ Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.
 PS C:\> $myPools = "cpg1","cpg2"
 PS C:\> Add-HPOVStoragePool "HP3PAR_1" $myPools
 
+
 </pre>
 Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.
 

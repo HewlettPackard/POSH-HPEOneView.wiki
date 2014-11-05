@@ -21,7 +21,7 @@ Modify the HPOneView POSH Prompt.
 By default, the HP OneView POSH Library will change the prompt to display the following in the prompt:
 
 [HPONEVIEW] user@appliance PS C:\>
-
+        
 The first part designates the module is currently loaded into the users PowerShell session.  The second part shows which user account is connect to what appliance.
 
 Using the -Disable switch, the default prompt will not be displayed when the module is loaded for the current user.  This setting is configured on a per-user basis.  When the prompt is disabled, you an use the Show-HPOVAppliance cmdlet to get the connected to information.

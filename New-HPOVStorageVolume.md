@@ -226,16 +226,16 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.String_
 
-        Storage Volume Template Name or URI 
+    Storage Volume Template Name or URI 
 _System.Management.Automation.PSCustomObject_
 
-        Storage Volume Template resource object
+    Storage Volume Template resource object
 
 #### OUTPUTS
 
 _System.Management.Automation.PSCustomObject_
 
-    Async create task
+Async create task
 
 
 #### RELATED LINKS
@@ -262,6 +262,7 @@ Create a 60GB private, thin provisioned volume named 'TestVol1' from the 'PoolR1
         
 PS C:\> $svt = Get-HPOVStorageVolumeTemplate SVT_120GB_R5
 PS C:\> $svt | New-HPOVStorageVolume testvol3 -capacity 90 | Wait-HPOVTaskComplete
+
 
 </pre>
 Create a 90GB volume named 'TestVol1', using the 'SVT_120GB_R5' Storage Volume Template, then wait for volume to be provisioned.

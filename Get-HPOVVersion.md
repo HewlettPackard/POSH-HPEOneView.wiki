@@ -60,7 +60,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Collections.SortedList_
 
-      The HP OneView PowerShell Library or Appliance version information.
+The HP OneView PowerShell Library or Appliance version information.
 
 
 #### RELATED LINKS
@@ -79,12 +79,12 @@ Get the HP OneView PowerShell library version
         
 PS C:\> Get-HPOVVersion -appliance
 Name                           Value
-   ----                           -----
-   applMajorVersion               1
-   applMinorVersion               10
-   applVersionInfo                1.10.03-103740
-   applXApiVersion                101
-   OneViewPowerShellLibrary       1.10.1314
+----                           -----
+applMajorVersion               1
+applMinorVersion               10
+applVersionInfo                1.10.03-103740
+applXApiVersion                101
+OneViewPowerShellLibrary       1.10.1314
 
 
 </pre>

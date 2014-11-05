@@ -116,7 +116,7 @@ _SecureString_
 
 #### OUTPUTS
 
-_3 files will be created:      • ca.pem - Appliance Root Certificate Authority     • cert.pem - Appliance managed rabbitmq_readonly user Public Key     • privateKey.pem - Appliance managed rabbitmq_readonly user Client Certificate_
+_3 files will be created:  • ca.pem - Appliance Root Certificate Authority • cert.pem - Appliance managed rabbitmq_readonly user Public Key • privateKey.pem - Appliance managed rabbitmq_readonly user Client Certificate_
 
 #### RELATED LINKS
 

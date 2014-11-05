@@ -16,7 +16,8 @@ Helper function to retrieve the Connection Template for a specific Network Set o
 
 #### DESCRIPTION
 
-Add the default connection information to the network set resource. 
+Add the default connection information to the network set resource.
+
 Note that the connection information is already included in objects returned from New-HPOVNetworkSet or Get-HPOVNetworkSet; this call is normally only needed when the network resource has been returned from a call to Send-HPOVRequest.
 
 #### PARAMETERS
@@ -59,7 +60,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-   Single Network Set
+Single Network Set
 
  
 _System.Array_
@@ -79,6 +80,7 @@ _The network set resources with included default connection information._
         
 PS C:\> $netset = Send-HPOVRequest /rest/network-sets/fbfd5640-552e-4f2c-818d-7c7c60837665
 PS C:\> Get-HPOVNetworkSetCTInfo $netset
+
 
 </pre>
 Get the network set resource & connection information for /rest/network-sets/fbfd5640-552e-4f2c-818d-7c7c60837665

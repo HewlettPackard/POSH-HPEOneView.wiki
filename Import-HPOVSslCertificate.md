@@ -78,6 +78,7 @@ Import the SSL certificate from the specific appliance.
 PS C:\> Connect-HPOVMgmt hpov.contoso.com Administrator MyP@ssword
 PS C:\> Import-HPOVSslCertificate 
 
+
 </pre>
 Import the SSL Certificate from the existing connection provided by the Connect-HPOVMgmt cmdlet.
 

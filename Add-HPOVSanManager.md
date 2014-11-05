@@ -211,7 +211,7 @@ Async task.
         
 PS C:\> $task = Add-HPOVSanManager -type BNA -hostanem BNA.contoso.com -username Administrator -password password -usessl
 PS C:\> Wait-HPOVTaskComplete $task
-                
+                        
 
 </pre>
 Add a new Brocade Network Advisor SAN Manager.

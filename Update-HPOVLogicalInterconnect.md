@@ -165,7 +165,7 @@ Single or Multiple async Update Task(s).
         
 PS C:\> $task = Update-HPOVLogicalInterconnect -name Encl1-LI
 PS C:\> Wait-HPOVTaskComplete $task
-	            
+		            
 
 </pre>
 Perform an update of the Encl1-LI Logical Interconnect.  Will be prompted for confirmation.
@@ -174,6 +174,7 @@ Perform an update of the Encl1-LI Logical Interconnect.  Will be prompted for co
         
 PS C:\> $task = Update-HPOVLogicalInterconnect -name Encl1-LI -confirm:$false
 PS C:\> Wait-HPOVTaskComplete $task
+
 
 </pre>
 Perform an update of the Encl1-LI Logical Interconnect.  Disable confirmation prompt.

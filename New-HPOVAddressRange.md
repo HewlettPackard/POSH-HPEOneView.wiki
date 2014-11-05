@@ -26,19 +26,19 @@ If you specify a Custom Range Type, you must specify a range of addresses no sma
 
 Custom Address Ranges must adhere to the following format rules:
 
-    * The MAC Address must be IEEE Compliant, and the format must be XH:XX:XX:XX:XX:XX,
-      where H must be 0, 2, 4, 6, 8, A, C or E.
+* The MAC Address must be IEEE Compliant, and the format must be XH:XX:XX:XX:XX:XX,
+where H must be 0, 2, 4, 6, 8, A, C or E.
 
-      Example:  12:22:33:44:55:00
+Example:  12:22:33:44:55:00
 
-    * The WWN Address must be IEEE compliant, and the format must be 10:00:XH:XX:XX:XX:XX:XX,
-      where H must be 0, 2, 4, 6, 8, A, C or E.
+* The WWN Address must be IEEE compliant, and the format must be 10:00:XH:XX:XX:XX:XX:XX,
+where H must be 0, 2, 4, 6, 8, A, C or E.
 
-      Example:  10:00:6C:9F:06:B0:00:00
+Example:  10:00:6C:9F:06:B0:00:00
 
-    * The Serial Number addresses must start with VCU, and cannot contain more than 10 characters total.
+* The Serial Number addresses must start with VCU, and cannot contain more than 10 characters total.
 
-      Example:  VCU1234567
+Example:  VCU1234567
 
 #### PARAMETERS
 
@@ -167,7 +167,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Newly created and assigned Address Pool Range resource object.
+Newly created and assigned Address Pool Range resource object.
 
 
 #### RELATED LINKS

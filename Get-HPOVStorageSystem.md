@@ -162,13 +162,13 @@ Ok       HP3Par_1 TXQ1020307    HP_3PAR 7200 NoDomain       28:11:00:02:AC:00:08
 
 [Credentials] Username Address
 ------------- -------- -------
-      3paradm  172.18.11.13
+        3paradm  172.18.11.13
 
 
 
 [Capacity] Status   Total    Allocated   Free
 ---------- ------   -------- ----------- -------
-   Ok       90.00TB  0.01TB      90.00TB
+    Ok       90.00TB  0.01TB      90.00TB
 
 
 
@@ -180,8 +180,8 @@ Ok       HP3Par_1 TXQ1020307    HP_3PAR 7200 NoDomain       28:11:00:02:AC:00:08
 
 [Host Ports] Status  Port    WWPN                    Expected Network Actual Network Port Group Name
 ------------ ------  ------- ----------------------- ---------------- -------------- ---------------
-     Ok      0:1:1   01:00:4A:2B:21:E1:00:11 Fabric A (DA)    Fabric A (DA)  Auto
-     Ok      0:2:2   01:02:4A:2B:21:E1:00:12 Fabric A (DA)    Fabric A (DA)  Auto        
+        Ok      0:1:1   01:00:4A:2B:21:E1:00:11 Fabric A (DA)    Fabric A (DA)  Auto
+        Ok      0:2:2   01:02:4A:2B:21:E1:00:12 Fabric A (DA)    Fabric A (DA)  Auto        
 
 
 </pre>

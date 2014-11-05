@@ -86,12 +86,12 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Unmanaged Device resource object.
+Single Unmanaged Device resource object.
 
  
 _System.Array_
 
-    Multiple Unmanaged Device resource objects.
+Multiple Unmanaged Device resource objects.
 
 
 #### RELATED LINKS

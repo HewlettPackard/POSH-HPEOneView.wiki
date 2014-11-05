@@ -56,7 +56,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Array_
 
-        Multiple SAN Manager resources 
+    Multiple SAN Manager resources 
 _System.Management.Automation.PSCustomObject_
 
     Single SAN Manager resource

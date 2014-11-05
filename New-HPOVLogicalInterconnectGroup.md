@@ -53,14 +53,14 @@ Required. The Logical Interconnect Group Name
 Required. A [System.Collections.Hashtable] value of each Interconnect Bay.  Accepted values are: 
 
   
-   * FlexFabric - HP VC FlexFabric 10Gb/24-Port Module 
-   * Flex10 - HP VC Flex-10 Enet Module 
-   * Flex1010D  - HP VC Flex-10/10D Module 
-   * Flex2040f8 - HP VC FlexFabric-20/40 F8 Module 
-   * VCFC20 - HP VC 8Gb 20-Port FC Module 
-   * VCFC24 - HP VC 8Gb 24-Port FC Module 
-   * FEX- Cisco Fabric Extender for HP BladeSystem 
-  
+ * FlexFabric - HP VC FlexFabric 10Gb/24-Port Module 
+ * Flex10 - HP VC Flex-10 Enet Module 
+ * Flex1010D  - HP VC Flex-10/10D Module 
+ * Flex2040f8 - HP VC FlexFabric-20/40 F8 Module 
+ * VCFC20 - HP VC 8Gb 20-Port FC Module 
+ * VCFC24 - HP VC 8Gb 24-Port FC Module 
+ * FEX- Cisco Fabric Extender for HP BladeSystem 
+ 		 
  E.g. @{1 = "Flex10";2 = "Flex10";3 = "FlexFabric";4 = "Flexfabric";5 = "";6 = "";7 = "";8 = "";} 
 
 
@@ -89,7 +89,7 @@ Required. A [System.Collections.Hashtable] value of each Interconnect Bay.  Acce
 
 Optional. The IGMP snooping feature allows interconnects to monitor the IGMP IP multicast membership activities and configure hardware Layer 2 switching behavior of multicast traffic to optimize network resource usage. Currently, only IGMP v1 and v2 (RFC 2236) are supported. 
 
-  
+ 		 
  Default value: Disabled 
 
 
@@ -118,10 +118,13 @@ Optional. The IGMP snooping feature allows interconnects to monitor the IGMP IP 
 
 Optional. The Group Membership Interval value, as specified by the IGMP v2 specification (RFC 2236). 
 
- For optimum network resource usage, set the timeout interval to match your network's multicast router settings. 
   
+ For optimum network resource usage, set the timeout interval to match your network's multicast router settings. 
+ 		 
  Data type:  Numeric; unit of measure is seconds 
+  
  Default value:  260 
+  
  Required: Yes, if IGMP snooping is enabled 
 
 
@@ -150,7 +153,9 @@ Optional. The Group Membership Interval value, as specified by the IGMP v2 speci
 
 Optional. When an uplink that was in standby mode becomes active, it can take several minutes for external Ethernet interconnects to recognize that the server blades can now be reached on this newly active connection. 
 
+  
  Enabling Fast MAC Cache Failover causes Ethernet packets to be transmitted on the newly active connection, which enables the external Ethernet interconnects to identify the new connection (and update their MAC caches). 
+  
  The transmission sequence is repeated a few times at the MAC refresh interval and completes in about 1 minute. 
   
  Default value:  Enabled 
@@ -181,8 +186,9 @@ Optional. When an uplink that was in standby mode becomes active, it can take se
 
 Optional. The time interval at which MAC caches are refreshed 
 
-  
+ 		 
  Data type:  Numeric; unit of measure is seconds 
+  
  Default value: 5 
 
 
@@ -269,9 +275,9 @@ Optional. Enables or disables network loop and pause flood protection.
 
 Optional. SNMP Settings in a nested hashtable format. 
 
-  
+ 		 
  Accepted properties (Property names and values are CasEsEnsitVE) 
-  
+ 		 
  readCommunity <String> 
  Enabled <Bool> 
  systemContact <String> 
@@ -284,7 +290,7 @@ Optional. SNMP Settings in a nested hashtable format.
  	|- enetTrapCategories <Array> (filter values: "PortStatus", "PortThresolds", "Other") 
  	|- fcTrapCategories <Array> (filter values: "PortStatus", "Other") 
  	|- vcmTrapCategories <Array> (filter values: "Legacy") 
-  
+ 		 
  E.g. $SNMP = @{readCommunity = "MyTr@p1"; enabled=$True; systemContact = "Network Admin"; snmpAccess = @("192.168.1.2/32","10.1.1.0/24");trapDestinations = @(@{trapDestination="myhost.local";communityString="MyTr@p2";trapFormat="snmpv1";trapSeverities=@("critical", "major", "minor", "warning", "normal", "info", "unknown");fcTrapCategories=@("PortStatus", "Other")},@{trapDestination="192.168.1.10";communityString="N3tw0rkTrap";trapFormat="snmpv1";trapSeverities=@("critical", "major", "minor", "warning", "normal", "info", "unknown");fcTrapCategories=@("Port status", "Other")})} 
 
 
@@ -343,13 +349,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Collections.Hashtable_
 
-        Hashtable containing Interconnect Bay layout and associated interconnect module.
+    Hashtable containing Interconnect Bay layout and associated interconnect module.
 
 #### OUTPUTS
 
 _System.Management.Automation.PSCustomObject_
 
-    Logical Interconnect Group creation async task
+Logical Interconnect Group creation async task
 
 
 #### RELATED LINKS

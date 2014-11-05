@@ -18,7 +18,7 @@ Restart an HP OneView appliance.
 
 This cmdlet will allow the administrator to restart/reboot the appliance.  Restarting the appliance will cause all users to be disconnected and all ongoing tasks to be interrupted.
 
-Only the Inrfrastructure (Full) Administrator may restart the appliance.
+Only the Infrastructure (Full) Administrator may restart the appliance.
 
 #### PARAMETERS
 
@@ -104,6 +104,7 @@ Generated error message
         
 PS C:\> Connect-HPOVMgmt appliance.contoso.com Administrator P@ssw0rd
 PS C:\> Restart-HPOVAppliance
+
 
 </pre>
 Restart the appliance

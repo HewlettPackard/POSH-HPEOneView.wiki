@@ -210,6 +210,7 @@ PS C:\> $netset.maximumBandwidth = 5000
 PS C:\> $netset.typicalBandwidth = 3000
 PS C:\> Set-HPOVNetworkSet $netset
 
+
 </pre>
 Modify "Set-1" to be maximum bandwidth of 5000.
  

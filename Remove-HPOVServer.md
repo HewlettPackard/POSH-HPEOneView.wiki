@@ -57,8 +57,7 @@ Aliases ['uri','name']
 Use to force-remove the server. 
 
   
- For example, if the server is gone or managed by a different appliance, force-remove will remove the 
- server from this appliance without needing to update the iLO. 
+ For example, if the server is gone or managed by a different appliance, force-remove will remove the server from this appliance without needing to update the iLO. 
 
 
 <table>
@@ -142,13 +141,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Management.Automation.PSCustomObject_
 
-        Provide the Server Resource Object
+    Provide the Server Resource Object
 
 #### OUTPUTS
 
 _System.Management.Automation.PSCustomObject_
 
-    Async removal task.
+Async removal task.
 
 
 #### RELATED LINKS
@@ -163,7 +162,7 @@ _System.Management.Automation.PSCustomObject_
         
 PS C:\> $task = Remove-HPOVServer -name "Server-1234" -force
 PS C:\> Wait-HPOVTaskComplete $task.uri
-                
+                        
 
 </pre>
 Force-remove the server specifed by name. Wait for remove to complete.

@@ -110,12 +110,12 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-      Single Server Hardware
+Single Server Hardware
 
  
 _System.Array_
 
-      Multiple Server Hardware
+Multiple Server Hardware
 
 
 #### RELATED LINKS

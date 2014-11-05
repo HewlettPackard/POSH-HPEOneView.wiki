@@ -178,7 +178,7 @@ Update async task.
         
 PS C:\> $task = Set-HPOVSanManager -name BNA.contoso.com -hostname bna.newdomain.com
 PS C:\> Wait-HPOVTaskComplete $task
-                
+                        
 
 </pre>
 Update the existing Brocade Network Advisor SAN Manager's hostname with the new value.

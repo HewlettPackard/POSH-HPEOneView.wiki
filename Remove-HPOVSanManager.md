@@ -106,13 +106,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Management.Automation.PSCustomObject_
 
-        Single SAN Manager resource object
+    Single SAN Manager resource object
 
 #### OUTPUTS
 
 _System.Management.Automation.PSCustomObject_
 
-   Removal async task resource
+Removal async task resource
 
 
 #### RELATED LINKS

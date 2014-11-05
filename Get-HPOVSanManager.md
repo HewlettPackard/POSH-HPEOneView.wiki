@@ -116,7 +116,7 @@ Name                        SAN Manager Type          Version  State Managed SAN
 ----                        ----------------          -------  ----- ------------         ---------------
 bna.contoso.com             Brocade Network Advisor   12.1.5.5 Ready {Fabric A, Fabric B} None
 Local Direct Attach Manager Direct Attach SAN Manager 1.0.0    Ready None                 None
-
+    
 
 </pre>
 Display all SAN Managers in a list.

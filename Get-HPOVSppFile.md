@@ -138,12 +138,12 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-      Single SPP resource object
+Single SPP resource object
 
  
 _System.Array_
 
-      Multiple SPP resource objects
+Multiple SPP resource objects
 
  
 _The firmware-baseline object or collection of firmware-baseline objects if no sppFile is provided in the command._

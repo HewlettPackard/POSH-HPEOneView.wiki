@@ -17,11 +17,11 @@ Retrieve Address Pool information.
 #### DESCRIPTION
 
 This cmdlet will get the avilable and configured Address Pools, and their associated Ranges from the appliance.  Currently, the appliance supports the following Address Pools:
-
-    * VMAC
-    * VWWN
-    * VSN
-
+    
+* VMAC
+* VWWN
+* VSN
+    
 You can specify one, some or all of the Pool types.  A Range switch is provided to include the associated Range objects.  A report switch is provided to display a report of each Address Pool type.
 
 #### PARAMETERS

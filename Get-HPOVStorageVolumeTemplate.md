@@ -24,7 +24,7 @@ Retrieve configured Storage Volume Template(s) from the appliance.
 
 Aliases [-name] 
 
-    OPTIONAL. The Storage Volume Template name. 
+ OPTIONAL. The Storage Volume Template name. 
 
 
 <table>

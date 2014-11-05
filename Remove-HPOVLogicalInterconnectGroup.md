@@ -134,7 +134,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.String_
 
-          Logical Interconnect Group Name or URI 
+    Logical Interconnect Group Name or URI 
 _System.Management.Automation.PSCustomObject_
 
     Logical Interconnect Group resource object
@@ -158,7 +158,7 @@ Removal Task.
         
 PS C:\> $task = HPOVLogicalInterconnectGroup -lig "My-LIG" -force
 PS C:\> Wait-HPOVTaskComplete $task.uri
-            
+		            
 
 </pre>
 Force-remove the logical interconnect group specifed by name. Wait for remove to complete.
@@ -167,6 +167,7 @@ Force-remove the logical interconnect group specifed by name. Wait for remove to
         
 PS C:\> $lig = Get-HPOVLogicalInterconnectGroup -name "My-LIG"
 PS C:\> Remove-HPOVLogicalInterconnectGroup $lig -confirm:$false
+
 
 </pre>
 Remove the logical interconnect group specifed by $lig. Disable confirmation prompt.

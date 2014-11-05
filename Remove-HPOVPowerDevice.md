@@ -134,13 +134,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Management.Automation.PSCustomObject_
 
-        Power Device (iPDU) Resource Object.
+    Power Device (iPDU) Resource Object.
 
 #### OUTPUTS
 
 _System.Management.Automation.PSCustomObject_
 
-    Async remove task.
+Async remove task.
 
 
 #### RELATED LINKS
@@ -155,7 +155,7 @@ _System.Management.Automation.PSCustomObject_
         
 PS C:\> $task = Remove-HPOVPowerDevice -powerDevice "iPDU16"
 PS C:\> Wait-HPOVTaskComplete $task.uri
-                
+                        
 
 </pre>
 Remove the power device specifed by name. Wait for remove to complete.

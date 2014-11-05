@@ -18,8 +18,7 @@ Retrieve Network Set resource(s).
 
 #### DESCRIPTION
 
-Retrieves a list of all Network Sets or just specific Networks Sets via a query if the name
-parameter is provided.  The Network Set output can be sent to a file using the exportFile parameter.
+Retrieves a list of all Network Sets or just specific Networks Sets via a query if the name parameter is provided.  The Network Set output can be sent to a file using the exportFile parameter.
 
 #### PARAMETERS
 
@@ -115,7 +114,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-      Single Network Set
+Single Network Set
 
  
 _System.Array_

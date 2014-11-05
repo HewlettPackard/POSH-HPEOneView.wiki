@@ -88,7 +88,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Boolean_
 
-    Returned boolean value after changing policy.
+Returned boolean value after changing policy.
 
 
 #### RELATED LINKS
@@ -109,6 +109,7 @@ PS C:\> Get-HPOVStorageVolumeTemplatePolicy
 True
 
 PS C:\> Set-HPOVStorageVolumeTemplatePolicy -disable
+
 
 </pre>
 Get the Storage Volume Template Global Policy setting, then disable it.

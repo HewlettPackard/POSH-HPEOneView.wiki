@@ -166,16 +166,16 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Management.Automation.PSCustomObject_
 
-        Firmware Baseline Object 
+    Firmware Baseline Object 
 _System.String_
 
-        Firmware Baseline Name
+    Firmware Baseline Name
 
 #### OUTPUTS
 
 _System.Object_
 
-    Firmware report.
+Firmware report.
 
 
 #### RELATED LINKS
@@ -190,7 +190,14 @@ _System.Object_
 PS C:\> Show-HPOVFirmwareReport
 
 </pre>
+Display a firmware report of all available resources currently managed by the appliance.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Show-HPOVFirmwareReport -Resource Enclosure -name "Encl1"
 
+</pre>
+Display a firmware report of the 'Encl1' Enclosure resource, and components (servers, interconnects and Onboard Administrators) currently managed by the appliance.
 
             
             

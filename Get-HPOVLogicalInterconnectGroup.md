@@ -86,7 +86,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-      A Logical Interconnect Group or collection of Logical Interconnect Groups.
+A Logical Interconnect Group or collection of Logical Interconnect Groups.
 
 
 #### RELATED LINKS

@@ -201,7 +201,7 @@ Return as many MAC Addresses allowed by the API for all Logical Interconnect res
 PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100 -list
 Done. 1 logical interconnect group(s) found.
 Done. 1 network resource(s) found.
-   
+    
 Enclosure Interconnect    Interface Address           Type    Network   VLAN
 --------- ------------    --------- -------           ----    -------   ----
 Encl1      interconnect 2 LAG 27    38:22:D6:35:5A:62 Learned VLAN100  30
@@ -213,7 +213,7 @@ Done. 3 mac table entry(ies) found.
 
 
 </pre>
-   Display all available MAC Addresses learned in 'VLAN100' network in all Logical Interconnect resources, and display in a formatted table.
+Display all available MAC Addresses learned in 'VLAN100' network in all Logical Interconnect resources, and display in a formatted table.
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         

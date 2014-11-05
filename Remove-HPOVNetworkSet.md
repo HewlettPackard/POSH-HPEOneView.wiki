@@ -24,7 +24,7 @@ Delete a network set and its corresponding default connection type.
 
 Aliases [-name, -uri] 
 
-   The network set object(s), name(s) or uri(s) to be deleted. 
+ The network set object(s), name(s) or uri(s) to be deleted. 
 
 
 <table>

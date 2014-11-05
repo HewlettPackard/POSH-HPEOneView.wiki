@@ -84,12 +84,12 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-    Single Resource
+Single Resource
 
  
 _System.Array_
 
-    Multiple Resources
+Multiple Resources
 
 
 #### RELATED LINKS
@@ -109,9 +109,11 @@ PS C:\> Get-HPOVManagedSan -list
 Name     State Status Network              Zoned Automated Zoning
 ----     ----- ------ -------              ----- ----------------
 Fabric A Ready OK     BNA Managed Fabric A Zoned             True
+Fabric B Ready OK     BNA Managed Fabric B Zoned             True
+        
 
 </pre>
-Fabric B Ready OK     BNA Managed Fabric B Zoned             True
+Display a list of the managed SAN Fabrics.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         

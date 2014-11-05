@@ -30,7 +30,7 @@ Create a new network resource, including its default connection type.  Network d
 
 Required object to provide a display name for the network being created. 
 
-    If specifying the -VlanRange parameter, this will become the Nework Name Prefix (i.e. 'VLAN' will become 'VLAN-[vlanid]'.) 
+ If specifying the -VlanRange parameter, this will become the Nework Name Prefix (i.e. 'VLAN' will become 'VLAN-[vlanid]'.) 
 
 
 <table>
@@ -361,8 +361,8 @@ Optional.  The time in seconds the appliance waits before reconnecting to a link
 Optional. Used for login balancing when logins are not distributed evenly over the Fibre Channel links (for example, when an uplink that was down becomes available). 
 
   
-    True: Login redistribution is initiated automatically when the link stability time expires. 
-    False: Login redistribution must be initiated manually. 
+ True: Login redistribution is initiated automatically when the link stability time expires. 
+ False: Login redistribution must be initiated manually. 
 
 
 <table>
@@ -472,7 +472,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Management.Automation.PSCustomObject_
 
-       ManagedSan resource object to be assigned to a Fibre Channel Network.
+    ManagedSan resource object to be assigned to a Fibre Channel Network.
 
 #### OUTPUTS
 

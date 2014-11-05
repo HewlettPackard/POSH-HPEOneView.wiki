@@ -24,7 +24,7 @@ This cmdlet supports creating Storage Volume Templates, which are then used to p
 
 Aliases [-name] 
 
-   Storage Volume Template name 
+ Storage Volume Template name 
 
 
 <table>
@@ -247,6 +247,7 @@ Create a new Storage Volume Template, setting the max size to 250GB, Thin Provis
         
 PS C:\> $storagePool = Get-HPOVStoragePool R5-CPG12
 PS C:\> $storageVolTemplate = New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -storagePool $storagePool -capacity 250 -shared
+
 
 </pre>
 Use the Get-HPOVStoragePool cmdlet to get the 'R5-CPG12' pool, and create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning and Shareable.

@@ -24,7 +24,7 @@ Removes an enclosure, its servers, and interconnects from appliance management
 
 Aliases [-name, -uri] 
 
-   The Enclosure object(s), name(s) or uri(s) to be removed from management. 
+ The Enclosure object(s), name(s) or uri(s) to be removed from management. 
 
 
 <table>
@@ -160,7 +160,7 @@ Removal task.
         
 PS C:\> $task = Remove-HPOVEnclosure -enclosure "Enclosure-1234" -force
 PS C:\> Wait-HPOVTaskComplete $task.uri
-                
+                        
 
 </pre>
 Force-remove the enclosure specifed by name. Wait for remove to complete.

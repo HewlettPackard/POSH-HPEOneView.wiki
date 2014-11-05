@@ -21,22 +21,22 @@ Create or Import a Server Profile
 #### DESCRIPTION
 
 This cmdlet is used to create or import an HP OneView Server Profile.
-
+			
 A server profile is the configuration for a server instance. Server profiles capture the entire server configuration in one place, enabling you to consistently replicate new server profiles and to rapidly modify them to reflect changes in your data center.
-
+        
 A server profile includes:
-
-    * Basic server identification information
-    * Connectivity settings for Ethernet networks, network sets, and Fibre Channel networks
-    * Firmware versions
-    * Local storage settings
-    * SAN storage settings
-    * BIOS settings
-    * Boot order
-    * Physical or virtual UUIDs, MAC addresses, and WWN addresses
-
+        
+* Basic server identification information
+* Connectivity settings for Ethernet networks, network sets, and Fibre Channel networks
+* Firmware versions
+* Local storage settings
+* SAN storage settings
+* BIOS settings
+* Boot order
+* Physical or virtual UUIDs, MAC addresses, and WWN addresses
+        
 You can create an unassigned server profile that serves as a template. Typically, you capture best-practice configurations in a server profile template, and then copy and deploy instances as individual server profiles. Similar to virtual machine (VM) templates, profiles enable you to create a provisioning baseline for server hardware types in an enclosure.
-
+        
 When you create a server profile, it is designated for a server hardware type and enclosure group (for server blades), whether the profile is assigned or unassigned.
 
 #### PARAMETERS
@@ -132,33 +132,33 @@ The network connections that are to be part of this new server profile.  This an
  [System.String]function - Ethernet or FibreChannel. 
  [System.String]networkUri - URI to the Network resource. 
  [System.String]portId - Auto or the specific Port ID. For FlexLOMs, the valid portId prefix will be "Flb", and Mezzanine would be "Mezz". 
-   						Ex. FlexNIC 1a interface would be "Flb 1:1a" 
-   						Ex. Mezzanine 2, FlexNIC 2c interface would be "Mezz 2:2c" 
+ 						Ex. FlexNIC 1a interface would be "Flb 1:1a" 
+ 						Ex. Mezzanine 2, FlexNIC 2c interface would be "Mezz 2:2c" 
  [System.Int32]requestedMpbs - Requested bandwidth in Mbps. 
  [System.Collections.Hashtable]boot - Nested Hashtable 
  @{ 
  [System.String]priority - Boot priority for this connection. Can be used with Ethernet or FC connections.  Allowed values: 
-   								 NotBootable 
-   								 Primary 
-   								 Secondary 
+ 									NotBootable 
+ 									Primary 
+ 									Secondary 
  [System.Array]targets - Array of FC boot targets (only 1 entry is allowed) 
-   			@( 
-   				[System.String]arrayWwpn - Target WWPN of storage array. 
-   				[System.String]lun - Boot LUN ID 
-   			 
-   			) 
+ 			@( 
+ 				[System.String]arrayWwpn - Target WWPN of storage array. 
+ 				[System.String]lun - Boot LUN ID 
+ 					 
+ 			) 
  } 
-   [System.String]macType - Allowed values: 
-   						 Physical 
-   						 UserDefined 
-   						 Virtual 
-   [System.String]mac - UserDefined MAC Address.  Required for custom MAC and FCoE WWPN addresses. 
-   [System.String]wwpnType - Allowed values: 
-   						 Physical 
-   						 UserDefined 
-   						 Virtual 
-   [System.String]wwpn - UserDefined WWPN Address 
-   [System.String]wwnn - UserDefined WWNN Address 
+ 		[System.String]macType - Allowed values: 
+ 							Physical 
+ 							UserDefined 
+ 							Virtual 
+ 		[System.String]mac - UserDefined MAC Address.  Required for custom MAC and FCoE WWPN addresses. 
+ 		[System.String]wwpnType - Allowed values: 
+ 							Physical 
+ 							UserDefined 
+ 							Virtual 
+ 		[System.String]wwpn - UserDefined WWPN Address 
+ 		[System.String]wwnn - UserDefined WWNN Address 
  } 
  ) 
   
@@ -407,7 +407,7 @@ Aliases [-boot]
 
 Boot Order settings to be managed. 
 
-  
+    
  Defines the order in which boot will be attempted on the available devices. For Gen7 and Gen8 server hardware the possible values are 'CD', 'Floppy', 'USB', 'HardDisk', and 'PXE'. 
   
  Default Boot Order: ‘CD’,’Floppy’,’USB’,’HardDisk’,’PXE’ 
@@ -642,14 +642,14 @@ Optional. Array of Storage Volume resources to attach.  Can be created by using 
  [System.Int]id - Valid Host LUN ID 0-254 
  [System.String]lunType - Auto or Manual 
  [System.String]volumeUri - URI to Storage Volume that has been created and not assigned to another 
-    Server Profile if it is a Private Volume. 
+ Server Profile if it is a Private Volume. 
  [System.String]volumeStoragePoolUri - URI to HP OneView managed Storage Pool 
  [System.String]volumeStorageSystemUri - URI to HP OneView managed Storage System 
  [System.Array]storagePaths - Array specifying the Profile FC Connection ID associated with the path 
-  to the attached volume, and if the path is enabled or disabled. 
+ to the attached volume, and if the path is enabled or disabled. 
  @( 
  [System.Int]connectionId - FC Connection ID.  If using New-HPOVProfileAttachVolume helper cmdlet, 
-    New-HPOVProfile will automatically determine the FC connection ID. 
+ New-HPOVProfile will automatically determine the FC connection ID. 
  [System.Boolean]isEnabled - Enable or disable the path 
  ) 
  } 

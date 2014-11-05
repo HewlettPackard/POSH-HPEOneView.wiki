@@ -144,7 +144,7 @@ Name [Device Name]         Provisioned Type  Sharing RAID  Allocated Provisioned
 Boot Vol 1 [BootVol1]      Thin              Private RAID5 0.03GB    60.00GB      FC_NO_DN (ThreePAR7200-2870) Profile Template 1   OK      
 Boot Vol 1 (1) [BootVol11] Thin              Private RAID5 0.03GB    60.00GB      FC_NO_DN (ThreePAR7200-2870) Profile Template 2   OK      
 Shared Vol 1 [SharedVol1]  Thin              Shared  RAID5 0.03GB    250.00GB     FC_NO_DN (ThreePAR7200-2870) {Profile Template 1, OK      
-                                                                                                                Profile Template 2}
+                                                                                                                        Profile Template 2}
 
 </pre>
 Generate list of storage volumes OneView is managing, and their properties.
