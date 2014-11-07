@@ -114,7 +114,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Collections.Hashtable_
 
-   New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
+New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
 
 
 #### RELATED LINKS

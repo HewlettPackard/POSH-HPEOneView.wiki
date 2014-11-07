@@ -58,7 +58,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-      Formatted table of Server Profile Connections.
+Formatted table of Server Profile Connections.
 
 
 #### RELATED LINKS
@@ -75,7 +75,7 @@ serverProfile   portId    cid networkType macAddress        wwpn             boo
 -------------   --------  --- ----------- ----------        ----             ----      ----------- ---                     
 test            Flb 1:1-a   1 Ethernet    36:37:6B:90:00:08 1000378079e00011 Primary                  
 test            Flb 1:1-b   2 Ethernet    36:37:6B:90:00:06 1000378079e0000d Secondary                
-
+        
 
 </pre>
 List Server Profile connections for Test.

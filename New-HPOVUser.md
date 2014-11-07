@@ -105,12 +105,12 @@ Full name for the user
 An array list of roles to assign the user to.  Allowed values are: 
 
   
-    * Infrastructure Administrator 
-    * Read Only 
-    * Backup Administrator 
-    * Network Administrator 
-    * Server Administrator 
-    * Storage Administrator 
+ * Infrastructure Administrator 
+ * Read Only 
+ * Backup Administrator 
+ * Network Administrator 
+ * Server Administrator 
+ * Storage Administrator 
 
 
 <table>

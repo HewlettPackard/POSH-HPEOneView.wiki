@@ -84,12 +84,12 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-      Single User resource.
+Single User resource.
 
  
 _System.Array_
 
-      Multiple User resourses, or formatted table displaying a report of user accounts.
+Multiple User resourses, or formatted table displaying a report of user accounts.
 
  
 _User Account Information_

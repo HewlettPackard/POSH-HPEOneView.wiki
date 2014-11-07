@@ -102,7 +102,7 @@ Using LDAP (i.e. OpenLDAP), which sets the authProtocol to LDAP and userNameFiel
 
  `-RootDN <String>`
 
-Aliases ['root'] 
+Aliases [-root] 
 
  Directory Base DN (E.g. dc=domian,dc=local) 
 
@@ -192,7 +192,7 @@ Array of Directory Servers and their settings.  Must include the following:
 
  `-Username <String>`
 
-Aliases ['u','user'] 
+Aliases [-u, -user] 
 
  Directory Username to authenticate with. 
 
@@ -220,7 +220,7 @@ Aliases ['u','user']
 
  `-Password <SecureString>`
 
-Aliases ['p', 'pass'] 
+Aliases [-p, -pass] 
 
  Directory Username password. 
 
@@ -254,7 +254,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Security.SecureString_
 
-       Account Password that will be used to validate the directory.
+    Account Password that will be used to validate the directory.
 
 #### OUTPUTS
 
@@ -277,6 +277,7 @@ PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Certificate C:\d
 PS C:\> $ServerB = New-HPOVLdapServer -Name serverb.domain.com -Certificate C:\dir\serverb.cer
 PS C:\> New-HPOVLdap -name Domain1 -AD -rootdn 'dc=domain,dc=com' -SearchContext 'ou=admins,ou=contoso' -servers @($ServerA,$ServerB)
 
+
 </pre>
 Add a new directory with two directory servers.
  
@@ -286,6 +287,7 @@ PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Certificate C:\d
 PS C:\> $ServerB = New-HPOVLdapServer -Name serverb.domain.com -Certificate C:\dir\serverb.cer
 PS C:\> $password = ConvertTo-SecureString -asplaintext "password123890" -force
 PS C:\> New-HPOVLdap -name Domain1 -AD -rootdn 'dc=domain,dc=com' -SearchContext 'ou=admins,ou=contoso+ou=groups,ou=contoso' -servers @($ServerA,$ServerB) -user Administrator -password $password
+
 
 </pre>
 Create and validate a new Directory with multiple Search Contexts.

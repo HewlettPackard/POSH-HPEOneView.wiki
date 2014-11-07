@@ -114,7 +114,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Array_
 
-   Formatted table displaying configured directory groups.
+Formatted table displaying configured directory groups.
 
 
 #### RELATED LINKS

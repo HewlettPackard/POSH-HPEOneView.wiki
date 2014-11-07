@@ -105,12 +105,12 @@ OPTIONAL. Updated Full Name of the User Account.
 An array list of roles to assign the user to.  Allowed values are: 
 
   
-    * Infrastructure Administrator 
-    * Read Only 
-    * Backup Administrator 
-    * Network Administrator 
-    * Server Administrator 
-    * Storage administrator 
+ * Infrastructure Administrator 
+ * Read Only 
+ * Backup Administrator 
+ * Network Administrator 
+ * Server Administrator 
+ * Storage administrator 
 
 
 <table>

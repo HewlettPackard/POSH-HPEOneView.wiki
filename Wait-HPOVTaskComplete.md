@@ -17,9 +17,9 @@ Wait for a task to complete.
 #### DESCRIPTION
 
 HP OneView utilizes a task subsystem for operations that will take longer than 200ms, and will execute them Asyncrounously.  An async task resource object is created and returned to the caller once the request has passed validation.
-
+        
 This blocking cmdlet assists a caller with monitoring a specific task resource, and will wait for the given task to "complete" (get to a terminal state, including error) or timeout.  The cmdlet accepts either the task URI or resource object via pipeline.  
-
+        
 Once the task is no longer in a running state, the cmlet will return the task resource object.  The caller should examine the taskState property/key for the final task status.
 
 #### PARAMETERS
@@ -110,6 +110,7 @@ The finished Task object that includes the task result.
 PS C:\> Wait-HPOVTaskComplete /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
 PS C:\> Waiting for task to complete...Task completed successfully!
 
+
 </pre>
 Wait for task to complete.
  
@@ -118,6 +119,7 @@ Wait for task to complete.
 PS C:\> Wait-HPOVTaskComplete $task -timeout (New-TimeSpan -minute 10)
 PS C:\> Waiting for task to complete...Task completed successfully!
 
+
 </pre>
 Wait for task to complete, modifying the default timeout to 10 minutes.
  
@@ -125,6 +127,7 @@ Wait for task to complete, modifying the default timeout to 10 minutes.
         
 PS C:\> $svr = Get-HPOVServer "ServerA"
 PS C:\> $taskResults = New-HPOVProfile -name "Profile 1" -server $svr | Wait-HPOVTaskComplete
+
 
 </pre>
 Retreive the server details for ServerA, create a Server Profile and pass via pipeline the task resource object.

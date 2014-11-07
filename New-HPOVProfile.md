@@ -739,7 +739,7 @@ Aliases [-odd]
 In a server profile, the Affinity control sets the remove-and-replace behavior for blade servers. If you apply a server profile to a blade server and the server is subsequently removed from the device bay, the Affinity setting controls whether the server profile is reapplied when you insert a server blade into the empty bay. Server profiles for rack servers do not have affinity. 
 
   
- Accepted values are either 'DeviceBay' or 'DeviceBay+SH'.  Default is 'DeviceBay'. 
+ Accepted values are either 'Bay' or 'BayAndServer'.  Default is 'Bay'. 
 
 
 <table>
@@ -755,7 +755,7 @@ In a server profile, the Affinity control sets the remove-and-replace behavior f
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>DeviceBay </td></tr>
+<td>Bay </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

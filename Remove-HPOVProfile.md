@@ -48,10 +48,7 @@ The server profile object(s), name(s) or URI(s) to be removed.
 
  `-force [<SwitchParameter>]`
 
-Set to force-delete the profile.   
-
- For example, force-remove will successfully remove the profile,  
- even when connectivity has been lost to the server or enclosure. 
+Set to force-delete the profile.  For example, force-remove will successfully remove the profile, even when connectivity has been lost to the server or enclosure. 
 
 
 <table>
@@ -160,7 +157,7 @@ A task resource that can be monitored for status of the profile deletion.
         
 PS C:\> $task = Remove-HPOVProfile -profile "Profile6"
 PS C:\> Wait-HPOVTaskComplete $task.uri
-            
+		            
 
 </pre>
 Remove the profile specifed by name. Wait for remove to complete.

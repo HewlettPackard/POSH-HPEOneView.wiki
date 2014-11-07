@@ -22,7 +22,7 @@ Remove authentication Directory from the appliance. Can provide Directory Name o
 
 `-Directory <Object>`
 
-Aliases ['d'] 
+Aliases [-d] 
 
  Configured authentication Directory Name or Object. 
 

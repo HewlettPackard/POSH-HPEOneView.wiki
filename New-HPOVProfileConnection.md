@@ -153,7 +153,7 @@ Optional. Identifies the port (FlexNIC) used for this connection. The port can b
 
 Optional. Requested bandwidth (in Mbps) to be used for this connection. 
 
-  
+ 	 
  Default: 2500 
 
 
@@ -286,7 +286,7 @@ Requested WWPN address of the connection.
 
 Specify to configure bootable settings. 
 
-  
+ 	 
  Default: False 
 
 
@@ -419,6 +419,7 @@ Returns a connection object which may be used during profile creation with the N
 PS C:\> $net41 = Get-HPOVNetwork "Net-41"
 PS C:\> $con41 = New-HPOVProfileConnection 1 Ethernet $net41
 
+
 </pre>
 Create a Network Connection ID 1, that is assigned to Net41 network, with Auto Port assignment.
  
@@ -434,6 +435,7 @@ Create a Network Connection ID 1, that is assigned to Net41 network, with Auto P
 PS C:\> $net42 = Get-HPOVNetwork "Net-42"
 PS C:\> $con42 = New-HPOVProfileConnection -connectionId 2 -connectionType Ethernet -network $net42 -bootable -priority Primary
 
+
 </pre>
 Create a Server Profile Connection ID 2, assigned to Net42 that is PXE Primary bootable.
  
@@ -442,6 +444,7 @@ Create a Server Profile Connection ID 2, assigned to Net42 that is PXE Primary b
 PS C:\> $FabricA = Get-HPOVNetwork "Fabric A"
 PS C:\> $conFabricA = New-HPOVProfileConnection -connectionId 3 -connectionType FibreChannel -network $FabricA -bootable -priority Primary -arrayWwpn '20:21:00:02:AC:00:15:2C' -lun 1
 
+
 </pre>
 Create a Server Profile Connection ID 3, assigned to Fabric A that is FC BfS Primary bootable.
  
@@ -449,6 +452,7 @@ Create a Server Profile Connection ID 3, assigned to Fabric A that is FC BfS Pri
         
 PS C:\> $net41 = Get-HPOVNetwork "Net-41"
 PS C:\> $con41 = New-HPOVProfileConnection -connectionId 1 -connectionType Ethernet -network $net41 -userdefined -mac 11:22:33:44:55:66
+
 
 </pre>
 Create a Network Connection ID 1, that is assigned to Net41 network, with Auto Port assignment and custom MAC Address.

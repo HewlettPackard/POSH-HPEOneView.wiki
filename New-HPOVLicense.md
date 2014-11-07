@@ -86,7 +86,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-      The License resource just added to the apliance.
+The License resource just added to the apliance.
 
 
 #### RELATED LINKS

@@ -125,16 +125,16 @@ Aliases [-Category]
 The state of the task resource a to be returned. May be one of the following strings: 
 
   
- * Unknown 
- * New 
- * Running 
- * Suspended 
- * Terminated 
- * Killed 
- * Completed 
- * Error 
- * Warning 
-  
+ 	* Unknown 
+ 	* New 
+ 	* Running 
+ 	* Suspended 
+ 	* Terminated 
+ 	* Killed 
+ 	* Completed 
+ 	* Error 
+ 	* Warning 
+ 	 
  All states will match if omitted.  All tasks will be returned if both names and state are omitted. 
 
 
@@ -268,23 +268,23 @@ Name                     State                    Resource                      
 BACKGROUND_REFRESH       Completed                ThreePAR7200-4446                             100 9/17/2014 11:39:19 PM    9/17/2014 11:39:21 PM
 BACKGROUND_REFRESH       Completed                ThreePAR7200-4564                             100 9/17/2014 11:34:14 PM    9/17/2014 11:34:18 PM
 Add                      Completed                HP Service Pack for                           100 9/17/2014 9:13:54 PM     9/17/2014 9:27:29 PM
-                                                  ProLiant
+                                                    ProLiant
 Create                   Completed                profile 55                                    100 9/17/2014 6:28:22 PM     9/17/2014 6:28:24 PM
 Update                   Completed                profile2                                      100 9/17/2014 6:02:39 PM     9/17/2014 6:02:40 PM
 Create                   Completed                Copy of profile 1                             100 9/17/2014 6:02:20 PM     9/17/2014 6:02:21 PM
 Create                   Completed                profile4                                      100 9/17/2014 5:59:38 PM     9/17/2014 5:59:40 PM
 Create                   Completed                profile3                                      100 9/17/2014 5:57:43 PM     9/17/2014 5:57:45 PM
 Create                   Error                    Unable to create                              100 9/17/2014 5:55:10 PM     9/17/2014 5:55:10 PM
-                                                  storage volume
-                                                  attachment for the
-                                                  volume /rest/storage-vol
-                                                  umes/7F32DFA8-FBF4-480C-
-                                                  BA83-40A3288BDA60.
+                                                    storage volume
+                                                    attachment for the
+                                                    volume /rest/storage-vol
+                                                    umes/7F32DFA8-FBF4-480C-
+                                                    BA83-40A3288BDA60.
 Create                   Error                    profile2                                      100 9/17/2014 5:55:08 PM     9/17/2014 5:55:13 PM
-
-
+        
+        
 Done. 10 task resource(s) found.
-
+        
 
 </pre>
 Display formatted table of the 10 most recent tasks.
