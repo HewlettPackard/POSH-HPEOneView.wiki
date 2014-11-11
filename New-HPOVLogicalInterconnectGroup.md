@@ -1,6 +1,6 @@
-﻿<a name="1.10"></a>
+﻿<a name="110"></a>
 
-### <u>HP OneView 1.10 Library</u>
+### <u>HP OneView 110 Library</u>
 
 #### NAME
 
@@ -12,9 +12,9 @@ Create new Logical Interconnect Group.
 
 #### SYNTAX
 
-<pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [[-enableIgmpSnooping] &lt;Boolean&gt;] [[-igmpIdleTimeoutInterval] &lt;Int32&gt;] [[-enableFastMacCacheFailover] &lt;Boolean&gt;] [[-macRefreshInterval] &lt;Int32&gt;] [[-enableNetworkLoopProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Hashtable&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [[-enableIgmpSnooping] &lt;Boolean&gt;] [[-igmpIdleTimeoutInterval] &lt;Int32&gt;] [[-enableFastMacCacheFailover] &lt;Boolean&gt;] [[-macRefreshInterval] &lt;Int32&gt;] [[-enableNetworkLoopProtection] &lt;Boolean&gt;] [[-enablePauseFloodProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Hashtable&gt;] [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVLogicalInterconnectGroup [[-Name] &lt;String&gt;] [[-Bays] &lt;Hashtable&gt;] [[-enableIgmpSnooping] &lt;Boolean&gt;] [[-igmpIdleTimeoutInterval] &lt;Int32&gt;] [[-enableFastMacCacheFailover] &lt;Boolean&gt;] [[-macRefreshInterval] &lt;Int32&gt;] [[-enableNetworkLoopProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Hashtable&gt;] [-Import] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLogicalInterconnectGroup [-Import] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -22,7 +22,7 @@ This cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 
 #### PARAMETERS
 
-`-Name [<String>]`
+`-Name <String>`
 
 Required. The Logical Interconnect Group Name 
 
@@ -34,7 +34,7 @@ Required. The Logical Interconnect Group Name
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>false</td></tr>
+<td>true</td></tr>
 <tr>
 <td>Position?</td>
 <td>1</td></tr>
@@ -48,7 +48,7 @@ Required. The Logical Interconnect Group Name
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Bays [<Hashtable>]`
+ `-Bays <Hashtable>`
 
 Required. A [System.Collections.Hashtable] value of each Interconnect Bay.  Accepted values are: 
 
@@ -71,7 +71,7 @@ Required. A [System.Collections.Hashtable] value of each Interconnect Bay.  Acce
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>false</td></tr>
+<td>true</td></tr>
 <tr>
 <td>Position?</td>
 <td>2</td></tr>
@@ -80,7 +80,7 @@ Required. A [System.Collections.Hashtable] value of each Interconnect Bay.  Acce
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByValue)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -215,23 +215,9 @@ Optional. The time interval at which MAC caches are refreshed
 
  `-enableNetworkLoopProtection [<Boolean>]`
 
-Optional. Enables or disables network loop and pause flood protection. 
+Aliases [-LoopProtect] 
 
-  
- Pause flood protection: 
-  
- Ethernet switch interfaces use pause frame based flow control mechanisms to control data flow. When a pause frame is received on a flow control enabled interface, the transmit operation is stopped for the pause duration specified in the pause frame. All other frames destined for this interface are queued up. If another pause frame is received before the previous pause timer expires, the pause timer is refreshed to the new pause duration value. If a steady stream of pause frames is received for extended periods of time, the transmit queue for that interface continues to grow until all queuing resources are exhausted. This condition severely impacts the switch operation on other interfaces. In addition, all protocol operations on the switch are impacted because of the inability to transmit protocol frames. Both port pause and priority-based pause frames can cause the same resource exhaustion condition. 
-  
- VC interconnects provide the ability to monitor server downlink ports for pause flood conditions and take protective action by disabling the port. The default polling interval is 10 seconds and is not customer configurable. The SNMP agent supports trap generation when a pause flood condition is detected or cleared. 
-  
- This feature operates at the physical port level. When a pause flood condition is detected on a Flex-10 physical port, all Flex-10 logical ports associated with physical ports are disabled. When the pause flood protection feature is enabled, this feature detects pause flood conditions on server downlink ports and disables the port. The port remains disabled until an administrative action is taken. The administrative action involves the following steps: 
-  
- 1. Resolve the issue with the NIC on the server causing the continuous pause generation. This might include updating the NIC firmware and device drivers. 
-  
- Rebooting the server might not clear the pause flood condition if the cause of the pause flood condition is in the NIC firmware. In this case, the server must be completely disconnected from the power source to reset the NIC firmware. 
-  
- 2. Re-enable the disabled ports on the VC interconnect modules. 
-  
+ Optional. Enables or disables network loop protection. 
   
  Network loop protection: 
   
@@ -261,6 +247,50 @@ Optional. Enables or disables network loop and pause flood protection.
 <tr>
 <td>Position?</td>
 <td>7</td></tr>
+<tr>
+<td>Default value</td>
+<td>True </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-enablePauseFloodProtection [<Boolean>]`
+
+Aliases [-PauseProtect] 
+
+ Optional. Enables or disables pause flood protection. 
+  
+ Pause flood protection: 
+  
+ Ethernet switch interfaces use pause frame based flow control mechanisms to control data flow. When a pause frame is received on a flow control enabled interface, the transmit operation is stopped for the pause duration specified in the pause frame. All other frames destined for this interface are queued up. If another pause frame is received before the previous pause timer expires, the pause timer is refreshed to the new pause duration value. If a steady stream of pause frames is received for extended periods of time, the transmit queue for that interface continues to grow until all queuing resources are exhausted. This condition severely impacts the switch operation on other interfaces. In addition, all protocol operations on the switch are impacted because of the inability to transmit protocol frames. Both port pause and priority-based pause frames can cause the same resource exhaustion condition. 
+  
+ VC interconnects provide the ability to monitor server downlink ports for pause flood conditions and take protective action by disabling the port. The default polling interval is 10 seconds and is not customer configurable. The SNMP agent supports trap generation when a pause flood condition is detected or cleared. 
+  
+ This feature operates at the physical port level. When a pause flood condition is detected on a Flex-10 physical port, all Flex-10 logical ports associated with physical ports are disabled. When the pause flood protection feature is enabled, this feature detects pause flood conditions on server downlink ports and disables the port. The port remains disabled until an administrative action is taken. The administrative action involves the following steps: 
+  
+ 1. Resolve the issue with the NIC on the server causing the continuous pause generation. This might include updating the NIC firmware and device drivers. 
+  
+ Rebooting the server might not clear the pause flood condition if the cause of the pause flood condition is in the NIC firmware. In this case, the server must be completely disconnected from the power source to reset the NIC firmware. 
+  
+ 2. Re-enable the disabled ports on the VC interconnect modules. 
+  
+ Default value: Enabled 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>8</td></tr>
 <tr>
 <td>Default value</td>
 <td>True </td></tr>
@@ -304,7 +334,7 @@ Optional. SNMP Settings in a nested hashtable format.
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>8</td></tr>
+<td>9</td></tr>
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>

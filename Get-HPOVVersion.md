@@ -1,6 +1,6 @@
-﻿<a name="1.10"></a>
+﻿<a name="110"></a>
 
-### <u>HP OneView 1.10 Library</u>
+### <u>HP OneView 110 Library</u>
 
 #### NAME
 
@@ -12,7 +12,9 @@ Display library component versions.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVVersion [[-CheckOnline] &lt;SwitchParameter&gt;] [[-ReleaseNotes] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,6 +27,58 @@ Display either the HP OneView PowerShell library or appliance version.  Displayi
 Aliases [-appliance] 
 
  Include the appliance version. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-CheckOnline [<SwitchParameter>]`
+
+Check for newer library version on Github. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-ReleaseNotes [<SwitchParameter>]`
+
+Display the Release Notes of the latest version if newer than what is currently installed. 
 
 
 <table>
