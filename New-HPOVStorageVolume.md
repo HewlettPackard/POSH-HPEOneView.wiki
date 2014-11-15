@@ -12,13 +12,13 @@ Create a Storage Volume resource.
 
 #### SYNTAX
 
-<pre><code>New-HPOVStorageVolume [-volumeName] &lt;String&gt; [[-description] &lt;String&gt;] [-poolName] &lt;String&gt; [-capacity] &lt;Int64&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVStorageVolume [-volumeName] &lt;String&gt; [[-description] &lt;String&gt;] [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;String&gt;] [-capacity] &lt;Int64&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code>New-HPOVStorageVolume [-volumeName] &lt;String&gt; [-VolumeTemplate] &lt;Object&gt; [[-capacity] &lt;Int64&gt;] [[-shared] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
-This cmdlet will display all or a specific storage volumes created on the HP OneView appliance.  A specific storage volume can be searched for by using the Name.  Use the List switch to display a report of the requested volume(s).
+This cmdlet will help create a Storage Volume resource on a managed Storage System.  The volume can be created by specifying the Storage Pool or an existing Storage Volume Template.  When the Storage Pool name is not unique, you can either use the -StorageSystem parameter, or pass via the pipeline the Storage Pool from Get-HPOVStoragePool.
 
 If the Storage Volume Template Global Policy is enabled, a valid Storage Volume Template must be provided.
 
@@ -78,6 +78,60 @@ Optional. Provide a description for the volume.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
+ `-StoragePool <Object>`
+
+Aliases [-pool, -PoolName] 
+
+ Required. Storage Pool URI, name or resource object. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-StorageSystem [<String>]`
+
+Optional. When the Storage Pool name is not unique, specify the Storage System name the pool is managed/associate with. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
  `-VolumeTemplate <Object>`
 
 Aliases [-template, -svt] 
@@ -96,34 +150,6 @@ Aliases [-template, -svt]
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>true (ByValue)</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-poolName <String>`
-
-Aliases [-pool] 
-
- Required. Storage Pool name. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>true</td></tr>
-<tr>
-<td>Position?</td>
-<td>3</td></tr>
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>
@@ -226,10 +252,10 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.String_
 
-    Storage Volume Template Name or URI 
+    Storage Pool Name or URI 
 _System.Management.Automation.PSCustomObject_
 
-    Storage Volume Template resource object
+    Storage Pool resource object
 
 #### OUTPUTS
 
@@ -260,9 +286,29 @@ Create a 60GB private, thin provisioned volume named 'TestVol1' from the 'PoolR1
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> $svt = Get-HPOVStorageVolumeTemplate SVT_120GB_R5
-PS C:\> $svt | New-HPOVStorageVolume testvol3 -capacity 90 | Wait-HPOVTaskComplete
+PS C:\> Get-HPOVStoragePool PoolR1 | New-HPOVStorageVolume -name TestVol1 PoolR1 -Size 60
 
+</pre>
+Get the 'PoolR1' Storage Pool resource and pipe it to create a 60GB private, thin provisioned volume named 'TestVol1'.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> Get-HPOVStoragePool PoolR1 -StorageSystem 3ParSys1 | New-HPOVStorageVolume -name TestVol1 -Size 60
+
+</pre>
+Get the 'PoolR1' Storage Pool resource and pipe it to create a 60GB private, thin provisioned volume named 'TestVol1'.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> New-HPOVStorageVolume -name TestVol1 -StoragePool PoolR1 -StorageSystem 3ParSys1 -Size 60
+
+</pre>
+Create a 60GB private, thin provisioned volume named 'TestVol1' from the 'PoolR1' Storage Pool resource that is managed by '3ParSys1'.
+ 
+<pre>-------------------------- EXAMPLE 5 --------------------------
+        
+PS C:\> $svt = Get-HPOVStorageVolumeTemplate SVT_120GB_R5
+PS C:\> $New-HPOVStorageVolume testvol3 -volumetemplate $svt -capacity 90 | Wait-HPOVTaskComplete
 
 </pre>
 Create a 90GB volume named 'TestVol1', using the 'SVT_120GB_R5' Storage Volume Template, then wait for volume to be provisioned.
