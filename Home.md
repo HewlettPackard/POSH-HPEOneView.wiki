@@ -26,11 +26,11 @@ Table 2. HP OneView POSH Library | Command
 
 There are 5 primary CMDLETs to interact with the HP OneView appliance:
 
-* Connect-HPOVMgmt
-* Send-HPOVRequest
-* New-HPOVResource
-* Set-HPOVResource
-* Remove-HPOVResource
+* <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Connect-HPOVMgmt</a>
+* <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Send-HPOVRequest</a>
+* <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">New-HPOVResource</a>
+* <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Set-HPOVResource</a>
+* <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Remove-HPOVResource</a>
 
 The Connect-HPOVmgmt CMDLET will authenticate you to the requested appliance. From there, a sessionID is stored in your PowerShell runtime environment that other CMDLETs will use.
 
