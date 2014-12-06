@@ -34,7 +34,7 @@ There are 5 primary CMDLETs to interact with the HP OneView appliance:
 
 The `Connect-HPOVMgmt` CMDLET will authenticate you to the requested appliance. From there, a variable `$ciMgmtSessionId` (Type `[PSCustomObject]`) is created in your PowerShell runtime environment that other CMDLETs will use.  This object contains a property called `sessionId` which contains the authenticated users REST API session token that the internal `RestClient` function uses to add the required `auth` HTTP header.
 
-Once completed, you can either close out of your PowerShell console, or issue the Disconnect-HPOVmgmt CMDLET to terminate your session, and return you back to your PowerShell consoles prior state.
+Once completed, you can either close out of your PowerShell console, or issue the `Disconnect-HPOVMgmt` CMDLET to terminate your session, and return you back to your PowerShell consoles prior state.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
