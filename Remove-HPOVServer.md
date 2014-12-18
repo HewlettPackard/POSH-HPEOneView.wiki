@@ -1,5 +1,10 @@
-﻿<a name="110"></a>
 
+<a name="top"></a>
+
+#### <a href="#110">Library Version 1.10</a>
+#### <a href="#120">Library Version 1.20</a>
+
+<a name="110"></a>
 ### <u>HP OneView 110 Library</u>
 
 #### NAME
@@ -196,4 +201,206 @@ Search for all rackmount servers and remove them from appliance.
             
 ***
 <div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="120"></a>
+### <u>HP OneView 120 Library</u>
+
+#### NAME
+
+Remove-HPOVServer
+
+#### SYNOPSIS
+
+Remove a rackmount server from the appliance.
+
+#### SYNTAX
+
+<pre><code>Remove-HPOVServer [-server] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Removes a physical server object from appliance management.
+
+The server object can be specified by its name or its full URI on the appliance by using the -nameOrUri parameter. It can also be supplied as an object by using the -resource parameter the object variable can be piped to Remove-HPOVServer.
+
+Blade servers can only be removed by removing the enclosure, of phyhsically removing the blade from the enclosure.
+
+#### PARAMETERS
+
+`-server <Object>`
+
+Aliases ['uri','name'] 
+
+ The Server object(s), name(s) or uri(s) to be removed from management. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-force [<SwitchParameter>]`
+
+Use to force-remove the server. 
+
+  
+ For example, if the server is gone or managed by a different appliance, force-remove will remove the 
+ server from this appliance without needing to update the iLO. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-WhatIf [<SwitchParameter>]`
+
+ 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-Confirm [<SwitchParameter>]`
+
+ 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+        Provide the Server Resource Object
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Async removal task.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
+* [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVServer) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> $task = Remove-HPOVServer -name "Server-1234" -force
+PS C:\> Wait-HPOVTaskComplete $task.uri
+                
+
+</pre>
+Force-remove the server specifed by name. Wait for remove to complete.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> $server = Get-HPOVServer -name "Server-1234"
+PS C:\> Remove-HPOVServer $server -confirm:$false
+
+
+</pre>
+Remove the server specifed by $server. Disable confirmation prompt.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $server = Get-HPOVServer -name "Server-1234"
+PS C:\> Remove-HPOVServer $server -confirm:$false -force
+
+
+</pre>
+Remove the server specifed by $server. Disable confirmation prompt, and force remove the server.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> Get-HPOVServer | Remove-HPOVServer
+
+</pre>
+Search for all rackmount servers and remove them from appliance.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+
 

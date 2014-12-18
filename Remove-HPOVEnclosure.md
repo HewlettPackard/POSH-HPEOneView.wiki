@@ -1,5 +1,10 @@
-﻿<a name="110"></a>
 
+<a name="top"></a>
+
+#### <a href="#110">Library Version 1.10</a>
+#### <a href="#120">Library Version 1.20</a>
+
+<a name="110"></a>
 ### <u>HP OneView 110 Library</u>
 
 #### NAME
@@ -185,4 +190,194 @@ Search for all enclosures and remove them from appliance.
             
 ***
 <div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="120"></a>
+### <u>HP OneView 120 Library</u>
+
+#### NAME
+
+Remove-HPOVEnclosure
+
+#### SYNOPSIS
+
+Removes an enclosure and associated devices.
+
+#### SYNTAX
+
+<pre><code>Remove-HPOVEnclosure [-enclosure] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Removes an enclosure, its servers, and interconnects from appliance management
+
+#### PARAMETERS
+
+`-enclosure <Object>`
+
+Aliases [-name, -uri] 
+
+ The Enclosure object(s), name(s) or uri(s) to be removed from management. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-force [<SwitchParameter>]`
+
+Set to force-remove the enclosure. 
+
+ For example, if the enclosure is gone or is now being managed by a different appliance, force-removing will remove the enclosure from this appliance without clearing vcmode. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-WhatIf [<SwitchParameter>]`
+
+ 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-Confirm [<SwitchParameter>]`
+
+ 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.Array_
+
+    Collection of Enclosure Resources. 
+_System.Management.Automation.PSCustomObject_
+
+    Single Enclosure resource object.
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+Removal task.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
+* [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVEnclosure) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> $task = Remove-HPOVEnclosure -enclosure "Enclosure-1234" -force
+PS C:\> Wait-HPOVTaskComplete $task.uri
+                        
+
+</pre>
+Force-remove the enclosure specifed by name. Wait for remove to complete.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> $enclosure = Get-HPOVEnclosure -name "Profile2"
+PS C:\> Remove-HPOVEnclosure $enclosure -confirm:$false
+
+
+</pre>
+Remove the enclosure specifed by $enclosure. Disable confirmation prompt.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> Get-HPOVEnclosure | Remove-HPOVEnclosure
+
+</pre>
+Search for all enclosures and remove them from appliance.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+
 

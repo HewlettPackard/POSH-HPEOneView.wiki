@@ -1,5 +1,10 @@
-﻿<a name="110"></a>
 
+<a name="top"></a>
+
+#### <a href="#110">Library Version 1.10</a>
+#### <a href="#120">Library Version 1.20</a>
+
+<a name="110"></a>
 ### <u>HP OneView 110 Library</u>
 
 #### NAME
@@ -195,4 +200,204 @@ Display list of Directory Groups without displaying the URI, for reporting purpo
             
 ***
 <div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="120"></a>
+### <u>HP OneView 120 Library</u>
+
+#### NAME
+
+Get-HPOVLdapGroup
+
+#### SYNOPSIS
+
+List Directory Group role assignment.
+
+#### SYNTAX
+
+<pre><code>Get-HPOVLdapGroup [[-GroupName] &lt;String&gt;] [[-Export] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+This cmdlet will display the configured directory groups on the appliance, and display their assigned role(s).  The default display will include the URI of each configured group. Use the Report switch to display only the Directory Group Name, Login Domain and assigned role(s).
+
+#### PARAMETERS
+
+`-GroupName [<String>]`
+
+Aliases [-group, -name] 
+
+ Configured Directory Group Name. If omitted, all configured Directory Groups will be displayed. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-Export [<String>]`
+
+Export JSON content to file 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-List [<SwitchParameter>]`
+
+Aliases [-Report] 
+
+ Display only the Directory Group Name, Login Domain and assigned role(s). 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Array_
+
+   Formatted table displaying configured directory groups.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 
+* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdap) 
+* [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups) 
+* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapGroup) 
+* [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
+* [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapGroupRole)
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVLdapGroup
+type        : Group2RolesMappingPerGroupDto
+roles       : {Server administrator}
+loginDomain : domain1
+egroup      : My Directory Group1
+uri         : /rest/logindomains/grouptorolemapping/1/My$_sp_$Directory$_sp_$Group1
+category    : users
+created     : 2014-01-15T00:20:18.848Z
+modified    : 2014-01-15T00:20:18.848Z
+eTag        : 2014-01-15T00:20:18.848Z
+
+type        : Group2RolesMappingPerGroupDto
+roles       : {Network administrator}
+loginDomain : domain1
+egroup      : My Directory Group2
+uri         : /rest/logindomains/grouptorolemapping/1/My$_sp_$Directory$_sp_$Group2
+category    : users
+created     : 2014-01-15T00:20:18.848Z
+modified    : 2014-01-15T00:20:18.848Z
+eTag        : 2014-01-15T00:20:18.848Z
+
+
+</pre>
+Get list of configured Directory Groups.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVLdapGroup -Group "My Directory Group1"
+type        : Group2RolesMappingPerGroupDto
+roles       : {Server administrator}
+loginDomain : domain1
+egroup      : My Directory Group1
+uri         : /rest/logindomains/grouptorolemapping/1/My$_sp_$Directory$_sp_$Group1
+category    : users
+created     : 2014-01-15T00:20:18.848Z
+modified    : 2014-01-15T00:20:18.848Z
+eTag        : 2014-01-15T00:20:18.848Z
+
+
+</pre>
+Display My Directroy Group1 and the assigned roles
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> Get-HPOVLdapGroup -export C:\dir\directorygroups.json
+
+</pre>
+Export configured Directory Groups to c:\dir\directorygroups.json
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> Get-HPOVLdapGroup -report
+Group Name          Directory Name Roles
+----------          -------------- -----
+My Directory Group1 directory1     {Server administrator}
+My Directory Group2 directory1     {Network administrator}
+
+
+</pre>
+Display list of Directory Groups without displaying the URI, for reporting purposes.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+
 

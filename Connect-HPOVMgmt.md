@@ -1,5 +1,10 @@
-﻿<a name="110"></a>
 
+<a name="top"></a>
+
+#### <a href="#110">Library Version 1.10</a>
+#### <a href="#120">Library Version 1.20</a>
+
+<a name="110"></a>
 ### <u>HP OneView 110 Library</u>
 
 #### NAME
@@ -174,4 +179,183 @@ Connect to a specific appliance, where the target TCP port isn't the default.  T
             
 ***
 <div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="120"></a>
+### <u>HP OneView 120 Library</u>
+
+#### NAME
+
+Connect-HPOVMgmt
+
+#### SYNOPSIS
+
+Initiate a connection to an HP OneView appliance.
+
+#### SYNTAX
+
+<pre><code>Connect-HPOVMgmt [-appliance] &lt;String&gt; [[-authProvider] &lt;String&gt;] [-User] &lt;String&gt; [-password] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Establish a connection with the specified HP OneView appliance.  Logs the user into the appliance and establishes a session for use with subsequent requests.  Prompts will be displayed for any omitted values.
+
+Appliance hostname or IP can include an alternate TCP port number.  While the appliance does not allow the default TCP port 443 to be changed, the appliance could reside behind a firewall, which is redirecting an alternate TCP port number.
+
+#### PARAMETERS
+
+`-appliance <String>`
+
+The hostname or IP address of the appliance. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-authProvider [<String>]`
+
+The Directory Name for LDAP/Active Directory authentication, or LOCAL for appliance internal user accounts.  Default is LOCAL. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>4</td></tr>
+<tr>
+<td>Default value</td>
+<td>LOCAL </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-User <String>`
+
+Aliases [-u] 
+
+ User name to authenticate. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-password <String>`
+
+Aliases [-p] 
+
+ Password to log into the appliance. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_None._
+
+On successful auth, command prompt will display [username]@[appliance].  If console prompt is disabled via the Set-HPOVPrompt cmdlet, Show-HPOVAppliance can be used.
+
+ 
+_System.Management.Automation.PSCustomObject_
+
+On error, appliance response is returned.
+
+
+#### RELATED LINKS
+
+* [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Disconnect-HPOVMgmt)
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Connect-HPOVMgmt -appliance myappliance.acme.com
+
+</pre>
+Connect to a specific appliance FQDN.  The user will be prompted for authentication provider, user name and password.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Connect-HPOVMgmt -appliance myappliance.acme.com:11223
+
+</pre>
+Connect to a specific appliance, where the target TCP port isn't the default.  The user will be prompted for authentication provider, user name and password.
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+
 

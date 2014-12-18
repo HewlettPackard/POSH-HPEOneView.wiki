@@ -1,5 +1,10 @@
-﻿<a name="110"></a>
 
+<a name="top"></a>
+
+#### <a href="#110">Library Version 1.10</a>
+#### <a href="#120">Library Version 1.20</a>
+
+<a name="110"></a>
 ### <u>HP OneView 110 Library</u>
 
 #### NAME
@@ -191,4 +196,200 @@ Show a report of the managed storage system(s).
             
 ***
 <div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="120"></a>
+### <u>HP OneView 120 Library</u>
+
+#### NAME
+
+Get-HPOVStorageSystem
+
+#### SYNOPSIS
+
+Retrieve Storage System resource(s).
+
+#### SYNTAX
+
+<pre><code>Get-HPOVStorageSystem [[-SystemName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+This cmdlet will display all or a specific storage system configured on the HP OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.  Use the List switch to display a report of the requested storage system(s).
+
+#### PARAMETERS
+
+`-SystemName [<String>]`
+
+Aliases [-Name] 
+
+ Optional. Display the specific Storage System by its system name. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-SerialNumber [<String>]`
+
+ 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-List [<SwitchParameter>]`
+
+Aliases [-Report] 
+
+ Optional.  Generate a report of the specific or all storage systems. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+Single Stroage System
+
+ 
+_System.Array_
+
+Multiple Storage Systems
+
+
+#### RELATED LINKS
+
+* [Add-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStorageSystem) 
+* [Remove-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStorageSystem) 
+* [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
+* [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStoragePool) 
+* [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStoragePool) 
+* [Get-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolumeTemplate) 
+* [New-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolumeTemplate) 
+* [Remove-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStorageVolumeTemplate)
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVStorageSystem
+
+</pre>
+Get all storage system resource objects managed by the appliance.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVStorageSystem HP3Par_1
+
+</pre>
+Get 'HP3Par_1' storage system resource object managed by the appliance.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> Get-HPOVStorageSystem HP3Par_1 -report
+Status   Name     Serial Number Model        Storage Domain WWN                     Firmware
+------   ----     ------------- -----        -------------- ---                     --------
+Ok       HP3Par_1 TXQ1020307    HP_3PAR 7200 NoDomain       28:11:00:02:AC:00:08:7D 3.1.3
+
+
+
+[Credentials] Username Address
+------------- -------- -------
+              3paradm  172.18.11.13
+
+
+
+[Capacity] Status   Total    Allocated   Free
+---------- ------   -------- ----------- -------
+           Ok       90.00TB  0.01TB      90.00TB
+
+
+
+[Storage Pools] Status Name     Drive Type RAID  Total          Allocated   Free
+--------------- ------ -------  ---------- ----  --------       ----------- -------
+                OK     FC_NO_DN FC         RAID5 1,048,576.00GB 22.13GB     1,048,553.88GB
+
+
+
+[Host Ports] Status  Port    WWPN                    Expected Network Actual Network Port Group Name
+------------ ------  ------- ----------------------- ---------------- -------------- ---------------
+             Ok      0:1:1   01:00:4A:2B:21:E1:00:11 Fabric A (DA)    Fabric A (DA)  Auto
+             Ok      0:2:2   01:02:4A:2B:21:E1:00:12 Fabric A (DA)    Fabric A (DA)  Auto        
+
+
+</pre>
+Show a report of the managed storage system(s).
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+
 
