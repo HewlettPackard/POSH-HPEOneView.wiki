@@ -17,11 +17,17 @@ Migrate Virtual Connect Manager to HP OneView.
 
 <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [[-NoWait] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [-Report] &lt;SwitchParameter&gt; [-Export] &lt;String&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [-Report] &lt;SwitchParameter&gt; [[-Export] &lt;String&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
 This function is used to migrate an existing Virtual Connect Manager configuration to HP OneView.  If an enclosure was added to an HP OneView appliance as Monitor-Only, then you must first remove the enclosure from the appliance, and then use this cmdlet to migrate the enclosure.
+
+Using the -VCEMCMS, -VCEMUser and -VCEMPassword parameters, the targeted Virtual Connect Domain can be removed from a Virual Connect Enterprise Manager Domain Group first before initiating the VC Migration tool within the HP OneView appliance.
+
+{ADD NOTE ABOUT WHERE TO OBTAIN THE VCEM 7.4 Update Patch for API}
 
 It is important to also have a Virtual Connect Domain Backup prior to migration.  You may also want to gather the output from the 'show config -includepoolinfo' VCM CLI command to review or verify resources were migrated successfully.
 
@@ -230,6 +236,84 @@ Aliases[-license, -l]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
+ `-VCEMCMS <String>`
+
+In order to migrate from a Virtual Connect Enterprise Manager Domain Group, you must provide the CMS IP Address or FQDN. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>8</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-VCEMUser <String>`
+
+Virtual Connect Enterprise Manager Administrator account name. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>9</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-VCEMPassword <String>`
+
+Virtual Connect Enterprise Manager Administrator account password. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>10</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
  `-NoWait [<SwitchParameter>]`
 
 OPTIONAL. Do not wait on the migration task to complete. If omitted, the cmdlet will monitor the task to completion before returning control to the caller. 
@@ -282,7 +366,7 @@ OPTIONAL. Execute the migration report only. Do not execute the migration proces
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Export <String>`
+ `-Export [<String>]`
 
 REQUIRED if the -report switch is provided.  The directory path in which to save the report output to a file. 
 
@@ -297,7 +381,7 @@ REQUIRED if the -report switch is provided.  The directory path in which to save
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
@@ -409,6 +493,13 @@ PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administr
 
 </pre>
 The migration report will be executed and the result saved to the file "c:\VCM-MigrationReports\{enclosureName}_{date}.report". Migration will not be attempted.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -licensingIntent OneView -VCEMCMS vcemcms.contoso.com -VCEMUser Domain\Adminisrator -VCEMPassword MyPassword
+
+</pre>
+Perform a migration of a VCEM managed enclosure to HP OneView.
 
             
             
