@@ -23,6 +23,7 @@ Table 2. HP OneView POSH Library | Command
 ---------------------|-----
 1.06 Library | import-module HPOneView 
 1.10 Library | import-module HPOneView.110
+1.20 Library | import-module HPOneView.120
 
 There are 5 primary CMDLETs to interact with the HP OneView appliance:
 
