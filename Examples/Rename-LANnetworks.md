@@ -39,4 +39,4 @@ Log in to the Blade Server after the installation. Execute the script as follow:
 
 * .\Rename-LANnetworks.ps1 -OVApplianceIP 10.254.1.20  OVAdminName this_user  OVAdminPassword this_password  OneViewModule HPOneView.120
 
-[Download Script Source] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Rename-LANnetworks.zip)
+[Download Script Source] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Examples/Rename-LANnetworks.zip)
