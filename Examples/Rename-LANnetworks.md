@@ -1,14 +1,12 @@
 ### Overview
 
-The PowerShell script Rename-LAN networks renames Ethernet connections on a Windows OS server using names defined in HP OneView Ethernet networks.
+The PowerShell script `Rename-LANnetworks` renames Ethernet connections on a Windows OS server using names defined in HP OneView Ethernet networks.
 
 #### Use case
 
-When you install the Windows OS on a given BL server,
-Windows enumerates the NICs present on the system and name the network
-connection as 'Ethernet Connection ##'
+When you install the Windows OS on a given BL server, Windows enumerates the NICs present on the system and name the network connection as `Ethernet Connection ##`.
 
-If your Blade server is managed by OneView, you may already create networks in the appliance and follow a naming standard for your virtual networks. It would be great if Ethernet connections can be named with the same naming convention.
+If your Blade server is managed by OneView, you may have already create networks in the appliance and follow a naming standard for your virtual networks. It would be great if Ethernet connections were named with the same naming convention.
 
 #### Pre-requisites
 
@@ -24,7 +22,7 @@ The script is executed locally on the Blade server after the OS installation com
 
 It performs the following tasks:
 
-* Use a WMI query to collect the Serial Number of the server (Win32_BIOS)
+* Use a WMI query to collect the Serial Number of the server (`Win32_BIOS`)
 * Connect to the HP OneView appliance
 * Using the Serial Number as search key, locate the Blade Server.
 * Collect all network connections of this Blade
@@ -37,6 +35,6 @@ The script is executed locally on the Blade server after the OS installation com
 
 Log in to the Blade Server after the installation. Execute the script as follow:
 
-* .\Rename-LANnetworks.ps1 -OVApplianceIP 10.254.1.20  OVAdminName this_user  OVAdminPassword this_password  OneViewModule HPOneView.120
+`* .\Rename-LANnetworks.ps1 -OVApplianceIP 10.254.1.20  OVAdminName this_user  OVAdminPassword this_password  OneViewModule HPOneView.120`
 
 [Download Script Source] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Examples/Rename-LANnetworks.zip)
