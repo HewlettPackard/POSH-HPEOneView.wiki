@@ -50,6 +50,12 @@ Sample Scripts location for **All Users** installation (Click on image for large
 Sample Scripts location for **Just Me** installation (Click on image for larger view):
 <a href="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/HPOneView_POSH_Just_Me_Samples.png" target="_blank">
 <img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/HPOneView_POSH_Just_Me_Samples.png" alt="" width="615" height="470" /></a>
+
+Others have contributed example scripts to further automate management within the infrastructure.  Please use the following links to see other examples not included within the library Samples directory.
+
+* <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Rename-LANnetworks" target="_blank">Rename-LANNetwork</a>
+* <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-BladeSystemInventory" target="_blank">Get-BladeSystemInventory</a>
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 ## Additional Resources
