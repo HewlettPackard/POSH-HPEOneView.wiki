@@ -60,4 +60,5 @@ You can import CSV files into Excel or use Out-GridView to view the results
 #### Uplinks
 <img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/HowTo-Get-BladeSystemInventory_files/image012.png" border=0 width=624 height=162/>
 
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/icon_download.png"/>[Download Script Source] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Examples/Get_BladeSystemInVentory.zip)
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/icon_download.png"/>[Download Script Source] 
+(https://github.com/HewlettPackard/POSH-HPOneView/wiki/Examples/Get-BladeSystemInventory.zip)
