@@ -399,10 +399,10 @@ Firmware report.
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Show-HPOVFirmwareReport
+PS C:\> Show-HPOVFirmwareReport -EG 'Production EG'
 
 </pre>
-Display a firmware report of all available resources currently managed by the appliance.
+Display a firmware report of all associated enclosures to 'Production EG' Enclosure Group currently managed by the appliance.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         

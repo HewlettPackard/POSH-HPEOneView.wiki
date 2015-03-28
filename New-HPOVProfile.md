@@ -1642,9 +1642,10 @@ Aliases [-boot]
 Boot Order settings to be managed. 
 
     
- Defines the order in which boot will be attempted on the available devices. For Gen7 and Gen8 server hardware the possible values are 'CD', 'Floppy', 'USB', 'HardDisk', and 'PXE'. For Gen9 BL server hardware in Legacy BIOS boot mode, the possible values are 'CD', 'Floppy', 'USB', 'HardDisk', and 'PXE'. For Gen9 BL server hardware in UEFI or UEFI Optimized boot mode, only one value is allowed and must be either 'HardDisk' or 'PXE'. For Gen9 DL server hardware in Legacy BIOS boot mode, the possible values are 'CD', 'USB', 'HardDisk', and 'PXE'. For Gen9 DL server hardware in UEFI or UEFI Optimized boot mode, boot order configuration is not supported. 
+ Defines the order in which boot will be attempted on the available devices. For Gen7 and Gen8 server hardware the possible values are 'CD', 'Floppy', 'USB', 'HardDisk', and 'PXE'. For Gen9 BL server hardware in Legacy BIOS boot mode, the possible values are 'CD', 'USB', 'HardDisk', and 'PXE'. For Gen9 BL server hardware in UEFI or UEFI Optimized boot mode, only one value is allowed and must be either 'HardDisk' or 'PXE'. For Gen9 DL server hardware in Legacy BIOS boot mode, the possible values are 'CD', 'USB', 'HardDisk', and 'PXE'. For Gen9 DL server hardware in UEFI or UEFI Optimized boot mode, boot order configuration is not supported. 
   
- Gen7/8/9 BIOS Default Boot Order: ‘CD’,’Floppy’,’USB’,’HardDisk’,’PXE’ 
+ Gen7/8 BIOS Default Boot Order: ‘CD’,’Floppy’,’USB’,’HardDisk’,’PXE’ 
+ Gen9 Legacy BIOS Boot Order: ‘CD’,’USB’,’HardDisk’,’PXE’ 
  Gen9 UEFI Default Boot Order: 'HardDisk' 
 
 
@@ -2196,6 +2197,7 @@ If successful returns a task resource which may be polled to follow the progress
 
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
 * [Copy-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Copy-HPOVProfile) 
+* [New-HPOVProfileAssign] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVProfileAssign) 
 * [Remove-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVProfile) 
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
 * [Get-HPOVServerHardwareType] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerHardwareType) 
@@ -2323,7 +2325,7 @@ PS C:\> $con41 = New-HPOVProfileConnection 1 Ethernet $net41
 PS C:\> $net42 = Get-HPOVNetwork "Net-42"
 PS C:\> $con42 = New-HPOVProfileConnection -connectionID 2 -connectionType Ethernet -network $net42
 PS C:\> $conList = @($con41, $con42)
-PS C:\> $task = New-HPOVProfile -name $profileName -server $server -connections $conList -boot -bootorder @("PXE","HardDisk","CD","Floppy","USB") -bios -biossettings $bl460bios | Wait-HPOVTaskComplete
+PS C:\> $task = New-HPOVProfile -name $profileName -server $server -connections $conList -manageboot -bootorder @("PXE","HardDisk","CD","Floppy","USB") -bios -biossettings $bl460bios | Wait-HPOVTaskComplete
 
 
 </pre>
@@ -2345,6 +2347,7 @@ PS C:\> $params = @{
 >>    serverHardwareType = $bl460SHT;
 >>    enclosureGroup     = $eg;
 >>    connections        = $conList
+>>    manageboot         = $True;
 >>    bootMode           = "UEFI";
 >>    pxeBootPolicy      = "IPv4ThenIPv6";
 >>    bootOrder          = "HardDisk";

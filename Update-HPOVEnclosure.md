@@ -410,7 +410,7 @@ Async task Resource object for monitoring the enclosure import process.
 
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
 * [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVEnclosure) 
-* [ConvertTo-HPOVManagedEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/ConvertTo-HPOVManagedEnclosure) 
+* [Invoke-HPOVcmMigration] (https://github.com/HewlettPackard/POSH-HPOneView/Invoke-HPOVcmMigration) 
 * [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVEnclosure) 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
 

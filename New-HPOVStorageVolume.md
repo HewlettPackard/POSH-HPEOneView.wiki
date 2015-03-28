@@ -572,7 +572,7 @@ Include this switch to mark the Storage Volume as a Shareable resource for share
 
  `-Permanent [<SwitchParameter>]`
 
-If present, indicates that the volume will persist when the profile using this volume is deleted (Persistent Volume). If not, then the volume will be deleted when the profile using this volume is deleted (Ephemeral Volume). 
+DEPRECATED PARAMETER.  Please use the New-HPOVProfileAttachVolume to create Ephemeral Volumes. 
 
 
 <table>

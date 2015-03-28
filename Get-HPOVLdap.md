@@ -334,7 +334,7 @@ Aliases [-directory, -domain]
 
  `-Export <SwitchParameter>`
 
-Aliases[-x] 
+Aliases [-x] 
 
  Export the configured directories to individual files.  Each configured directory will be saved in it's own export file. 
 
@@ -362,7 +362,7 @@ Aliases[-x]
 
  `-Save <String>`
 
-Aliases[-location] 
+Aliases [-location] 
 
  Directory where the exported configured directories will be saved to. 
 

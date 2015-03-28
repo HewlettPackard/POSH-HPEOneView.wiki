@@ -15,11 +15,11 @@ Migrate Virtual Connect Manager to HP OneView.
 
 #### SYNTAX
 
-<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [[-NoWait] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-LogicalInterconnectGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [[-NoWait] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-LogicalInterconnectGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [-Report] &lt;SwitchParameter&gt; [[-Export] &lt;String&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-LogicalInterconnectGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt; [-Report] &lt;SwitchParameter&gt; [[-Export] &lt;String&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -65,7 +65,7 @@ Aliases [-oaip]
 
  `-OAUserName <String>`
 
-Aliases[-ou] 
+Aliases [-ou] 
 
  REQUIRED. Administrator account of the target OA. 
 
@@ -93,7 +93,7 @@ Aliases[-ou]
 
  `-OAPassword <String>`
 
-Aliases[-op] 
+Aliases [-op] 
 
  REQUIRED. Password for the Administrator account of the target OA. 
 
@@ -121,7 +121,7 @@ Aliases[-op]
 
  `-VCMUserName <String>`
 
-Aliases[-vu] 
+Aliases [-vu] 
 
  REQUIRED. Administrator account for Virtual Connect Manager. 
 
@@ -149,7 +149,7 @@ Aliases[-vu]
 
  `-VCMPassword <String>`
 
-Aliases[-vp] 
+Aliases [-vp] 
 
  REQUIRED. Password for the Administrator account of Virtual Connect Manager. 
 
@@ -177,9 +177,9 @@ Aliases[-vp]
 
  `-EnclosureGroup [<Object>]`
 
-Aliases[-eg] 
+Aliases [-eg] 
 
- OPTIONAL. The Name, URI or Object of an existing enclosure group.  If omitted, a new Enclosure Group and Logical Interconnect Group will be created based on the Serial Number of the Enclosure (Example: 'EG_USE1234567A' or 'LIG_USE1234567A'). 
+ OPTIONAL. The Name, URI or Object of an existing Enclosure Group.  If the Enclosure Group Name does not exist, a new resource with the String value provided will be created.  If omitted, a new Enclosure Group will be created based on the Serial Number of the Enclosure (Example: 'EG_USE1234567A'). 
 
 
 <table>
@@ -203,16 +203,11 @@ Aliases[-eg]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-licensingIntent <String>`
+ `-LogicalInterconnectGroup [<Object>]`
 
-Aliases[-license, -l] 
+Aliases [-lig] 
 
- REQUIRED. Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses to the servers in the enclosure being imported. 
-  
- Accepted values are 
-  
- * OneView 
- * OneViewNoiLO 
+ OPTIONAL. The Name, URI or Object of an existing Logical Interconnect Group.  If the Logical Interconnect Group Name does not exist, a new resource with the String value provided will be created.  If omitted, a new Logical Interconnect Group will be created based on the Serial Number of the Enclosure (Example: 'LIG_USE1234567A'). 
 
 
 <table>
@@ -222,7 +217,7 @@ Aliases[-license, -l]
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>7</td></tr>
@@ -236,9 +231,16 @@ Aliases[-license, -l]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-VCEMCMS <String>`
+ `-licensingIntent <String>`
 
-In order to migrate from a Virtual Connect Enterprise Manager Domain Group, you must provide the CMS IP Address or FQDN. 
+Aliases [-license, -l] 
+
+ REQUIRED. Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses to the servers in the enclosure being imported. 
+  
+ Accepted values are 
+  
+ * OneView 
+ * OneViewNoiLO 
 
 
 <table>
@@ -262,9 +264,9 @@ In order to migrate from a Virtual Connect Enterprise Manager Domain Group, you 
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-VCEMUser <String>`
+ `-VCEMCMS <String>`
 
-Virtual Connect Enterprise Manager Administrator account name. 
+ 
 
 
 <table>
@@ -288,9 +290,9 @@ Virtual Connect Enterprise Manager Administrator account name.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-VCEMPassword <String>`
+ `-VCEMUser <String>`
 
-Virtual Connect Enterprise Manager Administrator account password. 
+ 
 
 
 <table>
@@ -304,6 +306,32 @@ Virtual Connect Enterprise Manager Administrator account password.
 <tr>
 <td>Position?</td>
 <td>10</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-VCEMPassword <String>`
+
+ 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>11</td></tr>
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>

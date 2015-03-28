@@ -342,6 +342,9 @@ A task resource that can be monitored for status of the profile deletion.
 
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
 * [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVServer) 
+* [Get-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVProfile) 
+* [New-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVProfile) 
+* [New-HPOVProfileAssign] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVProfileAssign) 
 * [Copy-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Copy-HPOVProfile) 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
 
@@ -351,7 +354,7 @@ A task resource that can be monitored for status of the profile deletion.
         
 PS C:\> $task = Remove-HPOVProfile -profile "Profile6"
 PS C:\> Wait-HPOVTaskComplete $task.uri
-            
+		            
 
 </pre>
 Remove the profile specifed by name. Wait for remove to complete.
