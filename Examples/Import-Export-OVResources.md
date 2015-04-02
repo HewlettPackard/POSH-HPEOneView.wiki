@@ -62,29 +62,29 @@ Use the help provided in the script to have detailed description of the syntax. 
 
 Server Profiles
 
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/HowTo-Import-Export-OVResources_files/image002.jpg" border=0 height=498 />
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/image002.jpg" border=0 />
 
  Profile Connection(s)
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/HowTo-Import-Export-OVResources_files/image003.jpg" border=0 height=573 />
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/image003.jpg" border=0 />
 
 Enclosure(s)
 
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/HowTo-Import-Export-OVResources_files/image004.jpg" border=0 height=152 />
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/image004.png" border=0 />
 
 Enclosure group(s)
 
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/HowTo-Import-Export-OVResources_files/image005.jpg" border=0 height=156 />
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/image005.jpg" border=0 />
 
 Uplink Sets
 
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/HowTo-Import-Export-OVResources_files/image006.jpg" border=0 height=342 />
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/image006.jpg" border=0 />
 
 FC Network(s)
 
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/HowTo-Import-Export-OVResources_files/image007.jpg" border=0 height=192 />
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/image007.jpg" border=0 />
 
 Ethernet Network(s)
 
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/HowTo-Import-Export-OVResources_files/image008.jpg" border=0 height=534 />
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Import-Export-OVResources_files/image008.jpg" border=0 />
 
 <img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/icon_download.png"/>[Download Script Source] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Examples/Import-Export-OVResources.zip)
