@@ -2321,7 +2321,7 @@ PS C:\> $bl460SHT.biosSettings
 PS C:\> #Set HP Power Profile (ID 210) to Maximum Performance and HP Power Regulator (ID 140) to HP Static High Performance Mode.
 PS C:\> $bl460bios = @(@{id=210;value=3},@{id=140;value=3})
 PS C:\> $net41 = Get-HPOVNetwork "Net-41"
-PS C:\> $con41 = New-HPOVProfileConnection 1 Ethernet $net41
+PS C:\> $con41 = New-HPOVProfileConnection 1 Ethernet $net41 -bootable -priority Primary
 PS C:\> $net42 = Get-HPOVNetwork "Net-42"
 PS C:\> $con42 = New-HPOVProfileConnection -connectionID 2 -connectionType Ethernet -network $net42
 PS C:\> $conList = @($con41, $con42)

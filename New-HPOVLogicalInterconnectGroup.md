@@ -774,7 +774,7 @@ Optional. SNMP Settings in a nested hashtable format.
 
  `-Import <Object>`
 
-Import JSON file to create LIG. 
+Specify JSON source file to create Logical Interconnect Group. 
 
 
 <table>
@@ -806,13 +806,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Collections.Hashtable_
 
-        Hashtable containing Interconnect Bay layout and associated interconnect module.
+    Hashtable containing Interconnect Bay layout and associated interconnect module.
 
 #### OUTPUTS
 
 _System.Management.Automation.PSCustomObject_
 
-    Logical Interconnect Group creation async task
+Logical Interconnect Group creation async task
 
 
 #### RELATED LINKS

@@ -340,7 +340,7 @@ Import an enclosure.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVEnclosure [-hostname] &lt;String&gt; [-enclGroupName] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-licensingIntent] &lt;String&gt; [[-fwBaselineIsoFilename] &lt;String&gt;] [[-forceInstallFirmware] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Add-HPOVEnclosure [-hostname] &lt;String&gt; [-enclGroupName] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-licensingIntent] &lt;String&gt; [[-baseline] &lt;Object&gt;] [[-forceInstallFirmware] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code>Add-HPOVEnclosure [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-Monitored] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -356,7 +356,7 @@ Add-HPOVEnclosure will attempt a connection to the XML Reply interface to examin
 
 Aliases [-oa] 
 
- REQUIRED. Administrator account of the target OA. 
+ REQUIRED. IP Address, Hostname or FQDN of the Primary C7000 Onboard Administrator (OA). 
 
 
 <table>
@@ -412,7 +412,7 @@ Aliases [-eg]
 
 Aliases [-u, -user] 
 
- REQUIRED. Administrator account of the target OA. 
+ REQUIRED. Administrator account of the target OA.  Can be either an OA Local Administrator or Active Directory (AD) account if the OA is configured for AD authentication. 
 
 
 <table>
@@ -440,7 +440,7 @@ Aliases [-u, -user]
 
 Aliases [-p, -pw] 
 
- REQUIRED. Account password of the OA specified. 
+ REQUIRED. Administrator Account password of the OA specified. 
 
 
 <table>
@@ -497,11 +497,16 @@ Aliases [-license, -l]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-fwBaselineIsoFilename [<String>]`
+ `-baseline [<Object>]`
 
-Aliases [-fwIso] 
+Aliases [-fwIso, -fwBaselineIsoFilename] 
 
- OPTIONAL. SPP Baseline file name. e.g. SPP2013090_2013_0830_30.iso 
+ OPTIONAL. Baseline File Name, Name, URI or Object. 
+  
+ Examples: 
+  
+ $FileName = "bp-hp-service-pack-for-proliant-oneview-2014-11-30-05.iso" 
+ $Name = " HP Service Pack For ProLiant  OneView 2014 11 13" 
 
 
 <table>

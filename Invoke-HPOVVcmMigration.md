@@ -27,7 +27,9 @@ This function is used to migrate an existing Virtual Connect Manager configurati
 
 Using the -VCEMCMS, -VCEMUser and -VCEMPassword parameters, the targeted Virtual Connect Domain can be removed from a Virual Connect Enterprise Manager Domain Group first before initiating the VC Migration tool within the HP OneView appliance.
 
-{ADD NOTE ABOUT WHERE TO OBTAIN THE VCEM 7.4 Update Patch for API}
+The required VCEM 7.3/7.4 Patch is available here:  ftp://ftp.hp.com/pub/softlib2/software1/pubsw-generic/p270829882/v106568.
+
+VCEM 7.4.1 or greater users do not require the patch to be installed, as the API is built into 7.4.1 or greater.
 
 It is important to also have a Virtual Connect Domain Backup prior to migration.  You may also want to gather the output from the 'show config -includepoolinfo' VCM CLI command to review or verify resources were migrated successfully.
 

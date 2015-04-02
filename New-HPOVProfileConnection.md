@@ -502,7 +502,7 @@ A helper function to assist with connections when creating (New-HPOVProfile) or 
 
 `-connectionID [<Int32>]`
 
-Aliases ['id'] 
+Aliases [-id] 
 
  The numeric identifier for this connection.  Connections are normally numbered sequentially from 1 within each profile. 
 
@@ -530,7 +530,7 @@ Aliases ['id']
 
  `-connectionType [<String>]`
 
-Aliases ['type'] 
+Aliases [-type] 
 
  Optional network type to be used for this connection ("Ethernet" or "FibreChannel"). 
 
@@ -558,7 +558,7 @@ Aliases ['type']
 
  `-network [<Object>]`
 
-The network resource object to be used with this connection.  Can either be the Name of a specific network, or the Network object itself obtained with Get-HPOVNetwork. 
+The Network (Ethernet or Fibre Channel) or Network Set resource object to be used with this connection.  Can either be the Name, URI, or object obtained with Get-HPOVNetwork or Get-HPOVNetworkSet. 
 
 
 <table>
@@ -776,7 +776,7 @@ Requested WWPN address of the connection.
 
  `-bootable <SwitchParameter>`
 
-Specify to configure bootable settings. 
+Specify to configure bootable settings.  If omitted, then the connection is not bootable, and -priority is set to NotBootable. 
 
  	 
  Default: False 
@@ -805,7 +805,7 @@ Specify to configure bootable settings.
 
  `-priority <String>`
 
-Optional boot option for this connection.  Accepted values are NotBootable, Primary or Secondary. When the Connection Type is Ethernet, this affects PXE boot.  If the Connection Type is FibreChannel, this enables BfS settings.  
+Optional boot option for this connection, but Required if -bootable is specified.  Accepted values are NotBootable, Primary or Secondary. When the Connection Type is Ethernet, this affects PXE boot.  If the Connection Type is FibreChannel, this enables BfS settings.  
 
   
  Default: NotBootable 
