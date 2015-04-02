@@ -55,6 +55,8 @@ Others have contributed example scripts to further automate management within th
 
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Rename-LANnetworks" target="_blank">Rename-LANNetwork</a>
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-BladeSystemInventory" target="_blank">Get-BladeSystemInventory</a>
+* <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Import-Export-OVResources" target="_blank">Import/Export-OVResources</a>
+
 
 ***
 <div align=right><a href="#Top">Top</a></div>
