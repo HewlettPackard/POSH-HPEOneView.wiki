@@ -139,7 +139,10 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_Appliance health report in table format._
+_HPOneView.Appliance.HealthStatus [System.Management.Automation.PSCustomObject]_
+
+Appliance health report in table format.
+
 
 #### RELATED LINKS
 

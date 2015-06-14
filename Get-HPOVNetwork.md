@@ -341,7 +341,7 @@ Aliases  [-x, -export]
 
  `-Report [<SwitchParameter>]`
 
-Generate a report of the specific or all networks. 
+Deprecated. Generate a report of the specific or all networks. 
 
 
 <table>
@@ -375,14 +375,19 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Networking.Networks.Ethernet [System.Management.Automation.PSCustomObject]_
 
-Single Network
+Single Ethernet Network resource.
+
+ 
+_HPOneView.Networking.Networks.FibreChannel [System.Management.Automation.PSCustomObject]_
+
+Single Fibre Channel Network resource.
 
  
 _System.Array_
 
-Multiple Networks
+Multiple Network resources
 
 
 #### RELATED LINKS
@@ -430,36 +435,55 @@ Exports only the ethernet networks to the file myNets.json.
  
 <pre>-------------------------- EXAMPLE 6 --------------------------
         
-PS C:\> Get-HPOVNetwork -Report
-Ethernet Networks
------------------
-
-Name      VLAN ID Purpose Typical Bandwidth Max Bandwidth Smartlink Private Network Status
-----      ------- ------- ----------------- ------------- --------- --------------- ------
-VLAN 10-A      10 General              2500         10000      True           False OK
-VLAN 10-B      10 General              2500         10000      True           False OK
-VLAN 20-A      20 General              2500         10000      True           False OK
-VLAN 20-B      20 General              2500         10000      True           False OK
-VLAN 30-A      30 General              2500         10000      True           False OK
-VLAN 30-B      30 General              2500         10000      True           False OK
-VLAN 40-A      40 General              2500         10000      True           False OK
-VLAN 40-B      40 General              2500         10000      True           False OK
-VLAN 50-A      50 General              2500         10000      True           False OK
-VLAN 50-B      50 General              2500         10000      True           False OK
-VLAN 60-A      60 General              2500         10000      True           False OK
-VLAN 60-B      60 General              2500         10000      True           False OK
+PS C:\> Get-HPOVNetwork
+Type: Ethernet
 
 
+Name       Type   VLAN ID Purpose     Smartlink Private Network Status Preferred Bandwidth Max Bandwidth
+----       ----   ------- -------     --------- --------------- ------ ------------------- -------------
+VLAN 1-A   Tagged 1       Management  True      False           OK     2500                10000
+VLAN 1-B   Tagged 1       Management  True      False           OK     2500                10000
+VLAN 10-A  Tagged 10      VMMigration True      False           OK     2500                10000
+VLAN 10-B  Tagged 10      VMMigration True      False           OK     2500                10000
+VLAN 101-A Tagged 101     General     True      False           OK     2500                10000
+VLAN 101-B Tagged 101     General     True      False           OK     2500                10000
+VLAN 102-A Tagged 102     General     True      False           OK     2500                10000
+VLAN 102-B Tagged 102     General     True      False           OK     2500                10000
+VLAN 103-A Tagged 103     General     True      False           OK     2500                10000
+VLAN 103-B Tagged 103     General     True      False           OK     2500                10000
+VLAN 104-A Tagged 104     General     True      False           OK     2500                10000
+VLAN 104-B Tagged 104     General     True      False           OK     2500                10000
+VLAN 105-A Tagged 105     General     True      False           OK     2500                10000
+VLAN 105-B Tagged 105     General     True      False           OK     2500                10000
+VLAN 20-A  Tagged 20      General     True      False           OK     2500                10000
+VLAN 20-B  Tagged 20      General     True      False           OK     2500                10000
+VLAN 201-A Tagged 201     General     True      False           OK     2500                10000
+VLAN 201-B Tagged 201     General     True      False           OK     2500                10000
+VLAN 30-A  Tagged 30      General     True      False           OK     2500                10000
+VLAN 30-B  Tagged 30      General     True      False           OK     2500                10000
+VLAN 301-A Tagged 301     General     True      False           OK     2500                10000
+VLAN 301-B Tagged 301     General     True      False           OK     2500                10000
+VLAN 40-A  Tagged 40      General     True      False           OK     2500                10000
+VLAN 40-B  Tagged 40      General     True      False           OK     2500                10000
+VLAN 401-A Tagged 401     General     True      False           OK     2500                10000
+VLAN 401-B Tagged 401     General     True      False           OK     2500                10000
+VLAN 50-A  Tagged 50      General     True      False           OK     2500                10000
+VLAN 50-B  Tagged 50      General     True      False           OK     2500                10000
+VLAN 501-A Tagged 501     General     True      False           OK     2500                10000
+VLAN 501-B Tagged 501     General     True      False           OK     2500                10000
 
-FC Networks
------------
 
-Name                  Fabric Type  Uplink Bandwidth Link Stability Time (sec) Auto Login Redistribution Status
-----                  -----------  ---------------- ------------------------- ------------------------- ------
-DirectAttach Fabric A DirectAttach Auto                                     0                     False OK
-DirectAttach Fabric B DirectAttach Auto                                     0                     False OK
-Production Fabric A   FabricAttach Auto                                    30                      True OK
-Production Fabric B   FabricAttach Auto                                    30                      True OK
+
+
+    Type: Fibre Channel
+
+
+Name              Status Type         Typical Bandwidth Max Bandwidth Auto Login Redistribution Link Stability Interval
+----              ------ ----         ----------------- ------------- ------------------------- -----------------------
+3PAR SAN DA A     OK     DirectAttach 4000              8000          False                     0
+3PAR SAN DA B     OK     DirectAttach 4000              8000          False                     0
+3PAR SAN Fabric A OK     FabricAttach 4000              8000          True                      30
+3PAR SAN Fabric B OK     FabricAttach 4000              8000          True                      30
 
 
 </pre>

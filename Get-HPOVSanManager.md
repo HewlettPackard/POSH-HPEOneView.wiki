@@ -182,7 +182,7 @@ This cmdlet will return the configured SAN Manager(s).
 
  `-List [<SwitchParameter>]`
 
-Generate a table formated list of all or the specific SAN Manager. 
+Deprecated.  Generate a table formated list of all or the specific SAN Manager. 
 
 
 <table>
@@ -216,7 +216,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]_
 
 Single SAN Manager resource
 
@@ -245,7 +245,7 @@ Get all SAN Manager resource objects.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Get-HPOVSanManager -list
+PS C:\> Get-HPOVSanManager
 Name                        SAN Manager Type          Version  State Managed SANs         Unimported SANs
 ----                        ----------------          -------  ----- ------------         ---------------
 bna.contoso.com             Brocade Network Advisor   12.1.5.5 Ready {Fabric A, Fabric B} None

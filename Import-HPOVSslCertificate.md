@@ -157,7 +157,11 @@ _None._
 
 #### RELATED LINKS
 
-* [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVSslCertificate)
+* [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVSslCertificate) 
+* [New-HPOVApplianceCsr] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVApplianceCsr) 
+* [Install-HPOVApplianceCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Install-HPOVApplianceCertificate) 
+* [New-HPOVApplianceSelfSignedCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVApplianceSelfSignedCertificate) 
+* [Get-HPOVSslCertificateStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSslCertificateStatus)
 
 #### EXAMPLES
         
@@ -172,6 +176,7 @@ Import the SSL certificate from the specific appliance.
         
 PS C:\> Connect-HPOVMgmt hpov.contoso.com Administrator MyP@ssword
 PS C:\> Import-HPOVSslCertificate 
+
 
 </pre>
 Import the SSL Certificate from the existing connection provided by the Connect-HPOVMgmt cmdlet.

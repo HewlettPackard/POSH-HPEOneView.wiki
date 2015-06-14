@@ -265,13 +265,14 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Collections.Hashtable_
 
-   New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
+New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
 
 
 #### RELATED LINKS
 
-* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdap) 
-* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap)
+* [Get-HPOVLap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLap) 
+* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapDirectory) 
+* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapDirectory)
 
 #### EXAMPLES
         

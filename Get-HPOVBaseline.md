@@ -141,12 +141,12 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]_
 
       Single SPP resource object
 
  
-_System.Array_
+_System.Array (HPOneView.Appliance.Baseline)_
 
       Multiple SPP resource objects
 
@@ -324,12 +324,12 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]_
 
       Single SPP resource object
 
  
-_System.Array_
+_System.Array (HPOneView.Appliance.Baseline)_
 
       Multiple SPP resource objects
 

@@ -333,7 +333,7 @@ _System.String_
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 A task resource that can be monitored for status of the profile deletion.
 

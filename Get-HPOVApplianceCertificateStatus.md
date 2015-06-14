@@ -1,0 +1,89 @@
+<a name="top"></a>
+
+#### <a href="#120">Library Version 1.20</a>
+            
+<a name="120"></a>
+### <u>HP OneView 120 Library</u>
+
+#### NAME
+
+Get-HPOVApplianceCertificateStatus
+
+#### SYNOPSIS
+
+Get the appliance SSL certificate status.
+
+#### SYNTAX
+
+<pre><code>Get-HPOVApplianceCertificateStatus [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+This CMDLET will retrieve the SSL Certificate details installed on the appliance.  This does not check the validity of the SSL certificate.  Use the Show-HPOVSslCertificate CMDLET to validate the certificate chain.
+
+#### PARAMETERS
+
+`- <>`
+
+ 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td></td></tr>
+<tr>
+<td>Position?</td>
+<td></td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td></td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td></td></tr></tbody></table>
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_HPOneView.Appliance.ApplianceSslCertificateStatus [System.Management.Automation.PSCustomObject]_
+
+Formatted table display of the SSL Certificate object.
+
+
+#### RELATED LINKS
+
+* [New-HPOVApplianceCsr] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVApplianceCsr) 
+* [Install-HPOVApplianceCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Install-HPOVApplianceCertificate) 
+* [New-HPOVApplianceSelfSignedCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVApplianceSelfSignedCertificate) 
+* [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVSslCertificate) 
+* [Import-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Import-HPOVSslCertificate)
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVApplianceCertificateStatus
+
+</pre>
+
+
+            
+            
+***
+<div align=right><a href="#Top">Top</a></div>
+
+

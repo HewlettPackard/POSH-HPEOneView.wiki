@@ -455,9 +455,14 @@ _System.Management.Automation.PSCustomObject_
 
 #### OUTPUTS
 
+_HPOneView.Alert [System.Management.Automation.PSCustomObject]_
+
+Singel HP OneView Alert.
+
+ 
 _System.Array_
 
-The matching alerts.
+Collection of HP OneView Alerts.
 
 
 #### RELATED LINKS

@@ -234,6 +234,7 @@ Generated error message
 PS C:\> Connect-HPOVMgmt appliance.contoso.com Administrator P@ssw0rd
 PS C:\> Restart-HPOVAppliance
 
+
 </pre>
 Restart the appliance
  

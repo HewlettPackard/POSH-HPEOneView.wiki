@@ -103,7 +103,7 @@ Get-HPOVXApiVersion
 
 #### SYNOPSIS
 
-Get appliance API version
+Get appliance API version.
 
 #### SYNTAX
 

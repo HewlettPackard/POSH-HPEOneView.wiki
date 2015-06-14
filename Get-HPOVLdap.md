@@ -262,7 +262,7 @@ Get-HPOVLdap
 
 #### SYNOPSIS
 
-List configured LDAP or Active Directory configuration.
+List Global Authentication Directory settings.
 
 #### SYNTAX
 
@@ -272,17 +272,13 @@ List configured LDAP or Active Directory configuration.
 
 #### DESCRIPTION
 
-List the configured LDAP or Active Directory configuration on the appliance.  Provide a Directory Name to view only its specific configuration.
-
-   Directory information can be exported to a file in order to save the configuration.
+This cmdlet will display the global authentication directory settings configured on the appliance.  It will show if local logins are enabled, default authentication directory name, and configured authentication directory names.
 
 #### PARAMETERS
 
 `-Name [<String>]`
 
-Aliases [-directory, -domain] 
-
- LDAP/Active Directory Domain Name 
+Deprecated parameter. 
 
 
 <table>
@@ -308,7 +304,7 @@ Aliases [-directory, -domain]
 
  `-Report [<SwitchParameter>]`
 
- 
+Deprecated parameter. 
 
 
 <table>
@@ -336,7 +332,7 @@ Aliases [-directory, -domain]
 
 Aliases [-x] 
 
- Export the configured directories to individual files.  Each configured directory will be saved in it's own export file. 
+ Export the configured directories to individual files. 
 
 
 <table>
@@ -364,7 +360,7 @@ Aliases [-x]
 
 Aliases [-location] 
 
- Directory where the exported configured directories will be saved to. 
+ Directory where the exported configured directories will be saved to.  A filename of '{appliance_name}_globalSettings.json' will be created. 
 
 
 <table>
@@ -398,23 +394,23 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.AuthGlobalDirectoryConfiguration [System.Management.Automation.PSCustomObject]_
 
-      Single LDAP Directory
-
- 
-_System.Array_
-
-Multiple LDAP Directories
+Global Authentication Settings object.
 
 
 #### RELATED LINKS
 
-* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdap) 
-* [Remove-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdap) 
+* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapDirectory) 
+* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapDirectory) 
+* [New-HPOVLdapServer] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapServer) 
+* [Remove-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapDirectory) 
+* [Set-HPOVLdapDefaultDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapDefaultDirectory) 
+* [Enable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/Enable-HPOVLdapLocalLogin) 
+* [Disable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/Disable-HPOVLdapLocalLogin) 
 * [Get-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapGroup) 
 * [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapGroup) 
-* [Set-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapGroup) 
+* [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapGroupRole) 
 * [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
 * [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups)
 
@@ -422,78 +418,21 @@ Multiple LDAP Directories
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Get-HPOVLdap -Name 'Domain1'
-type             : LoginDomainConfigVersion2Dto
-name             : domain1
-loginDomain      : 1
-credential       :
-authProtocol     : AD
-useSsl           : True
-top              : dc=domain,dc=local
-org              : cn=users
-userNameField    : CN
-directoryServers : {@{type=LoginDomainDirectoryServerInfoDto; directoryServerIpAddress=server.domain.local;
-                   directoryServerCertificateBase64Data=-----BEGIN CERTIFICATE-----
-                   MIIGAzCCBOugAwIBAgITRgAAAALxWdnp89qzNgAAAAAAAjANBgkqhkiG9w0BAQ0FADBQMRMwEQYK
-                   CZImiZPyLGQBGRYDbmV0MRowGAYKCZImiZPyLGQBGRYKbHluY2gtaG9tZTEdMBsGA1UEAxMUbHlu
-                   Y2gtaG9tZS1TRVJWRVItQ0EwHhcNMTQwMTAyMDUxNjU1WhcNMTUwMTAyMDUxNjU1WjAgMR4wHAYD
-                   VQQDExVzZXJ2ZXIubHluY2gtaG9tZS5uZXQwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIB
-                   AQDJgJq9RiL/QEd0gvrh6Tpi1Mt8MTjQNsLCqm/ApxWp98UWyWOlLF7f3HbKM0cPgS7OmmxhuTIB
-                   1ilNvfV0MsR7QfQQx9rbObVstRbSfMi7/KqcYuZ0wD09oterO7BONz6OPzfg03vv7S008H4QQWaM
-                   GzSn8ZcZDR0aZa0OoDFkeK5JKTlL9qrC2QPniFBvH0j35QYrE499z3YufbCjFo/e7QN33Rgq/LyS
-                   0P3ISZZvj9gIjd0dnf5g5cgm7324W9HfFUXTHSMBmoJzAU8hgJXVLM2w9VTwR04yJrMjlq8BdT9R
-                   9jG/kMT8NOa3fYM+UV2hXef/09OrTgLrIrscV5gvAgMBAAGjggMEMIIDADAvBgkrBgEEAYI3FAIE
-                   Ih4gAEQAbwBtAGEAaQBuAEMAbwBuAHQAcgBvAGwAbABlAHIwHQYDVR0lBBYwFAYIKwYBBQUHAwIG
-                   CCsGAQUFBwMBMA4GA1UdDwEB/wQEAwIFoDB4BgkqhkiG9w0BCQ8EazBpMA4GCCqGSIb3DQMCAgIA
-                   gDAOBggqhkiG9w0DBAICAIAwCwYJYIZIAWUDBAEqMAsGCWCGSAFlAwQBLTALBglghkgBZQMEAQIw
-                   CwYJYIZIAWUDBAEFMAcGBSsOAwIHMAoGCCqGSIb3DQMHMB0GA1UdDgQWBBTzS7eI/kEJGyUxDB88
-                   2gXk1/EQQDAfBgNVHSMEGDAWgBQBB8+gSYZx5fUEeegENM+kto3rsjCB1AYDVR0fBIHMMIHJMIHG
-                   oIHDoIHAhoG9bGRhcDovLy9DTj1seW5jaC1ob21lLVNFUlZFUi1DQSxDTj1zZXJ2ZXIsQ049Q0RQ
-                   LENOPVB1YmxpYyUyMEtleSUyMFNlcnZpY2VzLENOPVNlcnZpY2VzLENOPUNvbmZpZ3VyYXRpb24s
-                   REM9bHluY2gtaG9tZSxEQz1uZXQ/Y2VydGlmaWNhdGVSZXZvY2F0aW9uTGlzdD9iYXNlP29iamVj
-                   dENsYXNzPWNSTERpc3RyaWJ1dGlvblBvaW50MIHJBggrBgEFBQcBAQSBvDCBuTCBtgYIKwYBBQUH
-                   MAKGgalsZGFwOi8vL0NOPWx5bmNoLWhvbWUtU0VSVkVSLUNBLENOPUFJQSxDTj1QdWJsaWMlMjBL
-                   ZXklMjBTZXJ2aWNlcyxDTj1TZXJ2aWNlcyxDTj1Db25maWd1cmF0aW9uLERDPWx5bmNoLWhvbWUs
-                   REM9bmV0P2NBQ2VydGlmaWNhdGU/YmFzZT9vYmplY3RDbGFzcz1jZXJ0aWZpY2FpaW9uQXV0aG9y
-                   aXR5MEEGA1UdEQQ6MDigHwYJKwYBBAGCNxkBoBIEEBJBcmkfVidBoacg3B9AZcWCFXNlcnZlci5s
-                   eW5jaC1ob21lLm5ldDANBgkqhkiG9w0BAQ0FAAOCAQEASvYMkxnrVPZi6mRy8/ImR5i1dukWadzM
-                   /F/KBQJ0NY4CIfGJbaRdDHeUQNswUYcFh9gBGqaJ58K5oRs4Zuel5jrFCXvUdD2zzY9TW6xe5Zap
-                   luKQYabN8EHH/n4xXQK3KnqdIP55N4p0ihGTg0/t+SzDyKDD6C1uK1/pGbGP0IJZWSN2JrgteZtd
-                   un01H6gExI0bmg6h55L1nqbtcMXhgeM7GOi0XzGyIqq5/ExN7E+9gi9JmV5D6o08dWUfxFdtZW0n
-                   aq2fweqIPvQ9/hOioB6eyncJKJEN6ur2sGKZXxCpFcLHl4QvbIgeTubCxsTfXOKYI4mP0K9KT4il
-                   wPN3WQ==
-                   -----END CERTIFICATE-----
-                   ; directoryServerSSLPortNumber=636; directoryServerCertificateStatus=Yes; serverStatus=true;
-                   uri=/rest/logindomains/1; category=users; created=2014-01-03T21:15:13.410Z;
-                   modified=2014-01-03T21:15:13.411Z; eTag=2014-01-03T21:15:13.411Z}}
-uri              : /rest/logindomains/1
-category         : users
-created          : Thu Jan 02 05:37:41 GMT 2014
-modified         : Thu Jan 02 05:37:41 GMT 2014
-eTag             : Thu Jan 02 05:37:41 GMT 2014
+PS C:\> Get-HPOVLdap
+Allow Local Login Default Directory Configured Directories
+----------------- ----------------- ----------------------
+True              domain1           {domain1, domain2}
 
 
 </pre>
-View the Domain1 directory configuration
+View the Global Authentication Directory configuration.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Get-HPOVLdap -report
-Local Login Default Directory Configured Directories
------------ ----------------- ----------------------
-Enabled     domain1           {domain1}
-
-Directory Name    Directory Type Root               Search Context
---------------    -------------- ----               --------------
-domain1 (default) AD             dc=domain,dc=local cn=users
-
-Server Hostname\IP  SSL Port
-------------------  --------
-server.domain.local 636
-
+PS C:\> Get-HPOVLdap -export -save c:\directory
 
 </pre>
-View detailed directory information.
+Export the Global Authentication Directory configuration settings.
 
             
             

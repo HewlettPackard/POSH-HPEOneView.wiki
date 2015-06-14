@@ -296,7 +296,7 @@ _System.String_
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Profile Create async task
 

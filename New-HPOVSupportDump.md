@@ -208,9 +208,9 @@ Generate and download Support Dumps.
 
 #### SYNTAX
 
-<pre><code>New-HPOVSupportDump [-Location] &lt;String&gt; [-Type] &lt;String&gt; [[-Name] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVSupportDump [-Location] &lt;String&gt; [-Type] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVSupportDump [-Location] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVSupportDump [-Location] &lt;String&gt; [-Type] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -279,35 +279,9 @@ The type of Support Dump to collect.  Possible values are:
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Name [<Object>]`
-
-Specify the Logical Interconnect Name the Support Dump will be generated for. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>3</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
  `-LogicalInterconnect <Object>`
 
-Aliases [-liobject, -li] 
+Aliases [-liobject, -li, -name] 
 
  Specify the Logical Interconnect URI or Object the Support Dump will be generated for, from pipeline. 
 

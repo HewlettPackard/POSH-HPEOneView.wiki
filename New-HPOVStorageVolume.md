@@ -611,7 +611,7 @@ _System.Management.Automation.PSCustomObject_
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_>HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Async create task
 

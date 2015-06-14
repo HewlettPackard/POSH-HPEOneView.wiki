@@ -240,7 +240,7 @@ Optional.  Use to display Storage Volumes that are available for attachment.
 
 Aliases [-Report] 
 
- Optional.  Display a list or report of created volumes. 
+ Deprecated.  Display a list or report of created volumes. 
 
 
 <table>
@@ -279,7 +279,7 @@ _System.Array_
 Multiple storage volume resources
 
  
-_System.Object_
+_HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]_
 
 Formatted table view of storage volume resources
 
@@ -307,13 +307,12 @@ Return all storage volume resource objects.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Get-HPOVStorageVolume -List
-Name [Device Name]         Provisioned Type  Sharing RAID  Allocated Provisioned  Storage Pool (System)        Used By              Status  
-----------------           ----------------  ------- ----  --------- ------------ ---------------              -------              ------  
-Boot Vol 1 [BootVol1]      Thin              Private RAID5 0.03GB    60.00GB      FC_NO_DN (ThreePAR7200-2870) Profile Template 1   OK      
-Boot Vol 1 (1) [BootVol11] Thin              Private RAID5 0.03GB    60.00GB      FC_NO_DN (ThreePAR7200-2870) Profile Template 2   OK      
-Shared Vol 1 [SharedVol1]  Thin              Shared  RAID5 0.03GB    250.00GB     FC_NO_DN (ThreePAR7200-2870) {Profile Template 1, OK      
-                                                                                                                Profile Template 2}
+PS C:\> Get-HPOVStorageVolume
+Name                       Provisioning Provisioned Sharing Storage System Storage Pool Used By
+----                       ------------ ----------- ------- -------------- ------------ -------
+My Volume 1                Thin         10.00 GB    Private HP-P10000-2    R1_FC        No server profiles
+ESXi Cluster Shared VMFS 1 Thin         500.00 GB   Shared  HP-P10000-2    R1_FC        vSphere 5 Compute Node Template
+																									                                                                                                          Profile Template 2}
 
 </pre>
 Generate list of storage volumes OneView is managing, and their properties.

@@ -566,7 +566,7 @@ _System.Management.Automation.PSCustomObject_
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]_
 
 Returns a storage volume attachment object which may be used during profile creation.  Returned resource:
 

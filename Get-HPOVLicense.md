@@ -261,9 +261,9 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_System.Array_
+_HPOneView.Appliance.License_
 
-HP OneView License report or summary.
+HP OneView License
 
 
 #### RELATED LINKS

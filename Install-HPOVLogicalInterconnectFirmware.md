@@ -517,9 +517,9 @@ _System.Management.Automation.PSCustomObject_
 
 #### OUTPUTS
 
-_System.Array_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
-A single or collection of update Task(s).
+Async task
 
 
 #### RELATED LINKS

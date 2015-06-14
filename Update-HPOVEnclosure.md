@@ -256,7 +256,7 @@ Use the -Refresh switch for scenarios where adding an enclosure results in a war
 
 `-Enclosure [<Object>]`
 
-Optional. Provide the Enclosure name or [System.Array] of names to refresh/update. 
+Optional. Provide the Enclosure name, URI or Object, or [System.Array] of names, URIs or Objects to refresh/update. 
 
 
 <table>
@@ -401,7 +401,7 @@ _System.Array_
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Async task Resource object for monitoring the enclosure import process.
 

@@ -292,14 +292,14 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]_
 
-Single Interconnect
+Single Interconnect object.
 
  
 _System.Array_
 
-Multiple Interconnects
+Multiple Interconnect objects.
 
  
 _An Interconnect or collection of Interconnects_
@@ -308,7 +308,8 @@ _An Interconnect or collection of Interconnects_
 
 * [Get-HPOVInterconnectType] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnectType) 
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup)
+* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
+* [Show-HPOVPortStatistics] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVPortStatistics)
 
 #### EXAMPLES
         

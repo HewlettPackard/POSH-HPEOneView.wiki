@@ -232,7 +232,7 @@ Create a new Network Set.
 
 #### SYNTAX
 
-<pre><code>New-HPOVNetworkSet [-name] &lt;String&gt; [-networks] &lt;Array&gt; [[-untaggedNetwork] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVNetworkSet [-name] &lt;String&gt; [-networks] &lt;Object&gt; [[-untaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -266,11 +266,11 @@ The name of the new Network Set resource to be created.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-networks <Array>`
+ `-networks <Object>`
 
 Aliases [-networkUris] 
 
- Array of Ethernet Network URIs or Names. 
+ Ethernet Network Name(s), URI(')s or Resource Object(s). 
 
 
 <table>
@@ -294,7 +294,7 @@ Aliases [-networkUris]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-untaggedNetwork [<String>]`
+ `-untaggedNetwork [<Object>]`
 
 Aliases [-untagged, -native, -untaggedNetworkUri] 
 

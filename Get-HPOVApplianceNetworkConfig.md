@@ -161,9 +161,14 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]_
 
 A collection object containing the properties and values of the primary network interface of the appliance.
+
+ 
+_HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]_
+
+The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
 
 
 #### RELATED LINKS
@@ -175,18 +180,41 @@ A collection object containing the properties and values of the primary network 
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVApplianceNetworkConfig
+Hostname        IPv4Type IPv4Address    IPv4DNS                      IPv6Type    IPv6Address IPv6DNS
+--------        -------- -----------    -------                      --------    ----------- -------
+hpov.domain.com STATIC   172.20.51.4\24 {172.20.10.41, 172.20.10.42} UNCONFIGURE             {}
+
 
 </pre>
 Outputs the configuration of the primary network interface to standard output.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
+PS C:\> Get-HPOVApplianceNetworkConfig | fl
+Hostname    : hpov.domain.com 
+IPv4Type    : STATIC
+IPv4Address : 172.20.51.4
+IPv4Mask    : 255.255.255.0
+IPv4Gateway : 172.20.51.1
+IPv4DNS     : {172.20.10.41, 172.20.10.42}
+IPv6Type    : UNCONFIGURE
+IPv6Address :
+IPv6Mask    :
+IPv6Gateway :
+IPv6DNS     : {}
+
+
+</pre>
+Outputs the configuration of the primary network interface and pipe to Format-List for more information about the network configuration.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
 PS C:\> $myAppNetConfig = Get-HPOVApplianceNetworkConfig
 
 </pre>
 Outputs the configuration of the primary network interface of the appliance to the object variable $myAppNetConfig
  
-<pre>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVApplianceNetworkConfig -exportFile "c:\myApplianceConfig\applianceNetworkConfig.json"
 

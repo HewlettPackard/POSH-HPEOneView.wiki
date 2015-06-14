@@ -272,7 +272,7 @@ _System.Array_
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Removal Async task.
 

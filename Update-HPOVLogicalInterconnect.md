@@ -345,9 +345,14 @@ _System.Array_
 
 #### OUTPUTS
 
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
+
+Single async Update Task.
+
+ 
 _System.Array_
 
-Single or Multiple async Update Task(s).
+Multiple async Update Tasks.
 
 
 #### RELATED LINKS
@@ -373,6 +378,7 @@ Perform an update of the Encl1-LI Logical Interconnect.  Will be prompted for co
         
 PS C:\> $task = Update-HPOVLogicalInterconnect -name Encl1-LI -confirm:$false
 PS C:\> Wait-HPOVTaskComplete $task
+
 
 </pre>
 Perform an update of the Encl1-LI Logical Interconnect.  Disable confirmation prompt.

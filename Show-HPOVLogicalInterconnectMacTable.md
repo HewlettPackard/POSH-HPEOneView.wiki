@@ -424,7 +424,9 @@ Collection of MAC Address Table entries.
 
 #### RELATED LINKS
 
-* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect)
+* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect) 
+* [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnect) 
+* [Show-HPOVPortStatistics] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVPortStatistics)
 
 #### EXAMPLES
         
@@ -440,7 +442,7 @@ Return as many MAC Addresses allowed by the API for all Logical Interconnect res
 PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100 -list
 Done. 1 logical interconnect group(s) found.
 Done. 1 network resource(s) found.
-   
+    
 Enclosure Interconnect    Interface Address           Type    Network   VLAN
 --------- ------------    --------- -------           ----    -------   ----
 Encl1      interconnect 2 LAG 27    38:22:D6:35:5A:62 Learned VLAN100  30
@@ -448,19 +450,12 @@ Encl1      interconnect 1 LAG 26    38:22:D6:35:5A:62 Learned VLAN100  30
 Encl1      interconnect 1 LAG 26    78:AC:C0:72:E5:D9 Learned VLAN100  30
 
 
-Done. 3 mac table entry(ies) found.
-
-
 </pre>
-   Display all available MAC Addresses learned in 'VLAN100' network in all Logical Interconnect resources, and display in a formatted table.
+Display all available MAC Addresses learned in 'VLAN100' network in all Logical Interconnect resources, and display in a formatted table.
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100 -exportfile C:\reports\Encl1-LI_vlan100_mactable.csv
-Done. 1 logical interconnect group(s) found.
-Done. 1 network resource(s) found.
-Done. 3 mac table entry(ies) found.
-
 
 </pre>
 Retrieve the available MAC Addresses learned in 'VLAN100' network, and export to C:\reports\Encl1-LI_vlan100_mactable.csv

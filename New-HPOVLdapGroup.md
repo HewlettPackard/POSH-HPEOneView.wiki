@@ -403,17 +403,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.SecureString_
 
-       Directory User Account password
+    Directory User Account password
 
 #### OUTPUTS
 
 _System.Management.Automation.PSCustomObject_
 
-   New LDAP Group object with role assignment(s).
+New LDAP Group object with role assignment(s).
 
 
 #### RELATED LINKS
 
+* [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups) 
 * [Get-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapGroup) 
 * [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
 * [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapGroupRole) 
@@ -434,6 +435,7 @@ Add "MY Directory Group1" from Domain1 with Server Administrator role and prompt
 PS C:\> $roles = "Server administrator","Backup administrator"
 PS C:\> $password = convertto-securestring -asplaintext "password123890" -force
 PS C:\> New-HPOVLdapGroup -d Domain1 -GroupName "MY Directory Group1" -roles $roles -u 'Sarah Peterson' -p $password
+
 
 </pre>
 Add "MY Directory Group1" from Domain1 with Server and Backup administrator roles, and specify password for group validation.

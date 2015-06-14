@@ -274,13 +274,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Security.SecureString_
 
-    Directory User Account password
+    Directory User Account password.
 
 #### OUTPUTS
 
+_HPOneView.Appliance.AuthDirectoryGroup [System.String]_
+
+Authentication Directory Group
+
+ 
 _System.Array_
 
-Formatted table displaying found directory groups.
+Array of Authentication Directory Groups found.
 
 
 #### RELATED LINKS
@@ -290,8 +295,9 @@ Formatted table displaying found directory groups.
 * [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
 * [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapGroupRole) 
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 
-* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdap) 
-* [Remove-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdap)
+* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapDirectory) 
+* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapDirectory) 
+* [Remove-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapDirectory)
 
 #### EXAMPLES
         

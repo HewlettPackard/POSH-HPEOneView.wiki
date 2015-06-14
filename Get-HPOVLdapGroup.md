@@ -282,7 +282,7 @@ Export JSON content to file
 
 Aliases [-Report] 
 
- Display only the Directory Group Name, Login Domain and assigned role(s). 
+ Deprecated parameter.  Cmdlet now outputs formatted display of role objects. 
 
 
 <table>
@@ -316,15 +316,22 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
+_HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automation.PSCustomObject]_
+
+Configured Directory Group role mapping.
+
+ 
 _System.Array_
 
-   Formatted table displaying configured directory groups.
+Multiple configured Directory Group role mappings.
 
 
 #### RELATED LINKS
 
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 
-* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdap) 
+* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapDirectory) 
+* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapDirectory) 
+* [Remove-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapDirectory) 
 * [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups) 
 * [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapGroup) 
 * [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
@@ -335,25 +342,10 @@ _System.Array_
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVLdapGroup
-type        : Group2RolesMappingPerGroupDto
-roles       : {Server administrator}
-loginDomain : domain1
-egroup      : My Directory Group1
-uri         : /rest/logindomains/grouptorolemapping/1/My$_sp_$Directory$_sp_$Group1
-category    : users
-created     : 2014-01-15T00:20:18.848Z
-modified    : 2014-01-15T00:20:18.848Z
-eTag        : 2014-01-15T00:20:18.848Z
-
-type        : Group2RolesMappingPerGroupDto
-roles       : {Network administrator}
-loginDomain : domain1
-egroup      : My Directory Group2
-uri         : /rest/logindomains/grouptorolemapping/1/My$_sp_$Directory$_sp_$Group2
-category    : users
-created     : 2014-01-15T00:20:18.848Z
-modified    : 2014-01-15T00:20:18.848Z
-eTag        : 2014-01-15T00:20:18.848Z
+Name                              Directory                               Roles
+----                              ---------                               -----
+My Directory Group1               domain1                                 {Storage administrator}
+My Directory Group2               domain1                                 {Network administrator} 
 
 
 </pre>
@@ -362,15 +354,9 @@ Get list of configured Directory Groups.
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVLdapGroup -Group "My Directory Group1"
-type        : Group2RolesMappingPerGroupDto
-roles       : {Server administrator}
-loginDomain : domain1
-egroup      : My Directory Group1
-uri         : /rest/logindomains/grouptorolemapping/1/My$_sp_$Directory$_sp_$Group1
-category    : users
-created     : 2014-01-15T00:20:18.848Z
-modified    : 2014-01-15T00:20:18.848Z
-eTag        : 2014-01-15T00:20:18.848Z
+Name                              Directory                               Roles
+----                              ---------                               -----
+My Directory Group1               domain1                                 {Storage administrator}
 
 
 </pre>
@@ -382,18 +368,6 @@ PS C:\> Get-HPOVLdapGroup -export C:\dir\directorygroups.json
 
 </pre>
 Export configured Directory Groups to c:\dir\directorygroups.json
- 
-<pre>-------------------------- EXAMPLE 4 --------------------------
-        
-PS C:\> Get-HPOVLdapGroup -report
-Group Name          Directory Name Roles
-----------          -------------- -----
-My Directory Group1 directory1     {Server administrator}
-My Directory Group2 directory1     {Network administrator}
-
-
-</pre>
-Display list of Directory Groups without displaying the URI, for reporting purposes.
 
             
             

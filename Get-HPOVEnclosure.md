@@ -355,7 +355,7 @@ Optional. Generate report of enclosure, including device bays, interconnect bays
 
  `-List [<SwitchParameter>]`
 
-Optional. Display a short list of managed enclosures.  Does not contain a full report of enclosure details. 
+Deprecated. Display a short list of managed enclosures.  Does not contain a full report of enclosure details. 
 
 
 <table>
@@ -394,7 +394,7 @@ _System.Object_
 Enclosure Report
 
  
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Enclosure [System.Management.Automation.PSCustomObject]_
 
 The matching enclosure hardware resources.
 
@@ -423,7 +423,7 @@ Return the enclosure hardware resource with name "A".
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
-PS C:\> Get-HPOVEnclosure -list
+PS C:\> Get-HPOVEnclosure
 Enclosure Name Serial Number Enclosure Model                Rack Name State      EG          Populated Bays
 -------------- ------------- ---------------                --------- -----      --          --------------
 Encl1          SGH100X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 16/16

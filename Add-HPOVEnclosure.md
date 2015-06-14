@@ -506,7 +506,7 @@ Aliases [-fwIso, -fwBaselineIsoFilename]
  Examples: 
   
  $FileName = "bp-hp-service-pack-for-proliant-oneview-2014-11-30-05.iso" 
- $Name = " HP Service Pack For ProLiant  OneView 2014 11 13" 
+ $Name = "HP Service Pack For ProLiant  OneView 2014 11 13" 
 
 
 <table>
@@ -672,7 +672,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Async task Resource object for monitoring the enclosure import process.
 

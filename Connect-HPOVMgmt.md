@@ -195,7 +195,7 @@ Initiate a connection to an HP OneView appliance.
 
 #### SYNTAX
 
-<pre><code>Connect-HPOVMgmt [-appliance] &lt;String&gt; [[-authProvider] &lt;String&gt;] [-User] &lt;String&gt; [-password] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Connect-HPOVMgmt [-appliance] &lt;String&gt; [[-authProvider] &lt;String&gt;] [-User] &lt;String&gt; [[-password] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -285,7 +285,7 @@ Aliases [-u]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-password <String>`
+ `-password [<String>]`
 
 Aliases [-p] 
 
@@ -299,7 +299,7 @@ Aliases [-p]
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>3</td></tr>

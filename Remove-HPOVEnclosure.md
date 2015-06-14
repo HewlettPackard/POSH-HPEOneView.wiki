@@ -337,7 +337,7 @@ _System.Management.Automation.PSCustomObject_
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Removal task.
 

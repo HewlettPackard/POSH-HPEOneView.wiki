@@ -223,9 +223,9 @@ Remove a rackmount server from the appliance.
 
 Removes a physical server object from appliance management.
 
-The server object can be specified by its name or its full URI on the appliance by using the -nameOrUri parameter. It can also be supplied as an object by using the -resource parameter the object variable can be piped to Remove-HPOVServer.
+The server object can be specified by its name or its full URI on the appliance by using the -Server parameter. It can also be supplied as an object by using the -resource parameter the object variable can be piped to Remove-HPOVServer.
 
-Blade servers can only be removed by removing the enclosure, of phyhsically removing the blade from the enclosure.
+Blade servers can only be removed by removing the enclosure (Remove-HPOVEnclosure), or phyhsically removing the blade from the enclosure.
 
 #### PARAMETERS
 
@@ -347,13 +347,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Management.Automation.PSCustomObject_
 
-        Provide the Server Resource Object
+    Provide the Server Resource Object
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
-    Async removal task.
+Async removal task.
 
 
 #### RELATED LINKS

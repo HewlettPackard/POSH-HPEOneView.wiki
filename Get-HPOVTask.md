@@ -489,7 +489,7 @@ Specify the maximum amount of task objects to return.  0 will return all found t
 
  `-List [<SwitchParameter>]`
 
-Display task resources in a formatted table. 
+Deprecated. Display task resources in a formatted table. 
 
 
 <table>
@@ -528,7 +528,7 @@ _System.Management.Automation.PSCustomObject _
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Single Task resource.
 
@@ -564,32 +564,10 @@ Return completed (successful) tasks associated with the 'Server 1' Server Profil
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
-PS C:\> Get-HPOVTask -count 10 -list
-Name                     State                    Resource                               % Complete Started                  Last Updated
-----                     -----                    --------                               ---------- -------                  ------------
-BACKGROUND_REFRESH       Completed                ThreePAR7200-4446                             100 9/17/2014 11:39:19 PM    9/17/2014 11:39:21 PM
-BACKGROUND_REFRESH       Completed                ThreePAR7200-4564                             100 9/17/2014 11:34:14 PM    9/17/2014 11:34:18 PM
-Add                      Completed                HP Service Pack for                           100 9/17/2014 9:13:54 PM     9/17/2014 9:27:29 PM
-                                                  ProLiant
-Create                   Completed                profile 55                                    100 9/17/2014 6:28:22 PM     9/17/2014 6:28:24 PM
-Update                   Completed                profile2                                      100 9/17/2014 6:02:39 PM     9/17/2014 6:02:40 PM
-Create                   Completed                Copy of profile 1                             100 9/17/2014 6:02:20 PM     9/17/2014 6:02:21 PM
-Create                   Completed                profile4                                      100 9/17/2014 5:59:38 PM     9/17/2014 5:59:40 PM
-Create                   Completed                profile3                                      100 9/17/2014 5:57:43 PM     9/17/2014 5:57:45 PM
-Create                   Error                    Unable to create                              100 9/17/2014 5:55:10 PM     9/17/2014 5:55:10 PM
-                                                  storage volume
-                                                  attachment for the
-                                                  volume /rest/storage-vol
-                                                  umes/7F32DFA8-FBF4-480C-
-                                                  BA83-40A3288BDA60.
-Create                   Error                    profile2                                      100 9/17/2014 5:55:08 PM     9/17/2014 5:55:13 PM
-
-
-Done. 10 task resource(s) found.
-
+PS C:\> Get-HPOVTask -count 10
 
 </pre>
-Display formatted table of the 10 most recent tasks.
+Display the 10 most recent tasks.
 
             
             

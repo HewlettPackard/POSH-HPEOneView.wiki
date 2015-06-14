@@ -810,7 +810,7 @@ _System.Collections.Hashtable_
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Logical Interconnect Group creation async task
 

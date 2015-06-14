@@ -160,10 +160,10 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Array_
 
-    Multiple SAN Manager resources 
-_System.Management.Automation.PSCustomObject_
+    Multiple Async Tasks to update SAN Managers 
+_>HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
-    Single SAN Manager resource
+    Async Task to update SAN Manager
 
 #### OUTPUTS
 

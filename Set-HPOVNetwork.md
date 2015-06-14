@@ -369,9 +369,9 @@ Modify an existing network.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVNetwork [-network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-prefix] &lt;String&gt;] [[-suffix] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-managedSan] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Set-HPOVNetwork [-network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-prefix] &lt;String&gt;] [[-suffix] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Set-HPOVNetwork [-network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-prefix] &lt;String&gt;] [[-suffix] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVNetwork [-network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-prefix] &lt;String&gt;] [[-suffix] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-managedSan] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -582,7 +582,7 @@ Preferred amount of bandwidth to assign, specified in Mbps.
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>3</td></tr>
+<td>6</td></tr>
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>
@@ -608,7 +608,7 @@ Maximum amount of bandwidth to assign, specified in Mbps.
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>4</td></tr>
+<td>7</td></tr>
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>
@@ -713,9 +713,9 @@ _System.Management.Automation.PSCustomObject_
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
-The modified Network Resource Object or Update Task object.
+The Update Network Resource Task object.
 
 
 #### RELATED LINKS
@@ -738,6 +738,7 @@ Get the 'Net-11' Ethernet Network, pipe it to Set-HPOVNetwork to update values.
 PS C:\> $fabricAManagedSan = Get-HPOVManagedSan "Fabric A"
 PS C:\> Get-HPOVNetwork "Prod Fabric A" | Set-HPOVNetwork -ManagedSan $fabricAManagedSan
 
+
 </pre>
 Update 'Prod Fabric A' FC Network with 'Fabric a' Managed SAN resource.
  
@@ -745,6 +746,7 @@ Update 'Prod Fabric A' FC Network with 'Fabric a' Managed SAN resource.
         
 PS C:\> $NewSuffix = "-prod A"
 PS C:\> Get-HPOVNetwork -type Ethernet | % { Set-HPOVNetwork -network $_ -Name ($_.name + $NewSuffix) }
+
 
 </pre>
 Get all Ethernet networks, and add a new Suffix to their names.

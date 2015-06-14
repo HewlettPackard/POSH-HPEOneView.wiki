@@ -217,7 +217,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]_
 
 Single Resource
 

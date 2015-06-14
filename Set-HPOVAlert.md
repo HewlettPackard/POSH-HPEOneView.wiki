@@ -325,7 +325,7 @@ _System.Management.Automation.PSCustomObject_
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Alert [System.Management.Automation.PSCustomObject]_
 
 The updated alert.
 

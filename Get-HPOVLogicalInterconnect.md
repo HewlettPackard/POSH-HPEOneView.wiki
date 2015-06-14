@@ -332,7 +332,8 @@ _A Logical Interconnect or collection of Logical Interconnects_
 
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
 * [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnect)
+* [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnect) 
+* [Show-HPOVPortStatistics] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVPortStatistics)
 
 #### EXAMPLES
         
@@ -377,7 +378,7 @@ Encl1-LI OK     Redundantly Connected MyLIG Consistent
         Encl1, interconnect 2 HP VC FlexFabric 10Gb/24-Port Module WECFSED101    4.10
 
 ==================================================================================================================
-    
+        
 Name     Status Stacking health       LIG   Consistency state
 ----     ------ ---------------       ---   -----------------
 Encl2-LI OK     Redundantly Connected MyLIG Consistent

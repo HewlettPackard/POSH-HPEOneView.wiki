@@ -327,7 +327,7 @@ The total number of interconnect bays to map to the logical interconnect group. 
 
  `-stackingMode [<String>]`
 
-The stacking mode of the enclosure group.  Enclosure mode is the only currently supported mode. 
+The stacking mode of the enclosure group.  Enclosure mode is currently the only supported mode. 
 
 
 <table>
