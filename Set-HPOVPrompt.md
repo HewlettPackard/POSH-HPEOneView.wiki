@@ -206,7 +206,7 @@ Set-HPOVPrompt
 
 #### SYNOPSIS
 
-Modify the HPOneView POSH Prompt.
+(Deprecated) Modify the HPOneView POSH Prompt.
 
 #### SYNTAX
 
@@ -216,7 +216,7 @@ Modify the HPOneView POSH Prompt.
 
 #### DESCRIPTION
 
-By default, the HP OneView POSH Library will change the prompt to display the following in the prompt:
+(Deprecated in 1.20.0164 Release) By default, the HP OneView POSH Library will change the prompt to display the following in the prompt:
 
 [HPONEVIEW] user@appliance PS C:\>
 

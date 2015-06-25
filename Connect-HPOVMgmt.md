@@ -200,7 +200,7 @@ Initiate a connection to an HP OneView appliance.
 #### DESCRIPTION
 
 Establish a connection with the specified HP OneView appliance.  Logs the user into the appliance and establishes a session for use with subsequent requests.  Prompts will be displayed for any omitted values.
-
+        
 Appliance hostname or IP can include an alternate TCP port number.  While the appliance does not allow the default TCP port 443 to be changed, the appliance could reside behind a firewall, which is redirecting an alternate TCP port number.
 
 #### PARAMETERS
