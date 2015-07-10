@@ -1161,9 +1161,9 @@ Create or Import a Server Profile
 
 #### SYNTAX
 
-<pre><code>New-HPOVProfile [-name] &lt;String&gt; [[-server] &lt;Object&gt;] [[-description] &lt;String&gt;] [[-connections] &lt;Array&gt;] [[-enclosureGroup] &lt;Object&gt;] [[-serverHardwareType] &lt;Object&gt;] [[-firmware] &lt;SwitchParameter&gt;] [[-baseline] &lt;Object&gt;] [[-forceInstallFirmware] &lt;SwitchParameter&gt;] [[-bios] &lt;SwitchParameter&gt;] [[-biosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-pxeBootPolicy] &lt;String&gt;] [[-manageBoot] &lt;Boolean&gt;] [[-bootOrder] &lt;Array&gt;] [[-localstorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [[-Affinity] &lt;String&gt;] [[-macAssignment] &lt;String&gt;] [[-wwnAssignment] &lt;String&gt;] [[-snAssignment] &lt;String&gt;] [[-hideUnusedFlexNics] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVProfile [-name] &lt;String&gt; [[-server] &lt;Object&gt;] [[-description] &lt;String&gt;] [[-connections] &lt;Array&gt;] [[-enclosureGroup] &lt;Object&gt;] [[-serverHardwareType] &lt;Object&gt;] [[-firmware] &lt;SwitchParameter&gt;] [[-baseline] &lt;Object&gt;] [[-forceInstallFirmware] &lt;SwitchParameter&gt;] [[-bios] &lt;SwitchParameter&gt;] [[-biosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-pxeBootPolicy] &lt;String&gt;] [[-manageBoot] &lt;Boolean&gt;] [[-bootOrder] &lt;Array&gt;] [[-localstorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [[-Affinity] &lt;String&gt;] [[-macAssignment] &lt;String&gt;] [[-wwnAssignment] &lt;String&gt;] [[-snAssignment] &lt;String&gt;] [[-serialnumber] &lt;String&gt;] [[-uuid] &lt;String&gt;] [[-hideUnusedFlexNics] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVProfile [-name] &lt;String&gt; [[-server] &lt;Object&gt;] [[-description] &lt;String&gt;] [[-connections] &lt;Array&gt;] [[-enclosureGroup] &lt;Object&gt;] [[-serverHardwareType] &lt;Object&gt;] [[-firmware] &lt;SwitchParameter&gt;] [[-baseline] &lt;Object&gt;] [[-forceInstallFirmware] &lt;SwitchParameter&gt;] [[-bios] &lt;SwitchParameter&gt;] [[-biosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-pxeBootPolicy] &lt;String&gt;] [[-manageBoot] &lt;Boolean&gt;] [[-bootOrder] &lt;Array&gt;] [[-localstorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [-SANStorage] &lt;SwitchParameter&gt; [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt; [[-EvenPathDisabled] &lt;SwitchParameter&gt;] [[-OddPathDisabled] &lt;SwitchParameter&gt;] [[-Affinity] &lt;String&gt;] [[-macAssignment] &lt;String&gt;] [[-wwnAssignment] &lt;String&gt;] [[-snAssignment] &lt;String&gt;] [[-hideUnusedFlexNics] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVProfile [-name] &lt;String&gt; [[-server] &lt;Object&gt;] [[-description] &lt;String&gt;] [[-connections] &lt;Array&gt;] [[-enclosureGroup] &lt;Object&gt;] [[-serverHardwareType] &lt;Object&gt;] [[-firmware] &lt;SwitchParameter&gt;] [[-baseline] &lt;Object&gt;] [[-forceInstallFirmware] &lt;SwitchParameter&gt;] [[-bios] &lt;SwitchParameter&gt;] [[-biosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-pxeBootPolicy] &lt;String&gt;] [[-manageBoot] &lt;Boolean&gt;] [[-bootOrder] &lt;Array&gt;] [[-localstorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [-SANStorage] &lt;SwitchParameter&gt; [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt; [[-EvenPathDisabled] &lt;SwitchParameter&gt;] [[-OddPathDisabled] &lt;SwitchParameter&gt;] [[-Affinity] &lt;String&gt;] [[-macAssignment] &lt;String&gt;] [[-wwnAssignment] &lt;String&gt;] [[-snAssignment] &lt;String&gt;] [[-serialnumber] &lt;String&gt;] [[-uuid] &lt;String&gt;] [[-hideUnusedFlexNics] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code>New-HPOVProfile [-Import] &lt;SwitchParameter&gt; [-ProfileObj] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -2003,7 +2003,7 @@ In a server profile, the Affinity control sets the remove-and-replace behavior f
 
  `-macAssignment [<String>]`
 
-Optional setting for MAC address assignment.  May be Virtual or Physical. 
+Optional setting for MAC address assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVProfileConnection helper CMDLET. 
 
 
 <table>
@@ -2029,7 +2029,7 @@ Optional setting for MAC address assignment.  May be Virtual or Physical.
 
  `-wwnAssignment [<String>]`
 
-Optional setting for WWN assignment.  May be Virtual or Physical. 
+Optional setting for WWN assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVProfileConnection helper CMDLET. 
 
 
 <table>
@@ -2055,7 +2055,7 @@ Optional setting for WWN assignment.  May be Virtual or Physical.
 
  `-snAssignment [<String>]`
 
-Optional setting for serial number and UUID assignment.  May be Virtual or Physical. 
+Optional setting for serial number and UUID assignment.  May be Virtual, Physical or UserDefined. 
 
   
  Default: Virtual serial number and UUID assignment 
@@ -2075,6 +2075,58 @@ Optional setting for serial number and UUID assignment.  May be Virtual or Physi
 <tr>
 <td>Default value</td>
 <td>Virtual </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-serialnumber [<String>]`
+
+When specifying snAssignment parameter to UserDefined, you can provide a user defined Serial Number value.  You must also specify the UUID by using the uuid parameter. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+ `-uuid [<String>]`
+
+When specifying snAssignment parameter to UserDefined, you can provide a user defined UUID value.  You must also specify the Serial Number by using the serialnumber parameter. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

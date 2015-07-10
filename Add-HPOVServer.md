@@ -354,9 +354,8 @@ REQUIRED. Account password of the iLO specified.
 
  `-licensingIntent <String>`
 
-REQUIRED. Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses  
+Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses to the server being imported.  This is only required when the -Monitored paraemter switch is not provided.  If you include the -Monitored switch, LicenseIntent is not required and should not be provided. 
 
- to the server being imported. 
   
  Accepted values are 
   

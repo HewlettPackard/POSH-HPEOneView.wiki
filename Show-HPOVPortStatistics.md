@@ -27,7 +27,7 @@ This cmdlet will display the utilization (Format-Table view) or error (Format-Li
 
 `-port [<Object>]`
 
-The name of the Logical Interconnect Group to retrieve. 
+The name of the Interconnect Port ID (i.e. X1 or D5) to retrieve.  If no Port ID is provided, all Ports of the Interconnect will be returned. 
 
 
 <table>
@@ -53,9 +53,7 @@ The name of the Logical Interconnect Group to retrieve.
 
  `-interconnect <Object>`
 
-Aliases [-x, -export] 
-
- The full path and file name to export the contents retrieved from the call to Get-HPOVLogicalInterconnectGroup. 
+The Interconnect resource the Port ID is a member of. 
 
 
 <table>
