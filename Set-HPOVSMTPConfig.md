@@ -204,6 +204,7 @@ If successful, returns an async task resource that can be monitored with status 
 
 #### RELATED LINKS
 
+* [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSMTPConfig) 
 * [Add-HPOVSmtpAlertEmailFilter] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSmtpAlertEmailFilter)
 
 #### EXAMPLES

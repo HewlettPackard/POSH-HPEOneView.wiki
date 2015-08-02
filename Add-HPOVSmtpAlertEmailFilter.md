@@ -15,17 +15,22 @@ Add SMPT Email Alert Filter
 
 #### SYNTAX
 
-<pre><code>Add-HPOVSmtpAlertEmailFilter [-filter] &lt;String&gt; [-Emails] &lt;Array&gt; [[-Switch1] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVSmtpAlertEmailFilter [-filter] &lt;String&gt; [-Emails] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
-
+SMTP Email Filters can be created using this CMDLET.
 
 #### PARAMETERS
 
 `-filter <String>`
 
 Aliases [-query] 
+
+  
+ REST API filter specifying the resource category, URI, name, and severity.  Example: 
+  
+ 	CPU status:'warning' or status:'critical' 
 
 
 <table>
@@ -51,7 +56,7 @@ Aliases [-query]
 
  `-Emails <Array>`
 
- 
+Destination EMail address(es). 
 
 
 <table>
@@ -75,35 +80,6 @@ Aliases [-query]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Switch1 [<SwitchParameter>]`
-
-* List Item 1 
-
- * List Item 2 
- * List Item 3 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>False </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
  `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
@@ -116,25 +92,22 @@ _None. You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-If successful, returns a user resource.
+If successful, returns a resource.
 
 
 #### RELATED LINKS
 
-* [Get-Cmdlet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-Cmdlet) 
-* [Set-Cmdlet] (https://github.com/HewlettPackard/POSH-HPOneView/Set-Cmdlet) 
-* [New-Cmdlet] (https://github.com/HewlettPackard/POSH-HPOneView/New-Cmdlet) 
-* [Remove-Cmdlet] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-Cmdlet) 
-* [Show-Cmdlet] (https://github.com/HewlettPackard/POSH-HPOneView/Show-Cmdlet)
+* [Set-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVSMTPConfig) 
+* [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSMTPConfig)
 
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> CMDLET params
+PS C:\> Add-HPOVSmtpAlertEmailFilter -query 'CPU status:warning or status:critical' -emails admin1@domain.com,admin2@domain.com
 
 </pre>
-Description
+Set SMTP Alert to notify when system CPU status is either 'warning' or 'critical', and email 2 addresses.
 
             
             

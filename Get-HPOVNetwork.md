@@ -473,8 +473,6 @@ VLAN 501-A Tagged 501     General     True      False           OK     2500     
 VLAN 501-B Tagged 501     General     True      False           OK     2500                10000
 
 
-
-
     Type: Fibre Channel
 
 

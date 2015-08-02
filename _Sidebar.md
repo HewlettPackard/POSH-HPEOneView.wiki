@@ -47,6 +47,7 @@
   * [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetworkSet)
   * [Get-HPOVNetworkSetCTInfo] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetworkSetCTInfo)
   * [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVPowerDevice)
+  * [Get-HPOVPowerPotentialDeviceConnection] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVPowerPotentialDeviceConnection)
   * [Get-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVProfile)
   * [Get-HPOVProfileConnectionList] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVProfileConnectionList)
   * [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRole)
