@@ -172,21 +172,21 @@ https://github.com/HewlettPackard/POSH-HPOneView
 
 -------------------------- EXAMPLE 1 --------------------------
 ```PowerShell
-PS C:&gt;.\\SIMtoOV.ps1
+PS C:> .\\SIMtoOV.ps1
 ```
 Executes the script, leaves the nodes in the SIM database, and logs to
 the script directory.
 
 -------------------------- EXAMPLE 2 --------------------------
 ```PowerShell
-PS C:&gt;.\\SIMtoOV.ps1 -removeFromSim
+PS C:> .\\SIMtoOV.ps1 -removeFromSim
 ```
 Executes the script, removes the nodes in the SIM database, and logs to
 the script directory.
 
 -------------------------- EXAMPLE 3 --------------------------
 ```PowerShell
-PS C:&gt;.\\SIMtoOV.ps1 -removeFromSim -logDir c:\\logs
+PS C:> .\\SIMtoOV.ps1 -removeFromSim -logDir c:\\logs
 ```
 Executes the script, removes the nodes in the SIM database, and logs to
 the c:\\logs directory
