@@ -110,53 +110,45 @@ PARAMETERS
 This switch parameter will cause the script to attempt to remove the
 node(s) from the HP SIM database after importing to OneView.
 
-|Required? |false|
-
-|Position?| 1|
-
-|Default value| False|
-
-|Accept pipeline input?| false|
-
-|Accept wildcard characters?| false|
+|  |  |
+| ----- | ----- |
+| Required? | false |
+| Position? | 1 |
+| Default value | False |
+| Accept pipeline input? | false |
+| Accept wildcard characters? | false |
 
 -logDir &lt;String&gt;
 
 This string parameter specifies where to save the log file SIMtoOV.log.
 
-|Required?| false|
-
-|Position?| named
-
-|Default value| |
-
-|Accept pipeline input?| false|
-
-|Accept wildcard characters?| false|
+|  |  |
+| ----- | ----- |
+| Required? | false |
+| Position? | named |
+| Default value |  |
+| Accept pipeline input? | false |
+| Accept wildcard characters? | false |
 
 -WhatIf \[&lt;SwitchParameter&gt;\]
 
-|Required?| false|
-
-|Position?| named|
-
-|Default value| |
-
-|Accept pipeline input?| false|
-
-|Accept wildcard characters?| false|
+|  |  |
+| ----- | ----- |
+| Required? | false |
+| Position? | named |
+| Default value | False |
+| Accept pipeline input? | false |
+| Accept wildcard characters? | false |
 
 -Confirm \[&lt;SwitchParameter&gt;\]
 
-|Required?| false|
-
-|Position?| named|
-
-|Default value| |
-
-|Accept pipeline input?| false|
-
-|Accept wildcard characters?| false|
+|  |  |
+| ----- | ----- |
+| Required? | false |
+| Position? | named |
+| Default value | False |
+| Accept pipeline input? | false |
+| Accept wildcard characters? | false |
 
 &lt;CommonParameters&gt;
 
