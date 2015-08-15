@@ -272,9 +272,9 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
+_System.Management.Automation.PSCustomObject_
 
-The restore task.
+The restore process object.  This is not an Async Task.
 
 
 #### RELATED LINKS

@@ -548,9 +548,15 @@ _Write-Progress_
 
 Will display a progress bar indicating the Appliance Update status.
 
+ 
+_System.Array (System.Management.Automation.PSCustomObject)_
+
+When performing stage and install (no switch options provided), the return will include the uploaded patch information from the appliance, and the completed upgrade message.
+
 
 #### RELATED LINKS
 
+* [Remove-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPendingUpdate)
 
 #### EXAMPLES
         
@@ -559,25 +565,30 @@ Will display a progress bar indicating the Appliance Update status.
 PS C:\> Install-HPOVUpdate -file C:\Path\update.bin
 
 </pre>
-Install the Update.bin package to the appliance.
+Install the Update.bin package to the appliance.  User will be prompted to accept the upgrade EULA, and if a reboot is required also be prompted to confirm.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage
-Stage the Update.bin package to the appliance.
-
-PS C:\> Install-HPOVUpdate -StageInstall
-
+PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage -DisplayReleaseNotes
 
 </pre>
-After update has been staged, install the update now.
+Stage the update on the appliance, and display the Release Notes to the PowerShell console.
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
-PS C:\> Install-HPOVUpdate -List
+PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage
+PS C:\> Install-HPOVUpdate -EULA Accept -InstallNow
+
 
 </pre>
-List any pending, staged updates on the appliance.
+Stage the Update.bin package to the appliance. After update has been staged, install the update now.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> Install-HPOVUpdate -ListPending -DisplayReleaseNotes
+
+</pre>
+List a pending, staged updates on the appliance, then display the Release Notes to the PowerShell console.
 
             
             

@@ -243,7 +243,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-      The HP OneView PowerShell Library or Appliance version information.
+The HP OneView PowerShell Library or Appliance version information.
 
 
 #### RELATED LINKS
@@ -261,17 +261,33 @@ Get the HP OneView PowerShell library version
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVVersion -appliance
-Name                           Value
-   ----                           -----
-   applMajorVersion               1
-   applMinorVersion               10
-   applVersionInfo                1.10.03-103740
-   applXApiVersion                101
-   OneViewPowerShellLibrary       1.10.1314
+PowerShell Library Version : 1.20.208.0
+Library Path               : C:\Users\user\Documents\WindowsPowerShell\Modules\HPOneView.120
+Appliance Major Version    : 1
+Appliance Minor Version    : 20
+Appliance Version Info     : 1.20.05-0201918
+Appliance X-API Version    : 120
 
 
 </pre>
 Get the HP OneView PowerShell library, Appliance and X-API version information
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> Get-HPOVVersion -CheckOnline
+PowerShell Library Version : 1.20.166.0
+Library Path               : C:\Users\user\Documents\WindowsPowerShell\Modules\hponeview.120
+
+
+Please Confirm
+You currently have v1.20.166.0 installed.  The HP OneView PowerShell Library v1.20.208.0 was found that is newer.  Do
+you want to download the current version of the HP OneView POSH Library (will open your web browser for you to
+download)?
+[Y] Yes  [N] No  [?] Help (default is "Y"):
+
+
+</pre>
+Display the installed library version, and check for availability of an updated version online. If an updated version is found, the CMDLET will prompt if the user would like to download it now. If so, browser window will be opened to current version to download.
 
             
             
