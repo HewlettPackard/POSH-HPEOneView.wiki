@@ -1188,6 +1188,16 @@ You can create an unassigned server profile that serves as a template. Typically
         
 When you create a server profile, it is designated for a server hardware type and enclosure group (for server blades), whether the profile is assigned or unassigned.
 
+To figure out BIOS Settings to override or set within the Server Profile, you will need to get the Server Hardware Type resource that your are modeling the Server Profile for.  When retrieving the resource:
+
+	$bl460cgen9sht = Get-HPOVServerHardwareType 'BL460c Gen9 1'
+
+The 'biosSettings' Array property will be available (only with supported Server Hardware Types; i.e. BL460c Gen8 or newer).  To locate potential BIOS Settings, you can use the following code as an example:
+
+	$biosSettings = $bl460cgen9sht.biosSettings | ? { $_.name -match "power" }
+
+The code example above will return all matching BIOS Settings where the name contains 'power'.  The found BIOS settings object(s) are then saved into $biosSettings.  Update the 'value' property accordingly, and you can then pass $biosSettings variable to the -biosSettings parameter.
+
 #### PARAMETERS
 
 `-name <String>`
@@ -1644,8 +1654,8 @@ Boot Order settings to be managed.
     
  Defines the order in which boot will be attempted on the available devices. For Gen7 and Gen8 server hardware the possible values are 'CD', 'Floppy', 'USB', 'HardDisk', and 'PXE'. For Gen9 BL server hardware in Legacy BIOS boot mode, the possible values are 'CD', 'USB', 'HardDisk', and 'PXE'. For Gen9 BL server hardware in UEFI or UEFI Optimized boot mode, only one value is allowed and must be either 'HardDisk' or 'PXE'. For Gen9 DL server hardware in Legacy BIOS boot mode, the possible values are 'CD', 'USB', 'HardDisk', and 'PXE'. For Gen9 DL server hardware in UEFI or UEFI Optimized boot mode, boot order configuration is not supported. 
   
- Gen7/8 BIOS Default Boot Order: ‘CD’,’Floppy’,’USB’,’HardDisk’,’PXE’ 
- Gen9 Legacy BIOS Boot Order: ‘CD’,’USB’,’HardDisk’,’PXE’ 
+ Gen7/8 BIOS Default Boot Order: 'CD','Floppy','USB','HardDisk','PXE' 
+ Gen9 Legacy BIOS Boot Order: 'CD','USB','HardDisk','PXE' 
  Gen9 UEFI Default Boot Order: 'HardDisk' 
 
 

@@ -211,9 +211,9 @@ Retreive Uplink Set resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVUplinkSet [[-name] &lt;String&gt;] [[-liName] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Get-HPOVUplinkSet [[-Name] &lt;String&gt;] [[-LogicalInterconnect] &lt;Object&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVUplinkSet [[-liName] &lt;String&gt;] [[-type] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVUplinkSet [[-LogicalInterconnect] &lt;Object&gt;] [[-Type] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -221,7 +221,7 @@ This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  
 
 #### PARAMETERS
 
-`-name [<String>]`
+`-Name [<String>]`
 
 Name of Uplink Set 
 
@@ -247,9 +247,11 @@ Name of Uplink Set
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-liName [<String>]`
+ `-LogicalInterconnect [<Object>]`
 
-Name of the Logical Interconnect to show associated Uplink Set. 
+Aliases [-LiName] 
+
+    Name of the Logical Interconnect to show associated Uplink Set. 
 
 
 <table>
@@ -268,12 +270,12 @@ Name of the Logical Interconnect to show associated Uplink Set.
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByValue)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-type [<String>]`
+ `-Type [<String>]`
 
 Specify the Uplink Set Type to display.  Will display all Uplink Sets of the type provided.  Allowed values: 
 
@@ -303,7 +305,7 @@ Specify the Uplink Set Type to display.  Will display all Uplink Sets of the typ
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-report [<SwitchParameter>]`
+ `-Report [<SwitchParameter>]`
 
 Generate a report of the defined Uplink Sets.  Includes Uplink Set type, networks, redundancy report, and assigned uplink ports. 
 
@@ -335,18 +337,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 
-_None.  You cannot pipe objects to this cmdlet._
+_System.Management.Automation.PSCustomObject_
+
+    Logical Interconnect Resources from Get-HPOVLogicalInterconnect
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Networking.LogicalInterconnect.UplinkSet.Ethernet [System.Management.Automation.PSCustomObject]_
 
-      Single Uplink Set
+   Single Ethernet Uplink Set Object
 
  
-_System.Array_
+_HPOneView.Networking.LogicalInterconnect.UplinkSet.FibreChannel [System.Management.Automation.PSCustomObject]_
 
-      Multiple Uplink Sets
+   Single FibreChannel Uplink Set Object
+
+ 
+_System.Collections.ArrayList_
+
+   Multiple Uplink Set Objectss
 
  
 _Collection of Uplink Sets_
