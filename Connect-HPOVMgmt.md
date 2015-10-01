@@ -55,7 +55,10 @@ The hostname or IP address of the appliance.
 
  `-authProvider [<String>]`
 
-The Directory Name for LDAP/Active Directory authentication, or LOCAL for appliance internal user accounts.  Default is LOCAL. 
+The Directory Name for LDAP/Active Directory authentication, or LOCAL for appliance internal user accounts.  The Directory Name does not need to match the Active Directory or LDAP Authentication Realm name.  It is the Authentication Directory Display Name configured on the HP OneView Appliance. 
+
+  
+ Default is LOCAL. 
 
 
 <table>
@@ -174,6 +177,15 @@ PS C:\> Connect-HPOVMgmt -appliance myappliance.acme.com:11223
 
 </pre>
 Connect to a specific appliance, where the target TCP port isn't the default.  The user will be prompted for authentication provider, user name and password.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> Connect-HPOVMgmt -Appliance myappliance.domain.com -Username MyAccount@domain.com -Password MyPassword -AuthProvider MyDomain
+Connect to a specific appliance, using an Authentication Directory User Account.
+
+
+</pre>
+Note: MyDomain is the Display Name of the Authentication Directory configured on the appliance, and does not necessarily match the Active Directory or LDAP Authentication Realm name.
 
             
             
@@ -233,7 +245,10 @@ The hostname or IP address of the appliance.
 
  `-authProvider [<String>]`
 
-The Directory Name for LDAP/Active Directory authentication, or LOCAL for appliance internal user accounts.  Default is LOCAL. 
+The Directory Name for LDAP/Active Directory authentication, or LOCAL for appliance internal user accounts.  The Directory Name does not need to match the Active Directory or LDAP Authentication Realm name.  It is the Authentication Directory Display Name configured on the HP OneView Appliance. 
+
+  
+ Default is LOCAL. 
 
 
 <table>
@@ -341,17 +356,26 @@ On error, appliance response is returned.
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Connect-HPOVMgmt -appliance myappliance.acme.com
+PS C:\> Connect-HPOVMgmt -appliance myappliance.domain.com
 
 </pre>
 Connect to a specific appliance FQDN.  The user will be prompted for authentication provider, user name and password.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Connect-HPOVMgmt -appliance myappliance.acme.com:11223
+PS C:\> Connect-HPOVMgmt -appliance myappliance.domain.com:11223
 
 </pre>
 Connect to a specific appliance, where the target TCP port isn't the default.  The user will be prompted for authentication provider, user name and password.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> Connect-HPOVMgmt -Appliance myappliance.domain.com -Username MyAccount@domain.com -Password MyPassword -AuthProvider MyDomain
+Connect to a specific appliance, using an Authentication Directory User Account.
+
+
+</pre>
+Note: MyDomain is the Display Name of the Authentication Directory configured on the appliance, and does not necessarily match the Active Directory or LDAP Authentication Realm name.
 
             
             
