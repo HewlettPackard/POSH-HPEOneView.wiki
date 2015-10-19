@@ -254,7 +254,9 @@ The name or Storage System object of the specific storage system to return stora
 
  `-List [<SwitchParameter>]`
 
- 
+Aliases['report'] 
+
+ This parameter is deprecated. 
 
 
 <table>
@@ -288,7 +290,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]_
 
 Single Storage Pool resource
 
@@ -309,43 +311,75 @@ _The matching storage pool resources._
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
+PS C:\> Get-HPOVStoragePool
+Status Name     Storage System    Storage Domain Drive Type RAID  Total          Allocated   Free           
+------ ----     --------------    -------------- ---------- ----  --------       ----------- -------        
+OK     FC_NO_DN ThreePAR7200-5706 NoDomain       FC         RAID5 1,048,576.00GB 22.13GB     1,048,553.88GB 
+OK     FC_NO_DN ThreePAR7200-2870 NoDomain       FC         RAID5 1,048,576.00GB 22.13GB     1,048,553.88GB 
+
+
+</pre>
+Get all available storage pools.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVStoragePool | format-list
+Name             : FC_NO_DN
+Status           : OK
+Storage System   : ThreePAR7200-5706
+Domain           : NoDomain
+Drive Type       : FC
+RAID             : RAID5
+Total            : 1,048,576.00 GB
+Allocated        : 22.13 GB
+Free             : 1,048,553.88 GB
+Volumes          : 0
+Volume Templates : 0
+
+Name             : FC_NO_DN
+Status           : OK
+Storage System   : ThreePAR7200-2870 
+Domain           : NoDomain
+Drive Type       : FC
+RAID             : RAID5
+Total            : 1,048,576.00 GB
+Allocated        : 22.13 GB
+Free             : 1,048,553.88 GB
+Volumes          : 0
+Volume Templates : 0
+
+
+
+</pre>
+Get all available storage pools, display using Format-List to see extended information.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
 PS C:\> $myPool = Get-HPOVStoragePool -name "HP_CPG1"
 
 </pre>
 Return the storage pool resource(s) with the name "HP_CPG1"
  
-<pre>-------------------------- EXAMPLE 2 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> $myPools = Get-HPOVStoragePool
 
 </pre>
 Return all the storage pool resources
  
-<pre>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> Get-HPOVStoragePool -StorageSystem "HP_3PAR_1"
 
 </pre>
 Returns all managed storage pool resources on the storage system "HP_3PAR_1"
  
-<pre>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 6 --------------------------
         
 PS C:\> Get-HPOVStoragePool -poolName "HP_CPG1" -systemName "HP_3PAR_1"
 
 </pre>
 Returns the storage pool resource "HP_CPG1" on the storage system "HP_3PAR_1"
- 
-<pre>-------------------------- EXAMPLE 5 --------------------------
-        
-PS C:\> Get-HPOVStoragePool -List
-Status Name     Storage System    Storage Domain Drive Type RAID  Total          Allocated   Free           Volumes Volume Templates
------- ----     --------------    -------------- ---------- ----  --------       ----------- -------        ------- ----------------
-OK     FC_NO_DN ThreePAR7200-5706 NoDomain       FC         RAID5 1,048,576.00GB 22.13GB     1,048,553.88GB       0                2
-OK     FC_NO_DN ThreePAR7200-2870 NoDomain       FC         RAID5 1,048,576.00GB 22.13GB     1,048,553.88GB       8                1
-
-
-</pre>
-Get all available storage pools, and display a report.
 
             
             

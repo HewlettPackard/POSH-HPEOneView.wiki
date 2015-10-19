@@ -163,7 +163,7 @@ Define LDAP Directory Server object.
 
 #### SYNTAX
 
-<pre><code>New-HPOVLdapServer [-Name] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [-Certificate] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLdapServer [-Name] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -173,7 +173,7 @@ A helper cmdlet that will define an LDAP Directory Server object to be used with
 
 `-Name <String>`
 
-Directory server name to add. 
+Directory server name to add.  This value will also be used to retrieve the SSL certificate from the Directory Server if the -Certificate parameter is not used. 
 
 
 <table>
@@ -225,11 +225,11 @@ Aliases [-port]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Certificate <Object>`
+ `-Certificate [<Object>]`
 
 Aliases [-cert] 
 
- Directory Server SSL Certificate, either location to Base64 Cert or multi-line string value. 
+ Directory Server SSL Certificate, either location to Base64 Cert or multi-line string value.  If omitted, the directory server Name value will be used to connect to the Directory Server to retrieve the SSL certificate. 
 
 
 <table>
@@ -239,7 +239,7 @@ Aliases [-cert]
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>3</td></tr>
@@ -289,6 +289,13 @@ PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Port 2636 -Certi
 
 </pre>
 Define a new Directory Server, ServerA, specifying the Base64 Public Certificate, using a custom LDAP SSL port.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Port 636
+
+</pre>
+Define a new Directory Server, ServerA, and the Directory Server's public Secure LDAP certificate will be retrieved online.
 
             
             
