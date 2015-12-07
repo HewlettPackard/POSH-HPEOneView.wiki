@@ -1,10 +1,10 @@
 <a name="top"></a>
 ## Introduction 
-HP OneView is a fresh approach to converged infrastructure management, inspired by the way you expect to work, with a single integrated view of your IT infrastructure. While HP OneView provides an easy and intuitive web user interface, not all administrators like to manage their infrastructure with a GUI.
+HPE OneView is a fresh approach to converged infrastructure management, inspired by the way you expect to work, with a single integrated view of your IT infrastructure. While HPE OneView provides an easy and intuitive web user interface, not all administrators like to manage their infrastructure with a GUI.
 
-This library provides HP OneView management capabilities for Windows PowerShell. The library can be used as either a CLI or using the core cmdlets to call from wrapper scripts. The core cmdlets are:
+This library provides HPE OneView management capabilities for Windows PowerShell. The library can be used as either a CLI or using the core cmdlets to call from wrapper scripts. The core cmdlets are:
 
-This PowerShell module provides access into the HP OneView REST API with CMDLETs that can be used like a CLI, or scripting interface to automate certain functions. To begin, make sure you have the [latest version](https://github.com/HewlettPackard/POSH-HPOneView/releases).
+This PowerShell module provides access into the HPE OneView REST API with CMDLETs that can be used like a CLI, or scripting interface to automate certain functions. To begin, make sure you have the [latest version](https://github.com/HewlettPackard/POSH-HPOneView/releases).
 
 This PowerShell module requires the following minimum versions:
 
@@ -23,7 +23,7 @@ HPE OneView 2.00|.Net Client Framework |     4.6
 
 The installer will verify if your system does not meet the minimum requirements, and provides method to obtain them.
 
-Once the package has been installed, you can launch the HP OneView CLI shotcut from your Start Menu. Or you can choose to import the module dynamically in your PowerShell runtime by simply calling
+Once the package has been installed, you can launch the HPE OneView CLI shotcut from your Start Menu. Or you can choose to import the module dynamically in your PowerShell runtime by simply calling
 
 **Table 2. Import Library Command**
 
@@ -34,7 +34,7 @@ HPE OneView POSH Library | Command
 1.20 Library | import-module HPOneView.120
 2.00 Library | import-module HPOneView.200
 
-There are 5 primary CMDLETs to interact with the HP OneView appliance:
+There are 5 primary CMDLETs to interact with the HPE OneView appliance:
 
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Connect-HPOVMgmt</a>
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Send-HPOVRequest</a>
@@ -50,7 +50,7 @@ Once completed, you can either close out of your PowerShell console, or issue th
 <div align=right><a href="#Top">Top</a></div>
 ## Sample Scripts
 
-To ease the use of the HP OneView PowerShell library, we have included a number of sample scripts administrators can use to quickly get familiar with the capabilities of the library.  The sample scripts are part of the Source Code and installer.  Depending on which installation selection you chose (Just You, or For Everyone), there is a Samples directory that contain all of the sample scripts.  By no means are they exhaustive, but will help you get more familiar with the library.
+To ease the use of the HPE OneView PowerShell library, we have included a number of sample scripts administrators can use to quickly get familiar with the capabilities of the library.  The sample scripts are part of the Source Code and installer.  Depending on which installation selection you chose (Just You, or For Everyone), there is a Samples directory that contain all of the sample scripts.  By no means are they exhaustive, but will help you get more familiar with the library.
 
 Sample Scripts location for **All Users** installation (Click on image for larger view):
 <a href="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/HPOneView_POSH_All_Users_Samples.png" target="_blank">
@@ -72,27 +72,27 @@ Others have contributed example scripts to further automate management within th
 <div align=right><a href="#Top">Top</a></div>
 ## Additional Resources
 
-#### HP OneView Python Library
-* <a href="https://github.com/HewlettPackard/python-hpOneView" target="_blank">HP OneView Python library source code, updates and issues tracker</a>
+#### HPE OneView Python Library
+* <a href="https://github.com/HewlettPackard/python-hpOneView" target="_blank">HPE OneView Python library source code, updates and issues tracker</a>
 
-#### HP OneView Documentation on the HP Enterprise Information Library
-* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Release Notes</a>
-* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Support Matrix</a>
-* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Installation Guide</a> 
-* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView User Guide</a>
-* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Online Help</a>
-* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView REST API Reference</a>
-* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Firmware Management White Paper</a>
-* <a href="http://www.hp.com/go/OneView/docs" target="_blank">HP OneView Deployment and Management White Paper</a>
+#### HPE OneView Documentation on the HPE Enterprise Information Library
+* <a href="http://hpe.com/info/OneView/docs" target="_blank">HPE OneView Release Notes</a>
+* <a href="http://hpe.com/info/OneView/docs" target="_blank">HPE OneView Support Matrix</a>
+* <a href="http://hpe.com/info/OneView/docs" target="_blank">HPE OneView Installation Guide</a> 
+* <a href="http://hpe.com/info/OneView/docs" target="_blank">HPE OneView User Guide</a>
+* <a href="http://hpe.com/info/OneView/docs" target="_blank">HPE OneView Online Help</a>
+* <a href="http://hpe.com/info/OneView/docs" target="_blank">HPE OneView REST API Reference</a>
+* <a href="http://hpe.com/info/OneView/docs" target="_blank">HPE OneView Firmware Management White Paper</a>
+* <a href="http://hpe.com/info/OneView/docs" target="_blank">HPE OneView Deployment and Management White Paper</a>
 
-#### HP Virtual Connect Documentation
-* <a href="http://www.hp.com/go/VirtualConnect" target="_blank">Virtual Connect Command Line User Guide</a>
-* <a href="http://www.hp.com/go/VirtualConnect" target="_blank">Virtual Connect Enterprise Manager User Guide</a>
-* <a href="http://www.hp.com/go/VirtualConnect" target="_blank">Virtual Connect Enterprise Manager Command Line User Guide</a>
+#### HPE Virtual Connect Documentation
+* <a href="http://hpe.com/info/VirtualConnect" target="_blank">Virtual Connect Command Line User Guide</a>
+* <a href="http://hpe.com/info/VirtualConnect" target="_blank">Virtual Connect Enterprise Manager User Guide</a>
+* <a href="http://hpe.com/info/VirtualConnect" target="_blank">Virtual Connect Enterprise Manager Command Line User Guide</a>
 
-#### HP OneView Community
-* <a href="http://www.hp.com/go/oneviewcommunity" target="_blank">HP OneView Community Forums</a>
+#### HPE OneView Community
+* <a href="http://hpe.com/info/oneviewcommunity" target="_blank">HPE OneView Community Forums</a>
 
-Learn more about HP OneView at <a href="http://hp.com/go/HPOneView" target="_blank">hp.com/go/HPOneView</a>
+Learn more about HPE OneView at <a href="http://hpe.com/info/HPOneView" target="_blank">hpe.com/info/HPOneView</a>
 ***
 <div align=right><a href="#Top">Top</a></div>
