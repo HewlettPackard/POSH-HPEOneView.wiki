@@ -1,7 +1,6 @@
 <a name="top"></a>
-
 #### <a href="#120">Library Version 1.20</a>
-            
+
 <a name="120"></a>
 ### <u>HP OneView 120 Library</u>
 
@@ -15,7 +14,7 @@ Remove an Unmanaged Device.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVUnmanagedDevice [-UnmanagedDevice] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVUnmanagedDevice  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -23,9 +22,10 @@ Use this cmdlet to remove an Unmanaged Device from the appliance.
 
 #### PARAMETERS
 
+
 `-UnmanagedDevice <Object>`
 
-Alias [-name, -uri] 
+	Alias [-name, -uri] 
 
  The Name, URI or Object of the Unmanaged Device to remove. 
 
@@ -51,9 +51,10 @@ Alias [-name, -uri]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-force [<SwitchParameter>]`
 
- 
+`-force [<SwitchParameter>]`
+
+	 
 
 
 <table>
@@ -77,9 +78,37 @@ Alias [-name, -uri]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-WhatIf [<SwitchParameter>]`
 
- 
+`-WhatIf [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Confirm [<SwitchParameter>]`
+
+	 
 
 
 <table>
@@ -103,31 +132,6 @@ Alias [-name, -uri]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Confirm [<SwitchParameter>]`
-
- 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
 
  `<CommonParameters>`
 
@@ -147,6 +151,7 @@ _None._
 
 * [Get-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUnmanagedDevice) 
 * [New-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUnmanagedDevice)
+
 
 #### EXAMPLES
         
@@ -173,6 +178,7 @@ Get all Unmanaged Devices on the appliance and remove them.
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,9 +16,9 @@ Change status of an alert.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [[-cleared] &lt;SwitchParameter&gt;] [-active] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Set-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [-cleared] &lt;SwitchParameter&gt; [[-active] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -29,9 +28,10 @@ In order for an Administrator to change the status of an Alert, the Administrato
 
 #### PARAMETERS
 
-`-alert <Object>`
 
-The alert to be cleared.  Can be URI or resource object. 
+`-Alert <Object>`
+
+	The alert to be cleared.  Can be URI or resource object. 
 
 
 <table>
@@ -55,9 +55,10 @@ The alert to be cleared.  Can be URI or resource object.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-notes [<String>]`
 
-Notes of the action for the alert. 
+`-AssignToUser [<String>]`
+
+	 
 
 
 <table>
@@ -81,35 +82,10 @@ Notes of the action for the alert.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-cleared [<SwitchParameter>]`
 
-Change the alert to 'Cleared' status. 
+`-Notes [<String>]`
 
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>False </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-active [<SwitchParameter>]`
-
-Change the alert to 'Active' status. 
+	Notes of the action for the alert. 
 
 
 <table>
@@ -122,10 +98,10 @@ Change the alert to 'Active' status.
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>named</td></tr>
+<td>3</td></tr>
 <tr>
 <td>Default value</td>
-<td>False </td></tr>
+<td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -133,82 +109,10 @@ Change the alert to 'Active' status.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `<CommonParameters>`
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+`-Cleared <SwitchParameter>`
 
-#### INPUTS
-
-_System.String_
-
-    Alert Name or URI. 
-_System.Management.Automation.PSCustomObject_
-
-    Alert resource object (i.e. Get-HPOVAlert).
-
-#### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The updated alert.
-
-
-#### RELATED LINKS
-
-* [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAlert) 
-* [Set-HPOVAlertAssignToUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVAlertAssignToUser)
-
-#### EXAMPLES
-        
-<pre>-------------------------- EXAMPLE 1 --------------------------
-        
-PS C:\> Clear-HPOVAlert /rest/alerts/11 -cleared
-
-</pre>
-Clears the alert.
- 
-<pre>-------------------------- EXAMPLE 2 --------------------------
-        
-PS C:\> $Profile1Alerts = Get-HPOVProfile 'Profile 1' | Get-HPOVAlert -severity Critical
-
-</pre>
-PS C:\>
-
-            
-            
-***
-<div align=right><a href="#Top">Top</a></div>
-
-
-
-<a name="120"></a>
-### <u>HP OneView 120 Library</u>
-
-#### NAME
-
-Set-HPOVAlert
-
-#### SYNOPSIS
-
-Change status of an alert.
-
-#### SYNTAX
-
-<pre><code>Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [[-cleared] &lt;SwitchParameter&gt;] [-active] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre> 
-
-<pre><code>Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [-cleared] &lt;SwitchParameter&gt; [[-active] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
-
-#### DESCRIPTION
-
-Alerts can be in one of two administratively controlled states: Active or Cleared.  This CMDLET allows the administrator to change the status of an alert to either Active or Cleared.
-
-In order for an Administrator to change the status of an Alert, the Administrator must be assigned to the respective resource role (Network, Server, Storage, or Infrastructure.)
-
-#### PARAMETERS
-
-`-alert <Object>`
-
-The alert to be cleared.  Can be URI or resource object. 
+	Change the alert to 'Cleared' status. 
 
 
 <table>
@@ -221,20 +125,21 @@ The alert to be cleared.  Can be URI or resource object.
 <td>true</td></tr>
 <tr>
 <td>Position?</td>
-<td>1</td></tr>
+<td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>False </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByValue)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-notes [<String>]`
 
-Notes of the action for the alert. 
+`-Active <SwitchParameter>`
+
+	Change the alert to 'Active' status. 
 
 
 <table>
@@ -244,33 +149,7 @@ Notes of the action for the alert.
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>2</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-cleared [<SwitchParameter>]`
-
-Change the alert to 'Cleared' status. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
+<td>true</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
@@ -284,9 +163,13 @@ Change the alert to 'Cleared' status.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-active [<SwitchParameter>]`
 
-Change the alert to 'Active' status. 
+`-ApplianceConnection <Object>`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. 
 
 
 <table>
@@ -296,19 +179,20 @@ Change the alert to 'Active' status.
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>false</td></tr>
+<td>true</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>False </td></tr>
+<td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -335,6 +219,191 @@ The updated alert.
 * [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAlert) 
 * [Set-HPOVAlertAssignToUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVAlertAssignToUser)
 
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Clear-HPOVAlert /rest/alerts/11 -cleared -ApplianceConnection MyAppliance.domain.com
+
+</pre>
+Clears the alert.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVAlert -AlertState Active | Set-HPOVAlert -Cleared
+
+</pre>
+Get all alerts in an 'Active' state, and set their state to 'Cleared'.
+
+            
+            
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="120"></a>
+### <u>HP OneView 120 Library</u>
+
+#### NAME
+
+Set-HPOVAlert
+
+#### SYNOPSIS
+
+Change status of an alert.
+
+#### SYNTAX
+
+<pre><code>Set-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Set-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Alerts can be in one of two administratively controlled states: Active or Cleared.  This CMDLET allows the administrator to change the status of an alert to either Active or Cleared.
+
+In order for an Administrator to change the status of an Alert, the Administrator must be assigned to the respective resource role (Network, Server, Storage, or Infrastructure.)
+
+#### PARAMETERS
+
+
+`-alert <Object>`
+
+	The alert to be cleared.  Can be URI or resource object. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-notes [<String>]`
+
+	Notes of the action for the alert. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-cleared [<SwitchParameter>]`
+
+	Change the alert to 'Cleared' status. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-active [<SwitchParameter>]`
+
+	Change the alert to 'Active' status. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.String_
+
+    Alert Name or URI. 
+_System.Management.Automation.PSCustomObject_
+
+    Alert resource object (i.e. Get-HPOVAlert).
+
+#### OUTPUTS
+
+_HPOneView.Alert [System.Management.Automation.PSCustomObject]_
+
+The updated alert.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAlert) 
+* [Set-HPOVAlertAssignToUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVAlertAssignToUser)
+
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -353,6 +422,191 @@ PS C:\> Get-HPOVAlert
 
             
             
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+Set-HPOVAlert
+
+#### SYNOPSIS
+
+Change status of an alert.
+
+#### SYNTAX
+
+<pre><code>Set-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Set-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Alerts can be in one of two administratively controlled states: Active or Cleared.  This CMDLET allows the administrator to change the status of an alert to either Active or Cleared.
+
+In order for an Administrator to change the status of an Alert, the Administrator must be assigned to the respective resource role (Network, Server, Storage, or Infrastructure.)
+
+#### PARAMETERS
+
+
+`-alert <Object>`
+
+	The alert to be cleared.  Can be URI or resource object. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-notes [<String>]`
+
+	Notes of the action for the alert. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-cleared [<SwitchParameter>]`
+
+	Change the alert to 'Cleared' status. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-active [<SwitchParameter>]`
+
+	Change the alert to 'Active' status. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.String_
+
+    Alert Name or URI. 
+_System.Management.Automation.PSCustomObject_
+
+    Alert resource object (i.e. Get-HPOVAlert).
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+The updated alert.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAlert) 
+* [Set-HPOVAlertAssignToUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVAlertAssignToUser)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Clear-HPOVAlert /rest/alerts/11 -cleared
+
+</pre>
+Clears the alert.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> $Profile1Alerts = Get-HPOVProfile 'Profile 1' | Get-HPOVAlert -severity Critical
+
+</pre>
+PS C:\>
+
+            
+            
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

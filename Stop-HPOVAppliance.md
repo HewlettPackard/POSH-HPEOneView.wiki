@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -13,23 +12,51 @@ Stop-HPOVAppliance
 
 #### SYNOPSIS
 
-Stop an HP OneView appliance.
+Stop an HPE OneView appliance.
 
 #### SYNTAX
 
-<pre><code>Stop-HPOVAppliance [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Stop-HPOVAppliance  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
 This cmdlet will allow the administrator to stop/shutdown the appliance.  Shutdown of the appliance will cause all users to be disconnected and all ongoing tasks to be interrupted.
 
-Only the Infrastructure (Full) Administrator may restart the appliance.
+Only the Inrfrastructure (Full) Administrator may restart the appliance.
 
 #### PARAMETERS
 
+
+`-ApplianceConnection [<Array>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>${Global:ConnectedSessions} </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
 `-WhatIf [<SwitchParameter>]`
 
- 
+	 
 
 
 <table>
@@ -53,9 +80,10 @@ Only the Infrastructure (Full) Administrator may restart the appliance.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Confirm [<SwitchParameter>]`
 
- 
+`-Confirm [<SwitchParameter>]`
+
+	 
 
 
 <table>
@@ -78,6 +106,7 @@ Only the Infrastructure (Full) Administrator may restart the appliance.
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -85,7 +114,12 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 
-_None.  You cannot pipe objects to this cmdlet._
+_HPOneView.Appliance.Connection_
+
+    Connected Appliance Session. 
+_System.Array_
+
+    Collection of HPOneView.Appliance.Connection objects.
 
 #### OUTPUTS
 
@@ -103,11 +137,14 @@ Generated error message
 
 * [Restart-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Restart-HPOVAppliance)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
+PS C:\> Connect-HPOVMgmt appliance.contoso.com Administrator P@ssw0rd
 PS C:\> Stop-HPOVAppliance
+
 
 </pre>
 Shutdown the appliance.
@@ -117,10 +154,11 @@ Shutdown the appliance.
 PS C:\> Stop-HPOVAppliance -confirm:$false
 
 </pre>
-Shutdown the appliance, disable confirmation.
+Shutdown all connected appliances, disable confirmation.
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -139,7 +177,7 @@ Stop an HP OneView appliance.
 
 #### SYNTAX
 
-<pre><code>Stop-HPOVAppliance [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Stop-HPOVAppliance  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -149,9 +187,10 @@ Only the Inrfrastructure (Full) Administrator may restart the appliance.
 
 #### PARAMETERS
 
+
 `-WhatIf [<SwitchParameter>]`
 
- 
+	 
 
 
 <table>
@@ -175,9 +214,10 @@ Only the Inrfrastructure (Full) Administrator may restart the appliance.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Confirm [<SwitchParameter>]`
 
- 
+`-Confirm [<SwitchParameter>]`
+
+	 
 
 
 <table>
@@ -200,6 +240,7 @@ Only the Inrfrastructure (Full) Administrator may restart the appliance.
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -225,6 +266,7 @@ Generated error message
 
 * [Restart-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Restart-HPOVAppliance)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -243,6 +285,134 @@ Shutdown the appliance, disable confirmation.
 
             
             
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+Stop-HPOVAppliance
+
+#### SYNOPSIS
+
+Stop an HP OneView appliance.
+
+#### SYNTAX
+
+<pre><code>Stop-HPOVAppliance  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+This cmdlet will allow the administrator to stop/shutdown the appliance.  Shutdown of the appliance will cause all users to be disconnected and all ongoing tasks to be interrupted.
+
+Only the Infrastructure (Full) Administrator may restart the appliance.
+
+#### PARAMETERS
+
+
+`-WhatIf [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Confirm [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.String_
+
+Warning message the appliance is stopping
+
+ 
+_Management.Automation.ErrorRecord_
+
+Generated error message
+
+
+#### RELATED LINKS
+
+* [Restart-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Restart-HPOVAppliance)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Stop-HPOVAppliance
+
+</pre>
+Shutdown the appliance.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Stop-HPOVAppliance -confirm:$false
+
+</pre>
+Shutdown the appliance, disable confirmation.
+
+            
+            
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

@@ -1,0 +1,94 @@
+<a name="top"></a>
+#### <a href="#200">Library Version 2.00</a>
+
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
+
+#### NAME
+
+Get-HPOVPendingUpdate
+
+#### SYNOPSIS
+
+Verify pending appliance update has been staged.
+
+#### SYNTAX
+
+<pre><code>Get-HPOVPendingUpdate  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Use this cmdlet to validate a pending update has been staged on an appliance.  If one is present, the update details will be returned to the caller.
+
+#### PARAMETERS
+
+
+`-ApplianceConnection [<Array>]`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>${Global:ConnectedSessions} </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_HPOneView.Appliance.Update.Pending [System.Management.Automation.PSCustomObject]_
+
+Pending appliance update.
+
+
+#### RELATED LINKS
+
+* [Remove-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPendingUpdate) 
+* [Install-HPOVUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Install-HPOVUpdate)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVPendingUpdate
+
+</pre>
+Retrieve pending update from all connected appliance sessions.
+
+            
+            
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+

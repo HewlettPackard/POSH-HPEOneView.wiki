@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,7 +16,9 @@ Create an Enclosure Group.
 
 #### SYNTAX
 
-<pre><code>New-HPOVEnclosureGroup [-name] &lt;String&gt; [-logicalInterconnectGroup] &lt;Object&gt; [[-interconnectBayMappingCount] &lt;String&gt;] [[-configurationScript] &lt;String&gt;] [[-stackingMode] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVEnclosureGroup  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVEnclosureGroup  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +26,10 @@ Create a new Enclosure Group.  An existing Logical Interconnect Group must be cr
 
 #### PARAMETERS
 
-`-name <String>`
 
-A name for the new enclosure group. 
+`-Name <String>`
+
+	A name for the new enclosure group. 
 
 
 <table>
@@ -51,11 +53,21 @@ A name for the new enclosure group.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-logicalInterconnectGroup <Object>`
 
-Aliases [-logicalInterconnectGroupUri] 
+`-LogicalInterconnectGroupMapping <Object>`
 
- The Logical Interconnect Group NAme, URI or resource object. 
+	Aliases [-logicalInterconnectGroupUri, -logicalInterConnectGroup] 
+
+  
+ An Enclosure Group can reference mulptiple Logical Interconnect Groups, once per Interconnect Bay.  If a Single Logical Interconnect Group object is provided (either via parameter variable or via Pipeline), the Logical Interconnect Group objects Logical Interconnect Bay configuration will be used. 
+  
+ To specify a specific Logical Interconnect Group(s) for one or more Interconnect Bays, use a Hashtable, with the Bay ID as the Key, and Logical Interconnect Group Name, URI or Object as the Value.  Example: 
+  
+ PS C:\> $LogicalInterConnectGroupMapping = @{ 1 = "MyLIg1"; 2 = "MyLig1"; 5 = "OtherLIG"; 6 = "OtherLIG"} 
+  
+ PS C:\> $MyLig1 = Get-HPOVLogicalInterconnectGroup MyLig1 
+ PS C:\> $OtherLIG = Get-HPOVLogicalInterconnectGroup OtherLIG 
+ PS C:\> $LogicalInterConnectGroupMapping = @{ 1 = $MyLig1; 2 = $MyLig1; 5 = $OtherLIG; 6 = $OtherLIG" 
 
 
 <table>
@@ -79,9 +91,16 @@ Aliases [-logicalInterconnectGroupUri]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-interconnectBayMappingCount [<String>]`
 
-The total number of interconnect bays to map to the logical interconnect group.  If omitted, it will default to 8.  For c7000 Enclosures, this value cannot be lower than 8. 
+`-PowerRedundantMode [<String>]`
+
+	The Power Redundancy Mode to set when an Enclosure is added to the appliance. 
+
+  
+ Allowed Values: 
+  
+ * RedundantPowerFeed - Provides N+N Power Redundancy Configuration 
+ * RedundantPowerSupply - Provided N+1 Power Redundancy Configuration 
 
 
 <table>
@@ -97,7 +116,7 @@ The total number of interconnect bays to map to the logical interconnect group. 
 <td>3</td></tr>
 <tr>
 <td>Default value</td>
-<td>8 </td></tr>
+<td>RedundantPowerFeed </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -105,9 +124,10 @@ The total number of interconnect bays to map to the logical interconnect group. 
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-configurationScript [<String>]`
 
- 
+`-ConfigurationScript [<String>]`
+
+	An Onboard Administrator CLI Script. 
 
 
 <table>
@@ -131,9 +151,13 @@ The total number of interconnect bays to map to the logical interconnect group. 
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-stackingMode [<String>]`
 
-The stacking mode of the enclosure group.  Enclosure mode is the only currently supported mode. 
+`-ApplianceConnection <Object>`
+
+	Aliases [-Appliance] 
+
+  
+ Specify the HPOneView.Appliance.Connection object(s) or Name property value(s).  The Appliance Connection the resource to be created on.  If Logical Interconnect Group object is provided via Pipeline, the ApplianceConnection property of the Logical Interconnect Group will be used. 
 
 
 <table>
@@ -143,19 +167,47 @@ The stacking mode of the enclosure group.  Enclosure mode is the only currently 
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>false</td></tr>
+<td>true</td></tr>
 <tr>
 <td>Position?</td>
-<td>5</td></tr>
+<td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>Enclosure </td></tr>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByPropertyName)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ImportFile <String>`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -165,7 +217,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Management.Automation.PSCustomObject_
 
-    Logical Interconnect Group resource object
+    Single Logical Interconnect Group resource object.
 
 #### OUTPUTS
 
@@ -180,6 +232,7 @@ The newly created enclosure group resource
 * [New-HPOVLOgicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLOgicalInterconnectGroup) 
 * [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosureGroup)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -193,6 +246,7 @@ Get the "myLogicalInterconnectGroup" object and pass it to create the "MyGroup" 
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -211,7 +265,7 @@ Create an Enclosure Group.
 
 #### SYNTAX
 
-<pre><code>New-HPOVEnclosureGroup [-name] &lt;String&gt; [-logicalInterconnectGroup] &lt;Object&gt; [[-interconnectBayMappingCount] &lt;String&gt;] [[-configurationScript] &lt;String&gt;] [[-stackingMode] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVEnclosureGroup  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -219,9 +273,10 @@ Create a new Enclosure Group.  An existing Logical Interconnect Group must be cr
 
 #### PARAMETERS
 
+
 `-name <String>`
 
-A name for the new enclosure group. 
+	A name for the new enclosure group. 
 
 
 <table>
@@ -245,9 +300,10 @@ A name for the new enclosure group.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-logicalInterconnectGroup <Object>`
 
-Aliases [-logicalInterconnectGroupUri] 
+`-logicalInterconnectGroup <Object>`
+
+	Aliases [-logicalInterconnectGroupUri] 
 
  The Logical Interconnect Group NAme, URI or resource object. 
 
@@ -273,9 +329,10 @@ Aliases [-logicalInterconnectGroupUri]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-interconnectBayMappingCount [<String>]`
 
-The total number of interconnect bays to map to the logical interconnect group.  If omitted, it will default to 8.  For c7000 Enclosures, this value cannot be lower than 8. 
+`-interconnectBayMappingCount [<String>]`
+
+	The total number of interconnect bays to map to the logical interconnect group.  If omitted, it will default to 8.  For c7000 Enclosures, this value cannot be lower than 8. 
 
 
 <table>
@@ -299,9 +356,10 @@ The total number of interconnect bays to map to the logical interconnect group. 
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-configurationScript [<String>]`
 
- 
+`-configurationScript [<String>]`
+
+	 
 
 
 <table>
@@ -325,9 +383,10 @@ The total number of interconnect bays to map to the logical interconnect group. 
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-stackingMode [<String>]`
 
-The stacking mode of the enclosure group.  Enclosure mode is currently the only supported mode. 
+`-stackingMode [<String>]`
+
+	The stacking mode of the enclosure group.  Enclosure mode is currently the only supported mode. 
 
 
 <table>
@@ -350,6 +409,7 @@ The stacking mode of the enclosure group.  Enclosure mode is currently the only 
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -374,6 +434,7 @@ The newly created enclosure group resource
 * [New-HPOVLOgicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLOgicalInterconnectGroup) 
 * [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosureGroup)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -387,6 +448,209 @@ Get the "myLogicalInterconnectGroup" object and pass it to create the "MyGroup" 
 
             
             
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+New-HPOVEnclosureGroup
+
+#### SYNOPSIS
+
+Create an Enclosure Group.
+
+#### SYNTAX
+
+<pre><code>New-HPOVEnclosureGroup  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Create a new Enclosure Group.  An existing Logical Interconnect Group must be created prior to creating an Enclosure Group.
+
+#### PARAMETERS
+
+
+`-name <String>`
+
+	A name for the new enclosure group. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-logicalInterconnectGroup <Object>`
+
+	Aliases [-logicalInterconnectGroupUri] 
+
+ The Logical Interconnect Group NAme, URI or resource object. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-interconnectBayMappingCount [<String>]`
+
+	The total number of interconnect bays to map to the logical interconnect group.  If omitted, it will default to 8.  For c7000 Enclosures, this value cannot be lower than 8. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>8 </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-configurationScript [<String>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>4</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-stackingMode [<String>]`
+
+	The stacking mode of the enclosure group.  Enclosure mode is the only currently supported mode. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>5</td></tr>
+<tr>
+<td>Default value</td>
+<td>Enclosure </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Logical Interconnect Group resource object
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+The newly created enclosure group resource
+
+
+#### RELATED LINKS
+
+* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
+* [New-HPOVLOgicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLOgicalInterconnectGroup) 
+* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosureGroup)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> $mylig = Get-HPOVLogicalInterconnectGroup -name "myLogicalInterconnectGroup"
+PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -logicalInterConnectGroup $mylig.uri
+
+
+</pre>
+Get the "myLogicalInterconnectGroup" object and pass it to create the "MyGroup" Enclosure Group.
+
+            
+            
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,17 +16,47 @@ Modify an existing user account.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVUser [-userName] &lt;String&gt; [[-password] &lt;String&gt;] [[-fullName] &lt;String&gt;] [[-roles] &lt;Array&gt;] [[-emailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;] [[-disabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVUser  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Set-HPOVUser  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
-Modify or update an existing local user account on the management appliance.  This cmdlet will not update the password or roles of the currently logged in user account.  To update your HP OneView appliance local account's password, please use the Set-HPOVUserPassword cmdlet.
+Modify or update an existing local user account on the management appliance.  This cmdlet will not update the password or roles of the currently logged in user account.  To update your HPE OneView appliance local account's password, please use the Set-HPOVUserPassword cmdlet.
 
 #### PARAMETERS
 
-`-userName <String>`
 
-The name of the new user account to be modified. 
+`-UserObject <Object>`
+
+	The object of the user account to be updated. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-UserName <String>`
+
+	The name or object of the user account to be updated. 
 
 
 <table>
@@ -51,11 +80,10 @@ The name of the new user account to be modified.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-password [<String>]`
 
-OPTIONAL. New password for the user account. 
+`-Password [<String>]`
 
- Passwords must be at least 8 characters. 
+	New password for the user account.  Passwords must be at least 8 characters. 
 
 
 <table>
@@ -79,9 +107,10 @@ OPTIONAL. New password for the user account.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-fullName [<String>]`
 
-OPTIONAL. Updated Full Name of the User Account. 
+`-FullName [<String>]`
+
+	Updated Full Name of the User Account. 
 
 
 <table>
@@ -105,17 +134,18 @@ OPTIONAL. Updated Full Name of the User Account.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-roles [<Array>]`
 
-An array list of roles to assign the user to.  Allowed values are: 
+`-Roles [<Array>]`
+
+	An array list of roles to assign the user to.  Allowed values are: 
 
   
- * Infrastructure Administrator 
- * Read Only 
- * Backup Administrator 
- * Network Administrator 
- * Server Administrator 
- * Storage administrator 
+    * Infrastructure Administrator 
+    * Read Only 
+    * Backup Administrator 
+    * Network Administrator 
+    * Server Administrator 
+    * Storage administrator 
 
 
 <table>
@@ -131,7 +161,7 @@ An array list of roles to assign the user to.  Allowed values are:
 <td>4</td></tr>
 <tr>
 <td>Default value</td>
-<td>@() </td></tr>
+<td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -139,9 +169,10 @@ An array list of roles to assign the user to.  Allowed values are:
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-emailAddress [<String>]`
 
-OPTIONAL. Updated Email Address of the User Account. 
+`-EmailAddress [<String>]`
+
+	Updated Email Address of the User Account. 
 
 
 <table>
@@ -165,9 +196,10 @@ OPTIONAL. Updated Email Address of the User Account.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-officePhone [<String>]`
 
-OPTIONAL. Updated office phone of the User Account. 
+`-OfficePhone [<String>]`
+
+	Updated office phone of the User Account. 
 
 
 <table>
@@ -191,9 +223,10 @@ OPTIONAL. Updated office phone of the User Account.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-mobilePhone [<String>]`
 
-Optional mobile phone number 
+`-MobilePhone [<String>]`
+
+	Updated mobile phone number 
 
 
 <table>
@@ -217,9 +250,69 @@ Optional mobile phone number
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-enabled [<SwitchParameter>]`
 
-OPTIONAL. Enable the local user account. 
+`-Enabled [<SwitchParameter>]`
+
+	Enable the local user account. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>8</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Disabled [<SwitchParameter>]`
+
+	Disable the local user account. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>9</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection [<Array>]`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} 
 
 
 <table>
@@ -235,39 +328,14 @@ OPTIONAL. Enable the local user account.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>False </td></tr>
+<td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-disabled [<SwitchParameter>]`
-
-OPTIONAL. Disable the local user account. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>False </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
 
  `<CommonParameters>`
 
@@ -294,6 +362,7 @@ If successful, returns a user resource.
 * [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 
 * [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVUserSession)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -312,6 +381,7 @@ Update the user account 'Sally' with a new password.
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -330,7 +400,7 @@ Modify an existing user account.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVUser [-userName] &lt;String&gt; [[-password] &lt;String&gt;] [[-fullName] &lt;String&gt;] [[-roles] &lt;Array&gt;] [[-emailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;] [[-disabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVUser  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -338,9 +408,10 @@ Modify or update an existing local user account on the management appliance.  Th
 
 #### PARAMETERS
 
+
 `-userName <String>`
 
-The name of the new user account to be modified. 
+	The name of the new user account to be modified. 
 
 
 <table>
@@ -364,9 +435,10 @@ The name of the new user account to be modified.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-password [<String>]`
 
-OPTIONAL. New password for the user account. 
+`-password [<String>]`
+
+	OPTIONAL. New password for the user account. 
 
  Passwords must be at least 8 characters. 
 
@@ -392,9 +464,10 @@ OPTIONAL. New password for the user account.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-fullName [<String>]`
 
-OPTIONAL. Updated Full Name of the User Account. 
+`-fullName [<String>]`
+
+	OPTIONAL. Updated Full Name of the User Account. 
 
 
 <table>
@@ -418,9 +491,10 @@ OPTIONAL. Updated Full Name of the User Account.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-roles [<Array>]`
 
-An array list of roles to assign the user to.  Allowed values are: 
+`-roles [<Array>]`
+
+	An array list of roles to assign the user to.  Allowed values are: 
 
   
     * Infrastructure Administrator 
@@ -452,9 +526,10 @@ An array list of roles to assign the user to.  Allowed values are:
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-emailAddress [<String>]`
 
-OPTIONAL. Updated Email Address of the User Account. 
+`-emailAddress [<String>]`
+
+	OPTIONAL. Updated Email Address of the User Account. 
 
 
 <table>
@@ -478,9 +553,10 @@ OPTIONAL. Updated Email Address of the User Account.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-officePhone [<String>]`
 
-OPTIONAL. Updated office phone of the User Account. 
+`-officePhone [<String>]`
+
+	OPTIONAL. Updated office phone of the User Account. 
 
 
 <table>
@@ -504,9 +580,10 @@ OPTIONAL. Updated office phone of the User Account.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-mobilePhone [<String>]`
 
-Optional mobile phone number 
+`-mobilePhone [<String>]`
+
+	Optional mobile phone number 
 
 
 <table>
@@ -530,9 +607,37 @@ Optional mobile phone number
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-enabled [<SwitchParameter>]`
 
-OPTIONAL. Enable the local user account. 
+`-enabled [<SwitchParameter>]`
+
+	OPTIONAL. Enable the local user account. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-disabled [<SwitchParameter>]`
+
+	OPTIONAL. Disable the local user account. 
 
 
 <table>
@@ -556,31 +661,6 @@ OPTIONAL. Enable the local user account.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-disabled [<SwitchParameter>]`
-
-OPTIONAL. Disable the local user account. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>False </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
 
  `<CommonParameters>`
 
@@ -607,6 +687,7 @@ If successful, returns a user resource.
 * [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 
 * [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVUserSession)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -625,6 +706,332 @@ Update the user account 'Sally' with a new password.
 
             
             
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+Set-HPOVUser
+
+#### SYNOPSIS
+
+Modify an existing user account.
+
+#### SYNTAX
+
+<pre><code>Set-HPOVUser  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Modify or update an existing local user account on the management appliance.  This cmdlet will not update the password or roles of the currently logged in user account.  To update your HP OneView appliance local account's password, please use the Set-HPOVUserPassword cmdlet.
+
+#### PARAMETERS
+
+
+`-userName <String>`
+
+	The name of the new user account to be modified. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-password [<String>]`
+
+	OPTIONAL. New password for the user account. 
+
+ Passwords must be at least 8 characters. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-fullName [<String>]`
+
+	OPTIONAL. Updated Full Name of the User Account. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-roles [<Array>]`
+
+	An array list of roles to assign the user to.  Allowed values are: 
+
+  
+ * Infrastructure Administrator 
+ * Read Only 
+ * Backup Administrator 
+ * Network Administrator 
+ * Server Administrator 
+ * Storage administrator 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>4</td></tr>
+<tr>
+<td>Default value</td>
+<td>@() </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-emailAddress [<String>]`
+
+	OPTIONAL. Updated Email Address of the User Account. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>5</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-officePhone [<String>]`
+
+	OPTIONAL. Updated office phone of the User Account. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>6</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-mobilePhone [<String>]`
+
+	Optional mobile phone number 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>7</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-enabled [<SwitchParameter>]`
+
+	OPTIONAL. Enable the local user account. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-disabled [<SwitchParameter>]`
+
+	OPTIONAL. Disable the local user account. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None. You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+If successful, returns a user resource.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
+* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
+* [Set-HPOVUserPassword] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserPassword) 
+* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVUser) 
+* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVRole) 
+* [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 
+* [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVUserSession)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Set-HPOVUser -username Sally -roles @("server administrator","network administrator")
+
+</pre>
+Update the user account 'Sally' with new roles.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Set-HPOVUser -username Sally -password NewP@ssw0rd
+
+</pre>
+Update the user account 'Sally' with a new password.
+
+            
+            
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

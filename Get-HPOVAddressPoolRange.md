@@ -1,9 +1,9 @@
 <a name="top"></a>
-
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
-            
-<a name="120"></a>
-### <u>HP OneView 120 Library</u>
+
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -15,7 +15,7 @@ Retrieve Address Pool Range information.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVAddressPoolRange [-Pool] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAddressPoolRange  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -23,9 +23,10 @@ This CMDLET will display a specific Address Pool Range.
 
 #### PARAMETERS
 
+
 `-Pool <Object>`
 
- 
+	 
 
 
 <table>
@@ -38,16 +39,44 @@ This CMDLET will display a specific Address Pool Range.
 <td>true</td></tr>
 <tr>
 <td>Position?</td>
-<td>named</td></tr>
+<td>1</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>all </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByValue)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection [<Array>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>${Global:ConnectedSessions} </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByPropertyName)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -75,6 +104,146 @@ Single Address Pool Range object.
 
 * [Get-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAddressRange) 
 * [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVAddressRange)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVAddressPoolRange -range VMAC
+Name Enabled Category  Total   Allocated Available Reserved Start                   End
+---- ------- --------  -----   --------- --------- -------- -----                   ---
+VMAC True    GENERATED 1048576 0         1048576   0        8A:AD:88:90:00:00       8A:AD:88:9F:FF:FF
+
+
+</pre>
+Get the address pool ranges from the 'VMAC' pool.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+[PS] C:\> Get-HPOVAddressPool | Get-HPOVAddressPoolRange
+Name Enabled Category  Total   Allocated Available Reserved Start                   End
+---- ------- --------  -----   --------- --------- -------- -----                   ---
+VMAC True    Generated 1048576 2         1048574   0        62:79:84:50:00:00       62:79:84:5F:FF:FF
+VWWN True    Generated 1048576 0         1048576   0        10:00:92:5a:1f:b0:00:00 10:00:92:5a:1f:bf:ff:ff
+VSN  True    Generated 46656   1         46655     0        VCGBWAB000              VCGBWABZZZ
+VMAC True    Generated 1048576 0         1048576   0        F6:38:E6:90:00:00       F6:38:E6:9F:FF:FF
+VWWN True    Generated 1048576 0         1048576   0        10:00:ce:58:fa:50:00:00 10:00:ce:58:fa:5f:ff:ff
+VSN  True    Generated 46656   0         46656     0        VCGA290000              VCGA290ZZZ
+
+
+</pre>
+Get all configured Address Pool Ranges from all connected appliances.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+[PS] C:\Users\clynch> Get-HPOVAddressPoolRange vmac
+Name Enabled Category  Total   Allocated Available Reserved Start             End
+---- ------- --------  -----   --------- --------- -------- -----             ---
+VMAC True    Generated 1048576 2         1048574   0        62:79:84:50:00:00 62:79:84:5F:FF:FF
+VMAC True    Generated 1048576 0         1048576   0        F6:38:E6:90:00:00 F6:38:E6:9F:FF:FF
+
+
+</pre>
+Get a specific Address Pool Range type (VMAC) from all connected appliances.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
+        
+[PS] C:\Users\clynch> Get-HPOVAddressPool -ApplianceConnection $con1 | Get-HPOVAddressPoolRange
+Name Enabled Category  Total   Allocated Available Reserved Start                   End
+---- ------- --------  -----   --------- --------- -------- -----                   ---
+VMAC True    Generated 1048576 2         1048574   0        62:79:84:50:00:00       62:79:84:5F:FF:FF
+VWWN True    Generated 1048576 0         1048576   0        10:00:92:5a:1f:b0:00:00 10:00:92:5a:1f:bf:ff:ff
+VSN  True    Generated 46656   1         46655     0        VCGBWAB000              VCGBWABZZZ
+
+
+</pre>
+Get all configured Address Pools form Get-HPOVAddressPool and a specific appliance, and display the configured ranges.
+
+            
+            
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="120"></a>
+### <u>HP OneView 120 Library</u>
+
+#### NAME
+
+Get-HPOVAddressPoolRange
+
+#### SYNOPSIS
+
+Retrieve Address Pool Range information.
+
+#### SYNTAX
+
+<pre><code>Get-HPOVAddressPoolRange  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+This CMDLET will display a specific Address Pool Range.
+
+#### PARAMETERS
+
+
+`-Pool <Object>`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Address Pool object piped from Get-HPOVAddresPool.
+
+#### OUTPUTS
+
+_System.Array_
+
+Collection of Address Pool Range(s).
+
+ 
+_System.Management.Automation.PSCustomObject_
+
+Single Address Pool Range object.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAddressRange) 
+* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVAddressRange)
+
 
 #### EXAMPLES
         
@@ -106,6 +275,7 @@ Get all configured Address Pools form Get-HPOVAddressPool, and display the confi
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

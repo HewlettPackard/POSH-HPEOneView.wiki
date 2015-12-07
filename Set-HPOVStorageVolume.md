@@ -1,7 +1,6 @@
 <a name="top"></a>
-
 #### <a href="#120">Library Version 1.20</a>
-            
+
 <a name="120"></a>
 ### <u>HP OneView 120 Library</u>
 
@@ -15,7 +14,7 @@ Modify an existing Storage Volume resource.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVStorageVolume [-sourceVolume] &lt;Object&gt; [[-volumeName] &lt;String&gt;] [[-description] &lt;String&gt;] [[-capacity] &lt;Int64&gt;] [[-shared] &lt;Boolean&gt;] [[-Permanent] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -23,9 +22,10 @@ This cmdlet will help modify an existing Storage Volume resource.  Only the Volu
 
 #### PARAMETERS
 
+
 `-sourceVolume <Object>`
 
- 
+	 
 
 
 <table>
@@ -49,9 +49,10 @@ This cmdlet will help modify an existing Storage Volume resource.  Only the Volu
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-volumeName [<String>]`
 
- 
+`-volumeName [<String>]`
+
+	 
 
 
 <table>
@@ -75,9 +76,10 @@ This cmdlet will help modify an existing Storage Volume resource.  Only the Volu
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-description [<String>]`
 
-Updated description for the volume. 
+`-description [<String>]`
+
+	Updated description for the volume. 
 
 
 <table>
@@ -101,9 +103,10 @@ Updated description for the volume.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-capacity [<Int64>]`
 
-Aliases [-size] 
+`-capacity [<Int64>]`
+
+	Aliases [-size] 
 
  New Max volume capacity in GB.  Volume capacity can be increased to maximum of 16 TiB. Decreasing the capacity of volume is not supported.  
   
@@ -133,9 +136,10 @@ Aliases [-size]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-shared [<Boolean>]`
 
-Include this switch to mark the Storage Volume as a Shareable resource for shared volume access. 
+`-shared [<Boolean>]`
+
+	Include this switch to mark the Storage Volume as a Shareable resource for shared volume access. 
 
  Default: Private 
 
@@ -161,9 +165,10 @@ Include this switch to mark the Storage Volume as a Shareable resource for share
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Permanent [<Boolean>]`
 
-If present, indicates that the volume will persist when the profile using this volume is deleted (Persistent Volume). If not, then the volume will be deleted when the profile using this volume is deleted (Ephemeral Volume). 
+`-Permanent [<Boolean>]`
+
+	If present, indicates that the volume will persist when the profile using this volume is deleted (Persistent Volume). If not, then the volume will be deleted when the profile using this volume is deleted (Ephemeral Volume). 
 
 
 <table>
@@ -186,6 +191,7 @@ If present, indicates that the volume will persist when the profile using this v
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -220,6 +226,7 @@ Async create task
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
 * [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStoragePool)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -231,6 +238,7 @@ Update 'ProdVol1' volume size to 160GB.
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

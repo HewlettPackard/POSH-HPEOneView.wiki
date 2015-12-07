@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,17 +16,20 @@ Import a physical server.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVServer [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-licensingIntent] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVServer  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Add-HPOVServer  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
-Import a physical server.  This cmdlet is not used to add a Blade Server to the appliance, only supported DL Gen 8 servers.  A BL server will automatically be discovered once it inserted into an enclosure being managed by the appliance.
+Import a physical server.  This cmdlet is not used to add a Blade Server to the appliance, only supported DL Gen 8/9 servers.  A BL server will automatically be discovered once it inserted into an enclosure being managed by the appliance.
 
 #### PARAMETERS
 
-`-hostname <String>`
 
-REQUIRED. Hostname of the server's iLO, either IP Address or FQDN. 
+`-Hostname <String>`
+
+	Hostname of the server's iLO, either IP Address or FQDN. 
 
 
 <table>
@@ -46,14 +48,15 @@ REQUIRED. Hostname of the server's iLO, either IP Address or FQDN.
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByValue)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-username <String>`
 
-REQUIRED. Administrator account of the target iLO. 
+`-username <String>`
+
+	Administrator account of the target iLO. 
 
 
 <table>
@@ -77,9 +80,10 @@ REQUIRED. Administrator account of the target iLO.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-password <String>`
 
-REQUIRED. Account password of the iLO specified. 
+`-password <String>`
+
+	Account password of the iLO specified. 
 
 
 <table>
@@ -103,9 +107,595 @@ REQUIRED. Account password of the iLO specified.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-licensingIntent <String>`
 
-REQUIRED. Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses  
+`-licensingIntent <String>`
+
+	Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses to the server being imported.  This is only required when the -Monitored paraemter switch is not provided.  If you include the -Monitored switch, LicenseIntent is not required and should not be provided. 
+
+  
+ Accepted values are 
+  
+ * OneView 
+ * OneViewNoiLO 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>4</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Monitored <SwitchParameter>`
+
+	Add the specified server for monitor only management.  You can view hardware for inventory and status information only.  Omitting this parameter, you can apply configurations, deploy server profiles, monitor operation status, collect statistics, and alert users to specific conditions. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection <Object>`
+
+	Aliases [-Appliance] 
+
+  
+ Specify the HPOneView.Appliance.Connection object or Name property value. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-WhatIf [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Confirm [<SwitchParameter>]`
+
+	When attempting to add a Server to the appliance, the appliance will validate the target Server is not already claimed.  If it is, this parameter is used when the server has been claimed by another appliance to bypass the confirmation prompt, and force add the server resource. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
+
+Async Task
+
+
+#### RELATED LINKS
+
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
+* [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServer) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Add-HPOVServer -hostname serverilo.contoso.com -username Administrator -password password -licenseintent OneView -ApplianceConnection Myappliance.domain.com
+
+</pre>
+Add serverilo.contoso.com to the appliance, with the OneView license.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Add-HPOVServer serverilo2.contoso.com Administrator password -monitored -ApplianceConnection Myappliance.domain.com
+
+</pre>
+Add serverilo2.contoso.com to the appliance as a monitored only device.
+
+            
+            
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="120"></a>
+### <u>HP OneView 120 Library</u>
+
+#### NAME
+
+Add-HPOVServer
+
+#### SYNOPSIS
+
+Import a physical server.
+
+#### SYNTAX
+
+<pre><code>Add-HPOVServer  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Add-HPOVServer  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Import a physical server.  This cmdlet is not used to add a Blade Server to the appliance, only supported DL Gen 8 servers.  A BL server will automatically be discovered once it inserted into an enclosure being managed by the appliance.
+
+#### PARAMETERS
+
+
+`-hostname <String>`
+
+	REQUIRED. Hostname of the server's iLO, either IP Address or FQDN. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-username <String>`
+
+	REQUIRED. Administrator account of the target iLO. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-password <String>`
+
+	REQUIRED. Account password of the iLO specified. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-licensingIntent <String>`
+
+	Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses to the server being imported.  This is only required when the -Monitored paraemter switch is not provided.  If you include the -Monitored switch, LicenseIntent is not required and should not be provided. 
+
+  
+ Accepted values are 
+  
+ * OneView 
+ * OneViewNoiLO 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>4</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Monitored <SwitchParameter>`
+
+	OPTIONAL.  Add the specified server for monitor only management.  You can view hardware for inventory and status information only.  Omitting this parameter, you can apply configurations, deploy server profiles, monitor operation status, collect statistics, and alert users to specific conditions. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-force [<SwitchParameter>]`
+
+	[DEPRECATED] OPTIONAL. Force the import of the server when currently managed by another OneView appliance, and will bypass the confirmation prompt.  The -Force parameter is not combined with the -Confirm standard parameter. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-WhatIf [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Confirm [<SwitchParameter>]`
+
+	When attempting to add a Server to the appliance, the appliance will validate the target Server is not already claimed.  If it is, this parameter is used when the server has been claimed by another appliance to bypass the confirmation prompt, and force add the server resource. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
+
+Async Task
+
+
+#### RELATED LINKS
+
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
+* [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServer) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Add-HPOVServer -hostname serverilo.contoso.com -username Administrator -password password -licenseintent OneView
+
+</pre>
+Add serverilo.contoso.com to the appliance, with the OneView license.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Add-HPOVServer serverilo.contoso.com Administrator password -monitored
+
+</pre>
+Add serverilo.contoso.com to the appliance as a monitored only device.
+
+            
+            
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+Add-HPOVServer
+
+#### SYNOPSIS
+
+Import a physical server.
+
+#### SYNTAX
+
+<pre><code>Add-HPOVServer  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Import a physical server.  This cmdlet is not used to add a Blade Server to the appliance, only supported DL Gen 8 servers.  A BL server will automatically be discovered once it inserted into an enclosure being managed by the appliance.
+
+#### PARAMETERS
+
+
+`-hostname <String>`
+
+	REQUIRED. Hostname of the server's iLO, either IP Address or FQDN. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-username <String>`
+
+	REQUIRED. Administrator account of the target iLO. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-password <String>`
+
+	REQUIRED. Account password of the iLO specified. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-licensingIntent <String>`
+
+	REQUIRED. Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses  
 
  to the server being imported. 
   
@@ -136,9 +726,10 @@ REQUIRED. Specifies whether the intent is to apply either OneView or OneView w/o
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-force [<SwitchParameter>]`
 
-(DEPRECATED) OPTIONAL. Force the import of the server when currently managed by another OneView appliance, and will bypass the confirmation prompt.  The -Force parameter is not combined with the -Confirm standard parameter. 
+`-force [<SwitchParameter>]`
+
+	(DEPRECATED) OPTIONAL. Force the import of the server when currently managed by another OneView appliance, and will bypass the confirmation prompt.  The -Force parameter is not combined with the -Confirm standard parameter. 
 
 
 <table>
@@ -162,9 +753,37 @@ REQUIRED. Specifies whether the intent is to apply either OneView or OneView w/o
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-WhatIf [<SwitchParameter>]`
 
- 
+`-WhatIf [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Confirm [<SwitchParameter>]`
+
+	When attempting to add a Server to the appliance, the appliance will validate the target Server is not already claimed.  If it is, this parameter is used when the server has been claimed by another appliance to bypass the confirmation prompt, and force add the server resource. 
 
 
 <table>
@@ -188,31 +807,6 @@ REQUIRED. Specifies whether the intent is to apply either OneView or OneView w/o
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Confirm [<SwitchParameter>]`
-
-When attempting to add a Server to the appliance, the appliance will validate the target Server is not already claimed.  If it is, this parameter is used when the server has been claimed by another appliance to bypass the confirmation prompt, and force add the server resource. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
 
  `<CommonParameters>`
 
@@ -235,6 +829,7 @@ Async Task
 * [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServer) 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -246,287 +841,7 @@ Add serverilo.contoso.com into the appliance, with the OneView license.
 
             
             
-***
-<div align=right><a href="#Top">Top</a></div>
 
-
-
-<a name="120"></a>
-### <u>HP OneView 120 Library</u>
-
-#### NAME
-
-Add-HPOVServer
-
-#### SYNOPSIS
-
-Import a physical server.
-
-#### SYNTAX
-
-<pre><code>Add-HPOVServer [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-licensingIntent] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
-
-<pre><code>Add-HPOVServer [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-Monitored] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
-
-#### DESCRIPTION
-
-Import a physical server.  This cmdlet is not used to add a Blade Server to the appliance, only supported DL Gen 8 servers.  A BL server will automatically be discovered once it inserted into an enclosure being managed by the appliance.
-
-#### PARAMETERS
-
-`-hostname <String>`
-
-REQUIRED. Hostname of the server's iLO, either IP Address or FQDN. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>true</td></tr>
-<tr>
-<td>Position?</td>
-<td>1</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-username <String>`
-
-REQUIRED. Administrator account of the target iLO. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>true</td></tr>
-<tr>
-<td>Position?</td>
-<td>2</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-password <String>`
-
-REQUIRED. Account password of the iLO specified. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>true</td></tr>
-<tr>
-<td>Position?</td>
-<td>3</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-licensingIntent <String>`
-
-Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses to the server being imported.  This is only required when the -Monitored paraemter switch is not provided.  If you include the -Monitored switch, LicenseIntent is not required and should not be provided. 
-
-  
- Accepted values are 
-  
- * OneView 
- * OneViewNoiLO 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>true</td></tr>
-<tr>
-<td>Position?</td>
-<td>4</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-Monitored <SwitchParameter>`
-
-OPTIONAL.  Add the specified server for monitor only management.  You can view hardware for inventory and status information only.  Omitting this parameter, you can apply configurations, deploy server profiles, monitor operation status, collect statistics, and alert users to specific conditions. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>true</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>False </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-force [<SwitchParameter>]`
-
-[DEPRECATED] OPTIONAL. Force the import of the server when currently managed by another OneView appliance, and will bypass the confirmation prompt.  The -Force parameter is not combined with the -Confirm standard parameter. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>False </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-WhatIf [<SwitchParameter>]`
-
- 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-Confirm [<SwitchParameter>]`
-
-When attempting to add a Server to the appliance, the appliance will validate the target Server is not already claimed.  If it is, this parameter is used when the server has been claimed by another appliance to bypass the confirmation prompt, and force add the server resource. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `<CommonParameters>`
-
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
-
-#### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
-
-#### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async Task
-
-
-#### RELATED LINKS
-
-* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
-* [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServer) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
-
-#### EXAMPLES
-        
-<pre>-------------------------- EXAMPLE 1 --------------------------
-        
-PS C:\> Add-HPOVServer -hostname serverilo.contoso.com -username Administrator -password password -licenseintent OneView
-
-</pre>
-Add serverilo.contoso.com to the appliance, with the OneView license.
- 
-<pre>-------------------------- EXAMPLE 2 --------------------------
-        
-PS C:\> Add-HPOVServer serverilo.contoso.com Administrator password -monitored
-
-</pre>
-Add serverilo.contoso.com to the appliance as a monitored only device.
-
-            
-            
 ***
 <div align=right><a href="#Top">Top</a></div>
 

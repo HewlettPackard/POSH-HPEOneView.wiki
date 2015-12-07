@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,9 +16,9 @@ List alerts logged.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVAlert [[-resource] &lt;Object&gt;] [[-severity] &lt;String&gt;] [[-healthCategory] &lt;String&gt;] [[-assignedToUser] &lt;String&gt;] [[-alertState] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Get-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVAlert [[-resource] &lt;Object&gt;] [[-severity] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -27,9 +26,10 @@ Obtain all the alerts for the specified resource and/or with the specified sever
 
 #### PARAMETERS
 
-`-resource [<Object>]`
 
-Aliases [-resourceUri] 
+`-Resource [<Object>]`
+
+	Aliases [-resourceUri] 
 
  Alerts for the specified resource will be returned. 
 
@@ -55,9 +55,10 @@ Aliases [-resourceUri]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-severity [<String>]`
 
-Alerts with given severity will be returned.  Allowed severity values are: 
+`-Severity [<String>]`
+
+	Alerts with given severity will be returned.  Allowed severity values are: 
 
   
  * Unknown 
@@ -88,9 +89,10 @@ Alerts with given severity will be returned.  Allowed severity values are:
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-healthCategory [<String>]`
 
-Alerts with given health category will be returned.  Allowed health category values are:  
+`-HealthCategory [<String>]`
+
+	Alerts with given health category will be returned.  Allowed health category values are:  
 
   
  * Appliance 
@@ -136,9 +138,10 @@ Alerts with given health category will be returned.  Allowed health category val
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-assignedToUser [<String>]`
 
-Alerts assigned to the given user will be returned. 
+`-AssignedToUser [<String>]`
+
+	Alerts assigned to the given user will be returned. 
 
 
 <table>
@@ -162,9 +165,10 @@ Alerts assigned to the given user will be returned.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-alertState [<String>]`
 
-Alerts with given alert state will be returned.  State values include Active and Cleared 
+`-AlertState [<String>]`
+
+	Alerts with given alert state will be returned.  State values include Active and Cleared 
 
 
 <table>
@@ -188,6 +192,39 @@ Alerts with given alert state will be returned.  State values include Active and
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
+
+`-ApplianceConnection [<Array>]`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>${Global:ConnectedSessions} </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
  `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
@@ -203,14 +240,20 @@ _System.Management.Automation.PSCustomObject_
 
 #### OUTPUTS
 
+_HPOneView.Alert [System.Management.Automation.PSCustomObject]_
+
+Singel HPE OneView Alert.
+
+ 
 _System.Array_
 
-The matching alerts.
+Collection of HPE OneView Alerts.
 
 
 #### RELATED LINKS
 
 * [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Clear-HPOVAlert)
+
 
 #### EXAMPLES
         
@@ -230,7 +273,7 @@ Return all the critical alerts for server 'Encl1, Bay 2'.
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
-PS C:\> Get-HPOVProfile 'Profile 1' | Get-HPOVAlert
+PS C:\> Get-HPOVServerProfile 'Profile 1' | Get-HPOVAlert
 
 </pre>
 Return all the alerts for server profile 'Profile 1'.
@@ -251,6 +294,7 @@ Get 'critical' severity alerts for 'Encl1, interconnect 2' interconnect module.
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -269,9 +313,9 @@ List alerts logged.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVAlert [[-resource] &lt;Object&gt;] [[-severity] &lt;String&gt;] [[-healthCategory] &lt;String&gt;] [[-assignedToUser] &lt;String&gt;] [[-alertState] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Get-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVAlert [[-resource] &lt;Object&gt;] [[-severity] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -279,9 +323,10 @@ Obtain all the alerts for the specified resource and/or with the specified sever
 
 #### PARAMETERS
 
+
 `-resource [<Object>]`
 
-Aliases [-resourceUri] 
+	Aliases [-resourceUri] 
 
  Alerts for the specified resource will be returned. 
 
@@ -307,9 +352,10 @@ Aliases [-resourceUri]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-severity [<String>]`
 
-Alerts with given severity will be returned.  Allowed severity values are: 
+`-severity [<String>]`
+
+	Alerts with given severity will be returned.  Allowed severity values are: 
 
   
  * Unknown 
@@ -340,9 +386,10 @@ Alerts with given severity will be returned.  Allowed severity values are:
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-healthCategory [<String>]`
 
-Alerts with given health category will be returned.  Allowed health category values are:  
+`-healthCategory [<String>]`
+
+	Alerts with given health category will be returned.  Allowed health category values are:  
 
   
  * Appliance 
@@ -388,9 +435,10 @@ Alerts with given health category will be returned.  Allowed health category val
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-assignedToUser [<String>]`
 
-Alerts assigned to the given user will be returned. 
+`-assignedToUser [<String>]`
+
+	Alerts assigned to the given user will be returned. 
 
 
 <table>
@@ -414,9 +462,10 @@ Alerts assigned to the given user will be returned.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-alertState [<String>]`
 
-Alerts with given alert state will be returned.  State values include Active and Cleared 
+`-alertState [<String>]`
+
+	Alerts with given alert state will be returned.  State values include Active and Cleared 
 
 
 <table>
@@ -439,6 +488,7 @@ Alerts with given alert state will be returned.  State values include Active and
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -469,6 +519,7 @@ Collection of HP OneView Alerts.
 
 * [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Clear-HPOVAlert)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -508,6 +559,267 @@ Get 'critical' severity alerts for 'Encl1, interconnect 2' interconnect module.
 
             
             
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+Get-HPOVAlert
+
+#### SYNOPSIS
+
+List alerts logged.
+
+#### SYNTAX
+
+<pre><code>Get-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Obtain all the alerts for the specified resource and/or with the specified severity.
+
+#### PARAMETERS
+
+
+`-resource [<Object>]`
+
+	Aliases [-resourceUri] 
+
+ Alerts for the specified resource will be returned. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-severity [<String>]`
+
+	Alerts with given severity will be returned.  Allowed severity values are: 
+
+  
+ * Unknown 
+ * Ok 
+ * Disabled 
+ * Warning 
+ * Critical 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-healthCategory [<String>]`
+
+	Alerts with given health category will be returned.  Allowed health category values are:  
+
+  
+ * Appliance 
+ * DeviceBay 
+ * Enclosure 
+ * Fan 
+ * Firmware 
+ * Host 
+ * Instance 
+ * InterconnectBay 
+ * LogicalSwitch 
+ * Logs 
+ * ManagementProcessor 
+ * Memory 
+ * Network 
+ * Operational 
+ * Power 
+ * Processor 
+ * RemoteSupport 
+ * Storage 
+ * Thermal 
+ * Unknown 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-assignedToUser [<String>]`
+
+	Alerts assigned to the given user will be returned. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>4</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-alertState [<String>]`
+
+	Alerts with given alert state will be returned.  State values include Active and Cleared 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>5</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.String_
+
+    Resource URI. 
+_System.Management.Automation.PSCustomObject_
+
+    Resource object (i.e. Get-HPOVServer).
+
+#### OUTPUTS
+
+_System.Array_
+
+The matching alerts.
+
+
+#### RELATED LINKS
+
+* [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Clear-HPOVAlert)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> $alerts = Get-HPOVAlert -severity CRITICAL
+
+</pre>
+Return all the critical alerts.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVServer 'Encl1, Bay 2' | Get-HPOVAlert -severity CRITICAL
+
+</pre>
+Return all the critical alerts for server 'Encl1, Bay 2'.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> Get-HPOVProfile 'Profile 1' | Get-HPOVAlert
+
+</pre>
+Return all the alerts for server profile 'Profile 1'.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert
+
+</pre>
+Get all alerts for 'Encl1, interconnect 2' interconnect module.
+ 
+<pre>-------------------------- EXAMPLE 5 --------------------------
+        
+PS C:\> Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert -severity Critical
+
+</pre>
+Get 'critical' severity alerts for 'Encl1, interconnect 2' interconnect module.
+
+            
+            
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

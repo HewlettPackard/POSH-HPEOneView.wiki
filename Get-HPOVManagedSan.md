@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,7 +16,7 @@ Retrieve Managed SAN resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVManagedSan [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVManagedSan  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +24,10 @@ This cmdlet is used to display or list the available Managed SAN resources in th
 
 #### PARAMETERS
 
+
 `-Name [<String>]`
 
-OPTIONAL. Managed SAN Name to retrieve. 
+	Managed SAN Name to retrieve. 
 
 
 <table>
@@ -51,139 +51,10 @@ OPTIONAL. Managed SAN Name to retrieve.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-List [<SwitchParameter>]`
 
-Display the Managed SAN resources in list format for easier reading. Default will be resource object. 
+`-List [<SwitchParameter>]`
 
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>False </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `<CommonParameters>`
-
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
-
-#### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
-
-#### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Resource
-
- 
-_System.Array_
-
-Multiple Resources
-
-
-#### RELATED LINKS
-
-* [Set-HPOVManagedSan] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVManagedSan) 
-* [Get-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSanManager) 
-* [Add-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSanManager) 
-* [Set-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVSanManager) 
-* [Update-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVSanManager) 
-* [Remove-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVSanManager)
-
-#### EXAMPLES
-        
-<pre>-------------------------- EXAMPLE 1 --------------------------
-        
-PS C:\> Get-HPOVManagedSan -list
-Name     State Status Network              Zoned Automated Zoning
-----     ----- ------ -------              ----- ----------------
-Fabric A Ready OK     BNA Managed Fabric A Zoned             True
-Fabric B Ready OK     BNA Managed Fabric B Zoned             True
-        
-
-</pre>
-Display a list of the managed SAN Fabrics.
- 
-<pre>-------------------------- EXAMPLE 2 --------------------------
-        
-PS C:\> Get-HPOVManagedSan "Fabric A"
-
-</pre>
-Show the 'Fabric A' Managed SAN resource object.
-
-            
-            
-***
-<div align=right><a href="#Top">Top</a></div>
-
-
-
-<a name="120"></a>
-### <u>HP OneView 120 Library</u>
-
-#### NAME
-
-Get-HPOVManagedSan
-
-#### SYNOPSIS
-
-Retrieve Managed SAN resource(s).
-
-#### SYNTAX
-
-<pre><code>Get-HPOVManagedSan [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
-
-#### DESCRIPTION
-
-This cmdlet is used to display or list the available Managed SAN resources in the appliance.
-
-#### PARAMETERS
-
-`-Name [<String>]`
-
-OPTIONAL. Managed SAN Name to retrieve. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>1</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-List [<SwitchParameter>]`
-
-Display the Managed SAN resources in list format for easier reading. Default will be resource object. 
+	Display the Managed SAN resources in list format for easier reading. Default will be resource object. 
 
 
 <table>
@@ -206,6 +77,7 @@ Display the Managed SAN resources in list format for easier reading. Default wil
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -236,6 +108,7 @@ Multiple Resources
 * [Update-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVSanManager) 
 * [Remove-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVSanManager)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -257,6 +130,275 @@ Show the 'Fabric A' Managed SAN resource object.
 
             
             
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="120"></a>
+### <u>HP OneView 120 Library</u>
+
+#### NAME
+
+Get-HPOVManagedSan
+
+#### SYNOPSIS
+
+Retrieve Managed SAN resource(s).
+
+#### SYNTAX
+
+<pre><code>Get-HPOVManagedSan  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+This cmdlet is used to display or list the available Managed SAN resources in the appliance.
+
+#### PARAMETERS
+
+
+`-Name [<String>]`
+
+	OPTIONAL. Managed SAN Name to retrieve. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-List [<SwitchParameter>]`
+
+	Display the Managed SAN resources in list format for easier reading. Default will be resource object. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]_
+
+Single Resource
+
+ 
+_System.Array_
+
+Multiple Resources
+
+
+#### RELATED LINKS
+
+* [Set-HPOVManagedSan] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVManagedSan) 
+* [Get-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSanManager) 
+* [Add-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSanManager) 
+* [Set-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVSanManager) 
+* [Update-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVSanManager) 
+* [Remove-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVSanManager)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVManagedSan -list
+Name     State Status Network              Zoned Automated Zoning
+----     ----- ------ -------              ----- ----------------
+Fabric A Ready OK     BNA Managed Fabric A Zoned             True
+
+</pre>
+Fabric B Ready OK     BNA Managed Fabric B Zoned             True
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVManagedSan "Fabric A"
+
+</pre>
+Show the 'Fabric A' Managed SAN resource object.
+
+            
+            
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+Get-HPOVManagedSan
+
+#### SYNOPSIS
+
+Retrieve Managed SAN resource(s).
+
+#### SYNTAX
+
+<pre><code>Get-HPOVManagedSan  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+This cmdlet is used to display or list the available Managed SAN resources in the appliance.
+
+#### PARAMETERS
+
+
+`-Name [<String>]`
+
+	OPTIONAL. Managed SAN Name to retrieve. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-List [<SwitchParameter>]`
+
+	Display the Managed SAN resources in list format for easier reading. Default will be resource object. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+Single Resource
+
+ 
+_System.Array_
+
+Multiple Resources
+
+
+#### RELATED LINKS
+
+* [Set-HPOVManagedSan] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVManagedSan) 
+* [Get-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSanManager) 
+* [Add-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSanManager) 
+* [Set-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVSanManager) 
+* [Update-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVSanManager) 
+* [Remove-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVSanManager)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVManagedSan -list
+Name     State Status Network              Zoned Automated Zoning
+----     ----- ------ -------              ----- ----------------
+Fabric A Ready OK     BNA Managed Fabric A Zoned             True
+Fabric B Ready OK     BNA Managed Fabric B Zoned             True
+        
+
+</pre>
+Display a list of the managed SAN Fabrics.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVManagedSan "Fabric A"
+
+</pre>
+Show the 'Fabric A' Managed SAN resource object.
+
+            
+            
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

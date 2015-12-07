@@ -1,11 +1,9 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,19 +15,24 @@ Add a new Directory for Authentication
 
 #### SYNTAX
 
-<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [-AD] &lt;SwitchParameter&gt; [-RootDN] &lt;String&gt; [-SearchContext] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [-LDAP] &lt;SwitchParameter&gt; [-RootDN] &lt;String&gt; [-SearchContext] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
-This cmdlet will create a new Directory for appliance authentication.  HP OneView currently supports either Active Directory or LDAP (e.g. OpenLDAP) for user authentication.  The New-HPOVLdapServer cmdlet is used to assist defining directory servers address, public SSL certificate and LDAP over SSL TCP port.
+This cmdlet will create a new Directory for appliance authentication.  HPE OneView currently supports either Active Directory or LDAP (e.g. OpenLDAP) for user authentication.  The New-HPOVLdapServer cmdlet is used to assist defining directory servers address, public SSL certificate and LDAP over SSL TCP port.
 
 #### PARAMETERS
 
+
 `-Name <String>`
 
-Directory name to add.  Does not need to match LDAP/AD Directory Name, but should. 
+	Directory name to add.  Does not need to match LDAP/AD Directory Name, but should. 
 
 
 <table>
@@ -53,35 +56,10 @@ Directory name to add.  Does not need to match LDAP/AD Directory Name, but shoul
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-AD <SwitchParameter>`
 
-Using Active Directory, which sets the authProtocol to AD and userNameField to CN 
+`-AD <SwitchParameter>`
 
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>true</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>False </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-LDAP <SwitchParameter>`
-
-Using LDAP (i.e. OpenLDAP), which sets the authProtocol to LDAP and userNameField to UID 
+	Using Active Directory, which sets the authProtocol to AD and userNameField to CN 
 
 
 <table>
@@ -105,11 +83,37 @@ Using LDAP (i.e. OpenLDAP), which sets the authProtocol to LDAP and userNameFiel
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-RootDN <String>`
 
-Aliases [-root] 
+`-OpenLDAP <SwitchParameter>`
 
- Directory Base DN (E.g. dc=domian,dc=local) 
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-BaseDN <String>`
+
+	 
 
 
 <table>
@@ -133,14 +137,10 @@ Aliases [-root]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-SearchContext <String>`
 
-Search context to begin search for Directory Group and User Account authentication. 
+`-UserAttribute <String>`
 
- E.g. ou=admins,ou=contoso 
-  
- Starting with HP OneView 1.01, up to 4 search contexts can be specified seperated with the + (plus) character. 
- E.g. ou=admins,ou=contoso+ou=admingroups,ou=contoso 
+	 
 
 
 <table>
@@ -164,14 +164,10 @@ Search context to begin search for Directory Group and User Account authenticati
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Servers <Array>`
 
-Array of Directory Servers and their settings.  Must include the following: 
+`-OrganizationalUnits <Array>`
 
-  
- * Server Name (FQDN or IP) 
- * Public SSL Certificate 
- * SSL Port, if not default 636 
+	 
 
 
 <table>
@@ -195,11 +191,73 @@ Array of Directory Servers and their settings.  Must include the following:
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Username <String>`
 
-Aliases [-u, -user] 
+`-Servers <Array>`
+
+	Array of Directory Servers and their settings.  Must include the following: 
+
+  
+ * Server Name (FQDN or IP) 
+ * Public SSL Certificate 
+ * SSL Port, if not default 636 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>4</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Username <String>`
+
+	Aliases [-u, -user] 
 
  Directory Username to authenticate with. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>5</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Password <SecureString>`
+
+	Aliases [-p, -pass] 
+
+ Directory Username password. 
 
 
 <table>
@@ -218,16 +276,20 @@ Aliases [-u, -user]
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByValue)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Password <SecureString>`
 
-Aliases [-p, -pass] 
+`-ApplianceConnection [<Array>]`
 
- Directory Username password. 
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} 
 
 
 <table>
@@ -237,19 +299,20 @@ Aliases [-p, -pass]
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>7</td></tr>
+<td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByValue)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -263,7 +326,15 @@ _System.Security.SecureString_
 
 #### OUTPUTS
 
-_System.String_
+_System.Management.Automation.PSCustomObject_
+
+Configured Authentication Directory
+
+ 
+_System.Array_
+
+Multiple configured Authentication Directories
+
 
 #### RELATED LINKS
 
@@ -280,31 +351,21 @@ _System.String_
 * [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
 * [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Certificate C:\dir\servera.cer
-PS C:\> $ServerB = New-HPOVLdapServer -Name serverb.domain.com -Certificate C:\dir\serverb.cer
-PS C:\> New-HPOVLdapDirectory -name Domain1 -AD -rootdn 'dc=domain,dc=com' -SearchContext 'ou=admins,ou=contoso' -servers @($ServerA,$ServerB)
+PS C:\> $ServerA,$ServerB = servera.domain.com,serverb.domain.com | New-HPOVLdapServer
+PS C:\> New-HPOVLdapDirectory -name Domain1 -AD -basedn 'dc=domain,dc=com' -servers $ServerA,$ServerB -Username MyAdminAccount@domain.com
 
 
 </pre>
-Add a new directory with two directory servers.
- 
-<pre>-------------------------- EXAMPLE 2 --------------------------
-        
-PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Certificate C:\dir\servera.cer
-PS C:\> $ServerB = New-HPOVLdapServer -Name serverb.domain.com -Certificate C:\dir\serverb.cer
-PS C:\> $password = ConvertTo-SecureString -asplaintext "password123890" -force
-PS C:\> New-HPOVLdapDirectory -name Domain1 -AD -rootdn 'dc=domain,dc=com' -SearchContext 'ou=admins,ou=contoso+ou=groups,ou=contoso' -servers @($ServerA,$ServerB) -user Domain\Administrator -password $password
-
-
-</pre>
-Create and validate a new Directory with multiple Search Contexts.
+Add a new directory with two directory servers, and be prompted for your directory account password.
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -323,9 +384,9 @@ Add a new Directory for Authentication
 
 #### SYNTAX
 
-<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [-AD] &lt;SwitchParameter&gt; [-RootDN] &lt;String&gt; [-SearchContext] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [-LDAP] &lt;SwitchParameter&gt; [-RootDN] &lt;String&gt; [-SearchContext] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -333,9 +394,10 @@ This cmdlet will create a new Directory for appliance authentication.  HP OneVie
 
 #### PARAMETERS
 
+
 `-Name <String>`
 
-Directory name to add.  Does not need to match LDAP/AD Directory Name, but should. 
+	Directory name to add.  Does not need to match LDAP/AD Directory Name, but should. 
 
 
 <table>
@@ -359,35 +421,10 @@ Directory name to add.  Does not need to match LDAP/AD Directory Name, but shoul
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-AD <SwitchParameter>`
 
-Using Active Directory, which sets the authProtocol to AD and userNameField to CN 
+`-AD <SwitchParameter>`
 
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>true</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>False </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-LDAP <SwitchParameter>`
-
-Using LDAP (i.e. OpenLDAP), which sets the authProtocol to LDAP and userNameField to UID 
+	Using Active Directory, which sets the authProtocol to AD and userNameField to CN 
 
 
 <table>
@@ -411,9 +448,37 @@ Using LDAP (i.e. OpenLDAP), which sets the authProtocol to LDAP and userNameFiel
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-RootDN <String>`
 
-Aliases [-root] 
+`-LDAP <SwitchParameter>`
+
+	Using LDAP (i.e. OpenLDAP), which sets the authProtocol to LDAP and userNameField to UID 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-RootDN <String>`
+
+	Aliases [-root] 
 
  Directory Base DN (E.g. dc=domian,dc=local) 
 
@@ -439,9 +504,10 @@ Aliases [-root]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-SearchContext <String>`
 
-Search context to begin search for Directory Group and User Account authentication. 
+`-SearchContext <String>`
+
+	Search context to begin search for Directory Group and User Account authentication. 
 
  E.g. ou=admins,ou=contoso 
   
@@ -470,9 +536,10 @@ Search context to begin search for Directory Group and User Account authenticati
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Servers <Array>`
 
-Array of Directory Servers and their settings.  Must include the following: 
+`-Servers <Array>`
+
+	Array of Directory Servers and their settings.  Must include the following: 
 
   
  * Server Name (FQDN or IP) 
@@ -501,9 +568,10 @@ Array of Directory Servers and their settings.  Must include the following:
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Username <String>`
 
-Aliases [-u, -user] 
+`-Username <String>`
+
+	Aliases [-u, -user] 
 
  Directory Username to authenticate with. 
 
@@ -529,9 +597,10 @@ Aliases [-u, -user]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Password <SecureString>`
 
-Aliases [-p, -pass] 
+`-Password <SecureString>`
+
+	Aliases [-p, -pass] 
 
  Directory Username password. 
 
@@ -556,6 +625,7 @@ Aliases [-p, -pass]
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -586,6 +656,7 @@ _System.String_
 * [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
 * [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -611,6 +682,7 @@ Create and validate a new Directory with multiple Search Contexts.
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

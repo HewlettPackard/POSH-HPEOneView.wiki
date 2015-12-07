@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,7 +16,7 @@ Set the power state of a server.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVServerPower [-server] &lt;Object&gt; [[-powerState] &lt;String&gt;] [[-powerControl] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVServerPower  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +24,10 @@ Set the power state of the server using the virtual power button.
 
 #### PARAMETERS
 
+
 `-server <Object>`
 
-Aliases [-name, -uri, -serverUri] 
+	Aliases [-name, -uri, -serverUri] 
 
  The server object, URI or Name, or can be a Server Profile object. 
 
@@ -53,9 +53,10 @@ Aliases [-name, -uri, -serverUri]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-powerState [<String>]`
 
-Optional power state.  Default is On, other option is Off 
+`-powerState [<String>]`
+
+	Optional power state.  Default is On, other option is Off 
 
 
 <table>
@@ -79,10 +80,12 @@ Optional power state.  Default is On, other option is Off
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-powerControl [<String>]`
 
-Optional setting to control the virtual power button.  Default is MomentaryPress, other options are PressAndHold, ColdBoot and Reset 
+`-powerControl [<String>]`
 
+	Optional setting to control the virtual power button.  Default is MomentaryPress, other options are PressAndHold, ColdBoot and  
+
+ Reset 
   
  Current state powerState powerControl   Result 
  ------------- ---------- ------------   ------ 
@@ -90,7 +93,8 @@ Optional setting to control the virtual power button.  Default is MomentaryPress
  OnOn PressAndHold   Exception: cannot achieve desired power state via the specified power control 
  OnOn ColdBoot   OK 
  OnOn Reset  OK 
- OnOffMomentaryPress OK (just have to assume that there’s an OS on the server and it will power off the server someday…) 
+ OnOffMomentaryPress OK (just have to assume that there?s an OS on the server and it will power off the  
+ server someday?) 
  OnOffPressAndHold   OK 
  OnOffColdBoot   Exception: cannot achieve desired power state via the specified power control 
  OnOffReset  Exception: cannot achieve desired power state via the specified power control 
@@ -125,6 +129,36 @@ Optional setting to control the virtual power button.  Default is MomentaryPress
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
+
+`-ApplianceConnection <Object>`
+
+	Aliases [-appliance] 
+
+ The name of the appliance or list of appliances to execute the command against. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>${Global:ConnectedSessions} </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
  `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
@@ -133,14 +167,11 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.String_
 
-    Server Hardware Name 
-_System.Management.Automation.PSCustomObject_
-
-    Server Hardware Resource
+    Server Hardware Name
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Async task that tracks the power state change
 
@@ -148,7 +179,8 @@ Async task that tracks the power state change
 #### RELATED LINKS
 
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
-* [Get-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVProfile)
+* [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerProfile)
+
 
 #### EXAMPLES
         
@@ -168,15 +200,16 @@ Power off the specific server device by passing the Server Object via pipeline t
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
-PS C:\> $pro = Get-HPOVProfile "Profile1"
+PS C:\> $pro = Get-HPOVServerProfile "Profile1"
 PS C:\> Set-HPOVServerPower -serverUri $pro.configuration.assignedToServerUri -powerState On -powerControl MomentaryPress
-
+    
 
 </pre>
 Power on the specific server hardware by using the Server Profiles assignedToServerUri property.
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -195,7 +228,7 @@ Set the power state of a server.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVServerPower [-server] &lt;Object&gt; [[-powerState] &lt;String&gt;] [[-powerControl] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVServerPower  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -203,9 +236,10 @@ Set the power state of the server using the virtual power button.
 
 #### PARAMETERS
 
+
 `-server <Object>`
 
-Aliases [-name, -uri, -serverUri] 
+	Aliases [-name, -uri, -serverUri] 
 
  The server object, URI or Name, or can be a Server Profile object. 
 
@@ -231,9 +265,10 @@ Aliases [-name, -uri, -serverUri]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-powerState [<String>]`
 
-Optional power state.  Default is On, other option is Off 
+`-powerState [<String>]`
+
+	Optional power state.  Default is On, other option is Off 
 
 
 <table>
@@ -257,9 +292,10 @@ Optional power state.  Default is On, other option is Off
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-powerControl [<String>]`
 
-Optional setting to control the virtual power button.  Default is MomentaryPress, other options are PressAndHold, ColdBoot and Reset 
+`-powerControl [<String>]`
+
+	Optional setting to control the virtual power button.  Default is MomentaryPress, other options are PressAndHold, ColdBoot and Reset 
 
   
  Current state powerState powerControl   Result 
@@ -302,6 +338,7 @@ Optional setting to control the virtual power button.  Default is MomentaryPress
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -328,6 +365,7 @@ Async task that tracks the power state change
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
 * [Get-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVProfile)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -355,6 +393,191 @@ Power on the specific server hardware by using the Server Profiles assignedToSer
 
             
             
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+Set-HPOVServerPower
+
+#### SYNOPSIS
+
+Set the power state of a server.
+
+#### SYNTAX
+
+<pre><code>Set-HPOVServerPower  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Set the power state of the server using the virtual power button.
+
+#### PARAMETERS
+
+
+`-server <Object>`
+
+	Aliases [-name, -uri, -serverUri] 
+
+ The server object, URI or Name, or can be a Server Profile object. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-powerState [<String>]`
+
+	Optional power state.  Default is On, other option is Off 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>On </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-powerControl [<String>]`
+
+	Optional setting to control the virtual power button.  Default is MomentaryPress, other options are PressAndHold, ColdBoot and Reset 
+
+  
+ Current state powerState powerControl   Result 
+ ------------- ---------- ------------   ------ 
+ OnOn MomentaryPress Exception: cannot achieve desired power state via the specified power control 
+ OnOn PressAndHold   Exception: cannot achieve desired power state via the specified power control 
+ OnOn ColdBoot   OK 
+ OnOn Reset  OK 
+ OnOffMomentaryPress OK (just have to assume that there’s an OS on the server and it will power off the server someday…) 
+ OnOffPressAndHold   OK 
+ OnOffColdBoot   Exception: cannot achieve desired power state via the specified power control 
+ OnOffReset  Exception: cannot achieve desired power state via the specified power control 
+ Off   On MomentaryPress OK 
+ Off   On PressAndHold   Exception: cannot achieve desired power state via the specified power control 
+ Off   On ColdBoot   Exception: cannot achieve desired power state via the specified power control 
+ Off   On Reset  Exception: cannot achieve desired power state via the specified power control 
+ Off   OffMomentaryPress Exception: cannot achieve desired power state via the specified power control 
+ Off   OffPressAndHold   Exception: cannot achieve desired power state via the specified power control 
+ Off   OffColdBoot   Exception: cannot achieve desired power state via the specified power control 
+ Off   OffReset  Exception: cannot achieve desired power state via the specified power control 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>MomentaryPress </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.String_
+
+    Server Hardware Name 
+_System.Management.Automation.PSCustomObject_
+
+    Server Hardware Resource
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+Async task that tracks the power state change
+
+
+#### RELATED LINKS
+
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
+* [Get-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVProfile)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVServer "Encl1, Bay 1" | Set-HPOVServerPower
+
+</pre>
+Power on the specific server device by passing the Server Object via pipeline to Set-HPOVServerPower.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVServer "Encl1, Bay 1" | Set-HPOVServerPower -powerState off -powerControl PressAndHold
+
+</pre>
+Power off the specific server device by passing the Server Object via pipeline to Set-HPOVServerPower.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $pro = Get-HPOVProfile "Profile1"
+PS C:\> Set-HPOVServerPower -serverUri $pro.configuration.assignedToServerUri -powerState On -powerControl MomentaryPress
+
+
+</pre>
+Power on the specific server hardware by using the Server Profiles assignedToServerUri property.
+
+            
+            
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,17 +16,18 @@ Get role of user.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVRole [-Name] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVRole  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
-Display the role the specified user account is assigned to.
+Deprecated cmdlet as of v2.0.  Please use the Get-HPOVUser CMDLET to retrieve User Roles.
 
 #### PARAMETERS
 
-`-Name <String>`
 
-The name of the user account to have a role assigned. 
+`- <>`
+
+	 
 
 
 <table>
@@ -37,19 +37,20 @@ The name of the user account to have a role assigned.
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td></td></tr>
 <tr>
 <td>Position?</td>
-<td>1</td></tr>
+<td></td></tr>
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td></td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
+<td></td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -57,19 +58,11 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 
-_None.  You cannot pipe objects to this cmdlet._
+_None._
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
-
-Single Role
-
- 
-_System.Array_
-
-Multiple Roles
-
+_None._
 
 #### RELATED LINKS
 
@@ -78,17 +71,19 @@ Multiple Roles
 * [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
 * [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUser)
 
+
 #### EXAMPLES
         
-<pre>-------------------------- EXAMPLE 1 --------------------------
+<pre>
         
-PS C:\> Get-HPOVRole Sally
+ 
 
 </pre>
-Get the assigned role(s) for Sally's user account.
+
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -107,7 +102,7 @@ Get role of user.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVRole [-Name] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVRole  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -115,9 +110,10 @@ Display the role the specified user account is assigned to.
 
 #### PARAMETERS
 
+
 `-Name <String>`
 
-The name of the user account to have a role assigned. 
+	The name of the user account to have a role assigned. 
 
 
 <table>
@@ -140,6 +136,7 @@ The name of the user account to have a role assigned.
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -168,6 +165,7 @@ _System.Array_
 * [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
 * [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUser)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -179,6 +177,101 @@ Get the assigned role(s) for Sally's user account.
 
             
             
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+Get-HPOVRole
+
+#### SYNOPSIS
+
+Get role of user.
+
+#### SYNTAX
+
+<pre><code>Get-HPOVRole  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Display the role the specified user account is assigned to.
+
+#### PARAMETERS
+
+
+`-Name <String>`
+
+	The name of the user account to have a role assigned. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+Single Role
+
+ 
+_System.Array_
+
+Multiple Roles
+
+
+#### RELATED LINKS
+
+* [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 
+* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
+* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
+* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUser)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVRole Sally
+
+</pre>
+Get the assigned role(s) for Sally's user account.
+
+            
+            
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

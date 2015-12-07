@@ -1,8 +1,376 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
+
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
+
+#### NAME
+
+Get-HPOVLdap
+
+#### SYNOPSIS
+
+List Global Authentication Directory settings.
+
+#### SYNTAX
+
+<pre><code>Get-HPOVLdap  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVLdap  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+This cmdlet will display the global authentication directory settings configured on the appliance.  It will show if local logins are enabled, default authentication directory name, and configured authentication directory names.
+
+#### PARAMETERS
+
+
+`-Export <SwitchParameter>`
+
+	Aliases [-x] 
+
+ Export the configured directories to individual files. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Save <String>`
+
+	Aliases [-location] 
+
+ Directory where the exported configured directories will be saved to.  A filename of '{appliance_name}_globalSettings.json' will be created. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection [<Array>]`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>${Global:ConnectedSessions} </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_HPOneView.Appliance.AuthGlobalDirectoryConfiguration [System.Management.Automation.PSCustomObject]_
+
+Global Authentication Settings object.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapDirectory) 
+* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapDirectory) 
+* [New-HPOVLdapServer] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapServer) 
+* [Remove-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapDirectory) 
+* [Set-HPOVLdapDefaultDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapDefaultDirectory) 
+* [Enable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/Enable-HPOVLdapLocalLogin) 
+* [Disable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/Disable-HPOVLdapLocalLogin) 
+* [Get-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapGroup) 
+* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapGroup) 
+* [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapGroupRole) 
+* [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
+* [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVLdap
+Allow Local Login Default Directory Configured Directories
+----------------- ----------------- ----------------------
+True              domain1           {domain1, domain2}
+True              domain2           {domain1, domain2}
+
+
+</pre>
+View the Global Authentication Directory configuration for all connected appliances.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVLdap -export -save c:\directory
+
+</pre>
+Export the Global Authentication Directory configuration settings.
+
+            
+            
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="120"></a>
+### <u>HP OneView 120 Library</u>
+
+#### NAME
+
+Get-HPOVLdap
+
+#### SYNOPSIS
+
+List Global Authentication Directory settings.
+
+#### SYNTAX
+
+<pre><code>Get-HPOVLdap  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVLdap  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+This cmdlet will display the global authentication directory settings configured on the appliance.  It will show if local logins are enabled, default authentication directory name, and configured authentication directory names.
+
+#### PARAMETERS
+
+
+`-Name [<String>]`
+
+	Deprecated parameter. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Report [<SwitchParameter>]`
+
+	Deprecated parameter. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Export <SwitchParameter>`
+
+	Aliases [-x] 
+
+ Export the configured directories to individual files. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Save <String>`
+
+	Aliases [-location] 
+
+ Directory where the exported configured directories will be saved to.  A filename of '{appliance_name}_globalSettings.json' will be created. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_HPOneView.Appliance.AuthGlobalDirectoryConfiguration [System.Management.Automation.PSCustomObject]_
+
+Global Authentication Settings object.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapDirectory) 
+* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapDirectory) 
+* [New-HPOVLdapServer] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapServer) 
+* [Remove-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapDirectory) 
+* [Set-HPOVLdapDefaultDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapDefaultDirectory) 
+* [Enable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/Enable-HPOVLdapLocalLogin) 
+* [Disable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/Disable-HPOVLdapLocalLogin) 
+* [Get-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapGroup) 
+* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapGroup) 
+* [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapGroupRole) 
+* [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
+* [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Get-HPOVLdap
+Allow Local Login Default Directory Configured Directories
+----------------- ----------------- ----------------------
+True              domain1           {domain1, domain2}
+
+
+</pre>
+View the Global Authentication Directory configuration.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVLdap -export -save c:\directory
+
+</pre>
+Export the Global Authentication Directory configuration settings.
+
+            
+            
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
 
 <a name="110"></a>
 ### <u>HP OneView 110 Library</u>
@@ -17,9 +385,9 @@ List configured LDAP or Active Directory configuration.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVLdap [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Get-HPOVLdap  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVLdap [-Export] &lt;SwitchParameter&gt; [-Save] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVLdap  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -29,9 +397,10 @@ Directory information can be exported to a file in order to save the configurati
 
 #### PARAMETERS
 
+
 `-Name [<String>]`
 
-Aliases [-directory, -domain] 
+	Aliases [-directory, -domain] 
 
  LDAP/Active Directory Domain Name 
 
@@ -57,9 +426,10 @@ Aliases [-directory, -domain]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Report [<SwitchParameter>]`
 
- 
+`-Report [<SwitchParameter>]`
+
+	 
 
 
 <table>
@@ -83,9 +453,10 @@ Aliases [-directory, -domain]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Export <SwitchParameter>`
 
-Aliases[-x] 
+`-Export <SwitchParameter>`
+
+	Aliases[-x] 
 
  Export the configured directories to individual files.  Each configured directory will be saved in it's own export file. 
 
@@ -111,9 +482,10 @@ Aliases[-x]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Save <String>`
 
-Aliases[-location] 
+`-Save <String>`
+
+	Aliases[-location] 
 
  Directory where the exported configured directories will be saved to. 
 
@@ -138,6 +510,7 @@ Aliases[-location]
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -168,6 +541,7 @@ Multiple LDAP Directories
 * [Set-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapGroup) 
 * [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
 * [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups)
+
 
 #### EXAMPLES
         
@@ -248,194 +622,7 @@ View detailed directory information.
 
             
             
-***
-<div align=right><a href="#Top">Top</a></div>
 
-
-
-<a name="120"></a>
-### <u>HP OneView 120 Library</u>
-
-#### NAME
-
-Get-HPOVLdap
-
-#### SYNOPSIS
-
-List Global Authentication Directory settings.
-
-#### SYNTAX
-
-<pre><code>Get-HPOVLdap [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
-
-<pre><code>Get-HPOVLdap [-Export] &lt;SwitchParameter&gt; [-Save] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
-
-#### DESCRIPTION
-
-This cmdlet will display the global authentication directory settings configured on the appliance.  It will show if local logins are enabled, default authentication directory name, and configured authentication directory names.
-
-#### PARAMETERS
-
-`-Name [<String>]`
-
-Deprecated parameter. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>1</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-Report [<SwitchParameter>]`
-
-Deprecated parameter. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>False </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-Export <SwitchParameter>`
-
-Aliases [-x] 
-
- Export the configured directories to individual files. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>true</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>False </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-Save <String>`
-
-Aliases [-location] 
-
- Directory where the exported configured directories will be saved to.  A filename of '{appliance_name}_globalSettings.json' will be created. 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>true</td></tr>
-<tr>
-<td>Position?</td>
-<td>2</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `<CommonParameters>`
-
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
-
-#### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
-
-#### OUTPUTS
-
-_HPOneView.Appliance.AuthGlobalDirectoryConfiguration [System.Management.Automation.PSCustomObject]_
-
-Global Authentication Settings object.
-
-
-#### RELATED LINKS
-
-* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapDirectory) 
-* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapDirectory) 
-* [New-HPOVLdapServer] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapServer) 
-* [Remove-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapDirectory) 
-* [Set-HPOVLdapDefaultDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapDefaultDirectory) 
-* [Enable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/Enable-HPOVLdapLocalLogin) 
-* [Disable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/Disable-HPOVLdapLocalLogin) 
-* [Get-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapGroup) 
-* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapGroup) 
-* [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapGroupRole) 
-* [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
-* [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups)
-
-#### EXAMPLES
-        
-<pre>-------------------------- EXAMPLE 1 --------------------------
-        
-PS C:\> Get-HPOVLdap
-Allow Local Login Default Directory Configured Directories
------------------ ----------------- ----------------------
-True              domain1           {domain1, domain2}
-
-
-</pre>
-View the Global Authentication Directory configuration.
- 
-<pre>-------------------------- EXAMPLE 2 --------------------------
-        
-PS C:\> Get-HPOVLdap -export -save c:\directory
-
-</pre>
-Export the Global Authentication Directory configuration settings.
-
-            
-            
 ***
 <div align=right><a href="#Top">Top</a></div>
 

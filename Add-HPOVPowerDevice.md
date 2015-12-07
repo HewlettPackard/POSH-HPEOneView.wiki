@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,7 +16,7 @@ Import a power device.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVPowerDevice [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVPowerDevice  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +24,10 @@ Import a power device (iPDU)
 
 #### PARAMETERS
 
+
 `-hostname <String>`
 
-REQUIRED. Hostname of the server's iLO, either IP Address or FQDN. 
+	Hostname of the server's iLO, either IP Address or FQDN. 
 
 
 <table>
@@ -51,9 +51,10 @@ REQUIRED. Hostname of the server's iLO, either IP Address or FQDN.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-username <String>`
 
-REQUIRED. Administrator account of the target iLO. 
+`-username <String>`
+
+	Administrator account of the target iLO. 
 
 
 <table>
@@ -77,9 +78,10 @@ REQUIRED. Administrator account of the target iLO.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-password <String>`
 
-REQUIRED. Account password of the iLO specified. 
+`-password <String>`
+
+	Account password of the iLO specified. 
 
 
 <table>
@@ -103,9 +105,10 @@ REQUIRED. Account password of the iLO specified.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-force [<SwitchParameter>]`
 
-OPTIONAL. Force the import of the server when currently managed by another OneView appliance. 
+`-force [<SwitchParameter>]`
+
+	Force the import of the server when currently managed by another OneView appliance. 
 
 
 <table>
@@ -129,6 +132,7 @@ OPTIONAL. Force the import of the server when currently managed by another OneVi
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
+
  `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
@@ -150,6 +154,7 @@ Async Task resource to monitor progress.
 * [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPowerDevice) 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -161,6 +166,7 @@ Add the iPDU to the appliance.
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -179,7 +185,7 @@ Import a power device.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVPowerDevice [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVPowerDevice  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -187,9 +193,10 @@ Import a power device (iPDU)
 
 #### PARAMETERS
 
+
 `-hostname <String>`
 
-REQUIRED. Hostname of the server's iLO, either IP Address or FQDN. 
+	REQUIRED. Hostname of the server's iLO, either IP Address or FQDN. 
 
 
 <table>
@@ -213,9 +220,10 @@ REQUIRED. Hostname of the server's iLO, either IP Address or FQDN.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-username <String>`
 
-REQUIRED. Administrator account of the target iLO. 
+`-username <String>`
+
+	REQUIRED. Administrator account of the target iLO. 
 
 
 <table>
@@ -239,9 +247,10 @@ REQUIRED. Administrator account of the target iLO.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-password <String>`
 
-REQUIRED. Account password of the iLO specified. 
+`-password <String>`
+
+	REQUIRED. Account password of the iLO specified. 
 
 
 <table>
@@ -265,9 +274,10 @@ REQUIRED. Account password of the iLO specified.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-force [<SwitchParameter>]`
 
-OPTIONAL. Force the import of the server when currently managed by another OneView appliance. 
+`-force [<SwitchParameter>]`
+
+	OPTIONAL. Force the import of the server when currently managed by another OneView appliance. 
 
 
 <table>
@@ -291,6 +301,7 @@ OPTIONAL. Force the import of the server when currently managed by another OneVi
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
+
  `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
@@ -312,6 +323,7 @@ Async Task resource to monitor progress.
 * [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPowerDevice) 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -323,6 +335,176 @@ Add the iPDU to the appliance.
 
             
             
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+Add-HPOVPowerDevice
+
+#### SYNOPSIS
+
+Import a power device.
+
+#### SYNTAX
+
+<pre><code>Add-HPOVPowerDevice  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Import a power device (iPDU)
+
+#### PARAMETERS
+
+
+`-hostname <String>`
+
+	REQUIRED. Hostname of the server's iLO, either IP Address or FQDN. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-username <String>`
+
+	REQUIRED. Administrator account of the target iLO. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-password <String>`
+
+	REQUIRED. Account password of the iLO specified. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-force [<SwitchParameter>]`
+
+	OPTIONAL. Force the import of the server when currently managed by another OneView appliance. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+Async Task resource to monitor progress.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 
+* [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPowerDevice) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Add-HPOVPowerDevice ipdu24.example.com admin password
+
+</pre>
+Add the iPDU to the appliance.
+
+            
+            
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

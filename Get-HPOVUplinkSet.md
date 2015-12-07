@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,9 +16,9 @@ Retreive Uplink Set resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVUplinkSet [[-name] &lt;String&gt;] [[-liName] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Get-HPOVUplinkSet  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVUplinkSet [[-liName] &lt;String&gt;] [[-type] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVUplinkSet  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -27,9 +26,10 @@ This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  
 
 #### PARAMETERS
 
-`-name [<String>]`
 
-Name of Uplink Set 
+`-Name [<String>]`
+
+	Name of Uplink Set 
 
 
 <table>
@@ -53,9 +53,12 @@ Name of Uplink Set
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-liName [<String>]`
 
-Name of the Logical Interconnect to show associated Uplink Set. 
+`-LogicalInterconnect [<Object>]`
+
+	Aliases [-LiName] 
+
+ Name of the Logical Interconnect to show associated Uplink Set. 
 
 
 <table>
@@ -74,14 +77,15 @@ Name of the Logical Interconnect to show associated Uplink Set.
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByValue)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-type [<String>]`
 
-Specify the Uplink Set Type to display.  Will display all Uplink Sets of the type provided.  Allowed values: 
+`-type [<String>]`
+
+	Specify the Uplink Set Type to display.  Will display all Uplink Sets of the type provided.  Allowed values: 
 
   
  * Ethernet 
@@ -109,9 +113,10 @@ Specify the Uplink Set Type to display.  Will display all Uplink Sets of the typ
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-report [<SwitchParameter>]`
 
-Generate a report of the defined Uplink Sets.  Includes Uplink Set type, networks, redundancy report, and assigned uplink ports. 
+`-report [<SwitchParameter>]`
+
+	Generate a report of the defined Uplink Sets.  Includes Uplink Set type, networks, redundancy report, and assigned uplink ports. 
 
 
 <table>
@@ -134,6 +139,66 @@ Generate a report of the defined Uplink Sets.  Includes Uplink Set type, network
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection [<Array>]`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>${Global:ConnectedSessions} </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-exportFile [<String>]`
+
+	Export the found Uplink Set resource objects to JSON files in the specified directory. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -160,6 +225,7 @@ _Collection of Uplink Sets_
 #### RELATED LINKS
 
 * [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUplinkSet)
+
 
 #### EXAMPLES
         
@@ -193,6 +259,7 @@ Get the 'Production Networks' Uplink Set that is associated with 'Encl1-LI' Logi
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -211,9 +278,9 @@ Retreive Uplink Set resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVUplinkSet [[-Name] &lt;String&gt;] [[-LogicalInterconnect] &lt;Object&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Get-HPOVUplinkSet  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVUplinkSet [[-LogicalInterconnect] &lt;Object&gt;] [[-Type] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVUplinkSet  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -221,9 +288,10 @@ This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  
 
 #### PARAMETERS
 
+
 `-Name [<String>]`
 
-Name of Uplink Set 
+	Name of Uplink Set 
 
 
 <table>
@@ -247,9 +315,10 @@ Name of Uplink Set
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-LogicalInterconnect [<Object>]`
 
-Aliases [-LiName] 
+`-LogicalInterconnect [<Object>]`
+
+	Aliases [-LiName] 
 
     Name of the Logical Interconnect to show associated Uplink Set. 
 
@@ -275,9 +344,10 @@ Aliases [-LiName]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Type [<String>]`
 
-Specify the Uplink Set Type to display.  Will display all Uplink Sets of the type provided.  Allowed values: 
+`-Type [<String>]`
+
+	Specify the Uplink Set Type to display.  Will display all Uplink Sets of the type provided.  Allowed values: 
 
   
  * Ethernet 
@@ -305,9 +375,10 @@ Specify the Uplink Set Type to display.  Will display all Uplink Sets of the typ
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Report [<SwitchParameter>]`
 
-Generate a report of the defined Uplink Sets.  Includes Uplink Set type, networks, redundancy report, and assigned uplink ports. 
+`-Report [<SwitchParameter>]`
+
+	Generate a report of the defined Uplink Sets.  Includes Uplink Set type, networks, redundancy report, and assigned uplink ports. 
 
 
 <table>
@@ -330,6 +401,7 @@ Generate a report of the defined Uplink Sets.  Includes Uplink Set type, network
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -364,6 +436,7 @@ _Collection of Uplink Sets_
 
 * [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUplinkSet)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -396,6 +469,208 @@ Get the 'Production Networks' Uplink Set that is associated with 'Encl1-LI' Logi
 
             
             
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+Get-HPOVUplinkSet
+
+#### SYNOPSIS
+
+Retreive Uplink Set resource(s).
+
+#### SYNTAX
+
+<pre><code>Get-HPOVUplinkSet  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVUplinkSet  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  The cmdlet will only display provisioned Uplink Sets that are members of a Logical Interconnect resource.  To view Uplink Sets of a Logical Interconnect Group, use the Get-HPOVLogicalInterconnectGroup CMDLET.
+
+#### PARAMETERS
+
+
+`-name [<String>]`
+
+	Name of Uplink Set 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-liName [<String>]`
+
+	Name of the Logical Interconnect to show associated Uplink Set. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-type [<String>]`
+
+	Specify the Uplink Set Type to display.  Will display all Uplink Sets of the type provided.  Allowed values: 
+
+  
+ * Ethernet 
+ * FibreChannel 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-report [<SwitchParameter>]`
+
+	Generate a report of the defined Uplink Sets.  Includes Uplink Set type, networks, redundancy report, and assigned uplink ports. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+Single Uplink Set
+
+ 
+_System.Array_
+
+Multiple Uplink Sets
+
+ 
+_Collection of Uplink Sets_
+
+#### RELATED LINKS
+
+* [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUplinkSet)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> $UplinkSets = Get-HPOVUplinkSet
+
+</pre>
+Get list of all Uplink Sets.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVUplinkSet -name "Production Networks"
+
+</pre>
+Get the 'Production Networks' Uplink Set(s).
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> Get-HPOVUplinkSet -name "Production Networks" -report
+
+</pre>
+Get the 'Production Networks' Uplink Set(s), and generate a report.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> Get-HPOVUplinkSet -name "Production Networks" -liname "Encl1-LI" -report
+
+</pre>
+Get the 'Production Networks' Uplink Set that is associated with 'Encl1-LI' Logical Interconnect and generate a report.
+
+            
+            
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

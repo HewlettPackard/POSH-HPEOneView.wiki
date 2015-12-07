@@ -1,11 +1,9 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,7 +15,7 @@ Upload new SPP Baseline to appliance firmware repository.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVBaseline [-sppFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVBaseline  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +23,12 @@ This cmdlet provides the ability to upload a new SPP Baseline into the appliance
 
 #### PARAMETERS
 
-`-sppFile <String>`
 
-The full path and file name of the SPP file.  The function returns an error if the file path cannot be validated. 
+`-File <String>`
+
+	Aliases [-sppFile] 
+
+ The full path and file name of the SPP file.  The function returns an error if the file path cannot be validated. 
 
 
 <table>
@@ -51,6 +52,66 @@ The full path and file name of the SPP file.  The function returns an error if t
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
+
+`-Async [<SwitchParameter>]`
+
+	Specify to return asyncronous task after file upload has completed. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection [<Array>]`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>${Global:ConnectedSessions} </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
  `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
@@ -63,24 +124,28 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-The progress of uploading the file to the appliance, and completion result.
+The progress of uploading the file to the appliance, and in-progress or completion result.
 
 
 #### RELATED LINKS
 
-* [Get-HPOVSppFile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSppFile)
+* [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVBaseline) 
+* [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Restore-HPOVCustomBaseline) 
+* [Remove-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVBaseline)
+
 
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Add-HPOVSppFile "C:\Users\me\Documents\SPP2012060B.2012_0525.1.iso"
+PS C:\> Add-HPOVBaseline "C:\Users\me\Documents\SPP2012060B.2012_0525.1.iso"
 
 </pre>
-Upload SPP ISO into appliance.
+Upload SPP ISO to all connected appliances.
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -99,7 +164,7 @@ Upload new SPP Baseline to appliance firmware repository.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVBaseline [-sppFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVBaseline  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -107,9 +172,10 @@ This cmdlet provides the ability to upload a new SPP Baseline into the appliance
 
 #### PARAMETERS
 
+
 `-sppFile <String>`
 
-The full path and file name of the SPP file.  The function returns an error if the file path cannot be validated. 
+	The full path and file name of the SPP file.  The function returns an error if the file path cannot be validated. 
 
 
 <table>
@@ -133,6 +199,7 @@ The full path and file name of the SPP file.  The function returns an error if t
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
+
  `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
@@ -152,6 +219,7 @@ The progress of uploading the file to the appliance, and completion result.
 
 * [Get-HPOVSppFile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSppFile)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -163,6 +231,7 @@ Upload SPP ISO into appliance.
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

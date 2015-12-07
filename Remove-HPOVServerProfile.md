@@ -1,0 +1,227 @@
+<a name="top"></a>
+#### <a href="#200">Library Version 2.00</a>
+
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
+
+#### NAME
+
+Remove-HPOVServerProfile
+
+#### SYNOPSIS
+
+Delete profile(s).
+
+#### SYNTAX
+
+<pre><code>Remove-HPOVServerProfile  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Delete one or multiple profiles.
+
+#### PARAMETERS
+
+
+`-profile <Object>`
+
+	The server profile object(s), name(s) or URI(s) to be removed. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection [<Array>]`
+
+	Aliases [-appliance] 
+
+ The name of the appliance or list of appliances to execute the command against. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>${Global:ConnectedSessions} </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-force [<SwitchParameter>]`
+
+	Set to force-delete the profile.   
+
+ For example, force-remove will successfully remove the profile,  
+ even when connectivity has been lost to the server or enclosure. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-WhatIf [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Confirm [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Server Profile resource object
+
+#### OUTPUTS
+
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
+
+A task resource that can be monitored for status of the profile deletion.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
+* [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVServer) 
+* [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerProfile) 
+* [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfile) 
+* [New-HPOVServerProfileAssign] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfileAssign) 
+* [Copy-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Copy-HPOVServerProfile) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> $task = Remove-HPOVServerProfile -profile "Profile6"
+PS C:\> Wait-HPOVTaskComplete $task.uri
+                        
+
+</pre>
+Remove the profile specifed by name. Wait for remove to complete.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> $profile = Get-HPOVServerProfile -name "Profile2"
+PS C:\> Remove-HPOVServerProfile $profile -confirm:$false
+    
+
+</pre>
+Remove the profile specifed by $profile. Disable confirmation prompt.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> Get-HPOVServerProfile | Remove-HPOVServerProfile
+
+</pre>
+Search for all profiles and remove them from appliance.
+
+            
+            
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+

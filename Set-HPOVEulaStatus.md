@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,7 +16,7 @@ Accept the EULA and set support access for the specified appliance.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVEulaStatus [-supportAccess] &lt;String&gt; [[-appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVEulaStatus  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +24,10 @@ Accept the EULA and set support access for the specified appliance.
 
 #### PARAMETERS
 
-`-supportAccess <String>`
 
-Set to 'yes' to allow HP suport access to the appliance, otherwise set to 'no'. 
+`-Appliance <String>`
+
+	The FQDN or IP Address of an HPE OneView appliance must be provided. 
 
 
 <table>
@@ -51,9 +51,10 @@ Set to 'yes' to allow HP suport access to the appliance, otherwise set to 'no'.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-appliance [<String>]`
 
-The hostname or IP address of the HP OneView appliance. If not specified, a connection must already be established with Connect-HPOVMgmt. 
+`-SupportAccess <String>`
+
+	Set to 'yes' to allow HP suport access to the appliance, otherwise set to 'no'. 
 
 
 <table>
@@ -63,7 +64,7 @@ The hostname or IP address of the HP OneView appliance. If not specified, a conn
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>false</td></tr>
+<td>true</td></tr>
 <tr>
 <td>Position?</td>
 <td>2</td></tr>
@@ -76,6 +77,7 @@ The hostname or IP address of the HP OneView appliance. If not specified, a conn
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -97,19 +99,19 @@ Version and current support access state.
 * [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEulaStatus) 
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Connect-HPOVMgmt appliance.contoso.com administrator MyPassw0rd
-PS C:\> Set-HPOVEulaStatus -supportAccess "yes"
-
+PS C:\> Set-HPOVEulaStatus -Appliance appliance.contoso.com -supportAccess "yes"
 
 </pre>
 Connects to a specific appliance, accepting the EULA and enable Support Access.
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -128,7 +130,7 @@ Accept the EULA and set support access for the specified appliance.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVEulaStatus [-supportAccess] &lt;String&gt; [[-appliance] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVEulaStatus  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -136,9 +138,10 @@ Accept the EULA and set support access for the specified appliance.
 
 #### PARAMETERS
 
+
 `-supportAccess <String>`
 
-Set to 'yes' to allow HP suport access to the appliance, otherwise set to 'no'. 
+	Set to 'yes' to allow HP suport access to the appliance, otherwise set to 'no'. 
 
 
 <table>
@@ -162,9 +165,10 @@ Set to 'yes' to allow HP suport access to the appliance, otherwise set to 'no'.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-appliance [<String>]`
 
-The hostname or IP address of the HP OneView appliance. If not specified, a connection must already be established with Connect-HPOVMgmt. 
+`-appliance [<String>]`
+
+	The hostname or IP address of the HP OneView appliance. If not specified, a connection must already be established with Connect-HPOVMgmt. 
 
 
 <table>
@@ -188,6 +192,7 @@ The hostname or IP address of the HP OneView appliance. If not specified, a conn
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
+
  `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
@@ -208,6 +213,7 @@ Version and current support access state.
 * [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEulaStatus) 
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -221,6 +227,123 @@ Connects to a specific appliance, accepting the EULA and enable Support Access.
 
             
             
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+Set-HPOVEulaStatus
+
+#### SYNOPSIS
+
+Accept the EULA and set support access for the specified appliance.
+
+#### SYNTAX
+
+<pre><code>Set-HPOVEulaStatus  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Accept the EULA and set support access for the specified appliance.
+
+#### PARAMETERS
+
+
+`-supportAccess <String>`
+
+	Set to 'yes' to allow HP suport access to the appliance, otherwise set to 'no'. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-appliance [<String>]`
+
+	The hostname or IP address of the HP OneView appliance. If not specified, a connection must already be established with Connect-HPOVMgmt. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+Version and current support access state.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEulaStatus) 
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Connect-HPOVMgmt appliance.contoso.com administrator MyPassw0rd
+PS C:\> Set-HPOVEulaStatus -supportAccess "yes"
+
+
+</pre>
+Connects to a specific appliance, accepting the EULA and enable Support Access.
+
+            
+            
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

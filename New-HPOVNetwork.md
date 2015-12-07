@@ -1,11 +1,10 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+#### <a href="#110">Library Version 1.10</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,13 +16,15 @@ Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
 #### SYNTAX
 
-<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanId] &lt;Int32&gt; [[-VLANType] &lt;String&gt;] [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanRange] &lt;String&gt; [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-type] &lt;String&gt; [[-fcUplinkBandwidth] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-fabricType] &lt;String&gt;] [[-managedSan] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVNetwork [-importFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -31,11 +32,12 @@ Create a new network resource, including its default connection type.  Network d
 
 #### PARAMETERS
 
+
 `-Name <String>`
 
-Required object to provide a display name for the network being created. 
+	Required object to provide a display name for the network being created. 
 
- If specifying the -VlanRange parameter, this will become the Nework Name Prefix (i.e. 'VLAN' will become 'VLAN-[vlanid]'.) 
+    If specifying the -VlanRange parameter, this will become the Nework Name Prefix (i.e. 'VLAN' will become 'VLAN-[vlanid]'.) 
 
 
 <table>
@@ -59,9 +61,16 @@ Required object to provide a display name for the network being created.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-type [<String>]`
 
- 
+`-type [<String>]`
+
+	Required value that specifies the type of Network Resource to create.  Allowed values are: 
+
+  
+    * Ethernet 
+    * FC 
+    * FibreChannel 
+    * FCoE 
 
 
 <table>
@@ -74,7 +83,7 @@ Required object to provide a display name for the network being created.
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>named</td></tr>
+<td>2</td></tr>
 <tr>
 <td>Default value</td>
 <td>Ethernet </td></tr>
@@ -85,9 +94,10 @@ Required object to provide a display name for the network being created.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-vlanId <Int32>`
 
-The Virtual LAN (VLAN) identification number assigned to the network. The VLAN ID must be unique. The VLAN ID cannot be changed once the network has been created. 
+`-vlanId <Int32>`
+
+	The Virtual LAN (VLAN) identification number assigned to the network. The VLAN ID must be unique. The VLAN ID cannot be changed once the network has been created. 
 
 
 <table>
@@ -100,7 +110,7 @@ The Virtual LAN (VLAN) identification number assigned to the network. The VLAN I
 <td>true</td></tr>
 <tr>
 <td>Position?</td>
-<td>2</td></tr>
+<td>3</td></tr>
 <tr>
 <td>Default value</td>
 <td>0 </td></tr>
@@ -111,9 +121,10 @@ The Virtual LAN (VLAN) identification number assigned to the network. The VLAN I
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-vlanRange <String>`
 
-VLAN Range of networks to create.  Can be consecutive, non-consecutive or a combination of both. 
+`-vlanRange <String>`
+
+	VLAN Range of networks to create.  Can be consecutive, non-consecutive or a combination of both. 
 
   
  e.g. -VLANRange "10-90,94,96,200-210" 
@@ -140,9 +151,10 @@ VLAN Range of networks to create.  Can be consecutive, non-consecutive or a comb
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-VLANType [<String>]`
 
-The type of VLAN configuration for the Ethernet Network.  This setting is only applicable for the Uplink Set configuration, and not the Network Set it could be assigned to.  Accepted values are  
+`-VLANType [<String>]`
+
+	The type of VLAN configuration for the Ethernet Network.  This setting is only applicable for the Uplink Set configuration, and not the Network Set it could be assigned to.  Accepted values are  
 
   
  * Tagged 
@@ -162,7 +174,7 @@ The type of VLAN configuration for the Ethernet Network.  This setting is only a
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>3</td></tr>
+<td>4</td></tr>
 <tr>
 <td>Default value</td>
 <td>Tagged </td></tr>
@@ -173,9 +185,10 @@ The type of VLAN configuration for the Ethernet Network.  This setting is only a
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-purpose [<String>]`
 
-A description of the network's role within the logical interconnect.  Accepted values in string format are: 
+`-purpose [<String>]`
+
+	A description of the network's role within the logical interconnect.  Accepted values in string format are: 
 
   
  * General 
@@ -205,9 +218,10 @@ A description of the network's role within the logical interconnect.  Accepted v
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-smartLink [<Boolean>]`
 
-Optional.  Default value is TRUE. 
+`-smartLink [<Boolean>]`
+
+	Default value is TRUE. 
 
 
 <table>
@@ -231,9 +245,10 @@ Optional.  Default value is TRUE.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-privateNetwork [<Boolean>]`
 
-Optional.  Default value is FALSE. 
+`-privateNetwork [<Boolean>]`
+
+	Default value is FALSE. 
 
 
 <table>
@@ -257,35 +272,10 @@ Optional.  Default value is FALSE.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-fcUplinkBandwidth [<String>]`
 
-[DEPRICATED FEATURE, NOW PART OF NEW-HPOVUPLINKSET] 
+`-typicalBandwidth [<Int32>]`
 
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-typicalBandwidth [<Int32>]`
-
-Optional.  Preferred amount of bandwidth to assign, specified in Mbps.  Default value is 2500. 
+	Preferred amount of bandwidth to assign, specified in Mbps.  Default value is 2500. 
 
 
 <table>
@@ -309,9 +299,10 @@ Optional.  Preferred amount of bandwidth to assign, specified in Mbps.  Default 
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-maximumBandwidth [<Int32>]`
 
-Optional.  Maximum amount of bandwidth to assign, specified in Mbps.  Default value is 10000. 
+`-maximumBandwidth [<Int32>]`
+
+	Maximum amount of bandwidth to assign, specified in Mbps.  Default value is 10000. 
 
 
 <table>
@@ -335,9 +326,10 @@ Optional.  Maximum amount of bandwidth to assign, specified in Mbps.  Default va
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-linkStabilityTime [<Int32>]`
 
-Optional.  The time in seconds the appliance waits before reconnecting to a link that was previously offline (Login redistribution). This interval prevents connection loss due to reconnecting to a link that is unstable (going online and offline repeatedly). 
+`-linkStabilityTime [<Int32>]`
+
+	The time in seconds the appliance waits before reconnecting to a link that was previously offline (Login redistribution). This interval prevents connection loss due to reconnecting to a link that is unstable (going online and offline repeatedly). 
 
 
 <table>
@@ -361,13 +353,14 @@ Optional.  The time in seconds the appliance waits before reconnecting to a link
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-autoLoginRedistribution [<Boolean>]`
 
-Optional. Used for login balancing when logins are not distributed evenly over the Fibre Channel links (for example, when an uplink that was down becomes available). 
+`-autoLoginRedistribution [<Boolean>]`
+
+	Used for login balancing when logins are not distributed evenly over the Fibre Channel links (for example, when an uplink that was down becomes available). 
 
   
- True: Login redistribution is initiated automatically when the link stability time expires. 
- False: Login redistribution must be initiated manually. 
+    True: Login redistribution is initiated automatically when the link stability time expires. 
+    False: Login redistribution must be initiated manually. 
 
 
 <table>
@@ -391,9 +384,10 @@ Optional. Used for login balancing when logins are not distributed evenly over t
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-fabricType [<String>]`
 
-Optional.  Valid values are DirectAttach and FabricAttach. Defaults to FabricAttach 
+`-fabricType [<String>]`
+
+	Valid values are DirectAttach and FabricAttach. Defaults to FabricAttach 
 
 
 <table>
@@ -417,9 +411,39 @@ Optional.  Valid values are DirectAttach and FabricAttach. Defaults to FabricAtt
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-managedSan [<Object>]`
 
-Optional.  Managed SAN Name or URI. 
+`-managedSan [<Object>]`
+
+	Managed SAN Name or URI. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>4</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection [<Object>]`
+
+	Aliases [-Appliance] 
+
+ The Appliance Connection Object or Name (must match the Hostname used in Connect-HPOVMgmt) to create the network resource on.  If omitted, the Network resource will be created on all connected Appliances. 
 
 
 <table>
@@ -435,17 +459,18 @@ Optional.  Managed SAN Name or URI.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByValue)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-importFile <String>`
 
-Optional.  Full path and file name of a JSON formatted input file containing network definitions. 
+`-importFile <String>`
+
+	Full path and file name of a JSON formatted input file containing network definitions. 
 
 
 <table>
@@ -469,6 +494,7 @@ Optional.  Full path and file name of a JSON formatted input file containing net
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
+
  `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
@@ -477,7 +503,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Management.Automation.PSCustomObject_
 
-    ManagedSan resource object to be assigned to a Fibre Channel Network.
+       ManagedSan resource object to be assigned to a Fibre Channel Network.
 
 #### OUTPUTS
 
@@ -492,6 +518,7 @@ A custom status object or array of objects containing the following PsCustomObje
 * [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVNetwork) 
 * [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVNetwork)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -499,16 +526,33 @@ A custom status object or array of objects containing the following PsCustomObje
 PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500
 
 </pre>
-Creates new Ethernet Network type, with "MyNetwork1" name, VLAN ID 100, and specifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s.
+Creates new Ethernet Network type, with "MyNetwork1" name, VLAN ID 100, and specifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s.  Network will be created on all connected appliances.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500 -Appliance MyAppliance
+
+</pre>
+Creates new Ethernet Network type, with "MyNetwork1" name, VLAN ID 100, an dspecifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s to be created on 'MyAppliance'
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $Connection1 = Connect-HPOVMgmt MyAppliance1.domain.local Administrator MyPassword
+PS C:\> $Connection2 = Connect-HPOVMgmt MyAppliance2.domain.local Administrator MyPassword
+PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500 -Appliance $Connection1,$Connection2
+
+
+</pre>
+   Creates new Ethernet Network type, with 'MyNetwork1' name, VLAN ID 100, an dspecifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s to be created on 'MyAppliance1' and 'MyAppliance2' using the connection objects.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_" -vlanid $_ }
 
 </pre>
 Create multiple Ethernet Networks.
  
-<pre>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-A" -vlanid $_ }
 PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-B" -vlanid $_ }
@@ -517,7 +561,7 @@ PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-B"
 </pre>
 Create Ethernet Networks for an Active/Active configuration.
  
-<pre>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 6 --------------------------
         
 PS C:\> New-HPOVNetwork -name "VLAN A Side" -vlanRange "10,20,30,40,50,60"
 PS C:\> New-HPOVNetwork -name "VLAN B Side" -VlanRange "10,20,30,40,50,60"
@@ -526,21 +570,21 @@ PS C:\> New-HPOVNetwork -name "VLAN B Side" -VlanRange "10,20,30,40,50,60"
 </pre>
 Create Ethernet Networks for an Active/Active configuration using the -VlanRange parameter.
  
-<pre>-------------------------- EXAMPLE 5 --------------------------
+<pre>-------------------------- EXAMPLE 7 --------------------------
         
 PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000
 
 </pre>
 Creates a new FC network type, called 'Fabric A' and preferred bandwidth is 2Gb/s and max is 4Gb/s.
  
-<pre>-------------------------- EXAMPLE 6 --------------------------
+<pre>-------------------------- EXAMPLE 8 --------------------------
         
 PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000 -fabricType FabricAttach -managedSAN Fabric_A
 
 </pre>
 Creates a new FC network type, called 'Fabric A', preferred bandwidth is 2Gb/s and max is 4Gb/s, and is associated with a Managed SAN Fabric.
  
-<pre>-------------------------- EXAMPLE 7 --------------------------
+<pre>-------------------------- EXAMPLE 9 --------------------------
         
 PS C:\> New-HPOVNetwork -importFile "c:\OneViewInput\myNewNets.json"
 
@@ -549,6 +593,7 @@ Creates the network(s) defined in the input file myNewNets.json
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -567,13 +612,13 @@ Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
 #### SYNTAX
 
-<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanId] &lt;Int32&gt; [[-VLANType] &lt;String&gt;] [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanRange] &lt;String&gt; [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-type] &lt;String&gt; [[-fcUplinkBandwidth] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-fabricType] &lt;String&gt;] [[-managedSan] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVNetwork [-importFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -581,9 +626,10 @@ Create a new network resource, including its default connection type.  Network d
 
 #### PARAMETERS
 
+
 `-Name <String>`
 
-Required object to provide a display name for the network being created. 
+	Required object to provide a display name for the network being created. 
 
  If specifying the -VlanRange parameter, this will become the Nework Name Prefix (i.e. 'VLAN' will become 'VLAN-[vlanid]'.) 
 
@@ -609,9 +655,10 @@ Required object to provide a display name for the network being created.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-type [<String>]`
 
-Required value that specifies the type of Network Resource to create.  Allowed values are: 
+`-type [<String>]`
+
+	Required value that specifies the type of Network Resource to create.  Allowed values are: 
 
   
     * Ethernet 
@@ -641,9 +688,10 @@ Required value that specifies the type of Network Resource to create.  Allowed v
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-vlanId <Int32>`
 
-The Virtual LAN (VLAN) identification number assigned to the network. The VLAN ID must be unique. The VLAN ID cannot be changed once the network has been created. 
+`-vlanId <Int32>`
+
+	The Virtual LAN (VLAN) identification number assigned to the network. The VLAN ID must be unique. The VLAN ID cannot be changed once the network has been created. 
 
 
 <table>
@@ -667,9 +715,10 @@ The Virtual LAN (VLAN) identification number assigned to the network. The VLAN I
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-vlanRange <String>`
 
-VLAN Range of networks to create.  Can be consecutive, non-consecutive or a combination of both. 
+`-vlanRange <String>`
+
+	VLAN Range of networks to create.  Can be consecutive, non-consecutive or a combination of both. 
 
   
  e.g. -VLANRange "10-90,94,96,200-210" 
@@ -696,9 +745,10 @@ VLAN Range of networks to create.  Can be consecutive, non-consecutive or a comb
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-VLANType [<String>]`
 
-The type of VLAN configuration for the Ethernet Network.  This setting is only applicable for the Uplink Set configuration, and not the Network Set it could be assigned to.  Accepted values are  
+`-VLANType [<String>]`
+
+	The type of VLAN configuration for the Ethernet Network.  This setting is only applicable for the Uplink Set configuration, and not the Network Set it could be assigned to.  Accepted values are  
 
   
  * Tagged 
@@ -729,9 +779,10 @@ The type of VLAN configuration for the Ethernet Network.  This setting is only a
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-purpose [<String>]`
 
-A description of the network's role within the logical interconnect.  Accepted values in string format are: 
+`-purpose [<String>]`
+
+	A description of the network's role within the logical interconnect.  Accepted values in string format are: 
 
   
  * General 
@@ -761,9 +812,10 @@ A description of the network's role within the logical interconnect.  Accepted v
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-smartLink [<Boolean>]`
 
-Optional.  Default value is TRUE. 
+`-smartLink [<Boolean>]`
+
+	Optional.  Default value is TRUE. 
 
 
 <table>
@@ -787,9 +839,10 @@ Optional.  Default value is TRUE.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-privateNetwork [<Boolean>]`
 
-Optional.  Default value is FALSE. 
+`-privateNetwork [<Boolean>]`
+
+	Optional.  Default value is FALSE. 
 
 
 <table>
@@ -813,9 +866,10 @@ Optional.  Default value is FALSE.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-fcUplinkBandwidth [<String>]`
 
-[DEPRICATED FEATURE, NOW PART OF NEW-HPOVUPLINKSET] 
+`-fcUplinkBandwidth [<String>]`
+
+	[DEPRICATED FEATURE, NOW PART OF NEW-HPOVUPLINKSET] 
 
 
 <table>
@@ -839,9 +893,10 @@ Optional.  Default value is FALSE.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-typicalBandwidth [<Int32>]`
 
-Optional.  Preferred amount of bandwidth to assign, specified in Mbps.  Default value is 2500. 
+`-typicalBandwidth [<Int32>]`
+
+	Optional.  Preferred amount of bandwidth to assign, specified in Mbps.  Default value is 2500. 
 
 
 <table>
@@ -865,9 +920,10 @@ Optional.  Preferred amount of bandwidth to assign, specified in Mbps.  Default 
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-maximumBandwidth [<Int32>]`
 
-Optional.  Maximum amount of bandwidth to assign, specified in Mbps.  Default value is 10000. 
+`-maximumBandwidth [<Int32>]`
+
+	Optional.  Maximum amount of bandwidth to assign, specified in Mbps.  Default value is 10000. 
 
 
 <table>
@@ -891,9 +947,10 @@ Optional.  Maximum amount of bandwidth to assign, specified in Mbps.  Default va
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-linkStabilityTime [<Int32>]`
 
-Optional.  The time in seconds the appliance waits before reconnecting to a link that was previously offline (Login redistribution). This interval prevents connection loss due to reconnecting to a link that is unstable (going online and offline repeatedly). 
+`-linkStabilityTime [<Int32>]`
+
+	Optional.  The time in seconds the appliance waits before reconnecting to a link that was previously offline (Login redistribution). This interval prevents connection loss due to reconnecting to a link that is unstable (going online and offline repeatedly). 
 
 
 <table>
@@ -917,9 +974,10 @@ Optional.  The time in seconds the appliance waits before reconnecting to a link
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-autoLoginRedistribution [<Boolean>]`
 
-Optional. Used for login balancing when logins are not distributed evenly over the Fibre Channel links (for example, when an uplink that was down becomes available). 
+`-autoLoginRedistribution [<Boolean>]`
+
+	Optional. Used for login balancing when logins are not distributed evenly over the Fibre Channel links (for example, when an uplink that was down becomes available). 
 
   
  True: Login redistribution is initiated automatically when the link stability time expires. 
@@ -947,9 +1005,10 @@ Optional. Used for login balancing when logins are not distributed evenly over t
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-fabricType [<String>]`
 
-Optional.  Valid values are DirectAttach and FabricAttach. Defaults to FabricAttach 
+`-fabricType [<String>]`
+
+	Optional.  Valid values are DirectAttach and FabricAttach. Defaults to FabricAttach 
 
 
 <table>
@@ -973,9 +1032,10 @@ Optional.  Valid values are DirectAttach and FabricAttach. Defaults to FabricAtt
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-managedSan [<Object>]`
 
-Optional.  Managed SAN Name or URI. 
+`-managedSan [<Object>]`
+
+	Optional.  Managed SAN Name or URI. 
 
 
 <table>
@@ -999,9 +1059,10 @@ Optional.  Managed SAN Name or URI.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-importFile <String>`
 
-Optional.  Full path and file name of a JSON formatted input file containing network definitions. 
+`-importFile <String>`
+
+	Optional.  Full path and file name of a JSON formatted input file containing network definitions. 
 
 
 <table>
@@ -1025,6 +1086,7 @@ Optional.  Full path and file name of a JSON formatted input file containing net
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
+
  `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
@@ -1047,6 +1109,7 @@ A custom status object or array of objects containing the following PsCustomObje
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
 * [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVNetwork) 
 * [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVNetwork)
+
 
 #### EXAMPLES
         
@@ -1105,6 +1168,576 @@ Creates the network(s) defined in the input file myNewNets.json
 
             
             
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
+
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
+
+#### NAME
+
+New-HPOVNetwork
+
+#### SYNOPSIS
+
+Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
+
+#### SYNTAX
+
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Create a new network resource, including its default connection type.  Network definitions can be supplied as direct CmdLet parameters or as input from a file containing the network definition in JSON format.
+
+#### PARAMETERS
+
+
+`-Name <String>`
+
+	Required object to provide a display name for the network being created. 
+
+ If specifying the -VlanRange parameter, this will become the Nework Name Prefix (i.e. 'VLAN' will become 'VLAN-[vlanid]'.) 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-type [<String>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>Ethernet </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-vlanId <Int32>`
+
+	The Virtual LAN (VLAN) identification number assigned to the network. The VLAN ID must be unique. The VLAN ID cannot be changed once the network has been created. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>0 </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-vlanRange <String>`
+
+	VLAN Range of networks to create.  Can be consecutive, non-consecutive or a combination of both. 
+
+  
+ e.g. -VLANRange "10-90,94,96,200-210" 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-VLANType [<String>]`
+
+	The type of VLAN configuration for the Ethernet Network.  This setting is only applicable for the Uplink Set configuration, and not the Network Set it could be assigned to.  Accepted values are  
+
+  
+ * Tagged 
+ * Tunnel 
+ * Access 
+  
+ Default value is Tagged. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>Tagged </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-purpose [<String>]`
+
+	A description of the network's role within the logical interconnect.  Accepted values in string format are: 
+
+  
+ * General 
+ * Management 
+ * VMMigration 
+ * FaultTolerance 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>General </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-smartLink [<Boolean>]`
+
+	Optional.  Default value is TRUE. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>True </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-privateNetwork [<Boolean>]`
+
+	Optional.  Default value is FALSE. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-fcUplinkBandwidth [<String>]`
+
+	[DEPRICATED FEATURE, NOW PART OF NEW-HPOVUPLINKSET] 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-typicalBandwidth [<Int32>]`
+
+	Optional.  Preferred amount of bandwidth to assign, specified in Mbps.  Default value is 2500. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>2500 </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-maximumBandwidth [<Int32>]`
+
+	Optional.  Maximum amount of bandwidth to assign, specified in Mbps.  Default value is 10000. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>10000 </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-linkStabilityTime [<Int32>]`
+
+	Optional.  The time in seconds the appliance waits before reconnecting to a link that was previously offline (Login redistribution). This interval prevents connection loss due to reconnecting to a link that is unstable (going online and offline repeatedly). 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>30 </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-autoLoginRedistribution [<Boolean>]`
+
+	Optional. Used for login balancing when logins are not distributed evenly over the Fibre Channel links (for example, when an uplink that was down becomes available). 
+
+  
+ True: Login redistribution is initiated automatically when the link stability time expires. 
+ False: Login redistribution must be initiated manually. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-fabricType [<String>]`
+
+	Optional.  Valid values are DirectAttach and FabricAttach. Defaults to FabricAttach 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>FabricAttach </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-managedSan [<Object>]`
+
+	Optional.  Managed SAN Name or URI. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-importFile <String>`
+
+	Optional.  Full path and file name of a JSON formatted input file containing network definitions. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    ManagedSan resource object to be assigned to a Fibre Channel Network.
+
+#### OUTPUTS
+
+_System.Array_
+
+A custom status object or array of objects containing the following PsCustomObject keys:
+
+
+#### RELATED LINKS
+
+* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
+* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVNetwork) 
+* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVNetwork)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500
+
+</pre>
+Creates new Ethernet Network type, with "MyNetwork1" name, VLAN ID 100, and specifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_" -vlanid $_ }
+
+</pre>
+Create multiple Ethernet Networks.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-A" -vlanid $_ }
+PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-B" -vlanid $_ }
+
+
+</pre>
+Create Ethernet Networks for an Active/Active configuration.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> New-HPOVNetwork -name "VLAN A Side" -vlanRange "10,20,30,40,50,60"
+PS C:\> New-HPOVNetwork -name "VLAN B Side" -VlanRange "10,20,30,40,50,60"
+
+
+</pre>
+Create Ethernet Networks for an Active/Active configuration using the -VlanRange parameter.
+ 
+<pre>-------------------------- EXAMPLE 5 --------------------------
+        
+PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000
+
+</pre>
+Creates a new FC network type, called 'Fabric A' and preferred bandwidth is 2Gb/s and max is 4Gb/s.
+ 
+<pre>-------------------------- EXAMPLE 6 --------------------------
+        
+PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000 -fabricType FabricAttach -managedSAN Fabric_A
+
+</pre>
+Creates a new FC network type, called 'Fabric A', preferred bandwidth is 2Gb/s and max is 4Gb/s, and is associated with a Managed SAN Fabric.
+ 
+<pre>-------------------------- EXAMPLE 7 --------------------------
+        
+PS C:\> New-HPOVNetwork -importFile "c:\OneViewInput\myNewNets.json"
+
+</pre>
+Creates the network(s) defined in the input file myNewNets.json
+
+            
+            
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

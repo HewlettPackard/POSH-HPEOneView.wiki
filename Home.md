@@ -8,10 +8,16 @@ This PowerShell module provides access into the HP OneView REST API with CMDLETs
 
 This PowerShell module requires the following minimum versions:
 
-Table 1. Requirements | Version
----------------------|-----
-Windows Management Framework (WMF) |     3.0
-.Net Client Framework |     4.0
+**Table 1. Requirements**
+
+Library | Components | Version
+--------|---------------------|-----
+HPE OneView 1.10|Windows Management Framework (WMF) |     3.0
+HPE OneView 1.10|.Net Client Framework |     4.0
+HPE OneView 1.20|Windows Management Framework (WMF) |     3.0
+HPE OneView 1.20|.Net Client Framework |     4.0
+HPE OneView 2.00|Windows Management Framework (WMF) |     4.0
+HPE OneView 2.00|.Net Client Framework |     4.6
 
 **NOTE:**  We have tested this module with Windows Management Framework 4 that ships with Windows 8.1/8.1 Update and have found no issues.
 

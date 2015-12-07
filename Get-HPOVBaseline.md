@@ -1,11 +1,9 @@
-
 <a name="top"></a>
-
-#### <a href="#110">Library Version 1.10</a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
 
-<a name="110"></a>
-### <u>HP OneView 110 Library</u>
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
 
 #### NAME
 
@@ -17,9 +15,11 @@ Retrieve available SPP Baseline information.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVBaseline [[-isoFileName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Get-HPOVBaseline  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVBaseline [[-SppName] &lt;String&gt;] [[-version] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVBaseline  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Get-HPOVBaseline  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -27,35 +27,10 @@ Retrieves the list of SPPs that have been uploaded to the appliance, and their d
 
 #### PARAMETERS
 
-`-isoFileName [<String>]`
 
-Optional.  The ISO file name of an SPP. 
+`-fFileName [<String>]`
 
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>1</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
- `-SppName [<String>]`
-
-Optional.  The SPP/Baseline Name. 
+	 
 
 
 <table>
@@ -79,9 +54,37 @@ Optional.  The SPP/Baseline Name.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-version [<String>]`
 
-Optional.  If multiple SPP/Baselines with the same name exist, use the Version parameter to filter to the specific SPP/Baseline version. 
+`-SppName [<String>]`
+
+	The SPP/Baseline Name. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Version [<String>]`
+
+	If multiple SPP/Baselines with the same name exist, use the Version parameter to filter to the specific SPP/Baseline version. 
 
 
 <table>
@@ -105,9 +108,42 @@ Optional.  If multiple SPP/Baselines with the same name exist, use the Version p
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-List [<SwitchParameter>]`
 
- 
+`-HotfixesOnly [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection [<Array>]`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} 
 
 
 <table>
@@ -123,13 +159,14 @@ Optional.  If multiple SPP/Baselines with the same name exist, use the Version p
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>False </td></tr>
+<td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -143,19 +180,22 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]_
 
-      Single SPP resource object
+Single SPP resource object
 
  
 _System.Array (HPOneView.Appliance.Baseline)_
 
-      Multiple SPP resource objects
+Multiple SPP resource objects
 
  
 _The firmware-baseline object or collection of firmware-baseline objects if no sppFile is provided in the command._
 
 #### RELATED LINKS
 
-* [Add-HPOVSppFile] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSppFile)
+* [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVBaseline) 
+* [Remove-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVBaseline) 
+* [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Restore-HPOVCustomBaseline)
+
 
 #### EXAMPLES
         
@@ -168,20 +208,21 @@ Retrieves all SPP objects from the appliance and stores them in the sppCollectio
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> $sppObject = Get-HPOVSppFIle SPP2012060B.2012_0525.1.iso
+PS C:\> $sppObject = Get-HPOVBaseline SPP2012060B.2012_0525.1.iso
 
 </pre>
 Retrieves an SPP object with the filename SPP2012060B.2012_0525.1.iso
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
-PS C:\> $sppObject = Get-HPOVSppFIle -SppName "HP Service Pack for ProLiant"
+PS C:\> $sppObject = Get-HPOVBaseline -SppName "HP Service Pack for ProLiant"
 
 </pre>
 Retrieves an SPP object with the SPP Name 'HP Service Pack for ProLiant'
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
@@ -200,9 +241,9 @@ Retrieve available SPP Baseline information.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVBaseline [[-isoFileName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Get-HPOVBaseline  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVBaseline [[-SppName] &lt;String&gt;] [[-version] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVBaseline  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -210,9 +251,10 @@ Retrieves the list of SPPs that have been uploaded to the appliance, and their d
 
 #### PARAMETERS
 
+
 `-isoFileName [<String>]`
 
-Optional.  The ISO file name of an SPP. 
+	Optional.  The ISO file name of an SPP. 
 
 
 <table>
@@ -236,9 +278,10 @@ Optional.  The ISO file name of an SPP.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-SppName [<String>]`
 
-Optional.  The SPP/Baseline Name. 
+`-SppName [<String>]`
+
+	Optional.  The SPP/Baseline Name. 
 
 
 <table>
@@ -262,9 +305,10 @@ Optional.  The SPP/Baseline Name.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-version [<String>]`
 
-Optional.  If multiple SPP/Baselines with the same name exist, use the Version parameter to filter to the specific SPP/Baseline version. 
+`-version [<String>]`
+
+	Optional.  If multiple SPP/Baselines with the same name exist, use the Version parameter to filter to the specific SPP/Baseline version. 
 
 
 <table>
@@ -288,9 +332,10 @@ Optional.  If multiple SPP/Baselines with the same name exist, use the Version p
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-List [<SwitchParameter>]`
 
- 
+`-List [<SwitchParameter>]`
+
+	 
 
 
 <table>
@@ -313,6 +358,7 @@ Optional.  If multiple SPP/Baselines with the same name exist, use the Version p
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -340,6 +386,7 @@ _The firmware-baseline object or collection of firmware-baseline objects if no s
 
 * [Add-HPOVSppFile] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSppFile)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -365,6 +412,7 @@ Retrieves an SPP object with the SPP Name 'HP Service Pack for ProLiant'
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

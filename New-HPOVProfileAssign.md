@@ -1,7 +1,6 @@
 <a name="top"></a>
-
 #### <a href="#120">Library Version 1.20</a>
-            
+
 <a name="120"></a>
 ### <u>HP OneView 120 Library</u>
 
@@ -15,9 +14,9 @@ Unassign or Reassign an existing Server Profile.
 
 #### SYNTAX
 
-<pre><code>New-HPOVProfileAssign [-Profile] &lt;Object&gt; [-Server] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>New-HPOVProfileAssign  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVProfileAssign [-Profile] &lt;Object&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVProfileAssign  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +24,10 @@ This cmdlet is used to unassign or reassign an existing HP OneView Server Profil
 
 #### PARAMETERS
 
+
 `-Profile <Object>`
 
-The name of the server profile resource to modify assignment. 
+	The name of the server profile resource to modify assignment. 
 
 
 <table>
@@ -51,9 +51,10 @@ The name of the server profile resource to modify assignment.
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Server <Object>`
 
-The server hardware resource where the new profile is to be applied.  This is normally retrieved with a 'Get-HPOVServer' call, and the Server state property should be "NoProfileApplied".  Can also be the Server Hardware name or URI. 
+`-Server <Object>`
+
+	The server hardware resource where the new profile is to be applied.  This is normally retrieved with a 'Get-HPOVServer' call, and the Server state property should be "NoProfileApplied".  Can also be the Server Hardware name or URI. 
 
 
 <table>
@@ -77,9 +78,10 @@ The server hardware resource where the new profile is to be applied.  This is no
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-Unassigned [<SwitchParameter>]`
 
- 
+`-Unassigned [<SwitchParameter>]`
+
+	 
 
 
 <table>
@@ -102,6 +104,7 @@ The server hardware resource where the new profile is to be applied.  This is no
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -134,6 +137,7 @@ If successful returns a task resource which may be polled to follow the progress
 * [New-HPOVProfileAttachVolume] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVProfileAttachVolume) 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
 
+
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
@@ -154,6 +158,7 @@ Get 'Profile 1' Server Profile and unassign it, then wait for the async task to 
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

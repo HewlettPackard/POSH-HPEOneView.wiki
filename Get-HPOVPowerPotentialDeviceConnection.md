@@ -1,7 +1,6 @@
 <a name="top"></a>
-
 #### <a href="#120">Library Version 1.20</a>
-            
+
 <a name="120"></a>
 ### <u>HP OneView 120 Library</u>
 
@@ -15,7 +14,7 @@ Retrieve Power Device (mPDU/Rack PDU) Potentail Connections
 
 #### SYNTAX
 
-<pre><code>Get-HPOVPowerPotentialDeviceConnection [-powerDevice] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVPowerPotentialDeviceConnection  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -23,9 +22,10 @@ Obtain a collection of potential managed and unmanaged device power connections 
 
 #### PARAMETERS
 
+
 `-powerDevice <Object>`
 
-Aliases [-uri, -name] 
+	Aliases [-uri, -name] 
 
  The name of the power device resource.  Can provide Name, URI or Object. 
 
@@ -51,6 +51,7 @@ Aliases [-uri, -name]
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
+
  `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
@@ -73,6 +74,7 @@ Collection of matching potential power device connection objects.
 * [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 
 * [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVPowerDevice) 
 * [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPowerDevice)
+
 
 #### EXAMPLES
         
@@ -99,6 +101,7 @@ Return the potential power device connections for the "mPDU_A" power delivery de
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 

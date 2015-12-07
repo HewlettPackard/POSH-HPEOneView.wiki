@@ -1,7 +1,6 @@
 <a name="top"></a>
-
 #### <a href="#120">Library Version 1.20</a>
-            
+
 <a name="120"></a>
 ### <u>HP OneView 120 Library</u>
 
@@ -15,9 +14,9 @@ Display Interconnect Port Statistics.
 
 #### SYNTAX
 
-<pre><code>Show-HPOVPortStatistics [[-port] &lt;Object&gt;] [-interconnect] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code>Show-HPOVPortStatistics  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Show-HPOVPortStatistics [-port] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVPortStatistics  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +24,10 @@ This cmdlet will display the utilization (Format-Table view) or error (Format-Li
 
 #### PARAMETERS
 
+
 `-port [<Object>]`
 
-The name of the Interconnect Port ID (i.e. X1 or D5) to retrieve.  If no Port ID is provided, all Ports of the Interconnect will be returned. 
+	The name of the Interconnect Port ID (i.e. X1 or D5) to retrieve.  If no Port ID is provided, all Ports of the Interconnect will be returned. 
 
 
 <table>
@@ -51,9 +51,10 @@ The name of the Interconnect Port ID (i.e. X1 or D5) to retrieve.  If no Port ID
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
- `-interconnect <Object>`
 
-The Interconnect resource the Port ID is a member of. 
+`-interconnect <Object>`
+
+	The Interconnect resource the Port ID is a member of. 
 
 
 <table>
@@ -76,6 +77,7 @@ The Interconnect resource the Port ID is a member of.
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
+
 
  `<CommonParameters>`
 
@@ -109,6 +111,7 @@ Collection of multiple Interconnect Port statistics.
 * [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
 * [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnect) 
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect)
+
 
 #### EXAMPLES
         
@@ -208,6 +211,7 @@ Display all available ports of the provided Interconnect, using an Interconnect 
 
             
             
+
 ***
 <div align=right><a href="#Top">Top</a></div>
 
