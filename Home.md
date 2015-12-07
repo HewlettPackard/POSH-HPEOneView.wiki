@@ -25,11 +25,14 @@ The installer will verify if your system does not meet the minimum requirements,
 
 Once the package has been installed, you can launch the HP OneView CLI shotcut from your Start Menu. Or you can choose to import the module dynamically in your PowerShell runtime by simply calling
 
-Table 2. HP OneView POSH Library | Command
+**Table 2. Import Library Command**
+
+HPE OneView POSH Library | Command
 ---------------------|-----
 1.06 Library | import-module HPOneView 
 1.10 Library | import-module HPOneView.110
 1.20 Library | import-module HPOneView.120
+2.00 Library | import-module HPOneView.200
 
 There are 5 primary CMDLETs to interact with the HP OneView appliance:
 
