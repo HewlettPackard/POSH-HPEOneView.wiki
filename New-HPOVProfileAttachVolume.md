@@ -403,7 +403,14 @@ Get the 'Volume1' and 'SharedVolume1' Storage Volumes via the Get-HPOVStorageVol
 PS C:\> $attachVolume1 = Get-HPOVStoragePool CPG_R5_1 | New-HPOVProfileAttachVolume -volumeid 1 -name "PrivateVol1" -capacity 100
 
 </pre>
+Create an Ephemeral Private Volume from 'CPG_R5_1' Storage Pool, of 100GB in size.
+ 
+<pre>-------------------------- EXAMPLE 7 --------------------------
+        
+PS C:\> $attachVolume1 = Get-HPOVStoragePool CPG_R5_1 | New-HPOVProfileAttachVolume -volumeid 1 -name "PrivateVol1" -capacity 100 -permanent
 
+</pre>
+Create a non-Ephemeral, Private Volume from 'CPG_R5_1' Storage Pool, of 100GB in size.
 
             
             
