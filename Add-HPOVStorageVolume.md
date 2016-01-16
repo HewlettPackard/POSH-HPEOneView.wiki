@@ -16,6 +16,8 @@ Import an existing Storage Volume resource.
 
 #### SYNTAX
 
+<pre><code>Add-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre> 
+
 <pre><code>Add-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
@@ -56,7 +58,7 @@ This cmdlet will help add an existing storage volume that was provisioned on the
 
 	Aliases [-volid, -id, -wwn] 
 
-  The FC address of the volume to be imported.  Address must be in the following format: AA:BB:CC:DD:EE:AA:BB:CC 
+ The 128bit WWN FC address of the volume to be imported.  Address must be in the following format: AA:BB:CC:DD:EE:AA:BB:CC:DD:EE:AA:BB:CC:DD:EE:AA 
 
 
 <table>
@@ -81,7 +83,34 @@ This cmdlet will help add an existing storage volume that was provisioned on the
 <td>false</td></tr></tbody></table>
 
 
-`-volumeName <String>`
+`-StorageDeviceName <String>`
+
+	The Storage Systems' Device Name of the volume.  This can be found in either the 3PAR IMC, CLI or HPE SSMC by looking at the provisionined volume and copying the 'Name' property. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-VolumeName <String>`
 
 	Aliases [-name] 
 
@@ -110,7 +139,7 @@ This cmdlet will help add an existing storage volume that was provisioned on the
 <td>false</td></tr></tbody></table>
 
 
-`-description [<String>]`
+`-Description [<String>]`
 
 	Provide a description for the volume. 
 
@@ -137,7 +166,7 @@ This cmdlet will help add an existing storage volume that was provisioned on the
 <td>false</td></tr></tbody></table>
 
 
-`-shared [<SwitchParameter>]`
+`-Shared [<SwitchParameter>]`
 
 	Include this switch to mark the Storage Volume as a Shareable resource for shared volume access. 
 
@@ -161,6 +190,36 @@ This cmdlet will help add an existing storage volume that was provisioned on the
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection <Object>`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>

@@ -12,7 +12,7 @@ Update-HPOVEnclosure
 
 #### SYNOPSIS
 
-Update or Refresh a Logical Enclosure.
+Update or Refresh an enclosure.
 
 #### SYNTAX
 
@@ -22,7 +22,7 @@ Update or Refresh a Logical Enclosure.
 
 #### DESCRIPTION
 
-This cmdlet will update or refresh a Logical Enclosure.  A Refresh will instruct HPE OneView to go inventory the enclosure and update any missing management configurations. An Update will perform Logical Enclosure compliance remediation with the parent Enclosure Group.
+This cmdlet will update or refresh an enclosure.  An Enclosure Refresh will instruct HPE OneView to go inventory the enclosure and update any missing management configurations.
 
 Use the -Refresh switch for scenarios where adding an enclosure results in a warning or critical error when a BL server cannot be managed due to an existing _HPOneViewAdmin account that cannot be reset or too many HP SSO Certificates are configured (iLO supports no more than 5) and you have manually cleared the HP SSO list and/or removed the _HPOneViewAdmin account.
 
@@ -31,7 +31,7 @@ Use the -Refresh switch for scenarios where adding an enclosure results in a war
 
 `-Enclosure [<Object>]`
 
-	 
+	Provide the Enclosure name, URI or Object, or [System.Array] of names, URIs or Objects to refresh/update. 
 
 
 <table>
@@ -142,9 +142,9 @@ Use the -Refresh switch for scenarios where adding an enclosure results in a war
 <td>false</td></tr></tbody></table>
 
 
-`-Async [<SwitchParameter>]`
+`-Monitor [<SwitchParameter>]`
 
-	Do not wait for the update task to complete,and return the task object for caller to monitor. 
+	Wait for the update task to complete. 
 
 
 <table>
@@ -245,7 +245,7 @@ Async task Resource object for monitoring the enclosure import process.
 
 #### RELATED LINKS
 
-* [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVEnclosure) 
+* [Update-HPOVLogicalEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVLogicalEnclosure) 
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
 * [Get-HPOVLogicalEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalEnclosure) 
 * [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVEnclosure) 
@@ -258,24 +258,17 @@ Async task Resource object for monitoring the enclosure import process.
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Update-HPOVLogicalEnclosure -Refresh
+PS C:\> Update-HPOVEnclosure -Refresh
 
 </pre>
-Refresh all available Logical Enclosures, from all connected sessions.
+Refresh all available enclosures, from all connected sessions.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Update-HPOVLogicalEnclosure -Update
+PS C:\> Update-HPOVEnclosure Enclosure1 -Refresh -ApplianceConnection MyAppliance.domain.com
 
 </pre>
-Refresh all available Logical Enclosures, from all connected sessions.
- 
-<pre>-------------------------- EXAMPLE 3 --------------------------
-        
-PS C:\> Update-HPOVLogicalEnclosure Enclosure1 -Refresh -ApplianceConnection MyAppliance.domain.com
-
-</pre>
-Refresh 'Enclosure1' Logical Enclosure.
+Refresh 'Enclosure1' enclosure.
 
             
             

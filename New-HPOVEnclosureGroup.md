@@ -238,11 +238,23 @@ The newly created enclosure group resource
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $mylig = Get-HPOVLogicalInterconnectGroup -name "myLogicalInterconnectGroup"
-PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -logicalInterConnectGroup $mylig.uri
+PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -logicalInterConnectGroup $mylig.uri -ApplianceConnection MyAppliance1.domain.com
 
 
 </pre>
 Get the "myLogicalInterconnectGroup" object and pass it to create the "MyGroup" Enclosure Group.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> $Prodlig = Get-HPOVLogicalInterconnectGroup -name "Production LIG"
+PS C:\> $DMZlig = Get-HPOVLogicalInterconnectGroup -name "DMZ LIG"
+PS C:\> $ConfigurationScript = '#Configure Insight Remote Support CentralConnect
+>>  ENABLE REMOTE_SUPPORT IRS 80.80.1.14 7906'
+PS C:\> New-HPOVEnclosureGroup -name "Production Enclosure Group 1" -LogicalInterconnectGroupMapping @{1 = $Prodlig; 2 = $Prodlig; 5 = $DMZlig; 6 = $DMZlig} -ConfigurationScript $ConfigurationScript -ApplianceConnection MyAppliance1.domain.com
+
+
+</pre>
+Get two different Logical Interconnect Groups, define an OA Configuration Script, then assign the LIGs to the specific Interconnect Bays for appliance 'MyAppliance1.domain.com'.
 
             
             

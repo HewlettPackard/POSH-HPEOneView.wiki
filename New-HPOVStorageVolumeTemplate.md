@@ -1,6 +1,339 @@
 <a name="top"></a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
 #### <a href="#110">Library Version 1.10</a>
+
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
+
+#### NAME
+
+New-HPOVStorageVolumeTemplate
+
+#### SYNOPSIS
+
+Create storage volume template.
+
+#### SYNTAX
+
+<pre><code>New-HPOVStorageVolumeTemplate  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+This cmdlet supports creating Storage Volume Templates, which are then used to provision Storage Volumes.
+
+#### PARAMETERS
+
+
+`-Name <String>`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Description [<String>]`
+
+	Provide the description for the Storage Volume Template 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-StoragePool <Object>`
+
+	Specify the Storage Pool (aka CPG) the Storage Volume Template will be associated with.  Storage Pool must already be managed by OneView. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-SnapshotStoragePool [<Object>]`
+
+	Specify the Storage Pool (aka CPG) the Storage Volume Template will use for volume snapshot use.  The provided Storage Pool must already be managed by OneView.  If you omit this value, then the StoragePool parameter value will be used. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-StorageSystem [<Object>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-capacity <Int64>`
+
+	Aliases [-size] 
+
+ Max volume capacity in GB.  e.g. 20 to specify 20GB. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>0 </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-full [<SwitchParameter>]`
+
+	Include this switch to enable Thick volume provisioning.  Omit to specify Thin storage provisioning. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-shared [<SwitchParameter>]`
+
+	Include this switch to mark the Storage Volume Template as a Shareable resource for shared volume access. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection <Object>`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByPropertyName)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_None.  You cannot pipe objects to this cmdlet._
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+Created Storage Volume Template resource.
+
+
+#### RELATED LINKS
+
+* [Get-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePoolTemplate) 
+* [Remove-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStoragePoolTemplate) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> New-HPOVStorageVolumeTemplate -templateName yellow-svt -storagePool yellow -capacity 40
+
+</pre>
+Create a new Storage Volume Template, setting the max size to 40GB, Thin Provisioning and Private.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> $storageVolTemplate = New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -storagePool R5-CPG12 -capacity 250 -shared
+
+</pre>
+Create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning and Shareable.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $storagePool = Get-HPOVStoragePool R5-CPG12
+PS C:\> $storageVolTemplate = New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -storagePool $storagePool -capacity 250 -shared
+
+
+</pre>
+Use the Get-HPOVStoragePool cmdlet to get the 'R5-CPG12' pool, and create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning and Shareable.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> $svt = Get-HPOVStoragePool R5-CPG12 | New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -SnapshotStoragePool 'MySnapShotPool' -capacity 250 -shared
+
+</pre>
+Use the Get-HPOVStoragePool cmdlet to get the 'R5-CPG12' pool, and create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning, Shareable, and providing the Snapshot Storage Pool.
+
+            
+            
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
 
 <a name="120"></a>
 ### <u>HP OneView 120 Library</u>
@@ -272,33 +605,33 @@ Use the Get-HPOVStoragePool cmdlet to get the 'R5-CPG12' pool, and create a new 
 
 
 
-<a name="120"></a>
-### <u>HP OneView 120 Library</u>
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
 
 #### NAME
 
-Wait-HPOVTaskStart
+New-HPOVStorageVolumeTemplate
 
 #### SYNOPSIS
 
-Wait for a task to start.
+Create storage volume template.
 
 #### SYNTAX
 
-<pre><code>Wait-HPOVTaskStart  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVStorageVolumeTemplate  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
-Wait for the given task to "start" (get beyond validation phase) or timeout
+This cmdlet supports creating Storage Volume Templates, which are then used to provision Storage Volumes.
 
 #### PARAMETERS
 
 
-`-task <Object>`
+`-templateName <String>`
 
-	Aliases [-taskuri] 
+	Aliases [-name] 
 
- The uri or object of the task resource to wait for. 
+ Storage Volume Template name 
 
 
 <table>
@@ -311,21 +644,21 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 <td>true</td></tr>
 <tr>
 <td>Position?</td>
-<td>1</td></tr>
+<td>named</td></tr>
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByValue)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
 
-`-timeout [<TimeSpan>]`
+`-description [<String>]`
 
-	The time or object to wait for the task to start.  Default is to wait for 20 minutes. 
+	Optional. Provide the description for the Storage Volume Template 
 
 
 <table>
@@ -338,10 +671,147 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>2</td></tr>
+<td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>$script:defaultTimeout </td></tr>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-storagePool <Object>`
+
+	Specify the Storage Pool (aka CPG) the Storage Volume Template will be associated with.  Storage Pool must already be managed by OneView. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-StorageSystem [<Object>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-capacity <Int32>`
+
+	Aliases [-size] 
+
+ Max volume capacity in GB.  e.g. 20 to specify 20GB. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>0 </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-full [<SwitchParameter>]`
+
+	Include this switch to enable Thick volume provisioning.  Omit to specify Thin storage provisioning. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-shared [<SwitchParameter>]`
+
+	Include this switch to mark the Storage Volume Template as a Shareable resource for shared volume access. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -362,23 +832,40 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-Task completion or error message.
+Created Storage Volume Template resource.
 
 
 #### RELATED LINKS
 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete) 
-* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVTask)
+* [Get-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePoolTemplate) 
+* [Remove-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStoragePoolTemplate) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
 
 
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Wait-HPOVTaskstart /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
+PS C:\> New-HPOVStorageVolumeTemplate -templateName yellow-svt -storagePool yellow -capacity 40
 
 </pre>
-Wait for task to start
+Create a new Storage Volume Template, setting the max size to 40GB, Thin Provisioning and Private.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> $storageVolTemplate = New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -storagePool R5-CPG12 -capacity 250 -shared
+
+</pre>
+Create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning and Shareable.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $storagePool = Get-HPOVStoragePool R5-CPG12
+PS C:\> $storageVolTemplate = New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -storagePool $storagePool -capacity 250 -shared
+
+
+</pre>
+Use the Get-HPOVStoragePool cmdlet to get the 'R5-CPG12' pool, and create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning and Shareable.
 
             
             

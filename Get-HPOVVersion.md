@@ -16,6 +16,8 @@ Display library component versions.
 
 #### SYNTAX
 
+<pre><code>Get-HPOVVersion  [&lt;CommonParameters&gt;]</code></pre> 
+
 <pre><code>Get-HPOVVersion  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION

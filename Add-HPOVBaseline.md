@@ -28,6 +28,7 @@ This cmdlet provides the ability to upload a new SPP Baseline into the appliance
 
 	Aliases [-sppFile] 
 
+  
  The full path and file name of the SPP file.  The function returns an error if the file path cannot be validated. 
 
 

@@ -135,9 +135,12 @@ When adding supported HP 3PAR storage systems, please make sure "startwsapi" has
 <td>false</td></tr></tbody></table>
 
 
-`-Ports [<Hashtable>]`
+`-Ports [<PSObject>]`
 
-	Specify the Host Ports and Expected Network in an Array of PSCustomObject entries. Example: @{"1:1:1"="Fabric A";"2:2:2"="Fabric B"} 
+	Specify the Host Ports and Expected Network in an Array of PSCustomObject entries.  
+
+ 	 
+ Example: @{"1:1:1"="Fabric A";"2:2:2"="Fabric B"} 
 
 
 <table>
@@ -153,7 +156,69 @@ When adding supported HP 3PAR storage systems, please make sure "startwsapi" has
 <td>5</td></tr>
 <tr>
 <td>Default value</td>
-<td>@{} </td></tr>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-PortGroups [<PSObject>]`
+
+	Specify the Host Ports to group together.  
+
+ 	 
+ Example: @{"1:1:1" = "PG1"; "2:2:2" = "PG2"} 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>6</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection [<Object>]`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -203,8 +268,9 @@ Add the Storage System using default settings, and let the appliance detect the 
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> $storageSystemPorts = @{"1:1:1" = "Fabric A"; "2:1:1" = "FabricA"; "1:1:2" = "Fabric B"; "2:1:2" = "Fabric B"}
-PS C:\> Add-HPOVStorageSystem -hostname "3par-array.consoto.com" -username 3paradm -password 3pardata -Domain VirtaulDomain1 -Ports $storageSystemPorts | Wait-HPOVTaskComplete
+PS C:\> $storageSystemPorts = @{"1:1:1" = "Fabric A"; "2:1:1" = "Fabric A"; "1:1:2" = "Fabric B"; "2:1:2" = "Fabric B"}
+PS C:\> $StoragePortGroups = @{"1:1:1"= 'PG1';  "2:1:1" = "PG1"; "1:1:2" = "PG2"; "2:1:2" = "PG2"}
+PS C:\> Add-HPOVStorageSystem -hostname "3par-array.consoto.com" -username 3paradm -password 3pardata -Domain VirtaulDomain1 -Ports $storageSystemPorts -PortGroups $StoragePortGroups | Wait-HPOVTaskComplete
         
 
 </pre>

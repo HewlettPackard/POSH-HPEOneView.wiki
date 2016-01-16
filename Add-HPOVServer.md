@@ -271,6 +271,8 @@ Async Task
 
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
 * [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServer) 
+* [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVServerPower) 
+* [Update-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVServer) 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
 
 

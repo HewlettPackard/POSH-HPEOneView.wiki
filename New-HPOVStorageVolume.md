@@ -257,9 +257,12 @@ If the Storage Volume Template Global Policy is enabled, a valid Storage Volume 
 <td>false</td></tr></tbody></table>
 
 
-`-Permanent [<SwitchParameter>]`
+`-ApplianceConnection <Object>`
 
-	DEPRECATED PARAMETER.  Please use the New-HPOVServerProfileAttachVolume to create Ephemeral Volumes. 
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. 
 
 
 <table>
@@ -269,13 +272,13 @@ If the Storage Volume Template Global Policy is enabled, a valid Storage Volume 
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>false</td></tr>
+<td>true</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>False </td></tr>
+<td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

@@ -18,14 +18,17 @@ Create or Import a Server Profile
 
 <pre><code>New-HPOVServerProfile  [&lt;CommonParameters&gt;]</code></pre> 
 
+<pre><code>New-HPOVServerProfile  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>New-HPOVServerProfile  [&lt;CommonParameters&gt;]</code></pre> 
+
 <pre><code>New-HPOVServerProfile  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
 This cmdlet is used to create or import an HP OneView Server Profile.
                 
-A server profile is the configuration for a server instance. Server profiles capture the entire server configuration in one place, 
-enabling you to consistently replicate new server profiles and to rapidly modify them to reflect changes in your data center.
+A server profile is the configuration for a server instance. Server profiles capture the entire server configuration in one place, enabling you to consistently replicate new server profiles and to rapidly modify them to reflect changes in your data center.
             
 A server profile includes:
             
@@ -38,33 +41,26 @@ A server profile includes:
 * Boot order
 * Physical or virtual UUIDs, MAC addresses, and WWN addresses
             
-You can create an unassigned server profile that serves as a template. Typically, you capture best-practice configurations in a 
-server profile template, and then copy and deploy instances as individual server profiles. Similar to virtual machine (VM) 
-templates, profiles enable you to create a provisioning baseline for server hardware types in an enclosure.
+You can create an unassigned server profile that serves as a template. Typically, you capture best-practice configurations in a server profile template, and then copy and deploy instances as individual server profiles. Similar to virtual machine (VM) templates, profiles enable you to create a provisioning baseline for server hardware types in an enclosure.
             
-When you create a server profile, it is designated for a server hardware type and enclosure group (for server blades), whether the 
-profile is assigned or unassigned.
+When you create a server profile, it is designated for a server hardware type and enclosure group (for server blades), whether the profile is assigned or unassigned.
     
-To figure out BIOS Settings to override or set within the Server Profile, you will need to get the Server Hardware Type resource 
-that your are modeling the Server Profile for.  When retrieving the resource:
+To figure out BIOS Settings to override or set within the Server Profile, you will need to get the Server Hardware Type resource that your are modeling the Server Profile for.  When retrieving the resource:
     
 $bl460cgen9sht = Get-HPOVServerHardwareType 'BL460c Gen9 1'
     
-The 'biosSettings' Array property will be available (only with supported Server Hardware Types; i.e. BL460c Gen8 or newer).  To 
-locate potential BIOS Settings, you can use the following code as an example:
+The 'biosSettings' Array property will be available (only with supported Server Hardware Types; i.e. BL460c Gen8 or newer).  To locate potential BIOS Settings, you can use the following code as an example:
     
-$biosSettings = $bl460cgen9sht.biosSettings | ? { $_.name -match "power" }
+$biosSettings = $bl460cgen9sht.biosSettings | ? name -match "power"
     
-The code example above will return all matching BIOS Settings where the name contains 'power'.  The found BIOS settings object(s) 
-are then saved into $biosSettings.  Update the 'value' property accordingly, and you can then pass $biosSettings variable to the 
--biosSettings parameter.
+The code example above will return all matching BIOS Settings where the name contains 'power'.  The found BIOS settings object(s) are then saved into $biosSettings.  Update the 'value' property accordingly, and you can then pass $biosSettings variable to the -biosSettings parameter.
 
 #### PARAMETERS
 
 
-`-name <String>`
+`-Name <String>`
 
-	 
+	The name of the server profile resource to be created. 
 
 
 <table>
@@ -89,10 +85,11 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-assignmentType <String>`
+`-AssignmentType <String>`
 
 	The instruction of how the profile will be assigned.  The profile can be assigned to an empty server bay, a specific server, or unassigned. 
 
+  
  Valid values for this parameter are 'unassigned', 'server', or 'bay' 
 
 
@@ -118,7 +115,7 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-enclosure [<Object>]`
+`-Enclosure [<Object>]`
 
 	The blade enclosure resource containing the bay where the server profile will be assigned.  Only required if assignmentType is 'bay' 
 
@@ -145,7 +142,7 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-enclosurebay [<Int32>]`
+`-EnclosureBay [<Int32>]`
 
 	The empty enclosure bay to assign the server profile. 
 
@@ -172,11 +169,9 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-server [<Object>]`
+`-Server [<Object>]`
 
-	The server hardware resource where the new profile is to be applied.  This is normally retrieved with a 'Get-HPOVServer' call,  
-
- and the Server state property should be "NoProfileApplied".  Can also be the Server Hardware name or URI. 
+	The server hardware resource where the new profile is to be applied.  This is normally retrieved with a 'Get-HPOVServer' call, and the Server state property should be "NoProfileApplied".  Can also be the Server Hardware name or URI. 
 
 
 <table>
@@ -201,7 +196,7 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-description [<String>]`
+`-Description [<String>]`
 
 	Optional description for this server profile. 
 
@@ -228,11 +223,37 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-connections [<Array>]`
+`-ServerProfileTemplate <Object>`
 
-	The network connections that are to be part of this new server profile.  This an array of profile conneciton objects which may  
+	Provide a Server Profile Template Object or Resource Name. 
 
- be created with 'New-HPOVServerProfileConnection'. 
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Connections [<Array>]`
+
+	The network connections that are to be part of this new server profile.  This an array of profile conneciton objects which may be created with 'New-HPOVServerProfileConnection'. 
+
   
  Expected Connection Format: 
   
@@ -300,7 +321,7 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-enclosureGroup [<Object>]`
+`-EnclosureGroup [<Object>]`
 
 	Aliases [-eg] 
 
@@ -329,12 +350,11 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-serverHardwareType [<Object>]`
+`-ServerHardwareType [<Object>]`
 
 	Aliases [-sht] 
 
- The Server Hardware Type reource the Server Profile will be bound to.  Required when Server value is "Unassigned" or assigning  
- to an empty device bay in an enclosure which must include the -enclosure and -enclosureBay parameters. 
+ The Server Hardware Type reource the Server Profile will be bound to.  Required when Server value is "Unassigned" or assigning to an empty device bay in an enclosure which must include the -enclosure and -enclosureBay parameters. 
 
 
 <table>
@@ -359,11 +379,9 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-firmware [<SwitchParameter>]`
+`-Firmware [<SwitchParameter>]`
 
-	Enable Firmware Management.  Cannot be enabled with Server Hardware Type does not support Firmware Management (i.e. BL G7  
-
- servers.) 
+	Enable Firmware Management.  Cannot be enabled with Server Hardware Type does not support Firmware Management (i.e. BL G7 servers.) 
 
 
 <table>
@@ -388,7 +406,7 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-baseline [<Object>]`
+`-Baseline [<Object>]`
 
 	Firmware baseline to assign.  Can be either Baseline Name or URI. 
 
@@ -415,11 +433,9 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-forceInstallFirmware [<SwitchParameter>]`
+`-ForceInstallFirmware [<SwitchParameter>]`
 
-	Using this parameter will force the bundled firmware components to install when the Server Profile is applied to a server.  This  
-
- will downgrade firmware if the component firmware is newer than what the SPP Baseline contains. 
+	Using this parameter will force the bundled firmware components to install when the Server Profile is applied to a server.  This will downgrade firmware if the component firmware is newer than what the SPP Baseline contains. 
 
 
 <table>
@@ -444,11 +460,9 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-bios [<SwitchParameter>]`
+`-Bios [<SwitchParameter>]`
 
-	Enable BIOS Settings Management.  Cannot be enabled with Server Hardware Type does not support BIOS Management (i.e. BL G7  
-
- servers.) 
+	Enable BIOS Settings Management.  Cannot be enabled with Server Hardware Type does not support BIOS Management (i.e. BL G7 servers.) 
 
 
 <table>
@@ -473,11 +487,9 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-biosSettings [<Array>]`
+`-BiosSettings [<Array>]`
 
-	BIOS Settings that are to be managed.  You can get the BIOS settings available from Get-HPOVServerHarwareType and the returned  
-
- biosSettings property. 
+	BIOS Settings that are to be managed.  You can get the BIOS settings available from Get-HPOVServerHarwareType and the returned biosSettings property. 
 
 
 <table>
@@ -563,8 +575,7 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
  * IPv4 then IPv6 
  * IPv6 then IPv4 
   
- Setting the policy to Auto means the order of the existing network boot targets in the UEFI Boot Order list will not be  
- modified, and any new network boot targets will be added to the end of the list using the System ROM's default policy. 
+ Setting the policy to Auto means the order of the existing network boot targets in the UEFI Boot Order list will not be modified, and any new network boot targets will be added to the end of the list using the System ROM's default policy. 
   
  Default: Auto 
 
@@ -596,8 +607,7 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 	Aliases [-boot] 
 
   
- Enable Boot Order Management.  Also required for Connection boot enablement.  If this is disabled ($False), then PXE or FC BfS  
- settings are disabled within the entire Server Profile. 
+ Enable Boot Order Management.  Also required for Connection boot enablement.  If this is disabled ($False), then PXE or FC BfS settings are disabled within the entire Server Profile. 
   
  Default: $True 
 
@@ -629,12 +639,7 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 	Boot Order settings to be managed. 
 
     
- Defines the order in which boot will be attempted on the available devices. For Gen7 and Gen8 server hardware the possible  
- values are 'CD', 'Floppy', 'USB', 'HardDisk', and 'PXE'. For Gen9 BL server hardware in Legacy BIOS boot mode, the possible  
- values are 'CD', 'USB', 'HardDisk', and 'PXE'. For Gen9 BL server hardware in UEFI or UEFI Optimized boot mode, only one value  
- is allowed and must be either 'HardDisk' or 'PXE'. For Gen9 DL server hardware in Legacy BIOS boot mode, the possible values are  
- 'CD', 'USB', 'HardDisk', and 'PXE'. For Gen9 DL server hardware in UEFI or UEFI Optimized boot mode, boot order configuration is  
- not supported. 
+ Defines the order in which boot will be attempted on the available devices. For Gen7 and Gen8 server hardware the possible values are 'CD', 'Floppy', 'USB', 'HardDisk', and 'PXE'. For Gen9 BL server hardware in Legacy BIOS boot mode, the possible values are 'CD', 'USB', 'HardDisk', and 'PXE'. For Gen9 BL server hardware in UEFI or UEFI Optimized boot mode, only one value is allowed and must be either 'HardDisk' or 'PXE'. For Gen9 DL server hardware in Legacy BIOS boot mode, the possible values are 'CD', 'USB', 'HardDisk', and 'PXE'. For Gen9 DL server hardware in UEFI or UEFI Optimized boot mode, boot order configuration is not supported. 
   
  Gen7/8 BIOS Default Boot Order: 'CD','Floppy','USB','HardDisk','PXE' 
  Gen9 Legacy BIOS Boot Order: 'CD','USB','HardDisk','PXE' 
@@ -692,9 +697,8 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 
 `-Initialize [<SwitchParameter>]`
 
-	Indicates whether the local storage controller should be reset to factory defaults before applying the local storage settings  
+	Indicates whether the local storage controller should be reset to factory defaults before applying the local storage settings from the server profile. 
 
- from the server profile. 
   
  *************   ************* 
  ***WARNING*** Setting this will overwrite an existing logical disk if present, and without further warning. ***WARNING*** 
@@ -752,9 +756,8 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 
 `-RaidLevel [<String>]`
 
-	RAID level of the logical drive.  Local Smart Array controller must support the required RAID level with the appropriate amount  
+	RAID level of the logical drive.  Local Smart Array controller must support the required RAID level with the appropriate amount of drives. 
 
- of drives. 
   
  Allowed parameter values: 
   
@@ -817,8 +820,7 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 	Aliases [-OS] 
 
   
- Optional. Specify the Host OS type, which will set the Host OS value when HP OneView created the Host object on the Storage  
- System.  Accepted values: 
+ Optional. Specify the Host OS type, which will set the Host OS value when HP OneView created the Host object on the Storage System.  Accepted values: 
   
  * CitrixXen = "Citrix Xen Server 5.x/6.x" 
  * AIX   = "AIX" 
@@ -871,9 +873,8 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 
 `-StorageVolume <Object>`
 
-	Optional. Array of Storage Volume resources to attach.  Can be created by using the New-HPOVServerProfileAttachVolume cmdlet.  This  
+	Optional. Array of Storage Volume resources to attach.  Can be created by using the New-HPOVServerProfileAttachVolume cmdlet.  This parameter does not accept a Storage Volume resource from the Get-HPOVStorageVolume cmdlet. 
 
- parameter does not accept a Storage Volume resource from the Get-HPOVStorageVolume cmdlet. 
   
  The format of the Storage Volume resource should be a PsCustomObject PowerShell resource with the following keys and values: 
   
@@ -980,10 +981,8 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 
 `-Affinity [<String>]`
 
-	In a server profile, the Affinity control sets the remove-and-replace behavior for blade servers. If you apply a server profile  
+	In a server profile, the Affinity control sets the remove-and-replace behavior for blade servers. If you apply a server profile to a blade server and the server is subsequently removed from the device bay, the Affinity setting controls whether the server profile is reapplied when you insert a server blade into the empty bay. Server profiles for rack servers do not have affinity. 
 
- to a blade server and the server is subsequently removed from the device bay, the Affinity setting controls whether the server  
- profile is reapplied when you insert a server blade into the empty bay. Server profiles for rack servers do not have affinity. 
   
  Accepted values are either 'Bay' or 'BayAndServer'.  Default is 'Bay'. 
 
@@ -1010,11 +1009,9 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-macAssignment [<String>]`
+`-MacAssignment [<String>]`
 
-	Optional setting for MAC address assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined  
-
- value when using the New-HPOVServerProfileConnection helper CMDLET. 
+	Optional setting for MAC address assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVServerProfileConnection helper CMDLET. 
 
 
 <table>
@@ -1039,11 +1036,9 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-wwnAssignment [<String>]`
+`-WwnAssignment [<String>]`
 
-	Optional setting for WWN assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when  
-
- using the New-HPOVServerProfileConnection helper CMDLET. 
+	Optional setting for WWN assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVServerProfileConnection helper CMDLET. 
 
 
 <table>
@@ -1068,7 +1063,7 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-snAssignment [<String>]`
+`-SnAssignment [<String>]`
 
 	Optional setting for serial number and UUID assignment.  May be Virtual, Physical or UserDefined. 
 
@@ -1098,11 +1093,9 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-serialnumber [<String>]`
+`-SerialNumber [<String>]`
 
-	When specifying snAssignment parameter to UserDefined, you can provide a user defined Serial Number value.  You must also  
-
- specify the UUID by using the uuid parameter. 
+	When specifying snAssignment parameter to UserDefined, you can provide a user defined Serial Number value.  You must also specify the UUID by using the uuid parameter. 
 
 
 <table>
@@ -1127,11 +1120,9 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-uuid [<String>]`
+`-Uuid [<String>]`
 
-	When specifying snAssignment parameter to UserDefined, you can provide a user defined UUID value.  You must also specify the  
-
- Serial Number by using the serialnumber parameter. 
+	When specifying snAssignment parameter to UserDefined, you can provide a user defined UUID value.  You must also specify the Serial Number by using the serialnumber parameter. 
 
 
 <table>
@@ -1156,25 +1147,18 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>false</td></tr></tbody></table>
 
 
-`-hideUnusedFlexNics [<Boolean>]`
+`-HideUnusedFlexNics [<Boolean>]`
 
 	This setting provides the ability to hide unused FlexNICs from the operating system. 
 
   
- If Hide Unused FlexNICs is set to $True (default/enabled), FlexNICs that do not map to any server profile connections are not  
- presented to the operating system. For example, if you have a full complement of eight FlexNICs defined in your server profile  
- but map only four, your operating system will see only the four mapped FlexNICs instead of eight. 
+ If Hide Unused FlexNICs is set to $True (default/enabled), FlexNICs that do not map to any server profile connections are not presented to the operating system. For example, if you have a full complement of eight FlexNICs defined in your server profile but map only four, your operating system will see only the four mapped FlexNICs instead of eight. 
   
- If Hide Unused FlexNICs is set to $False (disabled), eight FlexNICs are enumerated in the operating system as network interfaces  
- for each Flex-10 or FlexFabric adapter. 
+ If Hide Unused FlexNICs is set to $False (disabled), eight FlexNICs are enumerated in the operating system as network interfaces for each Flex-10 or FlexFabric adapter. 
   
- Configuring Fibre Channel connections on a FlexFabric adapter can enumerate two storage interfaces, reducing the number of  
- network interfaces to six. 
+ Configuring Fibre Channel connections on a FlexFabric adapter can enumerate two storage interfaces, reducing the number of network interfaces to six. 
   
- FlexNICs are hidden in pairs, starting with the fourth pair. For example, if the fourth FlexNIC on either physical port  
- corresponds to a profile connection, all eight physical functions are enumerated. If a profile connection corresponds to the  
- second FlexNIC on either physical port, but no connection corresponds to the third or fourth FlexNIC on either physical port,  
- only the first and second physical functions are enumerated in the operating system. 
+ FlexNICs are hidden in pairs, starting with the fourth pair. For example, if the fourth FlexNIC on either physical port corresponds to a profile connection, all eight physical functions are enumerated. If a profile connection corresponds to the second FlexNIC on either physical port, but no connection corresponds to the third or fourth FlexNIC on either physical port, only the first and second physical functions are enumerated in the operating system. 
   
  By default, Hide Unused FlexNICs is enabled. This setting can be changed only when the server is powered off. 
 
@@ -1224,7 +1208,7 @@ are then saved into $biosSettings.  Update the 'value' property accordingly, and
 <td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -1300,10 +1284,9 @@ _System.String_
 
 _HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
-If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request 
+If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
 
-<pre>validation error will be returned.
-</pre>
+
 #### RELATED LINKS
 
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
@@ -1311,6 +1294,10 @@ If successful returns a task resource which may be polled to follow the progress
 * [Copy-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Copy-HPOVServerProfile) 
 * [New-HPOVServerProfileAssign] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfileAssign) 
 * [Remove-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServerProfile) 
+* [Get-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerProfileTemplate) 
+* [New-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfileTemplate) 
+* [Join-HPOVServerProfileToTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Join-HPOVServerProfileToTemplate) 
+* [ConvertTo-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/ConvertTo-HPOVServerProfileTemplate) 
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
 * [Get-HPOVServerHardwareType] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerHardwareType) 
 * [New-HPOVServerProfileConnection] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfileConnection) 
@@ -1323,8 +1310,8 @@ If successful returns a task resource which may be polled to follow the progress
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> $svr = Get-HPOVServer "ServerA"
-PS C:\> New-HPOVServerProfile -name "Profile 1" -server $svr | Wait-HPOVTaskComplete
+PS C:\> $svr = Get-HPOVServer "ServerA" -ApplianceConnection 'MyAppliance.domain.com'
+PS C:\> New-HPOVServerProfile -name "Profile 1" -server $svr  -ApplianceConnection 'MyAppliance.domain.com' | Wait-HPOVTaskComplete
     
 
 </pre>
@@ -1333,19 +1320,20 @@ Create a simple profile for 'ServerA', and wait for it to be applied.
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $profileName = "HP ProLiant BL460 Gen8 Profile Template"
-PS C:\> $net1 = Get-HPOVNetwork "Net-41-A"
+PS C:\> $net1 = Get-HPOVNetwork "Net-41-A"  -ApplianceConnection 'MyAppliance.domain.com'
 PS C:\> $con1 = New-HPOVServerProfileConnection -network $net1 -connectionType Ethernet -connectionId 1
-PS C:\> $net2 = Get-HPOVNetwork "Net-41-B"
+PS C:\> $net2 = Get-HPOVNetwork "Net-41-B" -ApplianceConnection 'MyAppliance.domain.com'
 PS C:\> $con2 = New-HPOVServerProfileConnection -network $net2 -connectionType Ethernet -connectionId 2
 PS C:\> $conList = @($con1, $con2)
-PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen8 1"
-PS C:\> $eg = Get-HPOVEnclosureGroup "Default EG1"
+PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen8 1" -ApplianceConnection 'MyAppliance.domain.com'
+PS C:\> $eg = Get-HPOVEnclosureGroup "Default EG1" -ApplianceConnection 'MyAppliance.domain.com'
 PS C:\> $params = @{
->>    name               = $profileName;
->>    assignmentType     = "unassigned";
->>    serverHardwareType = $bl460SHT;
->>    enclosureGroup     = $eg;
->>    connections        = $conList
+>>    name                = $profileName;
+>>    assignmentType      = "unassigned";
+>>    serverHardwareType  = $bl460SHT;
+>>    enclosureGroup      = $eg;
+>>    connections         = $conList;
+>>    ApplianceConnection = 'MyAppliance.domain.com'
 >>}
 >>
 PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete
@@ -1473,7 +1461,8 @@ PS C:\> $params = @{
 >>    bootMode           = "UEFI";
 >>    pxeBootPolicy      = "IPv4ThenIPv6";
 >>    bootOrder          = "HardDisk";
->>    HideUnusedFlexnics = $True
+>>    HideUnusedFlexnics = $True;
+>>    ApplianceConnection = 'MyAppliance.domain.com'
 >>}
 >>
 PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete

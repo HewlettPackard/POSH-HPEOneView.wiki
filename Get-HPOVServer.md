@@ -143,14 +143,16 @@ Multiple Server Hardware resources.
 #### RELATED LINKS
 
 * [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVServer) 
-* [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServer)
+* [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServer) 
+* [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVServerPower) 
+* [Update-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVServer)
 
 
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> $servers = Get-HPOVServer -ApplianceConnection MyAppliance.domain.com
+PS C:\> Get-HPOVServer -ApplianceConnection MyAppliance.domain.com
 Name           Status   Power   Serial Number  Model       ROM            iLO       Server Profile   License
 ----           ------   -----   -------------  -----       ---            ---       --------------   -------
 172.18.6.15    Disabled Off     MXQ1000207     DL360p Gen8 P71 02/10/2014 iLO4 2.03 No Profile       OneViewNoiLO

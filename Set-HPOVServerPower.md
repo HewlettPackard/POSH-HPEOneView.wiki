@@ -150,7 +150,61 @@ Set the power state of the server using the virtual power button.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByPropertyName)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-WhatIf [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Confirm [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -167,7 +221,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.String_
 
-    Server Hardware Name
+    Server Hardware Name 
+_System.Management.Automation.PSCustomObject_
+
+    Server Hardware Resource 
+_System.Management.Automation.PSCustomObject_
+
+    Server Profile Resource
 
 #### OUTPUTS
 
@@ -186,7 +246,7 @@ Async task that tracks the power state change
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Get-HPOVServer "Encl1, Bay 1" | Set-HPOVServerPower
+PS C:\> Get-HPOVServer "Encl1, Bay 1" | Set-HPOVServerPower | Wait-HPOVTaskComplete
 
 </pre>
 Power on the specific server device by passing the Server Object via pipeline to Set-HPOVServerPower.
@@ -200,12 +260,10 @@ Power off the specific server device by passing the Server Object via pipeline t
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
-PS C:\> $pro = Get-HPOVServerProfile "Profile1"
-PS C:\> Set-HPOVServerPower -serverUri $pro.configuration.assignedToServerUri -powerState On -powerControl MomentaryPress
-    
+PS C:\> $task = Get-HPOVServerProfile "Profile1" -ApplianceConnection "MyAppliance.domain.com" | Set-HPOVServerPower -powerState On -powerControl MomentaryPress
 
 </pre>
-Power on the specific server hardware by using the Server Profiles assignedToServerUri property.
+Power on the specific server hardware by using the Server Profile object.
 
             
             

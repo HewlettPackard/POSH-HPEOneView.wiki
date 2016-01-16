@@ -81,11 +81,14 @@ This cmdlet will display all or a specific storage volume(s) created on the HPE 
 <td>false</td></tr></tbody></table>
 
 
-`-List [<SwitchParameter>]`
+`-ApplianceConnection [<Array>]`
 
-	Aliases [-Report] 
+	Aliases [-Appliance] 
 
- Deprecated.  Display a list or report of created volumes. 
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} 
 
 
 <table>
@@ -101,7 +104,7 @@ This cmdlet will display all or a specific storage volume(s) created on the HPE 
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>False </td></tr>
+<td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

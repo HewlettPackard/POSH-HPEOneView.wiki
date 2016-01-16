@@ -22,22 +22,16 @@ Retrieve Server Profile resource(s).
 
 #### DESCRIPTION
 
-This cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It 
-returns all aspects of the Server Profile.
+This cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
     
-This will also provide the ability to export Server Profile objects to their own JSON encoded file.  All appliance unique 
-properties (minus the Server Hardware Type, Enclosure Group, and Connection Network assignment) are removed.  Connection 
-layout, assigned addresses, networks, bandwidth, BIOS, Boot Order, Firmware settings will all be retained.  Assigned 
-Address types will change from Virtual to UserDefined in order to retain their assignment.
+This will also provide the ability to export Server Profile objects to their own JSON encoded file.  All appliance unique properties (minus the Server Hardware Type, Enclosure Group, and Connection Network assignment) are removed.  Connection layout, assigned addresses, networks, bandwidth, BIOS, Boot Order, Firmware settings will all be retained.  Assigned Address types will change from Virtual to UserDefined in order to retain their assignment.
 
 #### PARAMETERS
 
 
 `-name [<String>]`
 
-	The name of the server profile resource to be returned.  All server profile resources will be returned if omitted.   
-
- Supports * wildcard character. 
+	The name of the server profile resource to be returned.  All server profile resources will be returned if omitted.  Supports * wildcard character. 
 
 
 <table>
@@ -91,9 +85,7 @@ Address types will change from Virtual to UserDefined in order to retain their a
 
 `-Unassigned [<SwitchParameter>]`
 
-	Optional parameter that can be included with the List switch parameter to only display unassigned Server Profiles.   
-
- Can also be combined with the name parameter for Server Profile wildcard name search. 
+	Optional parameter that can be included with the List switch parameter to only display unassigned Server Profiles.  Can also be combined with the name parameter for Server Profile wildcard name search. 
 
 
 <table>
