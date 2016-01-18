@@ -44,7 +44,15 @@ There are 5 primary CMDLETs to interact with the HPE OneView appliance:
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Set-HPOVResource</a>
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Remove-HPOVResource</a>
 
+## How to start using the 1.20 or older library
 The `Connect-HPOVMgmt` CMDLET will authenticate you to the requested appliance. From there, a variable `$ciMgmtSessionId` (Type `[PSCustomObject]`) is created in your PowerShell runtime environment that other CMDLETs will use.  This object contains a property called `sessionId` which contains the authenticated users REST API session token that the internal `RestClient` function uses to add the required `auth` HTTP header.
+
+Once completed, you can either close out of your PowerShell console, or issue the `Disconnect-HPOVMgmt` CMDLET to terminate your session, and return you back to your PowerShell consoles prior state.
+
+## How to start using the 2.00 or newer library
+New in the HPE OneView 2.00 library is the ability to connect to multiple appliances, which allows the user to execute various CMDLETs without requiring to disconnect and reconnect to other appliances within your PowerShell session.  The `Connect-HPOVMgmt` CMDLET will authenticate you to the requested appliance. From there, a session object (Type `[HPOneView.Appliance.Connection]`) is created and added to a global variable `$ConnectedSessions` (Type `[System.Collections.ArrayList]`) in your PowerShell runtime environment that other CMDLETs will use.  Within the `[HPOneView.Appliance.Connection]` object contains a number of properties, of which the connected appliance `hostname` value provided by `Connect-HPOVMgmt` is stored, along with the `SessionID` of your user session.
+
+For more information about multiple appliance connection support, please review `get-help about_Appliance_Connections` from your PowerShell console, or read the online wiki page for <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_Appliance_Connections" target="_blank">about_Appliance_Connections</a>.
 
 Once completed, you can either close out of your PowerShell console, or issue the `Disconnect-HPOVMgmt` CMDLET to terminate your session, and return you back to your PowerShell consoles prior state.
 
