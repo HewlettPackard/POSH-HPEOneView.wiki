@@ -4,6 +4,7 @@
 * [Sample Scripts](https://github.com/HewlettPackard/POSH-HPOneView/wiki#sample-scripts)
 * [Additional Resources](https://github.com/HewlettPackard/POSH-HPOneView/wiki#additional-resources)
 * Command Reference
+  * [about_HPOneView.120] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_HPOneView.120)
   * [about_HPOneView.200] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_HPOneView.200)
   * [about_Appliance_Connections] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_Appliance_Connections)
   * [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVBaseline)
