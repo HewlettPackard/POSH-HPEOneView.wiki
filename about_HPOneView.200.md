@@ -51,7 +51,7 @@ LONG DESCRIPTION
 SEE ALSO
 
     https://github.com/HewlettPackard/POSH-HPOneView
-    http://hp.com/go/oneviewcommunity
+    http://hpe.com/info/oneviewcommunity
     Update-Help HPOneview.200
     Help about_Appliance_Connections
     Connect-HPOVmgmt
