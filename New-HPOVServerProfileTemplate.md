@@ -1055,7 +1055,7 @@ If successful returns a task resource which may be polled to follow the progress
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $applianceconnection = Connect-HPOVMgmt MyAppliance.domain.com administrator MyP@ssw0rd
-PS C:\> $profileName = "HP ProLiant BL460 Gen9 Profile Template"
+PS C:\> $Name = "HP ProLiant BL460 Gen9 Profile Template"
 PS C:\> $net1 = Get-HPOVNetwork "Net-41-A" 
 PS C:\> $con1 = New-HPOVServerProfileConnection -network $net1 -connectionType Ethernet -connectionId 1
 PS C:\> $net2 = Get-HPOVNetwork "Net-41-B"
@@ -1064,14 +1064,14 @@ PS C:\> $conList = @($con1, $con2)
 PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen9 1"
 PS C:\> $eg = Get-HPOVEnclosureGroup "Default EG1"
 PS C:\> $params = @{
->>    name                = $profileName;
+>>    name                = $Name;
 >>    serverHardwareType  = $bl460SHT;
 >>    enclosureGroup      = $eg;
 >>    connections         = $conList
 >>    ApplianceConnection = 'MyAppliance1.domain.com'
 >>}
 >>
-PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete
+PS C:\> New-HPOVServerProfileTemplate @params | Wait-HPOVTaskComplete
     
 
 </pre>
@@ -1084,7 +1084,7 @@ PS C:\> $con41 = New-HPOVServerProfileConnection -network $net41 -connectionType
 PS C:\> $net42 = Get-HPOVNetwork "Net-42"
 PS C:\> $con42 = New-HPOVServerProfileConnection -network $net42 -connectionType Ethernet -connectionId 2
 PS C:\> $conList = @($con41, $con42)
-PS C:\> $task = New-HPOVServerProfile -name $profileName -serverHardwareType "bl460c Gen8 1" -enclosureGroup "Production Encl Grp1" -connections $conList -ApplianceConnection MyAppliance1.domain.com
+PS C:\> $task = New-HPOVServerProfileTemplate -name $Name -serverHardwareType "bl460c Gen8 1" -enclosureGroup "Production Encl Grp1" -connections $conList -ApplianceConnection MyAppliance1.domain.com
 PS C:\> Wait-HPOVTaskComplete -taskUri $task.uri
     
 

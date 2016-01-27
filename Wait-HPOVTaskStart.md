@@ -146,13 +146,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 
-_HPOneView.Task {System.Management.Automation.PSCustomObject}_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
     Task async object.
 
 #### OUTPUTS
 
-_HPOneView.Task {System.Management.Automation.PSCustomObject}_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Task async object.
 

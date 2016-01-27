@@ -121,7 +121,7 @@ Create a new Uplink Set in a Logical Interconnect Group. The Logical Interconnec
 <td>false</td></tr></tbody></table>
 
 
-`-Networks [<ArrayList>]`
+`-Networks [<Array>]`
 
 	Aliases [-usNetworks] 
 
@@ -179,7 +179,7 @@ Create a new Uplink Set in a Logical Interconnect Group. The Logical Interconnec
 <td>false</td></tr></tbody></table>
 
 
-`-UplinkPorts [<ArrayList>]`
+`-UplinkPorts [<Array>]`
 
 	Aliases [-usUplinkPorts] 
 
@@ -363,7 +363,7 @@ Create a new Uplink Set in a Logical Interconnect Group. The Logical Interconnec
 <td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -375,7 +375,12 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 
-_None. You cannot pipe objects to this cmdlet._
+_HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]_
+
+    Logical Interconnect Resource from Get-HPOVLogicalInterconnect 
+_HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]_
+
+    Logical Interconnect Group Resource from Get-HPOVLogicalInterconnectGroup
 
 #### OUTPUTS
 
@@ -396,24 +401,42 @@ Async Task Resource object.
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> New-HPOVUplinkSet -ligName "LIG Prod" -Name "US1" -Type "Ethernet" -Networks "RED","BLUE","GREEN" -NativeEthNetwork "RED" -UplinkPorts "BAY1:X5","BAY1:X6","BAY2:X5","BAY2:X6" -EthMode "Auto"
+PS C:\> Get-HPOVLogicalInterconnectGroup 'LIG Prod' | New-HPOVUplinkSet -Name "Uplink Set 1" -Type Ethernet -Networks "RED","BLUE","GREEN" -NativeEthNetwork "RED" -UplinkPorts "BAY1:X5","BAY1:X6","BAY2:X5","BAY2:X6" -EthMode "Auto"
 
 </pre>
 To Create an Ethernet Uplink Template
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> New-HPOVUplinkSet -ligName "LIG Prod" -Name "Fabric A" -Type "FibreChannel" -Networks "FABRIC_A" -UplinkPorts "BAY1:X1","BAY1:X2"
+PS C:\> $ethNets = 'Net1','Net2','Net3' | Get-HPOVNetwork -Type Ethernet -ApplianceConnection MyAppliance.domain.com
+PS C:\> Get-HPOVLogicalInterconnectGroup 'LIG Prod' | New-HPOVUplinkSet -Name "Uplink Set 1" -Type Ethernet -Networks $ethNets -NativeEthNetwork $ethNets[0] -UplinkPorts "BAY1:X5","BAY1:X6","BAY2:X5","BAY2:X6" -EthMode "Auto"
+
+
+</pre>
+Get the network resource objects, and define a new Uplink Set template that will be assigned to the Logical Interconnect Group resource.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $LIGProd = Get-HPOVLogicalInterconnectGroup 'LIG Prod'
+PS C:\> New-HPOVUplinkSet -Resource $LIGProd -Name "Fabric A" -Type FibreChannel -Networks "FABRIC_A" -UplinkPorts "BAY1:X1","BAY1:X2"
+
 
 </pre>
 To Create a Fibre Channel Uplink Template for VC FlexFabric modules.
  
-<pre>-------------------------- EXAMPLE 3 --------------------------
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
-PS C:\> New-HPOVUplinkSet -ligName "LIG Prod" -Name "VCFC Fabric A" -Type "FibreChannel" -Networks "VCFC FABRIC A" -UplinkPorts "BAY3:1","BAY3:2"
+PS C:\> Get-HPOVLogicalInterconnect 'Encl1 LIG Prod' | New-HPOVUplinkSet -Name "New Uplink Set" -Type Ethernet -Networks "RED","BLUE","GREEN" -NativeEthNetwork "RED" -UplinkPorts "BAY1:X5","BAY1:X6","BAY2:X5","BAY2:X6" -EthMode "Auto"
 
 </pre>
-To Create a Fibre Channel Uplink Template for VC Fibre Channel modules.
+Add a new Uplink Set to an existing Logical Interconnect resource.
+ 
+<pre>-------------------------- EXAMPLE 5 --------------------------
+        
+PS C:\> $LI = Get-HPOVLogicalInterconnect 'Encl1 LIG Prod'
+
+</pre>
+PS C:\> New-HPOVUplinkSet -Resource $LI -Name "Fabric A" -Type FibreChannel -Networks FABRIC_A -UplinkPorts "BAY1:X1","BAY1:X2"
 
             
             

@@ -16,6 +16,8 @@ Retrieve Logical Interconnect Group resource(s).
 
 #### SYNTAX
 
+<pre><code>Get-HPOVLogicalInterconnectGroup  [&lt;CommonParameters&gt;]</code></pre> 
+
 <pre><code>Get-HPOVLogicalInterconnectGroup  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
@@ -25,7 +27,34 @@ Retrieves a list of all Logical Interconnect Groups or just specific ones via a 
 #### PARAMETERS
 
 
-`-name [<String>]`
+`-Resource <Object>`
+
+	Pipeline input resource generated from Wait-HPOVTaskComplete, or successfully completed Async Task resource object. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Name [<String>]`
 
 	The name of the Logical Interconnect Group to retrieve. 
 
@@ -57,7 +86,7 @@ Retrieves a list of all Logical Interconnect Groups or just specific ones via a 
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
  Default Value: ${Global:ConnectSessions} 
 
@@ -84,7 +113,7 @@ Retrieves a list of all Logical Interconnect Groups or just specific ones via a 
 <td>false</td></tr></tbody></table>
 
 
-`-exportFile [<String>]`
+`-ExportFile [<String>]`
 
 	Aliases [-x, -export] 
 
@@ -119,7 +148,9 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 
-_None.  You cannot pipe objects to this cmdlet._
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
+
+    Successfully Completed Async task resource from Wait-HPOVTaskComplete or other supported method.
 
 #### OUTPUTS
 
@@ -130,8 +161,8 @@ A Logical Interconnect Group or collection of Logical Interconnect Groups.
 
 #### RELATED LINKS
 
-* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
+* [Remove-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLogicalInterconnectGroup) 
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect)
 
 
@@ -159,6 +190,20 @@ PS C:\> $myLigs = Get-HPOVLogicalInterconnectGroup
 Returns the Get-HPOVLogicalInterconnectGroup query and stores it in the object $myLigs
  
 <pre>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> $LigName = 'VC FF Virt Prod'
+PS C:\> $CreatedLig = New-HPOVLogicalInterconnectGroup -Name $LigName -bays @{1 = "FlexFabric";2 = "FlexFabric"} -EnableIgmpSnooping $True -InternalNetworks 'VMMigration Network' | Wait-HPOVTaskComplete | Get-HPOVLogicalInterconnectGroup
+PS C:\> $CreatedLig
+
+Name            Enclosure Groups
+----            ----------------
+VC FF Virt Prod
+
+
+</pre>
+Create a new Logical Interconnect Group resource, wait for the task to complete, then retrieve the created resource.
+ 
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> Get-HPOVLogicalInterconnectGroup -exportFile "c:\myApplianceConfig\LogicaICGs.json"
 

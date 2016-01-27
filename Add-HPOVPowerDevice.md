@@ -20,14 +20,14 @@ Import a power device.
 
 #### DESCRIPTION
 
-Import a power device (iPDU)
+Import a power device (iPDU) to be managed by an HPE OneView appliance.
 
 #### PARAMETERS
 
 
-`-hostname <String>`
+`-Hostname <String>`
 
-	Hostname of the server's iLO, either IP Address or FQDN. 
+	Hostname of the iPDU, either IP Address or FQDN. 
 
 
 <table>
@@ -52,9 +52,9 @@ Import a power device (iPDU)
 <td>false</td></tr></tbody></table>
 
 
-`-username <String>`
+`-Username <String>`
 
-	Administrator account of the target iLO. 
+	Administrator account of the target iPDU. 
 
 
 <table>
@@ -79,9 +79,9 @@ Import a power device (iPDU)
 <td>false</td></tr></tbody></table>
 
 
-`-password <String>`
+`-Password <String>`
 
-	Account password of the iLO specified. 
+	Account password of the iPDU specified. 
 
 
 <table>
@@ -106,9 +106,9 @@ Import a power device (iPDU)
 <td>false</td></tr></tbody></table>
 
 
-`-force [<SwitchParameter>]`
+`-Force [<SwitchParameter>]`
 
-	Force the import of the server when currently managed by another OneView appliance. 
+	Force the import of the iPDU when currently managed by another HPE OneView appliance. 
 
 
 <table>
@@ -133,6 +133,90 @@ Import a power device (iPDU)
 <td>false</td></tr></tbody></table>
 
 
+`-ApplianceConnection <Object>`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-WhatIf [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Confirm [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
  `<CommonParameters>`
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
@@ -143,7 +227,7 @@ _None.  You cannot pipe objects to this cmdlet._
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Async Task resource to monitor progress.
 
@@ -159,7 +243,7 @@ Async Task resource to monitor progress.
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Add-HPOVPowerDevice ipdu24.example.com admin password
+PS C:\> Add-HPOVPowerDevice ipdu24.example.com admin password -ApplianceConnection MyAppliance.example.com
 
 </pre>
 Add the iPDU to the appliance.

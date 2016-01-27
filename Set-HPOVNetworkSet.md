@@ -1,6 +1,273 @@
 <a name="top"></a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
 #### <a href="#110">Library Version 1.10</a>
+
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
+
+#### NAME
+
+Set-HPOVNetworkSet
+
+#### SYNOPSIS
+
+Modify an existing network set.
+
+#### SYNTAX
+
+<pre><code>Set-HPOVNetworkSet  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+Modify a network set and/or its connection information.
+
+#### PARAMETERS
+
+
+`-netSet <Object>`
+
+	The name of the network set resource to be modified. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-name [<String>]`
+
+	The updated name value of the Network Set. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-networks [<Object>]`
+
+	An array containing the updated list of networks.  May contain Network Names or URI's. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-untaggedNetwork [<Object>]`
+
+	Aliases [-untagged, -native, -untaggedNetworkUri] 
+
+ The Name or URI of the Untaggged, or Native Network for the Network Set. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>4</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-typicalBandwidth [<Int32>]`
+
+	The updated Typical or Preferred bandwidth, in Mbps. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>6</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-maximumBandwidth [<Int32>]`
+
+	The updated MAximum bandwidth, in Mbps. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>7</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection [<Array>]`
+
+	Aliases [-appliance] 
+
+ The name of the appliance or list of appliances to execute the command against. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>${Global:ConnectedSessions} </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Single Network Set resource
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+Update Network Set resource task.
+
+
+#### RELATED LINKS
+
+* [New-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetworkSet) 
+* [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSet) 
+* [Remove-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVNetworkSet)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> $netset = Get-HPOVNetworkSet "Set-1"
+PS C:\> $netset.maximumBandwidth = 5000
+PS C:\> $netset.typicalBandwidth = 3000
+PS C:\> Set-HPOVNetworkSet $netset
+
+</pre>
+Modify "Set-1" to be maximum bandwidth of 5000.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVNetworkSet NetSet-1 | Set-HPOVNetworkSet -name NewNetSet-1 -networks @(bluenet,rednet,greennet) -untagged bluenet
+
+</pre>
+Update 'NetSet-1' with a new name, adjust the networks, and set 'bluenet' as the Untagged Network.
+
+            
+            
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
 
 <a name="120"></a>
 ### <u>HP OneView 120 Library</u>
@@ -239,33 +506,31 @@ Update 'NetSet-1' with a new name, adjust the networks, and set 'bluenet' as the
 
 
 
-<a name="120"></a>
-### <u>HP OneView 120 Library</u>
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
 
 #### NAME
 
-Wait-HPOVTaskStart
+Set-HPOVNetworkSet
 
 #### SYNOPSIS
 
-Wait for a task to start.
+Modify an existing network set.
 
 #### SYNTAX
 
-<pre><code>Wait-HPOVTaskStart  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVNetworkSet  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
-Wait for the given task to "start" (get beyond validation phase) or timeout
+Modify a network set and/or its connection information.
 
 #### PARAMETERS
 
 
-`-task <Object>`
+`-netSet <Object>`
 
-	Aliases [-taskuri] 
-
- The uri or object of the task resource to wait for. 
+	The name of the network set resource to be modified. 
 
 
 <table>
@@ -290,9 +555,9 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 <td>false</td></tr></tbody></table>
 
 
-`-timeout [<TimeSpan>]`
+`-name [<String>]`
 
-	The time or object to wait for the task to start.  Default is to wait for 20 minutes. 
+	The updated name value of the Network Set. 
 
 
 <table>
@@ -308,7 +573,117 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 <td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>$script:defaultTimeout </td></tr>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-networks [<Object>]`
+
+	An array containing the updated list of networks.  May contain Network Names or URI's. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>3</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-untaggedNetwork [<Object>]`
+
+	Aliases [-untagged, -native, -untaggedNetworkUri] 
+
+ The Name or URI of the Untaggged, or Native Network for the Network Set. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>4</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-typicalBandwidth [<Int32>]`
+
+	The updated Typical or Preferred bandwidth, in Mbps. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>6</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-maximumBandwidth [<Int32>]`
+
+	The updated MAximum bandwidth, in Mbps. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>7</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -323,29 +698,43 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 
-_None.  You cannot pipe objects to this cmdlet._
+_System.Management.Automation.PSCustomObject_
+
+    Single Network Set resource
 
 #### OUTPUTS
 
 _System.Management.Automation.PSCustomObject_
 
-Task completion or error message.
+Update Network Set resource task.
 
 
 #### RELATED LINKS
 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete) 
-* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVTask)
+* [New-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetworkSet) 
+* [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSet) 
+* [Remove-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVNetworkSet)
 
 
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Wait-HPOVTaskstart /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
+PS C:\> $netset = Get-HPOVNetworkSet "Set-1"
+PS C:\> $netset.maximumBandwidth = 5000
+PS C:\> $netset.typicalBandwidth = 3000
+PS C:\> Set-HPOVNetworkSet $netset
+
 
 </pre>
-Wait for task to start
+Modify "Set-1" to be maximum bandwidth of 5000.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVNetworkSet NetSet-1 | Set-HPOVNetworkSet -name NewNetSet-1 -networks @(bluenet,rednet,greennet) -untagged bluenet
+
+</pre>
+Update 'NetSet-1' with a new name, adjust the networks, and set 'bluenet' as the Untagged Network.
 
             
             

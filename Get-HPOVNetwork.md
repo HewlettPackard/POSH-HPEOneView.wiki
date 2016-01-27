@@ -46,7 +46,7 @@ Obtain a collection of network resources which have the specified type and/or na
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByValue)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -170,7 +170,9 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 
-_None.  You cannot pipe objects to this cmdlet._
+_System.String_
+
+    Network Resource Name(s).
 
 #### OUTPUTS
 
@@ -226,19 +228,26 @@ Return all Ethernet Networks that match 'VLAN_19*'.
  
 <pre>-------------------------- EXAMPLE 4 --------------------------
         
+PS C:\> $ethNets = 'Net1','Net2','Net3' | Get-HPOVNetwork -Type Ethernet -ApplianceConnection MyAppliance.domain.com
+
+</pre>
+Return Net1, Net2, and Net3 Ethernet Networks from the specified appliance connection.
+ 
+<pre>-------------------------- EXAMPLE 5 --------------------------
+        
 PS C:\> Get-HPOVNetwork -exportFile "c:\myApplianceConfig\myNets.json"
 
 </pre>
 Exports all networks to the file myNets.json in JSON format.
  
-<pre>-------------------------- EXAMPLE 5 --------------------------
+<pre>-------------------------- EXAMPLE 6 --------------------------
         
 PS C:\> Get-HPOVNetwork -x "c:\myApplianceConfig\myNets.json" -type Ethernet
 
 </pre>
 Exports only the ethernet networks to the file myNets.json.
  
-<pre>-------------------------- EXAMPLE 6 --------------------------
+<pre>-------------------------- EXAMPLE 7 --------------------------
         
 PS C:\> Get-HPOVNetwork
 Type: Ethernet

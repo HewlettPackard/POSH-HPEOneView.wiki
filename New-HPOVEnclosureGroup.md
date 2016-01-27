@@ -215,13 +215,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]_
 
     Single Logical Interconnect Group resource object.
 
 #### OUTPUTS
 
-_System.Management.Automation.PSCustomObject_
+_HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]_
 
 The newly created enclosure group resource
 

@@ -22,13 +22,12 @@ Retrieve Network Set resource(s).
 
 #### DESCRIPTION
 
-Retrieves a list of all Network Sets or just specific Networks Sets via a query if the name
-parameter is provided.  The Network Set output can be sent to a file using the exportFile parameter.
+Retrieves a list of all Network Sets or just specific Networks Sets via a query if the name parameter is provided.  The Network Set output can be sent to a file using the exportFile parameter.
 
 #### PARAMETERS
 
 
-`-name [<String>]`
+`-Name [<String>]`
 
 	The name of the Network Set to retrieve. 
 
@@ -55,9 +54,14 @@ parameter is provided.  The Network Set output can be sent to a file using the e
 <td>false</td></tr></tbody></table>
 
 
-`-List [<SwitchParameter>]`
+`-ApplianceConnection [<Array>]`
 
-	Display Network Set information in a formatted table. 
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} 
 
 
 <table>
@@ -73,7 +77,7 @@ parameter is provided.  The Network Set output can be sent to a file using the e
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>False </td></tr>
+<td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -86,6 +90,7 @@ parameter is provided.  The Network Set output can be sent to a file using the e
 
 	Aliases [-x, -export] 
 
+  
  The full path and file name to export the contents retrieved from the call to Get-HPOVNetworkSet. 
 
 
@@ -123,15 +128,13 @@ _None.  You cannot pipe objects to this cmdlet._
 
 _System.Management.Automation.PSCustomObject_
 
-      Single Network Set
+Single Network Set
 
  
 _System.Array_
 
 Multiple Network Sets
 
- 
-_A Network Set or Network Sets collection object._
 
 #### RELATED LINKS
 

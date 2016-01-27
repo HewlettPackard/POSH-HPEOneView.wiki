@@ -25,7 +25,7 @@ Obtain a collection of Enclosure Group resources, or a single Enclosure Group wi
 #### PARAMETERS
 
 
-`-name [<String>]`
+`-Name [<String>]`
 
 	The name of the Enclosure Group resource to be returned.  All enclosure group resources will be returned if omitted. 
 

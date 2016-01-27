@@ -124,13 +124,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 _System.String_
 
     Task URI 
-_HPOneView.Task {System.Management.Automation.PSCustomObject}_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
     Task resource object.
 
 #### OUTPUTS
 
-_HPOneView.Task {System.Management.Automation.PSCustomObject}_
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 The finished Task object that includes the task result.
 
