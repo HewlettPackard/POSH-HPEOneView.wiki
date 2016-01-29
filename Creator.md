@@ -43,7 +43,7 @@ List of OV resources includes:
 * Username and password of the OV administrator
 
 **Note 2:**
-* Each operation can be executed independently. If you don't want to create a given resource, you can simply skip the operation. However, there are some dependencies of resources and order of creation operation. For instance, you cannot cretae enclosure group before creating Logical Interconnect groups. A prefix is used in each CSV file to remind the sequence order.
+* Each operation can be executed independently. If you don't want to create a given resource, you can simply skip the operation. However, there are some dependencies of resources and order of creation operation. For instance, you cannot create enclosure group before creating Logical Interconnect groups. A prefix is used in each CSV file to remind the sequence order.
 
 ## Create OneView Ethernet networks
 
