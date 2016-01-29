@@ -38,7 +38,7 @@ List of OV resources includes:
 
 # Script in Action!
 
-**Note 1:** Replace the default values with values defined in your appliance:
+**Note 1:** : Replace the default values with values defined in your appliance:
 * IP address of the OV appliance
 * Username and password of the OV administrator
 
@@ -64,7 +64,7 @@ List of OV resources includes:
 
      C:\OneView\Creator.ps1 -OVStorageSystemCSV c:\Oneview\csv\3a-StorageSystem.csv -OVFCNetworksCSV c:\Oneview\csv\3b-FCNetworks.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
 
-<Insert images Sts-1 , Sts-2, FC-1, FC-2>
+<Insert images FC-1, FC-2, Sts-1 , Sts-2, Sts-3,Sts-4,Sts-5,sts-6>
 
 
 ## Create Fibre Channel networks ONLY
@@ -103,7 +103,7 @@ List of OV resources includes:
 ## Create Server Profiles
 	C:\OneView\Creator.ps1  -OVProfileCSV c:\Oneview\csv\9a-Profile.csv -OVProfileConnectionCSV c:\Oneview\csv\9b-ProfileConnection.csv -OVProfileStorageCSV c:\Oneview\csv\9c-ProfileStorage.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
 
-<Insert images  SP-1, SP-2>
+<Insert images  SP-1, SP-2, SP-3, SP-4>
 
 
 <img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/icon_download.png"/>[Download Script Source] 
