@@ -2,7 +2,7 @@
 Creator.ps1 is a PowerShell script used to create OV Resources using CSV files.
 List of OV resources includes:
 * Ethernet Networks - Network Sets
-* Fiber Channel networks : Direct Attach or Fabric Attach
+* Fibre Channel networks : Direct Attach or Fabric Attach
 * SAN Manager
 * Storage System / Storage Pools
 * Storage Volume Templates / Storage Volumes
@@ -38,7 +38,7 @@ List of OV resources includes:
 
 # Script in Action!
 
-**Note 1:** : Replace the default values with values defined in your appliance:
+**Note 1:** Replace the default values with values defined in your appliance:
 * IP address of the OV appliance
 * Username and password of the OV administrator
 
