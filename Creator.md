@@ -17,8 +17,7 @@ Download the Creator-Oneview.zip file and follow the instructions as documented 
 
 # Pre-requisites
 * OneView appliance 1.2 / 2.0
-* OneView DCS appliance 1.2 / 2.0
-* OneView PowerShell library v1.20.275.0
+* OneView PowerShell library v1.20
 * Windows PowerShell 3.0
 
 # Examples of OV resources creation
