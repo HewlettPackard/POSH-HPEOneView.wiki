@@ -12,14 +12,99 @@ List of OV resources includes:
 * Enclosures
 * Server Profiles with network connections and attached storage
 
-# Instructions
-Download the Creator-Oneview.zip file and follow the instructions as documented in the **HPE OneView Automation with PowerShell** document
 
 # Pre-requisites
 * OneView appliance 1.2 / 2.0
 * OneView PowerShell library v1.20
 * Windows PowerShell 3.0
+* Microsoft Excel
 
-# Examples of OV resources creation
-     .\Creator.ps1 – OVApplianceIP 10.254.1.39 – OVAdminName Administrator –OVAdminPassword P@ssword1 – OneViewModule HPOneView.120 –OVEthernetnetworksCSV CSV\DCS-1-Ethernetnetworks.csv
 
+# Instructions
+* Download the Creator-Oneview.zip file.
+* On your Windows machine, create a folder, for example C:\OneView
+* Unzip Creator-Oneview.zip in the folder
+* Open a PowerShell command window with the Administrator privilege.
+* if necessary, run the command : Set-ExecutionPolicy Unrestricted
+* Go to the folder C:\OneView\CSV
+* Open the Excel file and review the different tabs.The Excel file contains all definitions for various attributes. Each attribute and possible values are contained in tabs in Excel
+* Modify values in each tab to match with your environment
+* Save **each** tab as a CSV file. See examples of CSV files for naming convention
+
+ <Insert image Excel-file here>
+
+
+
+
+# Script in Action!
+
+**Note 1:** Replace the default values with values defined in your appliance:
+* IP address of the OV appliance
+* Username and password of the OV administrator
+
+**Note 2:**
+* Each operation can be executed independently. If you don't want to create a given resource, you can simply skip the operation. However, there are some dependencies of resources and order of creation operation. For instance, you cannot cretae enclosure group before creating Logical Interconnect groups. A prefix is used in each CSV file to remind the sequence order.
+
+## Create OneView Ethernet networks
+
+     C:\OneView\Creator.ps1 -OVEthernetNetworksCSV c:\Oneview\csv\1-EthernetNetworks.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
+
+
+<Insert images Ether-1 , Ether-2 ,Ether-3>
+
+
+## Import SAN Manager
+
+     C:\OneView\Creator.ps1 -OVSanManagerCSV c:\Oneview\csv\2a-SANManager.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
+
+<Insert images SAN-1 , SAN-2>
+
+
+## Import StorageSystem and Create Fibre Channel networks
+
+     C:\OneView\Creator.ps1 -OVStorageSystemCSV c:\Oneview\csv\3a-StorageSystem.csv -OVFCNetworksCSV c:\Oneview\csv\3b-FCNetworks.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
+
+<Insert images Sts-1 , Sts-2, FC-1, FC-2>
+
+
+## Create Fibre Channel networks ONLY
+
+     C:\OneView\Creator.ps1 -OVFCNetworksCSV c:\Oneview\csv\3b-FCNetworks.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
+
+<Insert images  FC-1, FC-2>
+
+## Create Storage Volume Templates and Storage Volumes
+
+	 C:\OneView\Creator.ps1 -OVStorageVolumeTemplateCSV c:\Oneview\csv\4a-StorageVolumeTemplate.csv  -OVStorageVolumeCSV c:\Oneview\csv\4b-StorageVolume.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
+
+<Insert images  SV-1, SV-2, SV-3>
+
+## Create Logical Interconnect Group
+	 C:\OneView\Creator.ps1  -OVLogicalInterConnectGroupCSV c:\Oneview\csv\5-LogicalInterConnectGroup.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
+
+<Insert images  LIG-1, LIG-2>
+
+## Create Uplink Sets
+	 C:\OneView\Creator.ps1  -OVUplinkSetCSV c:\Oneview\csv\6-Uplinkset.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
+
+
+<Insert images  UL-1, UL-2, UL-3>
+
+## Create Enclosure Groups
+	 C:\OneView\Creator.ps1  -OVEnclosureGroupCSV c:\Oneview\csv\7-EnclosureGroup.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
+
+<Insert images  EG-1, EG-2>
+
+## Create Enclosures
+	 C:\OneView\Creator.ps1  -OVEnclosureCSV c:\Oneview\csv\8-Enclosure.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
+
+<Insert images  Enc-1, Enc-2>
+
+## Create Server Profiles
+	C:\OneView\Creator.ps1  -OVProfileCSV c:\Oneview\csv\9a-Profile.csv -OVProfileConnectionCSV c:\Oneview\csv\9b-ProfileConnection.csv -OVProfileStorageCSV c:\Oneview\csv\9c-ProfileStorage.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
+
+<Insert images  SP-1, SP-2>
+
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/icon_download.png"/>[Download Script Source] 
+(insert zip here)
