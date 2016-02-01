@@ -28,10 +28,21 @@ List of OV resources includes:
 * if necessary, run the command : Set-ExecutionPolicy Unrestricted
 * Go to the folder C:\OneView\CSV
 * Open the Excel file and review the different tabs.The Excel file contains all definitions for various attributes. Each attribute and possible values are contained in tabs in Excel
-* Modify values in each tab to match with your environment
-* Save **each** tab as a CSV file. See examples of CSV files for naming convention
+
 
 <img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/Excel-file.png" />
+
+
+
+* Modify values in each tab to match with your environment
+* Save the Excel file.
+* Generate corresponding CSV files using the script below: 
+
+          C:\OneView\ExportExceltoCSV.ps1 -ExcelFile C:\OneView\OneViewNetwork-2016.xlsx 
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/ExporttoCSV.png" />
+
+
 
 
 # Script in Action!
