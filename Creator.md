@@ -31,8 +31,6 @@ List of OV resources includes:
 * Modify values in each tab to match with your environment
 * Save **each** tab as a CSV file. See examples of CSV files for naming convention
 
- <Insert image Excel-file here>
-
 
 
 
