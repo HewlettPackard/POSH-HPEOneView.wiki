@@ -158,4 +158,4 @@ List of OV resources includes:
 
 
 <img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/icon_download.png"/>[Download Script Source] 
-((https://github.com/HewlettPackard/POSH-HPOneView/wiki/Examples/Creator.zip))
+(https://github.com/HewlettPackard/POSH-HPOneView/wiki/Examples/Creator.zip)
