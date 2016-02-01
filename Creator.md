@@ -31,7 +31,7 @@ List of OV resources includes:
 * Modify values in each tab to match with your environment
 * Save **each** tab as a CSV file. See examples of CSV files for naming convention
 
-
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/Excel-file.png" />
 
 
 # Script in Action!
@@ -47,8 +47,12 @@ List of OV resources includes:
 
      C:\OneView\Creator.ps1 -OVEthernetNetworksCSV c:\Oneview\csv\1-EthernetNetworks.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
 
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/Ether-1.png" />
 
-<Insert images Ether-1 , Ether-2 ,Ether-3>
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/Ether-2.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/Ether-3.png" />
+
 
 
 ### Import SAN Manager
