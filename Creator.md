@@ -59,53 +59,102 @@ List of OV resources includes:
 
      C:\OneView\Creator.ps1 -OVSanManagerCSV c:\Oneview\csv\2a-SANManager.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
 
-<Insert images SAN-1 , SAN-2>
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/SAN-1.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/SAN-2.png" />
 
 
 ### Import StorageSystem and Create Fibre Channel networks
 
      C:\OneView\Creator.ps1 -OVStorageSystemCSV c:\Oneview\csv\3a-StorageSystem.csv -OVFCNetworksCSV c:\Oneview\csv\3b-FCNetworks.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
 
-<Insert images FC-1, FC-2, Sts-1 , Sts-2, Sts-3,Sts-4,Sts-5,sts-6>
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/fc-1.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/FC-2.png" />
+
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/sts-1.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/sts-2.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/sts-3.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/sts-4.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/sts-5.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/sts-6.png" />
+
+
 
 
 ### Create Fibre Channel networks ONLY
 
      C:\OneView\Creator.ps1 -OVFCNetworksCSV c:\Oneview\csv\3b-FCNetworks.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
 
-<Insert images  FC-1, FC-2>
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/fc-1.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/FC-2.png" />
+
 
 ### Create Storage Volume Templates and Storage Volumes
 
-	 C:\OneView\Creator.ps1 -OVStorageVolumeTemplateCSV c:\Oneview\csv\4a-StorageVolumeTemplate.csv  -OVStorageVolumeCSV c:\Oneview\csv\4b-StorageVolume.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
+	 C:\OneView\Creator.ps1 -OVStorageVolumeTemplateCSV c:\Oneview\csv\4a-StorageVolumeTemplate.csv  -OVStorageVolumeCSV c:\Oneview\csv\4b-StorageVolume.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPsveView.120
 
-<Insert images  SV-1, SV-2, SV-3>
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/sv-1.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/sv-2.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/sv-3.png" />
+
+
 
 ### Create Logical Interconnect Group
 	 C:\OneView\Creator.ps1  -OVLogicalInterConnectGroupCSV c:\Oneview\csv\5-LogicalInterConnectGroup.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
 
-<Insert images  LIG-1, LIG-2>
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/lig-1.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/lig-2.png" />
 
 ### Create Uplink Sets
 	 C:\OneView\Creator.ps1  -OVUplinkSetCSV c:\Oneview\csv\6-Uplinkset.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
 
 
-<Insert images  UL-1, UL-2, UL-3>
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/ul-1.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/ul-2.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/ul-3.png" />
+
+
 
 ### Create Enclosure Groups
 	 C:\OneView\Creator.ps1  -OVEnclosureGroupCSV c:\Oneview\csv\7-EnclosureGroup.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
 
-<Insert images  EG-1, EG-2>
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/EG-1.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/EG-2.png" />
+
 
 ### Create Enclosures
 	 C:\OneView\Creator.ps1  -OVEnclosureCSV c:\Oneview\csv\8-Enclosure.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
 
-<Insert images  Enc-1, Enc-2>
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/enc-1.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/enc-2.png" />
+
 
 ### Create Server Profiles
 	C:\OneView\Creator.ps1  -OVProfileCSV c:\Oneview\csv\9a-Profile.csv -OVProfileConnectionCSV c:\Oneview\csv\9b-ProfileConnection.csv -OVProfileStorageCSV c:\Oneview\csv\9c-ProfileStorage.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
 
-<Insert images  SP-1, SP-2, SP-3, SP-4>
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/SP-1.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/SP-2.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/SP-3.png" />
+
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_files/SP-4.png" />
 
 
 <img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/icon_download.png"/>[Download Script Source] 
