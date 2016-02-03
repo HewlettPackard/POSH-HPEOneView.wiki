@@ -52,9 +52,9 @@ This cmdlet will return the configured SAN Manager(s).
 <td>false</td></tr></tbody></table>
 
 
-`-List [<SwitchParameter>]`
+`-ApplianceConnection [<Array>]`
 
-	Deprecated.  Generate a table formated list of all or the specific SAN Manager. 
+	 
 
 
 <table>
@@ -70,7 +70,7 @@ This cmdlet will return the configured SAN Manager(s).
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>False </td></tr>
+<td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -113,21 +113,14 @@ Multiple SAN Manager resources
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVSanManager
+Name            Status State   Type                    Version  Managed SANs
+----            ------ -----   ----                    -------  ------------
+bna1.domain.com OK     Managed Brocade Network Advisor 12.3.4.5 {Fabric_A, Fabric_B}
+bna2.domain.com OK     Managed Brocade Network Advisor 12.3.4.5 {Fabric_C, Fabric_D}
+    
 
 </pre>
-Get all SAN Manager resource objects.
- 
-<pre>-------------------------- EXAMPLE 2 --------------------------
-        
-PS C:\> Get-HPOVSanManager
-Name                        SAN Manager Type          Version  State Managed SANs         Unimported SANs
-----                        ----------------          -------  ----- ------------         ---------------
-bna.contoso.com             Brocade Network Advisor   12.1.5.5 Ready {Fabric A, Fabric B} None
-Local Direct Attach Manager Direct Attach SAN Manager 1.0.0    Ready None                 None
-
-
-</pre>
-Display all SAN Managers in a list.
+Display all SAN Managers.
 
             
             

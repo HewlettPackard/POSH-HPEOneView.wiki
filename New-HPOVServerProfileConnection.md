@@ -506,6 +506,13 @@ Create a Network Connection ID 1, that is assigned to Net41 network, with Auto P
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
+PS C:\> $con41 = Get-HPOVNetwork "FCoE Fabric A" | New-HPOVServerProfileConnection -connectionId 1 -connectionType FibreChannel
+
+</pre>
+Create a Network Connection ID 1, that is assigned to the FCoE network 'FCoE Fabric A', with Auto Port assignment.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
+        
 PS C:\> $net42 = Get-HPOVNetwork "Net-42"
 PS C:\> $con42 = New-HPOVServerProfileConnection -connectionId 2 -connectionType Ethernet -network $net42 -bootable -priority Primary
     
@@ -513,19 +520,26 @@ PS C:\> $con42 = New-HPOVServerProfileConnection -connectionId 2 -connectionType
 </pre>
 Create a Server Profile Connection ID 2, assigned to Net42 that is PXE Primary bootable.
  
-<pre>-------------------------- EXAMPLE 4 --------------------------
+<pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> $conFabricA = Get-HPOVNetwork "Fabric A" | New-HPOVServerProfileConnection -connectionId 3 -connectionType FibreChannel -bootable -priority Primary -arrayWwpn '20:21:00:02:AC:00:15:2C' -lun 1
 
 </pre>
 Create a Server Profile Connection ID 3, assigned to Fabric A that is FC BfS Primary bootable.
  
-<pre>-------------------------- EXAMPLE 5 --------------------------
+<pre>-------------------------- EXAMPLE 6 --------------------------
         
 PS C:\> $con41 =  Get-HPOVNetwork "Net-41" | New-HPOVServerProfileConnection -connectionId 1 -connectionType Ethernet -userdefined -mac 11:22:33:44:55:66 -name "VLAN41 Prod Net"
 
 </pre>
 Create a Network Connection ID 1, that is assigned to Net41 network, with Auto Port assignment and custom MAC Address.
+ 
+<pre>-------------------------- EXAMPLE 7 --------------------------
+        
+PS C:\> $con41 =  Get-HPOVNetwork 'Fabric A' | New-HPOVServerProfileConnection -connectionId 3 -connectionType FibreChannel -userdefined -mac 11:22:33:44:55:66 -wwpn 10:00:00:00:a1:55:1b:8f -wwnn 20:00:00:00:a1:55:1b:8f -name "VC FF Fabric A Connection"
+
+</pre>
+Create a Network Connection ID 3, that is assigned to a FibreChannel network, with Auto Port assignment and user defined hardware address values.
 
             
             

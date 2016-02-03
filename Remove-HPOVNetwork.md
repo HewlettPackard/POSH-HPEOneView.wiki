@@ -27,11 +27,9 @@ Delete a network and its corresponding default connection type.
 #### PARAMETERS
 
 
-`-network <Object>`
+`-Resource <Object>`
 
-	Aliases [-name, -uri] 
-
-    The network object(s), name(s) or URI(s) to be deleted. 
+	 
 
 
 <table>
@@ -78,6 +76,33 @@ Delete a network and its corresponding default connection type.
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Force [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -169,7 +194,7 @@ Async Removal task.
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $task = Remove-HPOVNetwork -network "yellow"
-PS C:\> Wait-HPOVTaskComplete $task.uri
+PS C:\> Wait-HPOVTaskComplete $task
 
 
 </pre>

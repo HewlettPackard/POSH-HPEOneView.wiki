@@ -48,7 +48,7 @@ This cmdlet will install licenses on the appliance.
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByValue)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -117,7 +117,9 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 
-_None.  You cannot pipe objects to this cmdlet._
+_System.String_
+
+    License key in String Format, from Get-Content or an Array of String.
 
 #### OUTPUTS
 
@@ -146,9 +148,13 @@ Install license on the appliance connection.
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> New-HPOVlicense -file c:\licenses.txt -ApplianceConnection MyAppliance.domain.com
+Install licenses from a file.
+
+PS C:\> GC C:\licenses.txt | New-HPOVlicense -ApplianceConnection MyAppliance.domain.com
+
 
 </pre>
-Install licenses from a file.
+Install licenses read from a file by Get-Content.
 
             
             

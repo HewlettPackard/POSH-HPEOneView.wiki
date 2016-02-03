@@ -24,7 +24,15 @@ Add a supported SAN Manager
 
 Add a new SAN Manager to the appliance.  SAN Managers are hardware or software systems that manage SANs. The SAN Managers resource enables you to bring SAN management systems and the SANs they manage under management of the appliance. You can associate the managed SANs to Fibre Channel networks on the appliance when creating a (New-HPOVNetwork) or updating an existing (Set-HPOVNetwork) Fibre Channel Network Resource. This enables the appliance to automate zoning to make the SANs visible to server profiles. Zoning defines connections between Fibre Channel endpoints. Zones are a group of endpoints that can communicate with each other. Open SANs allow communication between all endpoints.
 
-Supported SAN Managers are 'Brocade SAN Network Advisor' and 'NP Networking 5900CP'.  Please see the HPE OneView Support Matrix for supported versions.
+Supported SAN Managers are:
+
+* Brocade SAN Network Advisor
+* HPE Networking 5900CP  (FC or FCoE)
+* HPE Networking 5900AF (FC-only)
+* Cisco Nexus (FC or FCoE)
+* Cisco MDS (FC-only)
+	
+Please see the HPE OneView Support Matrix for supported versions.
 
 #### PARAMETERS
 
@@ -35,7 +43,8 @@ Supported SAN Managers are 'Brocade SAN Network Advisor' and 'NP Networking 5900
 
   
  * bna or Brocade Network Advisor 
- * HP (HPN 5900CP) 
+ * HP (HPN 5900CP or HPN 5900AF) 
+ * Cisco 
 
 
 <table>
@@ -362,6 +371,65 @@ Supported SAN Managers are 'Brocade SAN Network Advisor' and 'NP Networking 5900
 <tr>
 <td>Default value</td>
 <td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Async [<SwitchParameter>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection [<Array>]`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

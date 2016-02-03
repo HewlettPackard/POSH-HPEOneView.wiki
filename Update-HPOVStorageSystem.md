@@ -1,6 +1,146 @@
 <a name="top"></a>
+#### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
 #### <a href="#110">Library Version 1.10</a>
+
+<a name="200"></a>
+### <u>HP OneView 200 Library</u>
+
+#### NAME
+
+Update-HPOVStorageSystem
+
+#### SYNOPSIS
+
+Update/Refresh available Storage Systems
+
+#### SYNTAX
+
+<pre><code>Update-HPOVStorageSystem  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Update-HPOVStorageSystem  [&lt;CommonParameters&gt;]</code></pre>
+
+#### DESCRIPTION
+
+This cmdlet will update or refresh all or a specific storage system configured on the HPE OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.
+
+#### PARAMETERS
+
+
+`-StorageSystem [<Object>]`
+
+	Aliases [-Name] 
+
+ The Name, URI or Resource Object of the specific Storage System to update/refresh. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-SerialNumber [<String>]`
+
+	The Serial Number of the specific Storage System to update/refresh. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>1</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+ `<CommonParameters>`
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
+
+#### INPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+    Single Storage System
+
+#### OUTPUTS
+
+_System.Management.Automation.PSCustomObject_
+
+Single Storage System
+
+ 
+_System.Array_
+
+Multiple Storage Systems
+
+
+#### RELATED LINKS
+
+* [Get-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageSystem) 
+* [Add-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStorageSystem) 
+* [Remove-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStorageSystem) 
+* [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
+* [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStoragePool) 
+* [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStoragePool) 
+* [Get-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolumeTemplate) 
+* [New-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolumeTemplate) 
+* [Remove-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStorageVolumeTemplate)
+
+
+#### EXAMPLES
+        
+<pre>-------------------------- EXAMPLE 1 --------------------------
+        
+PS C:\> Update-HPOVStorageSystem -name HP3PAR_1
+
+</pre>
+Get all storage system resource objects managed by the appliance.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVStorageSystem | Update-HPOVStorageSystem
+
+</pre>
+Get all managed Storage Systems and refresh them.
+
+            
+            
+
+***
+<div align=right><a href="#Top">Top</a></div>
+
+
 
 <a name="120"></a>
 ### <u>HP OneView 120 Library</u>
@@ -141,33 +281,35 @@ Get all managed Storage Systems and refresh them.
 
 
 
-<a name="120"></a>
-### <u>HP OneView 120 Library</u>
+<a name="110"></a>
+### <u>HP OneView 110 Library</u>
 
 #### NAME
 
-Wait-HPOVTaskStart
+Update-HPOVStorageSystem
 
 #### SYNOPSIS
 
-Wait for a task to start.
+Update/Refresh available Storage Systems
 
 #### SYNTAX
 
-<pre><code>Wait-HPOVTaskStart  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVStorageSystem  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code>Update-HPOVStorageSystem  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
-Wait for the given task to "start" (get beyond validation phase) or timeout
+This cmdlet will update or refresh all or a specific storage system configured on the HP OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.
 
 #### PARAMETERS
 
 
-`-task <Object>`
+`-StorageSystem [<Object>]`
 
-	Aliases [-taskuri] 
+	Aliases [-Name] 
 
- The uri or object of the task resource to wait for. 
+ Optional. The Name, URI or Resource Object of the specific Storage System to update/refresh. 
 
 
 <table>
@@ -177,7 +319,7 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>1</td></tr>
@@ -192,9 +334,9 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 <td>false</td></tr></tbody></table>
 
 
-`-timeout [<TimeSpan>]`
+`-SerialNumber [<String>]`
 
-	The time or object to wait for the task to start.  Default is to wait for 20 minutes. 
+	Optional. The Serial Number of the specific Storage System to update/refresh. 
 
 
 <table>
@@ -207,10 +349,10 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>2</td></tr>
+<td>1</td></tr>
 <tr>
 <td>Default value</td>
-<td>$script:defaultTimeout </td></tr>
+<td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -225,29 +367,50 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 
-_None.  You cannot pipe objects to this cmdlet._
+_System.Management.Automation.PSCustomObject_
+
+    Single Storage System
 
 #### OUTPUTS
 
 _System.Management.Automation.PSCustomObject_
 
-Task completion or error message.
+Single Storage System
+
+ 
+_System.Array_
+
+Multiple Storage Systems
 
 
 #### RELATED LINKS
 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete) 
-* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVTask)
+* [Get-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageSystem) 
+* [Add-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStorageSystem) 
+* [Remove-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStorageSystem) 
+* [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
+* [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStoragePool) 
+* [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStoragePool) 
+* [Get-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolumeTemplate) 
+* [New-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolumeTemplate) 
+* [Remove-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStorageVolumeTemplate)
 
 
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Wait-HPOVTaskstart /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
+PS C:\> Update-HPOVStorageSystem -name HP3PAR_1
 
 </pre>
-Wait for task to start
+Get all storage system resource objects managed by the appliance.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVStorageSystem | Update-HPOVStorageSystem
+
+</pre>
+Get all managed Storage Systems and refresh them.
 
             
             

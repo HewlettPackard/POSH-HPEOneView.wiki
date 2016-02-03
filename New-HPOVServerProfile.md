@@ -525,16 +525,12 @@ The code example above will return all matching BIOS Settings where the name con
  * UEFIOptimized 
  * BIOS 
   
- If you select UEFI or UEFI optimized for an HP ProLiant DL Gen9 rack mount server, the remaining boot setting available is the  
- PXE boot policy. 
+ If you select UEFI or UEFI optimized for an HP ProLiant DL Gen9 rack mount server, the remaining boot setting available is the PXE boot policy. 
   
- For the UEFI or UEFI optimized boot mode options, the boot mode choice should be based on the expected OS and required boot  
- features for the server hardware. UEFI optimized boot mode reduces the time the system spends in POST (Video driver  
- initialization). In order to select the appropriate boot mode, consider the following: 
+ For the UEFI or UEFI optimized boot mode options, the boot mode choice should be based on the expected OS and required boot features for the server hardware. UEFI optimized boot mode reduces the time the system spends in POST (Video driver initialization). In order to select the appropriate boot mode, consider the following: 
   
  * If a secure boot is required, the boot mode must be set to UEFI or UEFI optimized . 
- * For operating systems that do not support UEFI (such as DOS, or older versions of Windows and Linux), the boot mode must be  
- set to BIOS. 
+ * For operating systems that do not support UEFI (such as DOS, or older versions of Windows and Linux), the boot mode must be set to BIOS. 
  * When booting in UEFI mode, Windows 7, Server 2008, or 2008 R2 should not be set to UEFIOptimized. 
   
  Default: BIOS 
@@ -562,7 +558,7 @@ The code example above will return all matching BIOS Settings where the name con
 <td>false</td></tr></tbody></table>
 
 
-`-pxeBootPolicy [<String>]`
+`-PxeBootPolicy [<String>]`
 
 	Controls the ordering of the network modes available to the Flexible LOM (FLB); for example, IPv4 and IPv6. 
 
@@ -602,7 +598,7 @@ The code example above will return all matching BIOS Settings where the name con
 <td>false</td></tr></tbody></table>
 
 
-`-manageBoot [<SwitchParameter>]`
+`-ManageBoot [<SwitchParameter>]`
 
 	Aliases [-boot] 
 
@@ -634,7 +630,7 @@ The code example above will return all matching BIOS Settings where the name con
 <td>false</td></tr></tbody></table>
 
 
-`-bootOrder [<Array>]`
+`-BootOrder [<Array>]`
 
 	Boot Order settings to be managed. 
 
@@ -668,9 +664,36 @@ The code example above will return all matching BIOS Settings where the name con
 <td>false</td></tr></tbody></table>
 
 
-`-localstorage [<SwitchParameter>]`
+`-LocalStorage [<SwitchParameter>]`
 
 	Enable local storage settings to be managed on the server.  Will only enable embedded Smart Array controller management. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ImportLogicalDisk [<SwitchParameter>]`
+
+	Specify if the logical drives in the current configuration should be imported.  Parameter cannot be combined with Initialize and/or LogicalDisk. 
 
 
 <table>
@@ -699,11 +722,6 @@ The code example above will return all matching BIOS Settings where the name con
 
 	Indicates whether the local storage controller should be reset to factory defaults before applying the local storage settings from the server profile. 
 
-  
- *************   ************* 
- ***WARNING*** Setting this will overwrite an existing logical disk if present, and without further warning. ***WARNING*** 
- *************   ************* 
-
 
 <table>
 <tbody>
@@ -727,9 +745,93 @@ The code example above will return all matching BIOS Settings where the name con
 <td>false</td></tr></tbody></table>
 
 
+`-ControllerMode [<String>]`
+
+	Specify to configure the local Smart Array Controller. 
+
+  
+ HBA  - Specify to set the controller mode to support JBOD. 
+ RAID - Classic, RAID operational mode. 
+  
+ *************   ************* 
+ ***WARNING*** Setting this will overwrite an existing logical disk if present, and without further warning. ***WARNING*** 
+ *************   ************* 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>RAID </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-LogicalDisk [<Object>]`
+
+	A collection of LogicalDisk configuration objects.  Can be created manually or with the New-HPOVServerProfileLogicalDisk helper CMDLET. 
+
+  
+ [System.Array] @( 
+ [PSCustomObject]@{ 
+  
+ [System.Bool]bootable   - Indicates if the logical drive is bootable or not.  
+ [System.String]driveName- The name of the logical drive.  
+ [System.String]driveTechnology  - Defines the interface type for drives that will be  
+   used to build the logical drive. Supported values  
+   depend on the local storage capabilities of the  
+   selected server hardware type.  
+ 		[System.String]raidLvel - The RAID level of the logical drive. Supported values 
+   depend on the local storage capabilities of the  
+   selected server hardware type 
+ [System.Int32]numPhysicalDrives - The number of physical drives to be used to build 
+   the logical drive. The provided values must be  
+   consistent with the selected RAID level and cannot  
+   exceed the maximum supported number of drives for  
+   the selected server hardware type.  
+  
+ } 
+ ) 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
 `-Bootable [<SwitchParameter>]`
 
-	Indicates if the logical drive is bootable or not. 
+	DEPRECATED as of v2.00. 
 
 
 <table>
@@ -756,14 +858,7 @@ The code example above will return all matching BIOS Settings where the name con
 
 `-RaidLevel [<String>]`
 
-	RAID level of the logical drive.  Local Smart Array controller must support the required RAID level with the appropriate amount of drives. 
-
-  
- Allowed parameter values: 
-  
- * None 
- * Raid0 
- * Raid1 
+	DEPRECATED as of v2.00 
 
 
 <table>
@@ -1301,6 +1396,7 @@ If successful returns a task resource which may be polled to follow the progress
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
 * [Get-HPOVServerHardwareType] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerHardwareType) 
 * [New-HPOVServerProfileConnection] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfileConnection) 
+* [New-HPOVServerProfileLogicalDisk] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfileLogicalDisk) 
 * [Get-HPOVServerProfileConnectionList] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerProfileConnectionList) 
 * [New-HPOVServerProfileAttachVolume] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfileAttachVolume) 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
@@ -1310,8 +1406,8 @@ If successful returns a task resource which may be polled to follow the progress
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> $svr = Get-HPOVServer "ServerA" -ApplianceConnection 'MyAppliance.domain.com'
-PS C:\> New-HPOVServerProfile -name "Profile 1" -server $svr  -ApplianceConnection 'MyAppliance.domain.com' | Wait-HPOVTaskComplete
+PS C:\> $svr = Get-HPOVServer "Encl1, Bay 1" -ApplianceConnection 'MyAppliance.domain.com'
+PS C:\> New-HPOVServerProfile -name "My Basic Server Profile" -server $svr  -ApplianceConnection 'MyAppliance.domain.com' | Wait-HPOVTaskComplete
     
 
 </pre>
@@ -1319,60 +1415,44 @@ Create a simple profile for 'ServerA', and wait for it to be applied.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> $profileName = "HP ProLiant BL460 Gen8 Profile Template"
-PS C:\> $net1 = Get-HPOVNetwork "Net-41-A"  -ApplianceConnection 'MyAppliance.domain.com'
-PS C:\> $con1 = New-HPOVServerProfileConnection -network $net1 -connectionType Ethernet -connectionId 1
-PS C:\> $net2 = Get-HPOVNetwork "Net-41-B" -ApplianceConnection 'MyAppliance.domain.com'
-PS C:\> $con2 = New-HPOVServerProfileConnection -network $net2 -connectionType Ethernet -connectionId 2
-PS C:\> $conList = @($con1, $con2)
-PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen8 1" -ApplianceConnection 'MyAppliance.domain.com'
-PS C:\> $eg = Get-HPOVEnclosureGroup "Default EG1" -ApplianceConnection 'MyAppliance.domain.com'
+PS C:\> $svr = Get-HPOVServer "Encl1, Bay 1" -ApplianceConnection 'MyAppliance.domain.com'
+PS C:\> $spt = Get-HPOVServerProfileTemplate 'Hypervisor Cluster Node Template v1'
+PS C:\> New-HPOVServerProfile -name "Hyp-Clus-01" -server $svr -ServerProfileTemplate $spt -ApplianceConnection 'MyAppliance.domain.com' | Wait-HPOVTaskComplete
+    
+
+</pre>
+Create a Server Profile from the 'Hypervisor Cluster Node Template v1' Server Profile Template, assigning to 'Encl1, Bay 1' server device.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> $profileName = "Web Server 10"
+PS C:\> $svr         = Get-HPOVServer "Encl1, Bay 1" -ApplianceConnection 'MyAppliance.domain.com'
+PS C:\> $con1        = Get-HPOVNetwork "Net-41-A"  -ApplianceConnection 'MyAppliance.domain.com' | New-HPOVServerProfileConnection -connectionId 1
+PS C:\> $con2        = Get-HPOVNetwork "Net-41-B" -ApplianceConnection 'MyAppliance.domain.com' | New-HPOVServerProfileConnection -connectionId 2
 PS C:\> $params = @{
 >>    name                = $profileName;
->>    assignmentType      = "unassigned";
->>    serverHardwareType  = $bl460SHT;
->>    enclosureGroup      = $eg;
->>    connections         = $conList;
+>>    assignmentType      = "server";
+>>    server = $svr;
+>>    connections         = ($con1, $con2);
 >>    ApplianceConnection = 'MyAppliance.domain.com'
->>}
->>
+>>    }
+>>    
 PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete
     
 
 </pre>
 Create a BL Gen8 Server Profile template, and pipe to Wait-HPOVTaskComplete.
  
-<pre>-------------------------- EXAMPLE 3 --------------------------
-        
-PS C:\> $net41 = Get-HPOVNetwork "Net-41"
-PS C:\> $con41 = New-HPOVServerProfileConnection -network $net41 -connectionType Ethernet -connectionId 1
-PS C:\> $net42 = Get-HPOVNetwork "Net-42"
-PS C:\> $con42 = New-HPOVServerProfileConnection -network $net42 -connectionType Ethernet -connectionId 2
-PS C:\> $conList = @($con41, $con42)
-PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType "unassigned" -serverHardwareType "bl460c Gen8 1" -enclosureGroup 
-"Production Encl Grp1" -connections $conList
-PS C:\> Wait-HPOVTaskComplete -taskUri $task.uri
-    
-
-</pre>
-Create a profile which includes networks 'Net-41' and 'Net-42'.
- 
 <pre>-------------------------- EXAMPLE 4 --------------------------
         
-PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen8 1"
-PS C:\> $enclosuregroup = Get-HPOVEnclosureGroup "Production EG1"
-PS C:\> $net41 = Get-HPOVNetwork "Net-41"
-PS C:\> $con41 = New-HPOVServerProfileConnection -id 1 -type Ethernet -network $net41
-PS C:\> $net42 = Get-HPOVNetwork "Net-42"
-PS C:\> $con42 = New-HPOVServerProfileConnection -id 2 -type Ethernet -network $net42
-PS C:\> $fcneta = Get-HPOVNetwork "fabric a"
-PS C:\> $con3 = New-HPOVServerProfileConnection -id 3 -type FibreChannel -network $fcneta -bootable -priority Primary -arrayWWPn 
-"21:11:00:02:AC:00:72:03" -LUN 0
-PS C:\> $fcnetb = Get-HPOVNetwork "fabric b"
-PS C:\> $con4 = New-HPOVServerProfileConnection -id 4 -type FibreChannel -network $fcnetb -bootable -priority Secondary -arrayWWPn 
-"22:12:00:02:AC:00:72:03" -LUN 0
-PS C:\> $conList = @($con41, $con42, $fcneta, $fcnetb)
-PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType 'unassigned' -connections $conList -sht $bl460SHT -eg $enclosuregroup
+PS C:\> $profileName = 'Hypervisor Cluster Node 1'
+PS C:\> $svr = Get-HPOVServer "Encl1, Bay 1" -ApplianceConnection 'MyAppliance.domain.com'
+PS C:\> $con1 = Get-HPOVNetwork "Net-41" | New-HPOVServerProfileConnection -id 1 -type Ethernet
+PS C:\> $con2 = Get-HPOVNetwork "Net-42" | New-HPOVServerProfileConnection -id 2 -type Ethernet
+PS C:\> $con3 = Get-HPOVNetwork "fabric a" | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
+PS C:\> $con4 = Get-HPOVNetwork "fabric b" | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
+PS C:\> $conList = $con1, $con2, $con3, $con4
+PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType 'unassigned' -connections $conList | Wait-HPOVTaskComplete
     
 
 </pre>
@@ -1380,91 +1460,79 @@ Create an unassigned server profile which includes networks 'Net-41' and 'Net-42
  
 <pre>-------------------------- EXAMPLE 5 --------------------------
         
-PS C:\> $bl460SHT = Get-HPOVServerHardwareType -name "BL460c Gen8 1"
-PS C:\> $enclosuregroup = Get-HPOVEnclosureGroup "Production EG1"
-PS C:\> $net41 = Get-HPOVNetwork "Net-41"
-PS C:\> $con41 = New-HPOVServerProfileConnection 1 Ethernet $net41
-PS C:\> $net42 = Get-HPOVNetwork "Net-42"
-PS C:\> $con42 = New-HPOVServerProfileConnection -connectionID 2 -connectionType Ethernet -network $net42
-PS C:\> $conList = @($con41, $con42)
-PS C:\> $volume1 = Get-HPOVStorageVolume Volume1 | New-HPOVServerProfileAttachVolume -volumeid 1
-PS C:\> $volume2 = Get-HPOVStorageVolume SharedVolume1 | New-HPOVServerProfileAttachVolume -volumeid 2
+PS C:\> $profileName = 'Hypervisor Cluster Node 1'
+PS C:\> $svr = Get-HPOVServer "Encl1, Bay 1" -ApplianceConnection 'MyAppliance.domain.com'
+PS C:\> $con1 = Get-HPOVNetwork "Net-41" | New-HPOVServerProfileConnection -id 1 -type Ethernet
+PS C:\> $con2 = Get-HPOVNetwork "Net-42" | New-HPOVServerProfileConnection -id 2 -type Ethernet
+PS C:\> $con3 = Get-HPOVNetwork "fabric a" | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
+PS C:\> $con4 = Get-HPOVNetwork "fabric b" | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
+PS C:\> $conList = $con1, $con2, $con3, $con4
+PS C:\> $volume1 = Get-HPOVStorageVolume Volume1 -ApplianceConnection 'MyAppliance.domain.com' | New-HPOVServerProfileAttachVolume -volumeid 1
+PS C:\> $volume2 = Get-HPOVStorageVolume SharedVolume1 -ApplianceConnection 'MyAppliance.domain.com' | New-HPOVServerProfileAttachVolume -volumeid 2
 PS C:\> $attachVolumes = @($volume1,$volume2)
-PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType 'unassigned' -connections $conList -SANStorage -ostype VMware 
--StorageVolume $attachVolumes -sht $sht -eg $enclosuregroup
-    
+PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType 'unassigned' -connections $conList -SANStorage -ostype VMware -StorageVolume $attachVolumes | Wait-HPOVTaskComplete
+
 
 </pre>
 Create an unassigned server profile which includes networks 'Net-41' and 'Net-42', and attaches two storage volumes.
  
 <pre>-------------------------- EXAMPLE 6 --------------------------
         
+PS C:\> $profileName = 'Hypervisor Cluster Node 1'
 PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen8 1"
 PS C:\> $enclosure = Get-HPOVEnclosure "Encl1"
 PS C:\> $bay = 12
-PS C:\> $net41 = Get-HPOVNetwork "Net-41"
-PS C:\> $con41 = New-HPOVServerProfileConnection -id 1 -type Ethernet -network $net41
-PS C:\> $net42 = Get-HPOVNetwork "Net-42"
-PS C:\> $con42 = New-HPOVServerProfileConnection -id 2 -type Ethernet -network $net42
-PS C:\> $fcneta = Get-HPOVNetwork "fabric a"
-PS C:\> $con3 = New-HPOVServerProfileConnection -id 3 -type FibreChannel -network $fcneta -bootable -priority Primary -arrayWWPn 
-"21:11:00:02:AC:00:72:03" -LUN 0
-PS C:\> $fcnetb = Get-HPOVNetwork "fabric b"
-PS C:\> $con4 = New-HPOVServerProfileConnection -id 4 -type FibreChannel -network $fcnetb -bootable -priority Secondary -arrayWWPn 
-"22:12:00:02:AC:00:72:03" -LUN 0
-PS C:\> $conList = @($con41, $con42, $fcneta, $fcnetb)
-PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType bay -connections $conList -sht $bl460SHT -enclosure $enclosure -bay $bay
-PS C:\> Wait-HPOVTaskComplete -taskUri $task.uri
+PS C:\> $con1 = Get-HPOVNetwork "Net-41" | New-HPOVServerProfileConnection -id 1 -type Ethernet
+PS C:\> $con2 = Get-HPOVNetwork "Net-42" | New-HPOVServerProfileConnection -id 2 -type Ethernet
+PS C:\> $con3 = Get-HPOVNetwork "fabric a" | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
+PS C:\> $con4 = Get-HPOVNetwork "fabric b" | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
+PS C:\> $conList = $con1, $con2, $con3, $con4
+PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType bay -connections $conList -sht $bl460SHT -enclosure $enclosure -bay $bay | Wait-HPOVTaskComplete
     
-Create a profile which includes networks 'Net-41' and 'Net-42', adds FC Connections for BfS, and assign to Bay 12 of 'Encl1' which 
 
 </pre>
-is currently empty.
+Create a profile which includes networks 'Net-41' and 'Net-42', adds FC Connections for BfS, and assign to Bay 12 of 'Encl1' which is currently empty.
  
 <pre>-------------------------- EXAMPLE 7 --------------------------
         
+PS C:\> $profileName = 'Hypervisor Cluster Node 1'
 PS C:\> $server = Get-HPOVServer "Encl1, Bay 1"
 PS C:\> #display the BL460 Gen8 BIOS Settings
 PS C:\> $bl460SHT.biosSettings
 PS C:\> #Set HP Power Profile (ID 210) to Maximum Performance and HP Power Regulator (ID 140) to HP Static High Performance Mode.
 PS C:\> $bl460bios = @(@{id=210;value=3},@{id=140;value=3})
-PS C:\> $net41 = Get-HPOVNetwork "Net-41"
-PS C:\> $con41 = New-HPOVServerProfileConnection 1 Ethernet $net41 -bootable -priority Primary
-PS C:\> $net42 = Get-HPOVNetwork "Net-42"
-PS C:\> $con42 = New-HPOVServerProfileConnection -connectionID 2 -connectionType Ethernet -network $net42
+PS C:\> $con41 = Get-HPOVNetwork "Net-41" | New-HPOVServerProfileConnection 1 -bootable -priority Primary
+PS C:\> $con42 = Get-HPOVNetwork "Net-42" | New-HPOVServerProfileConnection -connectionID 2 -bootable -priority Secondary
 PS C:\> $conList = @($con41, $con42)
-PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType 'server' -server $server -connections $conList -manageboot -bootorder 
-@("PXE","HardDisk","CD","Floppy","USB") -bios -biossettings $bl460bios | Wait-HPOVTaskComplete
+PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType 'server' -server $server -connections $conList -manageboot -bootorder @("PXE","HardDisk","CD","Floppy","USB") -bios -biossettings $bl460bios | Wait-HPOVTaskComplete
     
-Create a profile which includes networks 'Net-41' and 'Net-42', sets the boot order, and sets the BIOS. Then pipes to 
 
 </pre>
-Wait-HPOVTaskComplete.
+Create a profile which includes networks 'Net-41' and 'Net-42', sets the boot order, and sets the BIOS. Then pipes to Wait-HPOVTaskComplete.
  
 <pre>-------------------------- EXAMPLE 8 --------------------------
         
-PS C:\> $profileName = "HP ProLiant BL460 Gen 9 UEFI Profile Template"
-PS C:\> $net1 = Get-HPOVNetwork "Net-41-A"
-PS C:\> $con1 = New-HPOVServerProfileConnection -network $net1 -connectionType Ethernet -connectionId 1
-PS C:\> $net2 = Get-HPOVNetwork "Net-41-B"
-PS C:\> $con2 = New-HPOVServerProfileConnection -network $net2 -connectionType Ethernet -connectionId 2
-PS C:\> $conList = @($con1, $con2)
-PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen9 1"
-PS C:\> $eg = Get-HPOVEnclosureGroup "Default EG1"
+PS C:\> $profileName = 'Hypervisor Cluster Node 1'
+PS C:\> $server = Get-HPOVServer "Encl1, Bay 1" #Gen9 Server
+PS C:\> $con1 = Get-HPOVNetwork "Net-41-A" | New-HPOVServerProfileConnection -connectionId 1
+PS C:\> $con2 = Get-HPOVNetwork "Net-41-B" | New-HPOVServerProfileConnection -connectionId 2
+PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'My Local Disk' -RAID RAID1 -NumberofDrives 2 -DiskType SasSsd
 PS C:\> $params = @{
->>    name               = $profileName;
->>    assignmentType     = "unassigned"
->>    serverHardwareType = $bl460SHT;
->>    enclosureGroup     = $eg;
->>    connections        = $conList
->>    manageboot         = $True;
->>    bootMode           = "UEFI";
->>    pxeBootPolicy      = "IPv4ThenIPv6";
->>    bootOrder          = "HardDisk";
->>    HideUnusedFlexnics = $True;
+>>    name                = $profileName;
+>>    assignmentType      = "server"
+>>    server              = $server;
+>>    connections         = $con1, $con2
+>>    manageboot          = $True;
+>>    bootMode            = "UEFI";
+>>    pxeBootPolicy       = "IPv4ThenIPv6";
+>>    bootOrder           = "HardDisk";
+>>    HideUnusedFlexnics  = $True;
+>>    LocalStorage        = $True;
+>>    Initialize          = $True;
+>>    LogicalDisk         = $LogicalDisk;
 >>    ApplianceConnection = 'MyAppliance.domain.com'
->>}
->>
+>>    }
+>>    
 PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete
     
 

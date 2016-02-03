@@ -79,7 +79,7 @@ Obtain a collection of storage pools (i.e. CPG's) from discovered and managed st
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Object>]`
+`-ApplianceConnection [<Array>]`
 
 	Aliases [-Appliance] 
 
