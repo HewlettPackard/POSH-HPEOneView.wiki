@@ -148,9 +148,9 @@ _System.Management.Automation.PSCustomObject_
 
 #### OUTPUTS
 
-_Async Task to update SAN Manager [System.Management.Automation.PSCustomObject]_
+_System.Management.Automation.PSCustomObject_
 
-Removal async task resource
+A PSCustomObject is returned indicating successful removal of the resource.
 
 
 #### RELATED LINKS

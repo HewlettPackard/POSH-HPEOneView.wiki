@@ -24,7 +24,7 @@ Obtain a collection of potential managed and unmanaged device power connections 
 #### PARAMETERS
 
 
-`-powerDevice <Object>`
+`-PowerDevice <Object>`
 
 	Aliases [-uri, -name] 
 
@@ -48,6 +48,36 @@ Obtain a collection of potential managed and unmanaged device power connections 
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection <Array>`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -81,24 +111,17 @@ Collection of matching potential power device connection objects.
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> $powerDevices = Get-HPOVPowerDevice
+PS C:\> Get-HPOVPowerDevice "iPDU_A" | Get-HPOVPowerPotentialDeviceConnection
 
 </pre>
-Return all the power devices managed by this appliance.
+Return the potential power device connections for the "iPDU_A" power delivery device.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Get-HPOVPowerDevice "mPDU_A" | Get-HPOVPowerPotentialDeviceConnection
+PS C:\> Get-HPOVPowerPotentialDeviceConnection "iPDU_A"
 
 </pre>
-Return the potential power device connections for the "mPDU_A" power delivery device.
- 
-<pre>-------------------------- EXAMPLE 3 --------------------------
-        
-PS C:\> Get-HPOVPowerPotentialDeviceConnection "mPDU_A"
-
-</pre>
-Return the potential power device connections for the "mPDU_A" power delivery device.
+Return the potential power device connections for the "iPDU_A" power delivery device.
 
             
             

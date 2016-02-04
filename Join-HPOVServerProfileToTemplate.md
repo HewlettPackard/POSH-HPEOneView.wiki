@@ -200,8 +200,7 @@ Attaches the server profile template named MyTemplate to the server profile name
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $p = Get-HPOVServerProfile "myProfile"
-PS C:\>$t = Get-HPOVServerProfileTemplate "myTemplate"
-PS C:\> Join-HPOVServerProfileToTemplate -template $t -profile $p -appliance hpOneView.contoso.com
+PS C:\> Get-HPOVServerProfileTemplate "myTemplate" | Join-HPOVServerProfileToTemplate -profile $p -appliance hpOneView.contoso.com
 
 
 </pre>

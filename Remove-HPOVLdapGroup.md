@@ -155,9 +155,9 @@ _System.Array_
 
 #### OUTPUTS
 
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
+_System.Management.Automation.PSCustomObject_
 
-Removal Async task.
+A PSCustomObject is returned indicating successful removal of the resource.
 
 
 #### RELATED LINKS

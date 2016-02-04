@@ -53,9 +53,12 @@ Use this cmdlet to remove an Unmanaged Device from the appliance.
 <td>false</td></tr></tbody></table>
 
 
-`-force [<SwitchParameter>]`
+`-Force [<SwitchParameter>]`
 
-	 
+	Set to force-remove the resource. 
+
+  
+ When the request is accepted by the appliance, it does not return an Async Task Resource. 
 
 
 <table>
@@ -146,7 +149,10 @@ _System.Management.Automation.PSCustomObject_
 
 #### OUTPUTS
 
-_None._
+_System.Management.Automation.PSCustomObject_
+
+When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+
 
 #### RELATED LINKS
 

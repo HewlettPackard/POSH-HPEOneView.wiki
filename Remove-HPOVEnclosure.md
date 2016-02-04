@@ -27,9 +27,9 @@ Removes an enclosure, its servers, and interconnects from appliance management
 
 `-Resource <Object>`
 
-	Aliases [-name, -uri, -enclosure] 
+	Aliases [-name, -enclosure] 
 
- The Enclosure object(s), name(s) or uri(s) to be removed from management. 
+ The Enclosure object(s) or name(s) to be removed from management. 
 
 
 <table>
@@ -88,9 +88,10 @@ Removes an enclosure, its servers, and interconnects from appliance management
 
 `-Force [<SwitchParameter>]`
 
-	Set to force-remove the enclosure. 
+	Set to force-remove the enclosure. For example, if the enclosure is gone or is now being managed by a different appliance, force-removing will remove the enclosure from this appliance without clearing vcmode.  
 
- For example, if the enclosure is gone or is now being managed by a different appliance, force-removing will remove the enclosure from this appliance without clearing vcmode. 
+  
+ When the request is accepted by the appliance, it does not return an Async Task Resource. 
 
 
 <table>
@@ -187,6 +188,11 @@ _System.Management.Automation.PSCustomObject_
 _HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Removal task.
+
+ 
+_System.Management.Automation.PSCustomObject_
+
+When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
 
 
 #### RELATED LINKS

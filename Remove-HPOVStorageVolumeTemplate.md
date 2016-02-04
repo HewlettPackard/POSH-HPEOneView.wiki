@@ -90,6 +90,9 @@ Delete one or more storage volume templates from the appliance configuration.
 
 	Specify to remove the resource despite any problems with network connectivity or errors on the resource itself. 
 
+  
+ When the request is accepted by the appliance, it does not return an Async Task Resource. 
+
 
 <table>
 <tbody>
@@ -189,6 +192,11 @@ _System.Management.Automation.PSCustomObject_
 
 Removal async task.
 
+ 
+_System.Management.Automation.PSCustomObject_
+
+When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+
 
 #### RELATED LINKS
 
@@ -201,9 +209,7 @@ Removal async task.
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> $task = Remove-HPOVStorageVolumeTemplate -storagePool "yellow"
-PS C:\> Wait-HPOVTaskComplete $task.uri
-
+PS C:\> $task = Remove-HPOVStorageVolumeTemplate -storagePool "yellow" | Wait-HPOVTaskComplete
 
 </pre>
 Remove the storage volume template specifed by name.  Wait for remove to complete.

@@ -25,7 +25,7 @@ Removes a power device (iPDU) from appliance management.
 #### PARAMETERS
 
 
-`-powerDevice <Object>`
+`-PowerDevice <Object>`
 
 	The Power Device object(s), name(s) or uri(s) to be removed from management. 
 
@@ -40,7 +40,7 @@ Removes a power device (iPDU) from appliance management.
 <td>true</td></tr>
 <tr>
 <td>Position?</td>
-<td>named</td></tr>
+<td>1</td></tr>
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>
@@ -54,9 +54,10 @@ Removes a power device (iPDU) from appliance management.
 
 `-force [<SwitchParameter>]`
 
-	Set to $true to force-remove the power device. 
+	Set to $true to force-remove the power device.  Force-removing will succeed even when there are connectivity issues or resource errors. 
 
- Force-removing will succeed even when there are connectivity issues or resource errors. 
+  
+ When the request is accepted by the appliance, it does not return an Async Task Resource. 
 
 
 <table>
@@ -76,6 +77,36 @@ Removes a power device (iPDU) from appliance management.
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection <Array>`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -143,13 +174,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _System.Management.Automation.PSCustomObject_
 
-        Power Device (iPDU) Resource Object.
+    Power Device (iPDU) Resource Object.
 
 #### OUTPUTS
 
+_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
+
+Async remove task.
+
+ 
 _System.Management.Automation.PSCustomObject_
 
-    Async remove task.
+When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
 
 
 #### RELATED LINKS
@@ -163,9 +199,7 @@ _System.Management.Automation.PSCustomObject_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> $task = Remove-HPOVPowerDevice -powerDevice "iPDU16"
-PS C:\> Wait-HPOVTaskComplete $task.uri
-                
+PS C:\> $task = Remove-HPOVPowerDevice -powerDevice "iPDU16" | Wait-HPOVTaskComplete
 
 </pre>
 Remove the power device specifed by name. Wait for remove to complete.

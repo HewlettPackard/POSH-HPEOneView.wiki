@@ -62,10 +62,10 @@ enclosure.
 
 `-force [<SwitchParameter>]`
 
-	Use to force-remove the server. 
+	Use to force-remove the server.  For example, if the server is gone or managed by a different appliance, force-remove will remove the server from this appliance without removing any of the HPE OneView applied configuration. 
 
   
- For example, if the server is gone or managed by a different appliance, force-remove will remove the 
+ When the request is accepted by the appliance, it does not return an Async Task Resource. 
 
 
 <table>
@@ -188,6 +188,11 @@ _System.Management.Automation.PSCustomObject_
 _HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
 
 Async removal task.
+
+ 
+_System.Management.Automation.PSCustomObject_
+
+When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
 
 
 #### RELATED LINKS

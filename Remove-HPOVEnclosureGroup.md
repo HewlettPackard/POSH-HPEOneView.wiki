@@ -184,26 +184,25 @@ _System.Management.Automation.PSCustomObject_
 
 #### OUTPUTS
 
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
+_System.Management.Automation.PSCustomObject_
 
-Async removal Task.
+A PSCustomObject is returned indicating successful removal of the resource.
 
 
 #### RELATED LINKS
 
 * [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosureGroup) 
-* [New-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVEnclosureGroup) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+* [New-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVEnclosureGroup)
 
 
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> $task = Remove-HPOVEnclosureGroup -enclosureGroup "My-EG" -force
+PS C:\> $resp = Remove-HPOVEnclosureGroup -enclosureGroup "My-EG" -force
 
 </pre>
-Force-remove the enclosure group specifed by name. Wait for remove to complete.
+Force-remove the enclosure group specifed by name.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
