@@ -26,13 +26,14 @@ The general flow of each operation is as follow:
 * Download the Creator-iLO.zip file.
 * On your Windows machine, create a folder, for example C:\OneView
 * Unzip Creator-iLO.zip in the folder
+* Copy the file HPRESTCmdlets.psm1 to C:\Program Files\WindowsPowerShell\Modules\HPRESTCmdlets\1.0.0.3\HPRESTCmdlets.psm1
 * Open a PowerShell command window with the Administrator privilege.
 * if necessary, run the command : Set-ExecutionPolicy Unrestricted
 * Go to the folder C:\OneView\CSV
 * Open the Excel file and review the different tabs.The Excel file contains all definitions for various attributes. Each attribute and possible values are contained in tabs in Excel
 
 
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_iLO_files/Excel-Account.png" />
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_ILO_files/Excel-Account.png" />
 
 
 
@@ -58,9 +59,9 @@ The general flow of each operation is as follow:
 
      C:\OneView\Creator-iLO.ps1 -iLOAccountCSV c:\Oneview\csv\iLOAccount.csv -OVApplianceIP 10.254.1.39 -OVAdminName administrator -OVAdminPassword P@ssword1 -OneViewModule HPOneView.120
 
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_iLO_files/Account-1.png" />
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_ILO_files/Account-1.png" />
 
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_iLO_files/iLOAccount.png" />
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/Creator_ILO_files/iLOAccount.png" />
 
 
 
