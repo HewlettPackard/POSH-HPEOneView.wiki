@@ -71,4 +71,4 @@ The general flow of each operation is as follow:
 
 
 <img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/Examples/icon_download.png"/>[Download Script Source] 
-(https://github.com/HewlettPackard/POSH-HPOneView/wiki/Examples/Creator-iLO.zip)
+(https://github.com/HewlettPackard/POSH-HPOneView/wiki/Examples/Creator_iLO.zip)
