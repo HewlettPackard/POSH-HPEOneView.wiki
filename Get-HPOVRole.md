@@ -57,13 +57,12 @@ Deprecated cmdlet as of v2.0.  Please use the Get-HPOVUser CMDLET to retrieve Us
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None._
+_**None.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_None._
-
+_**None.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 
@@ -143,21 +142,15 @@ Display the role the specified user account is assigned to.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.UserRole [System.Management.Automation.PSCustomObject]_
-
-Single Role
-
- 
-_System.Array_
-
-      Multiple Roles
-
-
+_**HPOneView.Appliance.UserRole [System.Management.Automation.PSCustomObject]**_
+ <p> Single Role
+ <p> _**System.Array**_
+ <p>       Multiple Roles
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 
@@ -237,21 +230,15 @@ Display the role the specified user account is assigned to.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Role
-
- 
-_System.Array_
-
-Multiple Roles
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Role
+ <p> _**System.Array**_
+ <p> Multiple Roles
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 

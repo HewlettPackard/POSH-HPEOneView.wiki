@@ -84,16 +84,13 @@ Accept the EULA and set support access for the specified appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Version and current support access state.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Version and current support access state.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEulaStatus) 
@@ -198,16 +195,13 @@ Accept the EULA and set support access for the specified appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Version and current support access state.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Version and current support access state.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEulaStatus) 
@@ -314,16 +308,13 @@ Accept the EULA and set support access for the specified appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Version and current support access state.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Version and current support access state.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEulaStatus) 

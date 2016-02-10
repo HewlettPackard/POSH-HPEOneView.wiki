@@ -118,23 +118,16 @@ Retrieves a list of all Interconnects or just specific ones via a query if the n
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]_
-
-Single Interconnect object.
-
- 
-_System.Array_
-
-Multiple Interconnect objects.
-
- 
-_An Interconnect or collection of Interconnects_
-
+_**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]**_
+ <p> Single Interconnect object.
+ <p> _**System.Array**_
+ <p> Multiple Interconnect objects.
+ <p> _**An Interconnect or collection of Interconnects**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVInterconnectType] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnectType) 
@@ -293,23 +286,16 @@ Retrieves a list of all Interconnects or just specific ones via a query if the n
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]_
-
-Single Interconnect object.
-
- 
-_System.Array_
-
-Multiple Interconnect objects.
-
- 
-_An Interconnect or collection of Interconnects_
-
+_**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]**_
+ <p> Single Interconnect object.
+ <p> _**System.Array**_
+ <p> Multiple Interconnect objects.
+ <p> _**An Interconnect or collection of Interconnects**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVInterconnectType] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnectType) 
@@ -475,23 +461,16 @@ Retrieves a list of all Interconnects or just specific ones via a query if the n
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Interconnect
-
- 
-_System.Array_
-
-Multiple Interconnects
-
- 
-_An Interconnect or collection of Interconnects_
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Interconnect
+ <p> _**System.Array**_
+ <p> Multiple Interconnects
+ <p> _**An Interconnect or collection of Interconnects**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVInterconnectType] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnectType) 

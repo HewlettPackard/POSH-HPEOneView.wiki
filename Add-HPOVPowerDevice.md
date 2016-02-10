@@ -222,16 +222,13 @@ Import a power device (iPDU) to be managed by an HPE OneView appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async Task resource to monitor progress.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async Task resource to monitor progress.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 
@@ -391,16 +388,13 @@ Import a power device (iPDU)
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async Task resource to monitor progress.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async Task resource to monitor progress.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 
@@ -560,16 +554,13 @@ Import a power device (iPDU)
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async Task resource to monitor progress.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async Task resource to monitor progress.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 

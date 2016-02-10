@@ -365,16 +365,13 @@ Add-HPOVEnclosure will attempt a connection to the XML Reply interface to examin
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async task Resource object for monitoring the enclosure import process.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async task Resource object for monitoring the enclosure import process.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
@@ -773,16 +770,13 @@ Add-HPOVEnclosure will attempt a connection to the XML Reply interface to examin
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async task Resource object for monitoring the enclosure import process.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async task Resource object for monitoring the enclosure import process.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
@@ -1117,16 +1111,13 @@ FORCE IMPORT OF AN ENCLOSURE WILL DELETE ANY EXISTING VC DOMAIN CONFIGURATION, A
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async task Resource object for monitoring the enclosure import process.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async task Resource object for monitoring the enclosure import process.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 

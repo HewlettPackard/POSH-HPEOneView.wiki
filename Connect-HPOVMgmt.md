@@ -151,21 +151,33 @@ Appliance hostname or IP can include an alternate TCP port number.  While the ap
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.Connection_
-
-When a valid connection is established with an appliance, this object is then added to ${Global:ConnectedSessions} connection tracker variable.
-
+_**HPOneView.Appliance.Connection**_
+ <p> When a valid connection is established with an appliance, this object is then added to ${Global:ConnectedSessions} connection tracker variable.
  
-_System.Management.Automation.PSCustomObject_
-
-On error, appliance response is returned.
-
-
+ The object returned will contain the following public properties:
+ 
+ 	==================================================================
+ 	| Name            | Type        | Value                          |
+ 	|-----------------------------------------------------------------
+ 	| AuthLoginDomain | String      | Local                          |
+ 	------------------------------------------------------------------
+ 	| ConnectionId    | Int			| 1								 |
+ 	------------------------------------------------------------------
+ 	| Name            | String		| Hostname value				 |
+ 	------------------------------------------------------------------
+ 	| SessionID		  | String		| auth string returned from API	 |
+ 	------------------------------------------------------------------
+ 	| SslChecked	  | Bool		| Internal Library flag			 |
+ 	------------------------------------------------------------------
+ 	| UserName		  | String		| Username value				 |
+ 	------------------------------------------------------------------
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> On error, appliance response is returned.
+ <p>
 #### RELATED LINKS
 
 * [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Disconnect-HPOVMgmt)
@@ -343,21 +355,15 @@ Appliance hostname or IP can include an alternate TCP port number.  While the ap
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_None._
-
-On successful auth, command prompt will display [username]@[appliance].  If console prompt is disabled via the Set-HPOVPrompt cmdlet, Show-HPOVAppliance can be used.
-
- 
-_System.Management.Automation.PSCustomObject_
-
-On error, appliance response is returned.
-
-
+_**None.**_
+ <p> On successful auth, command prompt will display [username]@[appliance].  If console prompt is disabled via the Set-HPOVPrompt cmdlet, Show-HPOVAppliance can be used.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> On error, appliance response is returned.
+ <p>
 #### RELATED LINKS
 
 * [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Disconnect-HPOVMgmt)
@@ -540,21 +546,15 @@ Appliance hostname or IP can include an alternate TCP port number.  While the ap
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_None._
-
-On successful auth, command prompt will display [username]@[appliance].  If console prompt is disabled via the Set-HPOVPrompt cmdlet, Show-HPOVAppliance can be used.
-
- 
-_System.Management.Automation.PSCustomObject_
-
-On error, appliance response is returned.
-
-
+_**None.**_
+ <p> On successful auth, command prompt will display [username]@[appliance].  If console prompt is disabled via the Set-HPOVPrompt cmdlet, Show-HPOVAppliance can be used.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> On error, appliance response is returned.
+ <p>
 #### RELATED LINKS
 
 * [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Disconnect-HPOVMgmt)

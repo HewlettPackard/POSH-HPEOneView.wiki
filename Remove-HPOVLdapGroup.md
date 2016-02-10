@@ -145,21 +145,16 @@ Remove Directory Group(s) from the appliance. Can provide Group Name or Object f
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Single Group resource object. 
-_System.Array_
-
-    Collection of Group resource objects.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Group resource object.
+ <p> _**System.Array**_
+ <p> Collection of Group resource objects.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-A PSCustomObject is returned indicating successful removal of the resource.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> A PSCustomObject is returned indicating successful removal of the resource.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapGroup) 
@@ -303,21 +298,16 @@ Remove Directory Group(s) from the appliance. Can provide Group Name or Object f
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Single Group resource object. 
-_System.Array_
-
-    Collection of Group resource objects.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Group resource object.
+ <p> _**System.Array**_
+ <p> Collection of Group resource objects.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Removal Async task.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Removal Async task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapGroup) 
@@ -461,21 +451,16 @@ Remove Directory Group(s) from the appliance. Can provide Group Name or Object f
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Single Group resource object. 
-_System.Array_
-
-    Collection of Group resource objects.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Group resource object.
+ <p> _**System.Array**_
+ <p> Collection of Group resource objects.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal Async task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal Async task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapGroup) 

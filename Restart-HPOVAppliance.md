@@ -118,26 +118,18 @@ Only the Infrastructure (Full) Administrator may restart the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_HPOneView.Appliance.Connection_
-
-    Appliance Connection object. 
-_System.Array_
-
-    Collection of HPOneView.Appliance.Connection objects.
+_**HPOneView.Appliance.Connection**_
+ <p> Appliance Connection object.
+ <p> _**System.Array**_
+ <p> Collection of HPOneView.Appliance.Connection objects.
+ <p>
 
 #### OUTPUTS
-
-_System.String_
-
-Warning message the appliance is stopping
-
- 
-_Management.Automation.ErrorRecord_
-
-Generated error message
-
-
+_**System.String**_
+ <p> Warning message the appliance is stopping
+ <p> _**Management.Automation.ErrorRecord**_
+ <p> Generated error message
+ <p>
 #### RELATED LINKS
 
 * [Stop-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Stop-HPOVAppliance)
@@ -252,21 +244,15 @@ Only the Inrfrastructure (Full) Administrator may restart the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.String_
-
-Warning message the appliance is stopping
-
- 
-_Management.Automation.ErrorRecord_
-
-Generated error message
-
-
+_**System.String**_
+ <p> Warning message the appliance is stopping
+ <p> _**Management.Automation.ErrorRecord**_
+ <p> Generated error message
+ <p>
 #### RELATED LINKS
 
 * [Stop-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Stop-HPOVAppliance)
@@ -381,21 +367,15 @@ Only the Infrastructure (Full) Administrator may restart the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.String_
-
-Warning message the appliance is stopping
-
- 
-_Management.Automation.ErrorRecord_
-
-Generated error message
-
-
+_**System.String**_
+ <p> Warning message the appliance is stopping
+ <p> _**Management.Automation.ErrorRecord**_
+ <p> Generated error message
+ <p>
 #### RELATED LINKS
 
 * [Stop-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Stop-HPOVAppliance)

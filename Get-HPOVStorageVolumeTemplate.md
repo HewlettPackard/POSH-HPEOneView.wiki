@@ -91,23 +91,16 @@ Retrieve configured Storage Volume Template(s) from the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Storage Volume Template
-
- 
-_System.Array_
-
-Multiple Storage Volume Template
-
- 
-_The matching Storage Volume Template resource(s)._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Storage Volume Template
+ <p> _**System.Array**_
+ <p> Multiple Storage Volume Template
+ <p> _**The matching Storage Volume Template resource(s).**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolumeTemplate) 
@@ -223,23 +216,16 @@ Retrieve configured Storage Volume Template(s) from the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Storage Volume Template
-
- 
-_System.Array_
-
-Multiple Storage Volume Template
-
- 
-_The matching Storage Volume Template resource(s)._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Storage Volume Template
+ <p> _**System.Array**_
+ <p> Multiple Storage Volume Template
+ <p> _**The matching Storage Volume Template resource(s).**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolumeTemplate) 
@@ -355,23 +341,16 @@ Retrieve configured Storage Volume Template(s) from the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Storage Volume Template
-
- 
-_System.Array_
-
-Multiple Storage Volume Template
-
- 
-_The matching Storage Volume Template resource(s)._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Storage Volume Template
+ <p> _**System.Array**_
+ <p> Multiple Storage Volume Template
+ <p> _**The matching Storage Volume Template resource(s).**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolumeTemplate) 

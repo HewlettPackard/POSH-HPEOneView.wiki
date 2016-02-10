@@ -118,21 +118,15 @@ This cmdlet will display all or a specific storage volume(s) created on the HPE 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Multiple storage volume resources
-
- 
-_HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]_
-
-Formatted table view of storage volume resources
-
-
+_**System.Array**_
+ <p> Multiple storage volume resources
+ <p> _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+ <p> Formatted table view of storage volume resources
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolume) 
@@ -287,21 +281,15 @@ This cmdlet will display all or a specific storage volume(s) created on the HP O
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Multiple storage volume resources
-
- 
-_HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]_
-
-Formatted table view of storage volume resources
-
-
+_**System.Array**_
+ <p> Multiple storage volume resources
+ <p> _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+ <p> Formatted table view of storage volume resources
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolume) 
@@ -456,21 +444,15 @@ This cmdlet will display all or a specific storage volume(s) created on the HP O
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Multiple storage volume resources
-
- 
-_System.Object_
-
-Formatted table view of storage volume resources
-
-
+_**System.Array**_
+ <p> Multiple storage volume resources
+ <p> _**System.Object**_
+ <p> Formatted table view of storage volume resources
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolume) 

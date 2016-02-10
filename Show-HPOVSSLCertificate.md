@@ -56,16 +56,13 @@ This cmdlet displays the HP OneView SSL Certificate if it is untrusted.  Could a
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_PKI.HPOneView.Certificate_
-
-If Certificate is untrusted, the cert object will be displayed to the user.
-
-
+_**PKI.HPOneView.Certificate**_
+ <p> If Certificate is untrusted, the cert object will be displayed to the user.
+ <p>
 #### RELATED LINKS
 
 * [Import-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Import-HPOVSslCertificate) 
@@ -175,16 +172,13 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Task completion or error message.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Task completion or error message.
+ <p>
 #### RELATED LINKS
 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete) 

@@ -89,16 +89,13 @@ Get-HPOVApplianceGlobalSetting
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Name, value, description, and uri for the global setting(s)
-
-
+_**System.Array**_
+ <p> Name, value, description, and uri for the global setting(s)
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceGlobalSetting)
@@ -175,16 +172,13 @@ Get-HPOVApplianceGlobalSetting
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Name, value, description, and uri for the global setting(s)
-
-
+_**System.Array**_
+ <p> Name, value, description, and uri for the global setting(s)
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceGlobalSetting)
@@ -261,16 +255,13 @@ Get-HPOVApplianceGlobalSetting
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Name, value, description, and uri for the global setting(s)
-
-
+_**System.Array**_
+ <p> Name, value, description, and uri for the global setting(s)
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceGlobalSetting)

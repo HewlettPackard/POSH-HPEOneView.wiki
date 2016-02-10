@@ -174,29 +174,20 @@ When a Logical Interconnect is inconsistent with its parent Logical Interconnect
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Logical Interconnect Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Single Logical Interconnect resource object 
-_System.Array_
-
-    Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject
+_**System.String**_
+ <p> Logical Interconnect Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Logical Interconnect resource object
+ <p> _**System.Array**_
+ <p> Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Single async Update Task.
-
- 
-_System.Array_
-
-Multiple async Update Tasks.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Single async Update Task.
+ <p> _**System.Array**_
+ <p> Multiple async Update Tasks.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect) 
@@ -378,29 +369,20 @@ When a Logical Interconnect is inconsistent with its parent Logical Interconnect
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Logical Interconnect Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Single Logical Interconnect resource object 
-_System.Array_
-
-    Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject
+_**System.String**_
+ <p> Logical Interconnect Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Logical Interconnect resource object
+ <p> _**System.Array**_
+ <p> Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Single async Update Task.
-
- 
-_System.Array_
-
-Multiple async Update Tasks.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Single async Update Task.
+ <p> _**System.Array**_
+ <p> Multiple async Update Tasks.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect) 
@@ -584,24 +566,18 @@ When a Logical Interconnect is inconsistent with its parent Logical Interconnect
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Logical Interconnect Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Single Logical Interconnect resource object 
-_System.Array_
-
-    Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject
+_**System.String**_
+ <p> Logical Interconnect Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Logical Interconnect resource object
+ <p> _**System.Array**_
+ <p> Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Single or Multiple async Update Task(s).
-
-
+_**System.Array**_
+ <p> Single or Multiple async Update Task(s).
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect) 

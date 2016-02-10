@@ -223,18 +223,14 @@ Modify a network set and/or its connection information.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Single Network Set resource
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Network Set resource
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Update Network Set resource task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Update Network Set resource task.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetworkSet) 
@@ -460,18 +456,14 @@ Modify a network set and/or its connection information.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Single Network Set resource
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Network Set resource
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Update Network Set resource task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Update Network Set resource task.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetworkSet) 
@@ -697,18 +689,14 @@ Modify a network set and/or its connection information.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Single Network Set resource
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Network Set resource
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Update Network Set resource task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Update Network Set resource task.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetworkSet) 

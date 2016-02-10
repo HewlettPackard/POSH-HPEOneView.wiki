@@ -171,23 +171,16 @@ Removes a power device (iPDU) from appliance management.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Power Device (iPDU) Resource Object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Power Device (iPDU) Resource Object.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async remove task.
-
- 
-_System.Management.Automation.PSCustomObject_
-
-When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async remove task.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 
@@ -365,18 +358,14 @@ Removes a power device (iPDU) from appliance management.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-        Power Device (iPDU) Resource Object.
+_**System.Management.Automation.PSCustomObject**_
+ <p>     Power Device (iPDU) Resource Object.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Async remove task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p>     Async remove task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 
@@ -556,18 +545,14 @@ Removes a power device (iPDU) from appliance management.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Power Device (iPDU) Resource Object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Power Device (iPDU) Resource Object.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async remove task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async remove task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 

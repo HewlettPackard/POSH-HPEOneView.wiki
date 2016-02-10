@@ -173,21 +173,16 @@ Remove authentication Directory from the appliance. Can provide Directory Name o
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Array_
-
-    Collection of Directories 
-_System.Management.Automation.PSCustomObject_
-
-    Single Directory object
+_**System.Array**_
+ <p> Collection of Directories
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Directory object
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Resource Removed Status
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Resource Removed Status
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 
@@ -338,21 +333,16 @@ Remove authentication Directory from the appliance. Can provide Directory Name o
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Array_
-
-    Collection of Directories 
-_System.Management.Automation.PSCustomObject_
-
-    Single Directory object
+_**System.Array**_
+ <p> Collection of Directories
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Directory object
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async removal task
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async removal task
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 

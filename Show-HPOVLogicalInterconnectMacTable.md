@@ -182,24 +182,18 @@ To display the results in a formatted list, use the -List parameter.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Logical Inteconnect URI or Name 
-_System.Array_
-
-    An Array of Logical Interconnect resource URI's, Names or Objects. 
-_System.Management.Automation.PSCustomObject_
-
-    Logical Interconnect Resource Object
+_**System.String**_
+ <p> Logical Inteconnect URI or Name
+ <p> _**System.Array**_
+ <p> An Array of Logical Interconnect resource URI's, Names or Objects.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Resource Object
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Collection of MAC Address Table entries.
-
-
+_**System.Array**_
+ <p> Collection of MAC Address Table entries.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect) 
@@ -419,24 +413,18 @@ To display the results in a formatted list, use the -List parameter.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Logical Inteconnect URI or Name 
-_System.Array_
-
-    An Array of Logical Interconnect resource URI's, Names or Objects. 
-_System.Management.Automation.PSCustomObject_
-
-    Logical Interconnect Resource Object
+_**System.String**_
+ <p> Logical Inteconnect URI or Name
+ <p> _**System.Array**_
+ <p> An Array of Logical Interconnect resource URI's, Names or Objects.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Resource Object
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Collection of MAC Address Table entries.
-
-
+_**System.Array**_
+ <p> Collection of MAC Address Table entries.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect) 
@@ -656,24 +644,18 @@ To display the results in a formatted list, use the -List parameter.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Logical Inteconnect URI or Name 
-_System.Array_
-
-    An Array of Logical Interconnect resource URI's, Names or Objects. 
-_System.Management.Automation.PSCustomObject_
-
-    Logical Interconnect Resource Object
+_**System.String**_
+ <p> Logical Inteconnect URI or Name
+ <p> _**System.Array**_
+ <p> An Array of Logical Interconnect resource URI's, Names or Objects.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Resource Object
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Collection of MAC Address Table entries.
-
-
+_**System.Array**_
+ <p> Collection of MAC Address Table entries.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect)

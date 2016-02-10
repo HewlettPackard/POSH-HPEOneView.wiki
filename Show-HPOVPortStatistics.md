@@ -115,28 +115,18 @@ This cmdlet will display the utilization (Format-Table view) or error (Format-Li
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    An Interconnect Port object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> An Interconnect Port object.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]_
-
-Ethernet Uplink Port statistics.
-
- 
-_HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]_
-
-Ethernet Uplink Port statistics.
-
- 
-_System.Array_
-
-Collection of multiple Interconnect Port statistics.
-
-
+_**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]**_
+ <p> Ethernet Uplink Port statistics.
+ <p> _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
+ <p> Ethernet Uplink Port statistics.
+ <p> _**System.Array**_
+ <p> Collection of multiple Interconnect Port statistics.
+ <p>
 #### RELATED LINKS
 
 * [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
@@ -331,28 +321,18 @@ This cmdlet will display the utilization (Format-Table view) or error (Format-Li
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    An Interconnect Port object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> An Interconnect Port object.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]_
-
-Ethernet Uplink Port statistics.
-
- 
-_HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]_
-
-Ethernet Uplink Port statistics.
-
- 
-_System.Array_
-
-Collection of multiple Interconnect Port statistics.
-
-
+_**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]**_
+ <p> Ethernet Uplink Port statistics.
+ <p> _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
+ <p> Ethernet Uplink Port statistics.
+ <p> _**System.Array**_
+ <p> Collection of multiple Interconnect Port statistics.
+ <p>
 #### RELATED LINKS
 
 * [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 

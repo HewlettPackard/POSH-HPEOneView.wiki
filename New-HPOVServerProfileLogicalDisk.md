@@ -169,21 +169,15 @@ This helper CMDLET will create a Logical Disk object to then be assigned to a Se
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Logical Disk configuration object.
-
- 
-_System.Collections.ArrayList [System.Management.Automation.PSCustomObject]_
-
-Collection of Logical Disk configuration objects.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Logical Disk configuration object.
+ <p> _**System.Collections.ArrayList [System.Management.Automation.PSCustomObject]**_
+ <p> Collection of Logical Disk configuration objects.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfile) 

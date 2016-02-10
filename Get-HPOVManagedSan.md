@@ -84,21 +84,15 @@ This cmdlet is used to display or list the available Managed SAN resources in th
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]_
-
-Single Resource
-
- 
-_System.Array_
-
-Multiple Resources
-
-
+_**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
+ <p> Single Resource
+ <p> _**System.Array**_
+ <p> Multiple Resources
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVManagedSan] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVManagedSan) 
@@ -217,21 +211,15 @@ This cmdlet is used to display or list the available Managed SAN resources in th
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]_
-
-Single Resource
-
- 
-_System.Array_
-
-Multiple Resources
-
-
+_**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
+ <p> Single Resource
+ <p> _**System.Array**_
+ <p> Multiple Resources
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVManagedSan] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVManagedSan) 
@@ -350,21 +338,15 @@ This cmdlet is used to display or list the available Managed SAN resources in th
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Resource
-
- 
-_System.Array_
-
-Multiple Resources
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Resource
+ <p> _**System.Array**_
+ <p> Multiple Resources
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVManagedSan] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVManagedSan) 

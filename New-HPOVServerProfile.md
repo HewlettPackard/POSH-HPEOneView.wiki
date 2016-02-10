@@ -1370,18 +1370,14 @@ The code example above will return all matching BIOS Settings where the name con
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    The full path to the Server Profile JSON export file.
+_**System.String**_
+ <p> The full path to the Server Profile JSON export file.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 

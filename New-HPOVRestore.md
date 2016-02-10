@@ -160,16 +160,13 @@ Restoring from a backup is a disruptive action:
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The restore process object.  This is not an Async Task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The restore process object.  This is not an Async Task.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVBackup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVBackup)
@@ -316,16 +313,13 @@ Restoring from a backup is a disruptive action:
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The restore process object.  This is not an Async Task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The restore process object.  This is not an Async Task.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVBackup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVBackup)
@@ -465,16 +459,13 @@ Restoring from a backup is a disruptive action:
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The restore task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The restore task.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVBackup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVBackup)

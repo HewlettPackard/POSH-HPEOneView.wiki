@@ -119,21 +119,15 @@ Obtain a collection of server hardware types.  This includes information about t
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Server Hardware type
-
- 
-_System.Array_
-
-Multiple Server Hardware types.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Server Hardware type
+ <p> _**System.Array**_
+ <p> Multiple Server Hardware types.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerProfile) 
@@ -218,21 +212,15 @@ Obtain a collection of server hardware types.  This includes information about t
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Server Hardware type
-
- 
-_System.Array_
-
-Multiple Server Hardware types.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Server Hardware type
+ <p> _**System.Array**_
+ <p> Multiple Server Hardware types.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVProfile) 
@@ -317,21 +305,15 @@ Obtain a collection of server hardware types.  This includes information about t
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Server Hardware type
-
- 
-_System.Array_
-
-Multiple Server Hardware types.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Server Hardware type
+ <p> _**System.Array**_
+ <p> Multiple Server Hardware types.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVProfile) 

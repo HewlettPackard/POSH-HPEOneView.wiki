@@ -89,26 +89,18 @@ This cmdlet is used to refresh a SAN Managers configuration.  You can provide th
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]_
-
-    SAN Manager resource object from Get-HPOVSanManager. 
-_System.Array_
-
-    Multiple SAN Manager resource objects from Get-HPOVSanManager.
+_**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
+ <p> SAN Manager resource object from Get-HPOVSanManager.
+ <p> _**System.Array**_
+ <p> Multiple SAN Manager resource objects from Get-HPOVSanManager.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async Task to update SAN Manager
-
- 
-_System.Array_
-
-Single or Multiple Resources
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async Task to update SAN Manager
+ <p> _**System.Array**_
+ <p> Single or Multiple Resources
+ <p>
 #### RELATED LINKS
 
 * [Add-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSanManager) 
@@ -197,21 +189,16 @@ This cmdlet is used to refresh a SAN Managers configuration.  You can provide th
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Array_
-
-    Multiple Async Tasks to update SAN Managers 
-_>HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-    Async Task to update SAN Manager
+_**System.Array**_
+ <p> Multiple Async Tasks to update SAN Managers
+ <p> _**>HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async Task to update SAN Manager
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Single or Multiple Resources
-
-
+_**System.Array**_
+ <p> Single or Multiple Resources
+ <p>
 #### RELATED LINKS
 
 * [Add-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSanManager) 
@@ -300,21 +287,16 @@ This cmdlet is used to refresh a SAN Managers configuration.  You can provide th
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Array_
-
-    Multiple SAN Manager resources 
-_System.Management.Automation.PSCustomObject_
-
-    Single SAN Manager resource
+_**System.Array**_
+ <p> Multiple SAN Manager resources
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single SAN Manager resource
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Single or Multiple Resources
-
-
+_**System.Array**_
+ <p> Single or Multiple Resources
+ <p>
 #### RELATED LINKS
 
 * [Add-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSanManager) 

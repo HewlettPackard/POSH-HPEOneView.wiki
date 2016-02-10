@@ -116,21 +116,15 @@ HPE OneView provides administrators with the capability to define unmanaged devi
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]_
-
-Single Unmanaged Device resource object.
-
- 
-_System.Array_
-
-Multiple Unmanaged Device resource objects.
-
-
+_**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
+ <p> Single Unmanaged Device resource object.
+ <p> _**System.Array**_
+ <p> Multiple Unmanaged Device resource objects.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUnmanagedDevice) 
@@ -237,21 +231,15 @@ HP OneView provides administrators with the capability to define unmanaged devic
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]_
-
-Single Unmanaged Device resource object.
-
- 
-_System.Array_
-
-Multiple Unmanaged Device resource objects.
-
-
+_**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
+ <p> Single Unmanaged Device resource object.
+ <p> _**System.Array**_
+ <p> Multiple Unmanaged Device resource objects.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUnmanagedDevice) 
@@ -358,21 +346,15 @@ HP OneView provides administrators with the capability to define unmanaged devic
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Unmanaged Device resource object.
-
- 
-_System.Array_
-
-Multiple Unmanaged Device resource objects.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Unmanaged Device resource object.
+ <p> _**System.Array**_
+ <p> Multiple Unmanaged Device resource objects.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUnmanagedDevice) 

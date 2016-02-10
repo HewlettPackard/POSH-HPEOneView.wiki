@@ -149,21 +149,15 @@ Obtain a collection of enclosure hardware resources which have the specified nam
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Object_
-
-Enclosure Report
-
- 
-_HPOneView.Enclosure [System.Management.Automation.PSCustomObject]_
-
-The matching enclosure hardware resources.
-
-
+_**System.Object**_
+ <p> Enclosure Report
+ <p> _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+ <p> The matching enclosure hardware resources.
+ <p>
 #### RELATED LINKS
 
 * [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVEnclosure) 
@@ -401,21 +395,15 @@ Obtain a collection of enclosure hardware resources which have the specified nam
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Object_
-
-Enclosure Report
-
- 
-_HPOneView.Enclosure [System.Management.Automation.PSCustomObject]_
-
-The matching enclosure hardware resources.
-
-
+_**System.Object**_
+ <p> Enclosure Report
+ <p> _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+ <p> The matching enclosure hardware resources.
+ <p>
 #### RELATED LINKS
 
 * [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVEnclosure) 
@@ -650,21 +638,15 @@ Obtain a collection of enclosure hardware resources which have the specified nam
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Object_
-
-Enclosure Report
-
- 
-_System.Management.Automation.PSCustomObject_
-
-The matching enclosure hardware resources.
-
-
+_**System.Object**_
+ <p> Enclosure Report
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> The matching enclosure hardware resources.
+ <p>
 #### RELATED LINKS
 
 * [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVEnclosure) 

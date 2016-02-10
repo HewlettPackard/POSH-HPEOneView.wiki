@@ -151,21 +151,16 @@ If any SAN Storage Volume attachments contain an 'Auto' LUN value, it will be se
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]_
-
-    A Server Profile resource object from Get-HPOVServerProfile. 
-_System.Array_
-
-    Multiple HPOneView.ServerProfile [System.Management.Automation.PSCustomObject] objects.
+_**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+ <p> A Server Profile resource object from Get-HPOVServerProfile.
+ <p> _**System.Array**_
+ <p> Multiple HPOneView.ServerProfile [System.Management.Automation.PSCustomObject] objects.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject] objects._
-
-Asyncronous task of the Server Profile Template creation request.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject] objects.**_
+ <p> Asyncronous task of the Server Profile Template creation request.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 

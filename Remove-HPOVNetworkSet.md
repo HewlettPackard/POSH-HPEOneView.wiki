@@ -145,21 +145,16 @@ Delete a network set and its corresponding default connection type.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Name_
-
-    Network Set Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Network Set resource object
+_**System.Name**_
+ <p> Network Set Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Network Set resource object
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSet) 
@@ -310,21 +305,16 @@ Delete a network set and its corresponding default connection type.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Name_
-
-    Network Set Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Network Set resource object
+_**System.Name**_
+ <p> Network Set Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Network Set resource object
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSet) 
@@ -477,21 +467,16 @@ Delete a network set and its corresponding default connection type.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Name_
-
-    Network Set Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Network Set resource object
+_**System.Name**_
+ <p> Network Set Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Network Set resource object
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSet) 

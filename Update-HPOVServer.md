@@ -87,24 +87,18 @@ By using this cmdlet, you can manually refresh the connection between the applia
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Server Hardware Name 
-_System.Management.Automation.PSCustomObject_
-
-    Server Hardware Resource 
-_System.Management.Automation.PSCustomObject_
-
-    Server Profile Resource
+_**System.String**_
+ <p> Server Hardware Name
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Server Hardware Resource
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Server Profile Resource
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async task that tracks the server refresh request.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async task that tracks the server refresh request.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 

@@ -88,18 +88,14 @@ Obtain a collection of potential managed and unmanaged device power connections 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Potential managed/unmanaged device Power Delivery Device connection object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Potential managed/unmanaged device Power Delivery Device connection object.
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Collection of matching potential power device connection objects.
-
-
+_**System.Array**_
+ <p> Collection of matching potential power device connection objects.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 
@@ -187,18 +183,14 @@ Obtain a collection of potential managed and unmanaged device power connections 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Potential managed/unmanaged device Power Delivery Device connection object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Potential managed/unmanaged device Power Delivery Device connection object.
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Collection of matching potential power device connection objects.
-
-
+_**System.Array**_
+ <p> Collection of matching potential power device connection objects.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 

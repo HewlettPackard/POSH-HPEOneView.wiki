@@ -288,21 +288,15 @@ The Install-HPOVUpdate installs an appliance update package to upgrade the platf
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_Write-Progress_
-
-Will display a progress bar indicating the Appliance Update status.
-
- 
-_System.Array (System.Management.Automation.PSCustomObject)_
-
-When performing stage and install (no switch options provided), the return will include the uploaded patch information from the appliance, and the completed upgrade message.
-
-
+_**Write-Progress**_
+ <p> Will display a progress bar indicating the Appliance Update status.
+ <p> _**System.Array (System.Management.Automation.PSCustomObject)**_
+ <p> When performing stage and install (no switch options provided), the return will include the uploaded patch information from the appliance, and the completed upgrade message.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPendingUpdate) 
@@ -602,21 +596,15 @@ The Install-HPOVUpdate installs an appliance update package to upgrade the platf
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_Write-Progress_
-
-Will display a progress bar indicating the Appliance Update status.
-
- 
-_System.Array (System.Management.Automation.PSCustomObject)_
-
-When performing stage and install (no switch options provided), the return will include the uploaded patch information from the appliance, and the completed upgrade message.
-
-
+_**Write-Progress**_
+ <p> Will display a progress bar indicating the Appliance Update status.
+ <p> _**System.Array (System.Management.Automation.PSCustomObject)**_
+ <p> When performing stage and install (no switch options provided), the return will include the uploaded patch information from the appliance, and the completed upgrade message.
+ <p>
 #### RELATED LINKS
 
 * [Remove-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPendingUpdate)
@@ -915,16 +903,13 @@ The Install-HPOVUpdate installs an appliance update package to upgrade the platf
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_Write-Progress_
-
-Will display a progress bar indicating the Appliance Update status.
-
-
+_**Write-Progress**_
+ <p> Will display a progress bar indicating the Appliance Update status.
+ <p>
 #### RELATED LINKS
 
 

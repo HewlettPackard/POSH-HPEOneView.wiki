@@ -57,13 +57,12 @@ This cmdlet is decprecated as of v2.0.  Please use the $ConnectedSessions Global
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None._
+_**None.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_None._
-
+_**None.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 
@@ -143,16 +142,13 @@ This cmdlet will display the currently logged in users and their session informa
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Formatted table output showing the current user sessions to the appliance.
-
-
+_**System.Array**_
+ <p> Formatted table output showing the current user sessions to the appliance.
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 
@@ -232,16 +228,13 @@ This cmdlet will display the currently logged in users and their session informa
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Formatted table output showing the current user sessions to the appliance.
-
-
+_**System.Array**_
+ <p> Formatted table output showing the current user sessions to the appliance.
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 

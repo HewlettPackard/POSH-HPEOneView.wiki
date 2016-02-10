@@ -167,21 +167,16 @@ Delete a network and its corresponding default connection type.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Network Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Network Resource Object
+_**System.String**_
+ <p> Network Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Network Resource Object
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async Removal task.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async Removal task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
@@ -334,21 +329,16 @@ Delete a network and its corresponding default connection type.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Network Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Network Resource Object
+_**System.String**_
+ <p> Network Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Network Resource Object
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async Removal task.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async Removal task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
@@ -501,21 +491,16 @@ Delete a network and its corresponding default connection type.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Network Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Network Resource Object
+_**System.String**_
+ <p> Network Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Network Resource Object
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async Removal task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async Removal task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 

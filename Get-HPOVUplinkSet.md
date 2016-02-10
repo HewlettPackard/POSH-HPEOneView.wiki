@@ -205,23 +205,16 @@ This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Uplink Set
-
- 
-_System.Array_
-
-Multiple Uplink Sets
-
- 
-_Collection of Uplink Sets_
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Uplink Set
+ <p> _**System.Array**_
+ <p> Multiple Uplink Sets
+ <p> _**Collection of Uplink Sets**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUplinkSet)
@@ -408,30 +401,19 @@ This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Logical Interconnect Resources from Get-HPOVLogicalInterconnect
+_**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Resources from Get-HPOVLogicalInterconnect
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Networking.LogicalInterconnect.UplinkSet.Ethernet [System.Management.Automation.PSCustomObject]_
-
-   Single Ethernet Uplink Set Object
-
- 
-_HPOneView.Networking.LogicalInterconnect.UplinkSet.FibreChannel [System.Management.Automation.PSCustomObject]_
-
-   Single FibreChannel Uplink Set Object
-
- 
-_System.Collections.ArrayList_
-
-   Multiple Uplink Set Objectss
-
- 
-_Collection of Uplink Sets_
-
+_**HPOneView.Networking.LogicalInterconnect.UplinkSet.Ethernet [System.Management.Automation.PSCustomObject]**_
+ <p>    Single Ethernet Uplink Set Object
+ <p> _**HPOneView.Networking.LogicalInterconnect.UplinkSet.FibreChannel [System.Management.Automation.PSCustomObject]**_
+ <p>    Single FibreChannel Uplink Set Object
+ <p> _**System.Collections.ArrayList**_
+ <p>    Multiple Uplink Set Objectss
+ <p> _**Collection of Uplink Sets**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUplinkSet)
@@ -616,23 +598,16 @@ This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Uplink Set
-
- 
-_System.Array_
-
-Multiple Uplink Sets
-
- 
-_Collection of Uplink Sets_
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Uplink Set
+ <p> _**System.Array**_
+ <p> Multiple Uplink Sets
+ <p> _**Collection of Uplink Sets**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUplinkSet)

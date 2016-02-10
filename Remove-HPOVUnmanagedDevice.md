@@ -142,18 +142,14 @@ Use this cmdlet to remove an Unmanaged Device from the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Unmanaged Device resource object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Unmanaged Device resource object.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUnmanagedDevice) 
@@ -328,15 +324,13 @@ Use this cmdlet to remove an Unmanaged Device from the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Unmanaged Device resource object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Unmanaged Device resource object.
+ <p>
 
 #### OUTPUTS
-
-_None._
-
+_**None.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUnmanagedDevice) 

@@ -176,23 +176,16 @@ This will also provide the ability to export Server Profile objects to their own
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Server Profile
-
- 
-_System.Array_
-
-Multiple Server Profiles
-
- 
-_The matching server profile resources._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Server Profile
+ <p> _**System.Array**_
+ <p> Multiple Server Profiles
+ <p> _**The matching server profile resources.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVProfile) 
@@ -372,16 +365,13 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Task completion or error message.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Task completion or error message.
+ <p>
 #### RELATED LINKS
 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete) 

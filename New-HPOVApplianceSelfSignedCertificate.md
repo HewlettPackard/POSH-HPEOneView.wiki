@@ -431,16 +431,13 @@ Use thid CMDLET to create or recreate a Self-Signed Certificate for the applianc
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Object that contains the 'base64data' property of the certificate.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Object that contains the 'base64data' property of the certificate.
+ <p>
 #### RELATED LINKS
 
 * [Install-HPOVApplianceCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Install-HPOVApplianceCertificate) 
@@ -879,16 +876,13 @@ Use thid CMDLET to create or recreate a Self-Signed Certificate for the applianc
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Object that contains the 'base64data' property of the certificate.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Object that contains the 'base64data' property of the certificate.
+ <p>
 #### RELATED LINKS
 
 * [Install-HPOVApplianceCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Install-HPOVApplianceCertificate) 

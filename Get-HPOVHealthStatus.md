@@ -62,16 +62,13 @@ Display the HPE OneView appliance health status.  This includes CPU, Memory and 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.HealthStatus [System.Management.Automation.PSCustomObject]_
-
-Appliance health report in table format.
-
-
+_**HPOneView.Appliance.HealthStatus [System.Management.Automation.PSCustomObject]**_
+ <p> Appliance health report in table format.
+ <p>
 #### RELATED LINKS
 
 
@@ -147,16 +144,13 @@ Display the HP OneView appliance health status.  This includes CPU, Memory and D
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.HealthStatus [System.Management.Automation.PSCustomObject]_
-
-Appliance health report in table format.
-
-
+_**HPOneView.Appliance.HealthStatus [System.Management.Automation.PSCustomObject]**_
+ <p> Appliance health report in table format.
+ <p>
 #### RELATED LINKS
 
 
@@ -232,13 +226,12 @@ Display the HP OneView appliance health status.  This includes CPU, Memory and D
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_Appliance health report in table format._
-
+_**Appliance health report in table format.**_
+ <p> <p>
 #### RELATED LINKS
 
 

@@ -121,21 +121,15 @@ Retrieves a list of all Network Sets or just specific Networks Sets via a query 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Network Set
-
- 
-_System.Array_
-
-Multiple Network Sets
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Network Set
+ <p> _**System.Array**_
+ <p> Multiple Network Sets
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetworkSet) 
@@ -293,23 +287,16 @@ parameter is provided.  The Network Set output can be sent to a file using the e
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-      Single Network Set
-
- 
-_System.Array_
-
-Multiple Network Sets
-
- 
-_A Network Set or Network Sets collection object._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p>       Single Network Set
+ <p> _**System.Array**_
+ <p> Multiple Network Sets
+ <p> _**A Network Set or Network Sets collection object.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetworkSet) 
@@ -466,23 +453,16 @@ Retrieves a list of all Network Sets or just specific Networks Sets via a query 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Network Set
-
- 
-_System.Array_
-
-Multiple Network Sets
-
- 
-_A Network Set or Network Sets collection object._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Network Set
+ <p> _**System.Array**_
+ <p> Multiple Network Sets
+ <p> _**A Network Set or Network Sets collection object.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetworkSet) 

@@ -57,16 +57,13 @@ Determine if the EULA for the specified appliance needs to be accepted.  This is
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Boolean_
-
-True if the appliance requires the EULA to be accepted, otherwise False.
-
-
+_**System.Boolean**_
+ <p> True if the appliance requires the EULA to be accepted, otherwise False.
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVEulaStatus) 
@@ -144,16 +141,13 @@ Determine if the EULA for the specified appliance needs to be accepted.  This is
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Boolean_
-
-True if the appliance requires the EULA to be accepted, otherwise False.
-
-
+_**System.Boolean**_
+ <p> True if the appliance requires the EULA to be accepted, otherwise False.
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVEulaStatus) 
@@ -231,16 +225,13 @@ Determine if the EULA for the specified appliance needs to be accepted.  This is
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Boolean_
-
-True if the appliance requires the EULA to be accepted, otherwise False.
-
-
+_**System.Boolean**_
+ <p> True if the appliance requires the EULA to be accepted, otherwise False.
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVEulaStatus) 

@@ -394,21 +394,46 @@ A helper CMDLET to assist with attaching Storage Volumes when creating (New-HPOV
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Storage Volume Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Storage Volume Resource object
+_**System.String**_
+ <p> Storage Volume Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Storage Volume Resource object
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]_
-
-Returns a storage volume attachment object which may be used during profile creation.  Returned resource:
-
-
+_**HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]**_
+ <p> Returns a storage volume attachment object which may be used during profile creation.  Returned resource:
+ 
+ Example 1. Auto Host LUN ID
+ id                     : 0
+ lunType                : Auto
+ volumeUri              : /rest/storage-volumes/{guid}
+ volumeStoragePoolUri   : /rest/storage-pools/{guid}
+ volumeStorageSystemUri : /rest/storage-systems/{guid}
+ storagePaths           : {}
+ 
+ Example 2. Manual Host LUN ID
+ id                     : 0
+ lunType                : Manual
+ volumeUri              : /rest/storage-volumes/{guid}
+ volumeStoragePoolUri   : /rest/storage-pools/{guid}
+ volumeStorageSystemUri : /rest/storage-systems/{guid}
+ storagePaths           : {}
+ lun                    : 10
+ 
+ Example 3. 100GB Ephemeral Volume Auto Host LUN ID
+ id                             : 0
+ lunType                        : Auto
+ volumeUri                      : null
+ volumeStoragePoolUri           : /rest/storage-pools/{guid}
+ volumeStorageSystemUri         : /rest/storage-systems/{guid}
+ storagePaths                   : {}
+ name                           : VolumeName1
+ volumeProvisionedCapacityBytes : 107374182400
+ volumeProvisionType            : Thin
+ permanent                      : False
+ volumeShareable                : False
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfile) 

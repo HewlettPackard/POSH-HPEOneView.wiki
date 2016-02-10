@@ -403,18 +403,14 @@ Modify a network and it's attributes information.  Use this cmdlet to change the
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Network resource object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Network resource object.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-The Update Network Resource Task object.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> The Update Network Resource Task object.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
@@ -820,18 +816,14 @@ Modify a network and it's attributes information.  Use this cmdlet to change the
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Network resource object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Network resource object.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-The Update Network Resource Task object.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> The Update Network Resource Task object.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
@@ -1185,18 +1177,14 @@ Modify a network and/or its default connection information.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Network resource object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Network resource object.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The modified Network Resource Object or Update Task object.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The modified Network Resource Object or Update Task object.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 

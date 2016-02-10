@@ -235,26 +235,31 @@ The message body can contain valid JSON data, with the correct URI and accepted 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None. You cannot pipe objects to this cmdlet._
+_**None. You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-If collection of resources (.i.e. GET /rest/ethernet-networks)
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single object returned from appliance. If Async task, a Hashtable is returned with the following contents:
  
-_System.Management.Automation.PSCustomObject_
-
-Single object returned from appliance
-
+     @{
+         uri = TaskUri;
+         category = "tasks";
+         type = "TaskResourceV2";
+         taskState = "New";
+         resource = @{};
+     }
+ <p> _**System.Array**_
+ <p> If collection of resources (.i.e. GET /rest/ethernet-networks)
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> If no resources are found, a PsCustomObject is returned that contains:
  
-_System.Management.Automation.PSCustomObject_
-
-If no resources are found, a PsCustomObject is returned that contains:
-
-
+ 	@{
+ 		statusCode = [int]HTTP Status Code;
+ 		statusMessage = [string]HTTP Status Message;
+ 		lastCall = [string]URI;
+ 	}
+ <p>
 #### RELATED LINKS
 
 * [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVmgmt)
@@ -488,26 +493,33 @@ The message body can contain valid JSON data, with the correct URI and accepted 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None. You cannot pipe objects to this cmdlet._
+_**None. You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-If collection of resources (.i.e. GET /rest/ethernet-networks)
-
+_**System.Array**_
+ <p> If collection of resources (.i.e. GET /rest/ethernet-networks)
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single object returned from appliance
  
-_System.Management.Automation.PSCustomObject_
-
-Single object returned from appliance
-
+     If Async task, a Hashtable is returned with the following contents:
  
-_System.Management.Automation.PSCustomObject_
-
-If no resources are found, a PsCustomObject is returned that contains:
-
-
+         @{
+             uri = TaskUri;
+             category = "tasks";
+             type = "TaskResourceV2";
+             taskState = "New";
+             resource = @{};
+         }
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> If no resources are found, a PsCustomObject is returned that contains:
+ 
+         @{
+             statusCode = [int]HTTP Status Code;
+             statusMessage = [string]HTTP Status Message;
+             lastCall = [string]URI;
+         }
+ <p>
 #### RELATED LINKS
 
 * [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVmgmt)
@@ -741,26 +753,33 @@ The message body can contain valid JSON data, with the correct URI and accepted 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None. You cannot pipe objects to this cmdlet._
+_**None. You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-If collection of resources (.i.e. GET /rest/ethernet-networks)
-
+_**System.Array**_
+ <p> If collection of resources (.i.e. GET /rest/ethernet-networks)
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single object returned from appliance
  
-_System.Management.Automation.PSCustomObject_
-
-Single object returned from appliance
-
+     If Async task, a Hashtable is returned with the following contents:
  
-_System.Management.Automation.PSCustomObject_
-
-If no resources are found, a PsCustomObject is returned that contains:
-
-
+         @{
+             uri = TaskUri;
+             category = "tasks";
+             type = "TaskResourceV2";
+             taskState = "New";
+             resource = @{};
+         }
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> If no resources are found, a PsCustomObject is returned that contains:
+ 
+         @{
+             statusCode = [int]HTTP Status Code;
+             statusMessage = [string]HTTP Status Message;
+             lastCall = [string]URI;
+         }
+ <p>
 #### RELATED LINKS
 
 * [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVmgmt)

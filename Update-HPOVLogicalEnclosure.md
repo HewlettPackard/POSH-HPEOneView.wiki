@@ -232,21 +232,16 @@ Use the -Refresh switch for scenarios where adding an enclosure results in a war
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Single Enclosure resource. 
-_System.Array_
-
-    Multiple Enclosure resources.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Enclosure resource.
+ <p> _**System.Array**_
+ <p> Multiple Enclosure resources.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async task Resource object for monitoring the enclosure import process.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async task Resource object for monitoring the enclosure import process.
+ <p>
 #### RELATED LINKS
 
 * [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVEnclosure) 

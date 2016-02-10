@@ -145,23 +145,16 @@ Retrieves a list of all Interconnect Types or just specific ones via a query if 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Networking.InterconnectType [System.Management.Automation.PSCustomObject]_
-
-Single Interconnect Type resource.
-
- 
-_System.Array_
-
-Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
-
- 
-_An Interconnect Type or collection of Interconnect Types._
-
+_**HPOneView.Networking.InterconnectType [System.Management.Automation.PSCustomObject]**_
+ <p> Single Interconnect Type resource.
+ <p> _**System.Array**_
+ <p> Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
+ <p> _**An Interconnect Type or collection of Interconnect Types.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
@@ -309,23 +302,16 @@ Retrieves a list of all Interconnect Types or just specific ones via a query if 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Interconnect Type resource.
-
- 
-_System.Array_
-
-Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
-
- 
-_An Interconnect Type or collection of Interconnect Types._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Interconnect Type resource.
+ <p> _**System.Array**_
+ <p> Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
+ <p> _**An Interconnect Type or collection of Interconnect Types.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
@@ -473,23 +459,16 @@ Retrieves a list of all Interconnect Types or just specific ones via a query if 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Interconnect Type resource.
-
- 
-_System.Array_
-
-Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
-
- 
-_An Interconnect Type or collection of Interconnect Types._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Interconnect Type resource.
+ <p> _**System.Array**_
+ <p> Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
+ <p> _**An Interconnect Type or collection of Interconnect Types.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 

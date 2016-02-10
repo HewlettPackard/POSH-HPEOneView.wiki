@@ -116,23 +116,16 @@ Obtain a collection of storage pools (i.e. CPG's) from discovered and managed st
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]_
-
-Single Storage Pool resource
-
- 
-_System.Array_
-
-Multiple Storage Pool resources
-
- 
-_The matching storage pool resources._
-
+_**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
+ <p> Single Storage Pool resource
+ <p> _**System.Array**_
+ <p> Multiple Storage Pool resources
+ <p> _**The matching storage pool resources.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStoragePool) 
@@ -331,23 +324,16 @@ Obtain a collection of storage pools (i.e. CPG's) from discovered and managed st
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]_
-
-Single Storage Pool resource
-
- 
-_System.Array_
-
-Multiple Storage Pool resources
-
- 
-_The matching storage pool resources._
-
+_**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
+ <p> Single Storage Pool resource
+ <p> _**System.Array**_
+ <p> Multiple Storage Pool resources
+ <p> _**The matching storage pool resources.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStoragePool) 
@@ -544,23 +530,16 @@ Obtain a collection of storage pools (i.e. CPG's) from discovered and managed st
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Storage Pool resource
-
- 
-_System.Array_
-
-Multiple Storage Pool resources
-
- 
-_The matching storage pool resources._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Storage Pool resource
+ <p> _**System.Array**_
+ <p> Multiple Storage Pool resources
+ <p> _**The matching storage pool resources.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStoragePool) 

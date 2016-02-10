@@ -62,16 +62,13 @@ Returns the API versions supported by the appliance.  You do not need to authent
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The current and minimum supported API versions on the appliance.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The current and minimum supported API versions on the appliance.
+ <p>
 #### RELATED LINKS
 
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt) 
@@ -156,16 +153,13 @@ Returns the API versions supported by the appliance.  You do not need to authent
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The current and minimum supported API versions on the appliance.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The current and minimum supported API versions on the appliance.
+ <p>
 #### RELATED LINKS
 
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt) 
@@ -250,16 +244,13 @@ Returns the API versions supported by the appliance.  You do not need to authent
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The current and minimum supported API versions on the appliance.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The current and minimum supported API versions on the appliance.
+ <p>
 #### RELATED LINKS
 
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt) 

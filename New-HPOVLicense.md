@@ -116,18 +116,14 @@ This cmdlet will install licenses on the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    License key in String Format, from Get-Content or an Array of String.
+_**System.String**_
+ <p> License key in String Format, from Get-Content or an Array of String.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The License resource just added to the apliance.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The License resource just added to the apliance.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLicense) 
@@ -247,16 +243,13 @@ This cmdlet will install licenses on the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The License resource just added to the apliance.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The License resource just added to the apliance.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLicense) 
@@ -372,16 +365,13 @@ This cmdlet will install licenses on the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The License resource just added to the apliance.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The License resource just added to the apliance.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLicense)

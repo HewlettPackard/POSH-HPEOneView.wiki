@@ -380,24 +380,18 @@ This cmdlet will default to performing an Update (Stage + Activate), which will 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Logical Inteconnect URI or Name 
-_System.Array_
-
-    An Array of Logical Interconnect resource URI's, Names or Objects. 
-_System.Management.Automation.PSCustomObject_
-
-    Logical Interconnect Resource Object
+_**System.String**_
+ <p> Logical Inteconnect URI or Name
+ <p> _**System.Array**_
+ <p> An Array of Logical Interconnect resource URI's, Names or Objects.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Resource Object
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async task
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async task
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect) 
@@ -665,24 +659,18 @@ Use this cmdlet to install/update the Logical Interconnect (i.e. Virtual Connect
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Logical Inteconnect URI or Name 
-_System.Array_
-
-    An Array of Logical Interconnect resource URI's, Names or Objects. 
-_System.Management.Automation.PSCustomObject_
-
-    Logical Interconnect Resource Object
+_**System.String**_
+ <p> Logical Inteconnect URI or Name
+ <p> _**System.Array**_
+ <p> An Array of Logical Interconnect resource URI's, Names or Objects.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Resource Object
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async task
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async task
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect) 
@@ -951,24 +939,18 @@ This cmdlet will default to performing an Update (Stage + Activate), which will 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Logical Inteconnect URI or Name 
-_System.Array_
-
-    An Array of Logical Interconnect resource URI's, Names or Objects. 
-_System.Management.Automation.PSCustomObject_
-
-    Logical Interconnect Resource Object
+_**System.String**_
+ <p> Logical Inteconnect URI or Name
+ <p> _**System.Array**_
+ <p> An Array of Logical Interconnect resource URI's, Names or Objects.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Resource Object
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-A single or collection of update Task(s).
-
-
+_**System.Array**_
+ <p> A single or collection of update Task(s).
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect) 

@@ -199,21 +199,16 @@ In order for an Administrator to change the status of an Alert, the Administrato
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Alert Name or URI. 
-_System.Management.Automation.PSCustomObject_
-
-    Alert resource object (i.e. Get-HPOVAlert).
+_**System.String**_
+ <p> Alert Name or URI.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Alert resource object (i.e. Get-HPOVAlert).
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Alert [System.Management.Automation.PSCustomObject]_
-
-The updated alert.
-
-
+_**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+ <p> The updated alert.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAlert) 
@@ -383,21 +378,16 @@ In order for an Administrator to change the status of an Alert, the Administrato
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Alert Name or URI. 
-_System.Management.Automation.PSCustomObject_
-
-    Alert resource object (i.e. Get-HPOVAlert).
+_**System.String**_
+ <p> Alert Name or URI.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Alert resource object (i.e. Get-HPOVAlert).
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Alert [System.Management.Automation.PSCustomObject]_
-
-The updated alert.
-
-
+_**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+ <p> The updated alert.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAlert) 
@@ -567,21 +557,16 @@ In order for an Administrator to change the status of an Alert, the Administrato
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Alert Name or URI. 
-_System.Management.Automation.PSCustomObject_
-
-    Alert resource object (i.e. Get-HPOVAlert).
+_**System.String**_
+ <p> Alert Name or URI.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Alert resource object (i.e. Get-HPOVAlert).
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The updated alert.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The updated alert.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAlert) 

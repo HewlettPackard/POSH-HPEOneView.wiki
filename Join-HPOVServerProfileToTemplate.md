@@ -163,13 +163,12 @@ Binds a server profile resource to the provided server profile template
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_A PSCustom object representing a server profile template resource retrieved from the HPE OneView appliance_
+_**A PSCustom object representing a server profile template resource retrieved from the HPE OneView appliance**_
+ <p> <p>
 
 #### OUTPUTS
-
-_An HPE OneView task resource object or collection of task resource objects_
-
+_**An HPE OneView task resource object or collection of task resource objects**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 

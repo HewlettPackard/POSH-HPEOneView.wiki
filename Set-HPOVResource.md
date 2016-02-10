@@ -114,18 +114,14 @@ This CMDLET will assist the user to update an existing resource.  The resource s
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET CMDLET.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET CMDLET.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The modified resource or async task depending on the resource being modified.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The modified resource or async task depending on the resource being modified.
+ <p>
 #### RELATED LINKS
 
 * [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
@@ -234,18 +230,14 @@ This CMDLET will assist the user to update an existing resource.  The resource s
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET CMDLET.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET CMDLET.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The modified resource or async task depending on the resource being modified.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The modified resource or async task depending on the resource being modified.
+ <p>
 #### RELATED LINKS
 
 * [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
@@ -354,18 +346,14 @@ This CMDLET will assist the user to update an existing resource.  The resource s
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET CMDLET.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET CMDLET.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The modified resource or async task depending on the resource being modified.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The modified resource or async task depending on the resource being modified.
+ <p>
 #### RELATED LINKS
 
 * [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 

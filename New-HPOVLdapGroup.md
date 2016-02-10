@@ -216,18 +216,14 @@ This cmdlet provides the ability to add a new Directory Group to the appliance. 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.SecureString_
-
-    Directory User Account password
+_**System.SecureString**_
+ <p> Directory User Account password
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-New LDAP Group object with role assignment(s).
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> New LDAP Group object with role assignment(s).
+ <p>
 #### RELATED LINKS
 
 * [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups) 
@@ -446,18 +442,14 @@ This cmdlet provides the ability to add a new Directory Group to the appliance. 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.SecureString_
-
-    Directory User Account password
+_**System.SecureString**_
+ <p> Directory User Account password
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-New LDAP Group object with role assignment(s).
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> New LDAP Group object with role assignment(s).
+ <p>
 #### RELATED LINKS
 
 * [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups) 
@@ -676,18 +668,14 @@ This cmdlet provides the ability to add a new Directory Group to the appliance. 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.SecureString_
-
-    Directory User Account password
+_**System.SecureString**_
+ <p> Directory User Account password
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-New LDAP Group object with role assignment(s).
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> New LDAP Group object with role assignment(s).
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapGroup) 

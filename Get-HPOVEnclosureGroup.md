@@ -118,21 +118,17 @@ Obtain a collection of Enclosure Group resources, or a single Enclosure Group wi
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]_
-
-Single Enclosure Group
-
- 
-_System.Array_
-
-Multiple Enclosure Groups
-
-
+_**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+ <p> Single Enclosure Group
+ <p> _**System.Array**_
+ <p> Multiple Enclosure Groups
+                         
+ The matching enclosure group resources.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
@@ -247,21 +243,17 @@ Obtain a collection of Enclosure Group resources, or a single Enclosure Group wi
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]_
-
-Single Enclosure Group
-
- 
-_System.Array_
-
-Multiple Enclosure Groups
-
-
+_**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+ <p> Single Enclosure Group
+ <p> _**System.Array**_
+ <p> Multiple Enclosure Groups
+                         
+ The matching enclosure group resources.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
@@ -375,21 +367,17 @@ Obtain a collection of Enclosure Group resources, or a single Enclosure Group wi
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Enclosure Group
-
- 
-_System.Array_
-
-Multiple Enclosure Groups
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Enclosure Group
+ <p> _**System.Array**_
+ <p> Multiple Enclosure Groups
+                         
+ The matching enclosure group resources.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 

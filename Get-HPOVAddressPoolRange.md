@@ -83,23 +83,16 @@ This CMDLET will display a specific Address Pool Range.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Address Pool object piped from Get-HPOVAddresPool.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Address Pool object piped from Get-HPOVAddresPool.
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Collection of Address Pool Range(s).
-
- 
-_System.Management.Automation.PSCustomObject_
-
-Single Address Pool Range object.
-
-
+_**System.Array**_
+ <p> Collection of Address Pool Range(s).
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Address Pool Range object.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAddressRange) 
@@ -222,23 +215,16 @@ This CMDLET will display a specific Address Pool Range.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Address Pool object piped from Get-HPOVAddresPool.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Address Pool object piped from Get-HPOVAddresPool.
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Collection of Address Pool Range(s).
-
- 
-_System.Management.Automation.PSCustomObject_
-
-Single Address Pool Range object.
-
-
+_**System.Array**_
+ <p> Collection of Address Pool Range(s).
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Address Pool Range object.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAddressRange) 

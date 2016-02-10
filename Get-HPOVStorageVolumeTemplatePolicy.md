@@ -62,16 +62,13 @@ By default, Storage Volumes can be created without reference to a Storage Volume
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.GlobalSetting [System.Management.Automation.PSCustomObject]_
-
-Object resource with the global setting value.
-
-
+_**HPOneView.Appliance.GlobalSetting [System.Management.Automation.PSCustomObject]**_
+ <p> Object resource with the global setting value.
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVStorageVolumeTemplatePolicy] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVStorageVolumeTemplatePolicy) 
@@ -159,17 +156,14 @@ By default, Storage Volumes can be created without reference to a Storage Volume
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Boolean_
-
-True if the global setting is enabled
-
-<pre>False if the global setting is disabled
-</pre>
+_**System.Boolean**_
+ <p> True if the global setting is enabled
+ False if the global setting is disabled
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVStorageVolumeTemplatePolicy] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVStorageVolumeTemplatePolicy) 
@@ -252,17 +246,14 @@ By default, Storage Volumes can be created without reference to a Storage Volume
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Boolean_
-
-True if the global setting is enabled
-
-<pre>False if the global setting is disabled
-</pre>
+_**System.Boolean**_
+ <p> True if the global setting is enabled
+ False if the global setting is disabled
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVStorageVolumeTemplatePolicy] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVStorageVolumeTemplatePolicy) 

@@ -232,28 +232,19 @@ Obtain a collection of task resources which have the specified name and/or state
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String _
-
-    Resource Name or URI 
-_System.Management.Automation.PSCustomObject _
-
-    Resource Object to retrieve task resources of.
+_**System.String **_
+ <p> Resource Name or URI
+ <p> _**System.Management.Automation.PSCustomObject **_
+ <p> Resource Object to retrieve task resources of.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Single Task resource.
-
- 
-_System.Array_
-
-Multiple Task resources or formatted table list of tasks.
-
- 
-_The matching task resources._
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Single Task resource.
+ <p> _**System.Array**_
+ <p> Multiple Task resources or formatted table list of tasks.
+ <p> _**The matching task resources.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskAccepted) 
@@ -516,28 +507,19 @@ Obtain a collection of task resources which have the specified name and/or state
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String _
-
-    Resource Name or URI 
-_System.Management.Automation.PSCustomObject _
-
-    Resource Object to retrieve task resources of.
+_**System.String **_
+ <p> Resource Name or URI
+ <p> _**System.Management.Automation.PSCustomObject **_
+ <p> Resource Object to retrieve task resources of.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Single Task resource.
-
- 
-_System.Array_
-
-Multiple Task resources or formatted table list of tasks.
-
- 
-_The matching task resources._
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Single Task resource.
+ <p> _**System.Array**_
+ <p> Multiple Task resources or formatted table list of tasks.
+ <p> _**The matching task resources.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskAccepted) 
@@ -800,28 +782,19 @@ Obtain a collection of task resources which have the specified name and/or state
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String _
-
-    Resource Name or URI 
-_System.Management.Automation.PSCustomObject _
-
-    Resource Object to retrieve task resources of.
+_**System.String **_
+ <p> Resource Name or URI
+ <p> _**System.Management.Automation.PSCustomObject **_
+ <p> Resource Object to retrieve task resources of.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Task resource.
-
- 
-_System.Array_
-
-Multiple Task resources or formatted table list of tasks.
-
- 
-_The matching task resources._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Task resource.
+ <p> _**System.Array**_
+ <p> Multiple Task resources or formatted table list of tasks.
+ <p> _**The matching task resources.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskAccepted) 

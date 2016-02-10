@@ -175,29 +175,20 @@ Delete one or more storage volume templates from the appliance configuration.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Storage Volume Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Storage Volume Template resource object 
-_System.Array_
-
-    Multiple Storage Volume Template resources
+_**System.String**_
+ <p> Storage Volume Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Storage Volume Template resource object
+ <p> _**System.Array**_
+ <p> Multiple Storage Volume Template resources
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal async task.
-
- 
-_System.Management.Automation.PSCustomObject_
-
-When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal async task.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePoolTemplate) 
@@ -348,24 +339,18 @@ Delete one or more storage volume templates from the appliance configuration.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Storage Volume Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Storage Volume Template resource object 
-_System.Array_
-
-    Multiple Storage Volume Template resources
+_**System.String**_
+ <p> Storage Volume Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Storage Volume Template resource object
+ <p> _**System.Array**_
+ <p> Multiple Storage Volume Template resources
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal async task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal async task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePoolTemplate) 
@@ -516,24 +501,18 @@ Delete one or more storage volume templates from the appliance configuration.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Storage Volume Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Storage Volume Template resource object 
-_System.Array_
-
-    Multiple Storage Volume Template resources
+_**System.String**_
+ <p> Storage Volume Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Storage Volume Template resource object
+ <p> _**System.Array**_
+ <p> Multiple Storage Volume Template resources
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal async task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal async task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePoolTemplate) 

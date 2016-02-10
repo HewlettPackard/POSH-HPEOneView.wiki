@@ -120,21 +120,15 @@ This cmdlet will display the configured directory groups on the appliance, and d
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automation.PSCustomObject]_
-
-Configured Directory Group role mapping.
-
- 
-_System.Array_
-
-Multiple configured Directory Group role mappings.
-
-
+_**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automation.PSCustomObject]**_
+ <p> Configured Directory Group role mapping.
+ <p> _**System.Array**_
+ <p> Multiple configured Directory Group role mappings.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 
@@ -299,21 +293,15 @@ This cmdlet will display the configured directory groups on the appliance, and d
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automation.PSCustomObject]_
-
-Configured Directory Group role mapping.
-
- 
-_System.Array_
-
-Multiple configured Directory Group role mappings.
-
-
+_**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automation.PSCustomObject]**_
+ <p> Configured Directory Group role mapping.
+ <p> _**System.Array**_
+ <p> Multiple configured Directory Group role mappings.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 
@@ -478,16 +466,13 @@ This cmdlet will display the configured directory groups on the appliance, and d
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Formatted table displaying configured directory groups.
-
-
+_**System.Array**_
+ <p> Formatted table displaying configured directory groups.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 

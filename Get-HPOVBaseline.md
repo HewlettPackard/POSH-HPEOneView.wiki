@@ -173,23 +173,16 @@ Retrieves the list of SPPs that have been uploaded to the appliance, and their d
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]_
-
-Single SPP resource object
-
- 
-_System.Array (HPOneView.Appliance.Baseline)_
-
-Multiple SPP resource objects
-
- 
-_The firmware-baseline object or collection of firmware-baseline objects if no sppFile is provided in the command._
-
+_**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
+ <p> Single SPP resource object
+ <p> _**System.Array (HPOneView.Appliance.Baseline)**_
+ <p> Multiple SPP resource objects
+ <p> _**The firmware-baseline object or collection of firmware-baseline objects if no sppFile is provided in the command.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVBaseline) 
@@ -365,23 +358,16 @@ Retrieves the list of SPPs that have been uploaded to the appliance, and their d
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]_
-
-      Single SPP resource object
-
- 
-_System.Array (HPOneView.Appliance.Baseline)_
-
-      Multiple SPP resource objects
-
- 
-_The firmware-baseline object or collection of firmware-baseline objects if no sppFile is provided in the command._
-
+_**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
+ <p>       Single SPP resource object
+ <p> _**System.Array (HPOneView.Appliance.Baseline)**_
+ <p>       Multiple SPP resource objects
+ <p> _**The firmware-baseline object or collection of firmware-baseline objects if no sppFile is provided in the command.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Add-HPOVSppFile] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSppFile)

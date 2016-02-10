@@ -538,18 +538,14 @@ information about migration and other planning resources.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Valid Enclosure Group resource the appliance will migrate the source enclosure into.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Valid Enclosure Group resource the appliance will migrate the source enclosure into.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async task Resource object for monitoring the enclosure import process.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async task Resource object for monitoring the enclosure import process.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
@@ -1117,18 +1113,14 @@ Please read 'Chapter 9 Planning for enclosure migration from VCM into HP OneView
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Valid Enclosure Group resource the appliance will migrate the source enclosure into.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Valid Enclosure Group resource the appliance will migrate the source enclosure into.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async task Resource object for monitoring the enclosure import process.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async task Resource object for monitoring the enclosure import process.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 

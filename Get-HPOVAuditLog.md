@@ -57,21 +57,15 @@ Using this CMDLET will retrive the appliance Audit Log enteries and display them
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.AuditLogEntry [System.Management.Automation.PSCustomObject]_
-
-Single Appliance Audit Log Entry
-
- 
-_System.Array_
-
-Multiple  Appliance Audit Log Entries
-
-
+_**HPOneView.Appliance.AuditLogEntry [System.Management.Automation.PSCustomObject]**_
+ <p> Single Appliance Audit Log Entry
+ <p> _**System.Array**_
+ <p> Multiple  Appliance Audit Log Entries
+ <p>
 #### RELATED LINKS
 
 
@@ -173,13 +167,12 @@ Use this cmdlet to download the on appliance audit log.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_The generated audit log File_
-
+_**The generated audit log File**_
+ <p> <p>
 #### RELATED LINKS
 
 
@@ -255,13 +248,12 @@ Use this cmdlet to download the on appliance audit log.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_The generated audit log File_
-
+_**The generated audit log File**_
+ <p> <p>
 #### RELATED LINKS
 
 

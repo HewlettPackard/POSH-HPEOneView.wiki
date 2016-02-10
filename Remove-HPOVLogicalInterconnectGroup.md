@@ -174,21 +174,16 @@ Removes a Logical Interconnect Group from appliance management
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Logical Interconnect Group Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Logical Interconnect Group resource object
+_**System.String**_
+ <p> Logical Interconnect Group Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Group resource object
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Removal Task.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Removal Task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
@@ -366,21 +361,16 @@ Removes a Logical Interconnect Group from appliance management
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-          Logical Interconnect Group Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Logical Interconnect Group resource object
+_**System.String**_
+ <p>       Logical Interconnect Group Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Group resource object
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Removal Task.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Removal Task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
@@ -559,21 +549,16 @@ Removes a Logical Interconnect Group from appliance management
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Logical Interconnect Group Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Logical Interconnect Group resource object
+_**System.String**_
+ <p> Logical Interconnect Group Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Group resource object
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal Task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal Task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 

@@ -115,21 +115,16 @@ A helper cmdlet that will define an LDAP Directory Server object to be used with
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Directory Server Name or IP Address 
-_System.Array_
-
-    Mutlple Directory Server Name or IP Address System.String values.
+_**System.String**_
+ <p> Directory Server Name or IP Address
+ <p> _**System.Array**_
+ <p> Mutlple Directory Server Name or IP Address System.String values.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.AuthDirectoryServer [System.Management.Automation.PSCustomObject]_
-
-New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
-
-
+_**HPOneView.Appliance.AuthDirectoryServer [System.Management.Automation.PSCustomObject]**_
+ <p> New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLap) 
@@ -282,16 +277,13 @@ A helper cmdlet that will define an LDAP Directory Server object to be used with
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Collections.Hashtable_
-
-New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
-
-
+_**System.Collections.Hashtable**_
+ <p> New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLap) 
@@ -442,16 +434,13 @@ A helper cmdlet that will define an LDAP Directory Server object to be used with
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Collections.Hashtable_
-
-New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
-
-
+_**System.Collections.Hashtable**_
+ <p> New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdap) 

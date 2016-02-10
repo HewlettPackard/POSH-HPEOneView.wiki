@@ -230,26 +230,18 @@ Obtain all the alerts for the specified resource and/or with the specified sever
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Resource URI. 
-_System.Management.Automation.PSCustomObject_
-
-    Resource object (i.e. Get-HPOVServer).
+_**System.String**_
+ <p> Resource URI.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Resource object (i.e. Get-HPOVServer).
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Alert [System.Management.Automation.PSCustomObject]_
-
-Singel HPE OneView Alert.
-
- 
-_System.Array_
-
-Collection of HPE OneView Alerts.
-
-
+_**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+ <p> Singel HPE OneView Alert.
+ <p> _**System.Array**_
+ <p> Collection of HPE OneView Alerts.
+ <p>
 #### RELATED LINKS
 
 * [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Clear-HPOVAlert)
@@ -495,26 +487,18 @@ Obtain all the alerts for the specified resource and/or with the specified sever
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Resource URI. 
-_System.Management.Automation.PSCustomObject_
-
-    Resource object (i.e. Get-HPOVServer).
+_**System.String**_
+ <p> Resource URI.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Resource object (i.e. Get-HPOVServer).
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Alert [System.Management.Automation.PSCustomObject]_
-
-Singel HP OneView Alert.
-
- 
-_System.Array_
-
-Collection of HP OneView Alerts.
-
-
+_**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+ <p> Singel HP OneView Alert.
+ <p> _**System.Array**_
+ <p> Collection of HP OneView Alerts.
+ <p>
 #### RELATED LINKS
 
 * [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Clear-HPOVAlert)
@@ -760,21 +744,16 @@ Obtain all the alerts for the specified resource and/or with the specified sever
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Resource URI. 
-_System.Management.Automation.PSCustomObject_
-
-    Resource object (i.e. Get-HPOVServer).
+_**System.String**_
+ <p> Resource URI.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Resource object (i.e. Get-HPOVServer).
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-The matching alerts.
-
-
+_**System.Array**_
+ <p> The matching alerts.
+ <p>
 #### RELATED LINKS
 
 * [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Clear-HPOVAlert)

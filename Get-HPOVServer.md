@@ -125,21 +125,15 @@ Obtain a collection of server hardware resources, a specific server with the spe
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]_
-
-Single Server Hardware resource.
-
- 
-_System.Array_
-
-Multiple Server Hardware resources.
-
-
+_**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+ <p> Single Server Hardware resource.
+ <p> _**System.Array**_
+ <p> Multiple Server Hardware resources.
+ <p>
 #### RELATED LINKS
 
 * [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVServer) 
@@ -360,21 +354,15 @@ Obtain a collection of server hardware resources, a specific server with the spe
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]_
-
-Single Server Hardware resource.
-
- 
-_System.Array_
-
-Multiple Server Hardware resources.
-
-
+_**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+ <p> Single Server Hardware resource.
+ <p> _**System.Array**_
+ <p> Multiple Server Hardware resources.
+ <p>
 #### RELATED LINKS
 
 * [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVServer) 
@@ -584,21 +572,15 @@ Obtain a collection of server hardware resources, or a specific server with the 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Server Hardware
-
- 
-_System.Array_
-
-Multiple Server Hardware
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Server Hardware
+ <p> _**System.Array**_
+ <p> Multiple Server Hardware
+ <p>
 #### RELATED LINKS
 
 * [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVServer) 

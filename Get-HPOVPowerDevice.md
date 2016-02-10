@@ -89,21 +89,15 @@ Obtain a collection of power device resources which have the specified name, and
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.PowerDeliveryDevice [System.Management.Automation.PSCustomObject]_
-
-The matching power device resources.
-
- 
-_System.Array_
-
-The matching power device resources.
-
-
+_**HPOneView.PowerDeliveryDevice [System.Management.Automation.PSCustomObject]**_
+ <p> The matching power device resources.
+ <p> _**System.Array**_
+ <p> The matching power device resources.
+ <p>
 #### RELATED LINKS
 
 * [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVPowerDevice) 
@@ -188,16 +182,13 @@ Obtain a collection of power device resources which have the specified name, and
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-The matching power device resources.
-
-
+_**System.Array**_
+ <p> The matching power device resources.
+ <p>
 #### RELATED LINKS
 
 * [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVPowerDevice) 
@@ -282,16 +273,13 @@ Obtain a collection of power device resources which have the specified name, and
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-The matching power device resources.
-
-
+_**System.Array**_
+ <p> The matching power device resources.
+ <p>
 #### RELATED LINKS
 
 * [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVPowerDevice) 

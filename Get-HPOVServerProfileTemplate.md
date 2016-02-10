@@ -174,13 +174,12 @@ This will also provide the ability to export Server Profile Template objects to 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None_
+_**None**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfileTemplate) 

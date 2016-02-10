@@ -172,21 +172,16 @@ This cmdlet will remove storage volumes from the HPE OneView appliance.  Volumes
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Storage Volume Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Storage Volume resource object
+_**System.String**_
+ <p> Storage Volume Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Storage Volume resource object
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async removal task
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async removal task
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolume) 
@@ -365,21 +360,16 @@ This cmdlet will remove storage volumes from the HP OneView appliance.  Volumes 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Storage Volume Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Storage Volume resource object
+_**System.String**_
+ <p> Storage Volume Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Storage Volume resource object
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async removal task
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async removal task
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolume) 
@@ -557,21 +547,16 @@ This cmdlet will remove storage volumes from the HP OneView appliance.  Volumes 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Storage Volume Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Storage Volume resource object
+_**System.String**_
+ <p> Storage Volume Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Storage Volume resource object
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async removal task
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async removal task
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolume) 

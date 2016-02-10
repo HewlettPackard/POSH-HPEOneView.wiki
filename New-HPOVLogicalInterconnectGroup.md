@@ -500,18 +500,14 @@ This cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Collections.Hashtable_
-
-    Hashtable containing Interconnect Bay layout and associated interconnect module.
+_**System.Collections.Hashtable**_
+ <p> Hashtable containing Interconnect Bay layout and associated interconnect module.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Logical Interconnect Group creation async task
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Logical Interconnect Group creation async task
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
@@ -937,18 +933,14 @@ This cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Collections.Hashtable_
-
-    Hashtable containing Interconnect Bay layout and associated interconnect module.
+_**System.Collections.Hashtable**_
+ <p> Hashtable containing Interconnect Bay layout and associated interconnect module.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Logical Interconnect Group creation async task
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Logical Interconnect Group creation async task
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
@@ -1378,18 +1370,14 @@ This cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Collections.Hashtable_
-
-    Hashtable containing Interconnect Bay layout and associated interconnect module.
+_**System.Collections.Hashtable**_
+ <p> Hashtable containing Interconnect Bay layout and associated interconnect module.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Logical Interconnect Group creation async task
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Group creation async task
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 

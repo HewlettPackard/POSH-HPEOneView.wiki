@@ -117,18 +117,14 @@ Removes a resource identified by either the resource uri or a resource object.  
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet
+_**System.Management.Automation.PSCustomObject**_
+ <p> A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal async task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal async task.
+ <p>
 #### RELATED LINKS
 
 * [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
@@ -287,18 +283,14 @@ Removes a resource identified by either the resource uri or a resource object.  
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet
+_**System.Management.Automation.PSCustomObject**_
+ <p> A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal async task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal async task.
+ <p>
 #### RELATED LINKS
 
 * [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
@@ -457,18 +449,14 @@ Removes a resource identified by either the resource uri or a resource object.  
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet
+_**System.Management.Automation.PSCustomObject**_
+ <p> A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal async task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal async task.
+ <p>
 #### RELATED LINKS
 
 * [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 

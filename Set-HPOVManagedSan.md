@@ -320,29 +320,20 @@ This cmdlet is used to Enable or Disable a Managed SAN resource on the appliance
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Single Resource 
-_System.Array_
-
-    Multiple Resources 
-_System.String_
-
-    Single resource Name or URI
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Resource
+ <p> _**System.Array**_
+ <p> Multiple Resources
+ <p> _**System.String**_
+ <p> Single resource Name or URI
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Resource
-
- 
-_System.Array_
-
-Multiple Resources
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Resource
+ <p> _**System.Array**_
+ <p> Multiple Resources
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVManagedSan] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVManagedSan) 
@@ -467,16 +458,13 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Task completion or error message.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Task completion or error message.
+ <p>
 #### RELATED LINKS
 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete) 

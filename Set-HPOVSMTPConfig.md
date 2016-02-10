@@ -233,16 +233,13 @@ Currently, HPE OneView does not support Secure SMTP, even though the TCP Port ca
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None. You cannot pipe objects to this cmdlet._
+_**None. You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSMTPConfig) 
@@ -470,16 +467,13 @@ Currently, HP OneView does not support Secure SMTP, even though the TCP Port can
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None. You cannot pipe objects to this cmdlet._
+_**None. You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSMTPConfig) 

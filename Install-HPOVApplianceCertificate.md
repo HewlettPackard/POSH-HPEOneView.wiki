@@ -88,21 +88,27 @@ After using New-HPOVApplianceCSR to generate a Certificate Signing Request (CSR)
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Certificate file read by Get-Content -Raw. 
-_System.Array_
-
-    Certificate file read by Get-Content.
+_**System.String**_
+ <p> Certificate file read by Get-Content -Raw.
+ <p> _**System.Array**_
+ <p> Certificate file read by Get-Content.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
+ 
+ #.EXAMPLE
+ PS C:\> $Task = gc C:\dir\hpov.cer | Install-HPOVApplianceCertificate | Wait-HPOVTaskComplete
+ 
+ Read the signed SSL certificate private key and install it on the appliance, and wait for the task to complete.
+ 
+ #.EXAMPLE
+ PS C:\> $cert = GC C:\dir\hpov.cer
+ PS C:\> Install-HPOVApplianceCertificate $Cert | Wait-HPOVTaskComplete
+ 
+ Read the signed SSL certificate private key and install it on the appliance, and wait for the task to complete.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVApplianceCsr] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVApplianceCsr) 
@@ -185,21 +191,27 @@ After using New-HPOVApplianceCSR to generate a Certificate Signing Request (CSR)
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Certificate file read by Get-Content -Raw. 
-_System.Array_
-
-    Certificate file read by Get-Content.
+_**System.String**_
+ <p> Certificate file read by Get-Content -Raw.
+ <p> _**System.Array**_
+ <p> Certificate file read by Get-Content.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
+ 
+ #.EXAMPLE
+ PS C:\> $Task = gc C:\dir\hpov.cer | Install-HPOVApplianceCertificate | Wait-HPOVTaskComplete
+ 
+ Read the signed SSL certificate private key and install it on the appliance, and wait for the task to complete.
+ 
+ #.EXAMPLE
+ PS C:\> $cert = GC C:\dir\hpov.cer
+ PS C:\> Install-HPOVApplianceCertificate $Cert | Wait-HPOVTaskComplete
+ 
+ Read the signed SSL certificate private key and install it on the appliance, and wait for the task to complete.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVApplianceCsr] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVApplianceCsr) 

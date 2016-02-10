@@ -89,23 +89,16 @@ Get a local user account on the management appliance, and display it's propertie
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single User resource.
-
- 
-_System.Array_
-
-Multiple User resourses, or formatted table displaying a report of user accounts.
-
- 
-_User Account Information_
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single User resource.
+ <p> _**System.Array**_
+ <p> Multiple User resourses, or formatted table displaying a report of user accounts.
+ <p> _**User Account Information**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
@@ -220,23 +213,16 @@ Get a local user account on the management appliance, and display it's propertie
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-      Single User resource.
-
- 
-_System.Array_
-
-      Multiple User resourses, or formatted table displaying a report of user accounts.
-
- 
-_User Account Information_
-
+_**System.Management.Automation.PSCustomObject**_
+ <p>       Single User resource.
+ <p> _**System.Array**_
+ <p>       Multiple User resourses, or formatted table displaying a report of user accounts.
+ <p> _**User Account Information**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
@@ -351,23 +337,16 @@ Get a local user account on the management appliance, and display it's propertie
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single User resource.
-
- 
-_System.Array_
-
-Multiple User resourses, or formatted table displaying a report of user accounts.
-
- 
-_User Account Information_
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single User resource.
+ <p> _**System.Array**_
+ <p> Multiple User resourses, or formatted table displaying a report of user accounts.
+ <p> _**User Account Information**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 

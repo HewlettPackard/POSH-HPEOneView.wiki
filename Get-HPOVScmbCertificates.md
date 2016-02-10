@@ -144,15 +144,17 @@ Retrieve and store the certificates necessary to register with the State Change 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_SecureString_
-
-    Password for PFX file
+_**SecureString**_
+ <p> Password for PFX file
+ <p>
 
 #### OUTPUTS
-
-_3 files will be created:      * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority     * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key     * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate_
-
+_**3 files will be created:**_
+ <p> 
+     * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
+     * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key
+     * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate
+ <p>
 #### RELATED LINKS
 
 
@@ -295,15 +297,17 @@ Retrieve and store the certificates necessary to register with the State Change 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_SecureString_
-
-    Password for PFX file
+_**SecureString**_
+ <p> Password for PFX file
+ <p>
 
 #### OUTPUTS
-
-_3 files will be created:      • ca.pem - Appliance Root Certificate Authority     • cert.pem - Appliance managed rabbitmq_readonly user Public Key     • privateKey.pem - Appliance managed rabbitmq_readonly user Client Certificate_
-
+_**3 files will be created:**_
+ <p> 
+     • ca.pem - Appliance Root Certificate Authority
+     • cert.pem - Appliance managed rabbitmq_readonly user Public Key
+     • privateKey.pem - Appliance managed rabbitmq_readonly user Client Certificate
+ <p>
 #### RELATED LINKS
 
 
@@ -448,15 +452,17 @@ Retrieve and store the certificates necessary to register with the State Change 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_SecureString_
-
-    Password for PFX file
+_**SecureString**_
+ <p> Password for PFX file
+ <p>
 
 #### OUTPUTS
-
-_3 files will be created:  • ca.pem - Appliance Root Certificate Authority • cert.pem - Appliance managed rabbitmq_readonly user Public Key • privateKey.pem - Appliance managed rabbitmq_readonly user Client Certificate_
-
+_**3 files will be created:**_
+ <p> 
+ • ca.pem - Appliance Root Certificate Authority
+ • cert.pem - Appliance managed rabbitmq_readonly user Public Key
+ • privateKey.pem - Appliance managed rabbitmq_readonly user Client Certificate
+ <p>
 #### RELATED LINKS
 
 

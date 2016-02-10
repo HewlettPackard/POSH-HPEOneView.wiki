@@ -290,16 +290,13 @@ Create a new local user account on the management appliance
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None. You cannot pipe objects to this cmdlet._
+_**None. You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-If successful, returns a user resource.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> If successful, returns a user resource.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
@@ -583,16 +580,13 @@ Create a new local user account on the management appliance
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None. You cannot pipe objects to this cmdlet._
+_**None. You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-If successful, returns a user resource.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> If successful, returns a user resource.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
@@ -876,16 +870,13 @@ Create a new local user account on the management appliance
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None. You cannot pipe objects to this cmdlet._
+_**None. You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-If successful, returns a user resource.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> If successful, returns a user resource.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 

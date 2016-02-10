@@ -119,21 +119,15 @@ This cmdlet will retrieve the configured authentication directory(ies) configure
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]_
-
-Authentication Directory settings object.
-
- 
-_System.Array_
-
-Multiple Authentication Directory settings objects.
-
-
+_**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+ <p> Authentication Directory settings object.
+ <p> _**System.Array**_
+ <p> Multiple Authentication Directory settings objects.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 
@@ -322,21 +316,15 @@ This cmdlet will retrieve the configured authentication directory(ies) configure
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]_
-
-Authentication Directory settings object.
-
- 
-_System.Array_
-
-Multiple Authentication Directory settings objects.
-
-
+_**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+ <p> Authentication Directory settings object.
+ <p> _**System.Array**_
+ <p> Multiple Authentication Directory settings objects.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 

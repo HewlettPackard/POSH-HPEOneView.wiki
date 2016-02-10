@@ -120,25 +120,17 @@ Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Storage System resource object from Get-HPOVStorageSystem.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Storage System resource object from Get-HPOVStorageSystem.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async task resource.
-
- 
-_System.Array_
-
-Multiple async task resources.
-
- 
-_Async Task(s) to monitor storage pool import._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async task resource.
+ <p> _**System.Array**_
+ <p> Multiple async task resources.
+ <p> _**Async Task(s) to monitor storage pool import.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
@@ -257,25 +249,17 @@ Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Storage System resource object from Get-HPOVStorageSystem.
+_**System.Management.Automation.PSCustomObject**_
+ <p> Storage System resource object from Get-HPOVStorageSystem.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async task resource.
-
- 
-_System.Array_
-
-Multiple async task resources.
-
- 
-_Async Task(s) to monitor storage pool import._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async task resource.
+ <p> _**System.Array**_
+ <p> Multiple async task resources.
+ <p> _**Async Task(s) to monitor storage pool import.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
@@ -394,20 +378,15 @@ Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Storage System resource object from Get-HPOVStorageSystem
+_**System.Management.Automation.PSCustomObject**_
+ <p> Storage System resource object from Get-HPOVStorageSystem
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async task resource
-
- 
-_Async Task to monitor storage pool import._
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async task resource
+ <p> _**Async Task to monitor storage pool import.**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 

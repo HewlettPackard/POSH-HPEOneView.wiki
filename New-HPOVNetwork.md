@@ -62,7 +62,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-type [<String>]`
+`-Type [<String>]`
 
 	Required value that specifies the type of Network Resource to create.  Allowed values are: 
 
@@ -95,9 +95,9 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-vlanId <Int32>`
+`-VlanId [<Int32>]`
 
-	The Virtual LAN (VLAN) identification number assigned to the network. The VLAN ID must be unique. The VLAN ID cannot be changed once the network has been created. 
+	The Virtual LAN (VLAN) identification number assigned to the network. The VLAN ID must be unique. The VLAN ID cannot be changed once the network has been created.  The VLANID is required when specifying an Ethernet Tagged or FCoE Network resource. 
 
 
 <table>
@@ -107,7 +107,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>3</td></tr>
@@ -122,7 +122,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-vlanRange <String>`
+`-VlanRange <String>`
 
 	VLAN Range of networks to create.  Can be consecutive, non-consecutive or a combination of both. 
 
@@ -154,7 +154,7 @@ Create a new network resource, including its default connection type.  Network d
 
 `-VLANType [<String>]`
 
-	The type of VLAN configuration for the Ethernet Network.  This setting is only applicable for the Uplink Set configuration, and not the Network Set it could be assigned to.  Accepted values are  
+	The type of VLAN configuration for the Ethernet Network.  This setting is only applicable for the Uplink Set configuration, and not the Network Set or Server Profile Connection it could be assigned to.  Accepted values are  
 
   
  * Tagged 
@@ -186,7 +186,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-purpose [<String>]`
+`-Purpose [<String>]`
 
 	A description of the network's role within the logical interconnect.  Accepted values in string format are: 
 
@@ -219,7 +219,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-smartLink [<Boolean>]`
+`-SmartLink [<Boolean>]`
 
 	Default value is TRUE. 
 
@@ -246,7 +246,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-privateNetwork [<Boolean>]`
+`-PrivateNetwork [<Boolean>]`
 
 	Default value is FALSE. 
 
@@ -273,7 +273,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-typicalBandwidth [<Int32>]`
+`-TypicalBandwidth [<Int32>]`
 
 	Preferred amount of bandwidth to assign, specified in Mbps.  Default value is 2500. 
 
@@ -300,7 +300,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-maximumBandwidth [<Int32>]`
+`-MaximumBandwidth [<Int32>]`
 
 	Maximum amount of bandwidth to assign, specified in Mbps.  Default value is 10000. 
 
@@ -327,7 +327,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-linkStabilityTime [<Int32>]`
+`-LinkStabilityTime [<Int32>]`
 
 	The time in seconds the appliance waits before reconnecting to a link that was previously offline (Login redistribution). This interval prevents connection loss due to reconnecting to a link that is unstable (going online and offline repeatedly). 
 
@@ -354,7 +354,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-autoLoginRedistribution [<Boolean>]`
+`-AutoLoginRedistribution [<Boolean>]`
 
 	Used for login balancing when logins are not distributed evenly over the Fibre Channel links (for example, when an uplink that was down becomes available). 
 
@@ -385,7 +385,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-fabricType [<String>]`
+`-FabricType [<String>]`
 
 	Valid values are DirectAttach and FabricAttach. Defaults to FabricAttach 
 
@@ -412,7 +412,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-managedSan [<Object>]`
+`-ManagedSan [<Object>]`
 
 	Managed SAN Name or URI. 
 
@@ -439,7 +439,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Object>]`
+`-ApplianceConnection [<Array>]`
 
 	Aliases [-Appliance] 
 
@@ -468,7 +468,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-importFile <String>`
+`-ImportFile <String>`
 
 	Full path and file name of a JSON formatted input file containing network definitions. 
 
@@ -500,18 +500,19 @@ Create a new network resource, including its default connection type.  Network d
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-       ManagedSan resource object to be assigned to a Fibre Channel Network.
+_**System.Management.Automation.PSCustomObject**_
+ <p>    ManagedSan resource object to be assigned to a Fibre Channel Network.
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-A custom status object or array of objects containing the following PsCustomObject keys:
-
-
+_**System.Array**_
+ <p> A custom status object or array of objects containing the following PsCustomObject keys:
+ 
+     * Name - name of the network object attempted to be created.
+     * Status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)
+     * Description - Task object or Error object.
+     * Exception -  System.Management.Automation.ErrorRecord object of the error generated.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
@@ -1092,18 +1093,18 @@ Create a new network resource, including its default connection type.  Network d
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    ManagedSan resource object to be assigned to a Fibre Channel Network.
+_**System.Management.Automation.PSCustomObject**_
+ <p> ManagedSan resource object to be assigned to a Fibre Channel Network.
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-A custom status object or array of objects containing the following PsCustomObject keys:
-
-
+_**System.Array**_
+ <p> A custom status object or array of objects containing the following PsCustomObject keys:
+ 
+ • name - name of the network object attempted to be created.
+ • status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)
+ • Description - Task object or Error object.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
@@ -1661,18 +1662,18 @@ Create a new network resource, including its default connection type.  Network d
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    ManagedSan resource object to be assigned to a Fibre Channel Network.
+_**System.Management.Automation.PSCustomObject**_
+ <p> ManagedSan resource object to be assigned to a Fibre Channel Network.
+ <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-A custom status object or array of objects containing the following PsCustomObject keys:
-
-
+_**System.Array**_
+ <p> A custom status object or array of objects containing the following PsCustomObject keys:
+ 
+ • name - name of the network object attempted to be created.
+ • status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)
+ • Description - Task object or Error object.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 

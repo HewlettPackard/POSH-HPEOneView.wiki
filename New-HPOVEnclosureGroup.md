@@ -214,18 +214,14 @@ Create a new Enclosure Group.  An existing Logical Interconnect Group must be cr
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]_
-
-    Single Logical Interconnect Group resource object.
+_**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+ <p> Single Logical Interconnect Group resource object.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]_
-
-The newly created enclosure group resource
-
-
+_**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+ <p> The newly created enclosure group resource
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
@@ -428,18 +424,14 @@ Create a new Enclosure Group.  An existing Logical Interconnect Group must be cr
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Logical Interconnect Group resource object
+_**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Group resource object
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The newly created enclosure group resource
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The newly created enclosure group resource
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
@@ -630,18 +622,14 @@ Create a new Enclosure Group.  An existing Logical Interconnect Group must be cr
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Logical Interconnect Group resource object
+_**System.Management.Automation.PSCustomObject**_
+ <p> Logical Interconnect Group resource object
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-The newly created enclosure group resource
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> The newly created enclosure group resource
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 

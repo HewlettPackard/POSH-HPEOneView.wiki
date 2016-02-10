@@ -169,33 +169,20 @@ Obtain a collection of network resources which have the specified type and/or na
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Network Resource Name(s).
+_**System.String**_
+ <p> Network Resource Name(s).
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Networking.EthernetNetwork_
-
-Single Ethernet Network resource.
-
- 
-_HPOneView.Networking.FibreChannelNetwork_
-
-Single Fibre Channel Network resource.
-
- 
-_HPOneView.Networking.FCoENetwork_
-
-Single FCoE Network resource.
-
- 
-_System.Collections.ArrayList_
-
-Multiple Network Object resources
-
-
+_**HPOneView.Networking.EthernetNetwork**_
+ <p> Single Ethernet Network resource.
+ <p> _**HPOneView.Networking.FibreChannelNetwork**_
+ <p> Single Fibre Channel Network resource.
+ <p> _**HPOneView.Networking.FCoENetwork**_
+ <p> Single FCoE Network resource.
+ <p> _**System.Collections.ArrayList**_
+ <p> Multiple Network Object resources
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVNetwork) 
@@ -457,26 +444,17 @@ Obtain a collection of network resources which have the specified type and/or na
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Networking.Networks.Ethernet [System.Management.Automation.PSCustomObject]_
-
-Single Ethernet Network resource.
-
- 
-_HPOneView.Networking.Networks.FibreChannel [System.Management.Automation.PSCustomObject]_
-
-Single Fibre Channel Network resource.
-
- 
-_System.Array_
-
-Multiple Network resources
-
-
+_**HPOneView.Networking.Networks.Ethernet [System.Management.Automation.PSCustomObject]**_
+ <p> Single Ethernet Network resource.
+ <p> _**HPOneView.Networking.Networks.FibreChannel [System.Management.Automation.PSCustomObject]**_
+ <p> Single Fibre Channel Network resource.
+ <p> _**System.Array**_
+ <p> Multiple Network resources
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVNetwork) 
@@ -720,21 +698,17 @@ Obtain a collection of network resources which have the specified type and/or na
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Single Network
-
- 
-_System.Array_
-
-Multiple Networks
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single Network
+ <p> _**System.Array**_
+ <p> Multiple Networks
+         
+ The matching network resources.
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVNetwork) 

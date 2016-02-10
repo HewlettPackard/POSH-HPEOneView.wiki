@@ -116,13 +116,12 @@ This cmdlet provides the ability to update the current user account password.  O
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-__
+_****_
+ <p> <p>
 
 #### OUTPUTS
-
-__
-
+_****_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
@@ -229,13 +228,12 @@ This cmdlet provides the ability to update the current user account password.  O
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-__
+_****_
+ <p> <p>
 
 #### OUTPUTS
-
-__
-
+_****_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
@@ -342,13 +340,12 @@ This cmdlet provides the ability to update the current user account password.  O
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-__
+_****_
+ <p> <p>
 
 #### OUTPUTS
-
-__
-
+_****_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 

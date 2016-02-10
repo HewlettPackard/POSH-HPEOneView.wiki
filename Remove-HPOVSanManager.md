@@ -141,18 +141,14 @@ This cmdlet is used to remove the specified SAN Manager from the appliance.  Bef
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    SAN Manager resource object(s)
+_**System.Management.Automation.PSCustomObject**_
+ <p> SAN Manager resource object(s)
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-A PSCustomObject is returned indicating successful removal of the resource.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> A PSCustomObject is returned indicating successful removal of the resource.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSanManager) 
@@ -293,18 +289,14 @@ This cmdlet is used to remove the specified SAN Manager from the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Single SAN Manager resource object
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single SAN Manager resource object
+ <p>
 
 #### OUTPUTS
-
-_Async Task to update SAN Manager [System.Management.Automation.PSCustomObject]_
-
-Removal async task resource
-
-
+_**Async Task to update SAN Manager [System.Management.Automation.PSCustomObject]**_
+ <p> Removal async task resource
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSanManager) 
@@ -438,18 +430,14 @@ This cmdlet is used to remove the specified SAN Manager from the appliance.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    Single SAN Manager resource object
+_**System.Management.Automation.PSCustomObject**_
+ <p> Single SAN Manager resource object
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal async task resource
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal async task resource
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSanManager) 

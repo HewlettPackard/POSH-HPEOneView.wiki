@@ -144,23 +144,16 @@ This cmdlet will remove licenses installed on the appliance.  Removing installed
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    HPE OneView License object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> HPE OneView License object.
+ <p>
 
 #### OUTPUTS
-
-_System.String_
-
-Success message.
-
- 
-_System.Management.Automation.ErrorRecord_
-
-Error message of in-use license key.
-
-
+_**System.String**_
+ <p> Success message.
+ <p> _**System.Management.Automation.ErrorRecord**_
+ <p> Error message of in-use license key.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLicense) 
@@ -301,23 +294,16 @@ This cmdlet will remove licenses installed on the appliance.  Removing installed
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-    HP OneView License object.
+_**System.Management.Automation.PSCustomObject**_
+ <p> HP OneView License object.
+ <p>
 
 #### OUTPUTS
-
-_System.String_
-
-Success message.
-
- 
-_System.Management.Automation.ErrorRecord_
-
-Error message of in-use license key.
-
-
+_**System.String**_
+ <p> Success message.
+ <p> _**System.Management.Automation.ErrorRecord**_
+ <p> Error message of in-use license key.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLicense) 

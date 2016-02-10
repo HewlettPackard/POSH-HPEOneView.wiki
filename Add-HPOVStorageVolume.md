@@ -230,21 +230,16 @@ This cmdlet will help add an existing storage volume that was provisioned on the
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Storage Pool Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Storage Pool resource object
+_**System.String**_
+ <p> Storage Pool Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Storage Pool resource object
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async create task
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async create task
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolume) 
@@ -451,21 +446,16 @@ This cmdlet will help add an existing storage volume that was provisioned on the
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Storage Pool Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Storage Pool resource object
+_**System.String**_
+ <p> Storage Pool Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Storage Pool resource object
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async create task
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async create task
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolume) 
@@ -672,21 +662,16 @@ This cmdlet will help add an existing storage volume that was provisioned on the
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Storage Pool Name or URI 
-_System.Management.Automation.PSCustomObject_
-
-    Storage Pool resource object
+_**System.String**_
+ <p> Storage Pool Name or URI
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Storage Pool resource object
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async create task
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async create task
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolume) 

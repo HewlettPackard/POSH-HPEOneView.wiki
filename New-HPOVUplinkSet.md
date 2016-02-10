@@ -374,21 +374,16 @@ Create a new Uplink Set in a Logical Interconnect Group. The Logical Interconnec
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]_
-
-    Logical Interconnect Resource from Get-HPOVLogicalInterconnect 
-_HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]_
-
-    Logical Interconnect Group Resource from Get-HPOVLogicalInterconnectGroup
+_**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
+ <p> Logical Interconnect Resource from Get-HPOVLogicalInterconnect
+ <p> _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+ <p> Logical Interconnect Group Resource from Get-HPOVLogicalInterconnectGroup
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async Task Resource object.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async Task Resource object.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
@@ -749,16 +744,13 @@ Create a new Uplink Set in a Logical Interconnect Group. The Logical Interconnec
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None. You cannot pipe objects to this cmdlet._
+_**None. You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async Task Resource object.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async Task Resource object.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
@@ -1102,16 +1094,13 @@ Create a new Uplink Set in a Logical Interconnect Group. The Logical Interconnec
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None. You cannot pipe objects to this cmdlet._
+_**None. You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async Task Resource object.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async Task Resource object.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 

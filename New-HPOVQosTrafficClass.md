@@ -288,16 +288,34 @@ Only non-FCoE Traffic Classifiers are allowed to be created.  When creating the 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Networking.QosTrafficClassifier [System.Management.Automation.PSCustomObject]_
-
-QoS Traffic Classifier Object
-
-
+_**HPOneView.Networking.QosTrafficClassifier [System.Management.Automation.PSCustomObject]**_
+ <p> QoS Traffic Classifier Object
+ 
+ @{ 
+ 	qosTrafficClass = [PSCustomObject]@{
+ 
+ 		maxBandwidth     = 100;
+ 		bandwidthShare   = "0";
+ 		egressDot1pValue = 0;
+ 		realTime         = $false;
+ 		className        = "Class";
+ 		enabled          = $false;
+ 
+     };
+ 					
+ 	qosClassificationMapping = [PSCustomObject]@{
+ 			
+ 		dot1pClassMapping = @();
+ 		dscpClassMapping  = @()
+ 			
+ 	}
+ 
+ }
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVQosConfig] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVQosConfig) 

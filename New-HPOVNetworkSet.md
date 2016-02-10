@@ -199,21 +199,15 @@ Create a new Network Set and connection type resource.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-If bandwidth settings are specified, the newly created Network Set resource is returned.
-
- 
-_System.Management.Automation.PSCustomObject_
-
-If no bandwidth settings specified, an async task object is returned.
-
-
+_**System.Array**_
+ <p> If bandwidth settings are specified, the newly created Network Set resource is returned.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> If no bandwidth settings specified, an async task object is returned.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSet) 
@@ -420,21 +414,15 @@ Create a new Network Set and connection type resource.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-If bandwidth settings are specified, the newly created Network Set resource and its associated Connection Template are returned.
-
- 
-_System.Management.Automation.PSCustomObject_
-
-If no bandwidth settings specified, an async task object is returned.
-
-
+_**System.Array**_
+ <p> If bandwidth settings are specified, the newly created Network Set resource and its associated Connection Template are returned.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> If no bandwidth settings specified, an async task object is returned.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSet) 
@@ -643,21 +631,15 @@ Create a new Network Set and connection type resource.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-If bandwidth settings are specified, the newly created Network Set resource and its associated Connection Template are returned.
-
- 
-_System.Management.Automation.PSCustomObject_
-
-If no bandwidth settings specified, an async task object is returned.
-
-
+_**System.Array**_
+ <p> If bandwidth settings are specified, the newly created Network Set resource and its associated Connection Template are returned.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> If no bandwidth settings specified, an async task object is returned.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSet) 

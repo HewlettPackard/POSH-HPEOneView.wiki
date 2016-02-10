@@ -149,21 +149,15 @@ You can specify one, some or all of the Pool types.  A Range switch is provided 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Collection of Address Pools and their contents.
-
- 
-_System.Management.Automation.PSCustomObject_
-
-Single Address Pool and its contents.
-
-
+_**System.Array**_
+ <p> Collection of Address Pools and their contents.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Address Pool and its contents.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVAddressRange)
@@ -314,21 +308,15 @@ You can specify one, some or all of the Pool types.  A Range switch is provided 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Collection of Address Pools and their contents.
-
- 
-_System.Management.Automation.PSCustomObject_
-
-Single Address Pool and its contents.
-
-
+_**System.Array**_
+ <p> Collection of Address Pools and their contents.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Address Pool and its contents.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVAddressRange)
@@ -479,21 +467,15 @@ You can specify one, some or all of the Pool types.  A Range switch is provided 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Array_
-
-Collection of Address Pools and their contents.
-
- 
-_System.Management.Automation.PSCustomObject_
-
-Single Address Pool and its contents.
-
-
+_**System.Array**_
+ <p> Collection of Address Pools and their contents.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Address Pool and its contents.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVAddressRange)

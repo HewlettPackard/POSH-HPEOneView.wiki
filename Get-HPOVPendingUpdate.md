@@ -60,16 +60,13 @@ Use this cmdlet to validate a pending update has been staged on an appliance.  I
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.Update.Pending [System.Management.Automation.PSCustomObject]_
-
-Pending appliance update.
-
-
+_**HPOneView.Appliance.Update.Pending [System.Management.Automation.PSCustomObject]**_
+ <p> Pending appliance update.
+ <p>
 #### RELATED LINKS
 
 * [Remove-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPendingUpdate) 

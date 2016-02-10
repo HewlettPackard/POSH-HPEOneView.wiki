@@ -92,13 +92,12 @@ Use this cmdlet to generate and download an appliance configuration backup file 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_The generated backup File_
-
+_**The generated backup File**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVRestore] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVRestore)
@@ -175,13 +174,12 @@ Use this cmdlet to generate and download an appliance configuration backup file 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_The generated backup File_
-
+_**The generated backup File**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVRestore] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVRestore)
@@ -258,13 +256,12 @@ Use this cmdlet to generate and download an appliance configuration backup file 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_The generated backup File_
-
+_**The generated backup File**_
+ <p> <p>
 #### RELATED LINKS
 
 * [New-HPOVRestore] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVRestore)

@@ -153,16 +153,13 @@ This helper CMDLET provides the capability to create a new Logical Interconnect 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Networking.QosConfiguration [System.Management.Automation.PSCustomObject]_
-
-QoS Configuration object.
-
-
+_**HPOneView.Networking.QosConfiguration [System.Management.Automation.PSCustomObject]**_
+ <p> QoS Configuration object.
+ <p>
 #### RELATED LINKS
 
 * [New-HPOVQosTrafficClass] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVQosTrafficClass) 

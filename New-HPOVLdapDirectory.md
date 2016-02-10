@@ -319,23 +319,16 @@ This cmdlet will create a new Directory for appliance authentication.  HPE OneVi
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Security.SecureString_
-
-    Account Password that will be used to validate the directory.
+_**System.Security.SecureString**_
+ <p> Account Password that will be used to validate the directory.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Configured Authentication Directory
-
- 
-_System.Array_
-
-Multiple configured Authentication Directories
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Configured Authentication Directory
+ <p> _**System.Array**_
+ <p> Multiple configured Authentication Directories
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 
@@ -632,15 +625,13 @@ This cmdlet will create a new Directory for appliance authentication.  HP OneVie
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Security.SecureString_
-
-    Account Password that will be used to validate the directory.
+_**System.Security.SecureString**_
+ <p> Account Password that will be used to validate the directory.
+ <p>
 
 #### OUTPUTS
-
-_System.String_
-
+_**System.String**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 

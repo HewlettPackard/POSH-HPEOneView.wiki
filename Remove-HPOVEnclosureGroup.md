@@ -174,21 +174,16 @@ An enclosure group cannot be deleted if any enclosures are currently part of tha
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Array_
-
-    Collection of Enclousre Resource Objects 
-_System.Management.Automation.PSCustomObject_
-
-    Single Enclosure Resource Object.
+_**System.Array**_
+ <p> Collection of Enclousre Resource Objects
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Enclosure Resource Object.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-A PSCustomObject is returned indicating successful removal of the resource.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> A PSCustomObject is returned indicating successful removal of the resource.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosureGroup) 
@@ -364,21 +359,16 @@ An enclosure group cannot be deleted if any enclosures are currently part of tha
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Array_
-
-    Collection of Enclousre Resource Objects 
-_System.Management.Automation.PSCustomObject_
-
-    Single Enclosure Resource Object.
+_**System.Array**_
+ <p> Collection of Enclousre Resource Objects
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Enclosure Resource Object.
+ <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]_
-
-Async removal Task.
-
-
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async removal Task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosureGroup) 
@@ -556,21 +546,16 @@ An enclosure group cannot be deleted if any enclosures are currently part of tha
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.Array_
-
-    Collection of Enclousre Resource Objects 
-_System.Management.Automation.PSCustomObject_
-
-    Single Enclosure Resource Object.
+_**System.Array**_
+ <p> Collection of Enclousre Resource Objects
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Enclosure Resource Object.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Async removal Task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Async removal Task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosureGroup) 

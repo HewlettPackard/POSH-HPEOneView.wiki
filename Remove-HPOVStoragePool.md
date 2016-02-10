@@ -201,21 +201,16 @@ Delete one or more storage pools from the appliance configuration.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Single Storage Pool resource name. 
-_System.Management.Automation.PSCustomObject_
-
-    Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool.
+_**System.String**_
+ <p> Single Storage Pool resource name.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
@@ -397,21 +392,16 @@ Delete one or more storage pools from the appliance configuration.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Single Storage Pool resource name. 
-_System.Management.Automation.PSCustomObject_
-
-    Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool.
+_**System.String**_
+ <p> Single Storage Pool resource name.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
@@ -595,21 +585,16 @@ Delete one or more storage pools from the appliance configuration.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_System.String_
-
-    Single Storage Pool resource name. 
-_System.Management.Automation.PSCustomObject_
-
-    Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool.
+_**System.String**_
+ <p> Single Storage Pool resource name.
+ <p> _**System.Management.Automation.PSCustomObject**_
+ <p> Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool.
+ <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-Removal task.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> Removal task.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 

@@ -187,13 +187,12 @@ The Appliance Support Dump contains important log files about the appliance, but
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_Accepts pipeline input from Get-HPOVLogicalInterconnect only._
+_**Accepts pipeline input from Get-HPOVLogicalInterconnect only.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_The generated Support Dump File_
-
+_**The generated Support Dump File**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVlogicalinterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVlogicalinterconnect)
@@ -365,13 +364,12 @@ The Appliance Support Dump contains important log files about the appliance, but
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_Accepts pipeline input from Get-HPOVLogicalInterconnect only._
+_**Accepts pipeline input from Get-HPOVLogicalInterconnect only.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_The generated Support Dump File_
-
+_**The generated Support Dump File**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVlogicalinterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVlogicalinterconnect)
@@ -563,13 +561,12 @@ The Appliance Support Dump contains important log files about the appliance, but
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_Accepts pipeline input from Get-HPOVLogicalInterconnect only._
+_**Accepts pipeline input from Get-HPOVLogicalInterconnect only.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_The generated Support Dump File_
-
+_**The generated Support Dump File**_
+ <p> <p>
 #### RELATED LINKS
 
 * [Get-HPOVlogicalinterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVlogicalinterconnect)

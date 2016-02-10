@@ -84,21 +84,15 @@ Retrieves the configuration parameters of the primary network interface on the a
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]_
-
-A collection object containing the properties and values of the primary network interface of the appliance.
-
- 
-_HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]_
-
-The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
-
-
+_**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]**_
+ <p> A collection object containing the properties and values of the primary network interface of the appliance.
+ <p> _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
+ <p> The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceNetworkConfig)
@@ -215,21 +209,15 @@ Retrieves the configuration parameters of the primary network interface on the a
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]_
-
-A collection object containing the properties and values of the primary network interface of the appliance.
-
- 
-_HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]_
-
-The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
-
-
+_**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]**_
+ <p> A collection object containing the properties and values of the primary network interface of the appliance.
+ <p> _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
+ <p> The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceNetworkConfig)
@@ -345,16 +333,13 @@ Retrieves the configuration parameters of the primary network interface on the a
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_System.Management.Automation.PSCustomObject_
-
-A collection object containing the properties and values of the primary network interface of the appliance.
-
-
+_**System.Management.Automation.PSCustomObject**_
+ <p> A collection object containing the properties and values of the primary network interface of the appliance.
+ <p>
 #### RELATED LINKS
 
 * [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceNetworkConfig)

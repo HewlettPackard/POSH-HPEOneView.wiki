@@ -68,16 +68,13 @@ When the appliance successfully starts, this function will return.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_Write-Progress_
-
-The Write-Progress cmdlet is used to display the startup progress.
-
-
+_**Write-Progress**_
+ <p> The Write-Progress cmdlet is used to display the startup progress.
+ <p>
 #### RELATED LINKS
 
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt) 
@@ -166,16 +163,13 @@ When the appliance successfully starts, this function will return.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_Write-Progress_
-
-The Write-Progress cmdlet is used to display the startup progress.
-
-
+_**Write-Progress**_
+ <p> The Write-Progress cmdlet is used to display the startup progress.
+ <p>
 #### RELATED LINKS
 
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt) 
@@ -260,16 +254,13 @@ When the appliance successfully starts, this function will return.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-
-_None.  You cannot pipe objects to this cmdlet._
+_**None.  You cannot pipe objects to this cmdlet.**_
+ <p> <p>
 
 #### OUTPUTS
-
-_Write-Progress_
-
-The Write-Progress cmdlet is used to display the startup progress.
-
-
+_**Write-Progress**_
+ <p> The Write-Progress cmdlet is used to display the startup progress.
+ <p>
 #### RELATED LINKS
 
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt) 
