@@ -10,7 +10,7 @@ Get-HPOVApplianceDateTime
 
 #### SYNOPSIS
 
-Updates the configuration parameters for the primary network interface on the appliance.
+Get Appliance Date/Time Configuration.
 
 #### SYNTAX
 
@@ -18,7 +18,9 @@ Updates the configuration parameters for the primary network interface on the ap
 
 #### DESCRIPTION
 
-Updates any or all configuration parameters for the primary network interface on the appliance. All parameters are  Current settings will be retained for any parameters NOT specified.
+This CMDLET displays the appliance or connected appliancces Date and Time configuration.  Part of this is the actual Date and Time of the appliance, Time Zone, NTP Servers, NTP polling, and Locale.
+
+When queriying a Virtual Machine Appliance and the NTPServers property or field is Null, the appliance will retrieve its Date and Time from the Hypervisor Host.
 
 #### PARAMETERS
 
@@ -78,9 +80,10 @@ _**System.Management.Automation.PSCustomObject**_
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVApplianceDateTime
-Time                          Time Zone                     NTP Servers                   NTP Polling
-----                          ---------                     -----------                   -----------
-2015-10-03T23:05:39.844Z      UTC                           {}
+Appliance        Time                 Time Zone NTP Servers     NTP Polling
+---------        ----                 --------- -----------     -----------
+hpov1.domain.com 2/11/2016 2:12:46 PM UTC       {172.20.200.13}
+hpov2.domain.com 2/11/2016 2:12:45 PM UTC       {}
 
 
 </pre>

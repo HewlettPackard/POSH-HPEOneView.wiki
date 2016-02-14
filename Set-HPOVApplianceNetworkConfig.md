@@ -12,7 +12,7 @@ Set-HPOVApplianceNetworkConfig
 
 #### SYNOPSIS
 
-Updates the configuration parameters for the primary network interface on the appliance.
+Update Appliance Date/Time Configuration.
 
 #### SYNTAX
 
