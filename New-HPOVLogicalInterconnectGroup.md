@@ -16,9 +16,9 @@ Create new Logical Interconnect Group.
 
 #### SYNTAX
 
-<pre><code>New-HPOVLogicalInterconnectGroup  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [[-EnableIgmpSnooping] &lt;Boolean&gt;] [[-IgmpIdleTimeoutInterval] &lt;Int32&gt;] [[-EnableFastMacCacheFailover] &lt;Boolean&gt;] [[-MacRefreshInterval] &lt;Int32&gt;] [[-EnableNetworkLoopProtection] &lt;Boolean&gt;] [[-EnablePauseFloodProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Hashtable&gt;] [[-InternalNetworks] &lt;Array&gt;] [[-QosConfiguration] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVLogicalInterconnectGroup  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVLogicalInterconnectGroup [[-Async] &lt;SwitchParameter&gt;] [-Import] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -564,9 +564,9 @@ Create new Logical Interconnect Group.
 
 #### SYNTAX
 
-<pre><code>New-HPOVLogicalInterconnectGroup  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [[-enableIgmpSnooping] &lt;Boolean&gt;] [[-igmpIdleTimeoutInterval] &lt;Int32&gt;] [[-enableFastMacCacheFailover] &lt;Boolean&gt;] [[-macRefreshInterval] &lt;Int32&gt;] [[-enableNetworkLoopProtection] &lt;Boolean&gt;] [[-enablePauseFloodProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Hashtable&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVLogicalInterconnectGroup  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVLogicalInterconnectGroup [-Import] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -995,9 +995,9 @@ Create new Logical Interconnect Group.
 
 #### SYNTAX
 
-<pre><code>New-HPOVLogicalInterconnectGroup  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [[-enableIgmpSnooping] &lt;Boolean&gt;] [[-igmpIdleTimeoutInterval] &lt;Int32&gt;] [[-enableFastMacCacheFailover] &lt;Boolean&gt;] [[-macRefreshInterval] &lt;Int32&gt;] [[-enableNetworkLoopProtection] &lt;Boolean&gt;] [[-enablePauseFloodProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Hashtable&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVLogicalInterconnectGroup  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVLogicalInterconnectGroup [-Import] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

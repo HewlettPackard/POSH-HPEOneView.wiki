@@ -16,9 +16,9 @@ Set-HPOVApplianceGlobalSetting
 
 #### SYNTAX
 
-<pre><code>Set-HPOVApplianceGlobalSetting  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Set-HPOVApplianceGlobalSetting [-Name] &lt;String&gt; [-Value] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Set-HPOVApplianceGlobalSetting  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVApplianceGlobalSetting [-Object] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -186,7 +186,7 @@ Set-HPOVApplianceGlobalSetting
 
 #### SYNTAX
 
-<pre><code>Set-HPOVApplianceGlobalSetting  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVApplianceGlobalSetting [-name] &lt;String&gt; [-value] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -295,7 +295,7 @@ Set-HPOVApplianceGlobalSetting
 
 #### SYNTAX
 
-<pre><code>Set-HPOVApplianceGlobalSetting  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVApplianceGlobalSetting [-name] &lt;String&gt; [-value] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

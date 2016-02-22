@@ -16,7 +16,7 @@ Get appliance audit log entries.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVAuditLog  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVAuditLog [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -126,7 +126,7 @@ Download appliance audit log.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVAuditLog  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVAuditLog [[-Location] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -207,7 +207,7 @@ Download appliance audit log.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVAuditLog  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVAuditLog [[-Location] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

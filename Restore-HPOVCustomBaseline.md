@@ -14,7 +14,7 @@ Restore a Custom Baseline after Restore of a Backup File.
 
 #### SYNTAX
 
-<pre><code>Restore-HPOVCustomBaseline  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Restore-HPOVCustomBaseline [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

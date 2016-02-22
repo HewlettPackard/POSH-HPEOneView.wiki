@@ -16,7 +16,7 @@ Disconnect from the appliance.
 
 #### SYNTAX
 
-<pre><code>Disconnect-HPOVMgmt  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Disconnect-HPOVMgmt [[-Hostname] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -110,7 +110,7 @@ Disconnect from the appliance.
 
 #### SYNTAX
 
-<pre><code>Disconnect-HPOVMgmt  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Disconnect-HPOVMgmt  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -192,7 +192,7 @@ Disconnect from the appliance.
 
 #### SYNTAX
 
-<pre><code>Disconnect-HPOVMgmt  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Disconnect-HPOVMgmt  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

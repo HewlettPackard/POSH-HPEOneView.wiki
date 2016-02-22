@@ -15,7 +15,7 @@ Copy Server Profile
 
 #### SYNTAX
 
-<pre><code>Copy-HPOVProfile  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Copy-HPOVProfile [-SourceName] &lt;Object&gt; [[-DestinationName] &lt;String&gt;] [[-assign] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -191,7 +191,7 @@ Wait for a task to start.
 
 #### SYNTAX
 
-<pre><code>Wait-HPOVTaskStart  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

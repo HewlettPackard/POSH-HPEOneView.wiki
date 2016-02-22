@@ -16,7 +16,7 @@ Removes an enclosure and associated devices.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVEnclosure  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVEnclosure [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -242,7 +242,7 @@ Removes an enclosure and associated devices.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVEnclosure  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVEnclosure [-enclosure] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -433,7 +433,7 @@ Removes an enclosure and associated devices.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVEnclosure  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVEnclosure [-enclosure] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

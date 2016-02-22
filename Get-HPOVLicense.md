@@ -16,7 +16,7 @@ Gets the installed licenses on the appliance.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVLicense  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVLicense [[-Type] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -220,7 +220,7 @@ Gets the installed licenses on the appliance.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVLicense  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVLicense [[-Type] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Summary] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -399,7 +399,7 @@ Gets the installed licenses on the appliance.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVLicense  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVLicense [[-Type] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Summary] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

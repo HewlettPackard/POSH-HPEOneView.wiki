@@ -15,7 +15,7 @@ Display appliance SSL Certificate if untrusted.
 
 #### SYNTAX
 
-<pre><code>Show-HPOVSSLCertificate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Show-HPOVSSLCertificate [[-Appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -102,7 +102,7 @@ Wait for a task to start.
 
 #### SYNTAX
 
-<pre><code>Wait-HPOVTaskStart  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

@@ -16,9 +16,9 @@ Create a Storage Volume resource.
 
 #### SYNTAX
 
-<pre><code>New-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVStorageVolume [-volumeName] &lt;String&gt; [[-description] &lt;String&gt;] [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;String&gt;] [-capacity] &lt;Int64&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVStorageVolume [-volumeName] &lt;String&gt; [-VolumeTemplate] &lt;Object&gt; [[-capacity] &lt;Int64&gt;] [[-shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -375,9 +375,9 @@ Create a Storage Volume resource.
 
 #### SYNTAX
 
-<pre><code>New-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVStorageVolume [-volumeName] &lt;String&gt; [[-description] &lt;String&gt;] [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;String&gt;] [-capacity] &lt;Int64&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVStorageVolume [-volumeName] &lt;String&gt; [-VolumeTemplate] &lt;Object&gt; [[-capacity] &lt;Int64&gt;] [[-shared] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -731,9 +731,9 @@ Create a Storage Volume resource.
 
 #### SYNTAX
 
-<pre><code>New-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVStorageVolume [-volumeName] &lt;String&gt; [[-description] &lt;String&gt;] [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;String&gt;] [-capacity] &lt;Int64&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVStorageVolume [-volumeName] &lt;String&gt; [-VolumeTemplate] &lt;Object&gt; [[-capacity] &lt;Int64&gt;] [[-shared] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

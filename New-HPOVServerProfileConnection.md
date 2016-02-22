@@ -14,21 +14,21 @@ Create network connection for a server profile.
 
 #### SYNTAX
 
-<pre><code>New-HPOVServerProfileConnection  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVServerProfileConnection  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [-wwnn] &lt;String&gt; [-wwpn] &lt;String&gt; [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [-arrayWwpn] &lt;String&gt; [-lun] &lt;Int32&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVServerProfileConnection  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVServerProfileConnection  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [-arrayWwpn] &lt;String&gt; [-lun] &lt;Int32&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVServerProfileConnection  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVServerProfileConnection  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [-wwnn] &lt;String&gt; [-wwpn] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVServerProfileConnection  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVServerProfileConnection  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

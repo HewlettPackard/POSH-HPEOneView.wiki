@@ -16,11 +16,11 @@ Create a new Uplink Set in a Logical Interconnect Group.
 
 #### SYNTAX
 
-<pre><code>New-HPOVUplinkSet  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVUplinkSet [[-Resource] &lt;Object&gt;] [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-Networks] &lt;Array&gt;] [[-NativeEthNetwork] &lt;Object&gt;] [[-UplinkPorts] &lt;Array&gt;] [[-EthMode] &lt;String&gt;] [[-lacpTimer] &lt;String&gt;] [[-PrimaryPort] &lt;String&gt;] [[-fcUplinkSpeed] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVUplinkSet  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVUplinkSet [[-Resource] &lt;Object&gt;] [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-Networks] &lt;Array&gt;] [[-UplinkPorts] &lt;Array&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVUplinkSet  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVUplinkSet [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -454,7 +454,7 @@ Create a new Uplink Set in a Logical Interconnect Group.
 
 #### SYNTAX
 
-<pre><code>New-HPOVUplinkSet  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVUplinkSet [-ligName] &lt;String&gt; [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-Networks] &lt;Array&gt;] [[-nativeEthNetwork] &lt;String&gt;] [[-UplinkPorts] &lt;Array&gt;] [[-EthMode] &lt;String&gt;] [[-lacpTimer] &lt;String&gt;] [[-fcUplinkSpeed] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -803,7 +803,7 @@ Create a new Uplink Set in a Logical Interconnect Group.
 
 #### SYNTAX
 
-<pre><code>New-HPOVUplinkSet  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVUplinkSet [-ligName] &lt;String&gt; [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-Networks] &lt;Array&gt;] [[-nativeEthNetwork] &lt;String&gt;] [[-UplinkPorts] &lt;Array&gt;] [[-EthMode] &lt;String&gt;] [[-lacpTimer] &lt;String&gt;] [[-fcUplinkSpeed] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

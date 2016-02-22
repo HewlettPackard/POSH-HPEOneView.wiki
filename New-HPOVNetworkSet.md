@@ -16,7 +16,7 @@ Create a new Network Set.
 
 #### SYNTAX
 
-<pre><code>New-HPOVNetworkSet  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVNetworkSet [-Name] &lt;String&gt; [-Networks] &lt;Object&gt; [[-UntaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -261,7 +261,7 @@ Create a new Network Set.
 
 #### SYNTAX
 
-<pre><code>New-HPOVNetworkSet  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVNetworkSet [-name] &lt;String&gt; [-networks] &lt;Object&gt; [[-untaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -478,7 +478,7 @@ Create a new Network Set.
 
 #### SYNTAX
 
-<pre><code>New-HPOVNetworkSet  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVNetworkSet [-name] &lt;String&gt; [-networks] &lt;Array&gt; [[-untaggedNetwork] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

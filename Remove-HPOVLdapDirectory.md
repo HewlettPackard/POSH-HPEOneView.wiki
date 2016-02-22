@@ -15,9 +15,9 @@ Remove authentication Directory.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Remove-HPOVLdapDirectory [-Directory] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Remove-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVLdapDirectory [-Directory] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -236,7 +236,7 @@ Remove authentication Directory.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVLdapDirectory [-Directory] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

@@ -16,13 +16,13 @@ Install or stage an appliance update.
 
 #### SYNTAX
 
-<pre><code>Install-HPOVUpdate  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [[-Eula] &lt;String&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Install-HPOVUpdate  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-Stage] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Install-HPOVUpdate  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Install-HPOVUpdate [[-Eula] &lt;String&gt;] [-InstallNow] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Install-HPOVUpdate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Install-HPOVUpdate [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ListPending] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -356,13 +356,13 @@ Install or stage an appliance update.
 
 #### SYNTAX
 
-<pre><code>Install-HPOVUpdate  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [[-Eula] &lt;String&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Install-HPOVUpdate  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-Stage] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Install-HPOVUpdate  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Install-HPOVUpdate [[-Eula] &lt;String&gt;] [-InstallNow] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Install-HPOVUpdate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Install-HPOVUpdate [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ListPending] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -663,13 +663,13 @@ Install or stage an appliance update.
 
 #### SYNTAX
 
-<pre><code>Install-HPOVUpdate  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [[-Eula] &lt;String&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Install-HPOVUpdate  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-Stage] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Install-HPOVUpdate  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Install-HPOVUpdate [[-Eula] &lt;String&gt;] [-InstallNow] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Install-HPOVUpdate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Install-HPOVUpdate [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ListPending] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

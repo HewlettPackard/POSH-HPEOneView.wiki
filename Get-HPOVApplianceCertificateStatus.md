@@ -15,7 +15,7 @@ Get the appliance SSL certificate status.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVApplianceCertificateStatus  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVApplianceCertificateStatus [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -107,7 +107,7 @@ Get the appliance SSL certificate status.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVApplianceCertificateStatus  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVApplianceCertificateStatus  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

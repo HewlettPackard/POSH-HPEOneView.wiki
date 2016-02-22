@@ -15,7 +15,7 @@ Enable Microsoft DSC Support
 
 #### SYNTAX
 
-<pre><code>Enable-HPOVMSDSC  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Enable-HPOVMSDSC  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -99,7 +99,7 @@ Enable Microsoft DSC Support
 
 #### SYNTAX
 
-<pre><code>Enable-HPOVMSDSC  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Enable-HPOVMSDSC  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

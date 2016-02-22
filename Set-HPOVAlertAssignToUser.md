@@ -15,7 +15,7 @@ Assign an alert to a user.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVAlertAssignToUser  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVAlertAssignToUser [-alertUri] &lt;String&gt; [[-assignedToUser] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -127,7 +127,7 @@ Wait for a task to start.
 
 #### SYNTAX
 
-<pre><code>Wait-HPOVTaskStart  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

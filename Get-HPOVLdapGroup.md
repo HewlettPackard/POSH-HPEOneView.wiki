@@ -16,9 +16,9 @@ List Directory Group role assignment.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVLdapGroup  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVLdapGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVLdapGroup  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVLdapGroup [-Export] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -194,7 +194,7 @@ List Directory Group role assignment.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVLdapGroup  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVLdapGroup [[-GroupName] &lt;String&gt;] [[-Export] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -367,7 +367,7 @@ List Directory Group role assignment.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVLdapGroup  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVLdapGroup [[-GroupName] &lt;String&gt;] [[-Export] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

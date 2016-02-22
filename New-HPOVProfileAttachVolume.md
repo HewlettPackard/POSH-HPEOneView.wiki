@@ -15,13 +15,13 @@ Create volume attachment object for a server profile.
 
 #### SYNTAX
 
-<pre><code>New-HPOVProfileAttachVolume  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVProfileAttachVolume [-VolumeID] &lt;Int32&gt; [-Volume] &lt;Object&gt; [[-LunIdType] &lt;String&gt;] [[-ProfileConnectionID] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVProfileAttachVolume  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVProfileAttachVolume [-VolumeID] &lt;Int32&gt; [[-Volume] &lt;Object&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-full] &lt;SwitchParameter&gt;] [[-permanent] &lt;SwitchParameter&gt;] [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [[-ProfileConnectionID] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVProfileAttachVolume  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVProfileAttachVolume [-VolumeID] &lt;Int32&gt; [[-Volume] &lt;Object&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-full] &lt;SwitchParameter&gt;] [[-permanent] &lt;SwitchParameter&gt;] [[-LunIdType] &lt;String&gt;] [[-ProfileConnectionID] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVProfileAttachVolume  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVProfileAttachVolume [-VolumeID] &lt;Int32&gt; [-Volume] &lt;Object&gt; [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [[-ProfileConnectionID] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -458,7 +458,7 @@ Wait for a task to start.
 
 #### SYNTAX
 
-<pre><code>Wait-HPOVTaskStart  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

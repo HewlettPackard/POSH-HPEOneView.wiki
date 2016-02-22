@@ -16,7 +16,7 @@ Create storage volume template.
 
 #### SYNTAX
 
-<pre><code>New-HPOVStorageVolumeTemplate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVStorageVolumeTemplate [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [-StoragePool] &lt;Object&gt; [[-SnapshotStoragePool] &lt;Object&gt;] [[-StorageSystem] &lt;Object&gt;] [-capacity] &lt;Int64&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -345,7 +345,7 @@ Create storage volume template.
 
 #### SYNTAX
 
-<pre><code>New-HPOVStorageVolumeTemplate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVStorageVolumeTemplate [-templateName] &lt;String&gt; [[-description] &lt;String&gt;] [-storagePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [-capacity] &lt;Int32&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -612,7 +612,7 @@ Create storage volume template.
 
 #### SYNTAX
 
-<pre><code>New-HPOVStorageVolumeTemplate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVStorageVolumeTemplate [-templateName] &lt;String&gt; [[-description] &lt;String&gt;] [-storagePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [-capacity] &lt;Int32&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

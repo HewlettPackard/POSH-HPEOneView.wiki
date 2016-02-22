@@ -16,7 +16,7 @@ Update current user account password.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVUserPassword  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVUserPassword [[-Current] &lt;String&gt;] [[-New] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -160,7 +160,7 @@ Update current user account password.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVUserPassword  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVUserPassword [[-currentPassword] &lt;String&gt;] [[-newPassword] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -272,7 +272,7 @@ Update current user account password.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVUserPassword  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVUserPassword [[-currentPassword] &lt;String&gt;] [[-newPassword] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

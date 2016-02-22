@@ -16,9 +16,9 @@ Retrieve Task resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVTask  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-Resource] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVTask  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -296,9 +296,9 @@ Retrieve Task resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVTask  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-Resource] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVTask  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -571,9 +571,9 @@ Retrieve Task resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVTask  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-Resource] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVTask  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

@@ -16,7 +16,7 @@ Get appliance API version.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVXApiVersion  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVXApiVersion [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -112,7 +112,7 @@ Get appliance API version.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVXApiVersion  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVXApiVersion [[-appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -203,7 +203,7 @@ Get appliance API version
 
 #### SYNTAX
 
-<pre><code>Get-HPOVXApiVersion  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVXApiVersion [[-appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

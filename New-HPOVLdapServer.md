@@ -16,7 +16,7 @@ Define LDAP Directory Server object.
 
 #### SYNTAX
 
-<pre><code>New-HPOVLdapServer  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVLdapServer [-Name] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -178,7 +178,7 @@ Define LDAP Directory Server object.
 
 #### SYNTAX
 
-<pre><code>New-HPOVLdapServer  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVLdapServer [-Name] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -335,7 +335,7 @@ Define LDAP Directory Server object.
 
 #### SYNTAX
 
-<pre><code>New-HPOVLdapServer  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVLdapServer [-Name] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [-Certificate] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

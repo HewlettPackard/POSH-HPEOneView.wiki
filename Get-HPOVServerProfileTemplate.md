@@ -14,11 +14,11 @@ Retrieve Server Profile Template resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVServerProfileTemplate  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVServerProfileTemplate [[-name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVServerProfileTemplate  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVServerProfileTemplate [[-name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-export] &lt;SwitchParameter&gt; [-location] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVServerProfileTemplate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVServerProfileTemplate [[-name] &lt;String&gt;] [-detailed] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

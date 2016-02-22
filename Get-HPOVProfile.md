@@ -15,11 +15,11 @@ Retrieve Server Profile resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVProfile  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVProfile  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVProfile [[-name] &lt;String&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [-export] &lt;SwitchParameter&gt; [-location] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVProfile  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVProfile [[-name] &lt;String&gt;] [-List] &lt;SwitchParameter&gt; [[-Unassigned] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -295,7 +295,7 @@ Wait for a task to start.
 
 #### SYNTAX
 
-<pre><code>Wait-HPOVTaskStart  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

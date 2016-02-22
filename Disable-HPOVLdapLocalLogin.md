@@ -15,7 +15,7 @@ Disable local authentication logins.
 
 #### SYNTAX
 
-<pre><code>Disable-HPOVLdapLocalLogin  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Disable-HPOVLdapLocalLogin [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -167,7 +167,7 @@ Disable local authentication logins.
 
 #### SYNTAX
 
-<pre><code>Disable-HPOVLdapLocalLogin  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Disable-HPOVLdapLocalLogin [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

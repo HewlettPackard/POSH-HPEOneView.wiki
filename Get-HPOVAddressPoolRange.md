@@ -15,7 +15,7 @@ Retrieve Address Pool Range information.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVAddressPoolRange  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVAddressPoolRange [-Pool] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -174,7 +174,7 @@ Retrieve Address Pool Range information.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVAddressPoolRange  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVAddressPoolRange [-Pool] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

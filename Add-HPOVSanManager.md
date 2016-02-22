@@ -16,9 +16,9 @@ Add a supported SAN Manager
 
 #### SYNTAX
 
-<pre><code>Add-HPOVSanManager  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-UseSsl] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Add-HPOVSanManager  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;String&gt; [-SnmpUserName] &lt;String&gt; [[-SnmpAuthLevel] &lt;String&gt;] [[-SnmpAuthProtocol] &lt;String&gt;] [[-SnmpAuthPassword] &lt;String&gt;] [[-SnmpPrivProtocol] &lt;String&gt;] [[-SnmpPrivPassword] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -491,9 +491,9 @@ Add a supported SAN Manager
 
 #### SYNTAX
 
-<pre><code>Add-HPOVSanManager  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-UseSsl] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Add-HPOVSanManager  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;String&gt; [-SnmpUserName] &lt;String&gt; [[-SnmpAuthLevel] &lt;String&gt;] [[-SnmpAuthProtocol] &lt;String&gt;] [[-SnmpAuthPassword] &lt;String&gt;] [[-SnmpPrivProtocol] &lt;String&gt;] [[-SnmpPrivPassword] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -898,7 +898,7 @@ Add a supported SAN Manager
 
 #### SYNTAX
 
-<pre><code>Add-HPOVSanManager  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-UseSsl] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

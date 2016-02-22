@@ -16,7 +16,7 @@ Initiate a connection to an HPE OneView appliance.
 
 #### SYNTAX
 
-<pre><code>Connect-HPOVMgmt  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [[-AuthLoginDomain] &lt;String&gt;] [-UserName] &lt;String&gt; [[-password] &lt;String&gt;] [[-LoginAcknowledge] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -251,7 +251,7 @@ Initiate a connection to an HP OneView appliance.
 
 #### SYNTAX
 
-<pre><code>Connect-HPOVMgmt  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Connect-HPOVMgmt [-appliance] &lt;String&gt; [[-authProvider] &lt;String&gt;] [-User] &lt;String&gt; [[-password] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -442,7 +442,7 @@ Initiate a connection to an HP OneView appliance.
 
 #### SYNTAX
 
-<pre><code>Connect-HPOVMgmt  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Connect-HPOVMgmt [-appliance] &lt;String&gt; [[-authProvider] &lt;String&gt;] [-User] &lt;String&gt; [-password] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

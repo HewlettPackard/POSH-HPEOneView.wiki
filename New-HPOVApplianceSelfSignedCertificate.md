@@ -15,7 +15,7 @@ Create a new appliance Self-Signed Certificate.
 
 #### SYNTAX
 
-<pre><code>New-HPOVApplianceSelfSignedCertificate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVApplianceSelfSignedCertificate [-Country] &lt;String&gt; [-State] &lt;String&gt; [[-City] &lt;String&gt;] [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [[-OrganizationalUnit] &lt;String&gt;] [[-AlternativeName] &lt;String&gt;] [[-ContactName] &lt;String&gt;] [[-Email] &lt;String&gt;] [[-Surname] &lt;String&gt;] [[-GivenName] &lt;String&gt;] [[-Initials] &lt;String&gt;] [[-DNQualifier] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -487,7 +487,7 @@ Create a new appliance Self-Signed Certificate.
 
 #### SYNTAX
 
-<pre><code>New-HPOVApplianceSelfSignedCertificate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVApplianceSelfSignedCertificate [-Country] &lt;String&gt; [-State] &lt;String&gt; [[-City] &lt;String&gt;] [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [[-OrganizationalUnit] &lt;String&gt;] [[-AlternativeName] &lt;String&gt;] [[-ContactName] &lt;String&gt;] [[-Email] &lt;String&gt;] [[-Surname] &lt;String&gt;] [[-GivenName] &lt;String&gt;] [[-Initials] &lt;String&gt;] [[-DNQualifier] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

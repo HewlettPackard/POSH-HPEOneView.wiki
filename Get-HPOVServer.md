@@ -16,7 +16,7 @@ Retrieve Server Hardware resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVServer  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVServer [[-Name] &lt;String&gt;] [[-NoProfile] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -250,7 +250,7 @@ Retrieve Server Hardware resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVServer  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVServer [[-name] &lt;String&gt;] [[-list] &lt;SwitchParameter&gt;] [[-NoProfile] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -477,7 +477,7 @@ Retrieve Server Hardware resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVServer  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVServer [[-name] &lt;String&gt;] [[-list] &lt;SwitchParameter&gt;] [[-NoProfile] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

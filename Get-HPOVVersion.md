@@ -16,9 +16,9 @@ Display library component versions.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVVersion  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;] [[-CheckOnline] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVVersion  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVVersion [[-CheckOnline] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -190,7 +190,7 @@ Display library component versions.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVVersion  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;] [[-CheckOnline] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -332,9 +332,9 @@ Display library component versions.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVVersion  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVVersion  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVVersion [[-CheckOnline] &lt;SwitchParameter&gt;] [[-ReleaseNotes] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

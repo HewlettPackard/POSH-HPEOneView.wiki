@@ -16,7 +16,7 @@ Create a new user account.
 
 #### SYNTAX
 
-<pre><code>New-HPOVUser  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [[-FullName] &lt;String&gt;] [-Roles] &lt;Array&gt; [[-EmailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -338,7 +338,7 @@ Create a new user account.
 
 #### SYNTAX
 
-<pre><code>New-HPOVUser  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVUser [-userName] &lt;String&gt; [-password] &lt;String&gt; [[-fullName] &lt;String&gt;] [-roles] &lt;Array&gt; [[-emailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -628,7 +628,7 @@ Create a new user account.
 
 #### SYNTAX
 
-<pre><code>New-HPOVUser  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVUser [-userName] &lt;String&gt; [-password] &lt;String&gt; [[-fullName] &lt;String&gt;] [-roles] &lt;Array&gt; [[-emailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

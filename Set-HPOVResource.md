@@ -16,7 +16,7 @@ Update existing resource(s).
 
 #### SYNTAX
 
-<pre><code>Set-HPOVResource  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVResource [-resource] &lt;Object&gt; [[-force] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -162,7 +162,7 @@ Update existing resource(s).
 
 #### SYNTAX
 
-<pre><code>Set-HPOVResource  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVResource [-resource] &lt;Object&gt; [[-force] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -278,7 +278,7 @@ Update existing resource(s).
 
 #### SYNTAX
 
-<pre><code>Set-HPOVResource  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVResource [-resource] &lt;Object&gt; [[-force] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

@@ -14,7 +14,7 @@ Retrieve Logical Enclosure resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVLogicalEnclosure  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVLogicalEnclosure [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

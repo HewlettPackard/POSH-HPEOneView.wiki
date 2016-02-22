@@ -16,7 +16,7 @@ Retrieve Managed SAN resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVManagedSan  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVManagedSan [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -143,7 +143,7 @@ Retrieve Managed SAN resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVManagedSan  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVManagedSan [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -270,7 +270,7 @@ Retrieve Managed SAN resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVManagedSan  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVManagedSan [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

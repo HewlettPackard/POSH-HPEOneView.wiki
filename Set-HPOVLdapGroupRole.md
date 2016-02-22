@@ -15,9 +15,9 @@ Assign or change roles for LDAP Groups.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVLdapGroupRole  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Set-HPOVLdapGroupRole [-authProvider] &lt;String&gt; [-Group] &lt;Object&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Set-HPOVLdapGroupRole  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVLdapGroupRole [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -273,7 +273,7 @@ Assign or change roles for LDAP Groups.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVLdapGroupRole  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVLdapGroupRole [-authProvider] &lt;String&gt; [-GroupName] &lt;String&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

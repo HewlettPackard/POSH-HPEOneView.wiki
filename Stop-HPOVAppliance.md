@@ -16,7 +16,7 @@ Stop an HPE OneView appliance.
 
 #### SYNTAX
 
-<pre><code>Stop-HPOVAppliance  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Stop-HPOVAppliance [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -169,7 +169,7 @@ Stop an HP OneView appliance.
 
 #### SYNTAX
 
-<pre><code>Stop-HPOVAppliance  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Stop-HPOVAppliance [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -290,7 +290,7 @@ Stop an HP OneView appliance.
 
 #### SYNTAX
 
-<pre><code>Stop-HPOVAppliance  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Stop-HPOVAppliance [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

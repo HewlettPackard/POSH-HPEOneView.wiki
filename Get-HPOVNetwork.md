@@ -16,7 +16,7 @@ Retrieve Network resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVNetwork [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -320,7 +320,7 @@ Retrieve Network resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVNetwork [[-name] &lt;String&gt;] [[-type] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -574,7 +574,7 @@ Retrieve Network resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVNetwork [[-name] &lt;String&gt;] [[-type] &lt;String&gt;] [[-exportFile] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

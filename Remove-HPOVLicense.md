@@ -15,9 +15,9 @@ REmove installed licenses on the appliance.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVLicense  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Remove-HPOVLicense [-Resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Remove-HPOVLicense  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVLicense [-Resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -199,7 +199,7 @@ REmove installed licenses on the appliance.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVLicense  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVLicense [-license] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

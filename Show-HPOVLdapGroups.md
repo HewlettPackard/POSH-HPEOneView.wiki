@@ -15,7 +15,7 @@ List Directory Groups from the configured LDAP Directory.
 
 #### SYNTAX
 
-<pre><code>Show-HPOVLdapGroups  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Show-HPOVLdapGroups [-UserName] &lt;String&gt; [-password] &lt;SecureString&gt; [-authProvider] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -177,7 +177,7 @@ Wait for a task to start.
 
 #### SYNTAX
 
-<pre><code>Wait-HPOVTaskStart  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

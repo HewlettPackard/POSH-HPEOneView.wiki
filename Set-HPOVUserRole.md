@@ -16,7 +16,7 @@ Assign or change roles for an existing user.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVUserRole  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVUserRole [-Name] &lt;Object&gt; [-Roles] &lt;Array&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -170,7 +170,7 @@ Assign or change roles for an existing user.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVUserRole  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVUserRole [-userName] &lt;String&gt; [-roles] &lt;Array&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -289,7 +289,7 @@ Assign or change roles for an existing user.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVUserRole  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVUserRole [-userName] &lt;String&gt; [-roles] &lt;Array&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

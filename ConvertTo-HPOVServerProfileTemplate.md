@@ -14,7 +14,7 @@ Create a Server Profile Template from Server Profile.
 
 #### SYNTAX
 
-<pre><code>ConvertTo-HPOVServerProfileTemplate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>ConvertTo-HPOVServerProfileTemplate [-ServerProfile] &lt;Object&gt; [-Name] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

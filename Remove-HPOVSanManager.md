@@ -16,7 +16,7 @@ Remove a SAN Manager.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVSanManager  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVSanManager [-SanManager] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -194,7 +194,7 @@ Remove SAN Manager.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVSanManager  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVSanManager [-SanManager] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -335,7 +335,7 @@ Remove SAN Manager.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVSanManager  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVSanManager [-SanManager] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

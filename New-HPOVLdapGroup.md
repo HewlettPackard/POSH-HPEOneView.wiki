@@ -16,7 +16,7 @@ Add a new Directory Group to appliance.
 
 #### SYNTAX
 
-<pre><code>New-HPOVLdapGroup  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVLdapGroup [-authProvider] &lt;String&gt; [-GroupName] &lt;String&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -274,7 +274,7 @@ Add a new Directory Group to appliance.
 
 #### SYNTAX
 
-<pre><code>New-HPOVLdapGroup  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVLdapGroup [-authProvider] &lt;String&gt; [-GroupName] &lt;String&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -500,7 +500,7 @@ Add a new Directory Group to appliance.
 
 #### SYNTAX
 
-<pre><code>New-HPOVLdapGroup  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVLdapGroup [-authProvider] &lt;String&gt; [-GroupName] &lt;String&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

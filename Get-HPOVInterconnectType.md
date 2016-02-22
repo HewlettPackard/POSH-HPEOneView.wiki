@@ -16,9 +16,9 @@ Retrieve Interconnect Type resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVInterconnectType  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVInterconnectType [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-list] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVInterconnectType  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVInterconnectType [-PartNumber] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-list] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -205,9 +205,9 @@ Retrieve Interconnect Type resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVInterconnectType  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVInterconnectType [[-name] &lt;String&gt;] [[-list] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVInterconnectType  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVInterconnectType [-partNumber] &lt;String&gt; [[-list] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -362,9 +362,9 @@ Retrieve Interconnect Type resource(s).
 
 #### SYNTAX
 
-<pre><code>Get-HPOVInterconnectType  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVInterconnectType [[-name] &lt;String&gt;] [[-list] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVInterconnectType  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVInterconnectType [-partNumber] &lt;String&gt; [[-list] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

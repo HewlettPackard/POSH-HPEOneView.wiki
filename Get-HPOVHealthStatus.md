@@ -16,7 +16,7 @@ Display appliance health.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVHealthStatus  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVHealthStatus [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -103,7 +103,7 @@ Display appliance health.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVHealthStatus  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVHealthStatus  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -185,7 +185,7 @@ Display appliance health.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVHealthStatus  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVHealthStatus  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

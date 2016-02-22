@@ -16,7 +16,7 @@ Import a power device.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVPowerDevice  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Add-HPOVPowerDevice [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -266,7 +266,7 @@ Import a power device.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVPowerDevice  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Add-HPOVPowerDevice [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -432,7 +432,7 @@ Import a power device.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVPowerDevice  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Add-HPOVPowerDevice [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

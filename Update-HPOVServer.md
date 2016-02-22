@@ -14,7 +14,7 @@ Refresh the state of a server resource.
 
 #### SYNTAX
 
-<pre><code>Update-HPOVServer  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Update-HPOVServer [-Server] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

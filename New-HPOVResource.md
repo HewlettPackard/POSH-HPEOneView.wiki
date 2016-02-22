@@ -16,7 +16,7 @@ Create a new resource.
 
 #### SYNTAX
 
-<pre><code>New-HPOVResource  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVResource [-uri] &lt;String&gt; [-resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -158,7 +158,7 @@ Create a new resource.
 
 #### SYNTAX
 
-<pre><code>New-HPOVResource  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVResource [-uri] &lt;String&gt; [-resource] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -270,7 +270,7 @@ Create a new resource.
 
 #### SYNTAX
 
-<pre><code>New-HPOVResource  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVResource [-uri] &lt;String&gt; [-resource] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

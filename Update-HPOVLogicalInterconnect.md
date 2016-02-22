@@ -16,9 +16,9 @@ Updates a Logical Interconnect.
 
 #### SYNTAX
 
-<pre><code>Update-HPOVLogicalInterconnect  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Update-HPOVLogicalInterconnect [[-Resource] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Update-HPOVLogicalInterconnect  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Update-HPOVLogicalInterconnect [[-Resource] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -243,9 +243,9 @@ Updates a Logical Interconnect.
 
 #### SYNTAX
 
-<pre><code>Update-HPOVLogicalInterconnect  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Update-HPOVLogicalInterconnect [[-name] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Update-HPOVLogicalInterconnect  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Update-HPOVLogicalInterconnect [[-name] &lt;Object&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -440,9 +440,9 @@ Updates a Logical Interconnect.
 
 #### SYNTAX
 
-<pre><code>Update-HPOVLogicalInterconnect  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Update-HPOVLogicalInterconnect [[-name] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Update-HPOVLogicalInterconnect  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Update-HPOVLogicalInterconnect [[-name] &lt;Object&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

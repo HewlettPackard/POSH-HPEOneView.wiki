@@ -14,7 +14,7 @@ Verify pending appliance update has been staged.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVPendingUpdate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVPendingUpdate [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

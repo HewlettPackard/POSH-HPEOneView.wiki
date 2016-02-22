@@ -16,9 +16,9 @@ Install license on the appliance
 
 #### SYNTAX
 
-<pre><code>New-HPOVLicense  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVLicense [-LicenseKey] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVLicense  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVLicense [-File] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -173,9 +173,9 @@ Install license on the appliance
 
 #### SYNTAX
 
-<pre><code>New-HPOVLicense  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVLicense [-LicenseKey] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVLicense  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVLicense [-File] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -295,9 +295,9 @@ Install license on the appliance
 
 #### SYNTAX
 
-<pre><code>New-HPOVLicense  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVLicense [-LicenseKey] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVLicense  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVLicense [-File] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

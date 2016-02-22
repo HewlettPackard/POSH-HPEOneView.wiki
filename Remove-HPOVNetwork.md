@@ -16,9 +16,9 @@ Delete network from appliance configuration.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Remove-HPOVNetwork [-Resource] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Remove-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVNetwork [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -232,7 +232,7 @@ Delete network from appliance configuration.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVNetwork [-network] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -394,7 +394,7 @@ Delete network from appliance configuration.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVNetwork  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVNetwork [-network] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

@@ -14,7 +14,7 @@ Copy Server Profile
 
 #### SYNTAX
 
-<pre><code>Copy-HPOVServerProfile  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Copy-HPOVServerProfile [-SourceName] &lt;Object&gt; [[-DestinationName] &lt;String&gt;] [[-assign] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

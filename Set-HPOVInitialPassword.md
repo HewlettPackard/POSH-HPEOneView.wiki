@@ -16,7 +16,7 @@ Change the initial password of the Administrator user account.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVInitialPassword  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVInitialPassword [-UserName] &lt;String&gt; [-OldPassword] &lt;String&gt; [-NewPassword] &lt;String&gt; [-Appliance] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -181,11 +181,11 @@ Change the initial password of the Administrator user account.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVInitialPassword  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Set-HPOVInitialPassword  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Set-HPOVInitialPassword  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Set-HPOVInitialPassword [-userName] &lt;String&gt; [-oldPassword] &lt;String&gt; [-newPassword] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Set-HPOVInitialPassword  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVInitialPassword [-userName] &lt;String&gt; [-oldPassword] &lt;String&gt; [-newPassword] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -321,11 +321,11 @@ Change the initial password of the Administrator user account.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVInitialPassword  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Set-HPOVInitialPassword  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Set-HPOVInitialPassword  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Set-HPOVInitialPassword [-userName] &lt;String&gt; [-oldPassword] &lt;String&gt; [-newPassword] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Set-HPOVInitialPassword  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVInitialPassword [-userName] &lt;String&gt; [-oldPassword] &lt;String&gt; [-newPassword] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

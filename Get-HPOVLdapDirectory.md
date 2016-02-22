@@ -15,9 +15,9 @@ Get configured Authentication Directories
 
 #### SYNTAX
 
-<pre><code>Get-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVLdapDirectory [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVLdapDirectory [-Export] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -188,9 +188,9 @@ Get configured Authentication Directories
 
 #### SYNTAX
 
-<pre><code>Get-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVLdapDirectory [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVLdapDirectory  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVLdapDirectory [-Export] &lt;SwitchParameter&gt; [-Save] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

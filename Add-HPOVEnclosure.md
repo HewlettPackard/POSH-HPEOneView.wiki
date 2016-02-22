@@ -16,9 +16,9 @@ Import an enclosure.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVEnclosure  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Add-HPOVEnclosure  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [-Monitored] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -431,9 +431,9 @@ Import an enclosure.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVEnclosure  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Add-HPOVEnclosure [-hostname] &lt;String&gt; [-enclGroupName] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-licensingIntent] &lt;String&gt; [[-baseline] &lt;Object&gt;] [[-forceInstallFirmware] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Add-HPOVEnclosure  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Add-HPOVEnclosure [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-Monitored] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -833,7 +833,7 @@ Import an enclosure.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVEnclosure  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Add-HPOVEnclosure [-hostname] &lt;String&gt; [-enclGroupName] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-licensingIntent] &lt;String&gt; [[-fwBaselineIsoFilename] &lt;String&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

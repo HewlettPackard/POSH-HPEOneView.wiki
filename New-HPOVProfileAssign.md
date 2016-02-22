@@ -14,9 +14,9 @@ Unassign or Reassign an existing Server Profile.
 
 #### SYNTAX
 
-<pre><code>New-HPOVProfileAssign  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>New-HPOVProfileAssign [-Profile] &lt;Object&gt; [-Server] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>New-HPOVProfileAssign  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVProfileAssign [-Profile] &lt;Object&gt; [[-Unassigned] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

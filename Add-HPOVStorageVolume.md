@@ -16,9 +16,9 @@ Import an existing Storage Volume resource.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-VolumeID] &lt;String&gt; [-VolumeName] &lt;String&gt; [[-Description] &lt;String&gt;] [[-Shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Add-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-StorageDeviceName] &lt;String&gt; [-VolumeName] &lt;String&gt; [[-Description] &lt;String&gt;] [[-Shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -291,7 +291,7 @@ Import an existing Storage Volume resource.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-VolumeID] &lt;String&gt; [-volumeName] &lt;String&gt; [[-description] &lt;String&gt;] [[-shared] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -507,7 +507,7 @@ Import an existing Storage Volume resource.
 
 #### SYNTAX
 
-<pre><code>Add-HPOVStorageVolume  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-VolumeID] &lt;String&gt; [-volumeName] &lt;String&gt; [[-description] &lt;String&gt;] [[-shared] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

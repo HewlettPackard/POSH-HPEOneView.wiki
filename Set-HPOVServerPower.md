@@ -16,7 +16,7 @@ Set the power state of a server.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVServerPower  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVServerPower [-server] &lt;Object&gt; [[-powerState] &lt;String&gt;] [[-powerControl] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -280,7 +280,7 @@ Set the power state of a server.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVServerPower  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVServerPower [-server] &lt;Object&gt; [[-powerState] &lt;String&gt;] [[-powerControl] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -459,7 +459,7 @@ Set the power state of a server.
 
 #### SYNTAX
 
-<pre><code>Set-HPOVServerPower  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Set-HPOVServerPower [-server] &lt;Object&gt; [[-powerState] &lt;String&gt;] [[-powerControl] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

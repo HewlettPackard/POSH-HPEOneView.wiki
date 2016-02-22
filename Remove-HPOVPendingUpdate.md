@@ -15,7 +15,7 @@ Remove pending or staged appliance update.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVPendingUpdate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVPendingUpdate [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -131,7 +131,7 @@ Remove pending or staged appliance update.
 
 #### SYNTAX
 
-<pre><code>Remove-HPOVPendingUpdate  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Remove-HPOVPendingUpdate [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

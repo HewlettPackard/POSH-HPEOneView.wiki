@@ -16,7 +16,7 @@ Upload appliance backup file to restore its configuration.
 
 #### SYNTAX
 
-<pre><code>New-HPOVRestore  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVRestore [-FileName] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -202,7 +202,7 @@ Upload appliance backup file to restore its configuration.
 
 #### SYNTAX
 
-<pre><code>New-HPOVRestore  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVRestore [-FileName] &lt;String&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -355,7 +355,7 @@ Upload appliance backup file to restore its configuration.
 
 #### SYNTAX
 
-<pre><code>New-HPOVRestore  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>New-HPOVRestore [-FileName] &lt;String&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

@@ -16,9 +16,9 @@ List alerts logged.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVAlert [[-Resource] &lt;Object&gt;] [[-Severity] &lt;String&gt;] [[-HealthCategory] &lt;String&gt;] [[-AssignedToUser] &lt;String&gt;] [[-AlertState] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVAlert [[-Resource] &lt;Object&gt;] [[-Severity] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -305,9 +305,9 @@ List alerts logged.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVAlert [[-resource] &lt;Object&gt;] [[-severity] &lt;String&gt;] [[-healthCategory] &lt;String&gt;] [[-assignedToUser] &lt;String&gt;] [[-alertState] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVAlert [[-resource] &lt;Object&gt;] [[-severity] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -562,9 +562,9 @@ List alerts logged.
 
 #### SYNTAX
 
-<pre><code>Get-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre> 
+	<pre><code>Get-HPOVAlert [[-resource] &lt;Object&gt;] [[-severity] &lt;String&gt;] [[-healthCategory] &lt;String&gt;] [[-assignedToUser] &lt;String&gt;] [[-alertState] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code>Get-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre>
+	<pre><code>Get-HPOVAlert [[-resource] &lt;Object&gt;] [[-severity] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
