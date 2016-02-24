@@ -14,13 +14,13 @@ Create or Import a Server Profile
 
 #### SYNTAX
 
-<pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-ImportLogicalDisk] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-SerialNumber] &lt;String&gt;] [[-Uuid] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-FirmwareMode] &lt;String&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-ImportLogicalDisk] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-SerialNumber] &lt;String&gt;] [[-Uuid] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureBay] &lt;Int32&gt; [[-Description] &lt;String&gt;] [-ServerProfileTemplate] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-Server] &lt;Object&gt; [[-Description] &lt;String&gt;] [-ServerProfileTemplate] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-ImportLogicalDisk] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [-SANStorage] &lt;SwitchParameter&gt; [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt; [[-EvenPathDisabled] &lt;SwitchParameter&gt;] [[-OddPathDisabled] &lt;SwitchParameter&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-SerialNumber] &lt;String&gt;] [[-Uuid] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-FirmwareMode] &lt;String&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-ImportLogicalDisk] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [-SANStorage] &lt;SwitchParameter&gt; [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt; [[-EvenPathDisabled] &lt;SwitchParameter&gt;] [[-OddPathDisabled] &lt;SwitchParameter&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-SerialNumber] &lt;String&gt;] [[-Uuid] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code> New-HPOVServerProfile [[-ApplianceConnection] &lt;Array&gt;] [-Import] &lt;SwitchParameter&gt; [-ProfileObj] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
@@ -32,11 +32,11 @@ A server profile is the configuration for a server instance. Server profiles cap
             
 A server profile includes:
             
-* Basic server identification information
+* Server identification information
 * Connectivity settings for Ethernet networks, network sets, and Fibre Channel networks
-* Firmware versions
+* Firmware policy
 * Local storage settings
-* SAN storage settings
+* SAN storage settings (for environments that have Virtual Connect)
 * BIOS settings
 * Boot order
 * Physical or virtual UUIDs, MAC addresses, and WWN addresses
@@ -433,6 +433,38 @@ The code example above will return all matching BIOS Settings where the name con
 <td>false</td></tr></tbody></table>
 
 
+`-FirmwareMode [<String>]`
+
+	Specify the Firmware Baseline Policy mode.  Avialable options are: 
+
+  
+ * FirmwaerOnly - Updates the system firmware without powering down the server hardware using using HP Smart Update Tools.  
+ * FirmwareAndSoftware - Updates the firmware and OS drivers without powering down the server hardware using HP Smart Update Tools. 
+ * FirmwareOffline - Manages the firmware through HP OneView. Selecting this option requires the server hardware to be powered down. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>FirmwareAndSoftware </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
 `-ForceInstallFirmware [<SwitchParameter>]`
 
 	Using this parameter will force the bundled firmware components to install when the Server Profile is applied to a server.  This will downgrade firmware if the component firmware is newer than what the SPP Baseline contains. 
@@ -771,7 +803,7 @@ The code example above will return all matching BIOS Settings where the name con
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>RAID </td></tr>
+<td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

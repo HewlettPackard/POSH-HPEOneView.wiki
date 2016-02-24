@@ -15,7 +15,7 @@ Retrieve available SPP Baseline information.
 
 #### SYNTAX
 
-<pre><code> Get-HPOVBaseline [[-fFileName] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVBaseline [[-FileName] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code> Get-HPOVBaseline [[-SppName] &lt;String&gt;] [[-Version] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
@@ -28,9 +28,12 @@ Retrieves the list of SPPs that have been uploaded to the appliance, and their d
 #### PARAMETERS
 
 
-`-fFileName [<String>]`
+`-FileName [<String>]`
 
-	 
+	Aliases [-isoFileName] 
+
+  
+ The ISO file name of an SPP. 
 
 
 <table>

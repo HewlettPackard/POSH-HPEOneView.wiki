@@ -33,7 +33,7 @@ Create a new Uplink Set in a Logical Interconnect Group. The Logical Interconnec
 
 	Aliases [-li, -lig] 
 
- Logical Interconnect Group Name to create the Uplink set for. 
+ Either a Logical Interconnect Group (Get-HPOVLogicalInterconnectGroup) or Logical Interconnect (Get-HPOVLogicalInterconnect) resource object. 
 
 
 <table>
