@@ -16,7 +16,7 @@ GRetrieve Appliance SNMP Read Community.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVSnmpReadCommunity [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVSnmpReadCommunity [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -104,7 +104,7 @@ GRetrieve Appliance SNMP Read Community.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVSnmpReadCommunity  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVSnmpReadCommunity  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -187,7 +187,7 @@ GRetrieve Appliance SNMP Read Community.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVSnmpReadCommunity  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVSnmpReadCommunity  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

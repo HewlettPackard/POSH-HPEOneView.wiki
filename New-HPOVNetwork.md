@@ -16,15 +16,15 @@ Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [[-VlanId] &lt;Int32&gt;] [[-VLANType] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-SmartLink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [[-VlanId] &lt;Int32&gt;] [[-VLANType] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-SmartLink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-VlanRange] &lt;String&gt; [[-VLANType] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-SmartLink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-VlanRange] &lt;String&gt; [[-VLANType] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-SmartLink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-VlanId] &lt;Int32&gt; [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-VlanId] &lt;Int32&gt; [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-FabricType] &lt;String&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-FabricType] &lt;String&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVNetwork [[-ApplianceConnection] &lt;Array&gt;] [-ImportFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVNetwork [[-ApplianceConnection] &lt;Array&gt;] [-ImportFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -613,13 +613,13 @@ Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanId] &lt;Int32&gt; [[-VLANType] &lt;String&gt;] [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanId] &lt;Int32&gt; [[-VLANType] &lt;String&gt;] [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanRange] &lt;String&gt; [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanRange] &lt;String&gt; [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-type] &lt;String&gt; [[-fcUplinkBandwidth] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-fabricType] &lt;String&gt;] [[-managedSan] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [-type] &lt;String&gt; [[-fcUplinkBandwidth] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-fabricType] &lt;String&gt;] [[-managedSan] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVNetwork [-importFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVNetwork [-importFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -1188,13 +1188,13 @@ Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanId] &lt;Int32&gt; [[-VLANType] &lt;String&gt;] [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanId] &lt;Int32&gt; [[-VLANType] &lt;String&gt;] [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanRange] &lt;String&gt; [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-type] &lt;String&gt;] [-vlanRange] &lt;String&gt; [[-purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-type] &lt;String&gt; [[-fcUplinkBandwidth] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-fabricType] &lt;String&gt;] [[-managedSan] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [-type] &lt;String&gt; [[-fcUplinkBandwidth] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-fabricType] &lt;String&gt;] [[-managedSan] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVNetwork [-importFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVNetwork [-importFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

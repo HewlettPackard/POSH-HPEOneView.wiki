@@ -14,7 +14,7 @@ Create Server Profile Logical Disk object.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt; [[-RAID] &lt;String&gt;] [[-NumberofDrives] &lt;Int32&gt;] [[-DriveType] &lt;String&gt;] [[-Bootable] &lt;Boolean&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt; [[-RAID] &lt;String&gt;] [[-NumberofDrives] &lt;Int32&gt;] [[-DriveType] &lt;String&gt;] [[-Bootable] &lt;Boolean&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

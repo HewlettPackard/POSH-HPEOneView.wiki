@@ -16,9 +16,9 @@ Create an Address Range.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -250,9 +250,9 @@ Create an Address Range.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -481,9 +481,9 @@ Create an Address Range.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

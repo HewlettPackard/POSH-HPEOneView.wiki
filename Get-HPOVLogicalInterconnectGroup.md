@@ -16,9 +16,9 @@ Retrieve Logical Interconnect Group resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVLogicalInterconnectGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-ExportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVLogicalInterconnectGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-ExportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVLogicalInterconnectGroup [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVLogicalInterconnectGroup [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -227,7 +227,7 @@ Retrieve Logical Interconnect Group resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVLogicalInterconnectGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVLogicalInterconnectGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -362,7 +362,7 @@ Retrieve Logical Interconnect Group resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVLogicalInterconnectGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVLogicalInterconnectGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

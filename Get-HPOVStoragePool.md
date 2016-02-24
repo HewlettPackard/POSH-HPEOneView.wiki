@@ -16,7 +16,7 @@ Retrieve Storage Pool resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStoragePool [[-PoolName] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStoragePool [[-PoolName] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -227,7 +227,7 @@ Retrieve Storage Pool resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStoragePool [[-poolName] &lt;String&gt;] [[-storageSystem] &lt;Object&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStoragePool [[-poolName] &lt;String&gt;] [[-storageSystem] &lt;Object&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -435,7 +435,7 @@ Retrieve Storage Pool resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStoragePool [[-poolName] &lt;String&gt;] [[-storageSystem] &lt;Object&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStoragePool [[-poolName] &lt;String&gt;] [[-storageSystem] &lt;Object&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

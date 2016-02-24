@@ -16,7 +16,7 @@ Get-HPOVApplianceGlobalSetting
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVApplianceGlobalSetting [[-name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVApplianceGlobalSetting [[-name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -131,7 +131,7 @@ Get-HPOVApplianceGlobalSetting
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVApplianceGlobalSetting [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVApplianceGlobalSetting [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -214,7 +214,7 @@ Get-HPOVApplianceGlobalSetting
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVApplianceGlobalSetting [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVApplianceGlobalSetting [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

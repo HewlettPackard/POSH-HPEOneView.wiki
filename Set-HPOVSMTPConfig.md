@@ -15,11 +15,11 @@ Configure appliance SMTP Reporting settings.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;String&gt; [[-SmtpServer] &lt;String&gt;] [[-SmtpPort] &lt;Int32&gt;] [[-Password] &lt;String&gt;] [[-alertEmailEnabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;String&gt; [[-SmtpServer] &lt;String&gt;] [[-SmtpPort] &lt;Int32&gt;] [[-Password] &lt;String&gt;] [[-alertEmailEnabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;String&gt; [[-SmtpServer] &lt;String&gt;] [[-SmtpPort] &lt;Int32&gt;] [[-Password] &lt;String&gt;] [[-alertEmailDisabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;String&gt; [[-SmtpServer] &lt;String&gt;] [[-SmtpPort] &lt;Int32&gt;] [[-Password] &lt;String&gt;] [[-alertEmailDisabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVSMTPConfig [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVSMTPConfig [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -283,9 +283,9 @@ Configure appliance SMTP Reporting settings.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;String&gt; [[-SmtpServer] &lt;String&gt;] [[-SmtpPort] &lt;Int32&gt;] [[-Password] &lt;String&gt;] [[-alertEmailEnabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;String&gt; [[-SmtpServer] &lt;String&gt;] [[-SmtpPort] &lt;Int32&gt;] [[-Password] &lt;String&gt;] [[-alertEmailEnabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;String&gt; [[-SmtpServer] &lt;String&gt;] [[-SmtpPort] &lt;Int32&gt;] [[-Password] &lt;String&gt;] [[-alertEmailDisabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;String&gt; [[-SmtpServer] &lt;String&gt;] [[-SmtpPort] &lt;Int32&gt;] [[-Password] &lt;String&gt;] [[-alertEmailDisabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

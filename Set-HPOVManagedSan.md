@@ -15,11 +15,11 @@ Enable or Disable Automated SAN Zoning.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVManagedSan [-ManagedSan] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [[-ZoningPolicy] &lt;String&gt;] [[-EnableAliasing] &lt;SwitchParameter&gt;] [[-InitiatorNameFormat] &lt;String&gt;] [[-TargetGroupNameFormat] &lt;String&gt;] [[-TargetNameFormat] &lt;String&gt;] [[-ZoneNameFormat] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVManagedSan [-ManagedSan] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [[-ZoningPolicy] &lt;String&gt;] [[-EnableAliasing] &lt;SwitchParameter&gt;] [[-InitiatorNameFormat] &lt;String&gt;] [[-TargetGroupNameFormat] &lt;String&gt;] [[-TargetNameFormat] &lt;String&gt;] [[-ZoneNameFormat] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVManagedSan [-ManagedSan] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [[-ZoningPolicy] &lt;String&gt;] [[-DisableAliasing] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVManagedSan [-ManagedSan] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [[-ZoningPolicy] &lt;String&gt;] [[-DisableAliasing] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVManagedSan [-ManagedSan] &lt;Object&gt; [[-DisableAutomatedZoning] &lt;SwitchParameter&gt;] [[-ZoningPolicy] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVManagedSan [-ManagedSan] &lt;Object&gt; [[-DisableAutomatedZoning] &lt;SwitchParameter&gt;] [[-ZoningPolicy] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -388,7 +388,7 @@ Wait for a task to start.
 
 #### SYNTAX
 
-	<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

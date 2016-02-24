@@ -16,7 +16,7 @@ Retreive Storage Volume Template Global Policy.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStorageVolumeTemplatePolicy [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageVolumeTemplatePolicy [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -115,7 +115,7 @@ Retreive Storage Volume Template Global Policy.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStorageVolumeTemplatePolicy  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageVolumeTemplatePolicy  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -205,7 +205,7 @@ Retreive Storage Volume Template Global Policy.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStorageVolumeTemplatePolicy  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageVolumeTemplatePolicy  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

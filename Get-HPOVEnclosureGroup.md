@@ -16,7 +16,7 @@ Retrieve Enclosure Group resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVEnclosureGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVEnclosureGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -173,7 +173,7 @@ Retrieve Enclosure Group resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVEnclosureGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVEnclosureGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -297,7 +297,7 @@ Retrieve Enclosure Group resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVEnclosureGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVEnclosureGroup [[-name] &lt;String&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

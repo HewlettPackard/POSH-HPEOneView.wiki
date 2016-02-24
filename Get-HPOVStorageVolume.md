@@ -16,7 +16,7 @@ Retrieve Storage Volume resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStorageVolume [[-VolumeName] &lt;String&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageVolume [[-VolumeName] &lt;String&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -182,7 +182,7 @@ Retrieve Storage Volume resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStorageVolume [[-VolumeName] &lt;String&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageVolume [[-VolumeName] &lt;String&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -345,7 +345,7 @@ Retrieve Storage Volume resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStorageVolume [[-VolumeName] &lt;String&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageVolume [[-VolumeName] &lt;String&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

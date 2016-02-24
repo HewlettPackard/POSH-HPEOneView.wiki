@@ -15,7 +15,7 @@ Helper function to retrieve the Connection Template for a specific Network Set o
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVNetworkSetCTInfo [-netsets] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVNetworkSetCTInfo [-netsets] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -103,7 +103,7 @@ Wait for a task to start.
 
 #### SYNTAX
 
-	<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

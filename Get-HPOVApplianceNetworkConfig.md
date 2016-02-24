@@ -16,7 +16,7 @@ Retrieves the configuration of the primary NIC of the appliance
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVApplianceNetworkConfig [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVApplianceNetworkConfig [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -166,7 +166,7 @@ Retrieves the configuration of the primary NIC of the appliance
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVApplianceNetworkConfig [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVApplianceNetworkConfig [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -290,7 +290,7 @@ Retrieves the configuration of the primary NIC of the appliance
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVApplianceNetworkConfig [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVApplianceNetworkConfig [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

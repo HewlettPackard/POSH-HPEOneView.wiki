@@ -14,9 +14,9 @@ Create QoS Configuration Object
 
 #### SYNTAX
 
-	<pre><code>New-HPOVQosConfig [[-ConfigType] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVQosConfig [[-ConfigType] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [[-UplinkClassificationType] &lt;String&gt;] [[-DownlinkClassificationType] &lt;String&gt;] [[-TrafficClassifiers] &lt;ArrayList&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVQosConfig [-ConfigType] &lt;String&gt; [[-UplinkClassificationType] &lt;String&gt;] [[-DownlinkClassificationType] &lt;String&gt;] [[-TrafficClassifiers] &lt;ArrayList&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

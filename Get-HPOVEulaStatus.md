@@ -16,7 +16,7 @@ Retrieve EULA status.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVEulaStatus [-Appliance] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVEulaStatus [-Appliance] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -100,7 +100,7 @@ Retrieve EULA status.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVEulaStatus [[-appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVEulaStatus [[-appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -184,7 +184,7 @@ Retrieve EULA status.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVEulaStatus [[-appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVEulaStatus [[-appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

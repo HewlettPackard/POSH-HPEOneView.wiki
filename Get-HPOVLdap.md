@@ -16,9 +16,9 @@ List Global Authentication Directory settings.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVLdap [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVLdap [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVLdap [-Export] &lt;SwitchParameter&gt; [-Save] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVLdap [-Export] &lt;SwitchParameter&gt; [-Save] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -187,9 +187,9 @@ List Global Authentication Directory settings.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVLdap [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVLdap [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVLdap [-Export] &lt;SwitchParameter&gt; [-Save] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVLdap [-Export] &lt;SwitchParameter&gt; [-Save] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -379,9 +379,9 @@ List configured LDAP or Active Directory configuration.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVLdap [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVLdap [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVLdap [-Export] &lt;SwitchParameter&gt; [-Save] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVLdap [-Export] &lt;SwitchParameter&gt; [-Save] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

@@ -16,9 +16,9 @@ Generate and download Support Dumps.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVSupportDump [[-Location] &lt;String&gt;] [-Type] &lt;String&gt; [[-Encrypted] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVSupportDump [[-Location] &lt;String&gt;] [-Type] &lt;String&gt; [[-Encrypted] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVSupportDump [[-Location] &lt;String&gt;] [-LogicalInterconnect] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVSupportDump [[-Location] &lt;String&gt;] [-LogicalInterconnect] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -256,9 +256,9 @@ Generate and download Support Dumps.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVSupportDump [-Location] &lt;String&gt; [-Type] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVSupportDump [-Location] &lt;String&gt; [-Type] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVSupportDump [-Location] &lt;String&gt; [-Type] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVSupportDump [-Location] &lt;String&gt; [-Type] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -426,9 +426,9 @@ Generate and download Support Dumps.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVSupportDump [-Location] &lt;String&gt; [-Type] &lt;String&gt; [[-Name] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVSupportDump [-Location] &lt;String&gt; [-Type] &lt;String&gt; [[-Name] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVSupportDump [-Location] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVSupportDump [-Location] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

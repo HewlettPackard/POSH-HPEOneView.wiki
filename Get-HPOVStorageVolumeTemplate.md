@@ -16,7 +16,7 @@ Retrieve Storage Volume Template (SVT) resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStorageVolumeTemplate [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageVolumeTemplate [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -146,7 +146,7 @@ Retrieve Storage Volume Template (SVT) resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStorageVolumeTemplate [[-templateName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageVolumeTemplate [[-templateName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -271,7 +271,7 @@ Retrieve Storage Volume Template (SVT) resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStorageVolumeTemplate [[-templateName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageVolumeTemplate [[-templateName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

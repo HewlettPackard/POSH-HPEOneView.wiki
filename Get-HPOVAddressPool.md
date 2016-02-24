@@ -16,7 +16,7 @@ Retrieve Address Pool information.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVAddressPool [[-Type] &lt;Array&gt;] [[-Ranges] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVAddressPool [[-Type] &lt;Array&gt;] [[-Ranges] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -207,7 +207,7 @@ Retrieve Address Pool information.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVAddressPool [[-Type] &lt;Array&gt;] [[-Ranges] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVAddressPool [[-Type] &lt;Array&gt;] [[-Ranges] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -366,7 +366,7 @@ Retrieve Address Pool information.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVAddressPool [[-Type] &lt;Array&gt;] [[-Ranges] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVAddressPool [[-Type] &lt;Array&gt;] [[-Ranges] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

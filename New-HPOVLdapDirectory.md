@@ -15,13 +15,13 @@ Add a new Directory for Authentication
 
 #### SYNTAX
 
-	<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [-AD] &lt;SwitchParameter&gt; [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVLdapDirectory [-Name] &lt;String&gt; [-AD] &lt;SwitchParameter&gt; [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [-OpenLDAP] &lt;SwitchParameter&gt; [-BaseDN] &lt;String&gt; [-UserAttribute] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVLdapDirectory [-Name] &lt;String&gt; [-OpenLDAP] &lt;SwitchParameter&gt; [-BaseDN] &lt;String&gt; [-UserAttribute] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVLdapDirectory [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVLdapDirectory [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVLdapDirectory [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVLdapDirectory [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -377,9 +377,9 @@ Add a new Directory for Authentication
 
 #### SYNTAX
 
-	<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [-AD] &lt;SwitchParameter&gt; [-RootDN] &lt;String&gt; [-SearchContext] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVLdapDirectory [-Name] &lt;String&gt; [-AD] &lt;SwitchParameter&gt; [-RootDN] &lt;String&gt; [-SearchContext] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [-LDAP] &lt;SwitchParameter&gt; [-RootDN] &lt;String&gt; [-SearchContext] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVLdapDirectory [-Name] &lt;String&gt; [-LDAP] &lt;SwitchParameter&gt; [-RootDN] &lt;String&gt; [-SearchContext] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

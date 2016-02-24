@@ -15,9 +15,9 @@ Display Interconnect Port Statistics.
 
 #### SYNTAX
 
-	<pre><code>Show-HPOVPortStatistics [[-Port] &lt;Object&gt;] [-Interconnect] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Show-HPOVPortStatistics [[-Port] &lt;Object&gt;] [-Interconnect] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Show-HPOVPortStatistics [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Show-HPOVPortStatistics [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -251,9 +251,9 @@ Display Interconnect Port Statistics.
 
 #### SYNTAX
 
-	<pre><code>Show-HPOVPortStatistics [[-port] &lt;Object&gt;] [-interconnect] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Show-HPOVPortStatistics [[-port] &lt;Object&gt;] [-interconnect] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Show-HPOVPortStatistics [-port] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Show-HPOVPortStatistics [-port] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

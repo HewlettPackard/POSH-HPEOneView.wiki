@@ -16,9 +16,9 @@ Get State Change Message Bus certificates.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVScmbCertificates [[-Location] &lt;String&gt;] [[-ConvertToPFx] &lt;SwitchParameter&gt;] [-Password] &lt;SecureString&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVScmbCertificates [[-Location] &lt;String&gt;] [[-ConvertToPFx] &lt;SwitchParameter&gt;] [-Password] &lt;SecureString&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVScmbCertificates [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVScmbCertificates [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -196,9 +196,9 @@ Get State Change Message Bus certificates.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt; [[-ConvertToPFx] &lt;SwitchParameter&gt;] [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVScmbCertificates [-Location] &lt;String&gt; [[-ConvertToPFx] &lt;SwitchParameter&gt;] [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVScmbCertificates [-Location] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -351,9 +351,9 @@ Get State Change Message Bus certificates.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt; [[-ConvertToPFx] &lt;SwitchParameter&gt;] [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVScmbCertificates [-Location] &lt;String&gt; [[-ConvertToPFx] &lt;SwitchParameter&gt;] [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVScmbCertificates [-Location] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

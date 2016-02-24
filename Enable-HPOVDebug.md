@@ -16,7 +16,7 @@ Enable specific appliance-level component debug logging.
 
 #### SYNTAX
 
-	<pre><code>Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -188,7 +188,7 @@ Enable specific appliance-level component debug logging.
 
 #### SYNTAX
 
-	<pre><code>Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -330,7 +330,7 @@ Enable specific appliance-level component debug logging.
 
 #### SYNTAX
 
-	<pre><code>Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

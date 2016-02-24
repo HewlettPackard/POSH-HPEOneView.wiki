@@ -16,9 +16,9 @@ Update/Refresh available Storage Systems
 
 #### SYNTAX
 
-	<pre><code>Update-HPOVStorageSystem [[-StorageSystem] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Update-HPOVStorageSystem [[-StorageSystem] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Update-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -151,9 +151,9 @@ Update/Refresh available Storage Systems
 
 #### SYNTAX
 
-	<pre><code>Update-HPOVStorageSystem [[-StorageSystem] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Update-HPOVStorageSystem [[-StorageSystem] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Update-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -286,9 +286,9 @@ Update/Refresh available Storage Systems
 
 #### SYNTAX
 
-	<pre><code>Update-HPOVStorageSystem [[-StorageSystem] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Update-HPOVStorageSystem [[-StorageSystem] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Update-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

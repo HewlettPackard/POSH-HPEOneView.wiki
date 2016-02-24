@@ -16,7 +16,7 @@ Clear-HPOVAlert
 
 #### SYNTAX
 
-	<pre><code>Clear-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Clear-HPOVAlert  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -99,7 +99,7 @@ Clear an alert.
 
 #### SYNTAX
 
-	<pre><code>Clear-HPOVAlert [-alertUri] &lt;String&gt; [[-cleared] &lt;Boolean&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Clear-HPOVAlert [-alertUri] &lt;String&gt; [[-cleared] &lt;Boolean&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -210,7 +210,7 @@ Clear an alert.
 
 #### SYNTAX
 
-	<pre><code>Clear-HPOVAlert [-alertUri] &lt;String&gt; [[-cleared] &lt;Boolean&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Clear-HPOVAlert [-alertUri] &lt;String&gt; [[-cleared] &lt;Boolean&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

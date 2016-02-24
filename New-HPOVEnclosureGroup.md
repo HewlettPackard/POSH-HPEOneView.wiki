@@ -16,9 +16,9 @@ Create an Enclosure Group.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>New-HPOVEnclosureGroup [-ApplianceConnection] &lt;Object&gt; [-ImportFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVEnclosureGroup [-ApplianceConnection] &lt;Object&gt; [-ImportFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -273,7 +273,7 @@ Create an Enclosure Group.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVEnclosureGroup [-name] &lt;String&gt; [-logicalInterconnectGroup] &lt;Object&gt; [[-interconnectBayMappingCount] &lt;String&gt;] [[-configurationScript] &lt;String&gt;] [[-stackingMode] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVEnclosureGroup [-name] &lt;String&gt; [-logicalInterconnectGroup] &lt;Object&gt; [[-interconnectBayMappingCount] &lt;String&gt;] [[-configurationScript] &lt;String&gt;] [[-stackingMode] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -471,7 +471,7 @@ Create an Enclosure Group.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVEnclosureGroup [-name] &lt;String&gt; [-logicalInterconnectGroup] &lt;Object&gt; [[-interconnectBayMappingCount] &lt;String&gt;] [[-configurationScript] &lt;String&gt;] [[-stackingMode] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVEnclosureGroup [-name] &lt;String&gt; [-logicalInterconnectGroup] &lt;Object&gt; [[-interconnectBayMappingCount] &lt;String&gt;] [[-configurationScript] &lt;String&gt;] [[-stackingMode] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

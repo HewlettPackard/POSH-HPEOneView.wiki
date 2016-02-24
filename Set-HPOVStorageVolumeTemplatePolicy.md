@@ -16,11 +16,11 @@ Set Storage Volume Template Global Policy
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVStorageVolumeTemplatePolicy [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVStorageVolumeTemplatePolicy [-Enable] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVStorageVolumeTemplatePolicy [-Enable] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVStorageVolumeTemplatePolicy [-Disable] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVStorageVolumeTemplatePolicy [-Disable] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -175,11 +175,11 @@ Set Storage Volume Template Global Policy
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVStorageVolumeTemplatePolicy  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVStorageVolumeTemplatePolicy  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVStorageVolumeTemplatePolicy [-Enable] &lt;SwitchParameter&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVStorageVolumeTemplatePolicy [-Enable] &lt;SwitchParameter&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVStorageVolumeTemplatePolicy [-Disable] &lt;SwitchParameter&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVStorageVolumeTemplatePolicy [-Disable] &lt;SwitchParameter&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -298,11 +298,11 @@ Set Storage Volume Template Global Policy
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVStorageVolumeTemplatePolicy  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVStorageVolumeTemplatePolicy  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVStorageVolumeTemplatePolicy [-Enable] &lt;SwitchParameter&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVStorageVolumeTemplatePolicy [-Enable] &lt;SwitchParameter&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVStorageVolumeTemplatePolicy [-Disable] &lt;SwitchParameter&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVStorageVolumeTemplatePolicy [-Disable] &lt;SwitchParameter&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

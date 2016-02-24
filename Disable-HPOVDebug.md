@@ -16,7 +16,7 @@ Disable specific appliance-level component debug logging.
 
 #### SYNTAX
 
-	<pre><code>Disable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Disable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -155,7 +155,7 @@ Disable specific appliance-level component debug logging.
 
 #### SYNTAX
 
-	<pre><code>Disable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Disable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -264,7 +264,7 @@ Disable specific appliance-level component debug logging.
 
 #### SYNTAX
 
-	<pre><code>Disable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Disable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

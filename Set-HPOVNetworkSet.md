@@ -16,7 +16,7 @@ Modify an existing network set.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVNetworkSet [-netSet] &lt;Object&gt; [[-name] &lt;String&gt;] [[-networks] &lt;Object&gt;] [[-untaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVNetworkSet [-netSet] &lt;Object&gt; [[-name] &lt;String&gt;] [[-networks] &lt;Object&gt;] [[-untaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -278,7 +278,7 @@ Modify an existing network set.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVNetworkSet [-netSet] &lt;Object&gt; [[-name] &lt;String&gt;] [[-networks] &lt;Object&gt;] [[-untaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVNetworkSet [-netSet] &lt;Object&gt; [[-name] &lt;String&gt;] [[-networks] &lt;Object&gt;] [[-untaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -511,7 +511,7 @@ Modify an existing network set.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVNetworkSet [-netSet] &lt;Object&gt; [[-name] &lt;String&gt;] [[-networks] &lt;Object&gt;] [[-untaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVNetworkSet [-netSet] &lt;Object&gt; [[-name] &lt;String&gt;] [[-networks] &lt;Object&gt;] [[-untaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

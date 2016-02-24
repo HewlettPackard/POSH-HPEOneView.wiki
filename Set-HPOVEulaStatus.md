@@ -16,7 +16,7 @@ Accept the EULA and set support access for the specified appliance.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVEulaStatus [-Appliance] &lt;String&gt; [-SupportAccess] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVEulaStatus [-Appliance] &lt;String&gt; [-SupportAccess] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -127,7 +127,7 @@ Accept the EULA and set support access for the specified appliance.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVEulaStatus [-supportAccess] &lt;String&gt; [[-appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVEulaStatus [-supportAccess] &lt;String&gt; [[-appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -240,7 +240,7 @@ Accept the EULA and set support access for the specified appliance.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVEulaStatus [-supportAccess] &lt;String&gt; [[-appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVEulaStatus [-supportAccess] &lt;String&gt; [[-appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

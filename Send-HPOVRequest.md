@@ -16,7 +16,7 @@ Sends a request to the management appliance
 
 #### SYNTAX
 
-	<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [[-method] &lt;String&gt;] [[-body] &lt;Object&gt;] [[-start] &lt;Int32&gt;] [[-count] &lt;Int32&gt;] [[-addHeader] &lt;Hashtable&gt;] [[-Hostname] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Send-HPOVRequest [-uri] &lt;String&gt; [[-method] &lt;String&gt;] [[-body] &lt;Object&gt;] [[-start] &lt;Int32&gt;] [[-count] &lt;Int32&gt;] [[-addHeader] &lt;Hashtable&gt;] [[-Hostname] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -305,7 +305,7 @@ Sends a request to the management appliance
 
 #### SYNTAX
 
-	<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [[-method] &lt;String&gt;] [[-body] &lt;Object&gt;] [[-start] &lt;Int32&gt;] [[-count] &lt;Int32&gt;] [[-addHeader] &lt;Hashtable&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Send-HPOVRequest [-uri] &lt;String&gt; [[-method] &lt;String&gt;] [[-body] &lt;Object&gt;] [[-start] &lt;Int32&gt;] [[-count] &lt;Int32&gt;] [[-addHeader] &lt;Hashtable&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -565,7 +565,7 @@ Sends a request to the management appliance
 
 #### SYNTAX
 
-	<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [[-method] &lt;String&gt;] [[-body] &lt;Object&gt;] [[-start] &lt;Int32&gt;] [[-count] &lt;Int32&gt;] [[-addHeader] &lt;Hashtable&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Send-HPOVRequest [-uri] &lt;String&gt; [[-method] &lt;String&gt;] [[-body] &lt;Object&gt;] [[-start] &lt;Int32&gt;] [[-count] &lt;Int32&gt;] [[-addHeader] &lt;Hashtable&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

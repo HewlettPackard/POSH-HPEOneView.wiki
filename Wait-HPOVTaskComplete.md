@@ -16,7 +16,7 @@ Wait for a task to complete.
 
 #### SYNTAX
 
-	<pre><code>Wait-HPOVTaskComplete [-Task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Wait-HPOVTaskComplete [-Task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -186,7 +186,7 @@ Wait for a task to complete.
 
 #### SYNTAX
 
-	<pre><code>Wait-HPOVTaskComplete [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Wait-HPOVTaskComplete [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -326,7 +326,7 @@ Wait for a task to complete.
 
 #### SYNTAX
 
-	<pre><code>Wait-HPOVTaskComplete [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Wait-HPOVTaskComplete [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

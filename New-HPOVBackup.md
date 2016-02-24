@@ -16,7 +16,7 @@ Generate and download appliance backup.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVBackup [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVBackup [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -133,7 +133,7 @@ Generate and download appliance backup.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVBackup [[-Location] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVBackup [[-Location] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -215,7 +215,7 @@ Generate and download appliance backup.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVBackup [-Location] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVBackup [-Location] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

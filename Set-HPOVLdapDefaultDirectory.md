@@ -15,7 +15,7 @@ Configure Authentication Directory default directory.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVLdapDefaultDirectory [-Directory] &lt;Object&gt; [[-DisableLocalLogin] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVLdapDefaultDirectory [-Directory] &lt;Object&gt; [[-DisableLocalLogin] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -220,7 +220,7 @@ Configure Authentication Directory default directory.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVLdapDefaultDirectory [-Directory] &lt;Object&gt; [[-DisableLocalLogin] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVLdapDefaultDirectory [-Directory] &lt;Object&gt; [[-DisableLocalLogin] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

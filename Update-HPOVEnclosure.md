@@ -16,9 +16,9 @@ Update or Refresh an enclosure.
 
 #### SYNTAX
 
-	<pre><code>Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-Refresh] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-Refresh] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -286,11 +286,11 @@ Update or Refresh an enclosure.
 
 #### SYNTAX
 
-	<pre><code>Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-Refresh] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-Refresh] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-UpdateFromEG] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-UpdateFromEG] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -513,11 +513,11 @@ Update or Refresh an enclosure.
 
 #### SYNTAX
 
-	<pre><code>Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-Refresh] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-Refresh] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-UpdateFromEG] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [-UpdateFromEG] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

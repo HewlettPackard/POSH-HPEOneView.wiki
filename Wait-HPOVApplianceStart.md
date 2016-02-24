@@ -16,7 +16,7 @@ Wait for Appliance services to start.
 
 #### SYNTAX
 
-	<pre><code>Wait-HPOVApplianceStart [-Hostname] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Wait-HPOVApplianceStart [-Hostname] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -111,7 +111,7 @@ Wait for Appliance services to start.
 
 #### SYNTAX
 
-	<pre><code>Wait-HPOVApplianceStart [[-Appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Wait-HPOVApplianceStart [[-Appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -206,7 +206,7 @@ Wait for Appliance services to start.
 
 #### SYNTAX
 
-	<pre><code>Wait-HPOVApplianceStart [[-Appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Wait-HPOVApplianceStart [[-Appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

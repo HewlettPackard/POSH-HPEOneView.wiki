@@ -15,7 +15,7 @@ Update SAN Manager configuration
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVSanManager [-Name] &lt;String&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVSanManager [-Name] &lt;String&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -220,7 +220,7 @@ Wait for a task to start.
 
 #### SYNTAX
 
-	<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

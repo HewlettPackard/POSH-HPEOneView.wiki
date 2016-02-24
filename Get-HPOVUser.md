@@ -16,7 +16,7 @@ Retrieve user account resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVUser [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVUser [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -145,7 +145,7 @@ Retrieve user account resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVUser [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVUser [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -269,7 +269,7 @@ Retrieve user account resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVUser [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVUser [[-Name] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

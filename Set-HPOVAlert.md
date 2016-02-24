@@ -16,9 +16,9 @@ Change status of an alert.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVAlert [-Alert] &lt;Object&gt; [[-AssignToUser] &lt;String&gt;] [[-Notes] &lt;String&gt;] [-Cleared] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVAlert [-Alert] &lt;Object&gt; [[-AssignToUser] &lt;String&gt;] [[-Notes] &lt;String&gt;] [-Cleared] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVAlert [-Alert] &lt;Object&gt; [[-AssignToUser] &lt;String&gt;] [[-Notes] &lt;String&gt;] [-Active] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVAlert [-Alert] &lt;Object&gt; [[-AssignToUser] &lt;String&gt;] [[-Notes] &lt;String&gt;] [-Active] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -252,9 +252,9 @@ Change status of an alert.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [[-cleared] &lt;SwitchParameter&gt;] [-active] &lt;SwitchParameter&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [[-cleared] &lt;SwitchParameter&gt;] [-active] &lt;SwitchParameter&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [-cleared] &lt;SwitchParameter&gt; [[-active] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [-cleared] &lt;SwitchParameter&gt; [[-active] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -431,9 +431,9 @@ Change status of an alert.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [[-cleared] &lt;SwitchParameter&gt;] [-active] &lt;SwitchParameter&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [[-cleared] &lt;SwitchParameter&gt;] [-active] &lt;SwitchParameter&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [-cleared] &lt;SwitchParameter&gt; [[-active] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVAlert [-alert] &lt;Object&gt; [[-notes] &lt;String&gt;] [-cleared] &lt;SwitchParameter&gt; [[-active] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

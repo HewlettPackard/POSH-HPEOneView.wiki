@@ -16,7 +16,7 @@ Import an appliance SSL Certificate.
 
 #### SYNTAX
 
-	<pre><code>Import-HPOVSslCertificate [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Import-HPOVSslCertificate [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -121,7 +121,7 @@ Import an appliance SSL Certificate.
 
 #### SYNTAX
 
-	<pre><code>Import-HPOVSslCertificate [[-Appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Import-HPOVSslCertificate [[-Appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -218,7 +218,7 @@ Import an appliance SSL Certificate.
 
 #### SYNTAX
 
-	<pre><code>Import-HPOVSslCertificate [[-Appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Import-HPOVSslCertificate [[-Appliance] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

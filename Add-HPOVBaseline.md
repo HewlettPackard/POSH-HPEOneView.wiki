@@ -15,7 +15,7 @@ Upload new SPP Baseline to appliance firmware repository.
 
 #### SYNTAX
 
-	<pre><code>Add-HPOVBaseline [-File] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVBaseline [-File] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -162,7 +162,7 @@ Upload new SPP Baseline to appliance firmware repository.
 
 #### SYNTAX
 
-	<pre><code>Add-HPOVBaseline [-sppFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVBaseline [-sppFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

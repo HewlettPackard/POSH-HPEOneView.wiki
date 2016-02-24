@@ -16,7 +16,7 @@ Display user logon sessions.
 
 #### SYNTAX
 
-	<pre><code>Show-HPOVUserSession  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Show-HPOVUserSession  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -101,7 +101,7 @@ Display user logon sessions.
 
 #### SYNTAX
 
-	<pre><code>Show-HPOVUserSession  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Show-HPOVUserSession  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -187,7 +187,7 @@ Display user logon sessions.
 
 #### SYNTAX
 
-	<pre><code>Show-HPOVUserSession  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Show-HPOVUserSession  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

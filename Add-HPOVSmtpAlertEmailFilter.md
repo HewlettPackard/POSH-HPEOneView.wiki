@@ -15,7 +15,7 @@ Add SMPT Email Alert Filter
 
 #### SYNTAX
 
-	<pre><code>Add-HPOVSmtpAlertEmailFilter [-filter] &lt;String&gt; [-Emails] &lt;Array&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVSmtpAlertEmailFilter [-filter] &lt;String&gt; [-Emails] &lt;Array&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -163,7 +163,7 @@ Add SMPT Email Alert Filter
 
 #### SYNTAX
 
-	<pre><code>Add-HPOVSmtpAlertEmailFilter [-filter] &lt;String&gt; [-Emails] &lt;Array&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVSmtpAlertEmailFilter [-filter] &lt;String&gt; [-Emails] &lt;Array&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

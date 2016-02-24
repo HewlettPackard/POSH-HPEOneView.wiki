@@ -15,7 +15,7 @@ Retrieve Server Profile Connections
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVProfileConnectionList [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVProfileConnectionList [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -104,7 +104,7 @@ Wait for a task to start.
 
 #### SYNTAX
 
-	<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

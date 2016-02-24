@@ -16,7 +16,7 @@ Retrieve Server Hardware Type resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVServerHardwareType [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVServerHardwareType [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -171,7 +171,7 @@ Retrieve Server Hardware Type resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVServerHardwareType [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVServerHardwareType [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -264,7 +264,7 @@ Retrieve Server Hardware Type resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVServerHardwareType [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVServerHardwareType [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

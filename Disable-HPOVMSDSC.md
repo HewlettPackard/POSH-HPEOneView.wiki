@@ -15,7 +15,7 @@ Disable Microsoft DSC Support
 
 #### SYNTAX
 
-	<pre><code>Disable-HPOVMSDSC  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Disable-HPOVMSDSC  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -99,7 +99,7 @@ Disable Microsoft DSC Support
 
 #### SYNTAX
 
-	<pre><code>Disable-HPOVMSDSC  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Disable-HPOVMSDSC  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

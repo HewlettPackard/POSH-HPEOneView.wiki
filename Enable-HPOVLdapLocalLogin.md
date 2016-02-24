@@ -15,7 +15,7 @@ Enable local authentication logins.
 
 #### SYNTAX
 
-	<pre><code>Enable-HPOVLdapLocalLogin [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Enable-HPOVLdapLocalLogin [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -167,7 +167,7 @@ Enable local authentication logins.
 
 #### SYNTAX
 
-	<pre><code>Enable-HPOVLdapLocalLogin  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Enable-HPOVLdapLocalLogin  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

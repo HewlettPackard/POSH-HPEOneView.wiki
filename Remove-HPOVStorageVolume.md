@@ -16,7 +16,7 @@ Remove a Storage Volume
 
 #### SYNTAX
 
-	<pre><code>Remove-HPOVStorageVolume [-StorageVolume] &lt;Object&gt; [[-ExportOnly] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVStorageVolume [-StorageVolume] &lt;Object&gt; [[-ExportOnly] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -234,7 +234,7 @@ Remove a Storage Volume
 
 #### SYNTAX
 
-	<pre><code>Remove-HPOVStorageVolume [-storageVolume] &lt;Object&gt; [[-exportOnly] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVStorageVolume [-storageVolume] &lt;Object&gt; [[-exportOnly] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -421,7 +421,7 @@ Remove a Storage Volume
 
 #### SYNTAX
 
-	<pre><code>Remove-HPOVStorageVolume [-storageVolume] &lt;Object&gt; [[-exportOnly] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVStorageVolume [-storageVolume] &lt;Object&gt; [[-exportOnly] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

@@ -16,7 +16,7 @@ Retrieve Power Device (iPDU) resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVPowerDevice [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVPowerDevice [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -141,7 +141,7 @@ Retrieve Power Device (iPDU) resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVPowerDevice [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVPowerDevice [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -232,7 +232,7 @@ Retrieve Power Device (iPDU) resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVPowerDevice [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVPowerDevice [[-name] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

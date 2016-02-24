@@ -16,9 +16,9 @@ Retrieve Storage System resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStorageSystem [[-SystemName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVStorageSystem [[-SystemName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -211,9 +211,9 @@ Retrieve Storage System resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStorageSystem [[-SystemName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVStorageSystem [[-SystemName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -406,9 +406,9 @@ Retrieve Storage System resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVStorageSystem [[-SystemName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVStorageSystem [[-SystemName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

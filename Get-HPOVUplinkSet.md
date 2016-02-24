@@ -16,9 +16,9 @@ Retreive Uplink Set resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVUplinkSet [[-Name] &lt;String&gt;] [[-LogicalInterconnect] &lt;Object&gt;] [[-report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVUplinkSet [[-Name] &lt;String&gt;] [[-LogicalInterconnect] &lt;Object&gt;] [[-report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVUplinkSet [[-LogicalInterconnect] &lt;Object&gt;] [[-type] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVUplinkSet [[-LogicalInterconnect] &lt;Object&gt;] [[-type] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -271,9 +271,9 @@ Retreive Uplink Set resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVUplinkSet [[-Name] &lt;String&gt;] [[-LogicalInterconnect] &lt;Object&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVUplinkSet [[-Name] &lt;String&gt;] [[-LogicalInterconnect] &lt;Object&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVUplinkSet [[-LogicalInterconnect] &lt;Object&gt;] [[-Type] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVUplinkSet [[-LogicalInterconnect] &lt;Object&gt;] [[-Type] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -470,9 +470,9 @@ Retreive Uplink Set resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVUplinkSet [[-name] &lt;String&gt;] [[-liName] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVUplinkSet [[-name] &lt;String&gt;] [[-liName] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Get-HPOVUplinkSet [[-liName] &lt;String&gt;] [[-type] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVUplinkSet [[-liName] &lt;String&gt;] [[-type] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

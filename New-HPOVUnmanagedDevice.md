@@ -16,7 +16,7 @@ Create an Unmanaged Device.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [[-Height] &lt;Int32&gt;] [-MaxPower] &lt;Int32&gt; [[-MacAddress] &lt;String&gt;] [[-IPV4Address] &lt;String&gt;] [[-IPV6Address] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [[-Height] &lt;Int32&gt;] [-MaxPower] &lt;Int32&gt; [[-MacAddress] &lt;String&gt;] [[-IPV4Address] &lt;String&gt;] [[-IPV6Address] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -299,7 +299,7 @@ Create an Unmanaged Device.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-model] &lt;String&gt; [-height] &lt;Int32&gt; [-maxPower] &lt;Int32&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-model] &lt;String&gt; [-height] &lt;Int32&gt; [-maxPower] &lt;Int32&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -471,7 +471,7 @@ Create an Unmanaged Device.
 
 #### SYNTAX
 
-	<pre><code>New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-model] &lt;String&gt; [-height] &lt;Int32&gt; [-maxPower] &lt;Int32&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-model] &lt;String&gt; [-height] &lt;Int32&gt; [-maxPower] &lt;Int32&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

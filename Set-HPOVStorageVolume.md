@@ -14,7 +14,7 @@ Modify an existing Storage Volume resource.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVStorageVolume [-sourceVolume] &lt;Object&gt; [[-volumeName] &lt;String&gt;] [[-description] &lt;String&gt;] [[-capacity] &lt;Int64&gt;] [[-shared] &lt;Boolean&gt;] [[-Permanent] &lt;Boolean&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVStorageVolume [-sourceVolume] &lt;Object&gt; [[-volumeName] &lt;String&gt;] [[-description] &lt;String&gt;] [[-capacity] &lt;Int64&gt;] [[-shared] &lt;Boolean&gt;] [[-Permanent] &lt;Boolean&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

@@ -15,7 +15,7 @@ Install signed private key.
 
 #### SYNTAX
 
-	<pre><code>Install-HPOVApplianceCertificate [-Certificate] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Install-HPOVApplianceCertificate [-Certificate] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -148,7 +148,7 @@ Install signed private key.
 
 #### SYNTAX
 
-	<pre><code>Install-HPOVApplianceCertificate [-Certificate] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Install-HPOVApplianceCertificate [-Certificate] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

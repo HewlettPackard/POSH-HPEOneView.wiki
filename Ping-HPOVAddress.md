@@ -14,7 +14,7 @@ Validate IP Connectivity to resources.
 
 #### SYNTAX
 
-	<pre><code>Ping-HPOVAddress [-Address] &lt;String&gt; [[-Packets] &lt;Int32&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Ping-HPOVAddress [-Address] &lt;String&gt; [[-Packets] &lt;Int32&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

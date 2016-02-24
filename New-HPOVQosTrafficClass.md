@@ -14,7 +14,7 @@ Create QoS Traffic Classifier Object
 
 #### SYNTAX
 
-	<pre><code>New-HPOVQosTrafficClass [[-Name] &lt;String&gt;] [[-MaxBandwidth] &lt;Int32&gt;] [[-BandwidthShare] &lt;String&gt;] [[-EgressDot1pValue] &lt;Int32&gt;] [[-IngressDot1pClassMapping] &lt;Array&gt;] [[-IngressDscpClassMapping] &lt;Array&gt;] [[-RealTime] &lt;SwitchParameter&gt;] [[-Enabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVQosTrafficClass [[-Name] &lt;String&gt;] [[-MaxBandwidth] &lt;Int32&gt;] [[-BandwidthShare] &lt;String&gt;] [[-EgressDot1pValue] &lt;Int32&gt;] [[-IngressDot1pClassMapping] &lt;Array&gt;] [[-IngressDscpClassMapping] &lt;Array&gt;] [[-RealTime] &lt;SwitchParameter&gt;] [[-Enabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

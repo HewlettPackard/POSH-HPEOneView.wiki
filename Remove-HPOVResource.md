@@ -16,7 +16,7 @@ Remove existing resource(s).
 
 #### SYNTAX
 
-	<pre><code>Remove-HPOVResource [-Resource] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVResource [-Resource] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -178,9 +178,9 @@ Remove existing resource(s).
 
 #### SYNTAX
 
-	<pre><code>Remove-HPOVResource [-nameOruri] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Remove-HPOVResource [-nameOruri] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Remove-HPOVResource [-resource] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVResource [-resource] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -344,9 +344,9 @@ Remove existing resource(s).
 
 #### SYNTAX
 
-	<pre><code>Remove-HPOVResource [-nameOruri] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Remove-HPOVResource [-nameOruri] &lt;String&gt; [[-force] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Remove-HPOVResource [-resource] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVResource [-resource] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

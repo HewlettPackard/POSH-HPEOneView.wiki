@@ -16,7 +16,7 @@ Get Unmanaged Devices.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVUnmanagedDevice [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVUnmanagedDevice [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -161,7 +161,7 @@ Get Unmanaged Devices.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVUnmanagedDevice [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVUnmanagedDevice [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -276,7 +276,7 @@ Get Unmanaged Devices.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVUnmanagedDevice [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVUnmanagedDevice [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

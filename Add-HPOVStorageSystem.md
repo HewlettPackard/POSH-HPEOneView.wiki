@@ -16,7 +16,7 @@ Import a supported Storage System
 
 #### SYNTAX
 
-	<pre><code>Add-HPOVStorageSystem [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-Domain] &lt;String&gt;] [[-Ports] &lt;PSObject&gt;] [[-PortGroups] &lt;PSObject&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVStorageSystem [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-Domain] &lt;String&gt;] [[-Ports] &lt;PSObject&gt;] [[-PortGroups] &lt;PSObject&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -294,7 +294,7 @@ Import a supported Storage System
 
 #### SYNTAX
 
-	<pre><code>Add-HPOVStorageSystem [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-Domain] &lt;String&gt;] [[-Ports] &lt;Hashtable&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVStorageSystem [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-Domain] &lt;String&gt;] [[-Ports] &lt;Hashtable&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -506,7 +506,7 @@ Import a supported Storage System
 
 #### SYNTAX
 
-	<pre><code>Add-HPOVStorageSystem [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-Domain] &lt;String&gt;] [[-Ports] &lt;Hashtable&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVStorageSystem [-hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [[-Domain] &lt;String&gt;] [[-Ports] &lt;Hashtable&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

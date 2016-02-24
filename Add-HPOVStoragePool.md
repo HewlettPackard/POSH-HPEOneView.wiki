@@ -16,7 +16,7 @@ Add managed Storage Pools.
 
 #### SYNTAX
 
-	<pre><code>Add-HPOVStoragePool [-StorageSystem] &lt;Object&gt; [-PoolName] &lt;Array&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVStoragePool [-StorageSystem] &lt;Object&gt; [-PoolName] &lt;Array&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -177,7 +177,7 @@ Add managed Storage Pools.
 
 #### SYNTAX
 
-	<pre><code>Add-HPOVStoragePool [-StorageSystem] &lt;Object&gt; [-poolName] &lt;Array&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVStoragePool [-StorageSystem] &lt;Object&gt; [-poolName] &lt;Array&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -306,7 +306,7 @@ Add managed Storage Pools.
 
 #### SYNTAX
 
-	<pre><code>Add-HPOVStoragePool [-StorageSystem] &lt;Object&gt; [-poolName] &lt;Array&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVStoragePool [-StorageSystem] &lt;Object&gt; [-poolName] &lt;Array&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

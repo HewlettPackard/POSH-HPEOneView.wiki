@@ -16,7 +16,7 @@ Get role of user.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVRole  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVRole  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -101,7 +101,7 @@ Get role of user.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVRole [-Name] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVRole [-Name] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -189,7 +189,7 @@ Get role of user.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVRole [-Name] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVRole [-Name] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

@@ -16,11 +16,11 @@ Modify an existing network.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVNetwork [-Network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-Smartlink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVNetwork [-Network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-Smartlink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVNetwork [-Network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVNetwork [-Network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVNetwork [[-TypicalBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVNetwork [[-TypicalBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -466,9 +466,9 @@ Modify an existing network.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVNetwork [-network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-prefix] &lt;String&gt;] [[-suffix] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVNetwork [-network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-prefix] &lt;String&gt;] [[-suffix] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVNetwork [-network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-prefix] &lt;String&gt;] [[-suffix] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-managedSan] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVNetwork [-network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-prefix] &lt;String&gt;] [[-suffix] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-managedSan] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -879,9 +879,9 @@ Modify an existing network.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVNetwork [-network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVNetwork [-network] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-smartLink] &lt;Boolean&gt;] [[-privateNetwork] &lt;Boolean&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVNetwork [[-Name] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-managedSan] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVNetwork [[-Name] &lt;String&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-linkStabilityTime] &lt;Int32&gt;] [[-autoLoginRedistribution] &lt;Boolean&gt;] [[-managedSan] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

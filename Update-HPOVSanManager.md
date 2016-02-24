@@ -16,7 +16,7 @@ Refresh SAN Manager and it's configuration.
 
 #### SYNTAX
 
-	<pre><code>Update-HPOVSanManager [-SANManager] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVSanManager [-SANManager] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -146,7 +146,7 @@ Refresh SAN Manager and it's configuration.
 
 #### SYNTAX
 
-	<pre><code>Update-HPOVSanManager [-SANManager] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVSanManager [-SANManager] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -244,7 +244,7 @@ Refresh SAN Manager and it's configuration.
 
 #### SYNTAX
 
-	<pre><code>Update-HPOVSanManager [-SANManager] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVSanManager [-SANManager] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

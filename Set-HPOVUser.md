@@ -16,9 +16,9 @@ Modify an existing user account.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVUser [-UserName] &lt;String&gt; [[-Password] &lt;String&gt;] [[-FullName] &lt;String&gt;] [[-Roles] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVUser [-UserName] &lt;String&gt; [[-Password] &lt;String&gt;] [[-FullName] &lt;String&gt;] [[-Roles] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-	<pre><code>Set-HPOVUser [-UserObject] &lt;Object&gt; [[-Password] &lt;String&gt;] [[-FullName] &lt;String&gt;] [[-Roles] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVUser [-UserObject] &lt;Object&gt; [[-Password] &lt;String&gt;] [[-FullName] &lt;String&gt;] [[-Roles] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -397,7 +397,7 @@ Modify an existing user account.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVUser [-userName] &lt;String&gt; [[-password] &lt;String&gt;] [[-fullName] &lt;String&gt;] [[-roles] &lt;Array&gt;] [[-emailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;] [[-disabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVUser [-userName] &lt;String&gt; [[-password] &lt;String&gt;] [[-fullName] &lt;String&gt;] [[-roles] &lt;Array&gt;] [[-emailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;] [[-disabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -719,7 +719,7 @@ Modify an existing user account.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVUser [-userName] &lt;String&gt; [[-password] &lt;String&gt;] [[-fullName] &lt;String&gt;] [[-roles] &lt;Array&gt;] [[-emailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;] [[-disabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVUser [-userName] &lt;String&gt; [[-password] &lt;String&gt;] [[-fullName] &lt;String&gt;] [[-roles] &lt;Array&gt;] [[-emailAddress] &lt;String&gt;] [[-officePhone] &lt;String&gt;] [[-mobilePhone] &lt;String&gt;] [[-enabled] &lt;SwitchParameter&gt;] [[-disabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

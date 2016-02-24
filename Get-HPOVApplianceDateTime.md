@@ -14,7 +14,7 @@ Get Appliance Date/Time Configuration.
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVApplianceDateTime [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVApplianceDateTime [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

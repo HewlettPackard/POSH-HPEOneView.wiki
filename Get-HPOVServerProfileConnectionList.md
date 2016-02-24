@@ -14,7 +14,7 @@ Retrieve Server Profile Connections
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVServerProfileConnectionList [[-name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVServerProfileConnectionList [[-name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

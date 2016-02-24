@@ -15,7 +15,7 @@ Display HP OneView appliance connected to.
 
 #### SYNTAX
 
-	<pre><code>Show-HPOVAppliance  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Show-HPOVAppliance  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -101,7 +101,7 @@ Wait for a task to start.
 
 #### SYNTAX
 
-	<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-timeout] &lt;TimeSpan&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

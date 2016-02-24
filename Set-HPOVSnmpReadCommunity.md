@@ -16,7 +16,7 @@ Set SNMP Read Community.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVSnmpReadCommunity [-name] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVSnmpReadCommunity [-name] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -130,7 +130,7 @@ Set SNMP Read Community.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVSnmpReadCommunity [-name] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVSnmpReadCommunity [-name] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -212,7 +212,7 @@ Set SNMP Read Community.
 
 #### SYNTAX
 
-	<pre><code>Set-HPOVSnmpReadCommunity [-name] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVSnmpReadCommunity [-name] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 

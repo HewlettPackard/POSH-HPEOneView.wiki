@@ -16,7 +16,7 @@ Retrieve SAN Manager resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVSanManager [[-SanManager] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVSanManager [[-SanManager] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -137,7 +137,7 @@ Retrieve SAN Manager resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVSanManager [[-SanManager] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVSanManager [[-SanManager] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -265,7 +265,7 @@ Retrieve SAN Manager resource(s).
 
 #### SYNTAX
 
-	<pre><code>Get-HPOVSanManager [[-SanManager] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVSanManager [[-SanManager] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
