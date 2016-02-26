@@ -20,7 +20,7 @@ Restart an HPE OneView appliance.
 
 #### DESCRIPTION
 
-This cmdlet will allow the administrator to restart/reboot the appliance.  Restarting the appliance will cause all users to be disconnected and all ongoing tasks to be interrupted.
+This Cmdlet will allow the administrator to restart/reboot the appliance.  Restarting the appliance will cause all users to be disconnected and all ongoing tasks to be interrupted.
 
 Only the Infrastructure (Full) Administrator may restart the appliance.
 

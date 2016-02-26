@@ -22,7 +22,7 @@ Create new Logical Interconnect Group.
 
 #### DESCRIPTION
 
-This cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1 and 2 are required, and need to be identical.
+This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1 and 2 are required, and need to be identical.
 
 #### PARAMETERS
 
@@ -384,7 +384,7 @@ This cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 
 	Aliases [-qos, -QosConfig] 
 
- A collection of QOS configurations that are created using the New-HPOVQosConfig helper CMDLET. 
+ A collection of QOS configurations that are created using the New-HPOVQosConfig helper Cmdlet. 
 
 
 <table>

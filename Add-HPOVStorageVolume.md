@@ -22,7 +22,7 @@ Import an existing Storage Volume resource.
 
 #### DESCRIPTION
 
-This cmdlet will help add an existing storage volume that was provisioned on the Storage System.  The volume should not be exported or assigned to a server or groups of servers.  The Storage Volume also must reside in the Managed Domain of the Stroage System that the appliance managed.  The Storage Volume's WWN will be needed.
+This Cmdlet will help add an existing storage volume that was provisioned on the Storage System.  The volume should not be exported or assigned to a server or groups of servers.  The Storage Volume also must reside in the Managed Domain of the Stroage System that the appliance managed.  The Storage Volume's WWN will be needed.
 
 #### PARAMETERS
 
@@ -246,6 +246,10 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 * [New-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolume) 
 * [Set-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVStorageVolume) 
 * [Remove-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStorageVolume) 
+* [Get-HPOVStorageVolumeSnapshot] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolumeSnapshot) 
+* [New-HPOVStorageVolumeSnapshot] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolumeSnapshot) 
+* [Remove-HPOVStorageVolumeSnapshot] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStorageVolumeSnapshot) 
+* [ConvertTo-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/ConvertTo-HPOVStorageVolume) 
 * [Get-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolumeTemplate) 
 * [New-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolumeTemplate) 
 * [Get-HPOVStorageVolumeTemplatePolicy] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolumeTemplatePolicy) 

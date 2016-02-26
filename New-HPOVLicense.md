@@ -22,7 +22,7 @@ Install license on the appliance
 
 #### DESCRIPTION
 
-This cmdlet will install licenses on the appliance.
+This Cmdlet will install licenses on the appliance.
 
 #### PARAMETERS
 

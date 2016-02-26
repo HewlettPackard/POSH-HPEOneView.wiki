@@ -24,7 +24,7 @@ Create volume attachment object for a server profile.
 
 #### DESCRIPTION
 
-A helper CMDLET to assist with attaching Storage Volumes when creating (New-HPOVServerProfile) a server profile.  The returned resource will contain a volume storage PowerShell resource to attach to a Server Profile.
+A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOVServerProfile) a server profile.  The returned resource will contain a volume storage PowerShell resource to attach to a Server Profile.
 
 #### PARAMETERS
 
@@ -455,21 +455,21 @@ Create a Volume Attach object that maps to the 'Volume1' storage volume with an 
 PS C:\> $attachVolume = Get-HPOVStorageVolume Volume1 | New-HPOVServerProfileAttachVolume -volumeid 1
 
 </pre>
-Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume cmdlet, and pipe the resource object to the Get-HPOVServerProfileAttachVolume cmdlet.
+Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume Cmdlet, and pipe the resource object to the Get-HPOVServerProfileAttachVolume Cmdlet.
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $attachVolume = Get-HPOVStorageVolume Volume1 | New-HPOVServerProfileAttachVolume -volumeid 1 -lunidtype manual -lunid 1
 
 </pre>
-Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume cmdlet, and pipe the resource object to the Get-HPOVServerProfileAttachVolume cmdlet, providing a manual Host LUN ID.
+Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume Cmdlet, and pipe the resource object to the Get-HPOVServerProfileAttachVolume Cmdlet, providing a manual Host LUN ID.
  
 <pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> $attachVolume = New-HPOVStorageVolume Volume1 | Get-HPOVServerProfileAttachVolume -volumeid 1 -lunidtype manual -lunid 1 -evenpathdisabled
 
 </pre>
-Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume cmdlet, and pipe the resource object to the Get-HPOVServerProfileAttachVolume cmdlet, providing a manual Host LUN ID and disabling FC Even Path.
+Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume Cmdlet, and pipe the resource object to the Get-HPOVServerProfileAttachVolume Cmdlet, providing a manual Host LUN ID and disabling FC Even Path.
  
 <pre>-------------------------- EXAMPLE 5 --------------------------
         
@@ -479,7 +479,7 @@ PS C:\> $attachVolumes = @($volume1,$volume2)
 
 
 </pre>
-Get the 'Volume1' and 'SharedVolume1' Storage Volumes via the Get-HPOVStorageVolume cmdlet, and pipe the resource objects to the Get-HPOVServerProfileAttachVolume cmdlet, saving to $attachVolumes array.
+Get the 'Volume1' and 'SharedVolume1' Storage Volumes via the Get-HPOVStorageVolume Cmdlet, and pipe the resource objects to the Get-HPOVServerProfileAttachVolume Cmdlet, saving to $attachVolumes array.
  
 <pre>-------------------------- EXAMPLE 6 --------------------------
         

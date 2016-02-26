@@ -20,7 +20,7 @@ Remove a SAN Manager.
 
 #### DESCRIPTION
 
-This cmdlet is used to remove the specified SAN Manager from the appliance.  Before removing a SAN Manager, the Managed SAN resource must be removed from any configured FC or FCoE Network resources.
+This Cmdlet is used to remove the specified SAN Manager from the appliance.  Before removing a SAN Manager, the Managed SAN resource must be removed from any configured FC or FCoE Network resources.
 
 #### PARAMETERS
 

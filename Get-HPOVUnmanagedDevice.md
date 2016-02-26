@@ -20,7 +20,7 @@ Get Unmanaged Devices.
 
 #### DESCRIPTION
 
-HPE OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  This cmdlet will retrieve all or a specified Unmanaged Device.  A report switch is provided to display the output in an easier to read format.
+HPE OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  This Cmdlet will retrieve all or a specified Unmanaged Device.  A report switch is provided to display the output in an easier to read format.
 
 #### PARAMETERS
 
@@ -54,7 +54,7 @@ HPE OneView provides administrators with the capability to define unmanaged devi
 
 `-List [<SwitchParameter>]`
 
-	Deprecated parameter.  CMDLET now defaults to Format-Table output. 
+	Deprecated parameter.  Cmdlet now defaults to Format-Table output. 
 
 
 <table>
@@ -116,7 +116,7 @@ HPE OneView provides administrators with the capability to define unmanaged devi
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS

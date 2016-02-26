@@ -20,7 +20,7 @@ Update existing resource(s).
 
 #### DESCRIPTION
 
-This CMDLET will assist the user to update an existing resource.  The resource should first be retrieved with a 'Get-HPOV[resourcename]' CMDLET.  The PowerShell resource may then be modified, followed by this 'Set-HPOVResource' cmdlet.
+This Cmdlet will assist the user to update an existing resource.  The resource should first be retrieved with a 'Get-HPOV[resourcename]' Cmdlet.  The PowerShell resource may then be modified, followed by this 'Set-HPOVResource' Cmdlet.
 
 #### PARAMETERS
 
@@ -115,7 +115,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 _**System.Management.Automation.PSCustomObject**_
- <p> Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET CMDLET.
+ <p> Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET Cmdlet.
  <p>
 
 #### OUTPUTS

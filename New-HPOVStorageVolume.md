@@ -22,7 +22,7 @@ Create a Storage Volume resource.
 
 #### DESCRIPTION
 
-This cmdlet will help create a Storage Volume resource on a managed Storage System.  The volume can be created by specifying the Storage Pool or an existing Storage Volume Template.  When the Storage Pool name is not unique, you can either use the -StorageSystem parameter, or pass via the pipeline the Storage Pool from Get-HPOVStoragePool.
+This Cmdlet will help create a Storage Volume resource on a managed Storage System.  The volume can be created by specifying the Storage Pool or an existing Storage Volume Template.  When the Storage Pool name is not unique, you can either use the -StorageSystem parameter, or pass via the pipeline the Storage Pool from Get-HPOVStoragePool.
 
 If the Storage Volume Template Global Policy is enabled, a valid Storage Volume Template must be provided.
 
@@ -308,6 +308,10 @@ _**>HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObjec
 * [Add-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStorageVolume) 
 * [Set-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVStorageVolume) 
 * [Remove-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStorageVolume) 
+* [Get-HPOVStorageVolumeSnapshot] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolumeSnapshot) 
+* [New-HPOVStorageVolumeSnapshot] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolumeSnapshot) 
+* [Remove-HPOVStorageVolumeSnapshot] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStorageVolumeSnapshot) 
+* [ConvertTo-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/ConvertTo-HPOVStorageVolume) 
 * [Get-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolumeTemplate) 
 * [New-HPOVStorageVolumeTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStorageVolumeTemplate) 
 * [Get-HPOVStorageVolumeTemplatePolicy] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStorageVolumeTemplatePolicy) 
@@ -320,7 +324,7 @@ _**>HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObjec
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> New-HPOVStorageVolume -name TestVol1 -PoolName PoolR1 -Size 60
+PS C:\> New-HPOVStorageVolume -name TestVol1 -PoolName PoolR1 -Size
 
 </pre>
 Create a 60GB private, thin provisioned volume named 'TestVol1' from the 'PoolR1' Storage Pool.
@@ -350,6 +354,7 @@ Create a 60GB private, thin provisioned volume named 'TestVol1' from the 'PoolR1
         
 PS C:\> $svt = Get-HPOVStorageVolumeTemplate SVT_120GB_R5
 PS C:\> $New-HPOVStorageVolume testvol3 -volumetemplate $svt -capacity 90 | Wait-HPOVTaskComplete
+
 
 </pre>
 Create a 90GB volume named 'TestVol1', using the 'SVT_120GB_R5' Storage Volume Template, then wait for volume to be provisioned.

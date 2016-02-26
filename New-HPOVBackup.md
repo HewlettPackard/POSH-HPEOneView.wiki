@@ -20,7 +20,7 @@ Generate and download appliance backup.
 
 #### DESCRIPTION
 
-Use this cmdlet to generate and download an appliance configuration backup file for backup purposes.  The backup file does not contain user account passwords.  The backup file is not meant to restore to other appliance for quick provisioning, as it is an encrypted TAR GZIP file.
+Use this Cmdlet to generate and download an appliance configuration backup file for backup purposes.  The backup file does not contain user account passwords.  The backup file is not meant to restore to other appliance for quick provisioning, as it is an encrypted TAR GZIP file.
 
 #### PARAMETERS
 
@@ -92,7 +92,7 @@ Use this cmdlet to generate and download an appliance configuration backup file 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS

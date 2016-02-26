@@ -68,12 +68,12 @@ When the appliance successfully starts, this function will return.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS
 _**Write-Progress**_
- <p> The Write-Progress cmdlet is used to display the startup progress.
+ <p> The Write-Progress Cmdlet is used to display the startup progress.
  <p>
 #### RELATED LINKS
 

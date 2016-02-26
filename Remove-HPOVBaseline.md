@@ -18,7 +18,7 @@ Delete a Baseline from an appliance repository.
 
 #### DESCRIPTION
 
-This cmdlet provides the ability to remove one or more SPP Baselines from one or more appliances.
+This Cmdlet provides the ability to remove one or more SPP Baselines from one or more appliances.
 
 #### PARAMETERS
 
@@ -170,7 +170,7 @@ This cmdlet provides the ability to remove one or more SPP Baselines from one or
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS

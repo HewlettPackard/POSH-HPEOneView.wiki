@@ -19,7 +19,7 @@ Disable Microsoft DSC Support
 
 #### DESCRIPTION
 
-Using this cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
+Using this Cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
 
 Use Enable-HPOVMsDSC to enable support.
 
@@ -58,7 +58,7 @@ Use Enable-HPOVMsDSC to enable support.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None. You cannot pipe objects to this cmdlet.**_
+_**None. You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS

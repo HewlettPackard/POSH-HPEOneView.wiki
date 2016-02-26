@@ -19,7 +19,7 @@ Retrieve Address Pool Range information.
 
 #### DESCRIPTION
 
-This CMDLET will display a specific Address Pool Range.
+This Cmdlet will display a specific Address Pool Range.
 
 #### PARAMETERS
 

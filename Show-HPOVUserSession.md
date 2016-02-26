@@ -20,7 +20,7 @@ Display user logon sessions.
 
 #### DESCRIPTION
 
-This cmdlet is decprecated as of v2.0.  Please use the $ConnectedSessions Global variable for appliance session information.
+This Cmdlet is decprecated as of v2.0.  Please use the $ConnectedSessions Global variable for appliance session information.
 
 #### PARAMETERS
 

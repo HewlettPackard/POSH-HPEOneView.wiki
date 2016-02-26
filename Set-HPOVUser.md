@@ -22,7 +22,7 @@ Modify an existing user account.
 
 #### DESCRIPTION
 
-Modify or update an existing local user account on the management appliance.  This cmdlet will not update the password or roles of the currently logged in user account.  To update your HPE OneView appliance local account's password, please use the Set-HPOVUserPassword cmdlet.
+Modify or update an existing local user account on the management appliance.  This Cmdlet will not update the password or roles of the currently logged in user account.  To update your HPE OneView appliance local account's password, please use the Set-HPOVUserPassword Cmdlet.
 
 #### PARAMETERS
 
@@ -342,7 +342,7 @@ Modify or update an existing local user account on the management appliance.  Th
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None. You cannot pipe objects to this cmdlet.**_
+_**None. You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS

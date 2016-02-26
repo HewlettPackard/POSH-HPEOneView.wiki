@@ -22,7 +22,7 @@ Update/Refresh available Storage Systems
 
 #### DESCRIPTION
 
-This cmdlet will update or refresh all or a specific storage system configured on the HPE OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.
+This Cmdlet will update or refresh all or a specific storage system configured on the HPE OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.
 
 #### PARAMETERS
 

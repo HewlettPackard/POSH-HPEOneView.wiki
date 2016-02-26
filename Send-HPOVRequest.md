@@ -20,7 +20,7 @@ Sends a request to the management appliance
 
 #### DESCRIPTION
 
-Receives the request input, properly constructs and formats the request header and body and sends the request to the management appliance.  This is the main cmdlet that interacts with the appliance.
+Receives the request input, properly constructs and formats the request header and body and sends the request to the management appliance.  This is the main Cmdlet that interacts with the appliance.
 
 The message body can contain valid JSON data, with the correct URI and accepted HTTP method accepted by the target resource manager.  Please see the on-appliance Resource Model for more information (https://[appliance_IP]/help/cic/en/content/images/api/.)
 
@@ -235,7 +235,7 @@ The message body can contain valid JSON data, with the correct URI and accepted 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None. You cannot pipe objects to this cmdlet.**_
+_**None. You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS

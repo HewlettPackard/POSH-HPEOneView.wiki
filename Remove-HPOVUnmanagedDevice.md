@@ -19,7 +19,7 @@ Remove an Unmanaged Device.
 
 #### DESCRIPTION
 
-Use this cmdlet to remove an Unmanaged Device from the appliance.
+Use this Cmdlet to remove an Unmanaged Device from the appliance.
 
 #### PARAMETERS
 

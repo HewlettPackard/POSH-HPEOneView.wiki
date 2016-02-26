@@ -22,7 +22,7 @@ Retrieve Server Profile Template resource(s).
 
 #### DESCRIPTION
 
-This cmdlet will obtain a collection of Server Profile Template resources, or a specific Server Profile Template with the specified name. It 
+This Cmdlet will obtain a collection of Server Profile Template resources, or a specific Server Profile Template with the specified name. It 
 returns all aspects of the Server Profile Template.
     
 This will also provide the ability to export Server Profile Template objects to their own JSON encoded file.  All appliance unique properties (minus the Server Hardware Type, Enclosure Group, and Connection Network assignment) are removed.  Connection layout, assigned addresses, networks, bandwidth, BIOS, Boot Order, Firmware settings will all be retained.  Assigned Address types will change from Virtual to UserDefined in order to retain their assignment.

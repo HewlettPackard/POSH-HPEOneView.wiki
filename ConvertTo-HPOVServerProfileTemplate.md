@@ -18,7 +18,7 @@ Create a Server Profile Template from Server Profile.
 
 #### DESCRIPTION
 
-This CMDLET will allow the user to 'clone' or create a Server Profile Template from an existing Server Profile object.  Not all Server Profile features will be converted to a Server Profile Template.  For instance, the following features are not supported with a Server Profile Template:
+This Cmdlet will allow the user to 'clone' or create a Server Profile Template from an existing Server Profile object.  Not all Server Profile features will be converted to a Server Profile Template.  For instance, the following features are not supported with a Server Profile Template:
 
 	* Import existing local Smart Array Logical Disk configuration
 	* Attach SAN Storage Volumes must be assigned a unique LUN ID

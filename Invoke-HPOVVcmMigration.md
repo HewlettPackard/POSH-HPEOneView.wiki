@@ -24,7 +24,7 @@ Migrate Virtual Connect Manager to HP OneView.
 #### DESCRIPTION
 
 This function is used to migrate an existing Virtual Connect Manager configuration to HP OneView.  If an enclosure was added to an 
-HP OneView appliance as Monitor-Only, then you must first remove the enclosure from the appliance, and then use this cmdlet to 
+HP OneView appliance as Monitor-Only, then you must first remove the enclosure from the appliance, and then use this Cmdlet to 
 migrate the enclosure.
     
 Using the -VCEMCMS, -VCEMUser and -VCEMPassword parameters, the targeted Virtual Connect Domain can be removed from a Virual Connect 
@@ -366,7 +366,7 @@ information about migration and other planning resources.
 
 `-NoWait [<SwitchParameter>]`
 
-	OPTIONAL. Do not wait on the migration task to complete. If omitted, the cmdlet will monitor the task to completion before  
+	OPTIONAL. Do not wait on the migration task to complete. If omitted, the Cmdlet will monitor the task to completion before  
 
  returning control to the caller. 
 

@@ -20,7 +20,7 @@ Get role of user.
 
 #### DESCRIPTION
 
-Deprecated cmdlet as of v2.0.  Please use the Get-HPOVUser CMDLET to retrieve User Roles.
+Deprecated Cmdlet as of v2.0.  Please use the Get-HPOVUser Cmdlet to retrieve User Roles.
 
 #### PARAMETERS
 

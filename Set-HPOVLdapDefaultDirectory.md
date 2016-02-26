@@ -19,7 +19,7 @@ Configure Authentication Directory default directory.
 
 #### DESCRIPTION
 
-Use this cmdlet to set the default Authentication Directory on the appliance.  Use Get-HPOVLdapDirectory to pass in the directory to configure as the default.  Once the Default Directory is set, the CMDLET will configure a Registry Key (HKCU:\Software\Hewlett-Packard\HPOneView) called "AuthProvider#{ApplianceConnectionName}".  The Library will read this value upon load and use it as the default value for the -AuthDirectory parameter in Connect-HPOVMgmt.
+Use this Cmdlet to set the default Authentication Directory on the appliance.  Use Get-HPOVLdapDirectory to pass in the directory to configure as the default.  Once the Default Directory is set, the Cmdlet will configure a Registry Key (HKCU:\Software\Hewlett-Packard\HPOneView) called "AuthProvider#{ApplianceConnectionName}".  The Library will read this value upon load and use it as the default value for the -AuthDirectory parameter in Connect-HPOVMgmt.
 
 #### PARAMETERS
 
@@ -192,12 +192,12 @@ _**System.Management.Automation.PSCustomObject**_
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Set-HPOVLdapDefaultDirectory "Domain1" -ApplianceConnection MyAppliance.domain.com
-# CMDLET will create:
+# Cmdlet will create:
 # HKCU:\Software\Hewlett-Packard\HPOneView\AuthProvider#MyAppliance.domain.com REG_SZ, value = "Domain1"
 
 
 </pre>
-Set 'Domain1' as the default authentication directory for the appliance.  Then, the CMDLET will create the REG_SZ "AuthProvider#MyAppliance.domain.com" with a value of "Domain1".
+Set 'Domain1' as the default authentication directory for the appliance.  Then, the Cmdlet will create the REG_SZ "AuthProvider#MyAppliance.domain.com" with a value of "Domain1".
 
             
             

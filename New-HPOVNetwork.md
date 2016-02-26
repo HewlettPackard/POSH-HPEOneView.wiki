@@ -28,7 +28,7 @@ Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
 #### DESCRIPTION
 
-Create a new network resource, including its default connection type.  Network definitions can be supplied as direct CmdLet parameters or as input from a file containing the network definition in JSON format.
+Create a new network resource, including its default connection type.  Network definitions can be supplied as direct Cmdlet parameters or as input from a file containing the network definition in JSON format.
 
 #### PARAMETERS
 

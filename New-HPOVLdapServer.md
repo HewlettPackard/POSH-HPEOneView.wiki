@@ -20,7 +20,7 @@ Define LDAP Directory Server object.
 
 #### DESCRIPTION
 
-A helper cmdlet that will define an LDAP Directory Server object to be used with the New-HPOVLdapDirectory cmdlet.
+A helper Cmdlet that will define an LDAP Directory Server object to be used with the New-HPOVLdapDirectory Cmdlet.
 
 #### PARAMETERS
 
@@ -85,7 +85,7 @@ A helper cmdlet that will define an LDAP Directory Server object to be used with
 
 	Aliases [-cert] 
 
- Directory Server SSL Certificate, either location to Base64 Cert or multi-line string value.  If omitted, the CMDLET will attempt to retrieve the Directory Servers Secure LDAP Certiciate. 
+ Directory Server SSL Certificate, either location to Base64 Cert or multi-line string value.  If omitted, the Cmdlet will attempt to retrieve the Directory Servers Secure LDAP Certiciate. 
 
 
 <table>
@@ -123,7 +123,7 @@ _**System.String**_
 
 #### OUTPUTS
 _**HPOneView.Appliance.AuthDirectoryServer [System.Management.Automation.PSCustomObject]**_
- <p> New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
+ <p> New LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
  <p>
 #### RELATED LINKS
 
@@ -155,7 +155,7 @@ Define a new Directory Server, ServerA, specifying the Base64 Public Certificate
 PS C:\> $dc1,$dc2 = 'dc1.mydomain.com','dc2.mydomain.com' | New-HPOVLdapServer
 
 </pre>
-Create two new authentication directory servers, with the CMDLET retrieving the certificate directly from the auth servers.
+Create two new authentication directory servers, with the Cmdlet retrieving the certificate directly from the auth servers.
 
             
             

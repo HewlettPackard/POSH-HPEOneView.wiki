@@ -19,7 +19,7 @@ Install signed private key.
 
 #### DESCRIPTION
 
-After using New-HPOVApplianceCSR to generate a Certificate Signing Request (CSR), this CMDLET will install the CA signed and approved SSL private key to the appliance.
+After using New-HPOVApplianceCSR to generate a Certificate Signing Request (CSR), this Cmdlet will install the CA signed and approved SSL private key to the appliance.
 
 #### PARAMETERS
 
@@ -28,7 +28,7 @@ After using New-HPOVApplianceCSR to generate a Certificate Signing Request (CSR)
 
 	Aliases [-PrivateKey] 
 
- The private key certificate for the appliance. Use Get-Content (GC) to read the source CER file and pass to the cmdlet via pipeline or this parameter. 
+ The private key certificate for the appliance. Use Get-Content (GC) to read the source CER file and pass to the Cmdlet via pipeline or this parameter. 
 
 
 <table>

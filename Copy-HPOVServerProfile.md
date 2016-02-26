@@ -18,7 +18,7 @@ Copy Server Profile
 
 #### DESCRIPTION
 
-This cmdlet will copy a source Server Profile to a new instance  You can assign the copy to an existing Server Device, or 
+This Cmdlet will copy a source Server Profile to a new instance  You can assign the copy to an existing Server Device, or 
 specify 'unassigned'.
 
 #### PARAMETERS
@@ -187,7 +187,7 @@ Copy "Profile 1" to a new Server Profile that is assigned to "Encl1, Bay 9" name
 <pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> Get-HPOVServerProfile "Profile 1" | Copy-HPOVServerProfile
-Use the Get-HPOVServerProfile CMDLET and pipe to Copy-HPOVServerProfile, where the copied profile name will be "Copy of Profile 1" and 
+Use the Get-HPOVServerProfile Cmdlet and pipe to Copy-HPOVServerProfile, where the copied profile name will be "Copy of Profile 1" and 
 
 </pre>
 unassigned.

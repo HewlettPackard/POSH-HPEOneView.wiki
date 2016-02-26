@@ -20,7 +20,7 @@ Add a new Directory Group to appliance.
 
 #### DESCRIPTION
 
-This cmdlet provides the ability to add a new Directory Group to the appliance.  You can use the Show-HPOVLdapGroups to retrieve a list of avialable Directory Groups from the specified Directory.
+This Cmdlet provides the ability to add a new Directory Group to the appliance.  You can use the Show-HPOVLdapGroups to retrieve a list of avialable Directory Groups from the specified Directory.
 
 #### PARAMETERS
 

@@ -20,7 +20,7 @@ Update current user account password.
 
 #### DESCRIPTION
 
-This cmdlet provides the ability to update the current user account password.  Only HPE OneView appliance local account passwords will be changed.  This cmdlet does not assist with modifying or updating an LDAP or Active Directory user account's password.
+This Cmdlet provides the ability to update the current user account password.  Only HPE OneView appliance local account passwords will be changed.  This Cmdlet does not assist with modifying or updating an LDAP or Active Directory user account's password.
 
 #### PARAMETERS
 

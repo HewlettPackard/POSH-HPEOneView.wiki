@@ -20,7 +20,7 @@ Remove a Storage Volume
 
 #### DESCRIPTION
 
-This cmdlet will remove storage volumes from the HPE OneView appliance.  Volumes must first be removed from attached Server Profiles prior to deleting the Storage Volume.
+This Cmdlet will remove storage volumes from the HPE OneView appliance.  Volumes must first be removed from attached Server Profiles prior to deleting the Storage Volume.
 
 #### PARAMETERS
 

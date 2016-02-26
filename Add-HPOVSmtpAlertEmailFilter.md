@@ -11,7 +11,7 @@ Add-HPOVSmtpAlertEmailFilter
 
 #### SYNOPSIS
 
-Add SMPT Email Alert Filter
+Add SMTP Email Alert Filter
 
 #### SYNTAX
 
@@ -19,7 +19,7 @@ Add SMPT Email Alert Filter
 
 #### DESCRIPTION
 
-SMTP Email Filters can be created using this CMDLET.
+SMTP Email Filters can be created using this Cmdlet.
 
 #### PARAMETERS
 
@@ -120,7 +120,7 @@ SMTP Email Filters can be created using this CMDLET.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None. You cannot pipe objects to this cmdlet.**_
+_**None. You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS

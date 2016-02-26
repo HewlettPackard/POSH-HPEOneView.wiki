@@ -20,7 +20,7 @@ Create a Server Profile Template
 
 #### DESCRIPTION
 
-This cmdlet is used to create or import an HP OneView Server Profile Template.
+This Cmdlet is used to create or import an HP OneView Server Profile Template.
                 
 A Server Profile Template is the parent configuration for a Server Profile instance. Server profiles capture the entire server configuration in one place, enabling you to consistently replicate new server profiles and to rapidly modify them to reflect changes in your data center.
             
@@ -614,7 +614,7 @@ The code example above will return all matching BIOS Settings where the name con
 
 `-LogicalDisk [<Object>]`
 
-	A collection of LogicalDisk configuration objects.  Can be created manually or with the New-HPOVServerProfileLogicalDisk helper CMDLET. 
+	A collection of LogicalDisk configuration objects.  Can be created manually or with the New-HPOVServerProfileLogicalDisk helper Cmdlet. 
 
   
  [System.Array] @( 
@@ -800,7 +800,7 @@ The code example above will return all matching BIOS Settings where the name con
 
 `-StorageVolume <Object>`
 
-	Optional. Array of Storage Volume resources to attach.  Can be created by using the New-HPOVServerProfileAttachVolume cmdlet.  This parameter does not accept a Storage Volume resource from the Get-HPOVStorageVolume cmdlet. 
+	Optional. Array of Storage Volume resources to attach.  Can be created by using the New-HPOVServerProfileAttachVolume Cmdlet.  This parameter does not accept a Storage Volume resource from the Get-HPOVStorageVolume Cmdlet. 
 
   
  The format of the Storage Volume resource should be a PsCustomObject PowerShell resource with the following keys and values: 
@@ -817,7 +817,7 @@ The code example above will return all matching BIOS Settings where the name con
  enabled or disabled. 
  @( 
  [System.Int]connectionId  - FC Connection ID.  If using New-HPOVServerProfileAttachVolume helper 
- cmdlet, New-HPOVServerProfile will automatically determine the FC 
+ Cmdlet, New-HPOVServerProfile will automatically determine the FC 
  connection ID. 
  [System.Boolean]isEnabled - Enable or disable the path 
  ) 
@@ -938,7 +938,7 @@ The code example above will return all matching BIOS Settings where the name con
 
 `-MacAssignment [<String>]`
 
-	Optional setting for MAC address assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVServerProfileConnection helper CMDLET. 
+	Optional setting for MAC address assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVServerProfileConnection helper Cmdlet. 
 
 
 <table>
@@ -965,7 +965,7 @@ The code example above will return all matching BIOS Settings where the name con
 
 `-WwnAssignment [<String>]`
 
-	Optional setting for WWN assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVServerProfileConnection helper CMDLET. 
+	Optional setting for WWN assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVServerProfileConnection helper Cmdlet. 
 
 
 <table>
@@ -1167,7 +1167,7 @@ PS C:\> $con4 = Get-HPOVNetworkSet "Prod Networks A" -ApplianceConnection MyAppl
 PS C:\> $con5 = Get-HPOVNetwork "fabric a" -ApplianceConnection MyAppliance1.domain.com | New-HPOVServerProfileConnection -id 5 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
 PS C:\> $con6 = Get-HPOVNetwork "fabric b" -ApplianceConnection MyAppliance1.domain.com | New-HPOVServerProfileConnection -id 6 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
 PS C:\> $conList = $con1, $con2, $con3, $con4, $con5, $con6
-PS C:\> $task = New-HPOVServerProfileTemplate -name $profileName -connections $conList -sht $bl460SHT -eg $enclosuregroup -ApplianceConnection MyAppliance1.domain.com | Wait-HPOVTaskComplete
+PS C:\> $task = New-HPOVServerProfileTemplate -name $profileName -connections $conList -sht $bl460SHT -eg $enclosuregroup -ManageBoot -ApplianceConnection MyAppliance1.domain.com | Wait-HPOVTaskComplete
     
 
 </pre>
@@ -1224,7 +1224,7 @@ Basic Server Profile Template import.
  
 <pre>-------------------------- EXAMPLE 6 --------------------------
         
-PS C:\> (Get-Content C:\profiles\ServerProfileTemplate1.json) -join "`n" | New-HPOVServerProfileTemplate -import
+PS C:\> (Get-Content C:\profiles\ServerProfileTemplate1.json) -join "`n" | New-HPOVServerProfileTemplate -import -ApplianceConnection MyAppliance1.domain.com
 
 </pre>
 Read the contents from ServerProfileTemplate1.json, join each line into a single object, and pipe to New-HPOVServerProfileTemplate to import.
@@ -1232,7 +1232,7 @@ Read the contents from ServerProfileTemplate1.json, join each line into a single
 <pre>-------------------------- EXAMPLE 7 --------------------------
         
 PS C:\> $jsonProfiles = Get-ChildItem C:\profiles\*.json
-PS C:\> $jsonProfiles | foreach-object { New-HPOVServerProfileTemplate -import -file $_.fullname }
+PS C:\> $jsonProfiles | foreach-object { New-HPOVServerProfileTemplate -import -file $_.fullname -ApplianceConnection MyAppliance1.domain.com }
     
 
 </pre>

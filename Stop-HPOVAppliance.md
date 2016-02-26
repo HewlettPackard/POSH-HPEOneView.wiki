@@ -20,7 +20,7 @@ Stop an HPE OneView appliance.
 
 #### DESCRIPTION
 
-This cmdlet will allow the administrator to stop/shutdown the appliance.  Shutdown of the appliance will cause all users to be disconnected and all ongoing tasks to be interrupted.
+This Cmdlet will allow the administrator to stop/shutdown the appliance.  Shutdown of the appliance will cause all users to be disconnected and all ongoing tasks to be interrupted.
 
 Only the Inrfrastructure (Full) Administrator may restart the appliance.
 

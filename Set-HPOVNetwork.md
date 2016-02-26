@@ -24,7 +24,7 @@ Modify an existing network.
 
 #### DESCRIPTION
 
-Modify a network and it's attributes information.  Use this cmdlet to change the Network Name, Purpose, Enable or Disable Smartlink, Enable or Disable Private Network, and adjust the allocated bandwidth.
+Modify a network and it's attributes information.  Use this Cmdlet to change the Network Name, Purpose, Enable or Disable Smartlink, Enable or Disable Private Network, and adjust the allocated bandwidth.
 
 #### PARAMETERS
 

@@ -18,7 +18,7 @@ Verify pending appliance update has been staged.
 
 #### DESCRIPTION
 
-Use this cmdlet to validate a pending update has been staged on an appliance.  If one is present, the update details will be returned to the caller.
+Use this Cmdlet to validate a pending update has been staged on an appliance.  If one is present, the update details will be returned to the caller.
 
 #### PARAMETERS
 
@@ -60,7 +60,7 @@ Use this cmdlet to validate a pending update has been staged on an appliance.  I
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS

@@ -226,14 +226,14 @@ This command will save the Logical Interconnect ENC1-LI to C:\Temp.
 PS C:\> Get-HPOVlogicalinterconnect ENC1-LI | New-HPOVSupportDump c:\temp
 
 </pre>
-Accepting the response from Get-HPOVLogicalInterconnect CMDLET.
+Accepting the response from Get-HPOVLogicalInterconnect Cmdlet.
  
 <pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> Get-HPOVlogicalinterconnect | New-HPOVSupportDump c:\temp
 
 </pre>
-Accepting the response from Get-HPOVLogicalInterconnect CMDLET for all Logical Interconnects and creating support dumps for all.
+Accepting the response from Get-HPOVLogicalInterconnect Cmdlet for all Logical Interconnects and creating support dumps for all.
 
             
             

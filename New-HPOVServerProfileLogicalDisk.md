@@ -18,7 +18,7 @@ Create Server Profile Logical Disk object.
 
 #### DESCRIPTION
 
-This helper CMDLET will create a Logical Disk object to then be assigned to a Server Profile Template or Server Profile using the -LogicalDisk parameter.  The LogicalDisk configuration is for the embedded HPE SmartArray controller for BL class systems only.
+This helper Cmdlet will create a Logical Disk object to then be assigned to a Server Profile Template or Server Profile using the -LogicalDisk parameter.  The LogicalDisk configuration is for the embedded HPE SmartArray controller for BL class systems only.
 
 #### PARAMETERS
 
@@ -169,7 +169,7 @@ This helper CMDLET will create a Logical Disk object to then be assigned to a Se
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS

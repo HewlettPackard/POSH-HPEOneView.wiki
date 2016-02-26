@@ -22,7 +22,7 @@ Remove existing resource(s).
 
 Removes a resource identified by either the resource uri or a resource object.  Remove-HPOVResource can be called with either -nameOrUri or -resource.  
         
-*** This cmdlet will not prompt for delete confirmation. Please use with caution. ***
+*** This Cmdlet will not prompt for delete confirmation. Please use with caution. ***
 
 #### PARAMETERS
 
@@ -118,7 +118,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 _**System.Management.Automation.PSCustomObject**_
- <p> A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet
+ <p> A valid resource object first retrieved by a call to a Get-HPOV*** Cmdlet
  <p>
 
 #### OUTPUTS

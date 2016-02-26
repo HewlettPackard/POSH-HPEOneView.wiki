@@ -20,7 +20,7 @@ Create storage volume template.
 
 #### DESCRIPTION
 
-This cmdlet supports creating Storage Volume Templates, which are then used to provision Storage Volumes.
+This Cmdlet supports creating Storage Volume Templates, which are then used to provision Storage Volumes.
 
 #### PARAMETERS
 
@@ -278,7 +278,7 @@ This cmdlet supports creating Storage Volume Templates, which are then used to p
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS
@@ -315,14 +315,14 @@ PS C:\> $storageVolTemplate = New-HPOVStorageVolumeTemplate -templateName vmware
 
 
 </pre>
-Use the Get-HPOVStoragePool cmdlet to get the 'R5-CPG12' pool, and create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning and Shareable.
+Use the Get-HPOVStoragePool Cmdlet to get the 'R5-CPG12' pool, and create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning and Shareable.
  
 <pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> $svt = Get-HPOVStoragePool R5-CPG12 | New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -SnapshotStoragePool 'MySnapShotPool' -capacity 250 -shared
 
 </pre>
-Use the Get-HPOVStoragePool cmdlet to get the 'R5-CPG12' pool, and create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning, Shareable, and providing the Snapshot Storage Pool.
+Use the Get-HPOVStoragePool Cmdlet to get the 'R5-CPG12' pool, and create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning, Shareable, and providing the Snapshot Storage Pool.
 
             
             

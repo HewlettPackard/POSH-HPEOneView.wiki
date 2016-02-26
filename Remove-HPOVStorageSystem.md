@@ -22,7 +22,7 @@ Remove a Storage System
 
 #### DESCRIPTION
 
-This cmdlet will assist with removing a discovered and managed storage system from the appliance.
+This Cmdlet will assist with removing a discovered and managed storage system from the appliance.
 
 #### PARAMETERS
 

@@ -20,7 +20,7 @@ Refresh SAN Manager and it's configuration.
 
 #### DESCRIPTION
 
-This cmdlet is used to refresh a SAN Managers configuration.  You can provide the Name or Object of a single or multiple SAN Managers.
+This Cmdlet is used to refresh a SAN Managers configuration.  You can provide the Name or Object of a single or multiple SAN Managers.
 
 #### PARAMETERS
 
