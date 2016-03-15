@@ -57,7 +57,7 @@ This Cmdlet provides the ability to remove one or more SPP Baselines from one or
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
  Default Value: ${Global:ConnectSessions} 
 
@@ -170,18 +170,20 @@ This Cmdlet provides the ability to remove one or more SPP Baselines from one or
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this Cmdlet.**_
- <p> <p>
+_**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
+ <p> Source HPE OneView Baseline from Get-HPOVBaseline
+ <p>
 
 #### OUTPUTS
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> The progress of uploading the file to the appliance, and in-progress or completion result.
  <p>
 #### RELATED LINKS
 
 * [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVBaseline) 
 * [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVBaseline) 
-* [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Restore-HPOVCustomBaseline)
+* [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Restore-HPOVCustomBaseline) 
+* [New-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVCustomBaseline)
 
 
 #### EXAMPLES

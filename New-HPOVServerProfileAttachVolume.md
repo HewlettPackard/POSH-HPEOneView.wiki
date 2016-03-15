@@ -10,23 +10,54 @@ New-HPOVServerProfileAttachVolume
 
 #### SYNOPSIS
 
-Create volume attachment object for a server profile.
+Create volume attachment for a server profile.
 
 #### SYNTAX
 
-<pre><code> New-HPOVServerProfileAttachVolume [-VolumeID] &lt;Int32&gt; [-Volume] &lt;Object&gt; [[-LunIdType] &lt;String&gt;] [[-ProfileConnectionID] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileAttachVolume [[-VolumeID] &lt;Int32&gt;] [-Volume] &lt;Object&gt; [[-LunIdType] &lt;String&gt;] [[-ProfileConnectionID] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileAttachVolume [-VolumeID] &lt;Int32&gt; [[-Volume] &lt;Object&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-full] &lt;SwitchParameter&gt;] [[-permanent] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;] [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [[-ProfileConnectionID] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileAttachVolume [-ServerProfile] &lt;Object&gt; [[-VolumeID] &lt;Int32&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;] [[-LunIdType] &lt;String&gt;] [[-LunID] &lt;Int32&gt;] [[-ProfileConnectionID] &lt;Int32&gt;] [[-HostOStype] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileAttachVolume [-VolumeID] &lt;Int32&gt; [[-Volume] &lt;Object&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-full] &lt;SwitchParameter&gt;] [[-permanent] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;] [[-LunIdType] &lt;String&gt;] [[-ProfileConnectionID] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileAttachVolume [-ServerProfile] &lt;Object&gt; [[-VolumeID] &lt;Int32&gt;] [-Volume] &lt;Object&gt; [[-LunIdType] &lt;String&gt;] [[-LunID] &lt;Int32&gt;] [[-ProfileConnectionID] &lt;Int32&gt;] [[-HostOStype] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileAttachVolume [-VolumeID] &lt;Int32&gt; [-Volume] &lt;Object&gt; [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [[-ProfileConnectionID] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVServerProfileAttachVolume [[-VolumeID] &lt;Int32&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;] [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [[-ProfileConnectionID] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code> New-HPOVServerProfileAttachVolume [[-VolumeID] &lt;Int32&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;] [[-LunIdType] &lt;String&gt;] [[-ProfileConnectionID] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code> New-HPOVServerProfileAttachVolume [[-VolumeID] &lt;Int32&gt;] [-Volume] &lt;Object&gt; [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [[-ProfileConnectionID] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
-A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOVServerProfile) a server profile.  The returned resource will contain a volume storage PowerShell resource to attach to a Server Profile.
+This Cmdlet will assist with creating a Storage Volume object to then attach to a new Server Profile being created (New-HPOVServerProfile), and attach either an existing Storage Volume (Get-HPOVStorageVolume) or new Ephemeral Volume to an existing Server Profile (Get-HPOVServerProfile).  If attempting to attach to an existing Server Profile, the HostOSType parameter is required, and will enable SAN Management within the Server Profile, if the Server Hardware resource supports the feature.
 
 #### PARAMETERS
+
+
+`-ServerProfile <Object>`
+
+	An existing Server Profile resource object from Get-HPOVServerProfile Cmdlet. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
 
 
 `-VolumeID [<Int32>]`
@@ -46,7 +77,7 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>1</td></tr>
+<td>named</td></tr>
 <tr>
 <td>Default value</td>
 <td>1 </td></tr>
@@ -58,7 +89,7 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 <td>false</td></tr></tbody></table>
 
 
-`-Volume [<Object>]`
+`-Volume <Object>`
 
 	The Volume Name, URI or Object to attach. 
 
@@ -70,16 +101,16 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>false</td></tr>
+<td>true</td></tr>
 <tr>
 <td>Position?</td>
-<td>2</td></tr>
+<td>named</td></tr>
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByValue)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -87,7 +118,7 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 
 `-Name <Object>`
 
-	 
+	Ephemeral Storage Volume resource name. 
 
 
 <table>
@@ -114,7 +145,7 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 
 `-StoragePool <Object>`
 
-	 
+	The Storage Resource Pool object to provision the Ephemeral Volume from. 
 
 
 <table>
@@ -133,7 +164,7 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByValue)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -141,7 +172,7 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 
 `-StorageSystem [<Object>]`
 
-	 
+	If provided a StoragePool Resource Name, you must provide the StorageSystem name value if there are multiple Storage Pool resources with the same name. 
 
 
 <table>
@@ -168,7 +199,7 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 
 `-Capacity [<Int64>]`
 
-	 
+	The requested Ephemeral Volume storage capacity in GB.  e.g. 20 to specify 20GB. 
 
 
 <table>
@@ -184,7 +215,7 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>0 </td></tr>
+<td>10240 </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -193,36 +224,9 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 <td>false</td></tr></tbody></table>
 
 
-`-full [<SwitchParameter>]`
+`-Full [<SwitchParameter>]`
 
-	 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>False </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
-
-`-permanent [<SwitchParameter>]`
-
-	 
+	Specify if the Ephemeral Volume provisioning type should be Thick. Default is Thin Volume. 
 
 
 <table>
@@ -247,9 +251,9 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 <td>false</td></tr></tbody></table>
 
 
-`-shared [<SwitchParameter>]`
+`-Permanent [<SwitchParameter>]`
 
-	 
+	Specify if the Ephemeral Volume should be permanent. 
 
 
 <table>
@@ -303,7 +307,7 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 <td>false</td></tr></tbody></table>
 
 
-`-LunID <Int32>`
+`-LunID [<Int32>]`
 
 	The Host LUN ID numerical value that will be configured in the Volume export on the Storage System.  Accepted range: 0-254 
 
@@ -315,7 +319,7 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
@@ -345,10 +349,68 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>5</td></tr>
+<td>named</td></tr>
 <tr>
 <td>Default value</td>
 <td>0 </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-HostOStype [<String>]`
+
+	Aliases [-OS] 
+
+  
+ Specify the Host OS type, which will set the Host OS value when HP OneView creates the Host object on the Storage System.  This parameter is only necessary if the Server Profile object does not have SAN Management enabled. 
+ 	 
+ Accepted values: 
+  
+ * CitrixXen = "Citrix Xen Server 5.x/6.x" 
+ * AIX   = "AIX" 
+ * IBMVIO= "IBM VIO Server" 
+ * RHEL4 = "RHE Linux (Pre RHEL 5)" 
+ * RHEL3 = "RHE Linux (Pre RHEL 5)" 
+ * RHEL  = "RHE Linux (5.x, 6.x)" 
+ * RHEV  = "RHE Virtualization (5.x, 6.x)" 
+ * VMware= "ESX 4.x/5.x" 
+ * Win2k3= "Windows 2003" 
+ * Win2k8= "Windows 2008/2008 R2" 
+ * Win2k12   = "Windows 2012 / WS2012 R2" 
+ * OpenVMS   = "OpenVMS" 
+ * Egenera   = "Egenera" 
+ * Exanet= "Exanet" 
+ * Solaris9  = "Solaris 9/10" 
+ * Solaris10 = "Solaris 9/10" 
+ * Solaris11 = "Solaris 11" 
+ * ONTAP = "NetApp/ONTAP" 
+ * OEL   = "OE Linux UEK (5.x, 6.x)" 
+ * HPUX11iv1 = "HP-UX (11i v1, 11i v2)" 
+ * HPUX11iv2 = "HP-UX (11i v1, 11i v2)" 
+ * HPUX11iv3 = "HP-UX (11i v3)" 
+ * SUSE  = "SuSE (10.x, 11.x)" 
+ * SUSE9 = "SuSE Linux (Pre SLES 10)" 
+ * Inform= "InForm" 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -383,7 +445,7 @@ A helper Cmdlet to assist with attaching Storage Volumes when creating (New-HPOV
 <td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -396,12 +458,14 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 #### INPUTS
 _**System.String**_
  <p> Storage Volume Name or URI
- <p> _**System.Management.Automation.PSCustomObject**_
+ <p> _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
  <p> Storage Volume Resource object
  <p>
 
 #### OUTPUTS
-_**HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]**_
+_**HPONeView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+ <p> When attaching a one or more Storage Volumes to an existing Server Profile, an Appliance Async Task will be created.
+ <p> _**HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]**_
  <p> Returns a storage volume attachment object which may be used during profile creation.  Returned resource:
  
  Example 1. Auto Host LUN ID
@@ -483,10 +547,20 @@ Get the 'Volume1' and 'SharedVolume1' Storage Volumes via the Get-HPOVStorageVol
  
 <pre>-------------------------- EXAMPLE 6 --------------------------
         
-PS C:\> $attachVolume1 = Get-HPOVStoragePool CPG_R5_1 | New-HPOVServerProfileAttachVolume -volumeid 1 -name "PrivateVol1" -capacity 100
+PS C:\> $storagepool = Get-HPOVStoragePool HPNetworking_R1_FC
+PS C:\> $sp = Get-HPOVServerProfile 'chef-web01'
+PS C:\> New-HPOVServerProfileAttachVolume -ServerProfile $sp -Name 'Chef Web01 Vol 2' -StoragePool $storagepool -ApplianceConnection $sp.ApplianceConnection.Name | Wait-HPOVTaskComplete
+
 
 </pre>
+Attach a new 10Gb Ephemeral Volume to an existing Server Profile.
+ 
+<pre>-------------------------- EXAMPLE 7 --------------------------
+        
+PS C:\> $sp = Get-HPOVServerProfile 'chef-web01'
 
+</pre>
+PS C:\> Get-HPOVStorageVolume 'My New Volume 3' | New-HPOVServerProfileAttachVolume -ServerProfile $sp -ApplianceConnection $sp.ApplianceConnection.Name | Wait-HPOVTaskComplete
 
             
             

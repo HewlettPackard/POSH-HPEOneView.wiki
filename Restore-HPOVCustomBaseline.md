@@ -30,9 +30,7 @@ The source baseline and associated hotfixes must be present within the Baseline 
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
-  
- Default Value: ${Global:ConnectSessions} 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
 
 
 <table>
@@ -73,7 +71,8 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 * [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVBaseline) 
 * [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVBaseline) 
-* [Remove-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVBaseline)
+* [Remove-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVBaseline) 
+* [New-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVCustomBaseline)
 
 
 #### EXAMPLES

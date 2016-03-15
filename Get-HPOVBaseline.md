@@ -190,7 +190,8 @@ _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
 
 * [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVBaseline) 
 * [Remove-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVBaseline) 
-* [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Restore-HPOVCustomBaseline)
+* [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Restore-HPOVCustomBaseline) 
+* [New-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVCustomBaseline)
 
 
 #### EXAMPLES
