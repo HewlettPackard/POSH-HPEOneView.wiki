@@ -14,7 +14,7 @@ Delete profile(s).
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVServerProfile [-profile] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVServerProfile [-ServerProfile] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -23,9 +23,11 @@ Delete one or multiple profiles.
 #### PARAMETERS
 
 
-`-profile <Object>`
+`-ServerProfile <Object>`
 
-	The server profile object(s), name(s) or URI(s) to be removed. 
+	Aliases [-profile, -uri, -name] 
+
+ The server profile object(s), name(s) or URI(s) to be removed. 
 
 
 <table>

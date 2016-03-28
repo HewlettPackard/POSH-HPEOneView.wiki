@@ -15,7 +15,7 @@ Remove an Unmanaged Device.
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVUnmanagedDevice [-UnmanagedDevice] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVUnmanagedDevice [-UnmanagedDevice] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -28,6 +28,7 @@ Use this Cmdlet to remove an Unmanaged Device from the appliance.
 
 	Alias [-name, -uri] 
 
+  
  The Name, URI or Object of the Unmanaged Device to remove. 
 
 
@@ -53,7 +54,7 @@ Use this Cmdlet to remove an Unmanaged Device from the appliance.
 <td>false</td></tr></tbody></table>
 
 
-`-Force [<SwitchParameter>]`
+`-force [<SwitchParameter>]`
 
 	Set to force-remove the resource. 
 
@@ -78,6 +79,36 @@ Use this Cmdlet to remove an Unmanaged Device from the appliance.
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection <Array>`
+
+	Aliases [-Appliance] 
+
+  
+ Specify oneHPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
