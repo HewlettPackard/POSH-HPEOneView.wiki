@@ -209,6 +209,7 @@ _**System.Management.Automation.PSCustomObject**_
 #### RELATED LINKS
 
 * [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfile) 
+* [Update-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVServerProfile) 
 * [Copy-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Copy-HPOVServerProfile) 
 * [Remove-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServerProfile)
 

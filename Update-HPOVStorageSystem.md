@@ -16,9 +16,7 @@ Update/Refresh available Storage Systems
 
 #### SYNTAX
 
-<pre><code> Update-HPOVStorageSystem [[-StorageSystem] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
-
-<pre><code> Update-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVStorageSystem [[-StorageSystem] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -31,7 +29,7 @@ This Cmdlet will update or refresh all or a specific storage system configured o
 
 	Aliases [-Name] 
 
- The Name, URI or Resource Object of the specific Storage System to update/refresh. 
+ The Name or Resource Object of the specific Storage System to update/refresh. 
 
 
 <table>
@@ -56,9 +54,9 @@ This Cmdlet will update or refresh all or a specific storage system configured o
 <td>false</td></tr></tbody></table>
 
 
-`-SerialNumber [<String>]`
+`-ApplianceConnection <Object>`
 
-	The Serial Number of the specific Storage System to update/refresh. 
+	 
 
 
 <table>
@@ -68,16 +66,16 @@ This Cmdlet will update or refresh all or a specific storage system configured o
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>false</td></tr>
+<td>true</td></tr>
 <tr>
 <td>Position?</td>
-<td>1</td></tr>
+<td>2</td></tr>
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>

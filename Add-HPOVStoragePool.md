@@ -16,7 +16,7 @@ Add managed Storage Pools.
 
 #### SYNTAX
 
-<pre><code> Add-HPOVStoragePool [-StorageSystem] &lt;Object&gt; [-PoolName] &lt;Array&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVStoragePool [-StorageSystem] &lt;Object&gt; [-Pool] &lt;Array&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -52,13 +52,9 @@ Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes
 <td>false</td></tr></tbody></table>
 
 
-`-PoolName <Array>`
+`-Pool <Array>`
 
-	Aliases: [Pool, spName, CPG] 
-
- An array containing the name(s) of the specific storage pool resource(s) to be added during storage system import. 
-  
- Example: $pools = "cpg1","cpg2" 
+	 
 
 
 <table>
@@ -88,7 +84,7 @@ Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
  Default Value: ${Global:ConnectSessions} 
 
@@ -109,7 +105,7 @@ Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes
 <td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -145,9 +141,16 @@ _**System.Management.Automation.PSCustomObject**_
 PS C:\> Add-HPOVStoragePool -StorageSystem "HP3PAR_1" -PoolName "HP_CPG1"
 
 </pre>
-Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.  PoolName parameter data type will be converted from System.String to System.Array.
+Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVStorageSystem HP3PAR_1 | Add-HPOVStoragePool -PoolName "HP_CPG1"
+
+</pre>
+Using pipline operation, add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
         
 PS C:\> $myPools = "cpg1","cpg2"
 PS C:\> Add-HPOVStoragePool "HP3PAR_1" $myPools

@@ -155,6 +155,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 #### RELATED LINKS
 
 * [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerProfile) 
+* [Update-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVServerProfile) 
 * [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfile) 
 * [New-HPOVServerProfileAssign] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfileAssign) 
 * [Remove-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServerProfile) 

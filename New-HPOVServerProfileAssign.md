@@ -169,9 +169,14 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVServerProfile 'Profile 1' | New-HPOVServerProfileAssign -Server 'Encl1, Bay 10' | Wait-HPOVTaskComplete
+Get 'Profile 1' Server Profile and assign it to 'Encl1, Bay 10', then wait for the async task to complete.
+
+PS C:\> $BayID = 1
+PS C:\> 1..10 | % { Get-HPOVServerProfile "Profile $_" | New-HPOVServerProfileAssign -Server "Encl1, Bay $BayID"; $BayID++ }
+
 
 </pre>
-Get 'Profile 1' Server Profile and assign it to 'Encl1, Bay 10', then wait for the async task to complete.
+Get a number of Server Profiles and assign them to the sequential server devices.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         

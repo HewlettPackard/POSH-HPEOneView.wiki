@@ -324,7 +324,7 @@ _**>HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObjec
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> New-HPOVStorageVolume -name TestVol1 -PoolName PoolR1 -Size
+PS C:\> New-HPOVStorageVolume -name TestVol1 -PoolName PoolR1 -Size 60
 
 </pre>
 Create a 60GB private, thin provisioned volume named 'TestVol1' from the 'PoolR1' Storage Pool.

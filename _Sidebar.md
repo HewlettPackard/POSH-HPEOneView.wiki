@@ -174,6 +174,7 @@
   * [Update-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalInterconnect)
   * [Update-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVSanManager)
   * [Update-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServer)
+  * [Update-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
   * [Update-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVStorageSystem)
   * [Wait-HPOVApplianceStart] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVApplianceStart)
   * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)

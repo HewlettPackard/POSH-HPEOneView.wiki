@@ -16,9 +16,11 @@ Change status of an alert.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVAlert [-Alert] &lt;Object&gt; [[-AssignToUser] &lt;String&gt;] [[-Notes] &lt;String&gt;] [-Cleared] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVAlert [-Alert] &lt;Object&gt; [[-AssignToUser] &lt;String&gt;] [[-Notes] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Set-HPOVAlert [-Alert] &lt;Object&gt; [[-AssignToUser] &lt;String&gt;] [[-Notes] &lt;String&gt;] [-Active] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVAlert [-Cleared] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+
+<pre><code> Set-HPOVAlert [-Active] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
