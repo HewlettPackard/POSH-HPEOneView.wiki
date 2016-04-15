@@ -139,7 +139,8 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 * [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVServer) 
 * [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServer) 
 * [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVServerPower) 
-* [Update-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVServer)
+* [Update-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVServer) 
+* [Get-HPOVIloSso] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVIloSso)
 
 
 #### EXAMPLES

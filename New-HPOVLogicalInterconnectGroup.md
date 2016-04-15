@@ -310,25 +310,7 @@ This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 
 `-SNMP [<Hashtable>]`
 
-	SNMP Settings in a nested hashtable format. 
-
- 		 
- Accepted properties (Property names and values are CasEsEnsitVE) 
- 		 
- readCommunity <String> 
- Enabled <Bool> 
- systemContact <String> 
- snmpAccess <Array> (value: array of IP's with subnet mask bit or subnet address; e.g. for host: 192.168.1.1/32, Subnet 192.168.1.0/24) 
- trapDestinations <Array> 
- 	|- trapDestination <String> (value: IP or FQDN of host) 
- 	|- communityString <String> 
- 	|- trapFormat <String> (value: "SNMPv1" or "SNMPv2") 
- 	|- trapSeverities <Array> (filter values: "Critical", "Major", "Minor", "Warning", "Normal", "Info", "Unknown") 
- 	|- enetTrapCategories <Array> (filter values: "PortStatus", "PortThresolds", "Other") 
- 	|- fcTrapCategories <Array> (filter values: "PortStatus", "Other") 
- 	|- vcmTrapCategories <Array> (filter values: "Legacy") 
- 		 
- E.g. $SNMP = @{readCommunity = "MyTr@p1"; enabled=$True; systemContact = "Network Admin"; snmpAccess = @("192.168.1.2/32","10.1.1.0/24");trapDestinations = @(@{trapDestination="myhost.local";communityString="MyTr@p2";trapFormat="snmpv1";trapSeverities=@("critical", "major", "minor", "warning", "normal", "info", "unknown");fcTrapCategories=@("PortStatus", "Other")},@{trapDestination="192.168.1.10";communityString="N3tw0rkTrap";trapFormat="snmpv1";trapSeverities=@("critical", "major", "minor", "warning", "normal", "info", "unknown");fcTrapCategories=@("Port status", "Other")})} 
+	SNMP Settings to define SNMP configruation.  Use New-HPOVSnmpConfigration and New-HPOVSnmpTrapDestination Cmdlets to create the necessary SNMP Configuration object. 
 
 
 <table>
@@ -521,9 +503,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> $SNMP = @{readCommunity = "MyTr@p1"; enabled=$True; systemContact = "Network Admin"; snmpAccess = @("192.168.1.2/32","10.1.1.0/24");trapDestinations = @(@{trapDestination="myhost.local";communityString="MyTr@p2";trapFormat="snmpv1";trapSeverities=@("critical", "major", "minor", "warning", "normal", "info", "unknown");fcTrapCategories=@("PortStatus", "Other")})}
+PS C:\> $Dest1 = New-HPOVSnmpTrapDestination -Destination mysnmpserver.domain.local -Community MyR3adcommun1ty -SnmpFormat SNMPv1 -TrapSeverities critical,warning
+PS C:\> $Dest2 = New-HPOVSnmpTrapDestination 10.44.120.9 MyR3adcommun1ty SNMPv1 critical,warning legacy 'Other','PortStatus','PortThresholds' 'Other','PortStatus'
+PS C:\> $SnmpConfig = New-HPOVSnmpConfigration -ReadCommunity MyR3adC0mmun1ty -AccessList '10.44.120.9/32','172.20.148.0/22' -TrapDestinations $Dest1,$Dest2
 PS C:\> $Bays = @{1 = "FlexFabric";2 = "FlexFabric"}
-PS C:\> New-HPOVLogicalInterconnectGroup "FlexFabric Production 1" -bays $Bays -snmp $SNMP
+PS C:\> New-HPOVLogicalInterconnectGroup "FlexFabric Production 1" -bays $Bays -snmp $SnmpConfig
 
 
 </pre>

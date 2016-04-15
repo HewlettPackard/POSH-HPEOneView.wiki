@@ -195,6 +195,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 * [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVServer) 
 * [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVServerPower) 
 * [Update-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVServer) 
+* [Get-HPOVIloSso] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVIloSso) 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
 
 
