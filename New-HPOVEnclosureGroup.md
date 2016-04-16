@@ -59,7 +59,7 @@ Create a new Enclosure Group.  An existing Logical Interconnect Group must be cr
 	Aliases [-logicalInterconnectGroupUri, -logicalInterConnectGroup] 
 
   
- An Enclosure Group can reference mulptiple Logical Interconnect Groups, once per Interconnect Bay.  If a Single Logical Interconnect Group object is provided (either via parameter variable or via Pipeline), the Logical Interconnect Group objects Logical Interconnect Bay configuration will be used. 
+ An Enclosure Group can reference multiple Logical Interconnect Groups, once per Interconnect Bay.  If a Single Logical Interconnect Group object is provided (either via parameter variable or via Pipeline), the Logical Interconnect Group objects Logical Interconnect Bay configuration will be used. 
   
  To specify a specific Logical Interconnect Group(s) for one or more Interconnect Bays, use a Hashtable, with the Bay ID as the Key, and Logical Interconnect Group Name, URI or Object as the Value.  Example: 
   

@@ -310,7 +310,7 @@ This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 
 `-SNMP [<Hashtable>]`
 
-	SNMP Settings to define SNMP configruation.  Use New-HPOVSnmpConfigration and New-HPOVSnmpTrapDestination Cmdlets to create the necessary SNMP Configuration object. 
+	SNMP Settings to define SNMP configruation.  Use New-HPOVSnmpConfiguration and New-HPOVSnmpTrapDestination Cmdlets to create the necessary SNMP Configuration object. 
 
 
 <table>
@@ -505,7 +505,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
         
 PS C:\> $Dest1 = New-HPOVSnmpTrapDestination -Destination mysnmpserver.domain.local -Community MyR3adcommun1ty -SnmpFormat SNMPv1 -TrapSeverities critical,warning
 PS C:\> $Dest2 = New-HPOVSnmpTrapDestination 10.44.120.9 MyR3adcommun1ty SNMPv1 critical,warning legacy 'Other','PortStatus','PortThresholds' 'Other','PortStatus'
-PS C:\> $SnmpConfig = New-HPOVSnmpConfigration -ReadCommunity MyR3adC0mmun1ty -AccessList '10.44.120.9/32','172.20.148.0/22' -TrapDestinations $Dest1,$Dest2
+PS C:\> $SnmpConfig = New-HPOVSnmpConfiguration -ReadCommunity MyR3adC0mmun1ty -AccessList '10.44.120.9/32','172.20.148.0/22' -TrapDestinations $Dest1,$Dest2
 PS C:\> $Bays = @{1 = "FlexFabric";2 = "FlexFabric"}
 PS C:\> New-HPOVLogicalInterconnectGroup "FlexFabric Production 1" -bays $Bays -snmp $SnmpConfig
 
