@@ -374,7 +374,7 @@ _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
  <p> <p>
 #### RELATED LINKS
 
-* [Add-HPOVSppFile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSppFile)
+* [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVBaseline)
 
 
 #### EXAMPLES
