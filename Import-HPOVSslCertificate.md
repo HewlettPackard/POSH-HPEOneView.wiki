@@ -72,11 +72,11 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVSslCertificate) 
-* [New-HPOVApplianceCsr] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVApplianceCsr) 
-* [Install-HPOVApplianceCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Install-HPOVApplianceCertificate) 
-* [New-HPOVApplianceSelfSignedCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVApplianceSelfSignedCertificate) 
-* [Get-HPOVSslCertificateStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSslCertificateStatus)
+* [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVSslCertificate) 
+* [New-HPOVApplianceCsr] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVApplianceCsr) 
+* [Install-HPOVApplianceCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Install-HPOVApplianceCertificate) 
+* [New-HPOVApplianceSelfSignedCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVApplianceSelfSignedCertificate) 
+* [Get-HPOVSslCertificateStatus] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSslCertificateStatus)
 
 
 #### EXAMPLES
@@ -172,11 +172,11 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVSslCertificate) 
-* [New-HPOVApplianceCsr] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVApplianceCsr) 
-* [Install-HPOVApplianceCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Install-HPOVApplianceCertificate) 
-* [New-HPOVApplianceSelfSignedCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVApplianceSelfSignedCertificate) 
-* [Get-HPOVSslCertificateStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSslCertificateStatus)
+* [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVSslCertificate) 
+* [New-HPOVApplianceCsr] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVApplianceCsr) 
+* [Install-HPOVApplianceCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Install-HPOVApplianceCertificate) 
+* [New-HPOVApplianceSelfSignedCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVApplianceSelfSignedCertificate) 
+* [Get-HPOVSslCertificateStatus] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSslCertificateStatus)
 
 
 #### EXAMPLES
@@ -269,7 +269,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVSslCertificate)
+* [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVSslCertificate)
 
 
 #### EXAMPLES

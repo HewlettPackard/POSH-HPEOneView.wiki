@@ -217,7 +217,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p> <p>
 #### RELATED LINKS
 
-* [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUplinkSet)
+* [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUplinkSet)
 
 
 #### EXAMPLES
@@ -416,7 +416,7 @@ _**HPOneView.Networking.LogicalInterconnect.UplinkSet.Ethernet [System.Managemen
  <p> <p>
 #### RELATED LINKS
 
-* [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUplinkSet)
+* [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUplinkSet)
 
 
 #### EXAMPLES
@@ -610,7 +610,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p> <p>
 #### RELATED LINKS
 
-* [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUplinkSet)
+* [New-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUplinkSet)
 
 
 #### EXAMPLES

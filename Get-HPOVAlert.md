@@ -244,7 +244,7 @@ _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
  <p>
 #### RELATED LINKS
 
-* [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Clear-HPOVAlert)
+* [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
 
 
 #### EXAMPLES
@@ -501,7 +501,7 @@ _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
  <p>
 #### RELATED LINKS
 
-* [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Clear-HPOVAlert)
+* [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
 
 
 #### EXAMPLES
@@ -756,7 +756,7 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Clear-HPOVAlert)
+* [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
 
 
 #### EXAMPLES

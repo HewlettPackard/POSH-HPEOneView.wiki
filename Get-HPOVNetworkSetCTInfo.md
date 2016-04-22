@@ -69,7 +69,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSet)
+* [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetworkSet)
 
 
 #### EXAMPLES
@@ -182,8 +182,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete) 
-* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVTask)
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete) 
+* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
 
 
 #### EXAMPLES

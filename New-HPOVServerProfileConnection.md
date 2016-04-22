@@ -479,8 +479,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfile) 
-* [Get-HPOVServerProfileConnetionList] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerProfileConnetionList)
+* [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile) 
+* [Get-HPOVServerProfileConnetionList] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnetionList)
 
 
 #### EXAMPLES

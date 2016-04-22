@@ -1140,16 +1140,16 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
-* [Copy-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Copy-HPOVProfile) 
-* [New-HPOVProfileAssign] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVProfileAssign) 
-* [Remove-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVProfile) 
-* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
-* [Get-HPOVServerHardwareType] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerHardwareType) 
-* [New-HPOVProfileConnection] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVProfileConnection) 
-* [Get-HPOVProfileConnectionList] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVProfileConnectionList) 
-* [New-HPOVProfileAttachVolume] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVProfileAttachVolume) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer) 
+* [Copy-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVProfile) 
+* [New-HPOVProfileAssign] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfileAssign) 
+* [Remove-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVProfile) 
+* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure) 
+* [Get-HPOVServerHardwareType] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerHardwareType) 
+* [New-HPOVProfileConnection] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfileConnection) 
+* [Get-HPOVProfileConnectionList] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVProfileConnectionList) 
+* [New-HPOVProfileAttachVolume] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfileAttachVolume) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 #### EXAMPLES
@@ -1429,8 +1429,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete) 
-* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVTask)
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete) 
+* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
 
 
 #### EXAMPLES

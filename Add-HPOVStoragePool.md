@@ -129,9 +129,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
-* [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStoragePool) 
-* [Add-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStorageSystem)
+* [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStoragePool) 
+* [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStoragePool) 
+* [Add-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVStorageSystem)
 
 
 #### EXAMPLES
@@ -265,9 +265,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
-* [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStoragePool) 
-* [Add-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStorageSystem)
+* [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStoragePool) 
+* [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStoragePool) 
+* [Add-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVStorageSystem)
 
 
 #### EXAMPLES
@@ -392,9 +392,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePool) 
-* [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVStoragePool) 
-* [Add-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVStorageSystem)
+* [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStoragePool) 
+* [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStoragePool) 
+* [Add-HPOVStorageSystem] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVStorageSystem)
 
 
 #### EXAMPLES

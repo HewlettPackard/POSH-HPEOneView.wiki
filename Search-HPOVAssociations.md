@@ -195,7 +195,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Search-HPOVIndex] (https://github.com/HewlettPackard/POSH-HPOneView/Search-HPOVIndex)
+* [Search-HPOVIndex] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVIndex)
 
 
 #### EXAMPLES
@@ -307,8 +307,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete) 
-* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVTask)
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete) 
+* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
 
 
 #### EXAMPLES

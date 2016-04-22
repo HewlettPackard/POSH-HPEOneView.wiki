@@ -95,7 +95,7 @@ _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automatio
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceNetworkConfig)
+* [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
 
 #### EXAMPLES
@@ -220,7 +220,7 @@ _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automatio
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceNetworkConfig)
+* [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
 
 #### EXAMPLES
@@ -342,7 +342,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceNetworkConfig)
+* [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
 
 #### EXAMPLES

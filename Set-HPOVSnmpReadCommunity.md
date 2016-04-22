@@ -97,7 +97,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSnmpReadCommunity)
+* [Get-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSnmpReadCommunity)
 
 
 #### EXAMPLES
@@ -179,7 +179,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSnmpReadCommunity)
+* [Get-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSnmpReadCommunity)
 
 
 #### EXAMPLES
@@ -261,7 +261,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSnmpReadCommunity)
+* [Get-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSnmpReadCommunity)
 
 
 #### EXAMPLES

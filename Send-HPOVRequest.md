@@ -262,7 +262,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVmgmt)
+* [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVmgmt)
 
 
 #### EXAMPLES
@@ -522,7 +522,7 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVmgmt)
+* [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVmgmt)
 
 
 #### EXAMPLES
@@ -782,7 +782,7 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVmgmt)
+* [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVmgmt)
 
 
 #### EXAMPLES

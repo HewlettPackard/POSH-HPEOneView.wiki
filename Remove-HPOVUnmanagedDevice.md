@@ -183,8 +183,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUnmanagedDevice) 
-* [New-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUnmanagedDevice)
+* [Get-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUnmanagedDevice) 
+* [New-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUnmanagedDevice)
 
 
 #### EXAMPLES
@@ -364,8 +364,8 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUnmanagedDevice) 
-* [New-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUnmanagedDevice)
+* [Get-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUnmanagedDevice) 
+* [New-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUnmanagedDevice)
 
 
 #### EXAMPLES

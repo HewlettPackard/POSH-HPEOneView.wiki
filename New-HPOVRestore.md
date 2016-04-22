@@ -169,7 +169,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVBackup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVBackup)
+* [New-HPOVBackup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
 
 
 #### EXAMPLES
@@ -322,7 +322,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVBackup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVBackup)
+* [New-HPOVBackup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
 
 
 #### EXAMPLES
@@ -468,7 +468,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVBackup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVBackup)
+* [New-HPOVBackup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
 
 
 #### EXAMPLES

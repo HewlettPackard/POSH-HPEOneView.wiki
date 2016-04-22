@@ -127,9 +127,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVBaseline) 
-* [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Restore-HPOVCustomBaseline) 
-* [Remove-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVBaseline)
+* [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBaseline) 
+* [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restore-HPOVCustomBaseline) 
+* [Remove-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVBaseline)
 
 
 #### EXAMPLES
@@ -212,7 +212,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVSppFile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSppFile)
+* [Get-HPOVSppFile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSppFile)
 
 
 #### EXAMPLES

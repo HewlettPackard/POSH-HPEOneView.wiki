@@ -185,9 +185,9 @@ _**HPOneView.Networking.EthernetNetwork**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVNetwork) 
-* [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetwork) 
-* [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSet)
+* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVNetwork) 
+* [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetwork) 
+* [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetworkSet)
 
 
 #### EXAMPLES
@@ -457,9 +457,9 @@ _**HPOneView.Networking.Networks.Ethernet [System.Management.Automation.PSCustom
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVNetwork) 
-* [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetwork) 
-* [Get-HPOVNetworkSets] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSets)
+* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVNetwork) 
+* [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetwork) 
+* [Get-HPOVNetworkSets] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetworkSets)
 
 
 #### EXAMPLES
@@ -711,9 +711,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVNetwork) 
-* [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetwork) 
-* [Get-HPOVNetworkSets] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetworkSets)
+* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVNetwork) 
+* [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetwork) 
+* [Get-HPOVNetworkSets] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetworkSets)
 
 
 #### EXAMPLES

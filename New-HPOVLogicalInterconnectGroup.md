@@ -492,11 +492,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
-* [Remove-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLogicalInterconnectGroup) 
-* [New-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVEnclosureGroup) 
-* [New-HPOVQosConfig] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVQosConfig) 
-* [New-HPOVQosTrafficClass] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVQosTrafficClass)
+* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup) 
+* [Remove-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLogicalInterconnectGroup) 
+* [New-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVEnclosureGroup) 
+* [New-HPOVQosConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVQosConfig) 
+* [New-HPOVQosTrafficClass] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVQosTrafficClass)
 
 
 #### EXAMPLES
@@ -927,9 +927,9 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
-* [Remove-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLogicalInterconnectGroup) 
-* [New-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVEnclosureGroup)
+* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup) 
+* [Remove-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLogicalInterconnectGroup) 
+* [New-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVEnclosureGroup)
 
 
 #### EXAMPLES
@@ -1364,9 +1364,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
-* [Remove-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLogicalInterconnectGroup) 
-* [New-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVEnclosureGroup)
+* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup) 
+* [Remove-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLogicalInterconnectGroup) 
+* [New-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVEnclosureGroup)
 
 
 #### EXAMPLES

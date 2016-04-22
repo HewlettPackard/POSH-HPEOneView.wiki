@@ -102,11 +102,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
-* [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVServer) 
-* [Get-HPOVIloSso] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVIloSso) 
-* [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVServerPower) 
-* [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerProfile)
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer) 
+* [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVServer) 
+* [Get-HPOVIloSso] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVIloSso) 
+* [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerPower) 
+* [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
 
 
 #### EXAMPLES
@@ -203,11 +203,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
-* [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVServer) 
-* [Get-HPOVIloSso] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVIloSso) 
-* [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVServerPower) 
-* [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerProfile)
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer) 
+* [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVServer) 
+* [Get-HPOVIloSso] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVIloSso) 
+* [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerPower) 
+* [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
 
 
 #### EXAMPLES

@@ -157,9 +157,9 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
-* [Remove-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect)
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup) 
+* [Remove-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnect)
 
 
 #### EXAMPLES
@@ -306,9 +306,9 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
-* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect)
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest) 
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnect)
 
 
 #### EXAMPLES
@@ -441,9 +441,9 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
-* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect)
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest) 
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnect)
 
 
 #### EXAMPLES

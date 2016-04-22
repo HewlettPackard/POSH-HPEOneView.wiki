@@ -123,9 +123,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
-* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVResource) 
-* [Remove-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVResource)
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest) 
+* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVResource) 
+* [Remove-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResource)
 
 
 #### EXAMPLES
@@ -235,9 +235,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
-* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVResource) 
-* [Remove-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVResource)
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest) 
+* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVResource) 
+* [Remove-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResource)
 
 
 #### EXAMPLES
@@ -347,9 +347,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
-* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVResource) 
-* [Remove-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVResource)
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest) 
+* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVResource) 
+* [Remove-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResource)
 
 
 #### EXAMPLES

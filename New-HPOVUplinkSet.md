@@ -384,10 +384,10 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect) 
-* [Get-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUplinkSet)
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnect) 
+* [Get-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUplinkSet)
 
 
 #### EXAMPLES
@@ -751,10 +751,10 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect) 
-* [Get-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUplinkSet)
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnect) 
+* [Get-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUplinkSet)
 
 
 #### EXAMPLES
@@ -1101,10 +1101,10 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect) 
-* [Get-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUplinkSet)
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnect) 
+* [Get-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUplinkSet)
 
 
 #### EXAMPLES

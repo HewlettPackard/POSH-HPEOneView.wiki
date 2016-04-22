@@ -183,9 +183,9 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 
-* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVPowerDevice) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+* [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVPowerDevice) 
+* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 #### EXAMPLES
@@ -368,9 +368,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 
-* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVPowerDevice) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+* [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVPowerDevice) 
+* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 #### EXAMPLES
@@ -555,9 +555,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPowerDevice) 
-* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVPowerDevice) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+* [Get-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVPowerDevice) 
+* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 #### EXAMPLES

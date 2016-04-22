@@ -131,14 +131,14 @@ _**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automati
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 
-* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapDirectory) 
-* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapDirectory) 
-* [Remove-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapDirectory) 
-* [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups) 
-* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapGroup) 
-* [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
-* [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapGroupRole)
+* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap) 
+* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapDirectory) 
+* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapDirectory) 
+* [Remove-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdapDirectory) 
+* [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVLdapGroups) 
+* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapGroup) 
+* [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdapGroup) 
+* [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVLdapGroupRole)
 
 
 #### EXAMPLES
@@ -304,14 +304,14 @@ _**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automati
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 
-* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapDirectory) 
-* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapDirectory) 
-* [Remove-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapDirectory) 
-* [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups) 
-* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapGroup) 
-* [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
-* [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapGroupRole)
+* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap) 
+* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapDirectory) 
+* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapDirectory) 
+* [Remove-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdapDirectory) 
+* [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVLdapGroups) 
+* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapGroup) 
+* [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdapGroup) 
+* [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVLdapGroupRole)
 
 
 #### EXAMPLES
@@ -475,12 +475,12 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap) 
-* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdap) 
-* [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVLdapGroups) 
-* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapGroup) 
-* [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLdapGroup) 
-* [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLdapGroupRole)
+* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap) 
+* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdap) 
+* [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVLdapGroups) 
+* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapGroup) 
+* [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdapGroup) 
+* [Set-HPOVLdapGroupRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVLdapGroupRole)
 
 
 #### EXAMPLES

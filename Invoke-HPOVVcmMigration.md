@@ -548,10 +548,10 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
-* [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVEnclosure) 
-* [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVEnclosure) 
-* [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVEnclosure)
+* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure) 
+* [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVEnclosure) 
+* [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVEnclosure) 
+* [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVEnclosure)
 
 
 #### EXAMPLES
@@ -1123,10 +1123,10 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
-* [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVEnclosure) 
-* [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVEnclosure) 
-* [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVEnclosure)
+* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure) 
+* [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVEnclosure) 
+* [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVEnclosure) 
+* [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVEnclosure)
 
 
 #### EXAMPLES

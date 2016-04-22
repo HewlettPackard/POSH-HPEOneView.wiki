@@ -130,10 +130,10 @@ _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObjec
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVInterconnectType] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnectType) 
-* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
-* [Show-HPOVPortStatistics] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVPortStatistics)
+* [Get-HPOVInterconnectType] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVInterconnectType) 
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup) 
+* [Show-HPOVPortStatistics] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVPortStatistics)
 
 
 #### EXAMPLES
@@ -298,10 +298,10 @@ _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObjec
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVInterconnectType] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnectType) 
-* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup) 
-* [Show-HPOVPortStatistics] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVPortStatistics)
+* [Get-HPOVInterconnectType] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVInterconnectType) 
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup) 
+* [Show-HPOVPortStatistics] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVPortStatistics)
 
 
 #### EXAMPLES
@@ -473,9 +473,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVInterconnectType] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnectType) 
-* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup) 
-* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnectGroup)
+* [Get-HPOVInterconnectType] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVInterconnectType) 
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup) 
+* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup)
 
 
 #### EXAMPLES

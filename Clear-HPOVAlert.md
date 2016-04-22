@@ -65,8 +65,8 @@ _**None**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAlert) 
-* [Set-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVAlert)
+* [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert) 
+* [Set-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAlert)
 
 
 #### EXAMPLES
@@ -176,8 +176,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAlert) 
-* [Set-HPOVAlertAssignToUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVAlertAssignToUser)
+* [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert) 
+* [Set-HPOVAlertAssignToUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAlertAssignToUser)
 
 
 #### EXAMPLES
@@ -287,8 +287,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAlert) 
-* [Set-HPOVAlertAssignToUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVAlertAssignToUser)
+* [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert) 
+* [Set-HPOVAlertAssignToUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAlertAssignToUser)
 
 
 #### EXAMPLES

@@ -210,7 +210,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVAddressPool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAddressPool)
+* [Get-HPOVAddressPool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressPool)
 
 
 #### EXAMPLES
@@ -412,7 +412,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVAddressPool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAddressPool)
+* [Get-HPOVAddressPool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressPool)
 
 
 #### EXAMPLES
@@ -643,7 +643,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVAddressPool] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAddressPool)
+* [Get-HPOVAddressPool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressPool)
 
 
 #### EXAMPLES

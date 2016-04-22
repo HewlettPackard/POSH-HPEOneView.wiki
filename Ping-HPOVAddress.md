@@ -147,8 +147,8 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p> <p>
 #### RELATED LINKS
 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt) 
-* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest)
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt) 
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest)
 
 
 #### EXAMPLES

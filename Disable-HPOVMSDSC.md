@@ -66,7 +66,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Enable-HPOVMSDSC] (https://github.com/HewlettPackard/POSH-HPOneView/Enable-HPOVMSDSC)
+* [Enable-HPOVMSDSC] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVMSDSC)
 
 
 #### EXAMPLES
@@ -150,7 +150,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Enable-HPOVMSDSC] (https://github.com/HewlettPackard/POSH-HPOneView/Enable-HPOVMSDSC)
+* [Enable-HPOVMSDSC] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVMSDSC)
 
 
 #### EXAMPLES

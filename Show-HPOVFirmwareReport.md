@@ -204,10 +204,10 @@ _**System.Collection.ArrayList<HPOneView.FirmwareReport>**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosureGroup) 
-* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
-* [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnect) 
-* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer)
+* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup) 
+* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure) 
+* [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVInterconnect) 
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
 
 
 #### EXAMPLES
@@ -416,8 +416,8 @@ _**System.Object**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
-* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer)
+* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure) 
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
 
 
 #### EXAMPLES
@@ -626,8 +626,8 @@ _**System.Object**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
-* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer)
+* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure) 
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
 
 
 #### EXAMPLES

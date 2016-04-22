@@ -66,8 +66,8 @@ _**System.Boolean**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVEulaStatus) 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt)
+* [Set-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVEulaStatus) 
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
 
 #### EXAMPLES
@@ -150,8 +150,8 @@ _**System.Boolean**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVEulaStatus) 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt)
+* [Set-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVEulaStatus) 
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
 
 #### EXAMPLES
@@ -234,8 +234,8 @@ _**System.Boolean**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVEulaStatus) 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt)
+* [Set-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVEulaStatus) 
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
 
 #### EXAMPLES

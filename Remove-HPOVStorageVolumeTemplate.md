@@ -191,9 +191,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePoolTemplate) 
-* [New-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStoragePoolTemplate) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+* [Get-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStoragePoolTemplate) 
+* [New-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVStoragePoolTemplate) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 #### EXAMPLES
@@ -353,9 +353,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePoolTemplate) 
-* [New-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStoragePoolTemplate) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+* [Get-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStoragePoolTemplate) 
+* [New-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVStoragePoolTemplate) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 #### EXAMPLES
@@ -515,9 +515,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVStoragePoolTemplate) 
-* [New-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVStoragePoolTemplate) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+* [Get-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStoragePoolTemplate) 
+* [New-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVStoragePoolTemplate) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 #### EXAMPLES

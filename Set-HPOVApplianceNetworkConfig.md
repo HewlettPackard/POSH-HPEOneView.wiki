@@ -592,8 +592,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVApplianceNetworkConfig) 
-* [Get-HPOVApplianceDateTime] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVApplianceDateTime)
+* [Get-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceNetworkConfig) 
+* [Get-HPOVApplianceDateTime] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceDateTime)
 
 
 #### EXAMPLES
@@ -1177,7 +1177,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVApplianceNetworkConfig)
+* [Get-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceNetworkConfig)
 
 
 #### EXAMPLES
@@ -1761,7 +1761,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVApplianceNetworkConfig)
+* [Get-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceNetworkConfig)
 
 
 #### EXAMPLES

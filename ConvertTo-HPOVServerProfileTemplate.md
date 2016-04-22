@@ -163,14 +163,14 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
-* [Copy-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Copy-HPOVServerProfile) 
-* [New-HPOVServerProfileAssign] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfileAssign) 
-* [Remove-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServerProfile) 
-* [Get-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServerProfileTemplate) 
-* [New-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVServerProfileTemplate) 
-* [Remove-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServerProfileTemplate) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer) 
+* [Copy-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVServerProfile) 
+* [New-HPOVServerProfileAssign] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileAssign) 
+* [Remove-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile) 
+* [Get-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileTemplate) 
+* [New-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileTemplate) 
+* [Remove-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfileTemplate) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 #### EXAMPLES

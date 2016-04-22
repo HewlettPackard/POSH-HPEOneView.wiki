@@ -124,10 +124,10 @@ _****_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
-* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
-* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUser) 
-* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVUser)
+* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUser) 
+* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUser) 
+* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUser) 
+* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVUser)
 
 
 #### EXAMPLES
@@ -236,10 +236,10 @@ _****_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
-* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
-* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUser) 
-* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVUser)
+* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUser) 
+* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUser) 
+* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUser) 
+* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVUser)
 
 
 #### EXAMPLES
@@ -348,10 +348,10 @@ _****_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
-* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
-* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUser) 
-* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVUser)
+* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUser) 
+* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUser) 
+* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUser) 
+* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVUser)
 
 
 #### EXAMPLES

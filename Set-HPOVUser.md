@@ -351,13 +351,13 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
-* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
-* [Set-HPOVUserPassword] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserPassword) 
-* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVUser) 
-* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVRole) 
-* [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 
-* [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVUserSession)
+* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUser) 
+* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUser) 
+* [Set-HPOVUserPassword] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUserPassword) 
+* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVUser) 
+* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRole) 
+* [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUserRole) 
+* [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVUserSession)
 
 
 #### EXAMPLES
@@ -673,13 +673,13 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
-* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
-* [Set-HPOVUserPassword] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserPassword) 
-* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVUser) 
-* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVRole) 
-* [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 
-* [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVUserSession)
+* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUser) 
+* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUser) 
+* [Set-HPOVUserPassword] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUserPassword) 
+* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVUser) 
+* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRole) 
+* [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUserRole) 
+* [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVUserSession)
 
 
 #### EXAMPLES
@@ -995,13 +995,13 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVUser) 
-* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
-* [Set-HPOVUserPassword] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserPassword) 
-* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVUser) 
-* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVRole) 
-* [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUserRole) 
-* [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVUserSession)
+* [Get-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUser) 
+* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUser) 
+* [Set-HPOVUserPassword] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUserPassword) 
+* [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVUser) 
+* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRole) 
+* [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUserRole) 
+* [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVUserSession)
 
 
 #### EXAMPLES

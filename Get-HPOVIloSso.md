@@ -93,11 +93,11 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 
-* [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVServer) 
-* [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVServer) 
-* [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVServerPower) 
-* [Update-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVServer)
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer) 
+* [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVServer) 
+* [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServer) 
+* [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerPower) 
+* [Update-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServer)
 
 
 #### EXAMPLES

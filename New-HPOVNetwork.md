@@ -515,9 +515,9 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
-* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVNetwork) 
-* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVNetwork)
+* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetwork) 
+* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVNetwork) 
+* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetwork)
 
 
 #### EXAMPLES
@@ -1107,9 +1107,9 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
-* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVNetwork) 
-* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVNetwork)
+* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetwork) 
+* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVNetwork) 
+* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetwork)
 
 
 #### EXAMPLES
@@ -1676,9 +1676,9 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
-* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVNetwork) 
-* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVNetwork)
+* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetwork) 
+* [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVNetwork) 
+* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetwork)
 
 
 #### EXAMPLES

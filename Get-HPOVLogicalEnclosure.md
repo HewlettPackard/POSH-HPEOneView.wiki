@@ -100,9 +100,9 @@ _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosure) 
-* [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVEnclosure) 
-* [Update-HPOVLogicalEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVLogicalEnclosure)
+* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure) 
+* [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVEnclosure) 
+* [Update-HPOVLogicalEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalEnclosure)
 
 
 #### EXAMPLES

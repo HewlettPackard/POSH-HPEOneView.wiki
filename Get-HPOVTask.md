@@ -247,9 +247,9 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p> <p>
 #### RELATED LINKS
 
-* [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskAccepted) 
-* [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskStart) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+* [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskAccepted) 
+* [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 #### EXAMPLES
@@ -522,9 +522,9 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p> <p>
 #### RELATED LINKS
 
-* [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskAccepted) 
-* [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskStart) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+* [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskAccepted) 
+* [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 #### EXAMPLES
@@ -797,9 +797,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p> <p>
 #### RELATED LINKS
 
-* [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskAccepted) 
-* [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskStart) 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete)
+* [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskAccepted) 
+* [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart) 
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 #### EXAMPLES

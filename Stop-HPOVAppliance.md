@@ -127,7 +127,7 @@ _**System.String**_
  <p>
 #### RELATED LINKS
 
-* [Restart-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Restart-HPOVAppliance)
+* [Restart-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVAppliance)
 
 
 #### EXAMPLES
@@ -250,7 +250,7 @@ _**System.String**_
  <p>
 #### RELATED LINKS
 
-* [Restart-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Restart-HPOVAppliance)
+* [Restart-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVAppliance)
 
 
 #### EXAMPLES
@@ -371,7 +371,7 @@ _**System.String**_
  <p>
 #### RELATED LINKS
 
-* [Restart-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Restart-HPOVAppliance)
+* [Restart-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVAppliance)
 
 
 #### EXAMPLES

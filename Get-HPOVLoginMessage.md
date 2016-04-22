@@ -70,7 +70,7 @@ _**HPOneView.Appliance.LoginMessage**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVLoginMessage] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVLoginMessage)
+* [Set-HPOVLoginMessage] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVLoginMessage)
 
 
 #### EXAMPLES

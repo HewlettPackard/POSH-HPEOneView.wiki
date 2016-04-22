@@ -166,7 +166,7 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Search-HPOVAssociations] (https://github.com/HewlettPackard/POSH-HPOneView/Search-HPOVAssociations)
+* [Search-HPOVAssociations] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVAssociations)
 
 
 #### EXAMPLES
@@ -285,8 +285,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete) 
-* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVTask)
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete) 
+* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
 
 
 #### EXAMPLES

@@ -100,7 +100,7 @@ _**The generated backup File**_
  <p> <p>
 #### RELATED LINKS
 
-* [New-HPOVRestore] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVRestore)
+* [New-HPOVRestore] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRestore)
 
 
 #### EXAMPLES
@@ -182,7 +182,7 @@ _**The generated backup File**_
  <p> <p>
 #### RELATED LINKS
 
-* [New-HPOVRestore] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVRestore)
+* [New-HPOVRestore] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRestore)
 
 
 #### EXAMPLES
@@ -264,7 +264,7 @@ _**The generated backup File**_
  <p> <p>
 #### RELATED LINKS
 
-* [New-HPOVRestore] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVRestore)
+* [New-HPOVRestore] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRestore)
 
 
 #### EXAMPLES

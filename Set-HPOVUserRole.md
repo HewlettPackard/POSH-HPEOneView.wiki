@@ -135,9 +135,9 @@ _**Updated user account with new role(s).**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVRole) 
-* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
-* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUser)
+* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRole) 
+* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUser) 
+* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUser)
 
 
 #### EXAMPLES
@@ -254,9 +254,9 @@ _**Updated user account with new role(s).**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVRole) 
-* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
-* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUser)
+* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRole) 
+* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUser) 
+* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUser)
 
 
 #### EXAMPLES
@@ -373,9 +373,9 @@ _**Updated user account with new role(s).**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVRole) 
-* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVUser) 
-* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVUser)
+* [Get-HPOVRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRole) 
+* [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUser) 
+* [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUser)
 
 
 #### EXAMPLES

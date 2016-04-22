@@ -242,8 +242,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSMTPConfig) 
-* [Add-HPOVSmtpAlertEmailFilter] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSmtpAlertEmailFilter)
+* [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig) 
+* [Add-HPOVSmtpAlertEmailFilter] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
 
 
 #### EXAMPLES
@@ -476,8 +476,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSMTPConfig) 
-* [Add-HPOVSmtpAlertEmailFilter] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVSmtpAlertEmailFilter)
+* [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig) 
+* [Add-HPOVSmtpAlertEmailFilter] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
 
 
 #### EXAMPLES

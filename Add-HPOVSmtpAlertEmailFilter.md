@@ -129,8 +129,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVSMTPConfig) 
-* [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSMTPConfig)
+* [Set-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSMTPConfig) 
+* [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig)
 
 
 #### EXAMPLES
@@ -245,8 +245,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVSMTPConfig) 
-* [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVSMTPConfig)
+* [Set-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSMTPConfig) 
+* [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig)
 
 
 #### EXAMPLES

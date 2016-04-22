@@ -145,8 +145,8 @@ _**HPOneView.Networking.SnmpConfiguration [System.Management.Automation.PSCustom
  <p>
 #### RELATED LINKS
 
-* [New-HPOVSnmpTrapDestination] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVSnmpTrapDestination) 
-* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup)
+* [New-HPOVSnmpTrapDestination] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVSnmpTrapDestination) 
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup)
 
 
 #### EXAMPLES

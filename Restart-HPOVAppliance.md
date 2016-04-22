@@ -132,7 +132,7 @@ _**System.String**_
  <p>
 #### RELATED LINKS
 
-* [Stop-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Stop-HPOVAppliance)
+* [Stop-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVAppliance)
 
 
 #### EXAMPLES
@@ -255,7 +255,7 @@ _**System.String**_
  <p>
 #### RELATED LINKS
 
-* [Stop-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Stop-HPOVAppliance)
+* [Stop-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVAppliance)
 
 
 #### EXAMPLES
@@ -378,7 +378,7 @@ _**System.String**_
  <p>
 #### RELATED LINKS
 
-* [Stop-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Stop-HPOVAppliance)
+* [Stop-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVAppliance)
 
 
 #### EXAMPLES

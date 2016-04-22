@@ -129,9 +129,9 @@ _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PS
  <p>
 #### RELATED LINKS
 
-* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
-* [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnect) 
-* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect)
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest) 
+* [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVInterconnect) 
+* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnect)
 
 
 #### EXAMPLES
@@ -335,9 +335,9 @@ _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PS
  <p>
 #### RELATED LINKS
 
-* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
-* [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVInterconnect) 
-* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalInterconnect)
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest) 
+* [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVInterconnect) 
+* [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnect)
 
 
 #### EXAMPLES

@@ -95,8 +95,8 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAddressRange) 
-* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVAddressRange)
+* [Get-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressRange) 
+* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
 
 
 #### EXAMPLES
@@ -227,8 +227,8 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVAddressRange) 
-* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVAddressRange)
+* [Get-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressRange) 
+* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
 
 
 #### EXAMPLES

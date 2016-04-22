@@ -91,7 +91,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Install-HPOVUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Install-HPOVUpdate)
+* [Install-HPOVUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Install-HPOVUpdate)
 
 
 #### EXAMPLES
@@ -207,7 +207,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Install-HPOVUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Install-HPOVUpdate)
+* [Install-HPOVUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Install-HPOVUpdate)
 
 
 #### EXAMPLES

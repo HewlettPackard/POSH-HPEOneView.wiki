@@ -154,8 +154,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLicense) 
-* [New-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLicense)
+* [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLicense) 
+* [New-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLicense)
 
 
 #### EXAMPLES
@@ -304,8 +304,8 @@ _**System.String**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLicense) 
-* [New-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLicense)
+* [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLicense) 
+* [New-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLicense)
 
 
 #### EXAMPLES

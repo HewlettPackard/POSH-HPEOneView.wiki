@@ -162,8 +162,8 @@ _**HPOneView.Networking.QosConfiguration [System.Management.Automation.PSCustomO
  <p>
 #### RELATED LINKS
 
-* [New-HPOVQosTrafficClass] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVQosTrafficClass) 
-* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup)
+* [New-HPOVQosTrafficClass] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVQosTrafficClass) 
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup)
 
 
 #### EXAMPLES

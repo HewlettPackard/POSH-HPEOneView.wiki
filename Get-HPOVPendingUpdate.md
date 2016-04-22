@@ -69,8 +69,8 @@ _**HPOneView.Appliance.Update.Pending [System.Management.Automation.PSCustomObje
  <p>
 #### RELATED LINKS
 
-* [Remove-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPendingUpdate) 
-* [Install-HPOVUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Install-HPOVUpdate)
+* [Remove-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPendingUpdate) 
+* [Install-HPOVUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Install-HPOVUpdate)
 
 
 #### EXAMPLES

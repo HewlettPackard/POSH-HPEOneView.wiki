@@ -68,7 +68,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt)
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
 
 #### EXAMPLES
@@ -159,7 +159,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt)
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
 
 #### EXAMPLES
@@ -241,7 +241,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt)
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
 
 #### EXAMPLES

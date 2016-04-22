@@ -126,8 +126,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLicense) 
-* [Remove-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLicense)
+* [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLicense) 
+* [Remove-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLicense)
 
 
 #### EXAMPLES
@@ -252,8 +252,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLicense) 
-* [Remove-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLicense)
+* [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLicense) 
+* [Remove-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLicense)
 
 
 #### EXAMPLES
@@ -374,7 +374,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLicense)
+* [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLicense)
 
 
 #### EXAMPLES

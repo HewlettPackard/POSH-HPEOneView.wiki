@@ -318,8 +318,8 @@ _**HPOneView.Networking.QosTrafficClassifier [System.Management.Automation.PSCus
  <p>
 #### RELATED LINKS
 
-* [New-HPOVQosConfig] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVQosConfig) 
-* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLogicalInterconnectGroup)
+* [New-HPOVQosConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVQosConfig) 
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup)
 
 
 #### EXAMPLES

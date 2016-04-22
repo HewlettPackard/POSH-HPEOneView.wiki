@@ -174,7 +174,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Show-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/Show-HPOVAppliance)
+* [Show-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVAppliance)
 
 
 #### EXAMPLES
@@ -288,8 +288,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/Wait-HPOVTaskComplete) 
-* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVTask)
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete) 
+* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
 
 
 #### EXAMPLES

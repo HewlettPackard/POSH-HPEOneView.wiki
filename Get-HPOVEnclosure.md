@@ -160,12 +160,12 @@ _**System.Object**_
  <p>
 #### RELATED LINKS
 
-* [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVEnclosure) 
-* [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVEnclosure) 
-* [Get-HPOVLogicalEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLogicalEnclosure) 
-* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosureGroup) 
-* [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVEnclosure) 
-* [Update-HPOVLogicalEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Update-HPOVLogicalEnclosure)
+* [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVEnclosure) 
+* [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVEnclosure) 
+* [Get-HPOVLogicalEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalEnclosure) 
+* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup) 
+* [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVEnclosure) 
+* [Update-HPOVLogicalEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalEnclosure)
 
 
 #### EXAMPLES
@@ -406,9 +406,9 @@ _**System.Object**_
  <p>
 #### RELATED LINKS
 
-* [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVEnclosure) 
-* [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVEnclosure) 
-* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosureGroup)
+* [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVEnclosure) 
+* [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVEnclosure) 
+* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
 
 
 #### EXAMPLES
@@ -649,9 +649,9 @@ _**System.Object**_
  <p>
 #### RELATED LINKS
 
-* [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVEnclosure) 
-* [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVEnclosure) 
-* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEnclosureGroup)
+* [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVEnclosure) 
+* [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVEnclosure) 
+* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
 
 
 #### EXAMPLES

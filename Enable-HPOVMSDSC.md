@@ -66,7 +66,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Disable-HPOVMSDSC] (https://github.com/HewlettPackard/POSH-HPOneView/Disable-HPOVMSDSC)
+* [Disable-HPOVMSDSC] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVMSDSC)
 
 
 #### EXAMPLES
@@ -150,7 +150,7 @@ _**None.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Disable-HPOVMSDSC] (https://github.com/HewlettPackard/POSH-HPOneView/Disable-HPOVMSDSC)
+* [Disable-HPOVMSDSC] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVMSDSC)
 
 
 #### EXAMPLES

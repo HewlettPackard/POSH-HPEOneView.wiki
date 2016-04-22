@@ -160,7 +160,7 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVAddressRange)
+* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
 
 
 #### EXAMPLES
@@ -319,7 +319,7 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVAddressRange)
+* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
 
 
 #### EXAMPLES
@@ -478,7 +478,7 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVAddressRange)
+* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
 
 
 #### EXAMPLES

@@ -127,9 +127,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
-* [New-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVResource) 
-* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVResource)
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest) 
+* [New-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVResource) 
+* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVResource)
 
 
 #### EXAMPLES
@@ -293,9 +293,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
-* [New-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVResource) 
-* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVResource)
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest) 
+* [New-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVResource) 
+* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVResource)
 
 
 #### EXAMPLES
@@ -459,9 +459,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/Send-HPOVRequest) 
-* [New-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVResource) 
-* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVResource)
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest) 
+* [New-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVResource) 
+* [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVResource)
 
 
 #### EXAMPLES

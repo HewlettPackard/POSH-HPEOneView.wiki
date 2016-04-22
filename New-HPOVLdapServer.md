@@ -127,11 +127,11 @@ _**HPOneView.Appliance.AuthDirectoryServer [System.Management.Automation.PSCusto
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLap) 
-* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapDirectory) 
-* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapDirectory) 
-* [Enable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/Enable-HPOVLdapLocalLogin) 
-* [Disable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/Disable-HPOVLdapLocalLogin)
+* [Get-HPOVLap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLap) 
+* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapDirectory) 
+* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapDirectory) 
+* [Enable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVLdapLocalLogin) 
+* [Disable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVLdapLocalLogin)
 
 
 #### EXAMPLES
@@ -286,9 +286,9 @@ _**System.Collections.Hashtable**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLap) 
-* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdapDirectory) 
-* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdapDirectory)
+* [Get-HPOVLap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLap) 
+* [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapDirectory) 
+* [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapDirectory)
 
 
 #### EXAMPLES
@@ -443,8 +443,8 @@ _**System.Collections.Hashtable**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLdap) 
-* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLdap)
+* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdap) 
+* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap)
 
 
 #### EXAMPLES

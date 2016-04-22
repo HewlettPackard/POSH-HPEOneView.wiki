@@ -71,8 +71,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt) 
-* [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEulaStatus)
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt) 
+* [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEulaStatus)
 
 
 #### EXAMPLES
@@ -162,8 +162,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt) 
-* [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEulaStatus)
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt) 
+* [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEulaStatus)
 
 
 #### EXAMPLES
@@ -253,8 +253,8 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Connect-HPOVMgmt) 
-* [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVEulaStatus)
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt) 
+* [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEulaStatus)
 
 
 #### EXAMPLES

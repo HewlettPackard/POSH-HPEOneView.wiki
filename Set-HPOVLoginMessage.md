@@ -124,7 +124,7 @@ _**HPOneView.Appliance.LoginMessage**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVLoginMessage] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVLoginMessage)
+* [Get-HPOVLoginMessage] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLoginMessage)
 
 
 #### EXAMPLES

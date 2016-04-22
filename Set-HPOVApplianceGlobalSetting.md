@@ -153,7 +153,7 @@ _**The setting object with updated parameters.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVApplianceGlobalSetting)
+* [Get-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceGlobalSetting)
 
 
 #### EXAMPLES
@@ -262,7 +262,7 @@ _**The setting object with updated parameters.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVApplianceGlobalSetting)
+* [Get-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceGlobalSetting)
 
 
 #### EXAMPLES
@@ -371,7 +371,7 @@ _**The setting object with updated parameters.**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVApplianceGlobalSetting)
+* [Get-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceGlobalSetting)
 
 
 #### EXAMPLES

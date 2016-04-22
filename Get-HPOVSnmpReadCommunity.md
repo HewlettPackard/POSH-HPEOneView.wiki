@@ -71,7 +71,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVSnmpReadCommunity)
+* [Set-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSnmpReadCommunity)
 
 
 #### EXAMPLES
@@ -154,7 +154,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVSnmpReadCommunity)
+* [Set-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSnmpReadCommunity)
 
 
 #### EXAMPLES
@@ -237,7 +237,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVSnmpReadCommunity)
+* [Set-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSnmpReadCommunity)
 
 
 #### EXAMPLES

@@ -299,8 +299,8 @@ _**Write-Progress**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVPendingUpdate) 
-* [Remove-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPendingUpdate)
+* [Get-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVPendingUpdate) 
+* [Remove-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPendingUpdate)
 
 
 #### EXAMPLES
@@ -607,7 +607,7 @@ _**Write-Progress**_
  <p>
 #### RELATED LINKS
 
-* [Remove-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPendingUpdate)
+* [Remove-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPendingUpdate)
 
 
 #### EXAMPLES

@@ -413,9 +413,9 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
-* [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetwork) 
-* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVNetwork)
+* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetwork) 
+* [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetwork) 
+* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetwork)
 
 
 #### EXAMPLES
@@ -826,9 +826,9 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
-* [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetwork) 
-* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVNetwork)
+* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetwork) 
+* [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetwork) 
+* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetwork)
 
 
 #### EXAMPLES
@@ -1187,9 +1187,9 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVNetwork) 
-* [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVNetwork) 
-* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVNetwork)
+* [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetwork) 
+* [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetwork) 
+* [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetwork)
 
 
 #### EXAMPLES

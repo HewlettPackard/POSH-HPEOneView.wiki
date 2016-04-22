@@ -195,7 +195,7 @@ _**The generated Support Dump File**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVlogicalinterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVlogicalinterconnect)
+* [Get-HPOVlogicalinterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVlogicalinterconnect)
 
 
 #### EXAMPLES
@@ -372,7 +372,7 @@ _**The generated Support Dump File**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVlogicalinterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVlogicalinterconnect)
+* [Get-HPOVlogicalinterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVlogicalinterconnect)
 
 
 #### EXAMPLES
@@ -569,7 +569,7 @@ _**The generated Support Dump File**_
  <p> <p>
 #### RELATED LINKS
 
-* [Get-HPOVlogicalinterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVlogicalinterconnect)
+* [Get-HPOVlogicalinterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVlogicalinterconnect)
 
 
 #### EXAMPLES

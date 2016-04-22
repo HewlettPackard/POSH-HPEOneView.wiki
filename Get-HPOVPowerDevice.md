@@ -100,8 +100,8 @@ _**HPOneView.PowerDeliveryDevice [System.Management.Automation.PSCustomObject]**
  <p>
 #### RELATED LINKS
 
-* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVPowerDevice) 
-* [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPowerDevice)
+* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice) 
+* [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPowerDevice)
 
 
 #### EXAMPLES
@@ -191,8 +191,8 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVPowerDevice) 
-* [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPowerDevice)
+* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice) 
+* [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPowerDevice)
 
 
 #### EXAMPLES
@@ -282,8 +282,8 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Add-HPOVPowerDevice) 
-* [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVPowerDevice)
+* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice) 
+* [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPowerDevice)
 
 
 #### EXAMPLES

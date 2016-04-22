@@ -207,7 +207,7 @@ _**HPOneView.Appliance.Connection**_
  <p>
 #### RELATED LINKS
 
-* [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Disconnect-HPOVMgmt)
+* [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disconnect-HPOVMgmt)
 
 
 #### EXAMPLES
@@ -393,7 +393,7 @@ _**None.**_
  <p>
 #### RELATED LINKS
 
-* [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Disconnect-HPOVMgmt)
+* [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disconnect-HPOVMgmt)
 
 
 #### EXAMPLES
@@ -584,7 +584,7 @@ _**None.**_
  <p>
 #### RELATED LINKS
 
-* [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/Disconnect-HPOVMgmt)
+* [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disconnect-HPOVMgmt)
 
 
 #### EXAMPLES

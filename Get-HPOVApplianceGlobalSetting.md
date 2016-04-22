@@ -98,7 +98,7 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceGlobalSetting)
+* [Set-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceGlobalSetting)
 
 
 #### EXAMPLES
@@ -181,7 +181,7 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceGlobalSetting)
+* [Set-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceGlobalSetting)
 
 
 #### EXAMPLES
@@ -264,7 +264,7 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [Set-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/Set-HPOVApplianceGlobalSetting)
+* [Set-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceGlobalSetting)
 
 
 #### EXAMPLES

@@ -179,8 +179,8 @@ _**HPOneView.Appliance.License**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLicense) 
-* [Remove-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLicense)
+* [New-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLicense) 
+* [Remove-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLicense)
 
 
 #### EXAMPLES
@@ -371,8 +371,8 @@ _**HPOneView.Appliance.License**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLicense) 
-* [Remove-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/Remove-HPOVLicense)
+* [New-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLicense) 
+* [Remove-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLicense)
 
 
 #### EXAMPLES
@@ -551,7 +551,7 @@ _**System.Array**_
  <p>
 #### RELATED LINKS
 
-* [New-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/New-HPOVLicense)
+* [New-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLicense)
 
 
 #### EXAMPLES
