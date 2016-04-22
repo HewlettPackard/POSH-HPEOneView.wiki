@@ -52,7 +52,7 @@ Binds a server profile resource to the provided server profile template
 
 `-profile <Object>`
 
-	A server profile name, URI, or resource object 
+	 
 
 
 <table>
@@ -163,12 +163,16 @@ Binds a server profile resource to the provided server profile template
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**A PSCustom object representing a server profile template resource retrieved from the HPE OneView appliance**_
- <p> <p>
+_**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+ <p> A PSCustom object representing a server profile template resource retrieved from the HPE OneView appliance
+ <p>
 
 #### OUTPUTS
-_**An HPE OneView task resource object or collection of task resource objects**_
- <p> <p>
+_**System.Collections.ArrayList<HPOneView.Appliance.AsyncTask>**_
+ <p> Collection of task resource objects.
+ <p> _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+ <p> An HPE OneView task resource object.
+ <p>
 #### RELATED LINKS
 
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/Get-HPOVServer) 

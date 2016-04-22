@@ -18,9 +18,9 @@ Change status of an alert.
 
 <pre><code> Set-HPOVAlert [-Alert] &lt;Object&gt; [[-AssignToUser] &lt;String&gt;] [[-Notes] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Set-HPOVAlert [-Cleared] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVAlert [-Alert] &lt;Object&gt; [-Active] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Set-HPOVAlert [-Active] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVAlert [-Alert] &lt;Object&gt; [-Cleared] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -171,7 +171,9 @@ In order for an Administrator to change the status of an Alert, the Administrato
 	Aliases [-Appliance] 
 
   
- Specify one HPOneView.Appliance.Connection object or Name property value. 
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} 
 
 
 <table>

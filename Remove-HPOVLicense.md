@@ -15,8 +15,6 @@ REmove installed licenses on the appliance.
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVLicense [-Resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
-
 <pre><code> Remove-HPOVLicense [-Resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
@@ -149,7 +147,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 
 #### OUTPUTS
-_**System.String**_
+_**System.Management.Automation.PSCustomObject**_
  <p> Success message.
  <p> _**System.Management.Automation.ErrorRecord**_
  <p> Error message of in-use license key.

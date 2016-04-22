@@ -14,9 +14,9 @@ Unassign or Reassign an existing Server Profile.
 
 #### SYNTAX
 
-<pre><code> New-HPOVServerProfileAssign [-Profile] &lt;Object&gt; [-Server] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileAssign [-ServerProfile] &lt;Object&gt; [-Server] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileAssign [-Profile] &lt;Object&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVServerProfileAssign [-ServerProfile] &lt;Object&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +25,11 @@ This Cmdlet is used to unassign or reassign an existing HPE OneView Server Profi
 #### PARAMETERS
 
 
-`-Profile <Object>`
+`-ServerProfile <Object>`
 
-	The name or object of the server profile resource to modify assignment. 
+	Aliases [-Profile] 
+
+ The name or object of the server profile resource to modify assignment. 
 
 
 <table>

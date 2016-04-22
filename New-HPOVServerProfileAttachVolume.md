@@ -463,7 +463,7 @@ _**System.String**_
  <p>
 
 #### OUTPUTS
-_**HPONeView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+_**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
  <p> When attaching a one or more Storage Volumes to an existing Server Profile, an Appliance Async Task will be created.
  <p> _**HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]**_
  <p> Returns a storage volume attachment object which may be used during profile creation.  Returned resource:

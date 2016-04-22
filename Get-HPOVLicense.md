@@ -16,7 +16,7 @@ Gets the installed licenses on the appliance.
 
 #### SYNTAX
 
-<pre><code> Get-HPOVLicense [[-Type] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVLicense [[-Type] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Summary] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -79,9 +79,36 @@ This Cmdlet will retrieve licenses installed on the appliance.  You can use this
 <td>false</td></tr></tbody></table>
 
 
+`-Summary [<SwitchParameter>]`
+
+	Display a condensed summary view of the installed or required licenses.  This does not return a License object that can be used with Remove-HPOVLicense. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
 `-Report [<SwitchParameter>]`
 
-	 
+	Generate a report of installed or required licenses, their type and assigned Nodes. 
 
 
 <table>
@@ -161,13 +188,33 @@ _**HPOneView.Appliance.License**_
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVLicense
-License Name         Available        Consumed        Total   Unlicensed
-------------         ---------        --------        -----   ----------
-HPE OneView Advanced         16              16           32            0
+Product           : HP OneView Advanced
+AvailableCapacity : 1
+ConsumedCapacity  : 0
+TotalCapacity     : 1
+UnlicensedCount   : 0
+
+Product           : HP OneView Advanced
+AvailableCapacity : 1
+ConsumedCapacity  : 0
+TotalCapacity     : 1
+UnlicensedCount   : 0
+
+Product           : HP OneView Advanced
+AvailableCapacity : 16
+ConsumedCapacity  : 16
+TotalCapacity     : 32
+UnlicensedCount   : 0
+
+Product           : HP OneView Advanced w/o iLO
+AvailableCapacity : 9
+ConsumedCapacity  : 7
+TotalCapacity     : 16
+UnlicensedCount   : 0
 
 
 </pre>
-Get a summary report of licenses
+Retrieve all installed license objects on the connected appliance(s).
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
