@@ -207,7 +207,9 @@ _**HPOneView.Appliance.Connection**_
  <p>
 #### RELATED LINKS
 
-* [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disconnect-HPOVMgmt)
+* [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disconnect-HPOVMgmt) 
+* [Start-HPOVLibraryTrace] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Start-HPOVLibraryTrace) 
+* [Stop-HPOVLibraryTrace] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVLibraryTrace)
 
 
 #### EXAMPLES
