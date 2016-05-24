@@ -14,17 +14,17 @@ Create volume attachment for a server profile.
 
 #### SYNTAX
 
-<pre><code> New-HPOVServerProfileAttachVolume [[-VolumeID] &lt;Int32&gt;] [-Volume] &lt;Object&gt; [[-LunIdType] &lt;String&gt;] [[-ProfileConnectionID] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileAttachVolume [[-VolumeID] &lt;Int32&gt;] [-Volume] &lt;Object&gt; [[-LunIdType] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileAttachVolume [-ServerProfile] &lt;Object&gt; [[-VolumeID] &lt;Int32&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;] [[-LunIdType] &lt;String&gt;] [[-LunID] &lt;Int32&gt;] [[-ProfileConnectionID] &lt;Int32&gt;] [[-HostOStype] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileAttachVolume [-ServerProfile] &lt;Object&gt; [[-VolumeID] &lt;Int32&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;] [[-LunIdType] &lt;String&gt;] [[-LunID] &lt;Int32&gt;] [[-HostOStype] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileAttachVolume [-ServerProfile] &lt;Object&gt; [[-VolumeID] &lt;Int32&gt;] [-Volume] &lt;Object&gt; [[-LunIdType] &lt;String&gt;] [[-LunID] &lt;Int32&gt;] [[-ProfileConnectionID] &lt;Int32&gt;] [[-HostOStype] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileAttachVolume [-ServerProfile] &lt;Object&gt; [[-VolumeID] &lt;Int32&gt;] [-Volume] &lt;Object&gt; [[-LunIdType] &lt;String&gt;] [[-LunID] &lt;Int32&gt;] [[-HostOStype] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileAttachVolume [[-VolumeID] &lt;Int32&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;] [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [[-ProfileConnectionID] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileAttachVolume [[-VolumeID] &lt;Int32&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;] [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileAttachVolume [[-VolumeID] &lt;Int32&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;] [[-LunIdType] &lt;String&gt;] [[-ProfileConnectionID] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileAttachVolume [[-VolumeID] &lt;Int32&gt;] [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;] [[-LunIdType] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileAttachVolume [[-VolumeID] &lt;Int32&gt;] [-Volume] &lt;Object&gt; [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [[-ProfileConnectionID] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVServerProfileAttachVolume [[-VolumeID] &lt;Int32&gt;] [-Volume] &lt;Object&gt; [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -110,7 +110,7 @@ This Cmdlet will assist with creating a Storage Volume object to then attach to 
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByValue)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -164,7 +164,7 @@ This Cmdlet will assist with creating a Storage Volume object to then attach to 
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByValue)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -215,7 +215,7 @@ This Cmdlet will assist with creating a Storage Volume object to then attach to 
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>10240 </td></tr>
+<td>0 </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -310,33 +310,6 @@ This Cmdlet will assist with creating a Storage Volume object to then attach to 
 `-LunID [<Int32>]`
 
 	The Host LUN ID numerical value that will be configured in the Volume export on the Storage System.  Accepted range: 0-254 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>named</td></tr>
-<tr>
-<td>Default value</td>
-<td>0 </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
-
-`-ProfileConnectionID [<Int32>]`
-
-	The Server Profile Connection ID.  If value is not provided, the New-HPOVServerProfile will attempt to detect the FC connection that will map to the Volume. 
 
 
 <table>

@@ -14,7 +14,7 @@ Set appliancce Login Message.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVLoginMessage [-Message] &lt;String&gt; [[-Acknowledgement] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVLoginMessage [-Message] &lt;String&gt; [[-Acknowledgement] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -77,7 +77,7 @@ Configure the Login Message for the connected appliance(s).  You can also set th
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Object>]`
+`-ApplianceConnection [<Array>]`
 
 	Aliases [-Appliance] 
 

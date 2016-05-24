@@ -20,7 +20,7 @@ Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
 <pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-VlanRange] &lt;String&gt; [[-VLANType] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-SmartLink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-VlanId] &lt;Int32&gt; [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-VlanId] &lt;Int32&gt; [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-FabricType] &lt;String&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
@@ -586,6 +586,22 @@ PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximu
 Creates a new FC network type, called 'Fabric A', preferred bandwidth is 2Gb/s and max is 4Gb/s, and is associated with a Managed SAN Fabric.
  
 <pre>-------------------------- EXAMPLE 9 --------------------------
+        
+PS C:\> New-HPOVNetwork -Name 'FCOE Fabric VLAN1001' -Type FCoE -VlanId 1001
+
+</pre>
+Create an FCoE network, with default properties.
+ 
+<pre>-------------------------- EXAMPLE 10 --------------------------
+        
+PS C:\> $FCoESanA = Get-HPOVManagedSan 'FCoE SAN A'
+PS C:\> New-HPOVNetwork -Name 'FCOE Fabric VLAN1001' -Type FCoE -VlanId 1001 -ManagedSan $FCoESanA -TypicalBandwidth 8000
+
+
+</pre>
+Create an FCoE network, associated to the specified Managed SAN object.
+ 
+<pre>-------------------------- EXAMPLE 11 --------------------------
         
 PS C:\> New-HPOVNetwork -importFile "c:\OneViewInput\myNewNets.json"
 

@@ -81,7 +81,7 @@ Modify a network set and/or its connection information.
 
 `-networks [<Object>]`
 
-	An array containing the updated list of network objects.   
+	An array containing the updated list of networks.  May contain Network Names or URI's. 
 
 
 <table>

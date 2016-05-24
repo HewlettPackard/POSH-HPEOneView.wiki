@@ -18,7 +18,7 @@ Add a supported SAN Manager
 
 <pre><code> Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-UseSsl] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;String&gt; [-SnmpUserName] &lt;String&gt; [[-SnmpAuthLevel] &lt;String&gt;] [[-SnmpAuthProtocol] &lt;String&gt;] [[-SnmpAuthPassword] &lt;String&gt;] [[-SnmpPrivProtocol] &lt;String&gt;] [[-SnmpPrivPassword] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-SnmpUserName] &lt;String&gt; [[-SnmpAuthLevel] &lt;String&gt;] [[-SnmpAuthProtocol] &lt;String&gt;] [[-SnmpAuthPassword] &lt;String&gt;] [[-SnmpPrivProtocol] &lt;String&gt;] [[-SnmpPrivPassword] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -125,7 +125,7 @@ Please see the HPE OneView Support Matrix for supported versions.
 
 `-Username <String>`
 
-	Username used to authenticate and manage the SAN Manager.  For the HPN SAN Manager, this parameter corrisponds to the SSHUserAccount 
+	Username used to authenticate and manage the SAN Manager.  This is only applicable for BNA SAN Manager. 
 
 
 <table>
@@ -152,7 +152,7 @@ Please see the HPE OneView Support Matrix for supported versions.
 
 `-Password <String>`
 
-	Password used to authenticate and manage the SAN Manager 
+	Password used to authenticate and manage the SAN Manager.  This is only applicable for BNA SAN Manager. 
 
 
 <table>
