@@ -170,12 +170,12 @@ _**HPOneView.Networking.QosConfiguration [System.Management.Automation.PSCustomO
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> $SnmpConfig = New-HPOVSnmpConfiguration -ReadCommunity MyR3adC0mmun1ty -AccessList '10.44.120.9/32','172.20.148.0/22
-PS C:\> New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -SNMP $SnmpConfig
+PS C:\> $QosConfig = New-HPOVQosConfig CustomWithFCoE DSCP DOT1P_AND_DSCP $TrafficClassifiers
+PS C:\> New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -enableIgmpSnooping $True -igmpIdleTimeoutInterval 300 -LoopProtect $True -QosConfig $QosConfig
 
 
 </pre>
-Create a new SNMP Configuration object, and use the created object to add to a new Logical Interconnect Group.
+Create a new QOS Configuration object,and use the created object to add to a new Logical Interconnect Group.
 
             
             
