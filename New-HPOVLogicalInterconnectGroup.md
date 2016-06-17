@@ -16,7 +16,7 @@ Create new Logical Interconnect Group.
 
 #### SYNTAX
 
-<pre><code> New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [[-EnableIgmpSnooping] &lt;Boolean&gt;] [[-IgmpIdleTimeoutInterval] &lt;Int32&gt;] [[-EnableFastMacCacheFailover] &lt;Boolean&gt;] [[-MacRefreshInterval] &lt;Int32&gt;] [[-EnableNetworkLoopProtection] &lt;Boolean&gt;] [[-EnablePauseFloodProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Hashtable&gt;] [[-InternalNetworks] &lt;Array&gt;] [[-QosConfiguration] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [[-Bays] &lt;Hashtable&gt;] [[-EnableIgmpSnooping] &lt;Boolean&gt;] [[-IgmpIdleTimeoutInterval] &lt;Int32&gt;] [[-EnableFastMacCacheFailover] &lt;Boolean&gt;] [[-MacRefreshInterval] &lt;Int32&gt;] [[-EnableNetworkLoopProtection] &lt;Boolean&gt;] [[-EnablePauseFloodProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Object&gt;] [[-InternalNetworks] &lt;Array&gt;] [[-QosConfiguration] &lt;Object&gt;] [[-EnableLLDPTagging] &lt;Boolean&gt;] [[-EnableEnhancedLLDPTLV] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code> New-HPOVLogicalInterconnectGroup [[-Async] &lt;SwitchParameter&gt;] [-Import] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
@@ -54,7 +54,7 @@ This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 <td>false</td></tr></tbody></table>
 
 
-`-Bays <Hashtable>`
+`-Bays [<Hashtable>]`
 
 	A [System.Collections.Hashtable] value of each Interconnect Bay.  Accepted values are: 
 
@@ -77,7 +77,7 @@ This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>2</td></tr>
@@ -308,7 +308,7 @@ This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 <td>false</td></tr></tbody></table>
 
 
-`-SNMP [<Hashtable>]`
+`-SNMP [<Object>]`
 
 	SNMP Settings to define SNMP configruation.  Use New-HPOVSnmpConfiguration and New-HPOVSnmpTrapDestination Cmdlets to create the necessary SNMP Configuration object. 
 
@@ -383,6 +383,66 @@ This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-EnableLLDPTagging [<Boolean>]`
+
+	When enabled, tagged LLDP frames are transmitted over downlink ports to server hardware. The management IP address of the interconnect in the lowest numbered bay location in the logical interconnect will be advertised as the LLDP management address TLV. 
+
+  
+ This parameter is only available for 2.00.07 or newer appliances. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-EnableEnhancedLLDPTLV [<Boolean>]`
+
+	When enabled, the enclosure name and serial number are encapsulated in the Chassis ID TLV LLDPDU transmitted by interconnect uplink ports. 
+
+  
+ This parameter is only available for 2.00.07 or newer appliances. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -521,6 +581,13 @@ PS C:\> New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Pro
 Create a Logical Interconnect Group with VC Flex10/10D in Bays 1 and 2, FlexFabric modules in Bays 3 and 4, Enable IGMP Snooping, IGMP Idle timeout and LoopProtect
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -enableIgmpSnooping $True -igmpIdleTimeoutInterval 300 -LoopProtect $True -EnableLLDPTagging $true -EnableEnhancedLLDPTLV $true
+
+</pre>
+Create a Logical Interconnect Group with VC Flex10/10D in Bays 1 and 2, FlexFabric modules in Bays 3 and 4, Enable IGMP Snooping, IGMP Idle timeout, LoopProtect and enable Enhanced LLDP support.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
         
 PS C:\> New-HPOVLogicalInterconnectGroup -import c:\dir\mylig.json
 
