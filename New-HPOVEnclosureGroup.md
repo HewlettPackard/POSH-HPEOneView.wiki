@@ -16,6 +16,8 @@ Create an Enclosure Group.
 
 #### SYNTAX
 
+<pre><code> New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-DiscoverFromEnclosure] &lt;SwitchParameter&gt; [-Username] &lt;String&gt; [[-Password] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+
 <pre><code> New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code> New-HPOVEnclosureGroup [-ApplianceConnection] &lt;Object&gt; [-ImportFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
@@ -152,12 +154,36 @@ Create a new Enclosure Group.  An existing Logical Interconnect Group must be cr
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-DiscoverFromEnclosure <SwitchParameter>`
 
-	Aliases [-Appliance] 
+	 
 
-  
- Specify the HPOneView.Appliance.Connection object(s) or Name property value(s).  The Appliance Connection the resource to be created on.  If Logical Interconnect Group object is provided via Pipeline, the ApplianceConnection property of the Logical Interconnect Group will be used. 
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Username <String>`
+
+	 
 
 
 <table>
@@ -176,7 +202,66 @@ Create a new Enclosure Group.  An existing Logical Interconnect Group must be cr
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByPropertyName)</td></tr>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Password [<String>]`
+
+	 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection <Object>`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -234,7 +319,7 @@ _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $mylig = Get-HPOVLogicalInterconnectGroup -name "myLogicalInterconnectGroup"
-PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -logicalInterConnectGroup $mylig.uri -ApplianceConnection MyAppliance1.domain.com
+PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -logicalInterConnectGroup $mylig.uri
 
 
 </pre>
@@ -246,7 +331,7 @@ PS C:\> $Prodlig = Get-HPOVLogicalInterconnectGroup -name "Production LIG"
 PS C:\> $DMZlig = Get-HPOVLogicalInterconnectGroup -name "DMZ LIG"
 PS C:\> $ConfigurationScript = '#Configure Insight Remote Support CentralConnect
 >>  ENABLE REMOTE_SUPPORT IRS 80.80.1.14 7906'
-PS C:\> New-HPOVEnclosureGroup -name "Production Enclosure Group 1" -LogicalInterconnectGroupMapping @{1 = $Prodlig; 2 = $Prodlig; 5 = $DMZlig; 6 = $DMZlig} -ConfigurationScript $ConfigurationScript -ApplianceConnection MyAppliance1.domain.com
+PS C:\> New-HPOVEnclosureGroup -name "Production Enclosure Group 1" -LogicalInterconnectGroupMapping @{1 = $Prodlig; 2 = $Prodlig; 5 = $DMZlig; 6 = $DMZlig} -ConfigurationScript $ConfigurationScript
 
 
 </pre>

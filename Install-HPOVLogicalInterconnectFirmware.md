@@ -312,7 +312,7 @@ This Cmdlet will default to performing an Update (Stage + Activate), which will 
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -402,11 +402,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> $li = Get-HPOVLogicalInterconnect Encl1-LI -ApplianceConnection MyAppliance1.domain.com
-PS C:\> $spp = Get-HPOVSppFile "HP Service Pack for ProLiant" -ApplianceConnection MyAppliance1.domain.com
-PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Stage $li $spp -ApplianceConnection MyAppliance1.domain.com
+PS C:\> $li = Get-HPOVLogicalInterconnect Encl1-LI
+PS C:\> $spp = Get-HPOVSppFile "HP Service Pack for ProLiant"
+PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Stage $li $spp
 PS C:\> Wait-HPOVTaskComplete $task
-PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Activate $li -ApplianceConnection MyAppliance1.domain.com
+PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Activate $li
 PS C:\> Wait-HPOVTaskComplete $task
 
 
@@ -415,7 +415,7 @@ Perform a firmware update of the Encl1-LI Logical Interconnect by first staging 
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Get-HPOVLogicalInterconnect Encl1-LI -ApplianceConnection MyAppliance1.domain.com | Install-HPOVLogicalInterconnectFirmware -method Update -baseline "HP Service Pack for ProLiant" -confirm:$false | Wait-HPOVTaskComplete
+PS C:\> Get-HPOVLogicalInterconnect Encl1-LI | Install-HPOVLogicalInterconnectFirmware -method Update -baseline "HP Service Pack for ProLiant" -confirm:$false | Wait-HPOVTaskComplete
 
 </pre>
 Perform a firmware update of the Encl1-LI Logical Interconnect, do not prompt for confirmation, then wait for the task to complete.

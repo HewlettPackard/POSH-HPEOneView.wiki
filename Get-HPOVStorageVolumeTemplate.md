@@ -61,7 +61,7 @@ Retrieve configured Storage Volume Template(s) from the appliance.
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -77,10 +77,10 @@ Retrieve configured Storage Volume Template(s) from the appliance.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByPropertyName)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>

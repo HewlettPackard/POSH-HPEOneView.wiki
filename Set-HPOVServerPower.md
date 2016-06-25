@@ -22,6 +22,8 @@ Set the power state of a server.
 
 Set the power state of the server using the virtual power button.
 
+Please note this Cmdlet is being deprecated for in favor of Start-HPOVServer, Stop-HPOVServer and Restart-HPOVServer Cmdlets.  Please update your scripts accordingly.
+
 #### PARAMETERS
 
 
@@ -132,9 +134,15 @@ Set the power state of the server using the virtual power button.
 
 `-ApplianceConnection <Object>`
 
-	Aliases [-appliance] 
+	Aliases [-Appliance] 
 
- The name of the appliance or list of appliances to execute the command against. 
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
+  
+  
+ [Object]$ApplianceConnection = (${Global:ConnectedSessions} | ? Default) 
 
 
 <table>
@@ -150,7 +158,7 @@ Set the power state of the server using the virtual power button.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>

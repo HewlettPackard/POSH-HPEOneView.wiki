@@ -16,7 +16,7 @@ Remove an enclosure group.
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVEnclosureGroup [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVEnclosureGroup [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -56,14 +56,14 @@ An enclosure group cannot be deleted if any enclosures are currently part of tha
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -79,7 +79,7 @@ An enclosure group cannot be deleted if any enclosures are currently part of tha
 <td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>

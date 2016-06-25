@@ -14,7 +14,7 @@ Copy Server Profile
 
 #### SYNTAX
 
-<pre><code> Copy-HPOVServerProfile [-SourceName] &lt;Object&gt; [[-DestinationName] &lt;String&gt;] [[-assign] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Copy-HPOVServerProfile [-SourceName] &lt;Object&gt; [[-DestinationName] &lt;String&gt;] [[-Assign] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -83,7 +83,7 @@ specify 'unassigned'.
 <td>false</td></tr></tbody></table>
 
 
-`-assign [<Object>]`
+`-Assign [<Object>]`
 
 	The name, URI, or object of the target server to assign the new profile to.  If omitted, profile will be 'unassigned' 
 
@@ -110,11 +110,14 @@ specify 'unassigned'.
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	Aliases [-appliance] 
+	Aliases [-Appliance] 
 
- The name of the appliance or list of appliances to execute the command against. 
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -130,10 +133,10 @@ specify 'unassigned'.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>

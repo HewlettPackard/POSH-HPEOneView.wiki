@@ -16,7 +16,7 @@ Get appliance API version.
 
 #### SYNTAX
 
-<pre><code> Get-HPOVXApiVersion [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVXApiVersion [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,14 +25,14 @@ Returns the API versions supported by the appliance.  You do not need to authent
 #### PARAMETERS
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default) 
 
 
 <table>
@@ -48,7 +48,7 @@ Returns the API versions supported by the appliance.  You do not need to authent
 <td>1</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

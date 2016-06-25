@@ -14,9 +14,9 @@ Update Appliance Date/Time Configuration.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVApplianceDateTime [-SyncWithHost] &lt;SwitchParameter&gt; [[-Locale] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVApplianceDateTime [-SyncWithHost] &lt;SwitchParameter&gt; [[-Locale] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Set-HPOVApplianceDateTime [-NTPServers] &lt;Array&gt; [[-PollingInterval] &lt;Int32&gt;] [[-Locale] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVApplianceDateTime [-NTPServers] &lt;Array&gt; [[-PollingInterval] &lt;Int32&gt;] [[-Locale] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -56,7 +56,7 @@ Using the -SyncWithHost parameter will set the NTPServers property to null.
 
 `-NTPServers <Array>`
 
-	If not syncing with Hypervisor host, specify the NTP Servers the appliance will poll for time. 
+	Collection of NTP Server IP Addresses or FQDNs. 
 
 
 <table>
@@ -83,7 +83,7 @@ Using the -SyncWithHost parameter will set the NTPServers property to null.
 
 `-PollingInterval [<Int32>]`
 
-	Specify the NTP Client Polling Interval, in Seconds. 
+	The polling interval in seconds the NTP client will use to verify time drift. 
 
 
 <table>
@@ -110,14 +110,12 @@ Using the -SyncWithHost parameter will set the NTPServers property to null.
 
 `-Locale [<String>]`
 
-	Provide the appliance Localization.  Allowed values are: 
+	Specify the language local for the appliance 
 
   
- * en_US 
- * zh_CN 
- * ja_JP 
-  
- Default is 'en_US'. 
+ * en_US - US English 
+ * zh_CN - Simplified Chinese 
+ * ja_JP - Japanese 
 
 
 <table>
@@ -142,14 +140,14 @@ Using the -SyncWithHost parameter will set the NTPServers property to null.
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -165,7 +163,7 @@ Using the -SyncWithHost parameter will set the NTPServers property to null.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -183,8 +181,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
  <p> <p>
 
 #### OUTPUTS
-_**System.Management.Automation.PSCustomObject**_
- <p> Date/Time object.
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Asyncronous task resource to monitor.
  <p>
 #### RELATED LINKS
 
@@ -195,22 +193,14 @@ _**System.Management.Automation.PSCustomObject**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Set-HPOVApplianceDateTime -NTPServers 10.52.100.1,10.52.99.1
-Time                     Time Zone NTP Servers              NTP Polling
-----                     --------- -----------              -----------
-2015-10-03T23:05:39.844Z UTC       {10.52.100.1,10.52.99.1} 
-
+PS C:\> Set-HPOVApplianceDateTime -NTPServers 10.55.1.1,10.54.1.1 -PollingInterval 60
 
 </pre>
-Specify the NTP Servers the appliance will use.
+This example passes in updated values to set for the appliance networking configuration.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Set-HPOVApplianceDateTime -SyncWithHost
-Time                     Time Zone NTP Servers NTP Polling
-----                     --------- ----------- -----------
-2015-10-03T23:05:39.844Z UTC       {}
-
 
 </pre>
 This example passes in updated values to set for the appliance networking configuration.

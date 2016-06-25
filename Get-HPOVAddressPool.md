@@ -16,7 +16,7 @@ Retrieve Address Pool information.
 
 #### SYNTAX
 
-<pre><code> Get-HPOVAddressPool [[-Type] &lt;Array&gt;] [[-Ranges] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVAddressPool [[-Type] &lt;Array&gt;] [[-Ranges] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -112,14 +112,14 @@ You can specify one, some or all of the Pool types.  A Range switch is provided 
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -135,7 +135,7 @@ You can specify one, some or all of the Pool types.  A Range switch is provided 
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -153,10 +153,10 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS
-_**System.Array**_
- <p> Collection of Address Pools and their contents.
- <p> _**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]**_
  <p> Single Address Pool and its contents.
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.AddressPool>**_
+ <p> Collection of Address Pools and their contents.
  <p>
 #### RELATED LINKS
 

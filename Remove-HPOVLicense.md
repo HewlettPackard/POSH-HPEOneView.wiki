@@ -15,7 +15,7 @@ REmove installed licenses on the appliance.
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVLicense [-Resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVLicense [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -51,14 +51,14 @@ This Cmdlet will remove licenses installed on the appliance.  Removing installed
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -68,13 +68,13 @@ This Cmdlet will remove licenses installed on the appliance.  Removing installed
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>2</td></tr>
+<td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -142,7 +142,7 @@ This Cmdlet will remove licenses installed on the appliance.  Removing installed
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Appliance.License [System.Management.Automation.PSCustomObject]**_
  <p> HPE OneView License object.
  <p>
 

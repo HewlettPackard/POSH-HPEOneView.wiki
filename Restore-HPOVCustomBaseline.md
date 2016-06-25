@@ -14,7 +14,7 @@ Restore a Custom Baseline after Restore of a Backup File.
 
 #### SYNTAX
 
-<pre><code> Restore-HPOVCustomBaseline [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Restore-HPOVCustomBaseline [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,12 +25,14 @@ The source baseline and associated hotfixes must be present within the Baseline 
 #### PARAMETERS
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -46,7 +48,7 @@ The source baseline and associated hotfixes must be present within the Baseline 
 <td>1</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectionSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

@@ -124,6 +124,8 @@ _**System.String**_
 #### OUTPUTS
 _**HPOneView.Appliance.AuthDirectoryServer [System.Management.Automation.PSCustomObject]**_
  <p> New LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.AuthDirectoryServer>**_
+ <p> Collection of new LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
  <p>
 #### RELATED LINKS
 

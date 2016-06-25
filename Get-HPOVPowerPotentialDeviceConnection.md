@@ -15,7 +15,7 @@ Retrieve Power Device (mPDU/Rack PDU) Potentail Connections
 
 #### SYNTAX
 
-<pre><code> Get-HPOVPowerPotentialDeviceConnection [-PowerDevice] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVPowerPotentialDeviceConnection [-PowerDevice] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -53,12 +53,14 @@ Obtain a collection of potential managed and unmanaged device power connections 
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Array>`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify one HPOneView.Appliance.Connection object or Name property value. 
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -68,13 +70,13 @@ Obtain a collection of potential managed and unmanaged device power connections 
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -93,7 +95,7 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 
 #### OUTPUTS
-_**System.Array**_
+_**System.Collections.ArrayList**_
  <p> Collection of matching potential power device connection objects.
  <p>
 #### RELATED LINKS

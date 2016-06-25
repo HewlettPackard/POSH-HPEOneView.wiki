@@ -15,7 +15,7 @@ Configure Authentication Directory default directory.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVLdapDefaultDirectory [-Directory] &lt;Object&gt; [[-DisableLocalLogin] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVLdapDefaultDirectory [-Directory] &lt;Object&gt; [[-DisableLocalLogin] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -78,9 +78,14 @@ Use this Cmdlet to set the default Authentication Directory on the appliance.  U
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	 
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -93,10 +98,10 @@ Use this Cmdlet to set the default Authentication Directory on the appliance.  U
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>2</td></tr>
+<td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -191,13 +196,27 @@ _**System.Management.Automation.PSCustomObject**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Set-HPOVLdapDefaultDirectory "Domain1" -ApplianceConnection MyAppliance.domain.com
+PS C:\> Set-HPOVLdapDefaultDirectory "Domain1"
 # Cmdlet will create:
 # HKCU:\Software\Hewlett-Packard\HPOneView\AuthProvider#MyAppliance.domain.com REG_SZ, value = "Domain1"
 
 
 </pre>
 Set 'Domain1' as the default authentication directory for the appliance.  Then, the Cmdlet will create the REG_SZ "AuthProvider#MyAppliance.domain.com" with a value of "Domain1".
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVLdapDirectory Domain1 | Set-HPOVLdapDirectory
+
+</pre>
+Get the LDAP Authentication Directory, Domain1, and set it as the default.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> Set-HPOVLdapDirectory Local
+
+</pre>
+Set the default authentication directoy to 'Local'.
 
             
             

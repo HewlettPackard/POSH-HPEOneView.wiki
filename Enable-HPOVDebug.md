@@ -16,7 +16,7 @@ Enable specific appliance-level component debug logging.
 
 #### SYNTAX
 
-<pre><code> Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -112,12 +112,14 @@ FOR HP SUPPORT USE ONLY.  This Cmdlet will enable appliance level component debu
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -127,16 +129,16 @@ FOR HP SUPPORT USE ONLY.  This Cmdlet will enable appliance level component debu
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByPropertyName)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>

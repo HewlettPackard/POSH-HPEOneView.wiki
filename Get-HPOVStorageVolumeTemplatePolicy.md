@@ -16,7 +16,7 @@ Retreive Storage Volume Template Global Policy.
 
 #### SYNTAX
 
-<pre><code> Get-HPOVStorageVolumeTemplatePolicy [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageVolumeTemplatePolicy [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,14 +25,14 @@ By default, Storage Volumes can be created without reference to a Storage Volume
 #### PARAMETERS
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -48,7 +48,7 @@ By default, Storage Volumes can be created without reference to a Storage Volume
 <td>1</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

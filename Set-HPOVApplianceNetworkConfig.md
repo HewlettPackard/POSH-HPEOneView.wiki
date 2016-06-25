@@ -553,7 +553,9 @@ Updates any or all configuration parameters for the primary network interface on
 	Aliases [-Appliance] 
 
   
- Specify the HPOneView.Appliance.Connection object or Name property value. 
+ Specify one HPOneView.Appliance.Connection object or Name property value. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -569,7 +571,7 @@ Updates any or all configuration parameters for the primary network interface on
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -601,7 +603,7 @@ _**System.Management.Automation.PSCustomObject**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Set-HPOVApplianceNetworkConfig -hostname "appliance1.my.com" -ipv4Type "DHCP" -ipv6Type "UNCONFIGURE" -domainName "my.com" -ApplianceConnection Myappliance.domain.com
+PS C:\> Set-HPOVApplianceNetworkConfig -hostname "appliance1.my.com" -ipv4Type "DHCP" -ipv6Type "UNCONFIGURE" -domainName "my.com"
 
 </pre>
 This example passes in updated values to set for the appliance networking configuration.

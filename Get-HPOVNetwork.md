@@ -16,7 +16,7 @@ Retrieve Network resource(s).
 
 #### SYNTAX
 
-<pre><code> Get-HPOVNetwork [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVNetwork [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -106,11 +106,14 @@ Obtain a collection of network resources which have the specified type and/or na
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
- The Appliance Connection Object or Name (must match the Hostname used in Connect-HPOVMgmt and stored in ${Global:ConnectedSessions}) to retreive the network resource(s) on.  If omitted, the Network resource(s) will be returned from all connected Appliances. 
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -126,7 +129,7 @@ Obtain a collection of network resources which have the specified type and/or na
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -174,11 +177,11 @@ _**System.String**_
  <p>
 
 #### OUTPUTS
-_**HPOneView.Networking.EthernetNetwork**_
+_**HPOneView.Networking.EthernetNetwork [System.Management.Automation.PSCustomObject]**_
  <p> Single Ethernet Network resource.
- <p> _**HPOneView.Networking.FibreChannelNetwork**_
+ <p> _**HPOneView.Networking.FibreChannelNetwork [System.Management.Automation.PSCustomObject]**_
  <p> Single Fibre Channel Network resource.
- <p> _**HPOneView.Networking.FCoENetwork**_
+ <p> _**HPOneView.Networking.FCoENetwork [System.Management.Automation.PSCustomObject]**_
  <p> Single FCoE Network resource.
  <p> _**System.Collections.ArrayList**_
  <p> Multiple Network Object resources
@@ -215,7 +218,7 @@ Return all Ethernet Networks that match 'VLAN_19*'.
  
 <pre>-------------------------- EXAMPLE 4 --------------------------
         
-PS C:\> $ethNets = 'Net1','Net2','Net3' | Get-HPOVNetwork -Type Ethernet -ApplianceConnection MyAppliance.domain.com
+PS C:\> $ethNets = 'Net1','Net2','Net3' | Get-HPOVNetwork -Type Ethernet
 
 </pre>
 Return Net1, Net2, and Net3 Ethernet Networks from the specified appliance connection.

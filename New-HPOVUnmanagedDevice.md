@@ -16,7 +16,7 @@ Create an Unmanaged Device.
 
 #### SYNTAX
 
-<pre><code> New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [[-Height] &lt;Int32&gt;] [-MaxPower] &lt;Int32&gt; [[-MacAddress] &lt;String&gt;] [[-IPV4Address] &lt;String&gt;] [[-IPV6Address] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [[-Height] &lt;Int32&gt;] [-MaxPower] &lt;Int32&gt; [[-MacAddress] &lt;String&gt;] [[-IPV4Address] &lt;String&gt;] [[-IPV6Address] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -214,12 +214,14 @@ HPE OneView provides administrators with the capability to define unmanaged devi
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -229,7 +231,7 @@ HPE OneView provides administrators with the capability to define unmanaged devi
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>

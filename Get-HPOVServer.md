@@ -16,7 +16,7 @@ Retrieve Server Hardware resource(s).
 
 #### SYNTAX
 
-<pre><code> Get-HPOVServer [[-Name] &lt;String&gt;] [[-NoProfile] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVServer [[-Name] &lt;String&gt;] [[-NoProfile] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -88,14 +88,14 @@ Obtain a collection of server hardware resources, a specific server with the spe
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -111,7 +111,7 @@ Obtain a collection of server hardware resources, a specific server with the spe
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -131,7 +131,7 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 #### OUTPUTS
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
  <p> Single Server Hardware resource.
- <p> _**System.Array**_
+ <p> _**System.Collections.ArrayList <HPOneView.ServerHardware>**_
  <p> Multiple Server Hardware resources.
  <p>
 #### RELATED LINKS
@@ -147,7 +147,7 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Get-HPOVServer -ApplianceConnection MyAppliance.domain.com
+PS C:\> Get-HPOVServer
 Name           Status   Power   Serial Number  Model       ROM            iLO       Server Profile   License
 ----           ------   -----   -------------  -----       ---            ---       --------------   -------
 172.18.6.15    Disabled Off     MXQ1000207     DL360p Gen8 P71 02/10/2014 iLO4 2.03 No Profile       OneViewNoiLO

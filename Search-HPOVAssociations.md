@@ -16,7 +16,7 @@ Search the association index.
 
 #### SYNTAX
 
-<pre><code> Search-HPOVAssociations [[-AssociationName] &lt;String&gt;] [[-Parent] &lt;Object&gt;] [[-Child] &lt;Object&gt;] [[-Count] &lt;Int32&gt;] [[-Start] &lt;Int32&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Search-HPOVAssociations [[-AssociationName] &lt;String&gt;] [[-Parent] &lt;Object&gt;] [[-Child] &lt;Object&gt;] [[-Count] &lt;Int32&gt;] [[-Start] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -178,12 +178,14 @@ Search the association index for any associations that match the specified name 
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -193,13 +195,13 @@ Search the association index for any associations that match the specified name 
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -220,7 +222,7 @@ _**System.Management.Automation.PSCustomObject**_
 #### OUTPUTS
 _**System.Management.Automation.PSCustomObject**_
  <p> Single association index entry.
- <p> _**System.Array**_
+ <p> _**System.Collections.ArrayList**_
  <p> Multiple association index entries.
  
  The matching index entries
@@ -234,7 +236,7 @@ _**System.Management.Automation.PSCustomObject**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Search-HPOVAssociations -ApplianceConnection MyAppliance.domain.com
+PS C:\> Search-HPOVAssociations
 
 </pre>
 Return all Index Resource Associations available on the appliance.

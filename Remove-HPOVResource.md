@@ -16,7 +16,7 @@ Remove existing resource(s).
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVResource [-Resource] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVResource [-Resource] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -85,9 +85,14 @@ Removes a resource identified by either the resource uri or a resource object.  
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
-	 
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -97,13 +102,13 @@ Removes a resource identified by either the resource uri or a resource object.  
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByValue)</td></tr>

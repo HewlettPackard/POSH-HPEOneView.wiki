@@ -16,9 +16,9 @@ Retrieve Storage System resource(s).
 
 #### SYNTAX
 
-<pre><code> Get-HPOVStorageSystem [[-SystemName] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVStorageSystem [[-SystemName] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -83,11 +83,43 @@ This Cmdlet will display all or a specific storage system configured on the HPE 
 <td>false</td></tr></tbody></table>
 
 
+`-ApplianceConnection [<Object>]`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>2</td></tr>
+<tr>
+<td>Default value</td>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
 `-List [<SwitchParameter>]`
 
 	Aliases [-Report] 
 
-  Generate a report of the specific or all storage systems. 
+ Generate a report of the specific or all storage systems. 
 
 
 <table>
@@ -121,9 +153,9 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS
-_**System.Management.Automation.PSCustomObject**_
- <p> Single Stroage System
- <p> _**System.Array**_
+_**HPOneView.StorageSystem [System.Management.Automation.PSCustomObject]**_
+ <p> Single Storage System
+ <p> _**System.Collections.ArrayList <HPOneView.StorageSystem>**_
  <p> Multiple Storage Systems
  <p>
 #### RELATED LINKS

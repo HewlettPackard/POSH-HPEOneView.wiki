@@ -11,12 +11,12 @@ New-HPOVCustomBaseline
 #### SYNOPSIS
 
 
-New-HPOVCustomBaseline [-SourceBaseline] <Object> [-Hotfixes] <array> [-BaselineName] <string> -ApplianceConnection <Object> [<CommonParameters>]
+New-HPOVCustomBaseline [-SourceBaseline] <Object> [-Hotfixes] <array> [-BaselineName] <string> [-ApplianceConnection <Object>] [<CommonParameters>]
 
 
 #### SYNTAX
 
-<pre><code> New-HPOVCustomBaseline [-SourceBaseline] &lt;Object&gt; [-Hotfixes] &lt;array&gt; [-BaselineName] &lt;string&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVCustomBaseline [-SourceBaseline] &lt;Object&gt; [-Hotfixes] &lt;array&gt; [-BaselineName] &lt;string&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,7 +25,7 @@ New-HPOVCustomBaseline [-SourceBaseline] <Object> [-Hotfixes] <array> [-Baseline
 #### PARAMETERS
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
 	 
 
@@ -37,7 +37,7 @@ New-HPOVCustomBaseline [-SourceBaseline] <Object> [-Hotfixes] <array> [-Baseline
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>Named</td></tr>

@@ -14,7 +14,7 @@ Attach an existing server profile to a server profile template
 
 #### SYNTAX
 
-<pre><code> Join-HPOVServerProfileToTemplate [-template] &lt;Object&gt; [-profile] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Join-HPOVServerProfileToTemplate [-Template] &lt;Object&gt; [-ServerProfile] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -23,7 +23,7 @@ Binds a server profile resource to the provided server profile template
 #### PARAMETERS
 
 
-`-template <Object>`
+`-Template <Object>`
 
 	A server profile template name, URI, or resource object 
 
@@ -50,9 +50,11 @@ Binds a server profile resource to the provided server profile template
 <td>false</td></tr></tbody></table>
 
 
-`-profile <Object>`
+`-ServerProfile <Object>`
 
-	 
+	Aliases [-Profile, -p] 
+
+ A server profile name, URI, or resource object 
 
 
 <table>
@@ -77,9 +79,14 @@ Binds a server profile resource to the provided server profile template
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	The dns name or IP Address of the specific appliance on which to execute the command 
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -95,7 +102,7 @@ Binds a server profile resource to the provided server profile template
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>$Global:ConnectedSessions </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -168,10 +175,10 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
  <p>
 
 #### OUTPUTS
-_**System.Collections.ArrayList<HPOneView.Appliance.AsyncTask>**_
- <p> Collection of task resource objects.
- <p> _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> An HPE OneView task resource object.
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.TaskResource>**_
+ <p> Collection of task resource objects.
  <p>
 #### RELATED LINKS
 
@@ -195,7 +202,7 @@ _**System.Collections.ArrayList<HPOneView.Appliance.AsyncTask>**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Join-HPOVServerProfileToTemplate -template "MyTemplate" -profile "MyProfile" -appliance hpOneView.contoso.com
+PS C:\> Join-HPOVServerProfileToTemplate -template "MyTemplate" -profile "MyProfile"
 
 </pre>
 Attaches the server profile template named MyTemplate to the server profile name MyProfile on the OneView appliance hpOneView.contoso.com
@@ -203,7 +210,7 @@ Attaches the server profile template named MyTemplate to the server profile name
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> $p = Get-HPOVServerProfile "myProfile"
-PS C:\> Get-HPOVServerProfileTemplate "myTemplate" | Join-HPOVServerProfileToTemplate -profile $p -appliance hpOneView.contoso.com
+PS C:\> Get-HPOVServerProfileTemplate "myTemplate" | Join-HPOVServerProfileToTemplate -profile $p 
 
 
 </pre>

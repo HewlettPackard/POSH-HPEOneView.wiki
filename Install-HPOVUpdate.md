@@ -16,13 +16,13 @@ Install or stage an appliance update.
 
 #### SYNTAX
 
-<pre><code> Install-HPOVUpdate [-File] &lt;String&gt; [[-Eula] &lt;String&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Install-HPOVUpdate [-File] &lt;String&gt; [[-Eula] &lt;String&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Install-HPOVUpdate [-File] &lt;String&gt; [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-Stage] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Install-HPOVUpdate [-File] &lt;String&gt; [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-Stage] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code> Install-HPOVUpdate [[-Eula] &lt;String&gt;] [-InstallNow] &lt;SwitchParameter&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Install-HPOVUpdate [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ListPending] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Install-HPOVUpdate [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ListPending] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -197,14 +197,14 @@ The Install-HPOVUpdate installs an appliance update package to upgrade the platf
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -220,7 +220,7 @@ The Install-HPOVUpdate installs an appliance update package to upgrade the platf
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -321,8 +321,8 @@ Stage the update on the appliance, and display the Release Notes to the PowerShe
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
-PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage -ApplianceConnection Myappliance.domain.com
-PS C:\> Install-HPOVUpdate -EULA Accept -InstallNow -ApplianceConnection Myappliance.domain.com
+PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage
+PS C:\> Install-HPOVUpdate -EULA Accept -InstallNow 
 
 
 </pre>

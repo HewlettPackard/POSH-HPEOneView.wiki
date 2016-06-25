@@ -18,9 +18,11 @@ Get Appliance Date/Time Configuration.
 
 #### DESCRIPTION
 
-This Cmdlet displays the appliance or connected appliancces Date and Time configuration.  Part of this is the actual Date and Time of the appliance, Time Zone, NTP Servers, NTP polling, and Locale.
+This CMDLET displays the appliance or connected appliancces Date and Time configuration.  Part of this is the actual Date and Time of the appliance, Time Zone, NTP Servers, NTP polling, and Locale.
 
 When queriying a Virtual Machine Appliance and the NTPServers property or field is Null, the appliance will retrieve its Date and Time from the Hypervisor Host.
+
+When queriying a Synergy Composer appliance and the NTPServers property or field is Null, the appliance will retrieve its Date and Time from the System ROM.
 
 #### PARAMETERS
 
@@ -32,7 +34,7 @@ When queriying a Virtual Machine Appliance and the NTPServers property or field 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -62,7 +64,7 @@ When queriying a Virtual Machine Appliance and the NTPServers property or field 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this Cmdlet.**_
+_**None.  You cannot pipe objects to this cmdlet.**_
  <p> <p>
 
 #### OUTPUTS
@@ -71,7 +73,6 @@ _**System.Management.Automation.PSCustomObject**_
  <p>
 #### RELATED LINKS
 
-* [Get-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceNetworkConfig) 
 * [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
 
@@ -80,9 +81,9 @@ _**System.Management.Automation.PSCustomObject**_
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVApplianceDateTime
-Appliance        Time                 Time Zone NTP Servers     NTP Polling
----------        ----                 --------- -----------     -----------
-hpov1.domain.com 2/11/2016 2:12:46 PM UTC       {172.20.200.13}
+Appliance        Time                 Time Zone NTP Servers           NTP Polling
+---------        ----                 --------- -----------           -----------
+hpov1.domain.com 2/11/2016 2:12:46 PM UTC       {10.55.1.1,10.54.1.1}
 hpov2.domain.com 2/11/2016 2:12:45 PM UTC       {}
 
 

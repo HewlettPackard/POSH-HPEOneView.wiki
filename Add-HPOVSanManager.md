@@ -16,9 +16,9 @@ Add a supported SAN Manager
 
 #### SYNTAX
 
-<pre><code> Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-UseSsl] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-UseSsl] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-SnmpUserName] &lt;String&gt; [[-SnmpAuthLevel] &lt;String&gt;] [[-SnmpAuthProtocol] &lt;String&gt;] [[-SnmpAuthPassword] &lt;String&gt;] [[-SnmpPrivProtocol] &lt;String&gt;] [[-SnmpPrivPassword] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-SnmpUserName] &lt;String&gt; [[-SnmpAuthLevel] &lt;String&gt;] [[-SnmpAuthProtocol] &lt;String&gt;] [[-SnmpAuthPassword] &lt;String&gt;] [[-SnmpPrivProtocol] &lt;String&gt;] [[-SnmpPrivPassword] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -209,8 +209,8 @@ Please see the HPE OneView Support Matrix for supported versions.
 	The SNMPv3 Authentication Level.  Allowed values are: 
 
   
- * None - No Security is required, only the SNMPv3 UserName is provided. 
- * AuthOnly - SNMPv3 Authentication Encryption Security Level only. Must also provide -SnmpAuthProtocol and -SnmpAuthPassword parameters. 
+ * None- No Security is required, only the SNMPv3 UserName is provided. 
+ * AuthOnly- SNMPv3 Authentication Encryption Security Level only. Must also provide -SnmpAuthProtocol and -SnmpAuthPassword parameters. 
  * AuthAndPriv - SNMPv3 Authentication Encryption Security and Privacy Levels. Must also provide -SnmpAuthProtocol, -SnmpAuthPassword, -SnmpPrivProtocol and -SnmpPrivPassword parameters. 
 
 
@@ -406,14 +406,14 @@ Please see the HPE OneView Support Matrix for supported versions.
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -429,7 +429,7 @@ Please see the HPE OneView Support Matrix for supported versions.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -456,6 +456,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 * [Set-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSanManager) 
 * [Update-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVSanManager) 
 * [Remove-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVSanManager) 
+* [Show-HPOVSanEndpoint] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVSanEndpoint) 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 

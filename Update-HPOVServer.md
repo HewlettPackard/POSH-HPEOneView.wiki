@@ -15,7 +15,7 @@ Refresh the state of a server resource.
 
 #### SYNTAX
 
-<pre><code> Update-HPOVServer [-Server] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVServer [-Server] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -53,12 +53,14 @@ By using this Cmdlet, you can manually refresh the connection between the applia
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify one HPOneView.Appliance.Connection object or Name property value. 
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -68,13 +70,13 @@ By using this Cmdlet, you can manually refresh the connection between the applia
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -90,9 +92,9 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 #### INPUTS
 _**System.String**_
  <p> Server Hardware Name
- <p> _**System.Management.Automation.PSCustomObject**_
+ <p> _**HPOneview.ServerHardware {System.Management.Automation.PSCustomObject}**_
  <p> Server Hardware Resource
- <p> _**System.Management.Automation.PSCustomObject**_
+ <p> _**HPOneview.ServerProfile {System.Management.Automation.PSCustomObject}**_
  <p> Server Profile Resource
  <p>
 
@@ -105,7 +107,9 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer) 
 * [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVServer) 
 * [Get-HPOVIloSso] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVIloSso) 
-* [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerPower) 
+* [Start-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Start-HPOVServer) 
+* [Stop-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVServer) 
+* [Restart-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVServer) 
 * [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
 
 

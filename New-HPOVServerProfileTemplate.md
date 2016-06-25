@@ -14,9 +14,9 @@ Create a Server Profile Template
 
 #### SYNTAX
 
-<pre><code> New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [-SANStorage] &lt;SwitchParameter&gt; [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt; [[-EvenPathDisabled] &lt;SwitchParameter&gt;] [[-OddPathDisabled] &lt;SwitchParameter&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [-SANStorage] &lt;SwitchParameter&gt; [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt; [[-EvenPathDisabled] &lt;SwitchParameter&gt;] [[-OddPathDisabled] &lt;SwitchParameter&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -1058,11 +1058,14 @@ The code example above will return all matching BIOS Settings where the name con
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	Aliases [-appliance] 
+	Aliases [-Appliance] 
 
- The name of the appliance or list of appliances to execute the command against. 
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -1078,7 +1081,7 @@ The code example above will return all matching BIOS Settings where the name con
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -1124,8 +1127,8 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $Name = "HP ProLiant BL460 Gen9 Profile Template"
-PS C:\> $con1 = Get-HPOVNetwork "Net 41-A" -ApplianceConnection MyAppliance1.domain.com | New-HPOVServerProfileConnection -connectionId 1
-PS C:\> $con2 = Get-HPOVNetwork "Net 41-B" -ApplianceConnection MyAppliance1.domain.com | New-HPOVServerProfileConnection -connectionId 2
+PS C:\> $con1 = Get-HPOVNetwork "Net 41-A" | New-HPOVServerProfileConnection -connectionId 1
+PS C:\> $con2 = Get-HPOVNetwork "Net 41-B" | New-HPOVServerProfileConnection -connectionId 2
 PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen9 1"
 PS C:\> $eg = Get-HPOVEnclosureGroup "Default EG1"
 PS C:\> $params = @{
@@ -1149,7 +1152,7 @@ PS C:\> $con41 = New-HPOVServerProfileConnection -network $net41 -connectionType
 PS C:\> $net42 = Get-HPOVNetwork "Net-42"
 PS C:\> $con42 = New-HPOVServerProfileConnection -network $net42 -connectionType Ethernet -connectionId 2
 PS C:\> $conList = @($con41, $con42)
-PS C:\> $task = New-HPOVServerProfileTemplate -name $Name -serverHardwareType "bl460c Gen8 1" -enclosureGroup "Production Encl Grp1" -connections $conList -ApplianceConnection MyAppliance1.domain.com | Wait-HPOVTaskComplete
+PS C:\> $task = New-HPOVServerProfileTemplate -name $Name -serverHardwareType "bl460c Gen8 1" -enclosureGroup "Production Encl Grp1" -connections $conList | Wait-HPOVTaskComplete
     
 
 </pre>
@@ -1160,14 +1163,14 @@ Create a server profile template which includes networks 'Net-41' and 'Net-42'.
 PS C:\> $profileName = 'Hypervisor Cluster Node Template v1.0'
 PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen9 1"
 PS C:\> $enclosuregroup = Get-HPOVEnclosureGroup "Production EG1"
-PS C:\> $con1 = Get-HPOVNetwork "Net 41-a" -ApplianceConnection MyAppliance1.domain.com | New-HPOVServerProfileConnection -id 1
-PS C:\> $con2 = Get-HPOVNetwork "Net 41-b" -ApplianceConnection MyAppliance1.domain.com | New-HPOVServerProfileConnection -id 2
-PS C:\> $con3 = Get-HPOVNetworkSet "Prod Networks A" -ApplianceConnection MyAppliance1.domain.com | New-HPOVServerProfileConnection -id 3
-PS C:\> $con4 = Get-HPOVNetworkSet "Prod Networks A" -ApplianceConnection MyAppliance1.domain.com | New-HPOVServerProfileConnection -id 4
-PS C:\> $con5 = Get-HPOVNetwork "fabric a" -ApplianceConnection MyAppliance1.domain.com | New-HPOVServerProfileConnection -id 5 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
-PS C:\> $con6 = Get-HPOVNetwork "fabric b" -ApplianceConnection MyAppliance1.domain.com | New-HPOVServerProfileConnection -id 6 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
+PS C:\> $con1 = Get-HPOVNetwork "Net 41-a" | New-HPOVServerProfileConnection -id 1
+PS C:\> $con2 = Get-HPOVNetwork "Net 41-b" | New-HPOVServerProfileConnection -id 2
+PS C:\> $con3 = Get-HPOVNetworkSet "Prod Networks A" | New-HPOVServerProfileConnection -id 3
+PS C:\> $con4 = Get-HPOVNetworkSet "Prod Networks A" | New-HPOVServerProfileConnection -id 4
+PS C:\> $con5 = Get-HPOVNetwork "fabric a" | New-HPOVServerProfileConnection -id 5 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
+PS C:\> $con6 = Get-HPOVNetwork "fabric b" | New-HPOVServerProfileConnection -id 6 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
 PS C:\> $conList = $con1, $con2, $con3, $con4, $con5, $con6
-PS C:\> $task = New-HPOVServerProfileTemplate -name $profileName -connections $conList -sht $bl460SHT -eg $enclosuregroup -ManageBoot -ApplianceConnection MyAppliance1.domain.com | Wait-HPOVTaskComplete
+PS C:\> $task = New-HPOVServerProfileTemplate -name $profileName -connections $conList -sht $bl460SHT -eg $enclosuregroup -ManageBoot | Wait-HPOVTaskComplete
     
 
 </pre>
@@ -1184,8 +1187,8 @@ PS C:\> $bl660bios = @(@{id=210;value=3},@{id=140;value=3})
 PS C:\> $enclosuregroup = Get-HPOVEnclosureGroup "Production EG1"
 PS C:\> $con1 = Get-HPOVNetwork "Net 41-A" | New-HPOVServerProfileConnection -connectionId 1
 PS C:\> $con2 = Get-HPOVNetwork "Net 41-B" | New-HPOVServerProfileConnection -connectionId 2
-PS C:\> $con3 = Get-HPOVNetwork "fabric a" -ApplianceConnection MyAppliance1.domain.com | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
-PS C:\> $con4 = Get-HPOVNetwork "fabric b" -ApplianceConnection MyAppliance1.domain.com | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
+PS C:\> $con3 = Get-HPOVNetwork "fabric a" | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
+PS C:\> $con4 = Get-HPOVNetwork "fabric b" | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
 PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'My Local Disk' -RAID RAID1 -NumberofDrives 2 -DiskType SasSsd 
 PS C:\> $volume1 = Get-HPOVStorageVolume SharedVolume1 -ApplianceConnection 'MyAppliance.domain.com' | New-HPOVServerProfileAttachVolume
 PS C:\> $params = @{
@@ -1217,14 +1220,14 @@ Create a BL Gen9 UEFI Server Profile template with Ethernet and FC connections, 
  
 <pre>-------------------------- EXAMPLE 5 --------------------------
         
-PS C:\> New-HPOVServerProfileTemplate -import -file C:\profiles\ServerProfile1.json -ApplianceConnection MyAppliance1.domain.com
+PS C:\> New-HPOVServerProfileTemplate -import -file C:\profiles\ServerProfile1.json
 
 </pre>
 Basic Server Profile Template import.
  
 <pre>-------------------------- EXAMPLE 6 --------------------------
         
-PS C:\> (Get-Content C:\profiles\ServerProfileTemplate1.json) -join "`n" | New-HPOVServerProfileTemplate -import -ApplianceConnection MyAppliance1.domain.com
+PS C:\> (Get-Content C:\profiles\ServerProfileTemplate1.json) -join "`n" | New-HPOVServerProfileTemplate -import
 
 </pre>
 Read the contents from ServerProfileTemplate1.json, join each line into a single object, and pipe to New-HPOVServerProfileTemplate to import.
@@ -1232,7 +1235,7 @@ Read the contents from ServerProfileTemplate1.json, join each line into a single
 <pre>-------------------------- EXAMPLE 7 --------------------------
         
 PS C:\> $jsonProfiles = Get-ChildItem C:\profiles\*.json
-PS C:\> $jsonProfiles | foreach-object { New-HPOVServerProfileTemplate -import -file $_.fullname -ApplianceConnection MyAppliance1.domain.com }
+PS C:\> $jsonProfiles | foreach-object { New-HPOVServerProfileTemplate -import -file $_.fullname }
     
 
 </pre>

@@ -15,7 +15,7 @@ Install signed private key.
 
 #### SYNTAX
 
-<pre><code> Install-HPOVApplianceCertificate [-Certificate] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Install-HPOVApplianceCertificate [-Certificate] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -53,12 +53,14 @@ After using New-HPOVApplianceCSR to generate a Certificate Signing Request (CSR)
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify the HPOneView.Appliance.Connection object or Name property value. 
+ Specify one HPOneView.Appliance.Connection object or Name property value. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -74,7 +76,7 @@ After using New-HPOVApplianceCSR to generate a Certificate Signing Request (CSR)
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

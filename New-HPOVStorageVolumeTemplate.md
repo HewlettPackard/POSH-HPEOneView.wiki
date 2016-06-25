@@ -248,7 +248,9 @@ This Cmdlet supports creating Storage Volume Templates, which are then used to p
 	Aliases [-Appliance] 
 
   
- Specify one HPOneView.Appliance.Connection object or Name property value. 
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -264,7 +266,7 @@ This Cmdlet supports creating Storage Volume Templates, which are then used to p
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -278,8 +280,9 @@ This Cmdlet supports creating Storage Volume Templates, which are then used to p
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this Cmdlet.**_
- <p> <p>
+_**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
+ <p> Managed Storage Pool resource.
+ <p>
 
 #### OUTPUTS
 _**System.Management.Automation.PSCustomObject**_

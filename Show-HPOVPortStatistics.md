@@ -15,9 +15,9 @@ Display Interconnect Port Statistics.
 
 #### SYNTAX
 
-<pre><code> Show-HPOVPortStatistics [[-Port] &lt;Object&gt;] [-Interconnect] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Show-HPOVPortStatistics [[-Port] &lt;Object&gt;] [-Interconnect] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Show-HPOVPortStatistics [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Show-HPOVPortStatistics [-Port] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -80,12 +80,14 @@ This Cmdlet will display the utilization (Format-Table view) or error (Format-Li
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify one HPOneView.Appliance.Connection object or Name property value. If Port Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -95,13 +97,13 @@ This Cmdlet will display the utilization (Format-Table view) or error (Format-Li
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -124,7 +126,7 @@ _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PS
  <p> Ethernet Uplink Port statistics.
  <p> _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
  <p> Ethernet Uplink Port statistics.
- <p> _**System.Array**_
+ <p> _**System.Collections.ArrayList**_
  <p> Collection of multiple Interconnect Port statistics.
  <p>
 #### RELATED LINKS
@@ -138,7 +140,7 @@ _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PS
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1" -port X1 -ApplianceConnection MyAppliance.domain.com
+PS C:\> Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1" -port X1
 Port Type: Ethernet
 
 Name Rx Kb/s      Tx Kb/s      Rx Packets  Tx Packets  Rx Non-Unicast PPS Tx Non-Unicast PPS
@@ -151,7 +153,7 @@ Displays the interface throughput statistics for X1 in a Format-Table display.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1" -port X1 -ApplianceConnection MyAppliance.domain.com | FL
+PS C:\> Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1" -port X1  | FL
 Port Type: Ethernet
 
 
@@ -179,7 +181,7 @@ Pipe an Interconnect Port object to Show-HPOVPortStatistics and show the interfa
  
 <pre>-------------------------- EXAMPLE 4 --------------------------
         
-PS C:\> Show-HPOVPortStatistics -interconnect 'Encl1, Interconnect 1' -ApplianceConnection MyAppliance.domain.com
+PS C:\> Show-HPOVPortStatistics -interconnect 'Encl1, Interconnect 1'
 Port Type: Ethernet
 
 Name Rx Kb/s      Tx Kb/s       Rx Packets  Tx Packets   Rx Non-Unicast PPS Tx Non-Unicast PPS
@@ -224,7 +226,7 @@ Display all available ports of the provided Interconnect, using the Interconnect
 <pre>-------------------------- EXAMPLE 5 --------------------------
         
 PS C:\> $Interconnect = Get-HPOVInterconnect "Encl1, Interconnect 1"
-PS C:\> Show-HPOVPortStatistics $Interconnect -ApplianceConnection MyAppliance.domain.com
+PS C:\> Show-HPOVPortStatistics $Interconnect 
 
 
 </pre>

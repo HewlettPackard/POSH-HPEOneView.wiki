@@ -16,7 +16,7 @@ Stop an HPE OneView appliance.
 
 #### SYNTAX
 
-<pre><code> Stop-HPOVAppliance [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Stop-HPOVAppliance [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -27,9 +27,14 @@ Only the Inrfrastructure (Full) Administrator may restart the appliance.
 #### PARAMETERS
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	 
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -45,7 +50,7 @@ Only the Inrfrastructure (Full) Administrator may restart the appliance.
 <td>1</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByValue)</td></tr>
@@ -115,7 +120,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 #### INPUTS
 _**HPOneView.Appliance.Connection**_
  <p> Connected Appliance Session.
- <p> _**System.Array**_
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.Connection>**_
  <p> Collection of HPOneView.Appliance.Connection objects.
  <p>
 

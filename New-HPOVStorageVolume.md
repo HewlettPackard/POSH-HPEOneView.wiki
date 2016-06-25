@@ -16,9 +16,9 @@ Create a Storage Volume resource.
 
 #### SYNTAX
 
-<pre><code> New-HPOVStorageVolume [-volumeName] &lt;String&gt; [[-description] &lt;String&gt;] [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;String&gt;] [-capacity] &lt;Int64&gt; [[-full] &lt;SwitchParameter&gt;] [[-shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVStorageVolume [-VolumeName] &lt;String&gt; [[-Description] &lt;String&gt;] [-StoragePool] &lt;Object&gt; [[-StorageSystem] &lt;String&gt;] [-Capacity] &lt;Int64&gt; [[-Full] &lt;SwitchParameter&gt;] [[-Shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVStorageVolume [-volumeName] &lt;String&gt; [-VolumeTemplate] &lt;Object&gt; [[-capacity] &lt;Int64&gt;] [[-shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVStorageVolume [-VolumeName] &lt;String&gt; [-VolumeTemplate] &lt;Object&gt; [[-Capacity] &lt;Int64&gt;] [[-Shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -29,7 +29,7 @@ If the Storage Volume Template Global Policy is enabled, a valid Storage Volume 
 #### PARAMETERS
 
 
-`-volumeName <String>`
+`-VolumeName <String>`
 
 	Aliases [-Name] 
 
@@ -58,7 +58,7 @@ If the Storage Volume Template Global Policy is enabled, a valid Storage Volume 
 <td>false</td></tr></tbody></table>
 
 
-`-description [<String>]`
+`-Description [<String>]`
 
 	Provide a description for the volume. 
 
@@ -170,7 +170,7 @@ If the Storage Volume Template Global Policy is enabled, a valid Storage Volume 
 <td>false</td></tr></tbody></table>
 
 
-`-capacity <Int64>`
+`-Capacity <Int64>`
 
 	Aliases [-size] 
 
@@ -199,7 +199,7 @@ If the Storage Volume Template Global Policy is enabled, a valid Storage Volume 
 <td>false</td></tr></tbody></table>
 
 
-`-full [<SwitchParameter>]`
+`-Full [<SwitchParameter>]`
 
 	Include this switch to enable Thick volume provisioning.  Omit to specify Thin storage provisioning. 
 
@@ -228,7 +228,7 @@ If the Storage Volume Template Global Policy is enabled, a valid Storage Volume 
 <td>false</td></tr></tbody></table>
 
 
-`-shared [<SwitchParameter>]`
+`-Shared [<SwitchParameter>]`
 
 	Include this switch to mark the Storage Volume as a Shareable resource for shared volume access. 
 
@@ -262,7 +262,9 @@ If the Storage Volume Template Global Policy is enabled, a valid Storage Volume 
 	Aliases [-Appliance] 
 
   
- Specify one HPOneView.Appliance.Connection object or Name property value. 
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -278,7 +280,7 @@ If the Storage Volume Template Global Policy is enabled, a valid Storage Volume 
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -299,7 +301,7 @@ _**System.String**_
  <p>
 
 #### OUTPUTS
-_**>HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> Async create task
  <p>
 #### RELATED LINKS

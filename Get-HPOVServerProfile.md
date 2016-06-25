@@ -112,9 +112,12 @@ This will also provide the ability to export Server Profile objects to their own
 
 `-ApplianceConnection [<Array>]`
 
-	Aliases [-appliance] 
+	Aliases [-Appliance] 
 
- The name of the appliance or list of appliances to execute the command against. 
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -170,7 +173,9 @@ This will also provide the ability to export Server Profile objects to their own
 
 `-location <String>`
 
-	 
+	Aliases [-save] 
+
+ Location where to save the Server Profile 
 
 
 <table>

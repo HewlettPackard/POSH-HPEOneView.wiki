@@ -16,7 +16,7 @@ Wait for a task to start.
 
 #### SYNTAX
 
-<pre><code> Wait-HPOVTaskStart [-Task] &lt;Object&gt; [[-ResourceName] &lt;String&gt;] [[-Timeout] &lt;TimeSpan&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Wait-HPOVTaskStart [-task] &lt;Object&gt; [[-resourceName] &lt;String&gt;] [[-timeout] &lt;TimeSpan&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,7 +25,7 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 #### PARAMETERS
 
 
-`-Task <Object>`
+`-task <Object>`
 
 	Aliases [-taskuri] 
 
@@ -54,7 +54,7 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 <td>false</td></tr></tbody></table>
 
 
-`-ResourceName [<String>]`
+`-resourceName [<String>]`
 
 	Specify the associated ResourceName to the task to display in the Write-Progress -activity parameter. 
 
@@ -81,7 +81,7 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 <td>false</td></tr></tbody></table>
 
 
-`-Timeout [<TimeSpan>]`
+`-timeout [<TimeSpan>]`
 
 	The time or object to wait for the task to start.  Default is to wait for 20 minutes. 
 
@@ -108,14 +108,14 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -131,7 +131,7 @@ Wait for the given task to "start" (get beyond validation phase) or timeout
 <td>4</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>

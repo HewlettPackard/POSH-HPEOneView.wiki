@@ -86,18 +86,18 @@ This Cmdlet will update or refresh all or a specific storage system configured o
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
  <p> Single Storage System
  
- System.Array
+ System.Array <HPOneView.Storage.System>
  Multiple Storage Systems
  <p>
 
 #### OUTPUTS
-_**System.Management.Automation.PSCustomObject**_
- <p> Single Storage System
- <p> _**System.Array**_
- <p> Multiple Storage Systems
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async task resource to update Storage System.
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.TaskResource>**_
+ <p> Multiple Async task resources to udpate Storage Systems.
  <p>
 #### RELATED LINKS
 

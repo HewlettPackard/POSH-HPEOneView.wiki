@@ -16,7 +16,7 @@ Import an appliance SSL Certificate.
 
 #### SYNTAX
 
-<pre><code> Import-HPOVSslCertificate [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Import-HPOVSslCertificate [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -27,14 +27,14 @@ Please note that the Subject Alternate Name (SAN) must match that of the Applian
 #### PARAMETERS
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s). 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -50,7 +50,7 @@ Please note that the Subject Alternate Name (SAN) must match that of the Applian
 <td>1</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByValue)</td></tr>

@@ -15,13 +15,9 @@ Add a new Directory for Authentication
 
 #### SYNTAX
 
-<pre><code> New-HPOVLdapDirectory [-Name] &lt;String&gt; [-AD] &lt;SwitchParameter&gt; [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVLdapDirectory [-Name] &lt;String&gt; [-AD] &lt;SwitchParameter&gt; [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVLdapDirectory [-Name] &lt;String&gt; [-OpenLDAP] &lt;SwitchParameter&gt; [-BaseDN] &lt;String&gt; [-UserAttribute] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
-
-<pre><code> New-HPOVLdapDirectory [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
-
-<pre><code> New-HPOVLdapDirectory [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVLdapDirectory [-Name] &lt;String&gt; [-OpenLDAP] &lt;SwitchParameter&gt; [-BaseDN] &lt;String&gt; [-UserAttribute] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -282,14 +278,14 @@ This Cmdlet will create a new Directory for appliance authentication.  HPE OneVi
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -305,7 +301,7 @@ This Cmdlet will create a new Directory for appliance authentication.  HPE OneVi
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -324,9 +320,9 @@ _**System.Security.SecureString**_
  <p>
 
 #### OUTPUTS
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
  <p> Configured Authentication Directory
- <p> _**System.Array**_
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.AuthDirectory>**_
  <p> Multiple configured Authentication Directories
  <p>
 #### RELATED LINKS

@@ -14,7 +14,7 @@ Verify pending appliance update has been staged.
 
 #### SYNTAX
 
-<pre><code> Get-HPOVPendingUpdate [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVPendingUpdate [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -23,7 +23,7 @@ Use this Cmdlet to validate a pending update has been staged on an appliance.  I
 #### PARAMETERS
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
@@ -46,7 +46,7 @@ Use this Cmdlet to validate a pending update has been staged on an appliance.  I
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

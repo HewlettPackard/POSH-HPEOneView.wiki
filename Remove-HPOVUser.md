@@ -16,7 +16,7 @@ Remove a user account.
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVUser [-userName] &lt;String&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVUser [-Name] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +25,11 @@ Remove a specific local user account from the management appliance
 #### PARAMETERS
 
 
-`-userName <String>`
+`-Name <Object>`
 
-	 
+	Aliases [-u, -user, -username] 
+
+ The name or object of the user account to be removed. 
 
 
 <table>
@@ -46,7 +48,39 @@ Remove a specific local user account from the management appliance
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
+<td>true (ByValue)</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-ApplianceConnection [<Object>]`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
 <td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -111,8 +145,9 @@ Remove a specific local user account from the management appliance
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this Cmdlet.**_
- <p> <p>
+_**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+ <p> HPE OneView local user account object.
+ <p>
 
 #### OUTPUTS
 _**System.String**_

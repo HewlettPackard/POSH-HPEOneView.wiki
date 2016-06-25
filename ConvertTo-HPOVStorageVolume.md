@@ -141,6 +141,8 @@ Storage Volume Snapshots can be converted to assignable and managed Storage Volu
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -156,7 +158,7 @@ Storage Volume Snapshots can be converted to assignable and managed Storage Volu
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -175,7 +177,7 @@ _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject
  <p>
 
 #### OUTPUTS
-_**System.Array**_
+_**System.Collections.ArrayList <HPOneView.Appliance.TaskResource>**_
  <p> Multiple resources
  <p> _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> Create Storage Volume async task.

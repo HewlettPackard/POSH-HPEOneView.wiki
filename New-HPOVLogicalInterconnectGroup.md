@@ -16,9 +16,9 @@ Create new Logical Interconnect Group.
 
 #### SYNTAX
 
-<pre><code> New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [[-Bays] &lt;Hashtable&gt;] [[-EnableIgmpSnooping] &lt;Boolean&gt;] [[-IgmpIdleTimeoutInterval] &lt;Int32&gt;] [[-EnableFastMacCacheFailover] &lt;Boolean&gt;] [[-MacRefreshInterval] &lt;Int32&gt;] [[-EnableNetworkLoopProtection] &lt;Boolean&gt;] [[-EnablePauseFloodProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Object&gt;] [[-InternalNetworks] &lt;Array&gt;] [[-QosConfiguration] &lt;Object&gt;] [[-EnableLLDPTagging] &lt;Boolean&gt;] [[-EnableEnhancedLLDPTLV] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [[-Bays] &lt;Hashtable&gt;] [[-EnableIgmpSnooping] &lt;Boolean&gt;] [[-IgmpIdleTimeoutInterval] &lt;Int32&gt;] [[-EnableFastMacCacheFailover] &lt;Boolean&gt;] [[-MacRefreshInterval] &lt;Int32&gt;] [[-EnableNetworkLoopProtection] &lt;Boolean&gt;] [[-EnablePauseFloodProtection] &lt;Boolean&gt;] [[-SNMP] &lt;Object&gt;] [[-InternalNetworks] &lt;Array&gt;] [[-QosConfiguration] &lt;Object&gt;] [[-EnableLLDPTagging] &lt;Boolean&gt;] [[-EnableEnhancedLLDPTLV] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVLogicalInterconnectGroup [[-Async] &lt;SwitchParameter&gt;] [-Import] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVLogicalInterconnectGroup [[-ApplianceConnection] &lt;Object&gt;] [-Import] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -124,9 +124,8 @@ This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 
 `-IgmpIdleTimeoutInterval [<Int32>]`
 
-	The Group Membership Interval value, as specified by the IGMP v2 specification (RFC 2236). 
+	The Group Membership Interval value, as specified by the IGMP v2 specification (RFC 2236).  For optimum network resource usage, set the timeout interval to match your network's multicast router settings. 
 
- For optimum network resource usage, set the timeout interval to match your network's multicast router settings. 
  		 
  Data type:  Numeric; unit of measure is seconds 
  Default value:  260 
@@ -157,10 +156,8 @@ This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 
 `-EnableFastMacCacheFailover [<Boolean>]`
 
-	When an uplink that was in standby mode becomes active, it can take several minutes for external Ethernet interconnects to recognize that the server blades can now be reached on this newly active connection. 
+	When an uplink that was in standby mode becomes active, it can take several minutes for external Ethernet interconnects to recognize that the server blades can now be reached on this newly active connection.  Enabling Fast MAC Cache Failover causes Ethernet packets to be transmitted on the newly active connection, which enables the external Ethernet interconnects to identify the new connection (and update their MAC caches).  The transmission sequence is repeated a few times at the MAC refresh interval and completes in about 1 minute. 
 
- Enabling Fast MAC Cache Failover causes Ethernet packets to be transmitted on the newly active connection, which enables the external Ethernet interconnects to identify the new connection (and update their MAC caches). 
- The transmission sequence is repeated a few times at the MAC refresh interval and completes in about 1 minute. 
   
  Default value:  Enabled 
 
@@ -451,14 +448,14 @@ This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -474,7 +471,7 @@ This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

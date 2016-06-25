@@ -15,7 +15,7 @@ Retrieve Address Pool Range information.
 
 #### SYNTAX
 
-<pre><code> Get-HPOVAddressPoolRange [-Pool] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVAddressPoolRange [[-Pool] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -24,7 +24,7 @@ This Cmdlet will display a specific Address Pool Range.
 #### PARAMETERS
 
 
-`-Pool <Object>`
+`-Pool [<Object>]`
 
 	 
 
@@ -36,7 +36,7 @@ This Cmdlet will display a specific Address Pool Range.
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>1</td></tr>
@@ -45,13 +45,13 @@ This Cmdlet will display a specific Address Pool Range.
 <td>all </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByValue)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	 
 
@@ -69,7 +69,7 @@ This Cmdlet will display a specific Address Pool Range.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -83,15 +83,15 @@ This Cmdlet will display a specific Address Pool Range.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]**_
  <p> Address Pool object piped from Get-HPOVAddresPool.
  <p>
 
 #### OUTPUTS
-_**System.Array**_
- <p> Collection of Address Pool Range(s).
- <p> _**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
  <p> Single Address Pool Range object.
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.AddressPoolRange>**_
+ <p> Collection of Address Pool Range(s).
  <p>
 #### RELATED LINKS
 

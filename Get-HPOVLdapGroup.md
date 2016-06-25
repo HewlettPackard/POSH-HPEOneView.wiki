@@ -16,9 +16,9 @@ List Directory Group role assignment.
 
 #### SYNTAX
 
-<pre><code> Get-HPOVLdapGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVLdapGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Get-HPOVLdapGroup [-Export] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVLdapGroup [-Export] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -83,14 +83,14 @@ This Cmdlet will display the configured directory groups on the appliance, and d
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -106,7 +106,7 @@ This Cmdlet will display the configured directory groups on the appliance, and d
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -146,10 +146,10 @@ _**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automati
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> Get-HPOVLdapGroup
-Name                              Directory                               Roles
-----                              ---------                               -----
-My Directory Group1               domain1                                 {Storage administrator}
-My Directory Group2               domain1                                 {Network administrator} 
+Name                Directory Roles
+----                --------- -----
+My Directory Group1 domain1   {Storage administrator}
+My Directory Group2 domain1   {Network administrator} 
 
 
 </pre>
@@ -158,9 +158,9 @@ Get list of configured Directory Groups.
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVLdapGroup -Group "My Directory Group1"
-Name                              Directory                               Roles
-----                              ---------                               -----
-My Directory Group1               domain1                                 {Storage administrator}
+Name                Directory Roles
+----                --------- -----
+My Directory Group1 domain1   {Storage administrator}
 
 
 </pre>

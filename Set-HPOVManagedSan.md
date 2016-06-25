@@ -16,11 +16,11 @@ Enable or Disable Automated SAN Zoning.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVManagedSan [-Resource] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [[-ZoningPolicy] &lt;String&gt;] [[-EnableAliasing] &lt;SwitchParameter&gt;] [[-InitiatorNameFormat] &lt;String&gt;] [[-TargetGroupNameFormat] &lt;String&gt;] [[-TargetNameFormat] &lt;String&gt;] [[-ZoneNameFormat] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVManagedSan [-Resource] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [[-ZoningPolicy] &lt;String&gt;] [[-EnableAliasing] &lt;SwitchParameter&gt;] [[-InitiatorNameFormat] &lt;String&gt;] [[-TargetGroupNameFormat] &lt;String&gt;] [[-TargetNameFormat] &lt;String&gt;] [[-ZoneNameFormat] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Set-HPOVManagedSan [-Resource] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [[-ZoningPolicy] &lt;String&gt;] [[-DisableAliasing] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVManagedSan [-Resource] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [[-ZoningPolicy] &lt;String&gt;] [[-DisableAliasing] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Set-HPOVManagedSan [-Resource] &lt;Object&gt; [[-DisableAutomatedZoning] &lt;SwitchParameter&gt;] [[-ZoningPolicy] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVManagedSan [-Resource] &lt;Object&gt; [[-DisableAutomatedZoning] &lt;SwitchParameter&gt;] [[-ZoningPolicy] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -316,9 +316,14 @@ This Cmdlet is used to Enable or Disable a Managed SAN resource on the appliance
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
-	 
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -328,13 +333,13 @@ This Cmdlet is used to Enable or Disable a Managed SAN resource on the appliance
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -350,19 +355,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 #### INPUTS
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
  <p> Single Resource
- <p> _**System.Array(HPOneView.Storage.ManagedSan)**_
+ <p> _**System.Array <HPOneView.Storage.ManagedSan>**_
  <p> Multiple Resources
  <p>
 
 #### OUTPUTS
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
  <p> Single Updated Resource
- <p> _**System.Array(HPOneView.Storage.ManagedSan)**_
+ <p> _**System.Collections.ArrayList <HPOneView.Storage.ManagedSan>**_
  <p> Multiple Updated Resources
  <p>
 #### RELATED LINKS
 
 * [Get-HPOVManagedSan] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVManagedSan) 
+* [Show-HPOVSanEndpoint] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVSanEndpoint) 
 * [Add-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSanManager) 
 * [Get-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSanManager) 
 * [Set-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSanManager) 

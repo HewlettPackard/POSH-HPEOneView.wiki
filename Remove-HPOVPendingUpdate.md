@@ -15,13 +15,45 @@ Remove pending or staged appliance update.
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVPendingUpdate [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVPendingUpdate [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
 Remove a pending or staged appliance update that prevents the appliance from operating normally or the administrator would like to update the appliance with a different update file.
 
 #### PARAMETERS
+
+
+`-ApplianceConnection [<Object>]`
+
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
 
 
 `-WhatIf [<SwitchParameter>]`
@@ -105,7 +137,7 @@ Remove any found pending update any connectioned appliances.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Remove-HPOVPendingUpdate -ApplianceConnection Myappliance.domain.com
+PS C:\> Remove-HPOVPendingUpdate
 
 </pre>
 Remove any found pending update specified appliance connection.

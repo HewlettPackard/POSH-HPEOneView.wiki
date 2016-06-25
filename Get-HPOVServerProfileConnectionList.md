@@ -14,7 +14,7 @@ Retrieve Server Profile Connections
 
 #### SYNTAX
 
-<pre><code> Get-HPOVServerProfileConnectionList [[-name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVServerProfileConnectionList [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -23,7 +23,7 @@ Obtain a formatted list of server profile connection IDs, include hardware addre
 #### PARAMETERS
 
 
-`-name [<String>]`
+`-Name [<String>]`
 
 	The name of the server profile resource to be returned.  All server profile resources will be returned if name is omitted. 
 
@@ -50,11 +50,14 @@ Obtain a formatted list of server profile connection IDs, include hardware addre
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	Aliases [-appliance] 
+	Aliases [-Appliance] 
 
- The name of the appliance or list of appliances to execute the command against. 
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -70,7 +73,7 @@ Obtain a formatted list of server profile connection IDs, include hardware addre
 <td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

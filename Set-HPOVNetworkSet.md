@@ -16,7 +16,7 @@ Modify an existing network set.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVNetworkSet [-netSet] &lt;Object&gt; [[-name] &lt;String&gt;] [[-networks] &lt;Object&gt;] [[-untaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVNetworkSet [-NetworkSet] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Networks] &lt;Object&gt;] [[-UntaggedNetwork] &lt;Object&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +25,11 @@ Modify a network set and/or its connection information.
 #### PARAMETERS
 
 
-`-netSet <Object>`
+`-NetworkSet <Object>`
 
-	The name of the network set resource to be modified. 
+	Aliases [-NetSet] 
+
+ The name of the network set resource to be modified. 
 
 
 <table>
@@ -52,7 +54,7 @@ Modify a network set and/or its connection information.
 <td>false</td></tr></tbody></table>
 
 
-`-name [<String>]`
+`-Name [<String>]`
 
 	The updated name value of the Network Set. 
 
@@ -79,7 +81,7 @@ Modify a network set and/or its connection information.
 <td>false</td></tr></tbody></table>
 
 
-`-networks [<Object>]`
+`-Networks [<Object>]`
 
 	An array containing the updated list of networks.  May contain Network Names or URI's. 
 
@@ -106,7 +108,7 @@ Modify a network set and/or its connection information.
 <td>false</td></tr></tbody></table>
 
 
-`-untaggedNetwork [<Object>]`
+`-UntaggedNetwork [<Object>]`
 
 	Aliases [-untagged, -native, -untaggedNetworkUri] 
 
@@ -135,7 +137,7 @@ Modify a network set and/or its connection information.
 <td>false</td></tr></tbody></table>
 
 
-`-typicalBandwidth [<Int32>]`
+`-TypicalBandwidth [<Int32>]`
 
 	The updated Typical or Preferred bandwidth, in Mbps. 
 
@@ -153,7 +155,7 @@ Modify a network set and/or its connection information.
 <td>6</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>0 </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -162,7 +164,7 @@ Modify a network set and/or its connection information.
 <td>false</td></tr></tbody></table>
 
 
-`-maximumBandwidth [<Int32>]`
+`-MaximumBandwidth [<Int32>]`
 
 	The updated MAximum bandwidth, in Mbps. 
 
@@ -180,7 +182,7 @@ Modify a network set and/or its connection information.
 <td>7</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>0 </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -189,11 +191,14 @@ Modify a network set and/or its connection information.
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	Aliases [-appliance] 
+	Aliases [-Appliance] 
 
- The name of the appliance or list of appliances to execute the command against. 
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -209,10 +214,10 @@ Modify a network set and/or its connection information.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -223,12 +228,12 @@ Modify a network set and/or its connection information.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]**_
  <p> Single Network Set resource
  <p>
 
 #### OUTPUTS
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> Update Network Set resource task.
  <p>
 #### RELATED LINKS

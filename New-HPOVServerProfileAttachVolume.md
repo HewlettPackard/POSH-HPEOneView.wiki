@@ -397,9 +397,9 @@ This Cmdlet will assist with creating a Storage Volume object to then attach to 
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -415,7 +415,7 @@ This Cmdlet will assist with creating a Storage Volume object to then attach to 
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -436,7 +436,7 @@ _**System.String**_
  <p>
 
 #### OUTPUTS
-_**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> When attaching a one or more Storage Volumes to an existing Server Profile, an Appliance Async Task will be created.
  <p> _**HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]**_
  <p> Returns a storage volume attachment object which may be used during profile creation.  Returned resource:

@@ -16,7 +16,7 @@ Set SNMP Read Community.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVSnmpReadCommunity [-name] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVSnmpReadCommunity [-Name] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,7 +25,7 @@ Set a new SNMP Read Community value on the appliance.  Updating this value will 
 #### PARAMETERS
 
 
-`-name <String>`
+`-Name <String>`
 
 	The name of the new SNMP Read-Only Community. 
 
@@ -59,7 +59,7 @@ Set a new SNMP Read Community value on the appliance.  Updating this value will 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>

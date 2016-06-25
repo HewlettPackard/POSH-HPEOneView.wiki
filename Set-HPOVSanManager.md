@@ -355,7 +355,12 @@ Updates an existing SAN Manager configuration.  Can update the hostname/IP Addre
 
 `-ApplianceConnection <Object>`
 
-	 
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -371,7 +376,7 @@ Updates an existing SAN Manager configuration.  Can update the hostname/IP Addre
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>

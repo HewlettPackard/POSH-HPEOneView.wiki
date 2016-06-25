@@ -16,7 +16,7 @@ Remove a Storage Volume
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVStorageVolume [-StorageVolume] &lt;Object&gt; [[-ExportOnly] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVStorageVolume [-StorageVolume] &lt;Object&gt; [[-ExportOnly] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -83,12 +83,14 @@ This Cmdlet will remove storage volumes from the HPE OneView appliance.  Volumes
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -98,13 +100,13 @@ This Cmdlet will remove storage volumes from the HPE OneView appliance.  Volumes
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -180,7 +182,9 @@ _**System.String**_
 
 #### OUTPUTS
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- <p> Async removal task
+ <p> Async removal task resource.
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.TaskResource>**_
+ <p> Multiple Async removal tasks resource.
  <p>
 #### RELATED LINKS
 
@@ -201,7 +205,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Remove-HPOVStorageVolume TestVol1 -ApplianceConnection MyAppliance.Domain.Com
+PS C:\> Remove-HPOVStorageVolume TestVol1
 
 </pre>
 Remove export and delete volume named 'TestVol1'.

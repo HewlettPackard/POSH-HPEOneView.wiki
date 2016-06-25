@@ -14,21 +14,21 @@ Create network connection for a server profile.
 
 #### SYNTAX
 
-<pre><code> New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [[-ConnectionType] &lt;String&gt;] [-Network] &lt;Object&gt; [[-PortId] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [-wwnn] &lt;String&gt; [-wwpn] &lt;String&gt; [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [-arrayWwpn] &lt;String&gt; [-lun] &lt;Int32&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [[-ConnectionType] &lt;String&gt;] [-Network] &lt;Object&gt; [[-PortId] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [-UserDefined] &lt;SwitchParameter&gt; [-MAC] &lt;String&gt; [-WWNN] &lt;String&gt; [-WWPN] &lt;String&gt; [-Bootable] &lt;SwitchParameter&gt; [-Priority] &lt;String&gt; [-ArrayWwpn] &lt;String&gt; [-LUN] &lt;Int32&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [[-ConnectionType] &lt;String&gt;] [-Network] &lt;Object&gt; [[-PortId] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [-UserDefined] &lt;SwitchParameter&gt; [-MAC] &lt;String&gt; [-Bootable] &lt;SwitchParameter&gt; [-Priority] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [-arrayWwpn] &lt;String&gt; [-lun] &lt;Int32&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [[-ConnectionType] &lt;String&gt;] [-Network] &lt;Object&gt; [[-PortId] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [-Bootable] &lt;SwitchParameter&gt; [-Priority] &lt;String&gt; [-ArrayWwpn] &lt;String&gt; [-LUN] &lt;Int32&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-bootable] &lt;SwitchParameter&gt; [-priority] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [[-ConnectionType] &lt;String&gt;] [-Network] &lt;Object&gt; [[-PortId] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [-Bootable] &lt;SwitchParameter&gt; [-Priority] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [-wwnn] &lt;String&gt; [-wwpn] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [[-ConnectionType] &lt;String&gt;] [-Network] &lt;Object&gt; [[-PortId] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [-UserDefined] &lt;SwitchParameter&gt; [-MAC] &lt;String&gt; [-WWNN] &lt;String&gt; [-WWPN] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [-userDefined] &lt;SwitchParameter&gt; [-mac] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [[-ConnectionType] &lt;String&gt;] [-Network] &lt;Object&gt; [[-PortId] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [-UserDefined] &lt;SwitchParameter&gt; [-MAC] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileConnection [-connectionID] &lt;Int32&gt; [-connectionType] &lt;String&gt; [-network] &lt;Object&gt; [[-portId] &lt;String&gt;] [[-name] &lt;String&gt;] [[-requestedBW] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [[-ConnectionType] &lt;String&gt;] [-Network] &lt;Object&gt; [[-PortId] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -37,7 +37,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 #### PARAMETERS
 
 
-`-connectionID [<Int32>]`
+`-ConnectionID <Int32>`
 
 	Aliases [-id] 
 
@@ -51,7 +51,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>false</td></tr>
+<td>true</td></tr>
 <tr>
 <td>Position?</td>
 <td>1</td></tr>
@@ -66,7 +66,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-connectionType [<String>]`
+`-ConnectionType [<String>]`
 
 	Aliases [-type] 
 
@@ -95,7 +95,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-network [<Object>]`
+`-Network <Object>`
 
 	The Network (Ethernet or Fibre Channel) or Network Set resource object to be used with this connection.  Can either be the Name, URI, or object obtained with Get-HPOVNetwork or Get-HPOVNetworkSet. 
 
@@ -107,7 +107,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>false</td></tr>
+<td>true</td></tr>
 <tr>
 <td>Position?</td>
 <td>3</td></tr>
@@ -116,13 +116,13 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByValue)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
 
 
-`-portId [<String>]`
+`-PortId [<String>]`
 
 	Identifies the port (FlexNIC) used for this connection. The port can be automatically selected by specifying 'Auto' when creating the connection.  'None' is a valid portID for an unconfigured, and unmapped Connection.  If you wish to specify the specific port, the portId format is "[adapter_type_prefix] [adapter_id]:[subport_id]". 
 
@@ -156,7 +156,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-name [<String>]`
+`-Name [<String>]`
 
 	A string used to identify the respective connection. The connection name is case insensitive, limited to 63 characters and must be unique within the profile. 
 
@@ -183,7 +183,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-requestedBW [<Int32>]`
+`-RequestedBW [<Int32>]`
 
 	Requested bandwidth (in Mbps) to be used for this connection. 
 
@@ -213,7 +213,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-userDefined <SwitchParameter>`
+`-UserDefined <SwitchParameter>`
 
 	Use to specify user defined address values 
 
@@ -240,7 +240,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-mac <String>`
+`-MAC <String>`
 
 	Requested MAC address of the connection.  Must be specified if setting WWPN and WWNN, and the connection is mapped to a FlexHBA. 
 
@@ -267,7 +267,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-wwnn <String>`
+`-WWNN <String>`
 
 	Requested WWNN address of the connection. 
 
@@ -294,7 +294,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-wwpn <String>`
+`-WWPN <String>`
 
 	Requested WWPN address of the connection. 
 
@@ -321,7 +321,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-bootable <SwitchParameter>`
+`-Bootable <SwitchParameter>`
 
 	Specify to configure bootable settings.  If omitted, then the connection is not bootable, and -priority is set to  
 
@@ -352,7 +352,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-priority <String>`
+`-Priority <String>`
 
 	Optional boot option for this connection, but Required if -bootable is specified.  Accepted values are NotBootable, Primary or Secondary. When the Connection Type is Ethernet, this affects PXE boot.  If the Connection Type is FibreChannel, this enables BfS settings.  
 
@@ -382,7 +382,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-arrayWwpn <String>`
+`-ArrayWwpn <String>`
 
 	Target array WWPN 
 
@@ -409,7 +409,7 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-lun <Int32>`
+`-LUN <Int32>`
 
 	Target LUN ID 
 
@@ -436,11 +436,14 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	Aliases [-appliance] 
+	Aliases [-Appliance] 
 
- The name of the appliance or list of appliances to execute the command against. 
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -456,10 +459,10 @@ A helper function to assist with connections when creating (New-HPOVServerProfil
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>

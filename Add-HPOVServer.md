@@ -173,7 +173,9 @@ Import a physical server.  This Cmdlet is not used to add a Blade Server to the 
 	Aliases [-Appliance] 
 
   
- Specify the HPOneView.Appliance.Connection object or Name property value. 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -189,7 +191,7 @@ Import a physical server.  This Cmdlet is not used to add a Blade Server to the 
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -268,7 +270,9 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer) 
 * [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServer) 
-* [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerPower) 
+* [Start-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Start-HPOVServer) 
+* [Stop-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVServer) 
+* [Restart-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVServer) 
 * [Update-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServer) 
 * [Get-HPOVIloSso] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVIloSso) 
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
@@ -278,14 +282,14 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Add-HPOVServer -hostname serverilo.contoso.com -username Administrator -password password -licenseintent OneView -ApplianceConnection Myappliance.domain.com
+PS C:\> Add-HPOVServer -hostname serverilo.contoso.com -username Administrator -password password -licenseintent OneView
 
 </pre>
 Add serverilo.contoso.com to the appliance, with the OneView license.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Add-HPOVServer serverilo2.contoso.com Administrator password -monitored -ApplianceConnection Myappliance.domain.com
+PS C:\> Add-HPOVServer serverilo2.contoso.com Administrator password -monitored
 
 </pre>
 Add serverilo2.contoso.com to the appliance as a monitored only device.

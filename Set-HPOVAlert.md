@@ -173,7 +173,7 @@ In order for an Administrator to change the status of an Alert, the Administrato
   
  Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -189,7 +189,7 @@ In order for an Administrator to change the status of an Alert, the Administrato
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -212,6 +212,8 @@ _**System.String**_
 #### OUTPUTS
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
  <p> The updated alert.
+ <p> _**System.Collections.ArrayLIst <HPOneView.Alert>**_
+ <p> Multiple updated alert resources.
  <p>
 #### RELATED LINKS
 
@@ -222,13 +224,6 @@ _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
 #### EXAMPLES
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
-        
-PS C:\> Clear-HPOVAlert /rest/alerts/11 -cleared -ApplianceConnection MyAppliance.domain.com
-
-</pre>
-Clears the alert.
- 
-<pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVAlert -AlertState Active | Set-HPOVAlert -Cleared
 

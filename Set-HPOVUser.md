@@ -16,9 +16,9 @@ Modify an existing user account.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVUser [-UserName] &lt;String&gt; [[-Password] &lt;String&gt;] [[-FullName] &lt;String&gt;] [[-Roles] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVUser [-UserName] &lt;String&gt; [[-Password] &lt;String&gt;] [[-FullName] &lt;String&gt;] [[-Roles] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Set-HPOVUser [-UserObject] &lt;Object&gt; [[-Password] &lt;String&gt;] [[-FullName] &lt;String&gt;] [[-Roles] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVUser [-UserObject] &lt;Object&gt; [[-Password] &lt;String&gt;] [[-FullName] &lt;String&gt;] [[-Roles] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -140,12 +140,12 @@ Modify or update an existing local user account on the management appliance.  Th
 	An array list of roles to assign the user to.  Allowed values are: 
 
   
-    * Infrastructure Administrator 
-    * Read Only 
-    * Backup Administrator 
-    * Network Administrator 
-    * Server Administrator 
-    * Storage administrator 
+ * Infrastructure Administrator 
+ * Read Only 
+ * Backup Administrator 
+ * Network Administrator 
+ * Server Administrator 
+ * Storage administrator 
 
 
 <table>
@@ -305,14 +305,14 @@ Modify or update an existing local user account on the management appliance.  Th
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -328,7 +328,7 @@ Modify or update an existing local user account on the management appliance.  Th
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -342,8 +342,9 @@ Modify or update an existing local user account on the management appliance.  Th
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None. You cannot pipe objects to this Cmdlet.**_
- <p> <p>
+_**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+ <p> HPE OneView local user account object.
+ <p>
 
 #### OUTPUTS
 _**System.Management.Automation.PSCustomObject**_
@@ -364,14 +365,14 @@ _**System.Management.Automation.PSCustomObject**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Set-HPOVUser -username Sally -roles @("server administrator","network administrator")
+PS C:\> Set-HPOVUser -Username Sally -Roles @("server administrator","network administrator")
 
 </pre>
 Update the user account 'Sally' with new roles.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Set-HPOVUser -username Sally -password NewP@ssw0rd
+PS C:\> Set-HPOVUser -Username Sally -Password NewP@ssw0rd
 
 </pre>
 Update the user account 'Sally' with a new password.

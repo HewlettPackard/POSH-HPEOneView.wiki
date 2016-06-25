@@ -16,11 +16,11 @@ Show the MAC Table for Logical Interconnect resource(s).
 
 #### SYNTAX
 
-<pre><code> Show-HPOVLogicalInterconnectMacTable [[-LogicalInterconnect] &lt;Object&gt;] [[-network] &lt;String&gt;] [[-Export] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Show-HPOVLogicalInterconnectMacTable [[-LogicalInterconnect] &lt;Object&gt;] [[-network] &lt;String&gt;] [[-Export] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Show-HPOVLogicalInterconnectMacTable [-LogicalInterconnect] &lt;Object&gt; [[-network] &lt;String&gt;] [[-Export] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Show-HPOVLogicalInterconnectMacTable [-LogicalInterconnect] &lt;Object&gt; [[-network] &lt;String&gt;] [[-Export] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Show-HPOVLogicalInterconnectMacTable [[-LogicalInterconnect] &lt;Object&gt;] [[-MacAddress] &lt;String&gt;] [[-Export] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Show-HPOVLogicalInterconnectMacTable [[-LogicalInterconnect] &lt;Object&gt;] [[-MacAddress] &lt;String&gt;] [[-Export] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -145,14 +145,14 @@ To display the results in a formatted list, use the -List parameter.
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -168,7 +168,7 @@ To display the results in a formatted list, use the -List parameter.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -212,7 +212,7 @@ Return as many MAC Addresses allowed by the API for all Logical Interconnect res
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100 -ApplianceConnection MyAppliance1.domain.com
+PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100
 Done. 1 logical interconnect group(s) found.
 Done. 1 network resource(s) found.
     

@@ -18,7 +18,7 @@ Generate and download Support Dumps.
 
 <pre><code> New-HPOVSupportDump [[-Location] &lt;String&gt;] [-Type] &lt;String&gt; [[-Encrypted] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVSupportDump [[-Location] &lt;String&gt;] [-LogicalInterconnect] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVSupportDump [[-Location] &lt;String&gt;] [-LogicalInterconnect] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -150,14 +150,14 @@ The Appliance Support Dump contains important log files about the appliance, but
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -173,7 +173,7 @@ The Appliance Support Dump contains important log files about the appliance, but
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -202,7 +202,7 @@ _**The generated Support Dump File**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> New-HPOVSupportDump c:\temp appliance -ApplianceConnection Myappliance.domain.com
+PS C:\> New-HPOVSupportDump c:\temp appliance
 
 </pre>
 This command will save the Appliance support dump to C:\Temp, for Myappliance.domain.com Appliance Connection.
@@ -216,7 +216,7 @@ This command will save the Appliance support dump to C:\Temp, for all Appliance 
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
-PS C:\> New-HPOVSupportDump c:\temp li ENC1-LI -ApplianceConnection Myappliance.domain.com
+PS C:\> New-HPOVSupportDump c:\temp li ENC1-LI
 
 </pre>
 This command will save the Logical Interconnect ENC1-LI to C:\Temp.

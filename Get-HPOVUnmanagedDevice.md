@@ -16,7 +16,7 @@ Get Unmanaged Devices.
 
 #### SYNTAX
 
-<pre><code> Get-HPOVUnmanagedDevice [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVUnmanagedDevice [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -79,14 +79,14 @@ HPE OneView provides administrators with the capability to define unmanaged devi
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -102,7 +102,7 @@ HPE OneView provides administrators with the capability to define unmanaged devi
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -122,7 +122,7 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 #### OUTPUTS
 _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
  <p> Single Unmanaged Device resource object.
- <p> _**System.Array**_
+ <p> _**System.Collections.ArrayList <HPOneView.UnmanagedResource>**_
  <p> Multiple Unmanaged Device resource objects.
  <p>
 #### RELATED LINKS

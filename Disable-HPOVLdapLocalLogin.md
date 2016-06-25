@@ -15,7 +15,7 @@ Disable local authentication logins.
 
 #### SYNTAX
 
-<pre><code> Disable-HPOVLdapLocalLogin [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Disable-HPOVLdapLocalLogin [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -24,14 +24,14 @@ Use this Cmdlet to set disable appliance local logins.  An existing authenticati
 #### PARAMETERS
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -47,7 +47,7 @@ Use this Cmdlet to set disable appliance local logins.  An existing authenticati
 <td>1</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -119,8 +119,10 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS
-_**System.Management.Automation.PSCustomObject**_
- <p> Appliance Authentication Directory setting.
+_**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+ <p> Authentication Directory settings object.
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.AuthDirectory>**_
+ <p> Multiple Authentication Directory settings objects.
  <p>
 #### RELATED LINKS
 

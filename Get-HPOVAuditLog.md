@@ -16,7 +16,7 @@ Get appliance audit log entries.
 
 #### SYNTAX
 
-<pre><code> Get-HPOVAuditLog [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVAuditLog [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +25,14 @@ Using this Cmdlet will retrive the appliance Audit Log enteries and display them
 #### PARAMETERS
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	One or more Appliance Connection Objects, Connection ID, or Connection Name. 
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -43,7 +48,7 @@ Using this Cmdlet will retrive the appliance Audit Log enteries and display them
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -63,11 +68,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 #### OUTPUTS
 _**HPOneView.Appliance.AuditLogEntry [System.Management.Automation.PSCustomObject]**_
  <p> Single Appliance Audit Log Entry
- <p> _**System.Array**_
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.AuditLogEntry>**_
  <p> Multiple  Appliance Audit Log Entries
  <p>
 #### RELATED LINKS
 
+* [Get-HPOVAuditLogArchive] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAuditLogArchive)
 
 
 #### EXAMPLES
@@ -91,7 +97,7 @@ Action    : LOGIN
 Result    : SUCCESS
 Severity  : INFO
 Details   : Authentication SUCCESS. User "Administrator" logged in successfully from client "172.20.253.1" and
-directory "LOCAL" on server "". [logID:LTY4ODgyMTcyMTMz]
+			directory "LOCAL" on server "". [logID:LTY4ODgyMTcyMTMz]
 Source IP : 172.20.253.1
 
 Appliance : hpov.mydomain.com

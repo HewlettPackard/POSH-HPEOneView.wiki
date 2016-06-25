@@ -16,7 +16,7 @@ Retrieve Storage Pool resource(s).
 
 #### SYNTAX
 
-<pre><code> Get-HPOVStoragePool [[-PoolName] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStoragePool [[-PoolName] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -79,14 +79,14 @@ Obtain a collection of storage pools (i.e. CPG's) from discovered and managed st
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -102,7 +102,7 @@ Obtain a collection of storage pools (i.e. CPG's) from discovered and managed st
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

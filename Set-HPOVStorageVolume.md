@@ -15,7 +15,7 @@ Modify an existing Storage Volume resource.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVStorageVolume [-SourceVolume] &lt;Object&gt; [[-VolumeName] &lt;String&gt;] [[-Description] &lt;String&gt;] [[-Capacity] &lt;Int64&gt;] [[-SnapShotStoragePool] &lt;Object&gt;] [[-Shared] &lt;Boolean&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVStorageVolume [-SourceVolume] &lt;Object&gt; [[-VolumeName] &lt;String&gt;] [[-Description] &lt;String&gt;] [[-Capacity] &lt;Int64&gt;] [[-SnapShotStoragePool] &lt;Object&gt;] [[-Shared] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -194,14 +194,14 @@ This Cmdlet will help modify an existing Storage Volume resource.  Only the Volu
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -211,13 +211,13 @@ This Cmdlet will help modify an existing Storage Volume resource.  Only the Volu
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>

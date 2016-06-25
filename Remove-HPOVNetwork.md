@@ -16,9 +16,7 @@ Delete network from appliance configuration.
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVNetwork [-Resource] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
-
-<pre><code> Remove-HPOVNetwork [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVNetwork [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -54,9 +52,14 @@ Delete a network and its corresponding default connection type.
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	 
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -72,7 +75,7 @@ Delete a network and its corresponding default connection type.
 <td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -176,6 +179,8 @@ _**System.String**_
 #### OUTPUTS
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> Async Removal task.
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.TaskResource>**_
+ <p> Multiple Async Removal tasks.
  <p>
 #### RELATED LINKS
 

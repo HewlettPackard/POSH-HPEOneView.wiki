@@ -15,9 +15,7 @@ Remove authentication Directory.
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVLdapDirectory [-Directory] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
-
-<pre><code> Remove-HPOVLdapDirectory [-Directory] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVLdapDirectory [-Directory] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -55,14 +53,14 @@ Remove authentication Directory from the appliance. Can provide Directory Name o
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -78,7 +76,7 @@ Remove authentication Directory from the appliance. Can provide Directory Name o
 <td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -173,10 +171,10 @@ Remove authentication Directory from the appliance. Can provide Directory Name o
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**System.Array**_
- <p> Collection of Directories
- <p> _**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
  <p> Single Directory object
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.AuthDirectory>**_
+ <p> Collection of Directories
  <p>
 
 #### OUTPUTS
@@ -203,7 +201,7 @@ _**System.Management.Automation.PSCustomObject**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Remove-HPOVLdapDirectory -Directory "My Directory1" -ApplianceConnection MyAppliance.domain.com
+PS C:\> Remove-HPOVLdapDirectory -Directory "My Directory1"
 
 </pre>
 Remove "My Directroy Group1" from the appliance.

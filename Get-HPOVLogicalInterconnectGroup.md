@@ -16,9 +16,9 @@ Retrieve Logical Interconnect Group resource(s).
 
 #### SYNTAX
 
-<pre><code> Get-HPOVLogicalInterconnectGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-ExportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVLogicalInterconnectGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Get-HPOVLogicalInterconnectGroup [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVLogicalInterconnectGroup [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -81,14 +81,14 @@ Retrieves a list of all Logical Interconnect Groups or just specific ones via a 
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -104,7 +104,7 @@ Retrieves a list of all Logical Interconnect Groups or just specific ones via a 
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -113,7 +113,7 @@ Retrieves a list of all Logical Interconnect Groups or just specific ones via a 
 <td>false</td></tr></tbody></table>
 
 
-`-ExportFile [<String>]`
+`-exportFile [<String>]`
 
 	Aliases [-x, -export] 
 
@@ -152,8 +152,10 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  <p>
 
 #### OUTPUTS
-_**System.Array**_
- <p> A Logical Interconnect Group or collection of Logical Interconnect Groups.
+_**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+ <p> A Logical Interconnect Group resource.
+ <p> _**System.Collections.ArrayList <HPOneView.Networking.LogicalInterconnectGroup>**_
+ <p> A collection of Logical Interconnect Group resources.
  <p>
 #### RELATED LINKS
 

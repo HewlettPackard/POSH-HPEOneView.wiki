@@ -16,7 +16,7 @@ Create a new Network Set.
 
 #### SYNTAX
 
-<pre><code> New-HPOVNetworkSet [-Name] &lt;String&gt; [-Networks] &lt;Object&gt; [[-UntaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVNetworkSet [-Name] &lt;String&gt; [-Networks] &lt;Object&gt; [[-UntaggedNetwork] &lt;Object&gt;] [[-typicalBandwidth] &lt;Int32&gt;] [[-maximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -164,12 +164,14 @@ Create a new Network Set and connection type resource.
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -182,13 +184,13 @@ Create a new Network Set and connection type resource.
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>6</td></tr>
+<td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByPropertyName)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -226,8 +228,8 @@ Create a new Network Set called "Production Networks", adding Ethernet Networks 
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> $networks = 'blue','green','yellow' | % { Get-HPOVNetwork $_ -type Ethernet -ApplianceConnection MyAppliance.domain.com }
-PS C:\> New-HPOVNetworkSet -name "Production Networks" -Networks $networks -UntaggedNetwork $networks[1] -ApplianceConnection MyAppliance.domain.com
+PS C:\> $networks = 'blue','green','yellow' | % { Get-HPOVNetwork $_ -type Ethernet  }
+PS C:\> New-HPOVNetworkSet -name "Production Networks" -Networks $networks -UntaggedNetwork $networks[1] 
 
 
 </pre>

@@ -15,9 +15,7 @@ Assign or change roles for LDAP Groups.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVLdapGroupRole [-authProvider] &lt;String&gt; [-Group] &lt;Object&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt;  [&lt;CommonParameters&gt;]</code></pre> 
-
-<pre><code> Set-HPOVLdapGroupRole [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVLdapGroupRole [-authProvider] &lt;String&gt; [-Group] &lt;Object&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -178,14 +176,14 @@ Changes current roles of an LDAP Group with a given set of roles.  You must prov
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -201,7 +199,7 @@ Changes current roles of an LDAP Group with a given set of roles.  You must prov
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -248,6 +246,7 @@ Add "MY Directory Group1" from Domain1 with Server Administrator role and prompt
 PS C:\> $roles = "Server administrator","Backup administrator"
 PS C:\> $password = convertto-securestring -asplaintext "password123890" -force
 PS C:\> Set-HPOVLdapGroupRole -d Domain1 -GroupName "MY Directory Group1" -roles $roles -u 'Sarah Peterson' -p $password
+
 
 </pre>
 Set "MY Directory Group1" from Domain1 with Server and Backup administrator roles, and specify password for group validation.

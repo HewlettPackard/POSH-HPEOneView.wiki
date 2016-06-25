@@ -56,6 +56,8 @@ This Cmdlet will remove a storage volume snapshot from a storage volume resource
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -71,7 +73,7 @@ This Cmdlet will remove a storage volume snapshot from a storage volume resource
 <td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -146,8 +148,8 @@ _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject
 #### OUTPUTS
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> Async create task resource
- <p> _**System.Array(HPOneView.Appliance.TaskResource)**_
- <p> Multiple resources
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.TaskResource>**_
+ <p> Multiple task resources.
  <p>
 #### RELATED LINKS
 

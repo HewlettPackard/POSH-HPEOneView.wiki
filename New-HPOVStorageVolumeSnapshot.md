@@ -110,6 +110,8 @@ This Cmdlet will help create a Storage Volume Snapshot from an existing Storage 
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -125,7 +127,7 @@ This Cmdlet will help create a Storage Volume Snapshot from an existing Storage 
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -145,7 +147,7 @@ _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
 #### OUTPUTS
 _**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> Async task to create storage volume snapshot.
- <p> _**System.(HPOneView.Applinace.TaskResource )**_
+ <p> _**System.Collections.ArrayList <HPOneView.Applinace.TaskResource>**_
  <p> Multiple async tasks
  <p>
 #### RELATED LINKS

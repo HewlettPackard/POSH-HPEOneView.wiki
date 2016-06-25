@@ -15,11 +15,11 @@ Migrate Virtual Connect Manager to HP OneView.
 
 #### SYNTAX
 
-<pre><code> Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-LogicalInterconnectGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [[-NoWait] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-LogicalInterconnectGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-LogicalInterconnectGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-LogicalInterconnectGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-LogicalInterconnectGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt; [-Report] &lt;SwitchParameter&gt; [[-Export] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-LogicalInterconnectGroup] &lt;Object&gt;] [-licensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt; [-Report] &lt;SwitchParameter&gt; [[-Export] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -190,9 +190,7 @@ information about migration and other planning resources.
 
 	Aliases [-eg] 
 
- OPTIONAL. The Name, URI or Object of an existing Enclosure Group.  If the Enclosure Group Name does not exist, a new resource  
- with the String value provided will be created.  If omitted, a new Enclosure Group will be created based on the Serial Number of  
- the Enclosure (Example: 'EG_USE1234567A'). 
+ OPTIONAL. The Name, URI or Object of an existing Enclosure Group.  If the Enclosure Group Name does not exist, a new resource with the String value provided will be created.  If omitted, a new Enclosure Group will be created based on the Serial Number of the Enclosure (Example: 'EG_USE1234567A'). 
 
 
 <table>
@@ -221,9 +219,7 @@ information about migration and other planning resources.
 
 	Aliases [-lig] 
 
- OPTIONAL. The Name, URI or Object of an existing Logical Interconnect Group.  If the Logical Interconnect Group Name does not  
- exist, a new resource with the String value provided will be created.  If omitted, a new Logical Interconnect Group will be  
- created based on the Serial Number of the Enclosure (Example: 'LIG_USE1234567A'). 
+ OPTIONAL. The Name, URI or Object of an existing Logical Interconnect Group.  If the Logical Interconnect Group Name does not exist, a new resource with the String value provided will be created.  If omitted, a new Logical Interconnect Group will be created based on the Serial Number of the Enclosure (Example: 'LIG_USE1234567A'). 
 
 
 <table>
@@ -285,7 +281,7 @@ information about migration and other planning resources.
 
 `-VCEMCMS <String>`
 
-	 
+	The IP Address or FQDN of the Virtual Connect Enterprise Manager CMS host. 
 
 
 <table>
@@ -312,7 +308,7 @@ information about migration and other planning resources.
 
 `-VCEMUser <String>`
 
-	 
+	A Virtual Connect Enterprise Manager Administrator account name. 
 
 
 <table>
@@ -339,7 +335,7 @@ information about migration and other planning resources.
 
 `-VCEMPassword <String>`
 
-	 
+	A Virtual Connect Enterprise Manager Administrator account password. 
 
 
 <table>
@@ -364,11 +360,11 @@ information about migration and other planning resources.
 <td>false</td></tr></tbody></table>
 
 
-`-NoWait [<SwitchParameter>]`
+`-Async [<SwitchParameter>]`
 
-	OPTIONAL. Do not wait on the migration task to complete. If omitted, the Cmdlet will monitor the task to completion before  
+	Aliases [-NoWait] 
 
- returning control to the caller. 
+ OPTIONAL. Do not wait on the migration task to complete. If omitted, the Cmdlet will monitor the task to completion before returning control to the caller. 
 
 
 <table>
@@ -450,7 +446,7 @@ information about migration and other planning resources.
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-appliance] 
 
@@ -464,13 +460,13 @@ information about migration and other planning resources.
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

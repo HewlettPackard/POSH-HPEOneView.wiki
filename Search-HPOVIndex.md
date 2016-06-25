@@ -16,7 +16,7 @@ Search the resource index.
 
 #### SYNTAX
 
-<pre><code> Search-HPOVIndex [[-search] &lt;String&gt;] [[-category] &lt;String&gt;] [[-count] &lt;Int32&gt;] [[-start] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Search-HPOVIndex [[-search] &lt;String&gt;] [[-category] &lt;String&gt;] [[-count] &lt;Int32&gt;] [[-start] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -153,14 +153,14 @@ Search the resource index for any objects that match the specified search string
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -176,7 +176,7 @@ Search the resource index for any objects that match the specified search string
 <td>5</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

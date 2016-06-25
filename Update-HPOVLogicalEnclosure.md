@@ -14,9 +14,9 @@ Update or Refresh a Logical Enclosure.
 
 #### SYNTAX
 
-<pre><code> Update-HPOVLogicalEnclosure [[-LogicalEnclosure] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Update-HPOVLogicalEnclosure [[-LogicalEnclosure] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Update-HPOVLogicalEnclosure [[-LogicalEnclosure] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-Update] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVLogicalEnclosure [[-LogicalEnclosure] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-Update] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -57,14 +57,14 @@ Use the -Refresh switch for scenarios where adding an enclosure results in a war
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -80,7 +80,7 @@ Use the -Refresh switch for scenarios where adding an enclosure results in a war
 <td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -241,6 +241,8 @@ _**System.Management.Automation.PSCustomObject**_
 #### OUTPUTS
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> Async task Resource object for monitoring the enclosure import process.
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.TaskResource>**_
+ <p> Multiple async task Resource object for monitoring the enclosure import process.
  <p>
 #### RELATED LINKS
 
@@ -271,7 +273,7 @@ Refresh all available Logical Enclosures, from all connected sessions.
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
-PS C:\> Update-HPOVLogicalEnclosure Enclosure1 -Refresh -ApplianceConnection MyAppliance.domain.com
+PS C:\> Update-HPOVLogicalEnclosure Enclosure1 -Refresh
 
 </pre>
 Refresh 'Enclosure1' Logical Enclosure.

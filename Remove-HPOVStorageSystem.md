@@ -86,7 +86,9 @@ This Cmdlet will assist with removing a discovered and managed storage system fr
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -102,7 +104,7 @@ This Cmdlet will assist with removing a discovered and managed storage system fr
 <td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -172,15 +174,15 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 #### INPUTS
 _**System.String**_
  <p> Storage System Name or URI
- <p> _**System.Management.Automation.PSCustomObject**_
+ <p> _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
  <p> Storage System resource object
- <p> _**System.Array**_
+ <p> _**System.Array <HPOneView.Storage.System>**_
  <p> Collections of Storage System resource objects
  <p>
 
 #### OUTPUTS
-_**System.Management.Automation.PSCustomObject**_
- <p> Async Task
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ <p> Async Task resource.
  <p>
 #### RELATED LINKS
 
@@ -198,10 +200,17 @@ _**System.Management.Automation.PSCustomObject**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Remove-HPOVStorageSystem HP3PAR_2
+PS C:\> Get-HPOVStorageSystem HP3PAR_2 | Remove-HPOVStorageSystem
 
 </pre>
 Remove 'HP3PAR_2' storage system from the appliance.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> Get-HPOVStorageSystem | Remove-HPOVStorageSystem
+
+</pre>
+Remove all storage systems from the appliance.
 
             
             

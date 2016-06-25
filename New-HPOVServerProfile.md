@@ -14,15 +14,15 @@ Create or Import a Server Profile
 
 #### SYNTAX
 
-<pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-FirmwareMode] &lt;String&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-ImportLogicalDisk] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-SerialNumber] &lt;String&gt;] [[-Uuid] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-FirmwareMode] &lt;String&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-ImportLogicalDisk] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-SerialNumber] &lt;String&gt;] [[-Uuid] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureBay] &lt;Int32&gt; [[-Description] &lt;String&gt;] [-ServerProfileTemplate] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureBay] &lt;Int32&gt; [[-Description] &lt;String&gt;] [-ServerProfileTemplate] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-Server] &lt;Object&gt; [[-Description] &lt;String&gt;] [-ServerProfileTemplate] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-Server] &lt;Object&gt; [[-Description] &lt;String&gt;] [-ServerProfileTemplate] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-FirmwareMode] &lt;String&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-ImportLogicalDisk] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [-SANStorage] &lt;SwitchParameter&gt; [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt; [[-EvenPathDisabled] &lt;SwitchParameter&gt;] [[-OddPathDisabled] &lt;SwitchParameter&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-SerialNumber] &lt;String&gt;] [[-Uuid] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-FirmwareMode] &lt;String&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-ImportLogicalDisk] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [-SANStorage] &lt;SwitchParameter&gt; [-HostOStype] &lt;String&gt; [[-StorageVolume] &lt;Object&gt;] [[-EvenPathDisabled] &lt;SwitchParameter&gt;] [[-OddPathDisabled] &lt;SwitchParameter&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-SerialNumber] &lt;String&gt;] [[-Uuid] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfile [[-ApplianceConnection] &lt;Array&gt;] [-Import] &lt;SwitchParameter&gt; [-ProfileObj] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVServerProfile [-Import] &lt;SwitchParameter&gt; [-ProfileObj] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -998,7 +998,7 @@ The code example above will return all matching BIOS Settings where the name con
 <td>false</td></tr></tbody></table>
 
 
-`-StorageVolume <Object>`
+`-StorageVolume [<Object>]`
 
 	Optional. Array of Storage Volume resources to attach.  Can be created by using the New-HPOVServerProfileAttachVolume Cmdlet.  This parameter does not accept a Storage Volume resource from the Get-HPOVStorageVolume Cmdlet. 
 
@@ -1031,7 +1031,7 @@ The code example above will return all matching BIOS Settings where the name con
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
@@ -1312,11 +1312,14 @@ The code example above will return all matching BIOS Settings where the name con
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	Aliases [-appliance] 
+	Aliases [-Appliance] 
 
- The name of the appliance or list of appliances to execute the command against. 
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -1332,7 +1335,7 @@ The code example above will return all matching BIOS Settings where the name con
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -1391,7 +1394,7 @@ The code example above will return all matching BIOS Settings where the name con
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByValue)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -1402,8 +1405,8 @@ The code example above will return all matching BIOS Settings where the name con
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**System.String**_
- <p> The full path to the Server Profile JSON export file.
+_**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+ <p> Server Hardware resource object.
  <p>
 
 #### OUTPUTS

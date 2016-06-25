@@ -16,9 +16,7 @@ Remove a Logical Interconnect Group.
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVLogicalInterconnectGroup [-Resource] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
-
-<pre><code> Remove-HPOVLogicalInterconnectGroup [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVLogicalInterconnectGroup [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -56,14 +54,14 @@ Removes a Logical Interconnect Group from appliance management
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -79,7 +77,7 @@ Removes a Logical Interconnect Group from appliance management
 <td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -176,13 +174,15 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 #### INPUTS
 _**System.String**_
  <p> Logical Interconnect Group Name or URI
- <p> _**System.Management.Automation.PSCustomObject**_
+ <p> _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
  <p> Logical Interconnect Group resource object
  <p>
 
 #### OUTPUTS
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> Removal Task.
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.TaskResource>**_
+ <p> Multiple removal tTask resources.
  <p>
 #### RELATED LINKS
 
@@ -202,7 +202,7 @@ Force-remove the logical interconnect group specifed by name. Wait for remove to
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> $lig = Get-HPOVLogicalInterconnectGroup -name "My-LIG" -ApplianceConnection MyAppliance1.domain.com
+PS C:\> $lig = Get-HPOVLogicalInterconnectGroup -name "My-LIG"
 PS C:\> Remove-HPOVLogicalInterconnectGroup $lig -confirm:$false
 
 

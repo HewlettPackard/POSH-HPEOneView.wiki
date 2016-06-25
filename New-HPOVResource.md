@@ -85,6 +85,8 @@ Create a new resource by passing the URI and the resource details in the form of
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>

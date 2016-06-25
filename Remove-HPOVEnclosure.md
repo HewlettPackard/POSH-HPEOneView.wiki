@@ -16,7 +16,7 @@ Removes an enclosure and associated devices.
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVEnclosure [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVEnclosure [-Resource] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -54,14 +54,14 @@ Removes an enclosure, its servers, and interconnects from appliance management
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -77,7 +77,7 @@ Removes an enclosure, its servers, and interconnects from appliance management
 <td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -175,9 +175,9 @@ Removes an enclosure, its servers, and interconnects from appliance management
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**System.Array**_
+_**System.Collections.ArrayList <HPOneView.Enclousre>**_
  <p> Collection of Enclosure Resources.
- <p> _**System.Management.Automation.PSCustomObject**_
+ <p> _**HPOneView.Enclousre [System.Management.Automation.PSCustomObject]**_
  <p> Single Enclosure resource object.
  <p>
 
@@ -198,7 +198,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> $task = Remove-HPOVEnclosure -enclosure "Enclosure-1234" -ApplianceConnection MyAppliance.domain.com -force
+PS C:\> $task = Remove-HPOVEnclosure -enclosure "Enclosure-1234"  -force
 PS C:\> Wait-HPOVTaskComplete $task
                         
 

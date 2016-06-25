@@ -16,11 +16,11 @@ Set Storage Volume Template Global Policy
 
 #### SYNTAX
 
-<pre><code> Set-HPOVStorageVolumeTemplatePolicy [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVStorageVolumeTemplatePolicy  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Set-HPOVStorageVolumeTemplatePolicy [-Enable] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVStorageVolumeTemplatePolicy [-Enable] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Set-HPOVStorageVolumeTemplatePolicy [-Disable] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVStorageVolumeTemplatePolicy [-Disable] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -83,9 +83,14 @@ By default, Storage Volumes can be created without reference to a Storage Volume
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	 
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -101,7 +106,7 @@ By default, Storage Volumes can be created without reference to a Storage Volume
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

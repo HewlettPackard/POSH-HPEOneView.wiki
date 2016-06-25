@@ -16,9 +16,9 @@ Update or Refresh an enclosure.
 
 #### SYNTAX
 
-<pre><code> Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-Refresh] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-Refresh] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-Monitor] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVEnclosure [[-Enclosure] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-Reapply] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -56,7 +56,7 @@ Use the -Refresh switch for scenarios where adding an enclosure results in a war
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
@@ -79,7 +79,7 @@ Use the -Refresh switch for scenarios where adding an enclosure results in a war
 <td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -142,9 +142,9 @@ Use the -Refresh switch for scenarios where adding an enclosure results in a war
 <td>false</td></tr></tbody></table>
 
 
-`-Monitor [<SwitchParameter>]`
+`-Async [<SwitchParameter>]`
 
-	Wait for the update task to complete. 
+	Immediately return async task resource to be monitored. 
 
 
 <table>
@@ -260,7 +260,7 @@ Refresh all available enclosures, from all connected sessions.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> Update-HPOVEnclosure Enclosure1 -Refresh -ApplianceConnection MyAppliance.domain.com
+PS C:\> Update-HPOVEnclosure Enclosure1 -Refresh
 
 </pre>
 Refresh 'Enclosure1' enclosure.

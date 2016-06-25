@@ -71,13 +71,13 @@ SMTP Email Filters can be created using this Cmdlet.
 <td>true</td></tr>
 <tr>
 <td>Position?</td>
-<td>1</td></tr>
+<td>2</td></tr>
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByValue)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -90,7 +90,7 @@ SMTP Email Filters can be created using this Cmdlet.
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -106,7 +106,7 @@ SMTP Email Filters can be created using this Cmdlet.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

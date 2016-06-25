@@ -340,9 +340,9 @@ Create a new Uplink Set in a Logical Interconnect Group. The Logical Interconnec
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -358,7 +358,7 @@ Create a new Uplink Set in a Logical Interconnect Group. The Logical Interconnec
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -379,7 +379,7 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
  <p>
 
 #### OUTPUTS
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> Async Task Resource object.
  <p>
 #### RELATED LINKS
@@ -401,7 +401,7 @@ To Create an Ethernet Uplink Template
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> $ethNets = 'Net1','Net2','Net3' | Get-HPOVNetwork -Type Ethernet -ApplianceConnection MyAppliance.domain.com
+PS C:\> $ethNets = 'Net1','Net2','Net3' | Get-HPOVNetwork -Type Ethernet
 PS C:\> Get-HPOVLogicalInterconnectGroup 'LIG Prod' | New-HPOVUplinkSet -Name "Uplink Set 1" -Type Ethernet -Networks $ethNets -NativeEthNetwork $ethNets[0] -UplinkPorts "BAY1:X5","BAY1:X6","BAY2:X5","BAY2:X6" -EthMode "Auto"
 
 

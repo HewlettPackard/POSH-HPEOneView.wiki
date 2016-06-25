@@ -14,7 +14,7 @@ Update Server Profile from Template
 
 #### SYNTAX
 
-<pre><code> Update-HPOVServerProfile [-ServerProfile] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Update-HPOVServerProfile [-ServerProfile] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -52,14 +52,14 @@ This Cmdlet will perform the 'Update from Server Profile Template' operation on 
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -75,7 +75,7 @@ This Cmdlet will perform the 'Update from Server Profile Template' operation on 
 <td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -170,16 +170,16 @@ This Cmdlet will perform the 'Update from Server Profile Template' operation on 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
  <p> Single Server Profile
- <p> _**System.Array**_
+ <p> _**System.CollectionsArrayList <HPOneView.ServerProfile>**_
  <p> Multiple Server Profiles
  <p>
 
 #### OUTPUTS
 _**HPOneView.Appliance.Task {System.Management.Automation.PSCustomObject}**_
  <p> Async update task.
- <p> _**System.Array<HPOneView.Appliance.Task>**_
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.Task>**_
  <p> Multiple Async update tasks.
  <p>
 #### RELATED LINKS

@@ -171,6 +171,8 @@ When adding supported HP 3PAR storage systems, please make sure "startwsapi" has
 
  	 
  Example: @{"1:1:1" = "PG1"; "2:2:2" = "PG2"} 
+  
+ SINLGE PIPELINE 
 
 
 <table>
@@ -200,9 +202,9 @@ When adding supported HP 3PAR storage systems, please make sure "startwsapi" has
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -218,7 +220,7 @@ When adding supported HP 3PAR storage systems, please make sure "startwsapi" has
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -236,7 +238,7 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS
-_**System.Management.Automation.PSCustomObject**_
+_**HPOenView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> Add Storage System Async Task.
  <p>
 #### RELATED LINKS

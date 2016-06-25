@@ -16,7 +16,7 @@ Retrieve Storage Volume resource(s).
 
 #### SYNTAX
 
-<pre><code> Get-HPOVStorageVolume [[-VolumeName] &lt;String&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStorageVolume [[-VolumeName] &lt;String&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -81,14 +81,14 @@ This Cmdlet will display all or a specific storage volume(s) created on the HPE 
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -104,7 +104,7 @@ This Cmdlet will display all or a specific storage volume(s) created on the HPE 
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -122,7 +122,7 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS
-_**System.Array**_
+_**System.Collections.ArrayList <HPOneView.Storage.Volume>**_
  <p> Multiple storage volume resources
  <p> _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
  <p> Formatted table view of storage volume resources

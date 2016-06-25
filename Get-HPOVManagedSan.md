@@ -16,7 +16,7 @@ Retrieve Managed SAN resource(s).
 
 #### SYNTAX
 
-<pre><code> Get-HPOVManagedSan [[-Name] &lt;String&gt;] [[-List] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVManagedSan [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -52,9 +52,14 @@ This Cmdlet is used to display or list the available Managed SAN resources in th
 <td>false</td></tr></tbody></table>
 
 
-`-List [<SwitchParameter>]`
+`-ApplianceConnection [<Object>]`
 
-	Display the Managed SAN resources in list format for easier reading. Default will be resource object. 
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -67,10 +72,10 @@ This Cmdlet is used to display or list the available Managed SAN resources in th
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>named</td></tr>
+<td>2</td></tr>
 <tr>
 <td>Default value</td>
-<td>False </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -90,12 +95,13 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 #### OUTPUTS
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
  <p> Single Resource
- <p> _**System.Array**_
+ <p> _**System.Collections.ArrayList <HPOneView.Storage.ManagedSan>**_
  <p> Multiple Resources
  <p>
 #### RELATED LINKS
 
 * [Set-HPOVManagedSan] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVManagedSan) 
+* [Show-HPOVSanEndpoint] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVSanEndpoint) 
 * [Get-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSanManager) 
 * [Add-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSanManager) 
 * [Set-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSanManager) 
@@ -107,7 +113,7 @@ _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Get-HPOVManagedSan -list
+PS C:\> Get-HPOVManagedSan
 Name     State Status Network              Zoned Automated Zoning
 ----     ----- ------ -------              ----- ----------------
 Fabric A Ready OK     BNA Managed Fabric A Zoned             True
@@ -118,6 +124,10 @@ Fabric B Ready OK     BNA Managed Fabric B Zoned             True
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
 PS C:\> Get-HPOVManagedSan "Fabric A"
+Name     State Status Network              Zoned Automated Zoning
+----     ----- ------ -------              ----- ----------------
+Fabric A Ready OK     BNA Managed Fabric A Zoned             True
+
 
 </pre>
 Show the 'Fabric A' Managed SAN resource object.

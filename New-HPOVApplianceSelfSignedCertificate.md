@@ -15,7 +15,7 @@ Create a new appliance Self-Signed Certificate.
 
 #### SYNTAX
 
-<pre><code> New-HPOVApplianceSelfSignedCertificate [-Country] &lt;String&gt; [-State] &lt;String&gt; [[-City] &lt;String&gt;] [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [[-OrganizationalUnit] &lt;String&gt;] [[-AlternativeName] &lt;String&gt;] [[-ContactName] &lt;String&gt;] [[-Email] &lt;String&gt;] [[-Surname] &lt;String&gt;] [[-GivenName] &lt;String&gt;] [[-Initials] &lt;String&gt;] [[-DNQualifier] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVApplianceSelfSignedCertificate [-Country] &lt;String&gt; [-State] &lt;String&gt; [[-City] &lt;String&gt;] [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [[-OrganizationalUnit] &lt;String&gt;] [[-AlternativeName] &lt;String&gt;] [[-ContactName] &lt;String&gt;] [[-Email] &lt;String&gt;] [[-Surname] &lt;String&gt;] [[-GivenName] &lt;String&gt;] [[-Initials] &lt;String&gt;] [[-DNQualifier] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -399,9 +399,14 @@ Use thid Cmdlet to create or recreate a Self-Signed Certificate for the applianc
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
-	Specify the HPOneView.Appliance.Connection object or Name property value. 
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -411,13 +416,13 @@ Use thid Cmdlet to create or recreate a Self-Signed Certificate for the applianc
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

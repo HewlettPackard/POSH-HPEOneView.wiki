@@ -14,7 +14,7 @@ Delete profile(s).
 
 #### SYNTAX
 
-<pre><code> Remove-HPOVServerProfile [-ServerProfile] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Remove-HPOVServerProfile [-ServerProfile] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -52,14 +52,14 @@ Delete one or multiple profiles.
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -75,10 +75,10 @@ Delete one or multiple profiles.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -86,10 +86,7 @@ Delete one or multiple profiles.
 
 `-force [<SwitchParameter>]`
 
-	Set to force-delete the profile.   
-
- For example, force-remove will successfully remove the profile,  
- even when connectivity has been lost to the server or enclosure. 
+	Set to force-delete the profile.  For example, force-remove will successfully remove the profile, even when connectivity has been lost to the server or enclosure. 
 
 
 <table>
@@ -173,16 +170,17 @@ Delete one or multiple profiles.
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.ServerPRofile [System.Management.Automation.PSCustomObject]**_
  <p> Server Profile resource object
-     
- System.String
- Server Profile Name or URI
+ <p> _**System.String**_
+ <p> Server Profile Name or URI
  <p>
 
 #### OUTPUTS
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> A task resource that can be monitored for status of the profile deletion.
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.TaskResource>**_
+ <p> Multiple task resources that can be monitored for status of the profile deletion.
  <p>
 #### RELATED LINKS
 

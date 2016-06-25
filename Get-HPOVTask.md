@@ -16,9 +16,9 @@ Retrieve Task resource(s).
 
 #### SYNTAX
 
-<pre><code> Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-Resource] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-Resource] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVTask [[-TaskName] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -195,14 +195,14 @@ Obtain a collection of task resources which have the specified name and/or state
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -218,7 +218,7 @@ Obtain a collection of task resources which have the specified name and/or state
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -241,7 +241,7 @@ _**System.String **_
 #### OUTPUTS
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> Single Task resource.
- <p> _**System.Array**_
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.TaskResource>**_
  <p> Multiple Task resources or formatted table list of tasks.
  <p> _**The matching task resources.**_
  <p> <p>
@@ -270,7 +270,7 @@ Return completed (successful) tasks associated with the 'Server 1' Server Profil
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
-PS C:\> Get-HPOVTask -count 10 -ApplianceConnection MyAppliance.domain.com
+PS C:\> Get-HPOVTask -count 10
 
 </pre>
 Display the 10 most recent tasks from the specified appliance connection.

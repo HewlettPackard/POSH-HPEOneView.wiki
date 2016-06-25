@@ -58,6 +58,8 @@ This Cmdlet will display all of the avialable snapshots for a given Storage Volu
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -73,7 +75,7 @@ This Cmdlet will display all of the avialable snapshots for a given Storage Volu
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -88,10 +90,11 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
- <p> <p>
+ <p> Storage Volume resource.
+ <p>
 
 #### OUTPUTS
-_**System.Array(HPOneView.Storage.VolumeSnapshot)**_
+_**System.Collections.ArrayList <HPOneView.Storage.VolumeSnapshot>**_
  <p> Multiple storage volume snapshot resources
  <p> _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject]**_
  <p> Formatted table view of storage volume snapshot resources

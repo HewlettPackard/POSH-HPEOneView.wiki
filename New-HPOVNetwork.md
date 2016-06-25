@@ -16,15 +16,15 @@ Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
 #### SYNTAX
 
-<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [[-VlanId] &lt;Int32&gt;] [[-VLANType] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-SmartLink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [[-VlanId] &lt;Int32&gt;] [[-VLANType] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-SmartLink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-VlanRange] &lt;String&gt; [[-VLANType] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-SmartLink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-VlanRange] &lt;String&gt; [[-VLANType] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-SmartLink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-VlanId] &lt;Int32&gt; [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-VlanId] &lt;Int32&gt; [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-FabricType] &lt;String&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-FabricType] &lt;String&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVNetwork [[-ApplianceConnection] &lt;Array&gt;] [-ImportFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVNetwork [[-ApplianceConnection] &lt;Object&gt;] [-ImportFile] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -37,7 +37,7 @@ Create a new network resource, including its default connection type.  Network d
 
 	Required object to provide a display name for the network being created. 
 
-    If specifying the -VlanRange parameter, this will become the Nework Name Prefix (i.e. 'VLAN' will become 'VLAN-[vlanid]'.) 
+ If specifying the -VlanRange parameter, this will become the Nework Name Prefix (i.e. 'VLAN' will become 'VLAN-[vlanid]'.) 
 
 
 <table>
@@ -67,10 +67,10 @@ Create a new network resource, including its default connection type.  Network d
 	Required value that specifies the type of Network Resource to create.  Allowed values are: 
 
   
-    * Ethernet 
-    * FC 
-    * FibreChannel 
-    * FCoE 
+ * Ethernet 
+ * FC 
+ * FibreChannel 
+ * FCoE 
 
 
 <table>
@@ -359,8 +359,8 @@ Create a new network resource, including its default connection type.  Network d
 	Used for login balancing when logins are not distributed evenly over the Fibre Channel links (for example, when an uplink that was down becomes available). 
 
   
-    True: Login redistribution is initiated automatically when the link stability time expires. 
-    False: Login redistribution must be initiated manually. 
+ True: Login redistribution is initiated automatically when the link stability time expires. 
+ False: Login redistribution must be initiated manually. 
 
 
 <table>
@@ -439,11 +439,14 @@ Create a new network resource, including its default connection type.  Network d
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
- The Appliance Connection Object or Name (must match the Hostname used in Connect-HPOVMgmt) to create the network resource on.  If omitted, the Network resource will be created on all connected Appliances. 
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -459,7 +462,7 @@ Create a new network resource, including its default connection type.  Network d
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -501,17 +504,17 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 #### INPUTS
 _**System.Management.Automation.PSCustomObject**_
- <p>    ManagedSan resource object to be assigned to a Fibre Channel Network.
+ <p> ManagedSan resource object to be assigned to a Fibre Channel or FCoE Network.
  <p>
 
 #### OUTPUTS
-_**System.Array**_
+_**System.Collections.ArrayList <System.Management.Automation.PSCustomObject>**_
  <p> A custom status object or array of objects containing the following PsCustomObject keys:
  
-     * Name - name of the network object attempted to be created.
-     * Status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)
-     * Description - Task object or Error object.
-     * Exception -  System.Management.Automation.ErrorRecord object of the error generated.
+ * Name - name of the network object attempted to be created.
+ * Status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)
+ * Description - Task object or Error object.
+ * Exception -  System.Management.Automation.ErrorRecord object of the error generated.
  <p>
 #### RELATED LINKS
 
@@ -544,7 +547,7 @@ PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalband
 
 
 </pre>
-   Creates new Ethernet Network type, with 'MyNetwork1' name, VLAN ID 100, an dspecifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s to be created on 'MyAppliance1' and 'MyAppliance2' using the connection objects.
+Creates new Ethernet Network type, with 'MyNetwork1' name, VLAN ID 100, an dspecifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s to be created on 'MyAppliance1' and 'MyAppliance2' using the connection objects.
  
 <pre>-------------------------- EXAMPLE 4 --------------------------
         
@@ -580,7 +583,7 @@ Creates a new FC network type, called 'Fabric A' and preferred bandwidth is 2Gb/
  
 <pre>-------------------------- EXAMPLE 8 --------------------------
         
-PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000 -fabricType FabricAttach -managedSAN Fabric_A
+PS C:\> Get-HPOVManagedSan 'Fabric_A' | New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000 -fabricType FabricAttach
 
 </pre>
 Creates a new FC network type, called 'Fabric A', preferred bandwidth is 2Gb/s and max is 4Gb/s, and is associated with a Managed SAN Fabric.
@@ -594,9 +597,7 @@ Create an FCoE network, with default properties.
  
 <pre>-------------------------- EXAMPLE 10 --------------------------
         
-PS C:\> $FCoESanA = Get-HPOVManagedSan 'FCoE SAN A'
-PS C:\> New-HPOVNetwork -Name 'FCOE Fabric VLAN1001' -Type FCoE -VlanId 1001 -ManagedSan $FCoESanA -TypicalBandwidth 8000
-
+PS C:\> Get-HPOVManagedSan 'FCoE SAN A' | New-HPOVNetwork -Name 'FCOE Fabric VLAN1001' -Type FCoE -VlanId 1001 -TypicalBandwidth 8000
 
 </pre>
 Create an FCoE network, associated to the specified Managed SAN object.

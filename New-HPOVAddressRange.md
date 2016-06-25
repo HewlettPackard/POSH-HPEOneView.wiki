@@ -16,9 +16,9 @@ Create an Address Range.
 
 #### SYNTAX
 
-<pre><code> New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -30,13 +30,11 @@ If you specify a Custom Range Type, you must specify a range of addresses no sma
 
 Custom Address Ranges must adhere to the following format rules:
 
-* The MAC Address must be IEEE Compliant, and the format must be XH:XX:XX:XX:XX:XX,
-    where H must be 0, 2, 4, 6, 8, A, C or E.
+* The MAC Address must be IEEE Compliant, and the format must be XH:XX:XX:XX:XX:XX, where H must be 0, 2, 4, 6, 8, A, C or E.
 
     Example:  12:22:33:44:55:00
 
-* The WWN Address must be IEEE compliant, and the format must be 10:00:XH:XX:XX:XX:XX:XX,
-    where H must be 0, 2, 4, 6, 8, A, C or E.
+* The WWN Address must be IEEE compliant, and the format must be 10:00:XH:XX:XX:XX:XX:XX, where H must be 0, 2, 4, 6, 8, A, C or E.
 
     Example:  10:00:6C:9F:06:B0:00:00
 
@@ -164,14 +162,14 @@ Custom Address Ranges must adhere to the following format rules:
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -187,7 +185,7 @@ Custom Address Ranges must adhere to the following format rules:
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -224,7 +222,7 @@ Create a new Appliance generated VMAC Pool Range.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:> New-HPOVAddressRange vwwn Custom 10:00:6C:9F:06:B0:00:00 10:00:6C:9F:06:BF:FF:FF -ApplianceConnection MyAppliance1.domain.com
+PS C:> New-HPOVAddressRange vwwn Custom 10:00:6C:9F:06:B0:00:00 10:00:6C:9F:06:BF:FF:FF
 
 </pre>
 Create a new VWWN Address Pool Range with the custom addresses, for the MyAppliance1.domain.com appliance connection.

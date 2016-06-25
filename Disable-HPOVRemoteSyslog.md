@@ -14,7 +14,7 @@ Disable remote syslog.
 
 #### SYNTAX
 
-<pre><code> Disable-HPOVRemoteSyslog [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Disable-HPOVRemoteSyslog [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -23,14 +23,14 @@ The remoteSyslog API provides the ability to configure remote logging on devices
 #### PARAMETERS
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -46,7 +46,7 @@ The remoteSyslog API provides the ability to configure remote logging on devices
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -64,10 +64,10 @@ _**None. You cannot pipe objects to this Cmdlet.**_
  <p> <p>
 
 #### OUTPUTS
-_**HPOneView.Appliance.AsyncTask {System.Management.Automation.PSCustomObject}**_
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  <p> 
  If successful, returns Appliance Async Task object to monitor.
- <p> _**System.Collections.ArrayList <HPOneView.Appliance.AsyncTask>**_
+ <p> _**System.Collections.ArrayList <HPOneView.Appliance.TaskResource>**_
  <p> 
  Collection of Appliance Async Task objects to monitor.
  <p>

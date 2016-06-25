@@ -15,11 +15,9 @@ Configure appliance SMTP Reporting settings.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;String&gt; [[-SmtpServer] &lt;String&gt;] [[-SmtpPort] &lt;Int32&gt;] [[-Password] &lt;String&gt;] [[-alertEmailEnabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;String&gt; [[-SmtpServer] &lt;String&gt;] [[-SmtpPort] &lt;Int32&gt;] [[-Password] &lt;String&gt;] [[-alertEmailEnabled] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;String&gt; [[-SmtpServer] &lt;String&gt;] [[-SmtpPort] &lt;Int32&gt;] [[-Password] &lt;String&gt;] [[-alertEmailDisabled] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
-
-<pre><code> Set-HPOVSMTPConfig [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;String&gt; [[-SmtpServer] &lt;String&gt;] [[-SmtpPort] &lt;Int32&gt;] [[-Password] &lt;String&gt;] [[-alertEmailDisabled] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -80,7 +78,7 @@ Currently, HPE OneView does not support Secure SMTP, even though the TCP Port ca
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByValue)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -136,7 +134,7 @@ Currently, HPE OneView does not support Secure SMTP, even though the TCP Port ca
 <td>&lt;none&gt; </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByValue)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -203,7 +201,7 @@ Currently, HPE OneView does not support Secure SMTP, even though the TCP Port ca
   
  Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -216,13 +214,13 @@ Currently, HPE OneView does not support Secure SMTP, even though the TCP Port ca
 <td>false</td></tr>
 <tr>
 <td>Position?</td>
-<td>2</td></tr>
+<td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>true (ByPropertyName)</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>

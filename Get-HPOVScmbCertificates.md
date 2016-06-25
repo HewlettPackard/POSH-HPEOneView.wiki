@@ -16,9 +16,9 @@ Get State Change Message Bus certificates.
 
 #### SYNTAX
 
-<pre><code> Get-HPOVScmbCertificates [[-Location] &lt;String&gt;] [[-ConvertToPFx] &lt;SwitchParameter&gt;] [-Password] &lt;SecureString&gt; [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVScmbCertificates [[-Location] &lt;String&gt;] [[-ConvertToPFx] &lt;SwitchParameter&gt;] [-Password] &lt;SecureString&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Get-HPOVScmbCertificates [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVScmbCertificates [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -112,9 +112,14 @@ Retrieve and store the certificates necessary to register with the State Change 
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection [<Array>]`
+`-ApplianceConnection [<Object>]`
 
-	 
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectSessions} | ? Default 
 
 
 <table>
@@ -130,7 +135,7 @@ Retrieve and store the certificates necessary to register with the State Change 
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>${Global:ConnectedSessions} </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

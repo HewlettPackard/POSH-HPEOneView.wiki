@@ -16,9 +16,9 @@ Retreive Uplink Set resource(s).
 
 #### SYNTAX
 
-<pre><code> Get-HPOVUplinkSet [[-Name] &lt;String&gt;] [[-LogicalInterconnect] &lt;Object&gt;] [[-report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Get-HPOVUplinkSet [[-Name] &lt;String&gt;] [[-LogicalInterconnect] &lt;Object&gt;] [[-Report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Get-HPOVUplinkSet [[-LogicalInterconnect] &lt;Object&gt;] [[-type] &lt;String&gt;] [[-report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVUplinkSet [[-LogicalInterconnect] &lt;Object&gt;] [[-Type] &lt;String&gt;] [[-Report] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -83,7 +83,7 @@ This Cmdlet will retrieve the list of all Uplink Sets or specific by the name.  
 <td>false</td></tr></tbody></table>
 
 
-`-type [<String>]`
+`-Type [<String>]`
 
 	Specify the Uplink Set Type to display.  Will display all Uplink Sets of the type provided.  Allowed values: 
 
@@ -114,7 +114,7 @@ This Cmdlet will retrieve the list of all Uplink Sets or specific by the name.  
 <td>false</td></tr></tbody></table>
 
 
-`-report [<SwitchParameter>]`
+`-Report [<SwitchParameter>]`
 
 	Generate a report of the defined Uplink Sets.  Includes Uplink Set type, networks, redundancy report, and assigned uplink ports. 
 
@@ -146,9 +146,9 @@ This Cmdlet will retrieve the list of all Uplink Sets or specific by the name.  
 	Aliases [-Appliance] 
 
   
- Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
   
- Default Value: ${Global:ConnectSessions} 
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -167,7 +167,7 @@ This Cmdlet will retrieve the list of all Uplink Sets or specific by the name.  
 <td>${Global:ConnectedSessions} </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
-<td>false</td></tr>
+<td>true (ByPropertyName)</td></tr>
 <tr>
 <td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
 <td>false</td></tr></tbody></table>
@@ -205,13 +205,13 @@ This Cmdlet will retrieve the list of all Uplink Sets or specific by the name.  
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this Cmdlet.**_
+_**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
  <p> <p>
 
 #### OUTPUTS
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Networking.UplinkSet [System.Management.Automation.PSCustomObject]**_
  <p> Single Uplink Set
- <p> _**System.Array**_
+ <p> _**System.Collections.ArrayList <HPOneView.Networking.UplinkSet>**_
  <p> Multiple Uplink Sets
  <p> _**Collection of Uplink Sets**_
  <p> <p>

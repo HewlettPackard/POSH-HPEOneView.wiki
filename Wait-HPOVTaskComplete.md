@@ -91,6 +91,8 @@ Once the task is no longer in a running state, the cmlet will return the task re
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -106,7 +108,7 @@ Once the task is no longer in a running state, the cmlet will return the task re
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>true (ByPropertyName)</td></tr>
@@ -140,7 +142,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Wait-HPOVTaskComplete /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250 -ApplianceConnection MyAppliance.domain.com
+PS C:\> Wait-HPOVTaskComplete /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
 PS C:\> Waiting for task to complete...Task completed successfully!
 
 
@@ -158,8 +160,8 @@ Wait for task to complete, modifying the default timeout to 10 minutes.
  
 <pre>-------------------------- EXAMPLE 3 --------------------------
         
-PS C:\> $svr = Get-HPOVServer "ServerA" -ApplianceConnection MyAppliance.domain.com
-PS C:\> $taskResults = New-HPOVServerProfile -name "Profile 1" -server $svr -ApplianceConnection MyAppliance.domain.com | Wait-HPOVTaskComplete
+PS C:\> $svr = Get-HPOVServer "ServerA"
+PS C:\> $taskResults = New-HPOVServerProfile -name "Profile 1" -server $svr  | Wait-HPOVTaskComplete
 
 
 </pre>

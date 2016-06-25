@@ -87,6 +87,8 @@ This Cmdlet will install licenses on the appliance.
 
   
  Specify one HPOneView.Appliance.Connection object or Name property value. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>
@@ -102,7 +104,7 @@ This Cmdlet will install licenses on the appliance.
 <td>named</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>(${Global:ConnectedSessions} | ? Default) </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -122,7 +124,7 @@ _**System.String**_
 
 #### OUTPUTS
 _**System.Management.Automation.PSCustomObject**_
- <p> The License resource just added to the apliance.
+ <p> The License resource just added to the appliance.
  <p>
 #### RELATED LINKS
 
@@ -135,7 +137,7 @@ _**System.Management.Automation.PSCustomObject**_
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
 PS C:\> $license = 'FC9E D9MA H9PA GTVZ C7B5 HWWB Y9JL KHPL B89H MZVU DXAU 9CSM GHTG L762 2F25 HJF9 KJVT D5TM EFVW TZNJ FGTM NQ6G 2P2J 9G82 ZJKZ EWLR VW8A Y5A4 N2SK H1MQ XJJL LUQH ZUWD 9ATC NJ79 CEJC 5S86 FC4X EKSZ X4CP XZLU FSXS FKS6 KKCE 4NMU FPN5 N82E Z2RX 3QTM EFQC 29JK 29MC "ORDER_101613 E1Y94A HP_OV_3yr_24x7_Supp_Phys_1_Svr_Lic EONEJTCDT4FJ"_35HZP-CYMTH-W414S-2DGKZ-S6MPH'
-PS C:\> New-HPOVlicense $license -ApplianceConnection MyAppliance.domain.com
+PS C:\> New-HPOVlicense $license 
 
 
 </pre>
@@ -143,10 +145,10 @@ Install license on the appliance connection.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> New-HPOVlicense -file c:\licenses.txt -ApplianceConnection MyAppliance.domain.com
+PS C:\> New-HPOVlicense -file c:\licenses.txt
 Install licenses from a file.
 
-PS C:\> GC C:\licenses.txt | New-HPOVlicense -ApplianceConnection MyAppliance.domain.com
+PS C:\> GC C:\licenses.txt | New-HPOVlicense 
 
 
 </pre>
