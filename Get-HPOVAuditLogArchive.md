@@ -14,9 +14,7 @@ Download appliance audit log.
 
 #### SYNTAX
 
-<pre><code> Get-HPOVAuditLogArchive [[-Location] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
-
-<pre><code> Get-HPOVAuditLogArchive [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVAuditLogArchive [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -99,10 +97,10 @@ _**The generated audit log File**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> Get-HPOVAuditLog c:\temp
+PS C:\> Get-HPOVAuditLogArchive c:\temp
 
 </pre>
-Save the Appliance audit log to C:\Temp
+Save the Appliance audit log archive to C:\Temp
 
             
             
