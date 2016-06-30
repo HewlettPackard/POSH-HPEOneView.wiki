@@ -1569,7 +1569,7 @@ PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete
     
 
 </pre>
-Create a BL Gen9 UEFI Server Profile template, and pipe to Wait-HPOVTaskComplete.
+Create a BL Gen9 UEFI Server Profile and pipe to Wait-HPOVTaskComplete.
  
 <pre>-------------------------- EXAMPLE 9 --------------------------
         
