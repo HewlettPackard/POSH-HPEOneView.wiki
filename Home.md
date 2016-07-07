@@ -25,8 +25,6 @@ __*NOTE:__ Windows Server 2008 R2 SP1 will be required to install the 4.6 .Net C
 
 __**NOTE:__ Already included within the Signed Installer.
 
-**NOTE:**  We have tested this module with Windows Management Framework 4 that ships with Windows 8.1/8.1 Update and have found no issues.
-
 The installer will verify if your system does not meet the minimum requirements, and provides method to obtain them.
 
 Once the package has been installed, you can launch the HPE OneView CLI shotcut from your Start Menu. Or you can choose to import the module dynamically in your PowerShell runtime by simply calling
