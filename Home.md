@@ -27,7 +27,7 @@ __**NOTE:__ Already included within the Signed Installer.
 
 The installer will verify if your system does not meet the minimum requirements, and provides method to obtain them.
 
-Once the package has been installed, you can launch the HPE OneView CLI shotcut from your Start Menu. Or you can choose to import the module dynamically in your PowerShell runtime by simply calling
+Once the package has been installed, you can launch the HPE OneView CLI shortcut from your Start Menu. Or you can choose to import the module dynamically in your PowerShell runtime by simply calling
 
 **Table 2. Import Library Command**
 
