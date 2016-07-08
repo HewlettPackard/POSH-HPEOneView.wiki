@@ -29,7 +29,7 @@ Using the -SyncWithHost parameter will set the NTPServers property to null.
 
 `-SyncWithHost <SwitchParameter>`
 
-	 
+	Specify to configure the embedded hypervisor integration agent to sync time with the hypervisor host. 
 
 
 <table>

@@ -16,7 +16,7 @@ Retrieve Storage Pool resource(s).
 
 #### SYNTAX
 
-<pre><code> Get-HPOVStoragePool [[-PoolName] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVStoragePool [[-Name] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -25,9 +25,12 @@ Obtain a collection of storage pools (i.e. CPG's) from discovered and managed st
 #### PARAMETERS
 
 
-`-PoolName [<String>]`
+`-Name [<String>]`
 
-	The name of the specific storage pool resource to be returned.  All storage pool resources will be returned if omitted. 
+	Aliases [-PoolName, -Pool] 
+
+  
+ The name of the specific storage pool resource to be returned.  All storage pool resources will be returned if omitted. 
 
 
 <table>

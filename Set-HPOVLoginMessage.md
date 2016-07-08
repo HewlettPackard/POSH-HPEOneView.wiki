@@ -14,7 +14,7 @@ Set appliancce Login Message.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVLoginMessage [-Message] &lt;String&gt; [[-Acknowledgement] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVLoginMessage [-Message] &lt;String&gt; [[-Acknowledgment] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -50,7 +50,7 @@ Configure the Login Message for the connected appliance(s).  You can also set th
 <td>false</td></tr></tbody></table>
 
 
-`-Acknowledgement [<Boolean>]`
+`-Acknowledgment [<Boolean>]`
 
 	Set to True if the login message should be acknowledged before authentication completes.  If set to True, the COnnect-HPOVMgmt Cmdlet will prompt the user to acknowledge the message, if -LoginAcknowledge is not provided in the Cmdlet parameters. 
 
@@ -150,7 +150,7 @@ PS C:\> $Message = '************************************
 >> Updated Message: This management appliance is a company owned asset and provided for the exclusive use of authorized personnel. Unauthorized use or
 >> abuse of this system may lead to corrective action including termination, civil and/or criminal penalties.'
 >>
-PS C:\> Set-HPOVLoginMessage -Message $Message -Acknowledgement $true -ApplianceConnection hpov.domain.com
+PS C:\> Set-HPOVLoginMessage -Message $Message -Acknowledgment $true -ApplianceConnection hpov.domain.com
 
 
 </pre>

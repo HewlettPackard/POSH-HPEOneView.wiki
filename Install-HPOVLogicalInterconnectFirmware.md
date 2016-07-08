@@ -123,7 +123,10 @@ This Cmdlet will default to performing an Update (Stage + Activate), which will 
 
 `-EthernetActivateDelay [<Int32>]`
 
-	 
+	The amount of time in seconds to delay activating additional modules. 
+
+  
+ Default is 5 seconds. 
 
 
 <table>

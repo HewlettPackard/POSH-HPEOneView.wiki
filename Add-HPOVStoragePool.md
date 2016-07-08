@@ -27,7 +27,9 @@ Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes
 
 `-StorageSystem <Object>`
 
-	 
+	Aliases: [Hostname, Name] 
+
+ The IP Address or FQDN of the supported storage system to import a new or additional Storage Pools. 
 
 
 <table>
@@ -54,7 +56,11 @@ Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes
 
 `-Pool <Array>`
 
-	 
+	Aliases: [PoolName, spName, CPG] 
+
+ An array containing the name(s) of the specific storage pool resource(s) to be added during storage system import. 
+  
+ Example: $pools = "cpg1","cpg2" 
 
 
 <table>

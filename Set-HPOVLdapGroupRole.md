@@ -28,6 +28,7 @@ Changes current roles of an LDAP Group with a given set of roles.  You must prov
 
 	Aliases [-d, -domain, -directory] 
 
+  
  LDAP/Active Directory Domain Name 
 
 
@@ -55,7 +56,10 @@ Changes current roles of an LDAP Group with a given set of roles.  You must prov
 
 `-Group <Object>`
 
-	 
+	Aliases [-g, -GroupName, -name] 
+
+  
+ Directroy Group to add. 
 
 
 <table>
@@ -84,6 +88,7 @@ Changes current roles of an LDAP Group with a given set of roles.  You must prov
 
 	Aliases [-r, -role] 
 
+  
  The role(s) to assign to the Directroy Group, in System.Array format.  Accepted values are: 
   
  * Read only 
@@ -122,6 +127,7 @@ Changes current roles of an LDAP Group with a given set of roles.  You must prov
 
 	Aliases [-u] 
 
+  
  Directory Username to authenticate with 
 
 
@@ -151,6 +157,7 @@ Changes current roles of an LDAP Group with a given set of roles.  You must prov
 
 	Aliases [-p] 
 
+  
  Directory User account password 
 
 

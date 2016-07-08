@@ -81,10 +81,6 @@ Storage Volume Snapshots can be converted to assignable and managed Storage Volu
 
 	The description of the storage volume. 
 
-  
- PARAMETER SharingMode 
- Specify if the new storage volume should be Private or Shared. 
-
 
 <table>
 <tbody>
@@ -110,7 +106,7 @@ Storage Volume Snapshots can be converted to assignable and managed Storage Volu
 
 `-SharingMode [<String>]`
 
-	 
+	Specify if the new storage volume should be Private or Shared. 
 
 
 <table>

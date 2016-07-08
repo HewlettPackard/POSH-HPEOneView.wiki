@@ -83,7 +83,7 @@ This Cmdlet is used to unassign or reassign an existing HPE OneView Server Profi
 
 `-Unassigned [<SwitchParameter>]`
 
-	 
+	Siwtch parameter to unassign a Server Profile. 
 
 
 <table>

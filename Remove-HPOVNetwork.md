@@ -27,7 +27,10 @@ Delete a network and its corresponding default connection type.
 
 `-Resource <Object>`
 
-	 
+	Aliases [-name, -Network] 
+
+  
+ The network object(s) or name(s) to be deleted. 
 
 
 <table>
@@ -86,7 +89,7 @@ Delete a network and its corresponding default connection type.
 
 `-Force [<SwitchParameter>]`
 
-	 
+	Forcefully remove the network object. 
 
 
 <table>

@@ -16,9 +16,9 @@ Update Appliance Date/Time Configuration.
 
 #### SYNTAX
 
-<pre><code> Set-HPOVApplianceNetworkConfig [[-Hostname] &lt;String&gt;] [[-Ipv4Type] &lt;String&gt;] [[-Ipv4Addr] &lt;String&gt;] [[-Ipv4Subnet] &lt;String&gt;] [[-Ipv4Gateway] &lt;String&gt;] [[-Ipv6Type] &lt;String&gt;] [[-Ipv6Addr] &lt;String&gt;] [[-ipv6Subnet] &lt;String&gt;] [[-Ipv6Gateway] &lt;String&gt;] [[-OverrideIpv4DhcpDns] &lt;SwitchParameter&gt;] [[-OverrideIpv6DhcpDns] &lt;SwitchParameter&gt;] [[-DomainName] &lt;String&gt;] [[-SearchDomains] &lt;Array&gt;] [[-IpV4nameServers] &lt;Array&gt;] [[-IpV6nameServers] &lt;Array&gt;] [[-NtpServers] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVApplianceNetworkConfig [[-Hostname] &lt;String&gt;] [[-IPv4Type] &lt;String&gt;] [[-IPv4Addr] &lt;String&gt;] [[-IPv4Subnet] &lt;String&gt;] [[-IPv4Gateway] &lt;String&gt;] [[-IPv6Type] &lt;String&gt;] [[-IPv6Addr] &lt;String&gt;] [[-IPv6Subnet] &lt;String&gt;] [[-IPv6Gateway] &lt;String&gt;] [[-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;] [[-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [[-DomainName] &lt;String&gt;] [[-SearchDomains] &lt;Array&gt;] [[-IPv4nameServers] &lt;Array&gt;] [[-IPv6nameServers] &lt;Array&gt;] [[-NtpServers] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Set-HPOVApplianceNetworkConfig [-Device] &lt;String&gt; [-InterfaceName] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Ipv4Type] &lt;String&gt;] [[-Ipv4Addr] &lt;String&gt;] [[-Ipv4Subnet] &lt;String&gt;] [[-Ipv4Gateway] &lt;String&gt;] [[-Ipv6Type] &lt;String&gt;] [[-Ipv6Addr] &lt;String&gt;] [[-ipv6Subnet] &lt;String&gt;] [[-Ipv6Gateway] &lt;String&gt;] [[-OverrideIpv4DhcpDns] &lt;SwitchParameter&gt;] [[-OverrideIpv6DhcpDns] &lt;SwitchParameter&gt;] [[-DomainName] &lt;String&gt;] [[-SearchDomains] &lt;Array&gt;] [[-IpV4nameServers] &lt;Array&gt;] [[-IpV6nameServers] &lt;Array&gt;] [[-NtpServers] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVApplianceNetworkConfig [-Device] &lt;String&gt; [-InterfaceName] &lt;String&gt; [-Hostname] &lt;String&gt; [[-IPv4Type] &lt;String&gt;] [[-IPv4Addr] &lt;String&gt;] [[-IPv4Subnet] &lt;String&gt;] [[-IPv4Gateway] &lt;String&gt;] [[-IPv6Type] &lt;String&gt;] [[-IPv6Addr] &lt;String&gt;] [[-IPv6Subnet] &lt;String&gt;] [[-IPv6Gateway] &lt;String&gt;] [[-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;] [[-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [[-DomainName] &lt;String&gt;] [[-SearchDomains] &lt;Array&gt;] [[-IPv4nameServers] &lt;Array&gt;] [[-IPv6nameServers] &lt;Array&gt;] [[-NtpServers] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code> Set-HPOVApplianceNetworkConfig [-importFile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
@@ -110,7 +110,7 @@ Updates any or all configuration parameters for the primary network interface on
 <td>false</td></tr></tbody></table>
 
 
-`-Ipv4Type [<String>]`
+`-IPv4Type [<String>]`
 
 	"DHCP", "STATIC" or "UNCONFIGURE" 
 
@@ -137,7 +137,7 @@ Updates any or all configuration parameters for the primary network interface on
 <td>false</td></tr></tbody></table>
 
 
-`-Ipv4Addr [<String>]`
+`-IPv4Addr [<String>]`
 
 	"www.xxx.yyy.zzz" (leave blank for DHCP) 
 
@@ -164,7 +164,7 @@ Updates any or all configuration parameters for the primary network interface on
 <td>false</td></tr></tbody></table>
 
 
-`-Ipv4Subnet [<String>]`
+`-IPv4Subnet [<String>]`
 
 	"www.xxx.yyy.zzz" (leave blank for DHCP) 
 
@@ -191,7 +191,7 @@ Updates any or all configuration parameters for the primary network interface on
 <td>false</td></tr></tbody></table>
 
 
-`-Ipv4Gateway [<String>]`
+`-IPv4Gateway [<String>]`
 
 	"www.xxx.yyy.zzz" (leave blank for DHCP) 
 
@@ -218,7 +218,7 @@ Updates any or all configuration parameters for the primary network interface on
 <td>false</td></tr></tbody></table>
 
 
-`-Ipv6Type [<String>]`
+`-IPv6Type [<String>]`
 
 	"DHCP", "STATIC" or "UNCONFIGURE" 
 
@@ -245,9 +245,9 @@ Updates any or all configuration parameters for the primary network interface on
 <td>false</td></tr></tbody></table>
 
 
-`-Ipv6Addr [<String>]`
+`-IPv6Addr [<String>]`
 
-	 
+	"ssss:tttt:uuuu:vvvv:wwww:xxxx:yyyy:zzzz" (leave blank for DHCP) 
 
 
 <table>
@@ -272,7 +272,7 @@ Updates any or all configuration parameters for the primary network interface on
 <td>false</td></tr></tbody></table>
 
 
-`-ipv6Subnet [<String>]`
+`-IPv6Subnet [<String>]`
 
 	"ffff:ffff:ffff:ffff:0:0:0:0" (leave blank for DHCP) 
 
@@ -299,7 +299,7 @@ Updates any or all configuration parameters for the primary network interface on
 <td>false</td></tr></tbody></table>
 
 
-`-Ipv6Gateway [<String>]`
+`-IPv6Gateway [<String>]`
 
 	"ssss:tttt:uuuu:vvvv:wwww:xxxx:yyyy:zzzz" (leave blank for DHCP) 
 
@@ -326,7 +326,7 @@ Updates any or all configuration parameters for the primary network interface on
 <td>false</td></tr></tbody></table>
 
 
-`-OverrideIpv4DhcpDns [<SwitchParameter>]`
+`-OverrideIPv4DhcpDns [<SwitchParameter>]`
 
 	Aliases [-overrideDhcpDns] 
 
@@ -355,7 +355,7 @@ Updates any or all configuration parameters for the primary network interface on
 <td>false</td></tr></tbody></table>
 
 
-`-OverrideIpv6DhcpDns [<SwitchParameter>]`
+`-OverrideIPv6DhcpDns [<SwitchParameter>]`
 
 	Switch to override DHCPv6 provided DNS Servers 
 
@@ -436,7 +436,7 @@ Updates any or all configuration parameters for the primary network interface on
 <td>false</td></tr></tbody></table>
 
 
-`-IpV4nameServers [<Array>]`
+`-IPv4nameServers [<Array>]`
 
 	Aliases [-nameServers] 
 
@@ -465,7 +465,7 @@ Updates any or all configuration parameters for the primary network interface on
 <td>false</td></tr></tbody></table>
 
 
-`-IpV6nameServers [<Array>]`
+`-IPv6nameServers [<Array>]`
 
 	Array of DNS servers: "fe80::200:f8ff:fe21:67cf", "fe80::200:f8ff:fe21:89cb" 
 
@@ -494,7 +494,7 @@ Updates any or all configuration parameters for the primary network interface on
 
 `-NtpServers [<Array>]`
 
-	Array of NTP servers: "ntp.local.com", "backup.ntp.com" 
+	This parameter is deprecated.  Please use the Set-HPOVApplianceDateTime Cmdlet. 
 
 
 <table>

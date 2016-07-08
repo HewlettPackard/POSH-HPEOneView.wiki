@@ -16,7 +16,7 @@ Create an Enclosure Group.
 
 #### SYNTAX
 
-<pre><code> New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-DiscoverFromEnclosure] &lt;SwitchParameter&gt; [-Username] &lt;String&gt; [[-Password] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVEnclosureGroup [-Name] &lt;String&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [-DiscoverFromEnclosure] &lt;SwitchParameter&gt; [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-LigPrefix] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code> New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
@@ -156,7 +156,10 @@ Create a new Enclosure Group.  An existing Logical Interconnect Group must be cr
 
 `-DiscoverFromEnclosure <SwitchParameter>`
 
-	 
+	Use this parameter for the appliance to create an Enclosure Group and associated Logical Interconnect Group by 'discovering' the Enclosure and support interconnects.  The target Enclosure must not already be claimed by another external manager (i.e. HPE OneView), as the API will reject the request. 
+
+  
+ No Uplink Sets will be created. They will need to be added using the New-HPOVUplinkSet Cmdlet once the Logical Interconnect Group resource has been created. 
 
 
 <table>
@@ -181,9 +184,9 @@ Create a new Enclosure Group.  An existing Logical Interconnect Group must be cr
 <td>false</td></tr></tbody></table>
 
 
-`-Username <String>`
+`-OAAddress <String>`
 
-	 
+	Provide the Onboard Administrator IP Address or FQDN. 
 
 
 <table>
@@ -208,9 +211,63 @@ Create a new Enclosure Group.  An existing Logical Interconnect Group must be cr
 <td>false</td></tr></tbody></table>
 
 
-`-Password [<String>]`
+`-Username <String>`
 
-	 
+	Provide an Onboard Administrator administrator account. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-Password <String>`
+
+	Provide an Onboard Administrator administrator password. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>true</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>&lt;none&gt; </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-LigPrefix [<String>]`
+
+	If specified, the Logical Interconnect Group that is created will be used in the '{LigPrefix} Logical Interconnect Group'. 
 
 
 <table>
@@ -269,7 +326,7 @@ Create a new Enclosure Group.  An existing Logical Interconnect Group must be cr
 
 `-ImportFile <String>`
 
-	 
+	Provide the full path and file name of the JSON file. 
 
 
 <table>
@@ -310,7 +367,7 @@ _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
 #### RELATED LINKS
 
 * [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup) 
-* [New-HPOVLOgicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLOgicalInterconnectGroup) 
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup) 
 * [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
 
 
@@ -336,6 +393,20 @@ PS C:\> New-HPOVEnclosureGroup -name "Production Enclosure Group 1" -LogicalInte
 
 </pre>
 Get two different Logical Interconnect Groups, define an OA Configuration Script, then assign the LIGs to the specific Interconnect Bays for appliance 'MyAppliance1.domain.com'.
+ 
+<pre>-------------------------- EXAMPLE 3 --------------------------
+        
+PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -DiscoverFromEnclosure -OAAddress MyOAIP.domain.com -Username Administrator -Password MyPassword
+
+</pre>
+Connect to the provided Onboard Administrator, detect the Interconnect Bay population to then create both a Logical Interconnect Group and associate it with the Enclosure Group being requested.
+ 
+<pre>-------------------------- EXAMPLE 4 --------------------------
+        
+PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -DiscoverFromEnclosure -OAAddress MyOAIP.domain.com -Username Administrator -Password MyPassword -LigPrefix 'My LIG Policy'
+
+</pre>
+Connect to the provided Onboard Administrator, detect the Interconnect Bay population to then create both a Logical Interconnect Group ('My LIG Policy') and associate it with the Enclosure Group being requested.
 
             
             

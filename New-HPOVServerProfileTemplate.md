@@ -14,9 +14,9 @@ Create a Server Profile Template
 
 #### SYNTAX
 
-<pre><code> New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-FirmwareMode] &lt;String&gt;] [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [-SANStorage] &lt;SwitchParameter&gt; [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt; [[-EvenPathDisabled] &lt;SwitchParameter&gt;] [[-OddPathDisabled] &lt;SwitchParameter&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-ServerHardwareType] &lt;Object&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-FirmwareMode] &lt;String&gt;] [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Bios] &lt;SwitchParameter&gt;] [[-BiosSettings] &lt;Array&gt;] [[-BootMode] &lt;String&gt;] [[-PxeBootPolicy] &lt;String&gt;] [[-ManageBoot] &lt;SwitchParameter&gt;] [[-BootOrder] &lt;Array&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-Initialize] &lt;SwitchParameter&gt;] [[-ControllerMode] &lt;String&gt;] [[-LogicalDisk] &lt;Object&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-RaidLevel] &lt;String&gt;] [-SANStorage] &lt;SwitchParameter&gt; [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt; [[-EvenPathDisabled] &lt;SwitchParameter&gt;] [[-OddPathDisabled] &lt;SwitchParameter&gt;] [[-Affinity] &lt;String&gt;] [[-MacAssignment] &lt;String&gt;] [[-WwnAssignment] &lt;String&gt;] [[-SnAssignment] &lt;String&gt;] [[-HideUnusedFlexNics] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -235,9 +235,7 @@ The code example above will return all matching BIOS Settings where the name con
 
 `-Firmware [<SwitchParameter>]`
 
-	Enable Firmware Management.  Cannot be enabled with Server Hardware Type does not support Firmware Management (i.e. BL G7  
-
- servers.) 
+	Enable Firmware Management.  Cannot be enabled with Server Hardware Type does not support Firmware Management (i.e. BL G7 servers.) 
 
 
 <table>
@@ -254,6 +252,38 @@ The code example above will return all matching BIOS Settings where the name con
 <tr>
 <td>Default value</td>
 <td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-FirmwareMode [<String>]`
+
+	Define the mode a firmware baseline will be deployed.  Allowed value: 
+
+  
+ * FirmwareOnly - Updates the firmware without powering down the server hardware using using HP Smart Update Tools.  
+ * FirmwareAndSoftware - Updates the firmware and OS drivers without powering down the server hardware using HP Smart Update Tools. 
+ * FirmwareOffline - Manages the firmware through HP OneView. Selecting this option requires the server hardware to be powered down. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>FirmwareAndSoftware </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>

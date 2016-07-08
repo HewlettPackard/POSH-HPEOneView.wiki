@@ -27,7 +27,10 @@ This Cmdlet provides the ability to update the current user account password.  O
 
 `-Current [<String>]`
 
-	 
+	Aliases [-CurrentPassword] 
+
+  
+ The current password of the user account. If omitted, the cmdlet will prompt for the users password as a secure string. 
 
 
 <table>
@@ -54,7 +57,10 @@ This Cmdlet provides the ability to update the current user account password.  O
 
 `-New [<String>]`
 
-	 
+	Aliases [-NewPassword] 
+
+  
+ The new password to be set for the user account. If omitted, the Cmdlet will prompt for the users password as a secure string. 
 
 
 <table>

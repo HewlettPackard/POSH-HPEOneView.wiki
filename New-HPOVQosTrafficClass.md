@@ -258,7 +258,7 @@ Only non-FCoE Traffic Classifiers are allowed to be created.  When creating the 
 
 `-Enabled [<SwitchParameter>]`
 
-	 
+	Specify to Enable the traffic class. By default, the class is disabled, even though it is defined. 
 
 
 <table>

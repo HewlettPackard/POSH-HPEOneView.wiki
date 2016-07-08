@@ -16,7 +16,7 @@ Create an Unmanaged Device.
 
 #### SYNTAX
 
-<pre><code> New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [[-Height] &lt;Int32&gt;] [-MaxPower] &lt;Int32&gt; [[-MacAddress] &lt;String&gt;] [[-IPV4Address] &lt;String&gt;] [[-IPV6Address] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [[-Height] &lt;Int32&gt;] [-MaxPower] &lt;Int32&gt; [[-MacAddress] &lt;String&gt;] [[-IPv4Address] &lt;String&gt;] [[-IPv6Address] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -160,7 +160,7 @@ HPE OneView provides administrators with the capability to define unmanaged devi
 <td>false</td></tr></tbody></table>
 
 
-`-IPV4Address [<String>]`
+`-IPv4Address [<String>]`
 
 	Provide the IPv4 Address value of the management interface.  This value does not provide a method for an HPE OneView appliance to communicate with the management interface. 
 
@@ -187,7 +187,7 @@ HPE OneView provides administrators with the capability to define unmanaged devi
 <td>false</td></tr></tbody></table>
 
 
-`-IPV6Address [<String>]`
+`-IPv6Address [<String>]`
 
 	Provide the IPv6 Address value of the management interface.  This value does not provide a method for an HPE OneView appliance to communicate with the management interface. 
 
@@ -268,14 +268,14 @@ _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
         
 <pre>-------------------------- EXAMPLE 1 --------------------------
         
-PS C:\> New-HPOVUnmanagedDevice -name "Unmanaged-SRVR1" -model "ProLiant DL380 G6" -height 2 -maxpower 750 -IPV4Address 10.154.1.10 -ApplianceConnection 'MyAppliance.domain.com'
+PS C:\> New-HPOVUnmanagedDevice -name "Unmanaged-SRVR1" -model "ProLiant DL380 G6" -height 2 -maxpower 750 -IPv4Address 10.154.1.10 -ApplianceConnection 'MyAppliance.domain.com'
 
 </pre>
 Create a new unmanaged server device.
  
 <pre>-------------------------- EXAMPLE 2 --------------------------
         
-PS C:\> New-HPOVUnmanagedDevice -name "HPN5900CP1" -model "HPN 5900CP" -height 1 -maxpower 260 -ApplianceConnection -IPV4Address 172.18.254.99 'MyAppliance.domain.com'
+PS C:\> New-HPOVUnmanagedDevice -name "HPN5900CP1" -model "HPN 5900CP" -height 1 -maxpower 260 -ApplianceConnection -IPv4Address 172.18.254.99 'MyAppliance.domain.com'
 
 </pre>
 Create a new unmanaged switch device.

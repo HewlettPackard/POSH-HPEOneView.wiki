@@ -18,7 +18,7 @@ Set-HPOVApplianceGlobalSetting
 
 <pre><code> Set-HPOVApplianceGlobalSetting [-Name] &lt;String&gt; [-Value] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Set-HPOVApplianceGlobalSetting [-Object] &lt;String&gt;  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Set-HPOVApplianceGlobalSetting [-Object] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -27,9 +27,9 @@ Set-HPOVApplianceGlobalSetting
 #### PARAMETERS
 
 
-`-Object <String>`
+`-Object <Object>`
 
-	 
+	The Appliance Global Setting object from Get-HPOVApplianceGlobalSetting. 
 
 
 <table>

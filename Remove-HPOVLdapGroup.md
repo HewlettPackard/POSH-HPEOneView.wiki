@@ -27,7 +27,10 @@ Remove Directory Group(s) from the appliance. Can provide Group Name or Object f
 
 `-Name <Object>`
 
-	 
+	Aliases [-g, -Group] 
+
+  
+ Configured Directory Group Name. 
 
 
 <table>

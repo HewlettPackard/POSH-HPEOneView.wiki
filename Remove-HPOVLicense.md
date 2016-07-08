@@ -26,7 +26,10 @@ This Cmdlet will remove licenses installed on the appliance.  Removing installed
 
 `-Resource <Object>`
 
-	 
+	Aliases [-uri, -name, -License] 
+
+  
+ Provide the License URI or object to remove. 
 
 
 <table>

@@ -53,7 +53,7 @@ This Cmdlet will help modify an existing Storage Volume resource.  Only the Volu
 
 `-VolumeName [<String>]`
 
-	 
+	Updated Storage Volume Name. 
 
 
 <table>

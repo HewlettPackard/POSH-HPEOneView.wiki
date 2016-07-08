@@ -27,7 +27,10 @@ This Cmdlet supports creating Storage Volume Templates, which are then used to p
 
 `-Name <String>`
 
-	 
+	Aliases [-TemplateName] 
+
+  
+ Storage Volume Template name 
 
 
 <table>
@@ -135,7 +138,7 @@ This Cmdlet supports creating Storage Volume Templates, which are then used to p
 
 `-StorageSystem [<Object>]`
 
-	 
+	If there are multiple Storage Pool resources with the same name, use this parameter to filter for the correct pool object. 
 
 
 <table>

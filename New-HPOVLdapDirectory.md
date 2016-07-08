@@ -82,7 +82,10 @@ This Cmdlet will create a new Directory for appliance authentication.  HPE OneVi
 
 `-OpenLDAP <SwitchParameter>`
 
-	 
+	Aliases [-LDAP] 
+
+  
+ Using LDAP (i.e. OpenLDAP), which sets the authProtocol to LDAP and userNameField to UID 
 
 
 <table>
@@ -109,7 +112,10 @@ This Cmdlet will create a new Directory for appliance authentication.  HPE OneVi
 
 `-BaseDN <String>`
 
-	 
+	Aliases [-Root, -RootDN] 
+
+  
+ Directory Base DN (E.g. dc=domian,dc=local) 
 
 
 <table>
@@ -136,7 +142,7 @@ This Cmdlet will create a new Directory for appliance authentication.  HPE OneVi
 
 `-UserAttribute <String>`
 
-	 
+	Deprecated parameter.  Attribute is now controlled via either the -OpenLDAP and -AD parameter switches. 
 
 
 <table>
@@ -163,7 +169,9 @@ This Cmdlet will create a new Directory for appliance authentication.  HPE OneVi
 
 `-OrganizationalUnits <Array>`
 
-	 
+	OpenLDAP OU's to begin search for Directory Group and User Account authentication. 
+
+ E.g. ou=admins,ou=contoso 
 
 
 <table>

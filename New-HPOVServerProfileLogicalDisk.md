@@ -25,7 +25,7 @@ This helper Cmdlet will create a Logical Disk object to then be assigned to a Se
 
 `-Name <String>`
 
-	 
+	Logical Disk name.  Must be unique within the Server Profile. 
 
 
 <table>
@@ -112,7 +112,7 @@ This helper Cmdlet will create a Logical Disk object to then be assigned to a Se
 
 `-DriveType [<String>]`
 
-	 
+	Defines the interface type for drives that will be used to build the logical drive. Supported values depend on the local storage capabilities of the selected server hardware type. 
 
 
 <table>

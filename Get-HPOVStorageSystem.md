@@ -31,6 +31,7 @@ This Cmdlet will display all or a specific storage system configured on the HPE 
 
 	Aliases [-Name] 
 
+  
  Display the specific Storage System by its system name. 
 
 
@@ -58,7 +59,10 @@ This Cmdlet will display all or a specific storage system configured on the HPE 
 
 `-SerialNumber [<String>]`
 
-	 
+	Aliases [-SN] 
+
+  
+ Search for the Storage System based on the resource serial number instead of the name. 
 
 
 <table>
@@ -119,6 +123,7 @@ This Cmdlet will display all or a specific storage system configured on the HPE 
 
 	Aliases [-Report] 
 
+  
  Generate a report of the specific or all storage systems. 
 
 

@@ -101,7 +101,7 @@ Use this Cmdlet to generate a Firmware Report for various object types.  Support
 
 `-Export [<SwitchParameter>]`
 
-	 
+	Indicate to export the report to a CSV file. 
 
 
 <table>

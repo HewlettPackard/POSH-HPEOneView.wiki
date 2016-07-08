@@ -27,7 +27,10 @@ This Cmdlet will return the configured SAN Manager(s).
 
 `-SanManager [<String>]`
 
-	 
+	Aliases [-Name] 
+
+  
+ Provide the name of the SAN Manager to display. 
 
 
 <table>

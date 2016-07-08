@@ -114,7 +114,7 @@ Retrieves the list of SPPs that have been uploaded to the appliance, and their d
 
 `-HotfixesOnly [<SwitchParameter>]`
 
-	 
+	Display only the available Hotfixes present with in the repository. 
 
 
 <table>

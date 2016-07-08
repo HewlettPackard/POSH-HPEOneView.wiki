@@ -31,7 +31,10 @@ This Cmdlet is used to Enable or Disable a Managed SAN resource on the appliance
 
 `-Resource <Object>`
 
-	 
+	Aliases [-Fabric, -Name, -ManagedSan] 
+
+  
+ Managed SAN Name or Object. 
 
 
 <table>

@@ -16,7 +16,7 @@ Retrieve Network resource(s).
 
 #### SYNTAX
 
-<pre><code> Get-HPOVNetwork [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Get-HPOVNetwork [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-exportFile] &lt;String&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -68,33 +68,6 @@ Obtain a collection of network resources which have the specified type and/or na
 <tr>
 <td>Position?</td>
 <td>2</td></tr>
-<tr>
-<td>Default value</td>
-<td>&lt;none&gt; </td></tr>
-<tr>
-<td>Accept pipeline input?</td>
-<td>false</td></tr>
-<tr>
-<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
-<td>false</td></tr></tbody></table>
-
-
-`-Purpose [<String>]`
-
-	 
-
-
-<table>
-<tbody>
-<tr>
-<td>Aliases</td>
-<td>None</td></tr>
-<tr>
-<td>Required?</td>
-<td>false</td></tr>
-<tr>
-<td>Position?</td>
-<td>3</td></tr>
 <tr>
 <td>Default value</td>
 <td>&lt;none&gt; </td></tr>

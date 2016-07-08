@@ -26,7 +26,15 @@ This Cmdlet will display a specific Address Pool Range.
 
 `-Pool [<Object>]`
 
-	 
+	Specify the type of Address Range Pool, or the Address Pool object fro Get-HPOVAddressPool.  Allowed values are: 
+
+  
+ * VMAC 
+ * VWWN 
+ * VSN 
+ * All 
+  
+ Default: All 
 
 
 <table>
@@ -53,7 +61,12 @@ This Cmdlet will display a specific Address Pool Range.
 
 `-ApplianceConnection [<Object>]`
 
-	 
+	Aliases [-Appliance] 
+
+  
+ Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>

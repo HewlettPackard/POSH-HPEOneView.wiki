@@ -60,7 +60,7 @@ In order for an Administrator to change the status of an Alert, the Administrato
 
 `-AssignToUser [<String>]`
 
-	 
+	The users name in String value to assign the alert to.  The user name does not require, nor is mapped to, a local user account. 
 
 
 <table>

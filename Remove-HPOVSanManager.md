@@ -27,7 +27,10 @@ This Cmdlet is used to remove the specified SAN Manager from the appliance.  Bef
 
 `-SanManager <Object>`
 
-	 
+	Aliases [-Name] 
+
+  
+ Managed SAN Name to retrieve. 
 
 
 <table>

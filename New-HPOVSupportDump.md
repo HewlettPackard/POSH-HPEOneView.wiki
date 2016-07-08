@@ -95,7 +95,7 @@ The Appliance Support Dump contains important log files about the appliance, but
 
 `-Encrypted [<SwitchParameter>]`
 
-	 
+	Use this parameter for the appliance to encrypt the Support Dump.  Only HPE Support representatives can decrypt the contents. 
 
 
 <table>

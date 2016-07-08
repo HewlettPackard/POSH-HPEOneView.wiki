@@ -16,7 +16,7 @@ Update SAN Manager configuration
 
 #### SYNTAX
 
-<pre><code> Set-HPOVSanManager [-Resource] &lt;Object&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;] [[-UseSsl] &lt;Boolean&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Set-HPOVSanManager [-Resource] &lt;Object&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;] [[-EnableSsl] &lt;SwitchParameter&gt;] [[-DisableSsl] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre> 
 
 <pre><code> Set-HPOVSanManager [-Resource] &lt;Object&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;] [[-SnmpUserName] &lt;String&gt;] [[-SnmpAuthLevel] &lt;String&gt;] [[-SnmpAuthProtocol] &lt;String&gt;] [[-SnmpAuthPassword] &lt;String&gt;] [[-SnmpPrivProtocol] &lt;String&gt;] [[-SnmpPrivPassword] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt;  [&lt;CommonParameters&gt;]</code></pre>
 
@@ -166,7 +166,7 @@ Updates an existing SAN Manager configuration.  Can update the hostname/IP Addre
 
 `-SnmpUserName [<String>]`
 
-	 
+	The SNMPv3 Community User Name. 
 
 
 <table>
@@ -193,7 +193,12 @@ Updates an existing SAN Manager configuration.  Can update the hostname/IP Addre
 
 `-SnmpAuthLevel [<String>]`
 
-	 
+	The SNMPv3 Authentication Level.  Allowed values are: 
+
+  
+ * None- No Security is required, only the SNMPv3 UserName is provided. 
+ * AuthOnly- SNMPv3 Authentication Encryption Security Level only. Must also provide -SnmpAuthProtocol and -SnmpAuthPassword parameters. 
+ * AuthAndPriv - SNMPv3 Authentication Encryption Security and Privacy Levels. Must also provide -SnmpAuthProtocol, -SnmpAuthPassword, -SnmpPrivProtocol and -SnmpPrivPassword parameters. 
 
 
 <table>
@@ -220,7 +225,11 @@ Updates an existing SAN Manager configuration.  Can update the hostname/IP Addre
 
 `-SnmpAuthProtocol [<String>]`
 
-	 
+	SNMPv3 Password Encryption Protocol. Allowed values are: 
+
+  
+ * SHA 
+ * MD5 
 
 
 <table>
@@ -247,7 +256,7 @@ Updates an existing SAN Manager configuration.  Can update the hostname/IP Addre
 
 `-SnmpAuthPassword [<String>]`
 
-	 
+	SNMPv3 UserName Password. 
 
 
 <table>
@@ -274,7 +283,11 @@ Updates an existing SAN Manager configuration.  Can update the hostname/IP Addre
 
 `-SnmpPrivProtocol [<String>]`
 
-	 
+	SNMPv3 Privacy Protocol.  Allowed values are: 
+
+  
+ * AES 
+ * DES 
 
 
 <table>
@@ -301,7 +314,7 @@ Updates an existing SAN Manager configuration.  Can update the hostname/IP Addre
 
 `-SnmpPrivPassword [<String>]`
 
-	 
+	SNMPv3 Privacy Encryption Password. 
 
 
 <table>
@@ -326,9 +339,36 @@ Updates an existing SAN Manager configuration.  Can update the hostname/IP Addre
 <td>false</td></tr></tbody></table>
 
 
-`-UseSsl [<Boolean>]`
+`-EnableSsl [<SwitchParameter>]`
 
-	 
+	Enable Secure WBEM communications to Brocade SAN Network Advisor. 
+
+
+<table>
+<tbody>
+<tr>
+<td>Aliases</td>
+<td>None</td></tr>
+<tr>
+<td>Required?</td>
+<td>false</td></tr>
+<tr>
+<td>Position?</td>
+<td>named</td></tr>
+<tr>
+<td>Default value</td>
+<td>False </td></tr>
+<tr>
+<td>Accept pipeline input?</td>
+<td>false</td></tr>
+<tr>
+<td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td>
+<td>false</td></tr></tbody></table>
+
+
+`-DisableSsl [<SwitchParameter>]`
+
+	Enable Secure WBEM communications to Brocade SAN Network Advisor. 
 
 
 <table>

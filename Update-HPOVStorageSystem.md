@@ -56,7 +56,12 @@ This Cmdlet will update or refresh all or a specific storage system configured o
 
 `-ApplianceConnection <Object>`
 
-	 
+	Aliases [-Appliance] 
+
+  
+ Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used. 
+  
+ Default Value: ${Global:ConnectedSessions} | ? Default 
 
 
 <table>

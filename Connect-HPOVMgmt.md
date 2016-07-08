@@ -91,7 +91,10 @@ Appliance hostname or IP can include an alternate TCP port number.  While the ap
 
 `-UserName <String>`
 
-	 
+	Aliases [-u, -user] 
+
+  
+ User name to authenticate. 
 
 
 <table>
