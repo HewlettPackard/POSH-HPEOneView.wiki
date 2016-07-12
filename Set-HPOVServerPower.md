@@ -20,9 +20,9 @@ Set the power state of a server.
 
 #### DESCRIPTION
 
-Set the power state of the server using the virtual power button.
+[Deprecated] Please note this Cmdlet is being deprecated for in favor of Start-HPOVServer, Stop-HPOVServer and Restart-HPOVServer Cmdlets.  Please update your scripts accordingly.
 
-Please note this Cmdlet is being deprecated for in favor of Start-HPOVServer, Stop-HPOVServer and Restart-HPOVServer Cmdlets.  Please update your scripts accordingly.
+Set the power state of the server using the virtual power button.
 
 #### PARAMETERS
 
@@ -85,9 +85,8 @@ Please note this Cmdlet is being deprecated for in favor of Start-HPOVServer, St
 
 `-powerControl [<String>]`
 
-	Optional setting to control the virtual power button.  Default is MomentaryPress, other options are PressAndHold, ColdBoot and  
+	Optional setting to control the virtual power button.  Default is MomentaryPress, other options are PressAndHold, ColdBoot and Reset 
 
- Reset 
   
  Current state powerState powerControl   Result 
  ------------- ---------- ------------   ------ 
@@ -95,8 +94,7 @@ Please note this Cmdlet is being deprecated for in favor of Start-HPOVServer, St
  OnOn PressAndHold   Exception: cannot achieve desired power state via the specified power control 
  OnOn ColdBoot   OK 
  OnOn Reset  OK 
- OnOffMomentaryPress OK (just have to assume that there?s an OS on the server and it will power off the  
- server someday?) 
+ OnOffMomentaryPress OK (just have to assume that there?s an OS on the server and it will power off the server someday?) 
  OnOffPressAndHold   OK 
  OnOffColdBoot   Exception: cannot achieve desired power state via the specified power control 
  OnOffReset  Exception: cannot achieve desired power state via the specified power control 
