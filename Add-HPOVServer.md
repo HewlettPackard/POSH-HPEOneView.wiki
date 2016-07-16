@@ -16,9 +16,9 @@ Import a physical server.
 
 #### SYNTAX
 
-<pre><code> Add-HPOVServer [-Hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-licensingIntent] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
+<pre><code> Add-HPOVServer [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-LicensingIntent] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre> 
 
-<pre><code> Add-HPOVServer [-Hostname] &lt;String&gt; [-username] &lt;String&gt; [-password] &lt;String&gt; [-Monitored] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVServer [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [-Monitored] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -54,7 +54,7 @@ Import a physical server.  This Cmdlet is not used to add a Blade Server to the 
 <td>false</td></tr></tbody></table>
 
 
-`-username <String>`
+`-Username <String>`
 
 	Administrator account of the target iLO. 
 
@@ -81,7 +81,7 @@ Import a physical server.  This Cmdlet is not used to add a Blade Server to the 
 <td>false</td></tr></tbody></table>
 
 
-`-password <String>`
+`-Password <String>`
 
 	Account password of the iLO specified. 
 
@@ -108,7 +108,7 @@ Import a physical server.  This Cmdlet is not used to add a Blade Server to the 
 <td>false</td></tr></tbody></table>
 
 
-`-licensingIntent <String>`
+`-LicensingIntent [<String>]`
 
 	Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses to the server being imported.  This is only required when the -Monitored paraemter switch is not provided.  If you include the -Monitored switch, LicenseIntent is not required and should not be provided. 
 
@@ -126,13 +126,13 @@ Import a physical server.  This Cmdlet is not used to add a Blade Server to the 
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>4</td></tr>
 <tr>
 <td>Default value</td>
-<td>&lt;none&gt; </td></tr>
+<td>OneView </td></tr>
 <tr>
 <td>Accept pipeline input?</td>
 <td>false</td></tr>
@@ -168,7 +168,7 @@ Import a physical server.  This Cmdlet is not used to add a Blade Server to the 
 <td>false</td></tr></tbody></table>
 
 
-`-ApplianceConnection <Object>`
+`-ApplianceConnection [<Object>]`
 
 	Aliases [-Appliance] 
 
@@ -185,7 +185,7 @@ Import a physical server.  This Cmdlet is not used to add a Blade Server to the 
 <td>None</td></tr>
 <tr>
 <td>Required?</td>
-<td>true</td></tr>
+<td>false</td></tr>
 <tr>
 <td>Position?</td>
 <td>named</td></tr>

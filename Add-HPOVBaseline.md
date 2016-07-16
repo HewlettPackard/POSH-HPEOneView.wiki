@@ -15,7 +15,7 @@ Upload new SPP Baseline to appliance firmware repository.
 
 #### SYNTAX
 
-<pre><code> Add-HPOVBaseline [-File] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
+<pre><code> Add-HPOVBaseline [-File] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;]  [&lt;CommonParameters&gt;]</code></pre>
 
 #### DESCRIPTION
 
@@ -24,12 +24,12 @@ This Cmdlet provides the ability to upload a new SPP Baseline into the appliance
 #### PARAMETERS
 
 
-`-File <String>`
+`-File <Object>`
 
 	Aliases [-sppFile] 
 
   
- The full path and file name of the SPP file.  The function returns an error if the file path cannot be validated. 
+ he full path and file name of the SPP file or FileSystemInfo object from Get-ChildItem.  The function returns an error if the file path cannot be validated. 
 
 
 <table>
@@ -118,8 +118,11 @@ This Cmdlet provides the ability to upload a new SPP Baseline into the appliance
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)
 
 #### INPUTS
-_**None.  You cannot pipe objects to this Cmdlet.**_
- <p> <p>
+_**System.String**_
+ <p> The File object FullName.
+ <p> _**System.IO.FileSystemInfo**_
+ <p> The File object(s) from Get-ChildItem (GCI).
+ <p>
 
 #### OUTPUTS
 _**System.Management.Automation.PSCustomObject**_
@@ -129,7 +132,8 @@ _**System.Management.Automation.PSCustomObject**_
 
 * [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBaseline) 
 * [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restore-HPOVCustomBaseline) 
-* [Remove-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVBaseline)
+* [Remove-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVBaseline) 
+* [Show-HPOVBaselineRepositorySize] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVBaselineRepositorySize)
 
 
 #### EXAMPLES
@@ -139,7 +143,14 @@ _**System.Management.Automation.PSCustomObject**_
 PS C:\> Add-HPOVBaseline "C:\Users\me\Documents\SPP2012060B.2012_0525.1.iso"
 
 </pre>
-Upload SPP ISO to all connected appliances.
+Upload SPP ISO to the default connected appliance.
+ 
+<pre>-------------------------- EXAMPLE 2 --------------------------
+        
+PS C:\> GCI C:\Dir1\baseline1.iso,C:\dir2\baseline2.iso | Add-HPOVBaseline
+
+</pre>
+"Get the baselines from the specified directory, pass them as System.IO.FileSystemInfo va the pipeline, and upload to the default connected appliance.
 
             
             
