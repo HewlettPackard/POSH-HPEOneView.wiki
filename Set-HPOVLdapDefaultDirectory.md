@@ -104,6 +104,8 @@ Set the default authentication directoy to 'Local'.
 * [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdapGroup)
 * [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVLdapGroups)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -184,5 +186,7 @@ Set 'Domain1' as the default authentication directory for the appliance.
 * [Remove-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdapGroup)
 * [Show-HPOVLdapGroups] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVLdapGroups)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

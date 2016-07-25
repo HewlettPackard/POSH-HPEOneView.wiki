@@ -80,6 +80,8 @@ Set the Server Administrator role for Sally's user account.
 * [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUser)
 * [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUser)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -150,5 +152,7 @@ Set the Server Administrator role for Sally's user account.
 * [New-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUser)
 * [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUser)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

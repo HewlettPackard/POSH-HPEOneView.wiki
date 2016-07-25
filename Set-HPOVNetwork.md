@@ -154,6 +154,8 @@ Get all Ethernet networks, and add a Suffix to their names.
 * [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetwork)
 * [Get-HPOVManagedSan] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVManagedSan)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -291,5 +293,7 @@ Get all Ethernet networks, and add a new Suffix to their names.
 * [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetwork)
 * [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetwork)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

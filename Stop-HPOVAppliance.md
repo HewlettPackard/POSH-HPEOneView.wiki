@@ -85,6 +85,8 @@ Shutdown all connected appliances, disable confirmation.
 
 * [Restart-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVAppliance)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -156,5 +158,7 @@ Shutdown the appliance, disable confirmation.
 
 * [Restart-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVAppliance)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

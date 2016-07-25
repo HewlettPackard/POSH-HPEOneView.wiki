@@ -72,6 +72,8 @@ Get all unmanaged devices.
 * [New-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUnmanagedDevice)
 * [Remove-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVUnmanagedDevice)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -137,5 +139,7 @@ Get all unmanaged devices.
 * [New-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUnmanagedDevice)
 * [Remove-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVUnmanagedDevice)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

@@ -95,6 +95,8 @@ Get all alerts in an 'Active' state, and set their state to 'Cleared'.
 * [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert)
 * [Set-HPOVAlertAssignToUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAlertAssignToUser)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -177,5 +179,7 @@ PS C:\> Get-HPOVAlert
 * [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert)
 * [Set-HPOVAlertAssignToUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAlertAssignToUser)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

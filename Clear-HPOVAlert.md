@@ -45,6 +45,8 @@ _**None**_
 * [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert)
 * [Set-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAlert)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -106,5 +108,7 @@ Clears the alert.
 * [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert)
 * [Set-HPOVAlertAssignToUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAlertAssignToUser)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

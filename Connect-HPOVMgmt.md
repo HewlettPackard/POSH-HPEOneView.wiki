@@ -119,6 +119,8 @@ Connect to a specific appliance, where the target TCP port isn't the default.  T
 * [Start-HPOVLibraryTrace] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Start-HPOVLibraryTrace)
 * [Stop-HPOVLibraryTrace] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVLibraryTrace)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -212,5 +214,7 @@ Note: MyDomain is the Display Name of the Authentication Directory configured on
 
 * [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disconnect-HPOVMgmt)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

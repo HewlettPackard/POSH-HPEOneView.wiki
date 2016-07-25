@@ -73,6 +73,8 @@ Set SMTP Alert to notify when system CPU status is either 'warning' or 'critical
 * [Set-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSMTPConfig)
 * [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -138,5 +140,7 @@ Set SMTP Alert to notify when system CPU status is either 'warning' or 'critical
 * [Set-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSMTPConfig)
 * [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

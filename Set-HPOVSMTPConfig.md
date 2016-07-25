@@ -100,6 +100,8 @@ Set the appliance's SMTP Sender Email Address to 'hpov-alerts@contoso.com' and e
 * [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig)
 * [Add-HPOVSmtpAlertEmailFilter] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -192,5 +194,7 @@ Set the appliance's SMTP Sender Email Address to 'hpov-alerts@contoso.com' and e
 * [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig)
 * [Add-HPOVSmtpAlertEmailFilter] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

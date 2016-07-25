@@ -103,6 +103,8 @@ Remove export of volume named 'TestVol1' only, which leaves the volume still pro
 * [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVStoragePool)
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -192,5 +194,7 @@ Remove export of volume named 'TestVol1' only, which leaves the volume still pro
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStoragePool)
 * [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVStoragePool)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

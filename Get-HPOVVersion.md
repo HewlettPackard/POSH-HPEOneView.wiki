@@ -99,6 +99,8 @@ Display the installed library version, and check for availability of an updated 
 * [Start-HPOVLibraryTrace] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Start-HPOVLibraryTrace)
 * [Stop-HPOVLibraryTrace] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVLibraryTrace)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -188,5 +190,7 @@ Display the installed library version, and check for availability of an updated 
 ### Related Links
 
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

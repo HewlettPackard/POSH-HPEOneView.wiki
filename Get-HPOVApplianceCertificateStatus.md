@@ -62,6 +62,8 @@ PS C:\> Get-HPOVApplianceCertificateStatus
 * [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVSslCertificate)
 * [Import-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Import-HPOVSslCertificate)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -116,5 +118,7 @@ PS C:\> Get-HPOVApplianceCertificateStatus
 * [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVSslCertificate)
 * [Import-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Import-HPOVSslCertificate)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

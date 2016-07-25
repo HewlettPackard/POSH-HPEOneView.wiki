@@ -63,6 +63,8 @@ Return appliance Global Settings and their values.
 
 * [Set-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceGlobalSetting)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -118,5 +120,7 @@ Return appliance Global Settings and their values.
 
 * [Set-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceGlobalSetting)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

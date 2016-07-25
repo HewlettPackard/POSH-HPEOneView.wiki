@@ -112,6 +112,8 @@ Add serverilo2.contoso.com to the appliance as a monitored only device.
 * [Get-HPOVIloSso] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVIloSso)
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -216,5 +218,7 @@ Add serverilo.contoso.com to the appliance as a monitored only device.
 * [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServer)
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

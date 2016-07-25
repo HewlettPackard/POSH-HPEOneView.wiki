@@ -172,6 +172,8 @@ PS C:\> New-HPOVUplinkSet -Resource $LI -Name "Fabric A" -Type FibreChannel -Net
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnect)
 * [Get-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUplinkSet)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -307,5 +309,7 @@ To Create a Fibre Channel Uplink Template for VC Fibre Channel modules.
 * [Get-HPOVLogicalInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnect)
 * [Get-HPOVUplinkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUplinkSet)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

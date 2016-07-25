@@ -151,6 +151,8 @@ Update the existing Brocade Network Advisor SAN Manager's username and password.
 * [Remove-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVSanManager)
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -239,5 +241,7 @@ Update the existing Brocade Network Advisor SAN Manager's username and password.
 * [Remove-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVSanManager)
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

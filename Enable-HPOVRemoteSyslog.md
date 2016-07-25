@@ -71,5 +71,7 @@ Enable remote syslog configuration on the specific connected appliance.
 * [Disable-HPOVRemoteSyslog] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVRemoteSyslog)
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

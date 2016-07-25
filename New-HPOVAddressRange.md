@@ -110,6 +110,8 @@ Create a new VWWN Address Pool Range with the custom addresses, for the MyApplia
 
 * [Get-HPOVAddressPool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressPool)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -242,5 +244,7 @@ Create a new VMAC Address Pool Range with the custom addresses, and the returned
 
 * [Get-HPOVAddressPool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressPool)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

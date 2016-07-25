@@ -222,6 +222,8 @@ Create a Logical Interconnect Group by using a JSON formatted input file.
 * [New-HPOVQosConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVQosConfig)
 * [New-HPOVQosTrafficClass] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVQosTrafficClass)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -415,5 +417,7 @@ Create a Logical Interconnect Group by using a JSON formatted input file.
 * [Remove-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLogicalInterconnectGroup)
 * [New-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVEnclosureGroup)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

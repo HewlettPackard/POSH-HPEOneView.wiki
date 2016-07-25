@@ -113,6 +113,8 @@ Create the Sally user account, and assigning to the Server Administrator and Net
 * [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUserRole)
 * [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVUserSession)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -218,5 +220,7 @@ Create the Sally user account, and assigning to the Server Administrator and Net
 * [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUserRole)
 * [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVUserSession)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

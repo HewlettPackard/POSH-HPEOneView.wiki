@@ -64,6 +64,8 @@ Wait for the appliance to start, and specify the appliance name.
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 * [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -131,5 +133,7 @@ Wait for the appliance to start, and specify the appliance name.
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 * [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

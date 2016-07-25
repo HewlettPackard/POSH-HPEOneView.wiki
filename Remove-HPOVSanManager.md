@@ -85,6 +85,8 @@ Remove all SAN Managers from all connected appliances.
 * [Set-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSanManager)
 * [Update-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVSanManager)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -153,5 +155,7 @@ Remove the bna.contoso.com SAN Manager from the appliance.
 * [Set-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSanManager)
 * [Update-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVSanManager)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

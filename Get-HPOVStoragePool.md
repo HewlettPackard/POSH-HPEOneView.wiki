@@ -138,6 +138,8 @@ Returns the storage pool resource "HP_CPG1" on the storage system "HP_3PAR_1"
 * [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVStoragePool)
 * [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStoragePool)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -272,5 +274,7 @@ Returns the storage pool resource "HP_CPG1" on the storage system "HP_3PAR_1"
 * [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVStoragePool)
 * [Remove-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStoragePool)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

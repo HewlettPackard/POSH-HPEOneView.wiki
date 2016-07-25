@@ -125,6 +125,8 @@ Updates the name of the enclosure object specified by the uri and Appliance Conn
 
 * [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVmgmt)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -245,5 +247,7 @@ Updates the name of the enclosure object specified by the uri.
 
 * [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVmgmt)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

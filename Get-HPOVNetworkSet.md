@@ -93,6 +93,8 @@ Returns the Get-HPOVNetworkSet query results to the file c:\myApplianceConfig\Ne
 * [New-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetworkSet)
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetwork)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -187,5 +189,7 @@ Returns the Get-HPOVNetworkSet query results to the file c:\myApplianceConfig\Ne
 * [New-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetworkSet)
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetwork)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

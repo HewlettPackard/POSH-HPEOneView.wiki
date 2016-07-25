@@ -73,6 +73,8 @@ Remove any found pending update specified appliance connection.
 
 * [Install-HPOVUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Install-HPOVUpdate)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -132,5 +134,7 @@ Remove any found pending update on the appliance.
 
 * [Install-HPOVUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Install-HPOVUpdate)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

@@ -75,5 +75,7 @@ Return all found Logical Enclosure resources on MyAppliance.domain.com appliance
 * [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVEnclosure)
 * [Update-HPOVLogicalEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalEnclosure)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

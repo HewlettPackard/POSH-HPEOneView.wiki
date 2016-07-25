@@ -150,6 +150,8 @@ Create a 90GB volume named 'TestVol1', using the 'SVT_120GB_R5' Storage Volume T
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStoragePool)
 * [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVStoragePool)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -290,5 +292,7 @@ Create a 90GB volume named 'TestVol1', using the 'SVT_120GB_R5' Storage Volume T
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStoragePool)
 * [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVStoragePool)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

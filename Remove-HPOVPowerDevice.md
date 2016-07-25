@@ -100,6 +100,8 @@ Search for all power devices and remove them from appliance.
 * [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice)
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -189,5 +191,7 @@ Search for all power devices and remove them from appliance.
 * [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice)
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

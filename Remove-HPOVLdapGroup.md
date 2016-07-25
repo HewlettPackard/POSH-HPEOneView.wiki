@@ -89,6 +89,8 @@ Get all groups and remove them from all connected appliances.
 * [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdap)
 * [Remove-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdap)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -167,5 +169,7 @@ Get all groups and remove them from the appliance.
 * [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdap)
 * [Remove-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdap)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

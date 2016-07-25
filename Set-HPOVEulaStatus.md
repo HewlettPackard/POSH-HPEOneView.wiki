@@ -60,6 +60,8 @@ Connects to a specific appliance, accepting the EULA and enable Support Access.
 * [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEulaStatus)
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -123,5 +125,7 @@ Connects to a specific appliance, accepting the EULA and enable Support Access.
 * [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEulaStatus)
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

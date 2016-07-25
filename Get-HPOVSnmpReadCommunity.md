@@ -58,6 +58,8 @@ Retrieve the SNMP Read Community string the appliance is configured to use from 
 
 * [Set-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSnmpReadCommunity)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -108,5 +110,7 @@ Retrieve the SNMP Read Community string the appliance is configured to use.
 
 * [Set-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSnmpReadCommunity)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

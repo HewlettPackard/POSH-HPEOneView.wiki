@@ -105,5 +105,7 @@ Power off the specific server device by passing the Server Object via pipeline, 
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
 * [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

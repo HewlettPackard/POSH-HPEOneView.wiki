@@ -61,6 +61,8 @@ _**System.Management.Automation.PSCustomObject**_
 
 * [Enable-HPOVDebug] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVDebug)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -116,5 +118,7 @@ _**System.Management.Automation.PSCustomObject**_
 
 * [Enable-HPOVDebug] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVDebug)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

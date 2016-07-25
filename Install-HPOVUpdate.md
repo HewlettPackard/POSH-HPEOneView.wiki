@@ -127,6 +127,8 @@ List a pending, staged updates on the appliance, then display the Release Notes 
 * [Get-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVPendingUpdate)
 * [Remove-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPendingUpdate)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -245,5 +247,7 @@ List a pending, staged updates on the appliance, then display the Release Notes 
 
 * [Remove-HPOVPendingUpdate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPendingUpdate)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

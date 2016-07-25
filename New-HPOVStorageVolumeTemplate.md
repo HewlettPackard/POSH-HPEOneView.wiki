@@ -124,6 +124,8 @@ Use the Get-HPOVStoragePool Cmdlet to get the 'R5-CPG12' pool, and create a new 
 * [Remove-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStoragePoolTemplate)
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -227,5 +229,7 @@ Use the Get-HPOVStoragePool cmdlet to get the 'R5-CPG12' pool, and create a new 
 * [Remove-HPOVStoragePoolTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStoragePoolTemplate)
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

@@ -84,5 +84,7 @@ Create a new QOS Configuration object,and use the created object to add to a new
 * [New-HPOVQosTrafficClass] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVQosTrafficClass)
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

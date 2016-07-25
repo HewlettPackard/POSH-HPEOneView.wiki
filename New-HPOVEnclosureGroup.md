@@ -155,6 +155,8 @@ Connect to the provided Onboard Administrator, detect the Interconnect Bay popul
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup)
 * [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -235,5 +237,7 @@ Get the "myLogicalInterconnectGroup" object and pass it to create the "MyGroup" 
 * [New-HPOVLOgicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLOgicalInterconnectGroup)
 * [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

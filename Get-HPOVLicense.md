@@ -132,6 +132,8 @@ Generate a report of licensed resources.
 * [New-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLicense)
 * [Remove-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLicense)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -237,5 +239,7 @@ Generate a report of licensed resources.
 * [New-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLicense)
 * [Remove-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLicense)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

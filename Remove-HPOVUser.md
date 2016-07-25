@@ -81,6 +81,8 @@ Retrieve 'Sally' user account using Get-HPOVUser, then pipe it to Remove-HPOVUse
 * [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUserRole)
 * [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVUserSession)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -152,5 +154,7 @@ Remove Sally's user account.
 * [Set-HPOVUserRole] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUserRole)
 * [Show-HPOVUserSession] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVUserSession)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

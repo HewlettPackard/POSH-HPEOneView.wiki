@@ -50,6 +50,8 @@ Configures Registry value to overload Write-Host, which then uses Write-Verbose.
 
 * [Disable-HPOVMSDSC] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVMSDSC)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -101,5 +103,7 @@ Configures Registry value to overload Write-Host, which then uses Write-Verbose.
 
 * [Disable-HPOVMSDSC] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVMSDSC)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

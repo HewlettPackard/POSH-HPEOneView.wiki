@@ -157,6 +157,8 @@ Add a new enclosure to the appliance for monitoring only.
 * [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBaseline)
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -301,5 +303,7 @@ Add a new enclosure to the appliance for monitoring only.
 * [Get-hpovSppFile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-hpovSppFile)
 * [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

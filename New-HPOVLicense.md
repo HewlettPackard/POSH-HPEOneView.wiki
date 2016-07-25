@@ -83,6 +83,8 @@ Install licenses read from a file by Get-Content.
 * [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLicense)
 * [Remove-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLicense)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -153,5 +155,7 @@ Install licenses from a file
 * [Get-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLicense)
 * [Remove-HPOVLicense] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLicense)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

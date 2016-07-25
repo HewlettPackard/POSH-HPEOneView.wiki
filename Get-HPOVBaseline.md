@@ -104,6 +104,8 @@ Retrieves an SPP object with the SPP Name 'HP Service Pack for ProLiant'
 * [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restore-HPOVCustomBaseline)
 * [New-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVCustomBaseline)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -194,5 +196,7 @@ Retrieves an SPP object with the SPP Name 'HP Service Pack for ProLiant'
 
 * [Add-HPOVSppFile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSppFile)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

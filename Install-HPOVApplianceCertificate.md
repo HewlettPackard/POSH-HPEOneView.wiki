@@ -77,6 +77,8 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 * [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVSslCertificate)
 * [Import-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Import-HPOVSslCertificate)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -144,5 +146,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 * [Show-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVSslCertificate)
 * [Import-HPOVSslCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Import-HPOVSslCertificate)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

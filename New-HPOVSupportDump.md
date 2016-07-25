@@ -118,6 +118,8 @@ Accepting the response from Get-HPOVLogicalInterconnect Cmdlet for all Logical I
 
 * [Get-HPOVlogicalinterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVlogicalinterconnect)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -212,5 +214,7 @@ Accepting the response from Get-HPOVLogicalInterconnect CMDLET for all Logical I
 
 * [Get-HPOVlogicalinterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVlogicalinterconnect)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

@@ -74,6 +74,8 @@ Updates the name of the Server Profile resource.
 * [New-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVResource)
 * [Remove-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResource)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -139,5 +141,7 @@ Updates the name of the Server Profile resource.
 * [New-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVResource)
 * [Remove-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResource)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

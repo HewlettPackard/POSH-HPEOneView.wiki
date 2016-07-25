@@ -89,6 +89,8 @@ Upload a backup file to restore in the appliance.
 
 * [New-HPOVBackup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -169,5 +171,7 @@ Upload a backup file to restore in the appliance.
 
 * [New-HPOVBackup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

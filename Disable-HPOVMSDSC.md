@@ -50,6 +50,8 @@ Configures Registry value to no longer overload Write-Host.
 
 * [Enable-HPOVMSDSC] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVMSDSC)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -101,5 +103,7 @@ Configures Registry value to no longer overload Write-Host.
 
 * [Enable-HPOVMSDSC] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVMSDSC)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

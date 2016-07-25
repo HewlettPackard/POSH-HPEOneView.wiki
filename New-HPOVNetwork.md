@@ -234,6 +234,8 @@ Creates the network(s) defined in the input file myNewNets.json
 * [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVNetwork)
 * [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetwork)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -435,5 +437,7 @@ Creates the network(s) defined in the input file myNewNets.json
 * [Set-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVNetwork)
 * [Remove-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetwork)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

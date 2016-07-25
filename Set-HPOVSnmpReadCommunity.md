@@ -62,6 +62,8 @@ Set the appliance SNMP Read Community string to the new value.
 
 * [Get-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSnmpReadCommunity)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -116,5 +118,7 @@ Set the appliance SNMP Read Community string to the new value.
 
 * [Get-HPOVSnmpReadCommunity] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSnmpReadCommunity)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

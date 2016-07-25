@@ -79,5 +79,7 @@ Get the current configuration from specified connected appliance.
 * [Enable-HPOVRemoteSyslog] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVRemoteSyslog)
 * [Disable-HPOVRemoteSyslog] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVRemoteSyslog)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

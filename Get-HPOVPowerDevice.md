@@ -73,6 +73,8 @@ Return the power device resource with name "iPDU_A".
 * [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice)
 * [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPowerDevice)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -135,5 +137,7 @@ Return the power device resource with name "iPDU_A".
 * [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice)
 * [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPowerDevice)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

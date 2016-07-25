@@ -83,6 +83,8 @@ Refresh the state of the server hardware device assigned to the Server Profile o
 * [Restart-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVServer)
 * [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -153,5 +155,7 @@ Refresh the state of the server hardware device assigned to the Server Profile o
 * [Set-HPOVServerPower] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerPower)
 * [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

@@ -94,6 +94,8 @@ Get the vmac address pool, and associated ranges.
 
 * [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -180,5 +182,7 @@ Get the vmac address pool, and associated ranges.
 
 * [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

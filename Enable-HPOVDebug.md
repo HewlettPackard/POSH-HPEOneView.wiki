@@ -73,6 +73,8 @@ _**System.Management.Automation.PSCustomObject**_
 
 * [Disable-HPOVDebug] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVDebug)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -138,5 +140,7 @@ _**System.Management.Automation.PSCustomObject**_
 
 * [Disable-HPOVDebug] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVDebug)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

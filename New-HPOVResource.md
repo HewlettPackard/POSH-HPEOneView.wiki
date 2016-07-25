@@ -70,6 +70,8 @@ Create a new Ethernet Network, "VLAN 2000".
 * [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVResource)
 * [Remove-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResource)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -132,5 +134,7 @@ Create a new Ethernet Network, "VLAN 2000".
 * [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVResource)
 * [Remove-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResource)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

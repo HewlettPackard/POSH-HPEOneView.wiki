@@ -89,6 +89,8 @@ Removes the resource $MyReSourceObject.
 * [New-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVResource)
 * [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVResource)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -176,5 +178,7 @@ Removes the resource $MyReSourceObject.
 * [New-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVResource)
 * [Set-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVResource)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

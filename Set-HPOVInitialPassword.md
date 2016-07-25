@@ -69,6 +69,8 @@ Change the Administrator password, and prompted for both the original and new pa
 
 * [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -135,5 +137,7 @@ Change the Administrator password, and prompted for both the original and new pa
 
 * [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

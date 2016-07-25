@@ -80,6 +80,8 @@ Return the "BL460 Gen8 1" server hardware type on the appliance.
 * [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
 * [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -145,5 +147,7 @@ Return the "BL460 Gen8 1" server hardware type on the appliance.
 * [Get-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVProfile)
 * [New-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfile)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

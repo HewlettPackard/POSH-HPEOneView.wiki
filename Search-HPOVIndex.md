@@ -106,6 +106,8 @@ Search for all Uplink Set resources.
 
 * [Search-HPOVAssociations] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVAssociations)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -201,5 +203,7 @@ Search for all Uplink Set resources.
 
 * [Search-HPOVAssociations] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVAssociations)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

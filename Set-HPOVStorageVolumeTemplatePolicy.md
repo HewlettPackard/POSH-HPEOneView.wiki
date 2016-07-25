@@ -88,6 +88,8 @@ Get the Storage Volume Template Global Policy setting, then disable it for all c
 * [New-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVStorageVolume)
 * [Remove-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStorageVolume)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -159,5 +161,7 @@ Get the Storage Volume Template Global Policy setting, then disable it.
 * [New-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVStorageVolume)
 * [Remove-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStorageVolume)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

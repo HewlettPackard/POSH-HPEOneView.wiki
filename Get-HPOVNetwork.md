@@ -180,6 +180,8 @@ Get all available networks.
 * [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetwork)
 * [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetworkSet)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -336,5 +338,7 @@ Get all available networks, and display a report.
 * [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetwork)
 * [Get-HPOVNetworkSets] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetworkSets)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

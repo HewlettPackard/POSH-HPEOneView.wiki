@@ -63,6 +63,8 @@ Disconnect all appliance sessions.
 
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -112,5 +114,7 @@ Disconnect from the appliance.
 
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

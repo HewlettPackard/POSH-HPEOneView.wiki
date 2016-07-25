@@ -166,6 +166,8 @@ This example passes the name of an input file containing JSON formatted properti
 * [Get-HPOVApplianceDateTime] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceDateTime)
 * [Set-HPOVApplianceDateTime] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceDateTime)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -321,5 +323,7 @@ This example passes the name of an input file containing JSON formatted properti
 
 * [Get-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceNetworkConfig)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

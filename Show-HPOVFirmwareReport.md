@@ -116,6 +116,8 @@ Display a firmware report of the 'Encl1' Enclosure resource, and components (ser
 * [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVInterconnect)
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -207,5 +209,7 @@ Display a firmware report of the 'Encl1' Enclosure resource, and components (ser
 * [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
 * [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

@@ -65,6 +65,8 @@ This example retrieves the minimum XApi version supported by the appliance and r
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 * [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEulaStatus)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -127,5 +129,7 @@ This example retrieves the minimum XApi version supported by the appliance and r
 * [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 * [Get-HPOVEulaStatus] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEulaStatus)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

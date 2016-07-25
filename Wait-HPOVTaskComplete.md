@@ -96,6 +96,8 @@ Retreive the server details for ServerA, create a Server Profile and pass via pi
 * [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
 * [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -182,5 +184,7 @@ Retreive the server details for ServerA, create a Server Profile and pass via pi
 * [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
 * [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

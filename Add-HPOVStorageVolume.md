@@ -115,6 +115,8 @@ Import the volume '50:00:2A:C0:03:1E:15:2C' from the '3ParSys1' Storage System.
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStoragePool)
 * [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVStoragePool)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -210,5 +212,7 @@ Import the volume '50:00:2A:C0:03:1E:15:2C' from the '3ParSys1' Storage System.
 * [Get-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStoragePool)
 * [Add-HPOVStoragePool] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVStoragePool)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

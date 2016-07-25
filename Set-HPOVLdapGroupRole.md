@@ -118,6 +118,8 @@ Set "MY Directory Group1" from Domain1 with Server and Backup administrator role
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap)
 * [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapDirectory)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -221,5 +223,7 @@ Set "MY Directory Group1" from Domain1 with Server and Backup administrator role
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap)
 * [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapDirectory)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

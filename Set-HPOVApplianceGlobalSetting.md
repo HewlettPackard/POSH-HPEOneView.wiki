@@ -75,6 +75,8 @@ Returns the 'alertMax' setting object with the updated value of 75000
 
 * [Get-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceGlobalSetting)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -136,5 +138,7 @@ Returns the 'alertMax' setting object with the updated value of 75000
 
 * [Get-HPOVApplianceGlobalSetting] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceGlobalSetting)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

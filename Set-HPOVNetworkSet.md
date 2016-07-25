@@ -102,6 +102,8 @@ Update 'NetSet-1' with a new name, adjust the networks, and set 'bluenet' as the
 * [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetworkSet)
 * [Remove-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetworkSet)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -194,5 +196,7 @@ Update 'NetSet-1' with a new name, adjust the networks, and set 'bluenet' as the
 * [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetworkSet)
 * [Remove-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetworkSet)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

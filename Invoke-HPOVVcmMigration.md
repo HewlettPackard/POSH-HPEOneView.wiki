@@ -212,6 +212,8 @@ Perform a migration of a VCEM managed enclosure to HP OneView.
 * [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVEnclosure)
 * [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVEnclosure)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -390,5 +392,7 @@ Perform a migration of a VCEM managed enclosure to HP OneView.
 * [Update-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVEnclosure)
 * [Remove-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVEnclosure)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

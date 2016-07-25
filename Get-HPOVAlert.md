@@ -142,6 +142,8 @@ Get 'critical' severity alerts for 'Encl1, interconnect 2' interconnect module.
 
 * [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -275,5 +277,7 @@ Get 'critical' severity alerts for 'Encl1, interconnect 2' interconnect module.
 
 * [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

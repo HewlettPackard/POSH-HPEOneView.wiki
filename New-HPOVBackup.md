@@ -66,6 +66,8 @@ This command will save the Appliance backup file to C:\Temp
 
 * [New-HPOVRestore] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRestore)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -122,5 +124,7 @@ This command will save the Appliance backup file to C:\Temp
 
 * [New-HPOVRestore] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRestore)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

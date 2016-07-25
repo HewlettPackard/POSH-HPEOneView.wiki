@@ -116,6 +116,8 @@ Retrieve the available MAC Addresses learned in 'VLAN100' network, and export to
 * [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVInterconnect)
 * [Show-HPOVPortStatistics] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVPortStatistics)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -225,5 +227,7 @@ Retrieve the available MAC Addresses learned in 'VLAN100' network, and export to
 * [Get-HPOVInterconnect] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVInterconnect)
 * [Show-HPOVPortStatistics] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVPortStatistics)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

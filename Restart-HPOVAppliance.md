@@ -85,6 +85,8 @@ Restart all connected appliances without confirmation.
 
 * [Stop-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVAppliance)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -158,5 +160,7 @@ Restart the appliance without confirmation.
 
 * [Stop-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVAppliance)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

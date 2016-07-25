@@ -87,6 +87,8 @@ Source IP :
 
 * [Get-HPOVAuditLogArchive] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAuditLogArchive)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -142,5 +144,7 @@ Save the Appliance bacaudit log to C:\Temp
 ### Related Links
 
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

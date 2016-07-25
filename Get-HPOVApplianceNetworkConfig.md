@@ -102,6 +102,8 @@ Outputs the configuration of the primary network interface of the appliance to t
 
 * [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -195,5 +197,7 @@ Outputs the configuration of the primary network interface of the appliance to t
 
 * [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

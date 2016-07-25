@@ -70,6 +70,8 @@ Update your HPE OneView account password to the new value on all connected appli
 * [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUser)
 * [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVUser)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -128,5 +130,7 @@ Update your HP OneView account password to the new value.
 * [Set-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUser)
 * [Remove-HPOVUser] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVUser)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

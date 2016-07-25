@@ -112,6 +112,8 @@ Add "MY Directory Group1" from Domain1 with Server and Backup administrator role
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap)
 * [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdap)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -215,5 +217,7 @@ Add "MY Directory Group1" from Domain1 with Server and Backup administrator role
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap)
 * [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdap)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

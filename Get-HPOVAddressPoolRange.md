@@ -117,6 +117,8 @@ Get all configured Address Pools form Get-HPOVAddressPool and a specific applian
 * [Get-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressRange)
 * [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -194,5 +196,7 @@ Get all configured Address Pools form Get-HPOVAddressPool, and display the confi
 * [Get-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressRange)
 * [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

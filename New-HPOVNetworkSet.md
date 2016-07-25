@@ -104,6 +104,8 @@ Create a new Network Set called "Production Networks", adding Ethernet Networks 
 * [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetwork)
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetwork)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -202,5 +204,7 @@ Create a new Network Set called "Production Networks", adding Ethernet Networks 
 * [New-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVNetwork)
 * [Get-HPOVNetwork] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetwork)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 

@@ -112,6 +112,8 @@ Return resource associations from the 'My Server Profile1' Server Profile object
 
 * [Search-HPOVIndex] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVIndex)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
 <a name="1.20"></a>
@@ -209,5 +211,7 @@ Return any BLADE_TO_PROFILE associations that have an end object with the specif
 
 * [Search-HPOVIndex] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVIndex)
 
+
+***
 <div align=right><a href="#Top">Top</a></div>
 
