@@ -3,14 +3,16 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVSupportDump
 <p>
 Generate and download Support Dumps.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVSupportDump [-Location] &lt;String&gt; [-Type] &lt;String&gt;[ [-Encrypted] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSupportDump [-Location] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Support Dumps are required when an issue is encountered and HP Support requests one to be generated.  There are two different Support Dumps:
@@ -19,6 +21,7 @@ Support Dumps are required when an issue is encountered and HP Support requests 
 2.  Logical Interconnect
 
 The Appliance Support Dump contains important log files about the appliance, but excludes the Logical Interconnect logs.
+
 
 ### Parameters
 
@@ -60,42 +63,56 @@ The type of Support Dump to collect.  Possible values are:
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**Accepts pipeline input from Get-HPOVLogicalInterconnect only.**_
-<p> 
+ 
  Accepts pipeline input from Get-HPOVLogicalInterconnect only.
- <p>### Return Values
+ 
+
+
+### Return Values
 
 _**The generated Support Dump File**_
-<p> 
+ 
  The generated Support Dump File
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> New-HPOVSupportDump c:\temp appliance
-</pre><p>
+</pre>
 This command will save the Appliance support dump to C:\Temp, for Myappliance.domain.com Appliance Connection.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> New-HPOVSupportDump c:\temp appliance
-</pre><p>
+</pre>
 This command will save the Appliance support dump to C:\Temp, for all Appliance Connections.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> New-HPOVSupportDump c:\temp li ENC1-LI
-</pre><p>
+</pre>
 This command will save the Logical Interconnect ENC1-LI to C:\Temp.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVlogicalinterconnect ENC1-LI | New-HPOVSupportDump c:\temp
-</pre><p>
+</pre>
 Accepting the response from Get-HPOVLogicalInterconnect Cmdlet.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Get-HPOVlogicalinterconnect | New-HPOVSupportDump c:\temp
-</pre><p>
+</pre>
 Accepting the response from Get-HPOVLogicalInterconnect Cmdlet for all Logical Interconnects and creating support dumps for all.
+
+
 
 ### Related Links
 
@@ -105,14 +122,16 @@ Accepting the response from Get-HPOVLogicalInterconnect Cmdlet for all Logical I
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVSupportDump
 <p>
 Generate and download Support Dumps.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVSupportDump [-Location] &lt;Location&gt; [-Type] &lt;Type&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSupportDump [-Location] &lt;Location&gt; [-Type] &lt;Type&gt; [-LogicalInterconnect] &lt;LogicalInterconnect&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Support Dumps are required when an issue is encountered and HP Support requests one to be generated.  There are two different Support Dumps:
@@ -121,6 +140,7 @@ Support Dumps are required when an issue is encountered and HP Support requests 
 2.  Logical Interconnect
 
 The Appliance Support Dump contains important log files about the appliance, but excludes the Logical Interconnect logs.
+
 
 ### Parameters
 
@@ -145,35 +165,48 @@ Specify the Logical Interconnect URI or Object the Support Dump will be generate
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**Accepts pipeline input from Get-HPOVLogicalInterconnect only.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**The generated Support Dump File**_
-<p> 
+ 
  The generated Support Dump File
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> New-HPOVSupportDump c:\temp appliance
-</pre><p>
+</pre>
 This command will save the Appliance support dump to C:\Temp
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> New-HPOVSupportDump c:\temp li ENC1-LI
-</pre><p>
+</pre>
 This command will save the Logical Interconnect ENC1-LI to C:\Temp
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVlogicalinterconnect ENC1-LI | New-HPOVSupportDump c:\temp
-</pre><p>
+</pre>
 Accepting the response from Get-HPOVLogicalInterconnect CMDLET
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVlogicalinterconnect | % { New-HPOVSupportDump c:\temp li $_ }
-</pre><p>
+</pre>
 Accepting the response from Get-HPOVLogicalInterconnect CMDLET for all Logical Interconnects and creating support dumps for all.
+
+
 
 ### Related Links
 

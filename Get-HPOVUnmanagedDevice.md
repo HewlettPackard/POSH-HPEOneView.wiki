@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVUnmanagedDevice
 <p>
 Get Unmanaged Devices.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVUnmanagedDevice [-Name] &lt;String&gt;[ [-List] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HPE OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  This Cmdlet will retrieve all or a specified Unmanaged Device.  A report switch is provided to display the output in an easier to read format.
+
 
 ### Parameters
 
@@ -37,21 +40,32 @@ The name of the Unmanaged Device.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
-<p> Single Unmanaged Device resource object.
-<p> _**System.Collections.ArrayList &lt;HPOneView.UnmanagedResource&gt;**_
-<p> Multiple Unmanaged Device resource objects.
-<p>### Examples
+ Single Unmanaged Device resource object.
+
+ _**System.Collections.ArrayList &lt;HPOneView.UnmanagedResource&gt;**_
+ Multiple Unmanaged Device resource objects.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVUnmanagedDevice
-</pre><p>
+</pre>
 Get all unmanaged devices.
+
+
 
 ### Related Links
 
@@ -62,16 +76,19 @@ Get all unmanaged devices.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVUnmanagedDevice
 <p>
 Get Unmanaged Devices.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVUnmanagedDevice[ [-Name] &lt;Name&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HP OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  This cmdlet will retrieve all or a specified Unmanaged Device.  A report switch is provided to display the output in an easier to read format.
+
 
 ### Parameters
 
@@ -88,21 +105,32 @@ Display the Unmanaged Device(s) in a table format.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
-<p> Single Unmanaged Device resource object.
-<p> _**System.Array**_
-<p> Multiple Unmanaged Device resource objects.
-<p>### Examples
+ Single Unmanaged Device resource object.
+
+ _**System.Array**_
+ Multiple Unmanaged Device resource objects.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVUnmanagedDevice
-</pre><p>
+</pre>
 Get all unmanaged devices.
+
+
 
 ### Related Links
 

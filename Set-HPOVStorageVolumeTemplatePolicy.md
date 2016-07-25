@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVStorageVolumeTemplatePolicy
 <p>
 Set Storage Volume Template Global Policy
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVStorageVolumeTemplatePolicy [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVStorageVolumeTemplatePolicy[ [-Enable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVStorageVolumeTemplatePolicy[ [-Disable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 By default, Storage Volumes can be created without reference to a Storage Volume Template.  This Cmdlet will allow the administrator to change the global policy setting.  Use with caution, as this will prevent copying Server Profiles that contain attached Storage Volumes.
+
 
 ### Parameters
 
@@ -39,14 +42,22 @@ Switch to enable the policy
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Boolean**_
-<p> Returned boolean value after changing policy.
-<p>### Examples
+ Returned boolean value after changing policy.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVStorageVolumeTemplatePolicy
@@ -62,8 +73,10 @@ Appliance               Name                          Value
 MyAppliance.domain.com  StorageVolumeTemplateRequired false
 MyAppliance2.domain.com StorageVolumeTemplateRequired false
 
-</pre><p>
+</pre>
 Get the Storage Volume Template Global Policy setting, then disable it for all connected appliances.
+
+
 
 ### Related Links
 
@@ -79,18 +92,21 @@ Get the Storage Volume Template Global Policy setting, then disable it for all c
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVStorageVolumeTemplatePolicy
 <p>
 Set Storage Volume Template Global Policy
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVStorageVolumeTemplatePolicy [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVStorageVolumeTemplatePolicy [-Enable] &lt;Enable&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVStorageVolumeTemplatePolicy [-Disable] &lt;Disable&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 By default, Storage Volumes can be created without reference to a Storage Volume Template.  This cmdlet will allow the administrator to change the global policy setting.  Use with caution, as this will prevent copying Server Profiles that contain attached Storage Volumes.
+
 
 ### Parameters
 
@@ -106,22 +122,32 @@ Switch to disable the policy
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Boolean**_
-<p> Returned boolean value after changing policy.
-<p>### Examples
+ Returned boolean value after changing policy.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVStorageVolumeTemplatePolicy
 True
 
 PS C:\> Set-HPOVStorageVolumeTemplatePolicy -disable
-</pre><p>
+</pre>
 Get the Storage Volume Template Global Policy setting, then disable it.
+
+
 
 ### Related Links
 

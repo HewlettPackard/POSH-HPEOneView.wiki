@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Send-HPOVRequest
 <p>
 Sends a request to the management appliance
+
 ### SYNTAX
 <p>
 <pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-addHeader] &lt;Hashtable&gt; [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Receives the request input, properly constructs and formats the request header and body and sends the request to the management appliance.  This is the main Cmdlet that interacts with the appliance.
 
 The message body can contain valid JSON data, with the correct URI and accepted HTTP method accepted by the target resource manager.  Please see the on-appliance Resource Model for more information (https://[appliance_IP]/help/cic/en/content/images/api/.)
+
 
 ### Parameters
 
@@ -65,13 +68,18 @@ The uri that identifies the required resource on the appliance.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single object returned from appliance. If Async task, a Hashtable is returned with the following contents:
+ Single object returned from appliance. If Async task, a Hashtable is returned with the following contents:
  
      @{
          uri = TaskUri;
@@ -80,30 +88,38 @@ _**System.Management.Automation.PSCustomObject**_
          taskState = "New";
          resource = @{};
      }
-<p> _**System.Array**_
-<p> If collection of resources (.i.e. GET /rest/ethernet-networks)
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> If no resources are found, a PsCustomObject is returned that contains:
+
+ _**System.Array**_
+ If collection of resources (.i.e. GET /rest/ethernet-networks)
+
+ _**System.Management.Automation.PSCustomObject**_
+ If no resources are found, a PsCustomObject is returned that contains:
  
  	@{
  		statusCode = [int]HTTP Status Code;
  		statusMessage = [string]HTTP Status Message;
  		lastCall = [string]URI;
  	}
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Send-HPOVRequest "/rest/enclosures"
-</pre><p>
+</pre>
 Returns all the enclosure objects managed by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $e = Send-HPOVRequest "/rest/enclosures/SGH2X6J1" -Appliance MyAppliance.domain.com
 PS C:\> $e.name = "New Name"
 PS C:\> Send-HPOVRequest $e.uri "PUT" $e -Appliance MyAppliance.domain.com
 
-</pre><p>
+</pre>
 Updates the name of the enclosure object specified by the uri and Appliance Connection name.
+
+
 
 ### Related Links
 
@@ -113,18 +129,21 @@ Updates the name of the enclosure object specified by the uri and Appliance Conn
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Send-HPOVRequest
 <p>
 Sends a request to the management appliance
+
 ### SYNTAX
 <p>
 <pre><code>Send-HPOVRequest [-uri] &lt;uri&gt;[ [-method] &lt;method&gt;][ [-body] &lt;body&gt;][ [-start] &lt;start&gt;][ [-count] &lt;count&gt;][ [-addHeader] &lt;addHeader&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Receives the request input, properly constructs and formats the request header and body and sends the request to the management appliance.  This is the main cmdlet that interacts with the appliance.
 
 The message body can contain valid JSON data, with the correct URI and accepted HTTP method accepted by the target resource manager.  Please see the on-appliance Resource Model for more information (https://[appliance_IP]/help/cic/en/content/images/api/.)
+
 
 ### Parameters
 
@@ -167,15 +186,21 @@ Optional. If additional headers are needed/required than the defaults, include h
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Array**_
-<p> If collection of resources (.i.e. GET /rest/ethernet-networks)
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Single object returned from appliance
+ If collection of resources (.i.e. GET /rest/ethernet-networks)
+
+ _**System.Management.Automation.PSCustomObject**_
+ Single object returned from appliance
  
      If Async task, a Hashtable is returned with the following contents:
  
@@ -186,28 +211,35 @@ _**System.Array**_
              taskState = "New";
              resource = @{};
          }
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> If no resources are found, a PsCustomObject is returned that contains:
+
+ _**System.Management.Automation.PSCustomObject**_
+ If no resources are found, a PsCustomObject is returned that contains:
  
          @{
              statusCode = [int]HTTP Status Code;
              statusMessage = [string]HTTP Status Message;
              lastCall = [string]URI;
          }
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Send-HPOVRequest "/rest/enclosures"
-</pre><p>
+</pre>
 Returns all the enclosure objects managed by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $e = Send-HPOVRequest "/rest/enclosures/SGH2X6J1"
 PS C:\> $e.name = "New Name"
 PS C:\> Send-HPOVRequest $e.uri "PUT" $e
 
-</pre><p>
+</pre>
 Updates the name of the enclosure object specified by the uri.
+
+
 
 ### Related Links
 

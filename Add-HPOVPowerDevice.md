@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Add-HPOVPowerDevice
 <p>
 Import a power device.
+
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVPowerDevice [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt;[ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Import a power device (iPDU) to be managed by an HPE OneView appliance.
+
 
 ### Parameters
 
@@ -57,19 +60,29 @@ Administrator account of the target iPDU.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async Task resource to monitor progress.
-<p>### Examples
+ Async Task resource to monitor progress.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Add-HPOVPowerDevice ipdu24.example.com admin password -ApplianceConnection MyAppliance.example.com
-</pre><p>
+</pre>
 Add the iPDU to the appliance.
+
+
 
 ### Related Links
 
@@ -81,16 +94,19 @@ Add the iPDU to the appliance.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Add-HPOVPowerDevice
 <p>
 Import a power device.
+
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVPowerDevice [-hostname] &lt;hostname&gt; [-username] &lt;username&gt; [-password] &lt;password&gt;[ [-force] &lt;force&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Import a power device (iPDU)
+
 
 ### Parameters
 
@@ -116,19 +132,29 @@ OPTIONAL. Force the import of the server when currently managed by another OneVi
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Async Task resource to monitor progress.
-<p>### Examples
+ Async Task resource to monitor progress.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Add-HPOVPowerDevice ipdu24.example.com admin password
-</pre><p>
+</pre>
 Add the iPDU to the appliance.
+
+
 
 ### Related Links
 

@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVServerProfileConnectionList
 <p>
 Retrieve Server Profile Connections
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVServerProfileConnectionList [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a formatted list of server profile connection IDs, include hardware address, device mapping, and boot settings.
+
 
 ### Parameters
 
@@ -31,14 +34,22 @@ The name of the server profile resource to be returned.  All server profile reso
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Array**_
-<p> Formatted table of Server Profile Connections.
-<p>### Examples
+ Formatted table of Server Profile Connections.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVServerProfileConnectionList "test"
@@ -47,8 +58,10 @@ serverProfile   portId    cid networkType macAddress        wwpn             boo
 test            Flb 1:1-a   1 Ethernet    36:37:6B:90:00:08 1000378079e00011 Primary                  
 test            Flb 1:1-b   2 Ethernet    36:37:6B:90:00:06 1000378079e0000d Secondary                
     
-</pre><p>
+</pre>
 List Server Profile connections for Test.
+
+
 
 ### Related Links
 

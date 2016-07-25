@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVStoragePool
 <p>
 Retrieve Storage Pool resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVStoragePool [-Name] &lt;String&gt; [-StorageSystem] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of storage pools (i.e. CPG's) from discovered and managed storage systems.
+
 
 ### Parameters
 
@@ -39,19 +42,29 @@ The name or Storage System object of the specific storage system to return stora
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
-<p> Single Storage Pool resource
-<p> _**System.Array**_
-<p> Multiple Storage Pool resources
-<p> _**The matching storage pool resources.**_
-<p> 
+ Single Storage Pool resource
+
+ _**System.Array**_
+ Multiple Storage Pool resources
+
+ _**The matching storage pool resources.**_
+ 
  The matching storage pool resources.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVStoragePool
@@ -60,8 +73,9 @@ Status Name     Storage System    Storage Domain Drive Type RAID  Total         
 OK     FC_NO_DN ThreePAR7200-5706 NoDomain       FC         RAID5 1,048,576.00GB 22.13GB     1,048,553.88GB 
 OK     FC_NO_DN ThreePAR7200-2870 NoDomain       FC         RAID5 1,048,576.00GB 22.13GB     1,048,553.88GB 
 
-</pre><p>
+</pre>
 Get all available storage pools.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVStoragePool | format-list
@@ -90,28 +104,34 @@ Volumes          : 0
 Volume Templates : 0
 
 
-</pre><p>
+</pre>
 Get all available storage pools, display using Format-List to see extended information.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $myPool = Get-HPOVStoragePool -name "HP_CPG1"
-</pre><p>
+</pre>
 Return the storage pool resource(s) with the name "HP_CPG1"
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> $myPools = Get-HPOVStoragePool
-</pre><p>
+</pre>
 Return all the storage pool resources
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Get-HPOVStoragePool -StorageSystem "HP_3PAR_1"
-</pre><p>
+</pre>
 Returns all managed storage pool resources on the storage system "HP_3PAR_1"
+
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
 PS C:\> Get-HPOVStoragePool -poolName "HP_CPG1" -systemName "HP_3PAR_1"
-</pre><p>
+</pre>
 Returns the storage pool resource "HP_CPG1" on the storage system "HP_3PAR_1"
+
+
 
 ### Related Links
 
@@ -122,16 +142,19 @@ Returns the storage pool resource "HP_CPG1" on the storage system "HP_3PAR_1"
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVStoragePool
 <p>
 Retrieve Storage Pool resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVStoragePool[ [-poolName] &lt;poolName&gt;][ [-storageSystem] &lt;storageSystem&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of storage pools (i.e. CPG's) from discovered and managed storage systems.
+
 
 ### Parameters
 
@@ -153,19 +176,29 @@ This parameter is deprecated.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
-<p> Single Storage Pool resource
-<p> _**System.Array**_
-<p> Multiple Storage Pool resources
-<p> _**The matching storage pool resources.**_
-<p> 
+ Single Storage Pool resource
+
+ _**System.Array**_
+ Multiple Storage Pool resources
+
+ _**The matching storage pool resources.**_
+ 
  The matching storage pool resources.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVStoragePool
@@ -174,8 +207,9 @@ Status Name     Storage System    Storage Domain Drive Type RAID  Total         
 OK     FC_NO_DN ThreePAR7200-5706 NoDomain       FC         RAID5 1,048,576.00GB 22.13GB     1,048,553.88GB 
 OK     FC_NO_DN ThreePAR7200-2870 NoDomain       FC         RAID5 1,048,576.00GB 22.13GB     1,048,553.88GB 
 
-</pre><p>
+</pre>
 Get all available storage pools.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVStoragePool | format-list
@@ -204,28 +238,34 @@ Volumes          : 0
 Volume Templates : 0
 
 
-</pre><p>
+</pre>
 Get all available storage pools, display using Format-List to see extended information.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $myPool = Get-HPOVStoragePool -name "HP_CPG1"
-</pre><p>
+</pre>
 Return the storage pool resource(s) with the name "HP_CPG1"
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> $myPools = Get-HPOVStoragePool
-</pre><p>
+</pre>
 Return all the storage pool resources
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Get-HPOVStoragePool -StorageSystem "HP_3PAR_1"
-</pre><p>
+</pre>
 Returns all managed storage pool resources on the storage system "HP_3PAR_1"
+
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
 PS C:\> Get-HPOVStoragePool -poolName "HP_CPG1" -systemName "HP_3PAR_1"
-</pre><p>
+</pre>
 Returns the storage pool resource "HP_CPG1" on the storage system "HP_3PAR_1"
+
+
 
 ### Related Links
 

@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVServerPower
 <p>
 Set the power state of a server.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVServerPower [-Server] &lt;Object&gt; [-PowerState] &lt;String&gt; [-PowerControl] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 [Deprecated] Please note this Cmdlet is being deprecated for in favor of Start-HPOVServer, Stop-HPOVServer and Restart-HPOVServer Cmdlets.  Please update your scripts accordingly.
 
 Set the power state of the server using the virtual power button.
+
 
 ### Parameters
 
@@ -77,34 +80,48 @@ The server object, URI or Name, or can be a Server Profile object.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Server Hardware Name
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Server Hardware Resource
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Server Profile Resource
-<p>### Return Values
+ Server Hardware Name
+
+ _**System.Management.Automation.PSCustomObject**_
+ Server Hardware Resource
+
+ _**System.Management.Automation.PSCustomObject**_
+ Server Profile Resource
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task that tracks the power state change
-<p>### Examples
+ Async task that tracks the power state change
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVServer "Encl1, Bay 1" | Set-HPOVServerPower | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Power on the specific server device by passing the Server Object via pipeline to Set-HPOVServerPower.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVServer "Encl1, Bay 1" | Set-HPOVServerPower -powerState off -powerControl PressAndHold
-</pre><p>
+</pre>
 Power off the specific server device by passing the Server Object via pipeline to Set-HPOVServerPower.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $task = Get-HPOVServerProfile "Profile1" -ApplianceConnection "MyAppliance.domain.com" | Set-HPOVServerPower -powerState On -powerControl MomentaryPress
-</pre><p>
+</pre>
 Power on the specific server hardware by using the Server Profile object.
+
+
 
 ### Related Links
 
@@ -115,16 +132,19 @@ Power on the specific server hardware by using the Server Profile object.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVServerPower
 <p>
 Set the power state of a server.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVServerPower [-server] &lt;server&gt;[ [-powerState] &lt;powerState&gt;][ [-powerControl] &lt;powerControl&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Set the power state of the server using the virtual power button.
+
 
 ### Parameters
 
@@ -165,32 +185,45 @@ Off           Off        Reset              Exception: cannot achieve desired po
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Server Hardware Name<p> _**System.Management.Automation.PSCustomObject**_
-<p> Server Hardware Resource<p>### Return Values
+ Server Hardware Name
+ _**System.Management.Automation.PSCustomObject**_
+ Server Hardware Resource
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task that tracks the power state change
-<p>### Examples
+ Async task that tracks the power state change
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVServer "Encl1, Bay 1" | Set-HPOVServerPower
-</pre><p>
+</pre>
 Power on the specific server device by passing the Server Object via pipeline to Set-HPOVServerPower.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVServer "Encl1, Bay 1" | Set-HPOVServerPower -powerState off -powerControl PressAndHold
-</pre><p>
+</pre>
 Power off the specific server device by passing the Server Object via pipeline to Set-HPOVServerPower.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $pro = Get-HPOVProfile "Profile1"
 PS C:\> Set-HPOVServerPower -serverUri $pro.configuration.assignedToServerUri -powerState On -powerControl MomentaryPress
 
-</pre><p>
+</pre>
 Power on the specific server hardware by using the Server Profiles assignedToServerUri property.
+
+
 
 ### Related Links
 

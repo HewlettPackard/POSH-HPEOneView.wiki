@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVCustomBaseline
 <p>
 Create Custom Baseline from Hotfixes and Source Baseline.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVCustomBaseline [-SourceBaseline] &lt;Object&gt; [-Hotfixes] &lt;Array&gt; [-BaselineName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HPE ProLiant Hotfixes are released out of the main SPP release cycle.  Administrators can use HPSUM external to HPE OneView to create a custom baseline, but then need to upload to the appliance.  Hotfixes can be directly uploaded to an HPE OneView 2.0 Appliance, with the ability to create a Custom Baseline by using a source Baseline (which must exist in the Baseline Repository) and specified Hotfix(s).
+
 
 ### Parameters
 
@@ -45,22 +48,32 @@ An existing Baseline within the HPE OneView Baseline Repository.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
-<p> Source HPE OneView Baseline from Get-HPOVBaseline
-<p>### Return Values
+ Source HPE OneView Baseline from Get-HPOVBaseline
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> The progress of in-progress or completion result.
-<p>### Examples
+ The progress of in-progress or completion result.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> cp111111.exe,cp222222.scexe,cp333333.exe,cp444444.scexe | % { Add-HPOVBaseline $_ }
 PS C:\> Get-HPOVBaseline -BaselineName 'MyBaseline' | New-HPOVCustomBaseline -Hotfixes cp111111.exe,cp222222.scexe,cp333333.exe,cp444444.scexe -BaselineName 'MyNewBaseline_20160222'
 
-</pre><p>
+</pre>
 Upload hotfixes to appliance, then create a new custom baseline from the 'MyBaseline' baseline.
+
+
 
 ### Related Links
 

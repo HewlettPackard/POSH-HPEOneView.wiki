@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVVersion
 <p>
 Display library component versions.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVVersion [-ApplianceConnection] &lt;Object&gt;[ [-ApplianceVer] &lt;SwitchParameter&gt;][ [-CheckOnline] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVVersion[ [-CheckOnline] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Display either the HPE OneView PowerShell library or appliance version.  Displaying the Appliance version will provide the Major, Minor, full version, and X-API Version information.
+
 
 ### Parameters
 
@@ -38,19 +41,28 @@ Check the GitHub repository for an updated version of the library.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The HPE OneView PowerShell Library or Appliance version information.
-<p>### Examples
+ The HPE OneView PowerShell Library or Appliance version information.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVVersion
-</pre><p>
+</pre>
 Get the HPE OneView PowerShell library version
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVVersion -ApplianceVer
@@ -61,8 +73,9 @@ Appliance Minor Version    : 20
 Appliance Version Info     : 1.20.05-0201918
 Appliance X-API Version    : 120
 
-</pre><p>
+</pre>
 Get the HPE OneView PowerShell library, Appliance and X-API version information
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVVersion -CheckOnline
@@ -76,8 +89,10 @@ you want to download the current version of the HPE OneView POSH Library (will o
 download)?
 [Y] Yes  [N] No  [?] Help (default is "Y"):
 
-</pre><p>
+</pre>
 Display the installed library version, and check for availability of an updated version online. If an updated version is found, the Cmdlet will prompt if the user would like to download it now. If so, browser window will be opened to current version to download.
+
+
 
 ### Related Links
 
@@ -88,16 +103,19 @@ Display the installed library version, and check for availability of an updated 
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVVersion
 <p>
 Display library component versions.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVVersion[ [-ApplianceVer] &lt;ApplianceVer&gt;][ [-CheckOnline] &lt;CheckOnline&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Display either the HP OneView PowerShell library or appliance version.  Displaying the Appliance version will provide the Major, Minor, full version, and X-API Version information.
+
 
 ### Parameters
 
@@ -114,19 +132,28 @@ Check the GitHub repository for an updated version of the library.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The HP OneView PowerShell Library or Appliance version information.
-<p>### Examples
+ The HP OneView PowerShell Library or Appliance version information.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVVersion
-</pre><p>
+</pre>
 Get the HP OneView PowerShell library version
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVVersion -appliance
@@ -137,8 +164,9 @@ Appliance Minor Version    : 20
 Appliance Version Info     : 1.20.05-0201918
 Appliance X-API Version    : 120
 
-</pre><p>
+</pre>
 Get the HP OneView PowerShell library, Appliance and X-API version information
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVVersion -CheckOnline
@@ -152,8 +180,10 @@ you want to download the current version of the HP OneView POSH Library (will op
 download)?
 [Y] Yes  [N] No  [?] Help (default is "Y"):
 
-</pre><p>
+</pre>
 Display the installed library version, and check for availability of an updated version online. If an updated version is found, the CMDLET will prompt if the user would like to download it now. If so, browser window will be opened to current version to download.
+
+
 
 ### Related Links
 

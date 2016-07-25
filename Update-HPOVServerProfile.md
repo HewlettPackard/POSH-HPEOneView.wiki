@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Update-HPOVServerProfile
 <p>
 Update Server Profile from Template
+
 ### SYNTAX
 <p>
 <pre><code>Update-HPOVServerProfile [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will perform the 'Update from Server Profile Template' operation on 1 or more Server Profile resources.  If a Server Profile is already in a 'Compliant' state, then no action will be taken.
+
 
 ### Parameters
 
@@ -47,29 +50,42 @@ The Name or Resource Object of the specific Server Profile to update.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
-<p> Single Server Profile
-<p> _**System.CollectionsArrayList &lt;HPOneView.ServerProfile&gt;**_
-<p> Multiple Server Profiles
-<p>### Return Values
+ Single Server Profile
+
+ _**System.CollectionsArrayList &lt;HPOneView.ServerProfile&gt;**_
+ Multiple Server Profiles
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.Task {System.Management.Automation.PSCustomObject}**_
-<p> Async update task.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.Task&gt;**_
-<p> Multiple Async update tasks.
-<p>### Examples
+ Async update task.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.Task&gt;**_
+ Multiple Async update tasks.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVServerProfile 'My Profile 1' | Update-HPOVServerProfile
-</pre><p>
+</pre>
 Get all storage system resource objects managed by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVServerProfile | Update-HPOVStoraHPOVServerProfilegeSystem
-</pre><p>
+</pre>
 Get all Server Profile resources and perform the Update from Server Profile Template action.
+
+
 
 ### Related Links
 

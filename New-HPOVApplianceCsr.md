@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVApplianceCsr
 <p>
 Generate appliance CSR
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVApplianceCsr [-Country] &lt;String&gt; [-State] &lt;String&gt; [-City] &lt;String&gt; [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [-OrganizationalUnit] &lt;String&gt; [-AlternativeName] &lt;String&gt; [-ContactName] &lt;String&gt; [-Email] &lt;String&gt; [-Surname] &lt;String&gt; [-GivenName] &lt;String&gt; [-Initials] &lt;String&gt; [-DNQualifier] &lt;String&gt; [-ChallengePassword] &lt;String&gt; [-UnstructuredName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will create the CSR for an given appliance, to then be submitted to a CA.
+
 
 ### Parameters
 
@@ -117,14 +120,22 @@ Defined by the certificate authority, and may contain up to 64 characters.  Cons
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Object that contains the base64data property, which can then be written to a file or submitted to CA.
-<p>### Examples
+ Object that contains the base64data property, which can then be written to a file or submitted to CA.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $CSR = @{
@@ -139,8 +150,10 @@ PS C:\> $CSR = @{
 PS C:\> $request = New-HPOVApplianceCsr @CSR -ApplianceConnection Appliance.domain.com
 PS C:\> Set-Content -path C:\dir\hpov.csr -value $request.base64Data -Force
 
-</pre><p>
+</pre>
 Create a CSR request to submit to CA.
+
+
 
 ### Related Links
 
@@ -154,16 +167,19 @@ Create a CSR request to submit to CA.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVApplianceCsr
 <p>
 Generate appliance CSR
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVApplianceCsr [-Country] &lt;Country&gt; [-State] &lt;State&gt;[ [-City] &lt;City&gt;] [-Organization] &lt;Organization&gt; [-CommonName] &lt;CommonName&gt;[ [-OrganizationalUnit] &lt;OrganizationalUnit&gt;][ [-AlternativeName] &lt;AlternativeName&gt;][ [-ContactName] &lt;ContactName&gt;][ [-Email] &lt;Email&gt;][ [-Surname] &lt;Surname&gt;][ [-GivenName] &lt;GivenName&gt;][ [-Initials] &lt;Initials&gt;][ [-DNQualifier] &lt;DNQualifier&gt;][ [-ChallengePassword] &lt;ChallengePassword&gt;][ [-UnstructuredName] &lt;UnstructuredName&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will create the CSR for an given appliance, to then be submitted to a CA.
+
 
 ### Parameters
 
@@ -259,14 +275,22 @@ Defined by the certificate authority, and may contain up to 64 characters.  Cons
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Object that contains the base64data property, which can then be written to a file or submitted to CA.
-<p>### Examples
+ Object that contains the base64data property, which can then be written to a file or submitted to CA.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $CSR = @{
@@ -281,8 +305,10 @@ PS C:\> $CSR = @{
 PS C:\> $request = New-HPOVApplianceCsr  @CSR
 PS C:\> Set-Content -path C:\dir\hpov.csr -value $request.base64Data -Force
 
-</pre><p>
+</pre>
 Create a CSR request to submit to CA.
+
+
 
 ### Related Links
 

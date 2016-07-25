@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVAuditLogArchive
 <p>
 Download appliance audit log.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVAuditLogArchive [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to download the on appliance audit log.
+
 
 ### Parameters
 
@@ -27,20 +30,30 @@ The full path to where the audit log will be saved to.  If omitted, current dire
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**The generated audit log File**_
-<p> 
+ 
  The generated audit log File
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVAuditLogArchive c:\temp
-</pre><p>
+</pre>
 Save the Appliance audit log archive to C:\Temp
+
+
 
 ### Related Links
 

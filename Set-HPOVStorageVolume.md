@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVStorageVolume
 <p>
 Modify an existing Storage Volume resource.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVStorageVolume [-SourceVolume] &lt;Object&gt; [-VolumeName] &lt;String&gt; [-SnapShotStoragePool] &lt;Object&gt; [-Capacity] &lt;Int64&gt; [-Shared] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will help modify an existing Storage Volume resource.  Only the Volume Name, Description, Capcity, volume shared state and permenance can be modified.
+
 
 ### Parameters
 
@@ -63,22 +66,33 @@ Updated Storage Volume Name.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Storage Pool Name or URI
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Storage Pool resource object
-<p>### Return Values
+ Storage Pool Name or URI
+
+ _**System.Management.Automation.PSCustomObject**_
+ Storage Pool resource object
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async create task
-<p>### Examples
+ Async create task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVStorageVolume -sourceVolume ProdVol1 -Size 160
-</pre><p>
+</pre>
 Update 'ProdVol1' volume size to 160GB.
+
+
 
 ### Related Links
 
@@ -97,16 +111,19 @@ Update 'ProdVol1' volume size to 160GB.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVStorageVolume
 <p>
 Modify an existing Storage Volume resource.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVStorageVolume [-sourceVolume] &lt;sourceVolume&gt;[ [-volumeName] &lt;volumeName&gt;][ [-description] &lt;description&gt;][ [-capacity] &lt;capacity&gt;][ [-shared] &lt;shared&gt;][ [-Permanent] &lt;Permanent&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will help modify an existing Storage Volume resource.  Only the Volume Name, Description, Capcity, volume shared state and permenance can be modified.
+
 
 ### Parameters
 
@@ -148,20 +165,31 @@ If present, indicates that the volume will persist when the profile using this v
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Storage Pool Name or URI<p> _**System.Management.Automation.PSCustomObject**_
-<p> Storage Pool resource object<p>### Return Values
+ Storage Pool Name or URI
+ _**System.Management.Automation.PSCustomObject**_
+ Storage Pool resource object
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async create task
-<p>### Examples
+ Async create task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVStorageVolume -sourceVolume ProdVol1 -Size 160
-</pre><p>
+</pre>
 Update 'ProdVol1' volume size to 160GB.
+
+
 
 ### Related Links
 

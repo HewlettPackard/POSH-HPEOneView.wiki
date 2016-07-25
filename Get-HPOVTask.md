@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVTask
 <p>
 Retrieve Task resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVTask [-TaskName] &lt;String&gt; [-Resource] &lt;Object&gt; [-State] &lt;String&gt; [-Count] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVTask [-TaskName] &lt;String&gt; [-ResourceCategory] &lt;String&gt; [-State] &lt;String&gt; [-Count] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of task resources which have the specified name and/or state.  The returned data will include the task name, owner, state and status.
+
 
 ### Parameters
 
@@ -83,37 +86,52 @@ The name of the task resource to be returned.  All names will match if omitted.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String **_
-<p> Resource Name or URI
-<p> _**System.Management.Automation.PSCustomObject **_
-<p> Resource Object to retrieve task resources of.
-<p>### Return Values
+ Resource Name or URI
+
+ _**System.Management.Automation.PSCustomObject **_
+ Resource Object to retrieve task resources of.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Single Task resource.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> Multiple Task resources or formatted table list of tasks.
-<p> _**The matching task resources.**_
-<p> 
+ Single Task resource.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ Multiple Task resources or formatted table list of tasks.
+
+ _**The matching task resources.**_
+ 
  The matching task resources.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $tasks = Get-HPOVTask -state Error
-</pre><p>
+</pre>
 Return all the tasks with a taskState='Error'
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVServerProfile "Server 1" | Get-HPOVTask -State Completed
-</pre><p>
+</pre>
 Return completed (successful) tasks associated with the 'Server 1' Server Profile.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVTask -count 10
-</pre><p>
+</pre>
 Display the 10 most recent tasks from the specified appliance connection.
+
+
 
 ### Related Links
 
@@ -125,17 +143,20 @@ Display the 10 most recent tasks from the specified appliance connection.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVTask
 <p>
 Retrieve Task resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVTask[ [-TaskName] &lt;TaskName&gt;][ [-Resource] &lt;Resource&gt;][ [-State] &lt;State&gt;][ [-Count] &lt;Count&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVTask[ [-TaskName] &lt;TaskName&gt;][ [-ResourceCategory] &lt;ResourceCategory&gt;][ [-State] &lt;State&gt;][ [-Count] &lt;Count&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of task resources which have the specified name and/or state.  The returned data will include the task name, owner, state and status.
+
 
 ### Parameters
 
@@ -201,35 +222,50 @@ Deprecated. Display task resources in a formatted table.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String **_
-<p> Resource Name or URI<p> _**System.Management.Automation.PSCustomObject **_
-<p> Resource Object to retrieve task resources of.<p>### Return Values
+ Resource Name or URI
+ _**System.Management.Automation.PSCustomObject **_
+ Resource Object to retrieve task resources of.
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Single Task resource.
-<p> _**System.Array**_
-<p> Multiple Task resources or formatted table list of tasks.
-<p> _**The matching task resources.**_
-<p> 
+ Single Task resource.
+
+ _**System.Array**_
+ Multiple Task resources or formatted table list of tasks.
+
+ _**The matching task resources.**_
+ 
  The matching task resources.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $tasks = Get-HPOVTask -state Error
-</pre><p>
+</pre>
 Return all the tasks with a taskState='Error'
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVProfile "Server 1" | Get-HPOVTask -State Completed
-</pre><p>
+</pre>
 Return completed (successful) tasks associated with the 'Server 1' Server Profile.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVTask -count 10
-</pre><p>
+</pre>
 Display the 10 most recent tasks.
+
+
 
 ### Related Links
 

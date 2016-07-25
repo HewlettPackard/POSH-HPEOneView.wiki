@@ -3,19 +3,22 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Install-HPOVUpdate
 <p>
 Install or stage an appliance update.
+
 ### SYNTAX
 <p>
 <pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [-Eula] &lt;String&gt;[ [-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Install-HPOVUpdate [-File] &lt;String&gt;[ [-Stage] &lt;SwitchParameter&gt;][ [-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Install-HPOVUpdate [-Eula] &lt;String&gt;[ [-InstallNow] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Install-HPOVUpdate[ [-ListPending] &lt;SwitchParameter&gt;][ [-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 The Install-HPOVUpdate installs an appliance update package to upgrade the platform to the specified version.  Use the -Stage switch to stage an update on the appliance.
+
 
 ### Parameters
 
@@ -72,38 +75,52 @@ Used to upload update to appliance and not apply update.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**Write-Progress**_
-<p> Will display a progress bar indicating the Appliance Update status.
-<p> _**System.Array (System.Management.Automation.PSCustomObject)**_
-<p> When performing stage and install (no switch options provided), the return will include the uploaded patch information from the appliance, and the completed upgrade message.
-<p>### Examples
+ Will display a progress bar indicating the Appliance Update status.
+
+ _**System.Array (System.Management.Automation.PSCustomObject)**_
+ When performing stage and install (no switch options provided), the return will include the uploaded patch information from the appliance, and the completed upgrade message.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Install-HPOVUpdate -file C:\Path\update.bin
-</pre><p>
+</pre>
 Install the Update.bin package to the appliance.  User will be prompted to accept the upgrade EULA, and if a reboot is required also be prompted to confirm.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage -DisplayReleaseNotes
-</pre><p>
+</pre>
 Stage the update on the appliance, and display the Release Notes to the PowerShell console.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage
 PS C:\> Install-HPOVUpdate -EULA Accept -InstallNow 
 
-</pre><p>
+</pre>
 Stage the Update.bin package to the appliance. After update has been staged, install the update now on specified appliance.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Install-HPOVUpdate -ListPending -DisplayReleaseNotes
-</pre><p>
+</pre>
 List a pending, staged updates on the appliance, then display the Release Notes to the PowerShell console.
+
+
 
 ### Related Links
 
@@ -114,19 +131,22 @@ List a pending, staged updates on the appliance, then display the Release Notes 
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Install-HPOVUpdate
 <p>
 Install or stage an appliance update.
+
 ### SYNTAX
 <p>
 <pre><code>Install-HPOVUpdate [-File] &lt;File&gt;[ [-Eula] &lt;Eula&gt;][ [-DisplayReleaseNotes] &lt;DisplayReleaseNotes&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Install-HPOVUpdate [-File] &lt;File&gt;[ [-DisplayReleaseNotes] &lt;DisplayReleaseNotes&gt;] [-Stage] &lt;Stage&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Install-HPOVUpdate[ [-Eula] &lt;Eula&gt;] [-InstallNow] &lt;InstallNow&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Install-HPOVUpdate[ [-DisplayReleaseNotes] &lt;DisplayReleaseNotes&gt;] [-ListPending] &lt;ListPending&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 The Install-HPOVUpdate installs an appliance update package to upgrade the platform to the specified version.  Use the -Stage switch to stage an update on the appliance.
+
 
 ### Parameters
 
@@ -174,38 +194,52 @@ List any pending updates on the appliance that might have been staged.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**Write-Progress**_
-<p> Will display a progress bar indicating the Appliance Update status.
-<p> _**System.Array (System.Management.Automation.PSCustomObject)**_
-<p> When performing stage and install (no switch options provided), the return will include the uploaded patch information from the appliance, and the completed upgrade message.
-<p>### Examples
+ Will display a progress bar indicating the Appliance Update status.
+
+ _**System.Array (System.Management.Automation.PSCustomObject)**_
+ When performing stage and install (no switch options provided), the return will include the uploaded patch information from the appliance, and the completed upgrade message.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Install-HPOVUpdate -file C:\Path\update.bin
-</pre><p>
+</pre>
 Install the Update.bin package to the appliance.  User will be prompted to accept the upgrade EULA, and if a reboot is required also be prompted to confirm.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage -DisplayReleaseNotes
-</pre><p>
+</pre>
 Stage the update on the appliance, and display the Release Notes to the PowerShell console.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage
 PS C:\> Install-HPOVUpdate -EULA Accept -InstallNow
 
-</pre><p>
+</pre>
 Stage the Update.bin package to the appliance. After update has been staged, install the update now.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Install-HPOVUpdate -ListPending -DisplayReleaseNotes
-</pre><p>
+</pre>
 List a pending, staged updates on the appliance, then display the Release Notes to the PowerShell console.
+
+
 
 ### Related Links
 

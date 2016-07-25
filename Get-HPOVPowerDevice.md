@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVPowerDevice
 <p>
 Retrieve Power Device (iPDU) resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVPowerDevice [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of power device resources which have the specified name, and display the information about the power device.
+
 
 ### Parameters
 
@@ -32,26 +35,38 @@ The name of the power device resource to be returned.  All power device resource
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.PowerDeliveryDevice [System.Management.Automation.PSCustomObject]**_
-<p> The matching power device resources.
-<p> _**System.Array**_
-<p> The matching power device resources.
-<p>### Examples
+ The matching power device resources.
+
+ _**System.Array**_
+ The matching power device resources.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $powerDevices = Get-HPOVPowerDevice
-</pre><p>
+</pre>
 Return all the power devices managed by this appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $powerDeviceA = Get-HPOVPowerDevice "iPDU_A"
-</pre><p>
+</pre>
 Return the power device resource with name "iPDU_A".
+
+
 
 ### Related Links
 
@@ -62,16 +77,19 @@ Return the power device resource with name "iPDU_A".
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVPowerDevice
 <p>
 Retrieve Power Device (iPDU) resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVPowerDevice[ [-name] &lt;name&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of power device resources which have the specified name, and display the information about the power device.
+
 
 ### Parameters
 
@@ -82,24 +100,35 @@ The name of the power device resource to be returned.  All power device resource
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Array**_
-<p> The matching power device resources.
-<p>### Examples
+ The matching power device resources.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $powerDevices = Get-HPOVPowerDevice
-</pre><p>
+</pre>
 Return all the power devices managed by this appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $powerDeviceA = Get-HPOVPowerDevice "iPDU_A"
-</pre><p>
+</pre>
 Return the power device resource with name "iPDU_A".
+
+
 
 ### Related Links
 

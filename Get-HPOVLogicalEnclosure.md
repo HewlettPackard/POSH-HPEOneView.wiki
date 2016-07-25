@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVLogicalEnclosure
 <p>
 Retrieve Logical Enclosure resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVLogicalEnclosure [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of Logical Enclosure resources, or a single Logical Enclosure with the specified name.
+
 
 ### Parameters
 
@@ -31,28 +34,40 @@ The name of the Logical Enclosure resource to be returned.  All Logical Enclosur
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
-<p> Single Enclosure Group
-<p> _**System.Collections.ArrayList &lt;HPOneView.EnclosureGroup&gt;**_
-<p> Multiple Enclosure Groups
+ Single Enclosure Group
+
+ _**System.Collections.ArrayList &lt;HPOneView.EnclosureGroup&gt;**_
+ Multiple Enclosure Groups
                          
  The matching enclosure group resources.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVLogicalEnclosure
-</pre><p>
+</pre>
 Return all the Logical Enclosure resources managed by all appliances.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $LogicalEnclosures = Get-HPOVLogicalEnclosure
-</pre><p>
+</pre>
 Return all found Logical Enclosure resources on MyAppliance.domain.com appliance.
+
+
 
 ### Related Links
 

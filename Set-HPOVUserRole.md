@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVUserRole
 <p>
 Assign or change roles for an existing user.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVUserRole [-Name] &lt;Object&gt; [-Roles] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Changes current roles of a user with a given set of roles. It is not possible to modify roles of the built-in administrator, or your own user account.
+
 
 ### Parameters
 
@@ -46,20 +49,30 @@ Array of roles for the user. May include one of more of:
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**Updated user account with new role(s).**_
-<p> 
+ 
  Updated user account with new role(s).
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVUserRole -user Sally -roleName "Server Administrator"
-</pre><p>
+</pre>
 Set the Server Administrator role for Sally's user account.
+
+
 
 ### Related Links
 
@@ -71,16 +84,19 @@ Set the Server Administrator role for Sally's user account.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVUserRole
 <p>
 Assign or change roles for an existing user.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVUserRole [-userName] &lt;userName&gt; [-roles] &lt;roles&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Changes current roles of a user with a given set of roles. It is not possible to modify roles of the built-in administrator, or your own user account.
+
 
 ### Parameters
 
@@ -103,20 +119,30 @@ Array of roles for the user. May include one of more of:
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**Updated user account with new role(s).**_
-<p> 
+ 
  Updated user account with new role(s).
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVUserRole -user Sally -roleName "Server Administrator"
-</pre><p>
+</pre>
 Set the Server Administrator role for Sally's user account.
+
+
 
 ### Related Links
 

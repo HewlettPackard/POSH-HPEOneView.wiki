@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVStorageSystem
 <p>
 Remove a Storage System
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVStorageSystem [-StorageSystem] &lt;Object&gt;[ [-force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVStorageSystem [-ApplianceConnection] &lt;Object&gt;[ [-force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will assist with removing a discovered and managed storage system from the appliance.
+
 
 ### Parameters
 
@@ -48,29 +51,42 @@ Switch to force removal of a storage system the appliance can no longer communic
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Storage System Name or URI
-<p> _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
-<p> Storage System resource object
-<p> _**System.Array &lt;HPOneView.Storage.System&gt;**_
-<p> Collections of Storage System resource objects
-<p>### Return Values
+ Storage System Name or URI
+
+ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
+ Storage System resource object
+
+ _**System.Array &lt;HPOneView.Storage.System&gt;**_
+ Collections of Storage System resource objects
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async Task resource.
-<p>### Examples
+ Async Task resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVStorageSystem HP3PAR_2 | Remove-HPOVStorageSystem
-</pre><p>
+</pre>
 Remove 'HP3PAR_2' storage system from the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVStorageSystem | Remove-HPOVStorageSystem
-</pre><p>
+</pre>
 Remove all storage systems from the appliance.
+
+
 
 ### Related Links
 
@@ -87,16 +103,19 @@ Remove all storage systems from the appliance.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVStorageSystem
 <p>
 Remove a Storage System
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVStorageSystem [-storageSystem] &lt;storageSystem&gt;[ [-force] &lt;force&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will assist with removing a discovered and managed storage system from the appliance.
+
 
 ### Parameters
 
@@ -122,21 +141,33 @@ OPTIONAL. Switch to force removal of a storage system the appliance can no longe
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Storage System Name or URI<p> _**System.Management.Automation.PSCustomObject**_
-<p> Storage System resource object<p> _**System.Array**_
-<p> Collections of Storage System resource objects<p>### Return Values
+ Storage System Name or URI
+ _**System.Management.Automation.PSCustomObject**_
+ Storage System resource object
+ _**System.Array**_
+ Collections of Storage System resource objects
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Async Task
-<p>### Examples
+ Async Task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVStorageSystem HP3PAR_2
-</pre><p>
+</pre>
 Remove 'HP3PAR_2' storage system from the appliance.
+
+
 
 ### Related Links
 

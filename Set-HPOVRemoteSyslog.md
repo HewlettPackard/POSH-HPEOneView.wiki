@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVRemoteSyslog
 <p>
 Configure remote syslog.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVRemoteSyslog [-Destination] &lt;IPAddress&gt; [-Port] &lt;Int32&gt;[ [-SendTestMessage] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 The remoteSyslog API provides the ability to configure remote logging on devices managed by OneView.  This Cmdlet handles setting or updating the remote syslog configuration.  Only a single destination can be set.  When configured, the HPE OneView appliance will deploy the SysLog settings to managed resources automatically.
+
 
 ### Parameters
 
@@ -43,23 +46,34 @@ Use to generate a syslog test message after the managed endpoint has finished co
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource {System.Management.Automation.PSCustomObject}**_
-<p> 
+ 
  If successful, returns Appliance Async Task object to monitor.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> 
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ 
  Collection of Appliance Async Task objects to monitor.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVRemoteSyslog -Destination 10.150.20.1 -SendTestMessage | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Set the remote syslog to the provided destination, using the default destination TCP port, and send a test message for all connected appliances.
+
+
 
 ### Related Links
 

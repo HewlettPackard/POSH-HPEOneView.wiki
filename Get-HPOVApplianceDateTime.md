@@ -2,13 +2,15 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVApplianceDateTime
 <p>
 Get Appliance Date/Time Configuration.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVApplianceDateTime [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This CMDLET displays the appliance or connected appliancces Date and Time configuration.  Part of this is the actual Date and Time of the appliance, Time Zone, NTP Servers, NTP polling, and Locale.
@@ -16,6 +18,7 @@ This CMDLET displays the appliance or connected appliancces Date and Time config
 When queriying a Virtual Machine Appliance and the NTPServers property or field is Null, the appliance will retrieve its Date and Time from the Hypervisor Host.
 
 When queriying a Synergy Composer appliance and the NTPServers property or field is Null, the appliance will retrieve its Date and Time from the System ROM.
+
 
 ### Parameters
 
@@ -30,14 +33,22 @@ Default Value: ${Global:ConnectSessions} | ? Default
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Date/Time object.
-<p>### Examples
+ Date/Time object.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVApplianceDateTime
@@ -46,8 +57,10 @@ Appliance        Time                 Time Zone NTP Servers           NTP Pollin
 hpov1.domain.com 2/11/2016 2:12:46 PM UTC       {10.55.1.1,10.54.1.1}
 hpov2.domain.com 2/11/2016 2:12:45 PM UTC       {}
 
-</pre><p>
+</pre>
 This example passes in updated values to set for the appliance networking configuration.
+
+
 
 ### Related Links
 

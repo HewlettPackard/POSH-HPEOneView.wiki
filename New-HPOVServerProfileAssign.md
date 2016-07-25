@@ -2,17 +2,20 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVServerProfileAssign
 <p>
 Unassign or Reassign an existing Server Profile.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVServerProfileAssign [-ServerProfile] &lt;Object&gt; [-Server] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileAssign [-ServerProfile] &lt;Object&gt;[ [-Unassigned] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet is used to unassign or reassign an existing HPE OneView Server Profile.  The destination Server and its Server Hardware Type does not need to match the original Server Hardware Type defined in the Server Profile.  The Server Profile will be updated accordingly.
+
 
 ### Parameters
 
@@ -43,15 +46,23 @@ Siwtch parameter to unassign a Server Profile.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Server Profile resource object from Get-HPOVServerProfile.
-<p>### Return Values
+ Server Profile resource object from Get-HPOVServerProfile.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
-<p>### Examples
+ If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVServerProfile 'Profile 1' | New-HPOVServerProfileAssign -Server 'Encl1, Bay 10' | Wait-HPOVTaskComplete
@@ -60,13 +71,16 @@ Get 'Profile 1' Server Profile and assign it to 'Encl1, Bay 10', then wait for t
 PS C:\> $BayID = 1
 PS C:\> 1..10 | % { Get-HPOVServerProfile "Profile $_" | New-HPOVServerProfileAssign -Server "Encl1, Bay $BayID"; $BayID++ }
 
-</pre><p>
+</pre>
 Get a number of Server Profiles and assign them to the sequential server devices.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVServerProfile 'Profile 1' | New-HPOVServerProfileAssign -unassign | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Get 'Profile 1' Server Profile and unassign it, then wait for the async task to complete.
+
+
 
 ### Related Links
 

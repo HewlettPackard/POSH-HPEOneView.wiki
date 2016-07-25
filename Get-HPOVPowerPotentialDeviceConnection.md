@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVPowerPotentialDeviceConnection
 <p>
 Retrieve Power Device (mPDU/Rack PDU) Potentail Connections
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVPowerPotentialDeviceConnection [-PowerDevice] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of potential managed and unmanaged device power connections for the provided power device resoruce.  The returned value(s) will include the potential power connections that can be manually associated when not using iPDU devices.
+
 
 ### Parameters
 
@@ -33,25 +36,36 @@ The name of the power device resource.  Can provide Name, URI or Object.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Potential managed/unmanaged device Power Delivery Device connection object.
-<p>### Return Values
+ Potential managed/unmanaged device Power Delivery Device connection object.
+
+
+
+### Return Values
 
 _**System.Collections.ArrayList**_
-<p> Collection of matching potential power device connection objects.
-<p>### Examples
+ Collection of matching potential power device connection objects.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVPowerDevice "iPDU_A" | Get-HPOVPowerPotentialDeviceConnection
-</pre><p>
+</pre>
 Return the potential power device connections for the "iPDU_A" power delivery device.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVPowerPotentialDeviceConnection "iPDU_A"
-</pre><p>
+</pre>
 Return the potential power device connections for the "iPDU_A" power delivery device.
+
+
 
 ### Related Links
 
@@ -63,16 +77,19 @@ Return the potential power device connections for the "iPDU_A" power delivery de
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVPowerPotentialDeviceConnection
 <p>
 Retrieve Power Device (mPDU/Rack PDU) Potentail Connections
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVPowerPotentialDeviceConnection [-powerDevice] &lt;powerDevice&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of potential managed and unmanaged device power connections for the provided power device resoruce.  The returned value(s) will include the potential power connections that can be manually associated when not using iPDU devices.
+
 
 ### Parameters
 
@@ -84,29 +101,41 @@ The name of the power device resource.  Can provide Name, URI or Object.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Potential managed/unmanaged device Power Delivery Device connection object.<p>### Return Values
+ Potential managed/unmanaged device Power Delivery Device connection object.
+
+
+### Return Values
 
 _**System.Array**_
-<p> Collection of matching potential power device connection objects.
-<p>### Examples
+ Collection of matching potential power device connection objects.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $powerDevices = Get-HPOVPowerDevice
-</pre><p>
+</pre>
 Return all the power devices managed by this appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVPowerDevice "mPDU_A" | Get-HPOVPowerPotentialDeviceConnection
-</pre><p>
+</pre>
 Return the potential power device connections for the "mPDU_A" power delivery device.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVPowerPotentialDeviceConnection "mPDU_A"
-</pre><p>
+</pre>
 Return the potential power device connections for the "mPDU_A" power delivery device.
+
+
 
 ### Related Links
 

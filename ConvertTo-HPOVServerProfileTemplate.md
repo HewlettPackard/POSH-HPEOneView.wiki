@@ -2,13 +2,15 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## ConvertTo-HPOVServerProfileTemplate
 <p>
 Create a Server Profile Template from Server Profile.
+
 ### SYNTAX
 <p>
 <pre><code>ConvertTo-HPOVServerProfileTemplate [-ServerProfile] &lt;Object&gt; [-Name] &lt;String&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will allow the user to 'clone' or create a Server Profile Template from an existing Server Profile object.  Not all Server Profile features will be converted to a Server Profile Template.  For instance, the following features are not supported with a Server Profile Template:
@@ -19,6 +21,7 @@ This Cmdlet will allow the user to 'clone' or create a Server Profile Template f
 If the source Server Profile has the 'Import existing logical drives' enabled, this setting will be disabled, and the Local Disk Configuration policy will be set to 'disabled'.
 
 If any SAN Storage Volume attachments contain an 'Auto' LUN value, it will be set to 'Manual', with the LUN ID set to a unique value based on the Array Index value.
+
 
 ### Parameters
 
@@ -50,22 +53,33 @@ A source Server Profile Object or Resource Name.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
-<p> A Server Profile resource object from Get-HPOVServerProfile.
-<p> _**System.Array**_
-<p> Multiple HPOneView.ServerProfile [System.Management.Automation.PSCustomObject] objects.
-<p>### Return Values
+ A Server Profile resource object from Get-HPOVServerProfile.
+
+ _**System.Array**_
+ Multiple HPOneView.ServerProfile [System.Management.Automation.PSCustomObject] objects.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject] objects.**_
-<p> Asyncronous task of the Server Profile Template creation request.
-<p>### Examples
+ Asyncronous task of the Server Profile Template creation request.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVServerProfile MyProfile | ConvertTo-HPOVServerProfileTemplate -Name 'Hypervisor Gold Template 1'
-</pre><p>
+</pre>
 Use Get-HPOVServerProfile to retrieve the 'MyProfile' object, and pipe it to ConvertTo-HPOVServerProfileTemplate, creating a new Server Profile Template 'Hyervisor Gold Template 1'.
+
+
 
 ### Related Links
 

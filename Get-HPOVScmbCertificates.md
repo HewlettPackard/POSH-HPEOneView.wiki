@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVScmbCertificates
 <p>
 Get State Change Message Bus certificates.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-ConvertToPFx] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieve and store the certificates necessary to register with the State Change Message Bus.  The SCMB only supports a single read-only "account".
+
 
 ### Parameters
 
@@ -45,28 +48,39 @@ Password that will be used to encrypt the PFX client certificate.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**SecureString**_
-<p> Password for PFX file
-<p>### Return Values
+ Password for PFX file
+
+
+
+### Return Values
 
 _**3 files will be created:**_
-<p> 
+ 
      * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
      * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key
      * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVScmbCertificates
-</pre><p>
+</pre>
 Get the HPE OneView appliance SCMB SSL certificates, and save them in the current directory.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> read-host 'Password' -AsSecureString | Get-HPOVScmbCertificates C:\scmbcerts -pfx
-</pre><p>
+</pre>
 Prompt for secure password input and pipe the value to Get-HPOVScmbCertificates to convert the cert.pem to PFX format with the pipeline secure password.
+
+
 
 ### Related Links
 
@@ -75,17 +89,20 @@ Prompt for secure password input and pipe the value to Get-HPOVScmbCertificates 
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVScmbCertificates
 <p>
 Get State Change Message Bus certificates.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVScmbCertificates [-Location] &lt;Location&gt;[ [-ConvertToPFx] &lt;ConvertToPFx&gt;] [-Password] &lt;Password&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVScmbCertificates [-Location] &lt;Location&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieve and store the certificates necessary to register with the State Change Message Bus.  The SCMB only supports a single read-only "account".
+
 
 ### Parameters
 
@@ -108,29 +125,40 @@ Password that will be used to encrypt the PFX client certificate.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**SecureString**_
-<p> Password for PFX file<p>### Return Values
+ Password for PFX file
+
+
+### Return Values
 
 _**3 files will be created:**_
-<p> 
+ 
      • ca.pem - Appliance Root Certificate Authority
      • cert.pem - Appliance managed rabbitmq_readonly user Public Key
      • privateKey.pem - Appliance managed rabbitmq_readonly user Client Certificate
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $directory = 'C:\scmbcerts'
 PS C:\> Get-HPOVScmbCertificates $directory
 
-</pre><p>
+</pre>
 Get the HP OneView appliance SCMB SSL certificates, and save them in C:\scmbcerts.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> read-host -AsSecureString | Get-HPOVScmbCertificates C:\scmbcerts -pfx
-</pre><p>
+</pre>
 Prompt for secure password input and pipe the value to Get-HPOVScmbCertificates to convert the cert.pem to PFX format with the pipeline secure password.
+
+
 
 ### Related Links
 

@@ -2,34 +2,47 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Stop-HPOVLibraryTrace
 <p>
 Stop HPOV Library Verbose Trace.
+
 ### SYNTAX
 <p>
 <pre><code>Stop-HPOVLibraryTrace [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 After starting a Library Trace with the Start-HPOVLibraryTrace Cmdlet, the trace file is closed and can be used to analyze API calls and Cmdlet interactions.
+
 
 ### Parameters
 
 &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.IO.File**_
-<p> {filename}.trace file is generated in the location specified in the Start-HPOVLibraryTrace Cmdlet.
-<p>### Examples
+ {filename}.trace file is generated in the location specified in the Start-HPOVLibraryTrace Cmdlet.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Stop-HPOVLibraryTrace
-</pre><p>
+</pre>
 Transcript stopped, output file is C:\Users\Administrator\1604251128_HPOV_transcript.trace
+
+
 
 ### Related Links
 

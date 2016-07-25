@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Join-HPOVServerProfileToTemplate
 <p>
 Attach an existing server profile to a server profile template
+
 ### SYNTAX
 <p>
 <pre><code>Join-HPOVServerProfileToTemplate [-Template] &lt;Object&gt; [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Binds a server profile resource to the provided server profile template
+
 
 ### Parameters
 
@@ -47,29 +50,41 @@ A server profile template name, URI, or resource object
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
-<p> A PSCustom object representing a server profile template resource retrieved from the HPE OneView appliance
-<p>### Return Values
+ A PSCustom object representing a server profile template resource retrieved from the HPE OneView appliance
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> An HPE OneView task resource object.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> Collection of task resource objects.
-<p>### Examples
+ An HPE OneView task resource object.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ Collection of task resource objects.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Join-HPOVServerProfileToTemplate -template "MyTemplate" -profile "MyProfile"
-</pre><p>
+</pre>
 Attaches the server profile template named MyTemplate to the server profile name MyProfile on the OneView appliance hpOneView.contoso.com
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $p = Get-HPOVServerProfile "myProfile"
 PS C:\> Get-HPOVServerProfileTemplate "myTemplate" | Join-HPOVServerProfileToTemplate -profile $p 
 
-</pre><p>
+</pre>
 Attaches the server profile template named MyTemplate to the server profile name MyProfile on the OneView appliance hpOneView.contoso.com
+
+
 
 ### Related Links
 

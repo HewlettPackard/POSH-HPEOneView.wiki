@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVApplianceNetworkConfig
 <p>
 Update Appliance Date/Time Configuration.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVApplianceNetworkConfig [-Hostname] &lt;String&gt; [-IPv4Type] &lt;String&gt; [-IPv4Addr] &lt;String&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;String&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;String&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4nameServers] &lt;Array&gt; [-IPv6nameServers] &lt;Array&gt; [-NtpServers] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt;[ [-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;][ [-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceNetworkConfig [-Device] &lt;String&gt; [-InterfaceName] &lt;String&gt; [-Hostname] &lt;String&gt; [-IPv4Type] &lt;String&gt; [-IPv4Addr] &lt;String&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;String&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;String&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4nameServers] &lt;Array&gt; [-IPv6nameServers] &lt;Array&gt; [-NtpServers] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt;[ [-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;][ [-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceNetworkConfig [-importFile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Updates any or all configuration parameters for the primary network interface on the appliance. All parameters are  Current settings will be retained for any parameters NOT specified.
+
 
 ### Parameters
 
@@ -127,24 +130,35 @@ Aliases [-i, -import]
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Final Task status (for asynchronous appliance config).
-<p>### Examples
+ Final Task status (for asynchronous appliance config).
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVApplianceNetworkConfig -hostname "appliance1.my.com" -ipv4Type "DHCP" -ipv6Type "UNCONFIGURE" -domainName "my.com"
-</pre><p>
+</pre>
 This example passes in updated values to set for the appliance networking configuration.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Set-HPOVApplianceNetworkConfig -importFile "c:\myNetworkInput.json" -ApplianceConnection $Connection1
-</pre><p>
+</pre>
 This example passes the name of an input file containing JSON formatted properties and values for the appliance network configuration.
+
+
 
 ### Related Links
 
@@ -156,18 +170,21 @@ This example passes the name of an input file containing JSON formatted properti
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVApplianceNetworkConfig
 <p>
 Updates the configuration parameters for the primary network interface on the appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVApplianceNetworkConfig[ [-hostname] &lt;hostname&gt;][ [-ipv4Type] &lt;ipv4Type&gt;][ [-ipv4Addr] &lt;ipv4Addr&gt;][ [-ipv4Subnet] &lt;ipv4Subnet&gt;][ [-ipv4Gateway] &lt;ipv4Gateway&gt;][ [-ipv6Type] &lt;ipv6Type&gt;][ [-ipv6Addr] &lt;ipv6Addr&gt;][ [-ipv6Subnet] &lt;ipv6Subnet&gt;][ [-ipv6Gateway] &lt;ipv6Gateway&gt;][ [-overrideIpv4DhcpDns] &lt;overrideIpv4DhcpDns&gt;][ [-overrideIpv6DhcpDns] &lt;overrideIpv6DhcpDns&gt;][ [-domainName] &lt;domainName&gt;][ [-searchDomains] &lt;searchDomains&gt;][ [-ipV4nameServers] &lt;ipV4nameServers&gt;][ [-ipV6nameServers] &lt;ipV6nameServers&gt;][ [-ntpServers] &lt;ntpServers&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceNetworkConfig [-device] &lt;device&gt; [-interfaceName] &lt;interfaceName&gt; [-hostname] &lt;hostname&gt;[ [-ipv4Type] &lt;ipv4Type&gt;][ [-ipv4Addr] &lt;ipv4Addr&gt;][ [-ipv4Subnet] &lt;ipv4Subnet&gt;][ [-ipv4Gateway] &lt;ipv4Gateway&gt;][ [-ipv6Type] &lt;ipv6Type&gt;][ [-ipv6Addr] &lt;ipv6Addr&gt;][ [-ipv6Subnet] &lt;ipv6Subnet&gt;][ [-ipv6Gateway] &lt;ipv6Gateway&gt;][ [-overrideIpv4DhcpDns] &lt;overrideIpv4DhcpDns&gt;][ [-overrideIpv6DhcpDns] &lt;overrideIpv6DhcpDns&gt;][ [-domainName] &lt;domainName&gt;][ [-searchDomains] &lt;searchDomains&gt;][ [-ipV4nameServers] &lt;ipV4nameServers&gt;][ [-ipV6nameServers] &lt;ipV6nameServers&gt;][ [-ntpServers] &lt;ntpServers&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceNetworkConfig [-importFile] &lt;importFile&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Updates any or all configuration parameters for the primary network interface on the appliance. All parameters are optional.  Current settings will be retained for any parameters NOT specified.
+
 
 ### Parameters
 
@@ -270,24 +287,35 @@ Array of NTP servers: "ntp.local.com", "backup.ntp.com"
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Final Task status (for asynchronous appliance config).
-<p>### Examples
+ Final Task status (for asynchronous appliance config).
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVApplianceNetworkConfig -hostname "appliance1.my.com" -ipv4Type "DHCP" -ipv6Type "UNCONFIGURE" -domainName "my.com"
-</pre><p>
+</pre>
 This example passes in updated values to set for the appliance networking configuration.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Set-HPOVApplianceNetworkConfig -importFile "c:\myNetworkInput.json"
-</pre><p>
+</pre>
 This example passes the name of an input file containing JSON formatted properties and values for the appliance network configuration.
+
+
 
 ### Related Links
 

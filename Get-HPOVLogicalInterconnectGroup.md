@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVLogicalInterconnectGroup
 <p>
 Retrieve Logical Interconnect Group resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLogicalInterconnectGroup [-Resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieves a list of all Logical Interconnect Groups or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the exportFile parameter.
+
 
 ### Parameters
 
@@ -44,32 +47,44 @@ The full path and file name to export the contents retrieved from the call to Ge
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Successfully Completed Async task resource from Wait-HPOVTaskComplete or other supported method.
-<p>### Return Values
+ Successfully Completed Async task resource from Wait-HPOVTaskComplete or other supported method.
+
+
+
+### Return Values
 
 _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
-<p> A Logical Interconnect Group resource.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalInterconnectGroup&gt;**_
-<p> A collection of Logical Interconnect Group resources.
-<p>### Examples
+ A Logical Interconnect Group resource.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalInterconnectGroup&gt;**_
+ A collection of Logical Interconnect Group resources.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnectGroup
-</pre><p>
+</pre>
 Returns all Logical Interconnect Groups defined on the appliance to standard output.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnectGroup "Production"
-</pre><p>
+</pre>
 Returns just the Production Logical Interconnect Group object to standard output.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $myLigs = Get-HPOVLogicalInterconnectGroup
-</pre><p>
+</pre>
 Returns the Get-HPOVLogicalInterconnectGroup query and stores it in the object $myLigs
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> $LigName = 'VC FF Virt Prod'
@@ -80,13 +95,16 @@ Name            Enclosure Groups
 ----            ----------------
 VC FF Virt Prod
 
-</pre><p>
+</pre>
 Create a new Logical Interconnect Group resource, wait for the task to complete, then retrieve the created resource.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnectGroup -exportFile "c:\myApplianceConfig\LogicaICGs.json"
-</pre><p>
+</pre>
 Returns the Get-HPOVLogicalInterconnectGroup query results to the file c:\myApplianceConfig\LogicaICGs.json
+
+
 
 ### Related Links
 
@@ -98,16 +116,19 @@ Returns the Get-HPOVLogicalInterconnectGroup query results to the file c:\myAppl
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVLogicalInterconnectGroup
 <p>
 Retrieve Logical Interconnect Group resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVLogicalInterconnectGroup[ [-name] &lt;name&gt;][ [-exportFile] &lt;exportFile&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieves a list of all Logical Interconnect Groups or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the exportFile parameter.
+
 
 ### Parameters
 
@@ -124,34 +145,47 @@ The full path and file name to export the contents retrieved from the call to Ge
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Array**_
-<p>       A Logical Interconnect Group or collection of Logical Interconnect Groups.
-<p>### Examples
+       A Logical Interconnect Group or collection of Logical Interconnect Groups.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnectGroup
-</pre><p>
+</pre>
 Returns all Logical Interconnect Groups defined on the appliance to standard output.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnectGroup "Production"
-</pre><p>
+</pre>
 Returns just the Production Logical Interconnect Group object to standard output.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $myLigs = Get-HPOVLogicalInterconnectGroup
-</pre><p>
+</pre>
 Returns the Get-HPOVLogicalInterconnectGroup query and stores it in the object $myLigs
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnectGroup -exportFile "c:\myApplianceConfig\LogicaICGs.json"
-</pre><p>
+</pre>
 Returns the Get-HPOVLogicalInterconnectGroup query results to the file c:\myApplianceConfig\LogicaICGs.json
+
+
 
 ### Related Links
 

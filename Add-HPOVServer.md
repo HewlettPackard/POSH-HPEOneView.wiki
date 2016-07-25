@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Add-HPOVServer
 <p>
 Import a physical server.
+
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVServer [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVServer [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt;[ [-Monitored] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Import a physical server.  This Cmdlet is not used to add a Blade Server to the appliance, only supported DL Gen 8/9 servers.  A BL server will automatically be discovered once it inserted into an enclosure being managed by the appliance.
+
 
 ### Parameters
 
@@ -68,24 +71,35 @@ Administrator account of the target iLO.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async Task
-<p>### Examples
+ Async Task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Add-HPOVServer -hostname serverilo.contoso.com -username Administrator -password password -licenseintent OneView
-</pre><p>
+</pre>
 Add serverilo.contoso.com to the appliance, with the OneView license.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Add-HPOVServer serverilo2.contoso.com Administrator password -monitored
-</pre><p>
+</pre>
 Add serverilo2.contoso.com to the appliance as a monitored only device.
+
+
 
 ### Related Links
 
@@ -102,17 +116,20 @@ Add serverilo2.contoso.com to the appliance as a monitored only device.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Add-HPOVServer
 <p>
 Import a physical server.
+
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVServer [-hostname] &lt;hostname&gt; [-username] &lt;username&gt; [-password] &lt;password&gt; [-licensingIntent] &lt;licensingIntent&gt;[ [-force] &lt;force&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVServer [-hostname] &lt;hostname&gt; [-username] &lt;username&gt; [-password] &lt;password&gt; [-Monitored] &lt;Monitored&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Import a physical server.  This cmdlet is not used to add a Blade Server to the appliance, only supported DL Gen 8 servers.  A BL server will automatically be discovered once it inserted into an enclosure being managed by the appliance.
+
 
 ### Parameters
 
@@ -163,24 +180,35 @@ When attempting to add a Server to the appliance, the appliance will validate th
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async Task
-<p>### Examples
+ Async Task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Add-HPOVServer -hostname serverilo.contoso.com -username Administrator -password password -licenseintent OneView
-</pre><p>
+</pre>
 Add serverilo.contoso.com to the appliance, with the OneView license.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Add-HPOVServer serverilo.contoso.com Administrator password -monitored
-</pre><p>
+</pre>
 Add serverilo.contoso.com to the appliance as a monitored only device.
+
+
 
 ### Related Links
 

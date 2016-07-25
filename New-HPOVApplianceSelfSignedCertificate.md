@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVApplianceSelfSignedCertificate
 <p>
 Create a new appliance Self-Signed Certificate.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVApplianceSelfSignedCertificate [-Country] &lt;String&gt; [-State] &lt;String&gt; [-City] &lt;String&gt; [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [-OrganizationalUnit] &lt;String&gt; [-AlternativeName] &lt;String&gt; [-ContactName] &lt;String&gt; [-Email] &lt;String&gt; [-Surname] &lt;String&gt; [-GivenName] &lt;String&gt; [-Initials] &lt;String&gt; [-DNQualifier] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use thid Cmdlet to create or recreate a Self-Signed Certificate for the appliance.
+
 
 ### Parameters
 
@@ -106,14 +109,22 @@ The contact person's family name, which may not exceed 64 characters.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Object that contains the 'base64data' property of the certificate.
-<p>### Examples
+ Object that contains the 'base64data' property of the certificate.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $CSR = @{
@@ -127,8 +138,10 @@ PS C:\> $CSR = @{
 >>
 PS C:\> New-HPOVApplianceSelfSignedCertificate @CSR -ApplianceConnection Appliance.domain.com
 
-</pre><p>
+</pre>
 Generate Self-Signed Certificate for the appliance.
+
+
 
 ### Related Links
 
@@ -142,16 +155,19 @@ Generate Self-Signed Certificate for the appliance.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVApplianceSelfSignedCertificate
 <p>
 Create a new appliance Self-Signed Certificate.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVApplianceSelfSignedCertificate [-Country] &lt;Country&gt; [-State] &lt;State&gt;[ [-City] &lt;City&gt;] [-Organization] &lt;Organization&gt; [-CommonName] &lt;CommonName&gt;[ [-OrganizationalUnit] &lt;OrganizationalUnit&gt;][ [-AlternativeName] &lt;AlternativeName&gt;][ [-ContactName] &lt;ContactName&gt;][ [-Email] &lt;Email&gt;][ [-Surname] &lt;Surname&gt;][ [-GivenName] &lt;GivenName&gt;][ [-Initials] &lt;Initials&gt;][ [-DNQualifier] &lt;DNQualifier&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use thid CMDLET to create or recreate a Self-Signed Certificate for the appliance.
+
 
 ### Parameters
 
@@ -236,14 +252,22 @@ The distinguished name qualifier, which further identifies the certificate recip
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Object that contains the 'base64data' property of the certificate.
-<p>### Examples
+ Object that contains the 'base64data' property of the certificate.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $CSR = @{
@@ -257,8 +281,10 @@ PS C:\> $CSR = @{
 >>
 PS C:\> New-HPOVApplianceSelfSignedCertificate  @CSR
 
-</pre><p>
+</pre>
 Generate Self-Signed Certificate for the appliance.
+
+
 
 ### Related Links
 

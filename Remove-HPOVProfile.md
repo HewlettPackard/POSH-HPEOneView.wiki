@@ -2,16 +2,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVProfile
 <p>
 Delete profile(s).
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVProfile [-profile] &lt;profile&gt;[ [-force] &lt;force&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Delete one or multiple profiles.
+
 
 ### Parameters
 
@@ -39,34 +42,47 @@ even when connectivity has been lost to the server or enclosure.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Server Profile resource object<p> _**System.String**_
-<p> Server Profile Name or URI<p>### Return Values
+ Server Profile resource object
+ _**System.String**_
+ Server Profile Name or URI
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> A task resource that can be monitored for status of the profile deletion.
-<p>### Examples
+ A task resource that can be monitored for status of the profile deletion.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVProfile -profile "Profile6"
 PS C:\> Wait-HPOVTaskComplete $task.uri
 		            
-</pre><p>
+</pre>
 Remove the profile specifed by name. Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $profile = Get-HPOVProfile -name "Profile2"
 PS C:\> Remove-HPOVProfile $profile -confirm:$false
 
-</pre><p>
+</pre>
 Remove the profile specifed by $profile. Disable confirmation prompt.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVProfile | Remove-HPOVProfile
-</pre><p>
+</pre>
 Search for all profiles and remove them from appliance.
+
+
 
 ### Related Links
 

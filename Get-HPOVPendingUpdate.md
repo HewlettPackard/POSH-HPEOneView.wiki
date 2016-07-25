@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVPendingUpdate
 <p>
 Verify pending appliance update has been staged.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVPendingUpdate [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to validate a pending update has been staged on an appliance.  If one is present, the update details will be returned to the caller.
+
 
 ### Parameters
 
@@ -26,19 +29,29 @@ Default Value: ${Global:ConnectSessions}
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.Update.Pending [System.Management.Automation.PSCustomObject]**_
-<p> Pending appliance update.
-<p>### Examples
+ Pending appliance update.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVPendingUpdate
-</pre><p>
+</pre>
 Retrieve pending update from all connected appliance sessions.
+
+
 
 ### Related Links
 

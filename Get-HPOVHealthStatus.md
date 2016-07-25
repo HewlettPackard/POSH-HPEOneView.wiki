@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVHealthStatus
 <p>
 Display appliance health.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVHealthStatus [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Display the HPE OneView appliance health status.  This includes CPU, Memory and Disk Space.
+
 
 ### Parameters
 
@@ -27,19 +30,29 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.HealthStatus [System.Management.Automation.PSCustomObject]**_
-<p> Appliance health report in table format.
-<p>### Examples
+ Appliance health report in table format.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVHealthStatus
-</pre><p>
+</pre>
 Get the HPE OneView appliance health.
+
+
 
 ### Related Links
 
@@ -48,34 +61,47 @@ Get the HPE OneView appliance health.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVHealthStatus
 <p>
 Display appliance health.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVHealthStatus [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Display the HP OneView appliance health status.  This includes CPU, Memory and Disk Space.
+
 
 ### Parameters
 
 &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.HealthStatus [System.Management.Automation.PSCustomObject]**_
-<p> Appliance health report in table format.
-<p>### Examples
+ Appliance health report in table format.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVHealthStatus
-</pre><p>
+</pre>
 Get the HP OneView appliance health.
+
+
 
 ### Related Links
 

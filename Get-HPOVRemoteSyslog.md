@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVRemoteSyslog
 <p>
 Get the configured remote syslog settings.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVRemoteSyslog [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 The remoteSyslog API provides the ability to configure remote logging on devices managed by OneView.  This Cmdlet handles retrieving the remote syslog configuration.
+
 
 ### Parameters
 
@@ -26,18 +29,27 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.RemoteSyslog [System.Management.Automation.PSCustomObject]**_
-<p> 
+ 
  If successful, returns Appliance Syslog settings.
-<p> _**System.Collections.ArrayList &lt;HPOneView.RemoteSyslog&gt;**_
-<p> 
+
+ _**System.Collections.ArrayList &lt;HPOneView.RemoteSyslog&gt;**_
+ 
  Collection of Appliance Syslog settings.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVRemoteSyslog
@@ -46,8 +58,9 @@ Appliance             Destination Port Enabled
 appliance1.domain.com                  False
 appliance2.domain.com 10.150.20.1 514  True
 
-</pre><p>
+</pre>
 Get the current configuration from all connected appliances.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVRemoteSyslog -ApplianceConnection appliance1.domain.com
@@ -55,8 +68,10 @@ Appliance             Destination Port Enabled
 ---------             ----------- ---- -------
 appliance1.domain.com                  False
 
-</pre><p>
+</pre>
 Get the current configuration from specified connected appliance.
+
+
 
 ### Related Links
 

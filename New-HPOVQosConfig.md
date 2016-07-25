@@ -2,17 +2,20 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVQosConfig
 <p>
 Create QoS Configuration Object
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [-UplinkClassificationType] &lt;String&gt; [-DownlinkClassificationType] &lt;String&gt; [-TrafficClassifiers] &lt;ArrayList&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This helper Cmdlet provides the capability to create a new Logical Interconnect Group or Logical Interconnect QoS Configuration object.  TrafficClassifiers are created using the New-HPOVQosTrafficClass helper Cmdlet.
+
 
 ### Parameters
 
@@ -50,21 +53,31 @@ Configure the Uplink QOS Marking classification type.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Networking.QosConfiguration [System.Management.Automation.PSCustomObject]**_
-<p> QoS Configuration object.
-<p>### Examples
+ QoS Configuration object.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $QosConfig = New-HPOVQosConfig CustomWithFCoE DSCP DOT1P_AND_DSCP $TrafficClassifiers
 PS C:\> New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -enableIgmpSnooping $True -igmpIdleTimeoutInterval 300 -LoopProtect $True -QosConfig $QosConfig
 
-</pre><p>
+</pre>
 Create a new QOS Configuration object,and use the created object to add to a new Logical Interconnect Group.
+
+
 
 ### Related Links
 

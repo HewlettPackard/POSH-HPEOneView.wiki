@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVServerProfileLogicalDisk
 <p>
 Create Server Profile Logical Disk object.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt; [-RAID] &lt;String&gt; [-NumberofDrives] &lt;Int32&gt; [-DriveType] &lt;String&gt; [-Bootable] &lt;Boolean&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This helper Cmdlet will create a Logical Disk object to then be assigned to a Server Profile Template or Server Profile using the -LogicalDisk parameter.  The LogicalDisk configuration is for the embedded HPE SmartArray controller for BL class systems only.
+
 
 ### Parameters
 
@@ -46,26 +49,38 @@ Only RAID0 and RAID1 are supported values.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Logical Disk configuration object.
-<p> _**System.Collections.ArrayList [System.Management.Automation.PSCustomObject]**_
-<p> Collection of Logical Disk configuration objects.
-<p>### Examples
+ Logical Disk configuration object.
+
+ _**System.Collections.ArrayList [System.Management.Automation.PSCustomObject]**_
+ Collection of Logical Disk configuration objects.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk 'MyDisk'
-</pre><p>
+</pre>
 Create a default Logical Disk configuration object.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk 'My Custom Logical RAID0 Disk' RAID0 2 SASSSD $True
-</pre><p>
+</pre>
 Create a custom Logical Disk with the provided parameter values.
+
+
 
 ### Related Links
 

@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Add-HPOVStoragePool
 <p>
 Add managed Storage Pools.
+
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVStoragePool [-StorageSystem] &lt;Object&gt; [-Pool] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes to be provisioned from.  The Storage System must be imported prior to adding Storage Pools.
+
 
 ### Parameters
 
@@ -41,37 +44,51 @@ The IP Address or FQDN of the supported storage system to import a new or additi
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
-<p> Storage System resource object from Get-HPOVStorageSystem.
-<p>### Return Values
+ Storage System resource object from Get-HPOVStorageSystem.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task resource.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> Multiple async task resources.
-<p> _**Async Task(s) to monitor storage pool import.**_
-<p> 
+ Async task resource.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ Multiple async task resources.
+
+ _**Async Task(s) to monitor storage pool import.**_
+ 
  Async Task(s) to monitor storage pool import.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Add-HPOVStoragePool -StorageSystem "HP3PAR_1" -PoolName "HP_CPG1"
-</pre><p>
+</pre>
 Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVStorageSystem HP3PAR_1 | Add-HPOVStoragePool -PoolName "HP_CPG1"
-</pre><p>
+</pre>
 Using pipline operation, add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $myPools = "cpg1","cpg2"
 PS C:\> Add-HPOVStoragePool "HP3PAR_1" $myPools
 
-</pre><p>
+</pre>
 Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.
+
+
 
 ### Related Links
 
@@ -83,16 +100,19 @@ Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Add-HPOVStoragePool
 <p>
 Add managed Storage Pools.
+
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVStoragePool [-StorageSystem] &lt;StorageSystem&gt; [-poolName] &lt;poolName&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes to be provisioned from.  The Storage System must be imported prior to adding Storage Pools.
+
 
 ### Parameters
 
@@ -111,31 +131,44 @@ Example: $pools = "cpg1","cpg2"
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Storage System resource object from Get-HPOVStorageSystem.<p>### Return Values
+ Storage System resource object from Get-HPOVStorageSystem.
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Async task resource.
-<p> _**System.Array**_
-<p> Multiple async task resources.
-<p> _**Async Task(s) to monitor storage pool import.**_
-<p> 
+ Async task resource.
+
+ _**System.Array**_
+ Multiple async task resources.
+
+ _**Async Task(s) to monitor storage pool import.**_
+ 
  Async Task(s) to monitor storage pool import.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Add-HPOVStoragePool -StorageSystem "HP3PAR_1" -PoolName "HP_CPG1"
-</pre><p>
+</pre>
 Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.  PoolName parameter data type will be converted from System.String to System.Array.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $myPools = "cpg1","cpg2"
 PS C:\> Add-HPOVStoragePool "HP3PAR_1" $myPools
 
-</pre><p>
+</pre>
 Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.
+
+
 
 ### Related Links
 

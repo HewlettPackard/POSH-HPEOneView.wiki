@@ -3,19 +3,22 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Add-HPOVEnclosure
 <p>
 Import an enclosure.
+
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-Baseline] &lt;Object&gt;[ [-ForceInstallFirmware] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt;[ [-Monitored] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will import an enclosure for HPE OneView management.  The Onboard Administrator needs to have at least an IP Address for each OA module, and a valid Administrator account.  An Enclosure Group must also be created.
 	
 Add-HPOVEnclosure will attempt a connection to the XML Reply interface to examine if an existing VC Domain is present.  If so, you are prompted if you wish to continue and force import the enclosure.  FORCE IMPORT OF AN ENCLOSURE WILL DELETE ANY EXISTING VC DOMAIN CONFIGURATION, AND NOT PERFORM ANY VC DOMAIN CONFIGURATION MIGRATION.  PLEASE BACKUP YOUR VC DOMAIN IF YOU WISH TO RESTORE TO ITS ORIGINAL CONFIGURATION.
+
 
 ### Parameters
 
@@ -104,30 +107,42 @@ Administrator account of the target OA.  Can be either an OA Local Administrator
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task Resource object for monitoring the enclosure import process.
-<p>### Examples
+ Async task Resource object for monitoring the enclosure import process.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Add-HPOVEnclosure -oa "192.168.1.1" -enclGroupName EG1 -user admin -pass hpinvent -license OneView
-</pre><p>
+</pre>
 Add a new enclosure to the appliance, using the EG1 Enclosure Group.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Add-HPOVEnclosure -oa "192.168.1.1" -enclGroupName EG1 -user admin -pass hpinvent -license OneView -confirm:$false
 Add a new enclosure to the appliance, using the EG1 Enclosure Group, and force add the target enclosure.
-</pre><p>
+</pre>
 THIS IS A DISTRUCTIVE PROCESS IF AN EXISTING VC DOMAIN EXISTS.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Add-HPOVEnclosure -oa "192.168.1.1" -user admin -pass hpinvent -monitored
-</pre><p>
+</pre>
 Add a new enclosure to the appliance for monitoring only.
+
+
 
 ### Related Links
 
@@ -146,19 +161,22 @@ Add a new enclosure to the appliance for monitoring only.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Add-HPOVEnclosure
 <p>
 Import an enclosure.
+
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVEnclosure [-hostname] &lt;hostname&gt; [-enclGroupName] &lt;enclGroupName&gt; [-username] &lt;username&gt; [-password] &lt;password&gt; [-licensingIntent] &lt;licensingIntent&gt;[ [-baseline] &lt;baseline&gt;][ [-forceInstallFirmware] &lt;forceInstallFirmware&gt;][ [-Force] &lt;Force&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVEnclosure [-hostname] &lt;hostname&gt; [-username] &lt;username&gt; [-password] &lt;password&gt; [-Monitored] &lt;Monitored&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will import an enclosure for HP OneView management.  The Onboard Administrator needs to have at least an IP Address for each OA module, and a valid Administrator account.  An Enclosure Group must also be created.
 	
 Add-HPOVEnclosure will attempt a connection to the XML Reply interface to examine if an existing VC Domain is present.  If so, you are prompted if you wish to continue and force import the enclosure.  FORCE IMPORT OF AN ENCLOSURE WILL DELETE ANY EXISTING VC DOMAIN CONFIGURATION, AND NOT PERFORM ANY VC DOMAIN CONFIGURATION MIGRATION.  PLEASE BACKUP YOUR VC DOMAIN IF YOU WISH TO RESTORE TO ITS ORIGINAL CONFIGURATION.
+
 
 ### Parameters
 
@@ -236,30 +254,42 @@ When attempting to add a Server to the appliance, the appliance will validate th
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task Resource object for monitoring the enclosure import process.
-<p>### Examples
+ Async task Resource object for monitoring the enclosure import process.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Add-HPOVEnclosure -oa "192.168.1.1" -enclGroupName EG1 -user admin -pass hpinvent -license OneView
-</pre><p>
+</pre>
 Add a new enclosure to the appliance, using the EG1 Enclosure Group.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Add-HPOVEnclosure -oa "192.168.1.1" -enclGroupName EG1 -user admin -pass hpinvent -license OneView -confirm:$false
 Add a new enclosure to the appliance, using the EG1 Enclosure Group, and force add the target enclosure.
-</pre><p>
+</pre>
 THIS IS A DISTRUCTIVE PROCESS IF AN EXISTING VC DOMAIN EXISTS.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Add-HPOVEnclosure -oa "192.168.1.1" -user admin -pass hpinvent -monitored
-</pre><p>
+</pre>
 Add a new enclosure to the appliance for monitoring only.
+
+
 
 ### Related Links
 

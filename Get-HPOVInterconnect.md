@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVInterconnect
 <p>
 Retrieve Interconnect resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVInterconnect [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-Export] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieves a list of all Interconnects or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the exportFile parameter.
+
 
 ### Parameters
 
@@ -38,39 +41,54 @@ The name of the interconnect to retrieve.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]**_
-<p> Single Interconnect object.
-<p> _**System.Array**_
-<p> Multiple Interconnect objects.
-<p> _**An Interconnect or collection of Interconnects**_
-<p> 
+ Single Interconnect object.
+
+ _**System.Array**_
+ Multiple Interconnect objects.
+
+ _**An Interconnect or collection of Interconnects**_
+ 
  An Interconnect or collection of Interconnects
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVInterconnect
-</pre><p>
+</pre>
 Returns all Interconnects managed by all connected appliances to standard output.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVInterconnect "Encl1, Interconnect 1"
-</pre><p>
+</pre>
 Returns just the Encl1, Interconnect 1 Interconnect object to standard output.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $myICs = Get-HPOVInterconnect
-</pre><p>
+</pre>
 Returns the Get-HPOVInterconnect query and stores it in the object $myICs
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVInterconnect -exportFile "c:\myApplianceConfig\ICs.json"
-</pre><p>
+</pre>
 Returns the Get-HPOVInterconnect query results to the file c:\myApplianceConfig\ICs.json
+
+
 
 ### Related Links
 
@@ -83,16 +101,19 @@ Returns the Get-HPOVInterconnect query results to the file c:\myApplianceConfig\
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVInterconnect
 <p>
 Retrieve Interconnect resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVInterconnect[ [-name] &lt;name&gt;][ [-exportFile] &lt;exportFile&gt;][ [-Report] &lt;Report&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieves a list of all Interconnects or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the exportFile parameter.
+
 
 ### Parameters
 
@@ -115,44 +136,60 @@ Generate a report of the Interconnect or Interconnects.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]**_
-<p> Single Interconnect object.
-<p> _**System.Array**_
-<p> Multiple Interconnect objects.
-<p> _**An Interconnect or collection of Interconnects**_
-<p> 
+ Single Interconnect object.
+
+ _**System.Array**_
+ Multiple Interconnect objects.
+
+ _**An Interconnect or collection of Interconnects**_
+ 
  An Interconnect or collection of Interconnects
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVInterconnect
-</pre><p>
+</pre>
 Returns all Interconnects managed by the appliance to standard output.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVInterconnect "Encl1, Interconnect 1"
-</pre><p>
+</pre>
 Returns just the Encl1, Interconnect 1 Interconnect object to standard output.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $myICs = Get-HPOVInterconnect
-</pre><p>
+</pre>
 Returns the Get-HPOVInterconnect query and stores it in the object $myICs
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVInterconnect -exportFile "c:\myApplianceConfig\ICs.json"
-</pre><p>
+</pre>
 Returns the Get-HPOVInterconnect query results to the file c:\myApplianceConfig\ICs.json
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Get-HPOVInterconnect -report
-</pre><p>
+</pre>
 Generate a report of all Logical Interconnects
+
+
 
 ### Related Links
 

@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVLoginMessage
 <p>
 Set appliancce Login Message.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVLoginMessage [-Message] &lt;String&gt; [-Acknowledgment] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Configure the Login Message for the connected appliance(s).  You can also set the Acknowledgement to be required.
+
 
 ### Parameters
 
@@ -36,15 +39,23 @@ The login message to set.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.LoginMessage**_
-<p> 
+ 
  If successful, returns a resource.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVLoginMessage -Message '************************************
@@ -54,8 +65,9 @@ PS C:\> Set-HPOVLoginMessage -Message '************************************
 >> abuse of this system may lead to corrective action including termination, civil and/or criminal penalties.'
 >> -Acknowledgement $true
 
-</pre><p>
+</pre>
 Set the Login Message from all connected appliances.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $Message = '************************************
@@ -66,8 +78,10 @@ PS C:\> $Message = '************************************
 >>
 PS C:\> Set-HPOVLoginMessage -Message $Message -Acknowledgment $true -ApplianceConnection hpov.domain.com
 
-</pre><p>
+</pre>
 Set the Login Message from the specified appliance connection.
+
+
 
 ### Related Links
 

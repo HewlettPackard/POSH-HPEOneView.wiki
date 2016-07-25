@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Import-HPOVSslCertificate
 <p>
 Import an appliance SSL Certificate.
+
 ### SYNTAX
 <p>
 <pre><code>Import-HPOVSslCertificate [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 By default, the HPE OneView appliance creates a self-signed SSL Certificate for its WebUI.  There might be a desire to trust the certificate, in case the SHA-1 hash becomes invalid (either due to a certificate change or man-in-the-middle attack) and the caller would like to be notified.  This Cmdlet will assist in retrieving and storing the appliance self-generated SSL Certificate into the current users Trusted Root Certification Authorities store.
 
 Please note that the Subject Alternate Name (SAN) must match that of the Appliance hostname you use to connect to your appliance.  If it does not, an SSL conenction failure will ocurr.  When creating a CSR on the appliance, make sure to include the additional FQDN and IP address(es) in the Alternative Name field.
+
 
 ### Parameters
 
@@ -29,28 +32,39 @@ Default Value: ${Global:ConnectSessions} | ? Default
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**None.**_
-<p> <p>### Examples
+ 
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $Connection = Connect-HPOVMgmt Myappliance.domain.com Administrator MyP@ssword
 PS C:\> Import-HPOVSslCertificate -ApplianceConnection $Connection
 
-</pre><p>
+</pre>
 Import the SSL certificate from the specific appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Connect-HPOVMgmt Myappliance.domain.com Administrator MyP@ssword
 PS C:\> Connect-HPOVMgmt Myappliance2.domain.com Administrator MyP@ssword
 PS C:\> Import-HPOVSslCertificate 
 
-</pre><p>
+</pre>
 Import the SSL Certificate from all connected sessions.
+
+
 
 ### Related Links
 
@@ -64,18 +78,21 @@ Import the SSL Certificate from all connected sessions.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Import-HPOVSslCertificate
 <p>
 Import an appliance SSL Certificate.
+
 ### SYNTAX
 <p>
 <pre><code>Import-HPOVSslCertificate[ [-Appliance] &lt;Appliance&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 By default, the HP OneView appliance creates a self-signed SSL Certificate for its WebUI.  There might be a desire to trust the certificate, in case the SHA-1 hash becomes invalid (either due to a certificate change or man-in-the-middle attack) and the caller would like to be notified.  This cmdlet will assist in retrieving and storing the appliance self-generated SSL Certificate into the current users Trusted Root Certification Authorities store.
 
 Please note that the Subject Alternate Name (SAN) must match that of the Appliance hostname you use to connect to your appliance.  If it does not, an SSL conenction failure will ocurr.  When creating a CSR on the appliance, make sure to include the additional FQDN and IP address(es) in the Alternative Name field.
+
 
 ### Parameters
 
@@ -86,25 +103,36 @@ Used to specify the applinace to connect to, if an existing connection isn't est
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**None.**_
-<p> <p>### Examples
+ 
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Import-HPOVSslCertificate -appliance hpov.contoso.com
-</pre><p>
+</pre>
 Import the SSL certificate from the specific appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Connect-HPOVMgmt hpov.contoso.com Administrator MyP@ssword
 PS C:\> Import-HPOVSslCertificate 
 
-</pre><p>
+</pre>
 Import the SSL Certificate from the existing connection provided by the Connect-HPOVMgmt cmdlet.
+
+
 
 ### Related Links
 

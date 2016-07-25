@@ -2,16 +2,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVAlertAssignToUser
 <p>
 Assign an alert to a user.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVAlertAssignToUser [-alertUri] &lt;alertUri&gt;[ [-assignedToUser] &lt;assignedToUser&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Assign the specifed alert to the specified user
+
 
 ### Parameters
 
@@ -27,19 +30,29 @@ The user this alert is to be assigned to.  The alert will be assigned to no user
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The updated alert.
-<p>### Examples
+ The updated alert.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-AlertAssignToUser /rest/alerts/11 John
-</pre><p>
+</pre>
 Assign alert to user John using the URI of the account.
+
+
 
 ### Related Links
 

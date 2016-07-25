@@ -3,14 +3,16 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVAddressRange
 <p>
 Create an Address Range.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVAddressRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will assist with creating a new Address Pool Range.  The support Address Pool Types are MAC Addresses (VMAC), Fibre Channel/FCoE World Wide Name (VWWN), and Server Serial Number (VSN).
@@ -32,6 +34,7 @@ Custom Address Ranges must adhere to the following format rules:
 * The Serial Number addresses must start with VCU, and cannot contain more than 10 characters total.
 
     Example:  VCU1234567
+
 
 ### Parameters
 
@@ -73,24 +76,35 @@ The starting address in the range.  Cannot overlap with other address ranges.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Newly created and assigned Address Pool Range resource object.
-<p>### Examples
+ Newly created and assigned Address Pool Range resource object.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:> New-HPOVAddressRange -PoolType vmac -RangeType Generated
-</pre><p>
+</pre>
 Create a new Appliance generated VMAC Pool Range.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:> New-HPOVAddressRange vwwn Custom 10:00:6C:9F:06:B0:00:00 10:00:6C:9F:06:BF:FF:FF
-</pre><p>
+</pre>
 Create a new VWWN Address Pool Range with the custom addresses, for the MyAppliance1.domain.com appliance connection.
+
+
 
 ### Related Links
 
@@ -100,14 +114,16 @@ Create a new VWWN Address Pool Range with the custom addresses, for the MyApplia
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVAddressRange
 <p>
 Create an Address Range.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVAddressRange [-PoolType] &lt;PoolType&gt; [-RangeType] &lt;RangeType&gt; [-Start] &lt;Start&gt; [-End] &lt;End&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVAddressRange [-PoolType] &lt;PoolType&gt; [-RangeType] &lt;RangeType&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will assist with creating a new Address Pool Range.  The support Address Pool Types are MAC Addresses (VMAC), Fibre Channel/FCoE World Wide Name (VWWN), and Server Serial Number (VSN).
@@ -131,6 +147,7 @@ Custom Address Ranges must adhere to the following format rules:
     • The Serial Number addresses must start with VCU, and cannot contain more than 10 characters total.
 
       Example:  VCU1234567
+
 
 ### Parameters
 
@@ -163,24 +180,34 @@ The ending address in the range.  Cannot overlap with other address ranges.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p>     Newly created and assigned Address Pool Range resource object.
-<p>### Examples
+     Newly created and assigned Address Pool Range resource object.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:> New-HPOVAddressRange -PoolType vmac -RangeType Generated
-</pre><p>
+</pre>
 Create a new Appliance generated VMAC Pool Range.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:> New-HPOVAddressRange vwwn Custom 10:00:6C:9F:06:B0:00:00 10:00:6C:9F:06:BF:FF:FF
-</pre><p>
+</pre>
 Create a new VWWN Address Pool Range with the custom addresses.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:> New-HPOVAddressRange vmac Custom 12:22:33:44:55:00 12:22:33:44:66:FF
@@ -206,8 +233,10 @@ eTag                 : fc0f67d3-642f-4545-806a-f2e8c9441536
 created              : 2014-03-07 20:04:34.319
 modified             : 2014-03-07 20:04:34.319
 
-</pre><p>
+</pre>
 Create a new VMAC Address Pool Range with the custom addresses, and the returned new Address Range resource object created.
+
+
 
 ### Related Links
 

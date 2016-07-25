@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVManagedSan
 <p>
 Retrieve Managed SAN resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVManagedSan [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet is used to display or list the available Managed SAN resources in the appliance.
+
 
 ### Parameters
 
@@ -32,24 +35,34 @@ Managed SAN Name to retrieve.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
-<p> Single Resource
-<p> _**System.Collections.ArrayList &lt;HPOneView.Storage.ManagedSan&gt;**_
-<p> Multiple Resources
-<p>### Examples
+ Single Resource
+
+ _**System.Collections.ArrayList &lt;HPOneView.Storage.ManagedSan&gt;**_
+ Multiple Resources
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVManagedSan
 Name     State Status Network              Zoned Automated Zoning
 ----     ----- ------ -------              ----- ----------------
 Fabric A Ready OK     BNA Managed Fabric A Zoned             True
-</pre><p>
+</pre>
 Fabric B Ready OK     BNA Managed Fabric B Zoned             True
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVManagedSan "Fabric A"
@@ -57,8 +70,10 @@ Name     State Status Network              Zoned Automated Zoning
 ----     ----- ------ -------              ----- ----------------
 Fabric A Ready OK     BNA Managed Fabric A Zoned             True
 
-</pre><p>
+</pre>
 Show the 'Fabric A' Managed SAN resource object.
+
+
 
 ### Related Links
 
@@ -74,16 +89,19 @@ Show the 'Fabric A' Managed SAN resource object.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVManagedSan
 <p>
 Retrieve Managed SAN resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVManagedSan[ [-Name] &lt;Name&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet is used to display or list the available Managed SAN resources in the appliance.
+
 
 ### Parameters
 
@@ -99,29 +117,41 @@ Display the Managed SAN resources in list format for easier reading. Default wil
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
-<p> Single Resource
-<p> _**System.Array**_
-<p> Multiple Resources
-<p>### Examples
+ Single Resource
+
+ _**System.Array**_
+ Multiple Resources
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVManagedSan -list
 Name     State Status Network              Zoned Automated Zoning
 ----     ----- ------ -------              ----- ----------------
 Fabric A Ready OK     BNA Managed Fabric A Zoned             True
-</pre><p>
+</pre>
 Fabric B Ready OK     BNA Managed Fabric B Zoned             True
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVManagedSan "Fabric A"
-</pre><p>
+</pre>
 Show the 'Fabric A' Managed SAN resource object.
+
+
 
 ### Related Links
 

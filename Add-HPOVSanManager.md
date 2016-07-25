@@ -3,14 +3,16 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Add-HPOVSanManager
 <p>
 Add a supported SAN Manager
+
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [-Port] &lt;Int32&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt;[ [-UseSsl] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [-Port] &lt;Int32&gt; [-SnmpUserName] &lt;String&gt; [-SnmpAuthLevel] &lt;String&gt; [-SnmpAuthProtocol] &lt;String&gt; [-SnmpAuthPassword] &lt;String&gt; [-SnmpPrivProtocol] &lt;String&gt; [-SnmpPrivPassword] &lt;String&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Add a new SAN Manager to the appliance.  SAN Managers are hardware or software systems that manage SANs. The SAN Managers resource enables you to bring SAN management systems and the SANs they manage under management of the appliance. You can associate the managed SANs to Fibre Channel networks on the appliance when creating a (New-HPOVNetwork) or updating an existing (Set-HPOVNetwork) Fibre Channel Network Resource. This enables the appliance to automate zoning to make the SANs visible to server profiles. Zoning defines connections between Fibre Channel endpoints. Zones are a group of endpoints that can communicate with each other. Open SANs allow communication between all endpoints.
@@ -24,6 +26,7 @@ Supported SAN Managers are:
 * Cisco MDS (FC-only)
 	
 Please see the HPE OneView Support Matrix for supported versions.
+
 
 ### Parameters
 
@@ -117,21 +120,31 @@ Username used to authenticate and manage the SAN Manager.  This is only applicab
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task.
-<p>### Examples
+ Async task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Add-HPOVSanManager -type BNA -hostname BNA.contoso.com -username Administrator -password password -usessl
 PS C:\> Wait-HPOVTaskComplete $task
                         
-</pre><p>
+</pre>
 Add a new Brocade Network Advisor SAN Manager.
+
+
 
 ### Related Links
 
@@ -146,19 +159,22 @@ Add a new Brocade Network Advisor SAN Manager.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Add-HPOVSanManager
 <p>
 Add a supported SAN Manager
+
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVSanManager [-Type] &lt;Type&gt; [-Hostname] &lt;Hostname&gt;[ [-Port] &lt;Port&gt;] [-Username] &lt;Username&gt; [-Password] &lt;Password&gt;[ [-UseSsl] &lt;UseSsl&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVSanManager [-Type] &lt;Type&gt; [-Hostname] &lt;Hostname&gt;[ [-Port] &lt;Port&gt;] [-Username] &lt;Username&gt; [-Password] &lt;Password&gt; [-SnmpUserName] &lt;SnmpUserName&gt;[ [-SnmpAuthLevel] &lt;SnmpAuthLevel&gt;][ [-SnmpAuthProtocol] &lt;SnmpAuthProtocol&gt;][ [-SnmpAuthPassword] &lt;SnmpAuthPassword&gt;][ [-SnmpPrivProtocol] &lt;SnmpPrivProtocol&gt;][ [-SnmpPrivPassword] &lt;SnmpPrivPassword&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Add a new SAN Manager to the appliance.  SAN Managers are hardware or software systems that manage SANs. The SAN Managers resource enables you to bring SAN management systems and the SANs they manage under management of the appliance. You can associate the managed SANs to Fibre Channel networks on the appliance when creating a (New-HPOVNetwork) or updating an existing (Set-HPOVNetwork) Fibre Channel Network Resource. This enables the appliance to automate zoning to make the SANs visible to server profiles. Zoning defines connections between Fibre Channel endpoints. Zones are a group of endpoints that can communicate with each other. Open SANs allow communication between all endpoints.
 
 Supported SAN Managers are 'Brocade SAN Network Advisor' and 'NP Networking 5900CP'.  Please see the HP OneView Support Matrix for supported versions.
+
 
 ### Parameters
 
@@ -237,21 +253,31 @@ Use to enable SSL communication with the SAN Manager (specifically for the BNA S
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task.
-<p>### Examples
+ Async task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Add-HPOVSanManager -type BNA -hostname BNA.contoso.com -username Administrator -password password -usessl
 PS C:\> Wait-HPOVTaskComplete $task
                         
-</pre><p>
+</pre>
 Add a new Brocade Network Advisor SAN Manager.
+
+
 
 ### Related Links
 

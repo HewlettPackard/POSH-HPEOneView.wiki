@@ -3,19 +3,22 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Update-HPOVEnclosure
 <p>
 Update or Refresh an enclosure.
+
 ### SYNTAX
 <p>
 <pre><code>Update-HPOVEnclosure [-Enclosure] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Refresh] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVEnclosure [-Enclosure] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Reapply] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will update or refresh an enclosure.  An Enclosure Refresh will instruct HPE OneView to go inventory the enclosure and update any missing management configurations.
 
 Use the -Refresh switch for scenarios where adding an enclosure results in a warning or critical error when a BL server cannot be managed due to an existing _HPOneViewAdmin account that cannot be reset or too many HP SSO Certificates are configured (iLO supports no more than 5) and you have manually cleared the HP SSO list and/or removed the _HPOneViewAdmin account.
+
 
 ### Parameters
 
@@ -60,27 +63,39 @@ Refresh the enclosure to fix configuration issues.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Enclosure resource.
-<p> _**System.Array**_
-<p> Multiple Enclosure resources.
-<p>### Return Values
+ Single Enclosure resource.
+
+ _**System.Array**_
+ Multiple Enclosure resources.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task Resource object for monitoring the enclosure import process.
-<p>### Examples
+ Async task Resource object for monitoring the enclosure import process.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Update-HPOVEnclosure -Refresh
-</pre><p>
+</pre>
 Refresh all available enclosures, from all connected sessions.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Update-HPOVEnclosure Enclosure1 -Refresh
-</pre><p>
+</pre>
 Refresh 'Enclosure1' enclosure.
+
+
 
 ### Related Links
 
@@ -96,20 +111,23 @@ Refresh 'Enclosure1' enclosure.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Update-HPOVEnclosure
 <p>
 Update or Refresh an enclosure.
+
 ### SYNTAX
 <p>
 <pre><code>Update-HPOVEnclosure[ [-Enclosure] &lt;Enclosure&gt;] [-Refresh] &lt;Refresh&gt;[ [-Monitor] &lt;Monitor&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVEnclosure[ [-Enclosure] &lt;Enclosure&gt;] [-Reapply] &lt;Reapply&gt;[ [-Monitor] &lt;Monitor&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVEnclosure[ [-Enclosure] &lt;Enclosure&gt;] [-UpdateFromEG] &lt;UpdateFromEG&gt;[ [-Monitor] &lt;Monitor&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will update or refresh an enclosure.  An Enclosure Refresh will instruct HP OneView to go inventory the enclosure and update any missing management configurations.  An Enclosure Update from EG will re-apply the Enclosure Group configuration for compliance.
 
 Use the -Refresh switch for scenarios where adding an enclosure results in a warning or critical error when a BL server cannot be managed due to an existing _HPOneViewAdmin account that cannot be reset or too many HP SSO Certificates are configured (iLO supports no more than 5) and you have manually cleared the HP SSO list and/or removed the _HPOneViewAdmin account.
+
 
 ### Parameters
 
@@ -141,35 +159,49 @@ Optional. Wait for the update task to complete.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Enclosure resource.<p> _**System.Array**_
-<p> Multiple Enclosure resources.<p>### Return Values
+ Single Enclosure resource.
+ _**System.Array**_
+ Multiple Enclosure resources.
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task Resource object for monitoring the enclosure import process.
-<p>### Examples
+ Async task Resource object for monitoring the enclosure import process.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Update-HPOVEnclosure -Refresh
-</pre><p>
+</pre>
 Refresh all available enclosures.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Update-HPOVEnclosure Enclosure1 -Refresh
-</pre><p>
+</pre>
 Refresh 'Enclosure1' enclosure.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Update-HPOVEnclosure -UpdateFromEG
-</pre><p>
+</pre>
 Re-apply Enclosure Group settings all available enclosures.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Update-HPOVEnclosure Enclosure1 -UpdateFromEG
-</pre><p>
+</pre>
 Re-apply Enclosure Group settings 'Enclosure1' enclosure.
+
+
 
 ### Related Links
 

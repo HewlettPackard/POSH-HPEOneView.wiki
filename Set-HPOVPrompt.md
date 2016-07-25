@@ -2,17 +2,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVPrompt
 <p>
 (Deprecated) Modify the HPOneView POSH Prompt.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVPrompt [-Enable] &lt;Enable&gt;[ [-Global] &lt;Global&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVPrompt [-Disable] &lt;Disable&gt;[ [-Global] &lt;Global&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Deprecated in 1.20.0164 Release. Please use Show-HPOVAppliance to see what appliance you are connected to.
+
 
 ### Parameters
 
@@ -43,20 +46,30 @@ Disable the default prompt display for the current user.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**None.**_
-<p> <p>### Examples
+ 
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 [HPONEVIEW]: [Not Connected] PS C:\Users\User> Set-HPOVPrompt -Disable
 PS C:\Users\User>
 
-</pre><p>
+</pre>
 Disable the HPOneView POSH Library prompt for the current user, and return to original value.
+
+
 
 ### Related Links
 

@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVSnmpReadCommunity
 <p>
 GRetrieve Appliance SNMP Read Community.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVSnmpReadCommunity [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Get the configured appliance SNMP Read Community string.
+
 
 ### Parameters
 
@@ -27,19 +30,29 @@ Default Value: ${Global:ConnectSessions} | ? Default
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The SNMP Read Community.
-<p>### Examples
+ The SNMP Read Community.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVSnmpReadCommunity
-</pre><p>
+</pre>
 Retrieve the SNMP Read Community string the appliance is configured to use from all connected sessions.
+
+
 
 ### Related Links
 
@@ -49,34 +62,47 @@ Retrieve the SNMP Read Community string the appliance is configured to use from 
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVSnmpReadCommunity
 <p>
 GRetrieve Appliance SNMP Read Community.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVSnmpReadCommunity [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Get the configured appliance SNMP Read Community string.
+
 
 ### Parameters
 
 &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The SNMP Read Community.
-<p>### Examples
+ The SNMP Read Community.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVSnmpReadCommunity
-</pre><p>
+</pre>
 Retrieve the SNMP Read Community string the appliance is configured to use.
+
+
 
 ### Related Links
 

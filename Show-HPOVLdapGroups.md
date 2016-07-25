@@ -2,16 +2,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Show-HPOVLdapGroups
 <p>
 List Directory Groups from the configured LDAP Directory.
+
 ### SYNTAX
 <p>
 <pre><code>Show-HPOVLdapGroups [-UserName] &lt;UserName&gt; [-password] &lt;password&gt; [-authProvider] &lt;authProvider&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will display the groups found when specifying the appropriate configured directory.  The displayed Directory Groups can then be used to define new Directory Group Role assignment on the appliance with the New-HPOVLdapGroup cmdlet.
+
 
 ### Parameters
 
@@ -35,28 +38,40 @@ Configured LDAP Directory Domain Name
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Security.SecureString**_
-<p> Directory User Account password.<p>### Return Values
+ Directory User Account password.
+
+
+### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroup [System.String]**_
-<p> Authentication Directory Group
-<p> _**System.Array**_
-<p> Array of Authentication Directory Groups found.
-<p>### Examples
+ Authentication Directory Group
+
+ _**System.Array**_
+ Array of Authentication Directory Groups found.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Show-HPOVLdapGroups -u 'Sarah Peterson' -d Domain1
-</pre><p>
+</pre>
 Get list of Directory Groups from Domain1 and prompt for password.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $password = convertto-securestring -asplaintext "password123890" -force
 PS C:\> Show-HPOVLdapGroups -u 'Sarah Peterson' -p $password -d Domain99
 
-</pre><p>
+</pre>
 Automate list of Directory Groups from Domain99 with the provided password.
+
+
 
 ### Related Links
 

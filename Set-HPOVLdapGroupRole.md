@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVLdapGroupRole
 <p>
 Assign or change roles for LDAP Groups.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVLdapGroupRole [-authProvider] &lt;String&gt; [-Group] &lt;Object&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Changes current roles of an LDAP Group with a given set of roles.  You must provide the list of all roles the LDAP Group should be set to, and not a subset of roles.
+
 
 ### Parameters
 
@@ -71,28 +74,39 @@ LDAP/Active Directory Domain Name
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.SecureString**_
-<p> Directory User Account password
-<p>### Return Values
+ Directory User Account password
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Updated LDAP Group object with new role assignment(s).
-<p>### Examples
+ Updated LDAP Group object with new role assignment(s).
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVLdapGroupRole -d Domain1 -GroupName "MY Directory Group1" -roles "Server administrator" -u 'Sarah Peterson'
-</pre><p>
+</pre>
 Add "MY Directory Group1" from Domain1 with Server Administrator role and prompt for password for group validation.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $roles = "Server administrator","Backup administrator"
 PS C:\> $password = convertto-securestring -asplaintext "password123890" -force
 PS C:\> Set-HPOVLdapGroupRole -d Domain1 -GroupName "MY Directory Group1" -roles $roles -u 'Sarah Peterson' -p $password
 
-</pre><p>
+</pre>
 Set "MY Directory Group1" from Domain1 with Server and Backup administrator roles, and specify password for group validation.
+
+
 
 ### Related Links
 
@@ -108,16 +122,19 @@ Set "MY Directory Group1" from Domain1 with Server and Backup administrator role
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVLdapGroupRole
 <p>
 Assign or change roles for LDAP Groups.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVLdapGroupRole [-authProvider] &lt;authProvider&gt; [-GroupName] &lt;GroupName&gt; [-Roles] &lt;Roles&gt; [-UserName] &lt;UserName&gt; [-Password] &lt;Password&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Changes current roles of an LDAP Group with a given set of roles.  You must provide the list of all roles the LDAP Group should be set to, and not a subset of roles.
+
 
 ### Parameters
 
@@ -162,26 +179,37 @@ User account password
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.SecureString**_
-<p> Directory User Account password<p>### Return Values
+ Directory User Account password
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Updated LDAP Group object with new role assignment(s).
-<p>### Examples
+ Updated LDAP Group object with new role assignment(s).
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVLdapGroupRole -d Domain1 -GroupName "MY Directory Group1" -roles "Server administrator" -u 'Sarah Peterson'
-</pre><p>
+</pre>
 Add "MY Directory Group1" from Domain1 with Server Administrator role and prompt for password for group validation.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $roles = "Server administrator","Backup administrator"
 PS C:\> $password = convertto-securestring -asplaintext "password123890" -force
 PS C:\> Set-HPOVLdapGroupRole -d Domain1 -GroupName "MY Directory Group1" -roles $roles -u 'Sarah Peterson' -p $password
-</pre><p>
+</pre>
 Set "MY Directory Group1" from Domain1 with Server and Backup administrator roles, and specify password for group validation.
+
+
 
 ### Related Links
 

@@ -3,28 +3,40 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVRole
 <p>
 Get role of user.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVRole [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Deprecated Cmdlet as of v2.0.  Please use the Get-HPOVUser Cmdlet to retrieve User Roles.
+
 
 ### Parameters
 
 &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**None.**_
-<p> <p>### Examples
+ 
+
+
+### Examples
+
 
 ### Related Links
 
@@ -37,16 +49,19 @@ _**None.**_
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVRole
 <p>
 Get role of user.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVRole [-Name] &lt;Name&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Display the role the specified user account is assigned to.
+
 
 ### Parameters
 
@@ -57,21 +72,32 @@ The name of the user account to have a role assigned.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.UserRole [System.Management.Automation.PSCustomObject]**_
-<p> Single Role
-<p> _**System.Array**_
-<p>       Multiple Roles
-<p>### Examples
+ Single Role
+
+ _**System.Array**_
+       Multiple Roles
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVRole Sally
-</pre><p>
+</pre>
 Get the assigned role(s) for Sally's user account.
+
+
 
 ### Related Links
 

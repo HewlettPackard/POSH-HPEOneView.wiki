@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVStorageVolumeTemplate
 <p>
 Retrieve Storage Volume Template (SVT) resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVStorageVolumeTemplate [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieve configured Storage Volume Template(s) from the appliance.
+
 
 ### Parameters
 
@@ -33,29 +36,42 @@ The Storage Volume Template name.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Storage Volume Template
-<p> _**System.Array**_
-<p> Multiple Storage Volume Template
-<p> _**The matching Storage Volume Template resource(s).**_
-<p> 
+ Single Storage Volume Template
+
+ _**System.Array**_
+ Multiple Storage Volume Template
+
+ _**The matching Storage Volume Template resource(s).**_
+ 
  The matching Storage Volume Template resource(s).
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVStorageVolumeTemplate
-</pre><p>
+</pre>
 Get all available Storage Volume Templates.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVStorageVolumeTemplate -templateName R5SVT-1
-</pre><p>
+</pre>
 Get the 'R5SVT-1' template.
+
+
 
 ### Related Links
 
@@ -68,16 +84,19 @@ Get the 'R5SVT-1' template.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVStorageVolumeTemplate
 <p>
 Retrieve Storage Volume Template (SVT) resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVStorageVolumeTemplate[ [-templateName] &lt;templateName&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieve configured Storage Volume Template(s) from the appliance.
+
 
 ### Parameters
 
@@ -94,29 +113,42 @@ OPTIONAL. Display the Storage Volume Templates in a list.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Storage Volume Template
-<p> _**System.Array**_
-<p> Multiple Storage Volume Template
-<p> _**The matching Storage Volume Template resource(s).**_
-<p> 
+ Single Storage Volume Template
+
+ _**System.Array**_
+ Multiple Storage Volume Template
+
+ _**The matching Storage Volume Template resource(s).**_
+ 
  The matching Storage Volume Template resource(s).
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVStorageVolumeTemplate
-</pre><p>
+</pre>
 Get all available Storage Volume Templates.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVStorageVolumeTemplate -templateName R5SVT-1
-</pre><p>
+</pre>
 Get the 'R5SVT-1' template.
+
+
 
 ### Related Links
 

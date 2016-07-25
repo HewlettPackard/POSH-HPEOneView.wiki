@@ -2,18 +2,21 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVQosTrafficClass
 <p>
 Create QoS Traffic Classifier Object
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVQosTrafficClass [-Name] &lt;String&gt; [-MaxBandwidth] &lt;Int32&gt; [-BandwidthShare] &lt;String&gt; [-EgressDot1pValue] &lt;Int32&gt; [-IngressDot1pClassMapping] &lt;Array&gt; [-IngressDscpClassMapping] &lt;Array&gt;[ [-RealTime] &lt;SwitchParameter&gt;][ [-Enabled] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This helper Cmdlet provides the capability to create a new QoS Traffic Classifier Object, which can then be added to either a Logical Interconnect Group, or Logica Interconnect resource.
 
 Only non-FCoE Traffic Classifiers are allowed to be created.  When creating the "Best effort" Traffic Classifier, only the MaxBandwidth parameter is allowed to be modified.
+
 
 ### Parameters
 
@@ -106,13 +109,18 @@ Specifies whether the traffic class is real time. Only 1 traffic class can be re
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Networking.QosTrafficClassifier [System.Management.Automation.PSCustomObject]**_
-<p> QoS Traffic Classifier Object
+ QoS Traffic Classifier Object
  
  @{ 
  	qosTrafficClass = [PSCustomObject]@{
@@ -134,15 +142,20 @@ _**HPOneView.Networking.QosTrafficClassifier [System.Management.Automation.PSCus
  	}
  
  }
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $Class1 = New-HPOVQosTrafficClass -Name Class1 -MaxBandwidth 50 -BandwidthShare 20 -ExgressDot1pValue 2 -IngressDot1pClassMapping 5,6 -EgressDscpClassMapping 'DSCP 0, CS0','DSCP 10, AF11','DSCP 12, AF12','DSCP 14, AF13'  -Enabled
 PS C:\> $Class2 = New-HPOVQosTrafficClass -Name Class2 -MaxBandwidth 10 -BandwidthShare 10 -ExgressDot1pValue 3 -IngressDot1pClassMapping 1 -EgressDscpClassMapping 'DSCP 30, AF33','SCP 32, CS4' -Enabled
 PS C:\> $TrafficClasses = $Class1,$Class2
 
-</pre><p>
+</pre>
 Create new traffic class objects 'Class1' and 'Class2', creating a new collection $TrafficClasses.
+
+
 
 ### Related Links
 

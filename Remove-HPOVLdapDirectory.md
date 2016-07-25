@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVLdapDirectory
 <p>
 Remove authentication Directory.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVLdapDirectory [-Directory] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Remove authentication Directory from the appliance. Can provide Directory Name or Object for removal.
+
 
 ### Parameters
 
@@ -48,27 +51,39 @@ Foreably remove the resource from the appliance.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
-<p> Single Directory object
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
-<p> Collection of Directories
-<p>### Return Values
+ Single Directory object
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
+ Collection of Directories
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Resource Removed Status
-<p>### Examples
+ Resource Removed Status
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVLdapDirectory -Directory "My Directory1"
-</pre><p>
+</pre>
 Remove "My Directroy Group1" from the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLdapDirectory | Remove-HPOVLdapDirectory
-</pre><p>
+</pre>
 Get all Directories and remove them from all connected appliances.
+
+
 
 ### Related Links
 
@@ -89,16 +104,19 @@ Get all Directories and remove them from all connected appliances.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVLdapDirectory
 <p>
 Remove authentication Directory.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVLdapDirectory [-Directory] &lt;Directory&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Remove authentication Directory from the appliance. Can provide Directory Name or Object for removal.
+
 
 ### Parameters
 
@@ -120,25 +138,37 @@ Configured authentication Directory Name or Object.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Array**_
-<p> Collection of Directories<p> _**System.Management.Automation.PSCustomObject**_
-<p> Single Directory object<p>### Return Values
+ Collection of Directories
+ _**System.Management.Automation.PSCustomObject**_
+ Single Directory object
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async removal task
-<p>### Examples
+ Async removal task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVLdapDirectory -Directory "My Directory1"
-</pre><p>
+</pre>
 Remove "My Directroy Group1" from the appliance
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLdapDirectory | Remove-HPOVLdapDirectory
-</pre><p>
+</pre>
 Get all Directories and remove them from the appliance
+
+
 
 ### Related Links
 

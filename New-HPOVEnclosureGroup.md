@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVEnclosureGroup
 <p>
 Create an Enclosure Group.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-PowerRedundantMode] &lt;String&gt; [-ConfigurationScript] &lt;String&gt;[ [-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [-LigPrefix] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [-PowerRedundantMode] &lt;String&gt; [-ConfigurationScript] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVEnclosureGroup [-ImportFile] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Create a new Enclosure Group.  An existing Logical Interconnect Group must be created prior to creating an Enclosure Group.
+
 
 ### Parameters
 
@@ -96,22 +99,31 @@ Provide an Onboard Administrator administrator account.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
-<p> Single Logical Interconnect Group resource object.
-<p>### Return Values
+ Single Logical Interconnect Group resource object.
+
+
+
+### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
-<p> The newly created enclosure group resource
-<p>### Examples
+ The newly created enclosure group resource
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $mylig = Get-HPOVLogicalInterconnectGroup -name "myLogicalInterconnectGroup"
 PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -logicalInterConnectGroup $mylig.uri
 
-</pre><p>
+</pre>
 Get the "myLogicalInterconnectGroup" object and pass it to create the "MyGroup" Enclosure Group.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $Prodlig = Get-HPOVLogicalInterconnectGroup -name "Production LIG"
@@ -120,18 +132,22 @@ PS C:\> $ConfigurationScript = '#Configure Insight Remote Support CentralConnect
 >>  ENABLE REMOTE_SUPPORT IRS 80.80.1.14 7906'
 PS C:\> New-HPOVEnclosureGroup -name "Production Enclosure Group 1" -LogicalInterconnectGroupMapping @{1 = $Prodlig; 2 = $Prodlig; 5 = $DMZlig; 6 = $DMZlig} -ConfigurationScript $ConfigurationScript
 
-</pre><p>
+</pre>
 Get two different Logical Interconnect Groups, define an OA Configuration Script, then assign the LIGs to the specific Interconnect Bays for appliance 'MyAppliance1.domain.com'.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -DiscoverFromEnclosure -OAAddress MyOAIP.domain.com -Username Administrator -Password MyPassword
-</pre><p>
+</pre>
 Connect to the provided Onboard Administrator, detect the Interconnect Bay population to then create both a Logical Interconnect Group and associate it with the Enclosure Group being requested.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -DiscoverFromEnclosure -OAAddress MyOAIP.domain.com -Username Administrator -Password MyPassword -LigPrefix 'My LIG Policy'
-</pre><p>
+</pre>
 Connect to the provided Onboard Administrator, detect the Interconnect Bay population to then create both a Logical Interconnect Group ('My LIG Policy') and associate it with the Enclosure Group being requested.
+
+
 
 ### Related Links
 
@@ -143,16 +159,19 @@ Connect to the provided Onboard Administrator, detect the Interconnect Bay popul
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVEnclosureGroup
 <p>
 Create an Enclosure Group.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVEnclosureGroup [-name] &lt;name&gt; [-logicalInterconnectGroup] &lt;logicalInterconnectGroup&gt;[ [-interconnectBayMappingCount] &lt;interconnectBayMappingCount&gt;][ [-configurationScript] &lt;configurationScript&gt;][ [-stackingMode] &lt;stackingMode&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Create a new Enclosure Group.  An existing Logical Interconnect Group must be created prior to creating an Enclosure Group.
+
 
 ### Parameters
 
@@ -184,21 +203,31 @@ The stacking mode of the enclosure group.  Enclosure mode is currently the only 
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Logical Interconnect Group resource object<p>### Return Values
+ Logical Interconnect Group resource object
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The newly created enclosure group resource
-<p>### Examples
+ The newly created enclosure group resource
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $mylig = Get-HPOVLogicalInterconnectGroup -name "myLogicalInterconnectGroup"
 PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -logicalInterConnectGroup $mylig.uri
 
-</pre><p>
+</pre>
 Get the "myLogicalInterconnectGroup" object and pass it to create the "MyGroup" Enclosure Group.
+
+
 
 ### Related Links
 

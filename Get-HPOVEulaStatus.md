@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVEulaStatus
 <p>
 Retrieve EULA status.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVEulaStatus [-Appliance] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Determine if the EULA for the specified appliance needs to be accepted.  This is typically called during First Time Setup of the appliance.
+
 
 ### Parameters
 
@@ -23,19 +26,29 @@ The FQDN or IP Address of an HPE OneView appliance must be provided.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Boolean**_
-<p> True if the appliance requires the EULA to be accepted, otherwise False.
-<p>### Examples
+ True if the appliance requires the EULA to be accepted, otherwise False.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVEulaStatus -appliance myappliance.acme.com
-</pre><p>
+</pre>
 Get the EULA status from myappliance.acme.com
+
+
 
 ### Related Links
 
@@ -46,16 +59,19 @@ Get the EULA status from myappliance.acme.com
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVEulaStatus
 <p>
 Retrieve EULA status.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVEulaStatus[ [-appliance] &lt;appliance&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Determine if the EULA for the specified appliance needs to be accepted.  This is typically called during First Time Setup of the appliance.
+
 
 ### Parameters
 
@@ -66,19 +82,29 @@ The hostname or IP address of the HP OneView appliance. If not specified, a conn
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Boolean**_
-<p> True if the appliance requires the EULA to be accepted, otherwise False.
-<p>### Examples
+ True if the appliance requires the EULA to be accepted, otherwise False.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVEulaStatus -appliance "myappliance.acme.com"
-</pre><p>
+</pre>
 Get the EULA status from myappliance.acme.com
+
+
 
 ### Related Links
 

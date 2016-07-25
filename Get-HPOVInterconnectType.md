@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVInterconnectType
 <p>
 Retrieve Interconnect Type resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVInterconnectType [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-list] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVInterconnectType [-PartNumber] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-list] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieves a list of all Interconnect Types or just specific ones via a query if the name or partnumber parameters are provided.
+
 
 ### Parameters
 
@@ -43,34 +46,48 @@ Display Interconnect Types in a table list format, showing Name, Part Number and
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Networking.InterconnectType [System.Management.Automation.PSCustomObject]**_
-<p> Single Interconnect Type resource.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Networking.InterconnectType&gt;**_
-<p> Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
-<p> _**An Interconnect Type or collection of Interconnect Types.**_
-<p> 
+ Single Interconnect Type resource.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Networking.InterconnectType&gt;**_
+ Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
+
+ _**An Interconnect Type or collection of Interconnect Types.**_
+ 
  An Interconnect Type or collection of Interconnect Types.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVInterconnectType
-</pre><p>
+</pre>
 Returns all Interconnect Types available from all connected appliances to standard output.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVInterconnect -name "HP VC FlexFabric 10Gb/24-Port Module"
-</pre><p>
+</pre>
 Returns just the 'HP VC FlexFabric 10Gb/24-Port Module' Interconnect Type object to standard output.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVInterconnect -name "571956-B21"
-</pre><p>
+</pre>
 Returns just the partnumber '571956-B21' Interconnect Type object to standard output.
+
+
 
 ### Related Links
 
@@ -81,17 +98,20 @@ Returns just the partnumber '571956-B21' Interconnect Type object to standard ou
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVInterconnectType
 <p>
 Retrieve Interconnect Type resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVInterconnectType[ [-name] &lt;name&gt;][ [-list] &lt;list&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVInterconnectType [-partNumber] &lt;partNumber&gt;[ [-list] &lt;list&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieves a list of all Interconnect Types or just specific ones via a query if the name or partnumber parameters are provided.
+
 
 ### Parameters
 
@@ -112,34 +132,48 @@ Display Interconnect Types in a table list format, showing Name, Part Number and
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Interconnect Type resource.
-<p> _**System.Array**_
-<p> Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
-<p> _**An Interconnect Type or collection of Interconnect Types.**_
-<p> 
+ Single Interconnect Type resource.
+
+ _**System.Array**_
+ Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
+
+ _**An Interconnect Type or collection of Interconnect Types.**_
+ 
  An Interconnect Type or collection of Interconnect Types.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVInterconnectType
-</pre><p>
+</pre>
 Returns all Interconnect Types available by the appliance to standard output.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVInterconnect -name "HP VC FlexFabric 10Gb/24-Port Module"
-</pre><p>
+</pre>
 Returns just the 'HP VC FlexFabric 10Gb/24-Port Module' Interconnect Type object to standard output.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVInterconnect -name "571956-B21"
-</pre><p>
+</pre>
 Returns just the partnumber '571956-B21' Interconnect Type object to standard output.
+
+
 
 ### Related Links
 

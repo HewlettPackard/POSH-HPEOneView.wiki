@@ -2,20 +2,23 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVServerProfileTemplate
 <p>
 Retrieve Server Profile Template resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfileTemplate [-Name] &lt;String&gt;[ [-Export] &lt;SwitchParameter&gt;] [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfileTemplate [-Name] &lt;String&gt;[ [-Detailed] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will obtain a collection of Server Profile Template resources, or a specific Server Profile Template with the specified name. It returns all aspects of the Server Profile Template.
     
 This will also provide the ability to export Server Profile Template objects to their own JSON encoded file.  All appliance unique properties (minus the Server Hardware Type, Enclosure Group, and Connection Network assignment) are removed.  Connection layout, assigned addresses, networks, bandwidth, BIOS, Boot Order, Firmware settings will all be retained.  Assigned Address types will change from Virtual to UserDefined in order to retain their assignment.
+
 
 ### Parameters
 
@@ -52,23 +55,33 @@ The name of the specific Server Profile Template resource to retrieve.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None**_
-<p> 
+ 
  None
- <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
-<p> Single Server Profile Tempalte resource.
-<p> _**System.Collections.ArrayList &lt;HPOneView.ServerProfileTemplate&gt;**_
-<p> Multiple Server Profile Tempalte resources.
-<p>### Examples
+ Single Server Profile Tempalte resource.
+
+ _**System.Collections.ArrayList &lt;HPOneView.ServerProfileTemplate&gt;**_
+ Multiple Server Profile Tempalte resources.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $templates = Get-HPOVServerProfileTemplate
-</pre><p>
+</pre>
 Return all the server profile  templates managed by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVServerProfileTemplate -name 'Hypervisor Gen9 Compute Node Template'
@@ -76,23 +89,28 @@ Name                                  Status Server Hardware Type Enclosure Grou
 ----                                  ------ -------------------- --------------- -------- ---------------
 Hypervisor Gen9 Compute Node Template OK     BL460c Gen9 1        Hypervisor EG 1 Bay      Node 1
 
-</pre><p>
+</pre>
 Return the server profile template resource with name 'Hypervisor Gen9 Compute Node Template'.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $profiletemplates = Get-HPOVServerProfileTemplate profile*
-</pre><p>
+</pre>
 Return server profile  template resources that match 'profile*'.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVServerProfileTemplate -export -location c:\profiles
-</pre><p>
+</pre>
 Save all Server Profile Template objects to their own backup file to C:\profiles.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Get-HPOVServerProfileTemplate -name Profile1 -export -location c:\profiles
-</pre><p>
+</pre>
 Save Profile1 Server Profile  template object to its own backup file in C:\pro
+
+
 
 ### Related Links
 

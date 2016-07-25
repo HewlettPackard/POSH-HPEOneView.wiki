@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Install-HPOVApplianceCertificate
 <p>
 Install signed private key.
+
 ### SYNTAX
 <p>
 <pre><code>Install-HPOVApplianceCertificate [-Certificate] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 After using New-HPOVApplianceCSR to generate a Certificate Signing Request (CSR), this Cmdlet will install the CA signed and approved SSL private key to the appliance.
+
 
 ### Parameters
 
@@ -33,16 +36,22 @@ The private key certificate for the appliance. Use Get-Content (GC) to read the 
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Certificate file read by Get-Content -Raw.
-<p> _**System.Array**_
-<p> Certificate file read by Get-Content.
-<p>### Return Values
+ Certificate file read by Get-Content -Raw.
+
+ _**System.Array**_
+ Certificate file read by Get-Content.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
+ Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
  
  #.EXAMPLE
  PS C:\> $Task = gc C:\dir\hpov.cer | Install-HPOVApplianceCertificate | Wait-HPOVTaskComplete
@@ -54,7 +63,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  PS C:\> Install-HPOVApplianceCertificate $Cert | Wait-HPOVTaskComplete
  
  Read the signed SSL certificate private key and install it on the appliance, and wait for the task to complete.
-<p>### Examples
+
+
+
+### Examples
+
 
 ### Related Links
 
@@ -68,16 +81,19 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Install-HPOVApplianceCertificate
 <p>
 Install signed private key.
+
 ### SYNTAX
 <p>
 <pre><code>Install-HPOVApplianceCertificate [-Certificate] &lt;Certificate&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 After using New-HPOVApplianceCSR to generate a Certificate Signing Request (CSR), this CMDLET will install the CA signed and approved SSL private key to the appliance.
+
 
 ### Parameters
 
@@ -89,14 +105,20 @@ The private key certificate for the appliance. Use Get-Content (GC) to read the 
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Certificate file read by Get-Content -Raw.<p> _**System.Array**_
-<p> Certificate file read by Get-Content.<p>### Return Values
+ Certificate file read by Get-Content -Raw.
+ _**System.Array**_
+ Certificate file read by Get-Content.
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
+ Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
  
  #.EXAMPLE
  PS C:\> $Task = gc C:\dir\hpov.cer | Install-HPOVApplianceCertificate | Wait-HPOVTaskComplete
@@ -108,7 +130,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  PS C:\> Install-HPOVApplianceCertificate $Cert | Wait-HPOVTaskComplete
  
  Read the signed SSL certificate private key and install it on the appliance, and wait for the task to complete.
-<p>### Examples
+
+
+
+### Examples
+
 
 ### Related Links
 

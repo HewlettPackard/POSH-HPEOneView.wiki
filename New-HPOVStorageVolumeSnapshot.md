@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVStorageVolumeSnapshot
 <p>
 Create new Storage Volume Snapshot resource.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVStorageVolumeSnapshot [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-Volume] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will help create a Storage Volume Snapshot from an existing Storage Volume resource.  If a Snapshot Storage Pool has not been configured for the Storage Volume, the Snapshot cannot be created.
+
 
 ### Parameters
 
@@ -41,23 +44,34 @@ Specify the Storage Volume object to create a snapshot for.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
-<p> 
+ 
  HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]
- <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task to create storage volume snapshot.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Applinace.TaskResource&gt;**_
-<p> Multiple async tasks
-<p>### Examples
+ Async task to create storage volume snapshot.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Applinace.TaskResource&gt;**_
+ Multiple async tasks
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVStorageVolume 'Volume 1' -ApplianceConnection hpov.domain.com | New-HPOVStorageVolumeSnapshot
-</pre><p>
+</pre>
 Create a new storage volume snapshot using the default values.
+
+
 
 ### Related Links
 

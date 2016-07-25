@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Update-HPOVServer
 <p>
 Refresh the state of a server resource.
+
 ### SYNTAX
 <p>
 <pre><code>Update-HPOVServer [-Server] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 By using this Cmdlet, you can manually refresh the connection between the appliance and server hardware by using the Refresh option on the Actions menu. You must refresh server hardware if it has lost connectivity or if it is not synchronized with the appliance. Connectivity loss can occur during normal appliance operation. A device can become unsynchronized if you make changes to it outside of the appliance
+
 
 ### Parameters
 
@@ -33,29 +36,42 @@ The Server object or Name, or can be a Server Profile object.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Server Hardware Name
-<p> _**HPOneview.ServerHardware {System.Management.Automation.PSCustomObject}**_
-<p> Server Hardware Resource
-<p> _**HPOneview.ServerProfile {System.Management.Automation.PSCustomObject}**_
-<p> Server Profile Resource
-<p>### Return Values
+ Server Hardware Name
+
+ _**HPOneview.ServerHardware {System.Management.Automation.PSCustomObject}**_
+ Server Hardware Resource
+
+ _**HPOneview.ServerProfile {System.Management.Automation.PSCustomObject}**_
+ Server Profile Resource
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task that tracks the server refresh request.
-<p>### Examples
+ Async task that tracks the server refresh request.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVServer "Encl1, Bay 1" | Update-HPOVServer | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Refresh the state of the provided server hardware device.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $task = Get-HPOVServerProfile "Profile1" -ApplianceConnection "MyAppliance.domain.com" | Update-HPOVServer
-</pre><p>
+</pre>
 Refresh the state of the server hardware device assigned to the Server Profile object.
+
+
 
 ### Related Links
 
@@ -71,16 +87,19 @@ Refresh the state of the server hardware device assigned to the Server Profile o
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Update-HPOVServer
 <p>
 Refresh the state of a server resource.
+
 ### SYNTAX
 <p>
 <pre><code>Update-HPOVServer [-Server] &lt;Server&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 By using this Cmdlet, you can manually refresh the connection between the appliance and server hardware by using the Refresh option on the Actions menu. You must refresh server hardware if it has lost connectivity or if it is not synchronized with the appliance. Connectivity loss can occur during normal appliance operation. A device can become unsynchronized if you make changes to it outside of the appliance
+
 
 ### Parameters
 
@@ -92,26 +111,39 @@ The Server object or Name, or can be a Server Profile object.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Server Hardware Name<p> _**System.Management.Automation.PSCustomObject**_
-<p> Server Hardware Resource<p> _**System.Management.Automation.PSCustomObject**_
-<p> Server Profile Resource<p>### Return Values
+ Server Hardware Name
+ _**System.Management.Automation.PSCustomObject**_
+ Server Hardware Resource
+ _**System.Management.Automation.PSCustomObject**_
+ Server Profile Resource
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task that tracks the server refresh request.
-<p>### Examples
+ Async task that tracks the server refresh request.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVServer "Encl1, Bay 1" | Update-HPOVServer | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Refresh the state of the provided server hardware device.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $task = Get-HPOVServerProfile "Profile1" | Update-HPOVServer
-</pre><p>
+</pre>
 Refresh the state of the server hardware device assigned to the Server Profile object.
+
+
 
 ### Related Links
 

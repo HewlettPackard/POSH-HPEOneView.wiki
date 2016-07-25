@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVAuditLog
 <p>
 Get appliance audit log entries.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVAuditLog [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Using this Cmdlet will retrive the appliance Audit Log enteries and display them to the console.
+
 
 ### Parameters
 
@@ -27,16 +30,25 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.AuditLogEntry [System.Management.Automation.PSCustomObject]**_
-<p> Single Appliance Audit Log Entry
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuditLogEntry&gt;**_
-<p> Multiple  Appliance Audit Log Entries
-<p>### Examples
+ Single Appliance Audit Log Entry
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuditLogEntry&gt;**_
+ Multiple  Appliance Audit Log Entries
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVAuditLog
@@ -66,8 +78,10 @@ Action    : ADD
 Result    : SUCCESS
 Severity  : INFO
 Details   : Add firmware bundle /rest/firmware-drivers/CP026527
-</pre><p>
+</pre>
 Source IP :
+
+
 
 ### Related Links
 
@@ -77,16 +91,19 @@ Source IP :
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVAuditLog
 <p>
 Download appliance audit log.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVAuditLog[ [-Location] &lt;Location&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this cmdlet to download the on appliance audit log.
+
 
 ### Parameters
 
@@ -97,20 +114,30 @@ OPTIONAL. The full path to where the audit log will be saved to.  If omitted, cu
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**The generated audit log File**_
-<p> 
+ 
  The generated audit log File
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVAuditLog c:\temp
-</pre><p>
+</pre>
 Save the Appliance bacaudit log to C:\Temp
+
+
 
 ### Related Links
 

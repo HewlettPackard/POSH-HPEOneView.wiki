@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVUplinkSet
 <p>
 Create a new Uplink Set in a Logical Interconnect Group.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVUplinkSet [-Resource] &lt;Object&gt; [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-Networks] &lt;Array&gt; [-NativeEthNetwork] &lt;Object&gt; [-UplinkPorts] &lt;Array&gt; [-EthMode] &lt;String&gt; [-LacpTimer] &lt;String&gt; [-PrimaryPort] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVUplinkSet [-Resource] &lt;Object&gt; [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-Networks] &lt;Array&gt; [-UplinkPorts] &lt;Array&gt; [-fcUplinkSpeed] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Create a new Uplink Set in a Logical Interconnect Group. The Logical Interconnect Group must already exist.  Multiple networks and multiple uplink ports can be assigned to the uplink set during creation.
+
 
 ### Parameters
 
@@ -106,46 +109,61 @@ Specify the Fibre Channel Uplink Port speed.  Accepted values:
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
-<p> Logical Interconnect Resource from Get-HPOVLogicalInterconnect
-<p> _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
-<p> Logical Interconnect Group Resource from Get-HPOVLogicalInterconnectGroup
-<p>### Return Values
+ Logical Interconnect Resource from Get-HPOVLogicalInterconnect
+
+ _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+ Logical Interconnect Group Resource from Get-HPOVLogicalInterconnectGroup
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async Task Resource object.
-<p>### Examples
+ Async Task Resource object.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnectGroup 'LIG Prod' | New-HPOVUplinkSet -Name "Uplink Set 1" -Type Ethernet -Networks "RED","BLUE","GREEN" -NativeEthNetwork "RED" -UplinkPorts "BAY1:X5","BAY1:X6","BAY2:X5","BAY2:X6" -EthMode "Auto"
-</pre><p>
+</pre>
 To Create an Ethernet Uplink Template
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $ethNets = 'Net1','Net2','Net3' | Get-HPOVNetwork -Type Ethernet
 PS C:\> Get-HPOVLogicalInterconnectGroup 'LIG Prod' | New-HPOVUplinkSet -Name "Uplink Set 1" -Type Ethernet -Networks $ethNets -NativeEthNetwork $ethNets[0] -UplinkPorts "BAY1:X5","BAY1:X6","BAY2:X5","BAY2:X6" -EthMode "Auto"
 
-</pre><p>
+</pre>
 Get the network resource objects, and define a new Uplink Set template that will be assigned to the Logical Interconnect Group resource.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $LIGProd = Get-HPOVLogicalInterconnectGroup 'LIG Prod'
 PS C:\> New-HPOVUplinkSet -Resource $LIGProd -Name "Fabric A" -Type FibreChannel -Networks "FABRIC_A" -UplinkPorts "BAY1:X1","BAY1:X2"
 
-</pre><p>
+</pre>
 To Create a Fibre Channel Uplink Template for VC FlexFabric modules.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnect 'Encl1 LIG Prod' | New-HPOVUplinkSet -Name "New Uplink Set" -Type Ethernet -Networks "RED","BLUE","GREEN" -NativeEthNetwork "RED" -UplinkPorts "BAY1:X5","BAY1:X6","BAY2:X5","BAY2:X6" -EthMode "Auto"
-</pre><p>
+</pre>
 Add a new Uplink Set to an existing Logical Interconnect resource.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> $LI = Get-HPOVLogicalInterconnect 'Encl1 LIG Prod'
-</pre><p>
+</pre>
 PS C:\> New-HPOVUplinkSet -Resource $LI -Name "Fabric A" -Type FibreChannel -Networks FABRIC_A -UplinkPorts "BAY1:X1","BAY1:X2"
+
+
 
 ### Related Links
 
@@ -158,16 +176,19 @@ PS C:\> New-HPOVUplinkSet -Resource $LI -Name "Fabric A" -Type FibreChannel -Net
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVUplinkSet
 <p>
 Create a new Uplink Set in a Logical Interconnect Group.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVUplinkSet [-ligName] &lt;ligName&gt; [-Name] &lt;Name&gt; [-Type] &lt;Type&gt;[ [-Networks] &lt;Networks&gt;][ [-nativeEthNetwork] &lt;nativeEthNetwork&gt;][ [-UplinkPorts] &lt;UplinkPorts&gt;][ [-EthMode] &lt;EthMode&gt;][ [-lacpTimer] &lt;lacpTimer&gt;][ [-fcUplinkSpeed] &lt;fcUplinkSpeed&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Create a new Uplink Set in a Logical Interconnect Group. The Logical Interconnect Group must already exist.  Multiple networks and multiple uplink ports can be assigned to the uplink set during creation.
+
 
 ### Parameters
 
@@ -243,29 +264,41 @@ Specify the Fibre Channel Uplink Port speed.  Accepted values:
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Async Task Resource object.
-<p>### Examples
+ Async Task Resource object.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> New-HPOVUplinkSet -ligName "LIG Prod" -Name "US1" -Type "Ethernet" -Networks "RED","BLUE","GREEN" -NativeEthNetwork "RED" -UplinkPorts "BAY1:X5","BAY1:X6","BAY2:X5","BAY2:X6" -EthMode "Auto"
-</pre><p>
+</pre>
 To Create an Ethernet Uplink Template
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> New-HPOVUplinkSet -ligName "LIG Prod" -Name "Fabric A" -Type "FibreChannel" -Networks "FABRIC_A" -UplinkPorts "BAY1:X1","BAY1:X2"
-</pre><p>
+</pre>
 To Create a Fibre Channel Uplink Template for VC FlexFabric modules.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> New-HPOVUplinkSet -ligName "LIG Prod" -Name "VCFC Fabric A" -Type "FibreChannel" -Networks "VCFC FABRIC A" -UplinkPorts "BAY3:1","BAY3:2"
-</pre><p>
+</pre>
 To Create a Fibre Channel Uplink Template for VC Fibre Channel modules.
+
+
 
 ### Related Links
 

@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVApplianceGlobalSetting
 <p>
 (Reserved for future use) Retrieve appliance global settings.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVApplianceGlobalSetting [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 (Reserved for future use) Retrives the list of global settings or a specific global setting by name.
+
 
 ### Parameters
 
@@ -32,19 +35,29 @@ Name of the global setting to be retrieved.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Array**_
-<p> Name, value, description, and uri for the global setting(s)
-<p>### Examples
+ Name, value, description, and uri for the global setting(s)
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVApplianceGlobalSetting
-</pre><p>
+</pre>
 Return appliance Global Settings and their values.
+
+
 
 ### Related Links
 
@@ -54,16 +67,19 @@ Return appliance Global Settings and their values.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVApplianceGlobalSetting
 <p>
 (Reserved for future use) Retrieve appliance global settings.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVApplianceGlobalSetting[ [-name] &lt;name&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 (Reserved for future use) Retrives the list of global settings or a specific global setting by name.
+
 
 ### Parameters
 
@@ -74,19 +90,29 @@ Optional.  Name of the global setting to be retrieved.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Array**_
-<p> Name, value, description, and uri for the global setting(s)
-<p>### Examples
+ Name, value, description, and uri for the global setting(s)
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVApplianceGlobalSetting
-</pre><p>
+</pre>
 Return appliance Global Settings and their values.
+
+
 
 ### Related Links
 

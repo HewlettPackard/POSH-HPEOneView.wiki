@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Search-HPOVIndex
 <p>
 Search the resource index.
+
 ### SYNTAX
 <p>
 <pre><code>Search-HPOVIndex [-search] &lt;String&gt; [-category] &lt;String&gt; [-count] &lt;Int32&gt; [-start] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Search the resource index for any objects that match the specified search string or category
+
 
 ### Parameters
 
@@ -66,26 +69,38 @@ The index of the first resource index to be returned, defaults to 0.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.IndexResource [System.Management.Automation.PSCustomObject]**_
-<p> The matching index entry.
-<p> _**System.Array**_
-<p> The matching index entries.
-<p>### Examples
+ The matching index entry.
+
+ _**System.Array**_
+ The matching index entries.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Search-HPOVIndex "Profile1"
-</pre><p>
+</pre>
 Return all the index entries which include this string.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Search-HPOVIndex -categoyy uplink-sets
-</pre><p>
+</pre>
 Search for all Uplink Set resources.
+
+
 
 ### Related Links
 
@@ -95,16 +110,19 @@ Search for all Uplink Set resources.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Search-HPOVIndex
 <p>
 Search the resource index.
+
 ### SYNTAX
 <p>
 <pre><code>Search-HPOVIndex[ [-search] &lt;search&gt;][ [-category] &lt;category&gt;][ [-count] &lt;count&gt;][ [-start] &lt;start&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Search the resource index for any objects that match the specified search string or category
+
 
 ### Parameters
 
@@ -149,24 +167,35 @@ The index of the first resource index to be returned, defaults to 0.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Array**_
-<p> The matching index entries.
-<p>### Examples
+ The matching index entries.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Search-HPOVIndex "Profile1"
-</pre><p>
+</pre>
 Return all the index entries which include this string.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Search-HPOVIndex -categroy uplink-sets
-</pre><p>
+</pre>
 Search for all Uplink Set resources.
+
+
 
 ### Related Links
 

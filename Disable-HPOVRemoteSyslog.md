@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Disable-HPOVRemoteSyslog
 <p>
 Disable remote syslog.
+
 ### SYNTAX
 <p>
 <pre><code>Disable-HPOVRemoteSyslog [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 The remoteSyslog API provides the ability to configure remote logging on devices managed by OneView.  This Cmdlet handles disabling the remote syslog configuration.  Only a single destination can be set.  When configured, the HPE OneView appliance will deploy the SysLog settings to managed resources automatically.
+
 
 ### Parameters
 
@@ -26,28 +29,40 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> 
+ 
  If successful, returns Appliance Async Task object to monitor.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> 
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ 
  Collection of Appliance Async Task objects to monitor.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Disable-HPOVRemoteSyslog | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Disable remote syslog configuration on all connected appliances.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Disable-HPOVRemoteSyslog -ApplianceConnection appliance1.domain.com | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Disable remote syslog configuration on the specific connected appliance.
+
+
 
 ### Related Links
 

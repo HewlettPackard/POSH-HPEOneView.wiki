@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVApplianceGlobalSetting
 <p>
 (Reserved for future use) Update appliance global settings.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVApplianceGlobalSetting [-Name] &lt;String&gt; [-Value] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceGlobalSetting [-Object] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 (Reserved for future use) Updates the value for an existing global parameter.
+
 
 ### Parameters
 
@@ -43,20 +46,30 @@ The updated value for the global parameter.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**The setting object with updated parameters.**_
-<p> 
+ 
  The setting object with updated parameters.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVApplianceGlobalSetting alertMax 75000
-</pre><p>
+</pre>
 Returns the 'alertMax' setting object with the updated value of 75000
+
+
 
 ### Related Links
 
@@ -66,16 +79,19 @@ Returns the 'alertMax' setting object with the updated value of 75000
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVApplianceGlobalSetting
 <p>
 (Reserved for future use) Update appliance global settings.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVApplianceGlobalSetting [-name] &lt;name&gt; [-value] &lt;value&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 (Reserved for future use) Updates the value for an existing global parameter.
+
 
 ### Parameters
 
@@ -91,20 +107,30 @@ The updated value for the global parameter.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**The setting object with updated parameters.**_
-<p> 
+ 
  The setting object with updated parameters.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVApplianceGlobalSetting alertMax 75000
-</pre><p>
+</pre>
 Returns the 'alertMax' setting object with the updated value of 75000
+
+
 
 ### Related Links
 

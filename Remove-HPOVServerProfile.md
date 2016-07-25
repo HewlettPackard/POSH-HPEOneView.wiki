@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVServerProfile
 <p>
 Delete profile(s).
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVServerProfile [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Delete one or multiple profiles.
+
 
 ### Parameters
 
@@ -47,38 +50,52 @@ Set to force-delete the profile.  For example, force-remove will successfully re
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.ServerPRofile [System.Management.Automation.PSCustomObject]**_
-<p> Server Profile resource object
-<p> _**System.String**_
-<p> Server Profile Name or URI
-<p>### Return Values
+ Server Profile resource object
+
+ _**System.String**_
+ Server Profile Name or URI
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> A task resource that can be monitored for status of the profile deletion.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> Multiple task resources that can be monitored for status of the profile deletion.
-<p>### Examples
+ A task resource that can be monitored for status of the profile deletion.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ Multiple task resources that can be monitored for status of the profile deletion.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVServerProfile -profile "Profile6"
 PS C:\> Wait-HPOVTaskComplete $task.uri
                         
-</pre><p>
+</pre>
 Remove the profile specifed by name. Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $profile = Get-HPOVServerProfile -name "Profile2"
 PS C:\> Remove-HPOVServerProfile $profile -confirm:$false
     
-</pre><p>
+</pre>
 Remove the profile specifed by $profile. Disable confirmation prompt.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVServerProfile | Remove-HPOVServerProfile
-</pre><p>
+</pre>
 Search for all profiles and remove them from appliance.
+
+
 
 ### Related Links
 

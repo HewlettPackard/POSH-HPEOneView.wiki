@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVApplianceNetworkConfig
 <p>
 Retrieves the configuration of the primary NIC of the appliance
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVApplianceNetworkConfig [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieves the configuration parameters of the primary network interface on the appliance, which can be captured into a customer object for further operation, or captured to a text file in json format.
+
 
 ### Parameters
 
@@ -33,16 +36,25 @@ The file system location where to export the appliance configuration to a JSON f
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]**_
-<p> A collection object containing the properties and values of the primary network interface of the appliance.
-<p> _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
-<p> The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
-<p>### Examples
+ A collection object containing the properties and values of the primary network interface of the appliance.
+
+ _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
+ The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVApplianceNetworkConfig
@@ -51,8 +63,9 @@ Hostname         IPv4Type IPv4Address    IPv4DNS                      IPv6Type  
 hpov1.domain.com STATIC   172.20.51.4\24 {172.20.10.41, 172.20.10.42} UNCONFIGURE             {}
 hpov2.domain.com STATIC   172.20.52.4\24 {172.20.10.41, 172.20.10.42} UNCONFIGURE             {}
 
-</pre><p>
+</pre>
 Outputs the configuration of the primary network interface to standard output.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVApplianceNetworkConfig -Appliance hpov1.domain.com | fl
@@ -68,18 +81,22 @@ IPv6Mask    :
 IPv6Gateway :
 IPv6DNS     : {}
 
-</pre><p>
+</pre>
 Outputs the configuration of the primary network interface and pipe to Format-List for more information about the network configuration.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $myAppNetConfig = Get-HPOVApplianceNetworkConfig -Appliance hpov1.domain.com
-</pre><p>
+</pre>
 Outputs the configuration of the primary network interface of the appliance to the object variable $myAppNetConfig
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVApplianceNetworkConfig -exportFile "c:\myApplianceConfig\applianceNetworkConfig.json"
-</pre><p>
+</pre>
 Outputs the configuration of the primary network interface of the appliance to the file applianceNetworkConfig.json
+
+
 
 ### Related Links
 
@@ -89,16 +106,19 @@ Outputs the configuration of the primary network interface of the appliance to t
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVApplianceNetworkConfig
 <p>
 Retrieves the configuration of the primary NIC of the appliance
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVApplianceNetworkConfig[ [-exportFile] &lt;exportFile&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieves the configuration parameters of the primary network interface on the appliance, which can be captured into a customer object for further operation, or captured to a text file in json format.
+
 
 ### Parameters
 
@@ -110,16 +130,25 @@ Optional.  Path and file name to export the resulting command output in json for
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]**_
-<p> A collection object containing the properties and values of the primary network interface of the appliance.
-<p> _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
-<p> The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
-<p>### Examples
+ A collection object containing the properties and values of the primary network interface of the appliance.
+
+ _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
+ The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVApplianceNetworkConfig
@@ -127,8 +156,9 @@ Hostname        IPv4Type IPv4Address    IPv4DNS                      IPv6Type   
 --------        -------- -----------    -------                      --------    ----------- -------
 hpov.domain.com STATIC   172.20.51.4\24 {172.20.10.41, 172.20.10.42} UNCONFIGURE             {}
 
-</pre><p>
+</pre>
 Outputs the configuration of the primary network interface to standard output.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVApplianceNetworkConfig | fl
@@ -144,18 +174,22 @@ IPv6Mask    :
 IPv6Gateway :
 IPv6DNS     : {}
 
-</pre><p>
+</pre>
 Outputs the configuration of the primary network interface and pipe to Format-List for more information about the network configuration.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $myAppNetConfig = Get-HPOVApplianceNetworkConfig
-</pre><p>
+</pre>
 Outputs the configuration of the primary network interface of the appliance to the object variable $myAppNetConfig
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVApplianceNetworkConfig -exportFile "c:\myApplianceConfig\applianceNetworkConfig.json"
-</pre><p>
+</pre>
 Outputs the configuration of the primary network interface of the appliance to the file applianceNetworkConfig.json
+
+
 
 ### Related Links
 

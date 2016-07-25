@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVUnmanagedDevice
 <p>
 Create an Unmanaged Device.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [-Height] &lt;Int32&gt; [-MaxPower] &lt;Int32&gt; [-MacAddress] &lt;String&gt; [-IPv4Address] &lt;String&gt; [-IPv6Address] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HPE OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  Creating a device does not provide the ability to manage it from HPE OneView.  The administrator will need to specify static characteristics of the device being added.  The unmanaged device can then be assigned into the appropriate rack manually.
+
 
 ### Parameters
 
@@ -62,24 +65,35 @@ The name of the Unmanaged Device.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
-<p> Newly created Unmanaged Device resource.
-<p>### Examples
+ Newly created Unmanaged Device resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> New-HPOVUnmanagedDevice -name "Unmanaged-SRVR1" -model "ProLiant DL380 G6" -height 2 -maxpower 750 -IPv4Address 10.154.1.10 -ApplianceConnection 'MyAppliance.domain.com'
-</pre><p>
+</pre>
 Create a new unmanaged server device.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> New-HPOVUnmanagedDevice -name "HPN5900CP1" -model "HPN 5900CP" -height 1 -maxpower 260 -ApplianceConnection -IPv4Address 172.18.254.99 'MyAppliance.domain.com'
-</pre><p>
+</pre>
 Create a new unmanaged switch device.
+
+
 
 ### Related Links
 
@@ -90,16 +104,19 @@ Create a new unmanaged switch device.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVUnmanagedDevice
 <p>
 Create an Unmanaged Device.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVUnmanagedDevice [-Name] &lt;Name&gt; [-model] &lt;model&gt; [-height] &lt;height&gt; [-maxPower] &lt;maxPower&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HP OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  Creating a device does not provide the ability to manage it from HP Oneview.  The administrator will need to specify static characteristics of the device being added.  The unmanaged device can then be assigned into the appropriate rack manually.
+
 
 ### Parameters
 
@@ -125,24 +142,35 @@ The maximum power consumption of the Unmanaged Device.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
-<p> Newly created Unmanaged Device resource.
-<p>### Examples
+ Newly created Unmanaged Device resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> New-HPOVUnmanagedDevice -name "Unmanaged-SRVR1" -model "ProLiant DL380 G6" -height 2 -maxpower 750
-</pre><p>
+</pre>
 Create a new unmanaged server device.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> New-HPOVUnmanagedDevice -name "HPN5900CP1" -model "HPN 5900CP" -height 1 -maxpower 260
-</pre><p>
+</pre>
 Create a new unmanaged switch device.
+
+
 
 ### Related Links
 

@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVLdapGroup
 <p>
 Remove Directory Group.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVLdapGroup [-Name] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Remove Directory Group(s) from the appliance. Can provide Group Name or Object for removal.
+
 
 ### Parameters
 
@@ -44,27 +47,39 @@ Configured Directory Group Name.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Group resource object.
-<p> _**System.Array**_
-<p> Collection of Group resource objects.
-<p>### Return Values
+ Single Group resource object.
+
+ _**System.Array**_
+ Collection of Group resource objects.
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> A PSCustomObject is returned indicating successful removal of the resource.
-<p>### Examples
+ A PSCustomObject is returned indicating successful removal of the resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVLdapGroup -Group "My Directory Group1"
-</pre><p>
+</pre>
 Remove "My Directroy Group1" from the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLdapGroup | Remove-HPOVLdapGroup
-</pre><p>
+</pre>
 Get all groups and remove them from all connected appliances.
+
+
 
 ### Related Links
 
@@ -78,16 +93,19 @@ Get all groups and remove them from all connected appliances.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVLdapGroup
 <p>
 Remove Directory Group.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVLdapGroup [-Group] &lt;Group&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Remove Directory Group(s) from the appliance. Can provide Group Name or Object for removal.
+
 
 ### Parameters
 
@@ -109,25 +127,37 @@ Configured Directory Group Name.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Group resource object.<p> _**System.Array**_
-<p> Collection of Group resource objects.<p>### Return Values
+ Single Group resource object.
+ _**System.Array**_
+ Collection of Group resource objects.
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Removal Async task.
-<p>### Examples
+ Removal Async task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVLdapGroup -Group "My Directory Group1"
-</pre><p>
+</pre>
 Remove "My Directroy Group1" from the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLdapGroup | Remove-HPOVLdapGroup
-</pre><p>
+</pre>
 Get all groups and remove them from the appliance.
+
+
 
 ### Related Links
 

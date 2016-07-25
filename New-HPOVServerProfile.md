@@ -2,10 +2,11 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVServerProfile
 <p>
 Create or Import a Server Profile
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureBay] &lt;Int32&gt; [-Server] &lt;Object&gt; [-Description] &lt;String&gt; [-Connections] &lt;Array&gt; [-EnclosureGroup] &lt;Object&gt; [-ServerHardwareType] &lt;Object&gt;[ [-Firmware] &lt;SwitchParameter&gt;] [-Baseline] &lt;Object&gt; [-FirmwareMode] &lt;String&gt;[ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-Bios] &lt;SwitchParameter&gt;] [-BiosSettings] &lt;Array&gt; [-BootMode] &lt;String&gt; [-PxeBootPolicy] &lt;String&gt;[ [-ManageBoot] &lt;SwitchParameter&gt;] [-BootOrder] &lt;Array&gt;[ [-LocalStorage] &lt;SwitchParameter&gt;][ [-ImportLogicalDisk] &lt;SwitchParameter&gt;][ [-Initialize] &lt;SwitchParameter&gt;] [-ControllerMode] &lt;String&gt; [-LogicalDisk] &lt;Object&gt;[ [-Bootable] &lt;SwitchParameter&gt;] [-RaidLevel] &lt;String&gt; [-Affinity] &lt;String&gt; [-MacAssignment] &lt;String&gt; [-WwnAssignment] &lt;String&gt; [-SnAssignment] &lt;String&gt; [-SerialNumber] &lt;String&gt; [-Uuid] &lt;String&gt; [-HideUnusedFlexNics] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -13,6 +14,7 @@ Create or Import a Server Profile
  <pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [-Server] &lt;Object&gt; [-ServerProfileTemplate] &lt;Object&gt; [-Description] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt;[ [-SANStorage] &lt;SwitchParameter&gt;] [-HostOStype] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureBay] &lt;Int32&gt; [-Server] &lt;Object&gt; [-Description] &lt;String&gt; [-Connections] &lt;Array&gt; [-EnclosureGroup] &lt;Object&gt; [-ServerHardwareType] &lt;Object&gt;[ [-Firmware] &lt;SwitchParameter&gt;] [-Baseline] &lt;Object&gt; [-FirmwareMode] &lt;String&gt;[ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-Bios] &lt;SwitchParameter&gt;] [-BiosSettings] &lt;Array&gt; [-BootMode] &lt;String&gt; [-PxeBootPolicy] &lt;String&gt;[ [-ManageBoot] &lt;SwitchParameter&gt;] [-BootOrder] &lt;Array&gt;[ [-LocalStorage] &lt;SwitchParameter&gt;][ [-ImportLogicalDisk] &lt;SwitchParameter&gt;][ [-Initialize] &lt;SwitchParameter&gt;] [-ControllerMode] &lt;String&gt; [-LogicalDisk] &lt;Object&gt;[ [-Bootable] &lt;SwitchParameter&gt;] [-RaidLevel] &lt;String&gt; [-StorageVolume] &lt;Object&gt;[ [-EvenPathDisabled] &lt;SwitchParameter&gt;][ [-OddPathDisabled] &lt;SwitchParameter&gt;] [-Affinity] &lt;String&gt; [-MacAssignment] &lt;String&gt; [-WwnAssignment] &lt;String&gt; [-SnAssignment] &lt;String&gt; [-SerialNumber] &lt;String&gt; [-Uuid] &lt;String&gt; [-HideUnusedFlexNics] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfile[ [-Import] &lt;SwitchParameter&gt;] [-ProfileObj] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet is used to create or import an HP OneView Server Profile.
@@ -43,6 +45,7 @@ The 'biosSettings' Array property will be available (only with supported Server 
 $biosSettings = $bl460cgen9sht.biosSettings | ? name -match "power"
     
 The code example above will return all matching BIOS Settings where the name contains 'power'.  The found BIOS settings object(s) are then saved into $biosSettings.  Update the 'value' property accordingly, and you can then pass $biosSettings variable to the -biosSettings parameter.
+
 
 ### Parameters
 
@@ -446,30 +449,40 @@ Optional setting for WWN assignment.  May be Virtual or Physical.  Use Virtual i
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
-<p> Server Hardware resource object.
-<p>### Return Values
+ Server Hardware resource object.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
-<p>### Examples
+ If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $svr = Get-HPOVServer "Encl1, Bay 1" -ApplianceConnection 'MyAppliance.domain.com'
 PS C:\> New-HPOVServerProfile -name "My Basic Server Profile" -server $svr  -ApplianceConnection 'MyAppliance.domain.com' | Wait-HPOVTaskComplete
     
-</pre><p>
+</pre>
 Create a simple profile for 'ServerA', and wait for it to be applied.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $svr = Get-HPOVServer "Encl1, Bay 1" -ApplianceConnection 'MyAppliance.domain.com'
 PS C:\> $spt = Get-HPOVServerProfileTemplate 'Hypervisor Cluster Node Template v1'
 PS C:\> New-HPOVServerProfile -name "Hyp-Clus-01" -server $svr -ServerProfileTemplate $spt -ApplianceConnection 'MyAppliance.domain.com' | Wait-HPOVTaskComplete
     
-</pre><p>
+</pre>
 Create a Server Profile from the 'Hypervisor Cluster Node Template v1' Server Profile Template, assigning to 'Encl1, Bay 1' server device.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $profileName = "Web Server 10"
@@ -486,8 +499,9 @@ PS C:\> $params = @{
 >>    
 PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete
     
-</pre><p>
+</pre>
 Create a BL Gen8 Server Profile template, and pipe to Wait-HPOVTaskComplete.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> $profileName = 'Hypervisor Cluster Node 1'
@@ -499,8 +513,9 @@ PS C:\> $con4 = Get-HPOVNetwork "fabric b" | New-HPOVServerProfileConnection -id
 PS C:\> $conList = $con1, $con2, $con3, $con4
 PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType 'unassigned' -connections $conList -ManageBoot | Wait-HPOVTaskComplete
     
-</pre><p>
+</pre>
 Create an unassigned server profile which includes networks 'Net-41' and 'Net-42', adds FC Connections for BfS.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> $profileName = 'Hypervisor Cluster Node 1'
@@ -515,8 +530,9 @@ PS C:\> $volume2 = Get-HPOVStorageVolume SharedVolume1 -ApplianceConnection 'MyA
 PS C:\> $attachVolumes = @($volume1,$volume2)
 PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType 'unassigned' -connections $conList -SANStorage -ostype VMware -StorageVolume $attachVolumes -ManageBoot -ApplianceConnection 'MyAppliance.domain.com' | Wait-HPOVTaskComplete
 
-</pre><p>
+</pre>
 Create an unassigned server profile which includes networks 'Net-41' and 'Net-42', and attaches two storage volumes.
+
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
 PS C:\> $profileName = 'Hypervisor Cluster Node 1'
@@ -530,8 +546,9 @@ PS C:\> $con4 = Get-HPOVNetwork "fabric b" -ApplianceConnection 'MyAppliance.dom
 PS C:\> $conList = $con1, $con2, $con3, $con4
 PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType bay -connections $conList -sht $bl460SHT -enclosure $enclosure -bay $bay -ManageBoot -ApplianceConnection 'MyAppliance.domain.com' | Wait-HPOVTaskComplete
     
-</pre><p>
+</pre>
 Create a profile which includes networks 'Net-41' and 'Net-42', adds FC Connections for BfS, and assign to Bay 12 of 'Encl1' which is currently empty.
+
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
 PS C:\> $profileName = 'Hypervisor Cluster Node 1'
@@ -545,8 +562,9 @@ PS C:\> $con42 = Get-HPOVNetwork "Net-42" -ApplianceConnection 'MyAppliance.doma
 PS C:\> $conList = @($con41, $con42)
 PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType 'server' -server $server -connections $conList -manageboot -bootorder @("PXE","HardDisk","CD","Floppy","USB") -bios -biossettings $bl460bios -ApplianceConnection 'MyAppliance.domain.com' | Wait-HPOVTaskComplete
     
-</pre><p>
+</pre>
 Create a profile which includes networks 'Net-41' and 'Net-42', sets the boot order, and sets the BIOS. Then pipes to Wait-HPOVTaskComplete.
+
 
  <pre> -------------------------- EXAMPLE 8 --------------------------<p>
 PS C:\> $profileName = 'Hypervisor Cluster Node 1'
@@ -572,25 +590,30 @@ PS C:\> $params = @{
 >>    
 PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete
     
-</pre><p>
+</pre>
 Create a BL Gen9 UEFI Server Profile and pipe to Wait-HPOVTaskComplete.
+
 
  <pre> -------------------------- EXAMPLE 9 --------------------------<p>
 PS C:\> New-HPOVServerProfile -import -file C:\profiles\ServerProfile1.json
-</pre><p>
+</pre>
 Basic Server Profile import.
+
 
  <pre> -------------------------- EXAMPLE 10 --------------------------<p>
 PS C:\> (Get-Content C:\profiles\ServerProfile1.json) -join "`n" | New-HPOVServerProfile -import -ApplianceConnection 'MyAppliance.domain.com'
-</pre><p>
+</pre>
 Read the contents from ServerProfile1.json, join each line into a single object, and pipe to New-HPOVServerProfile to import.
+
 
  <pre> -------------------------- EXAMPLE 11 --------------------------<p>
 PS C:\> $jsonProfiles = Get-ChildItem C:\profiles\*.json
 PS C:\> $jsonProfiles | foreach-object { New-HPOVServerProfile -import -file $_.fullname -ApplianceConnection 'MyAppliance.domain.com' }
     
-</pre><p>
+</pre>
 Retrieve list of all JSON files in C:\profiles, then pass each file and its full path to New-HPOVServerProfile.
+
+
 
 ### Related Links
 

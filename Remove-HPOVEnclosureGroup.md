@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVEnclosureGroup
 <p>
 Remove an enclosure group.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVEnclosureGroup [-Resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Deletes an enclosure group from the appliance.
 An enclosure group cannot be deleted if any enclosures are currently part of that enclosure group.
+
 
 ### Parameters
 
@@ -50,34 +53,47 @@ The Enclosure Group object(s), name(s) or uri(s) to be removed from management.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Array**_
-<p> Collection of Enclousre Resource Objects
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Single Enclosure Resource Object.
-<p>### Return Values
+ Collection of Enclousre Resource Objects
+
+ _**System.Management.Automation.PSCustomObject**_
+ Single Enclosure Resource Object.
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> A PSCustomObject is returned indicating successful removal of the resource.
-<p>### Examples
+ A PSCustomObject is returned indicating successful removal of the resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $resp = Remove-HPOVEnclosureGroup -enclosureGroup "My-EG" -force
-</pre><p>
+</pre>
 Force-remove the enclosure group specifed by name.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $eg = Get-HPOVEnclosureGroup -name "My-EG"
 PS C:\> Remove-HPOVEnclosureGroup $enclosureGroup -confirm:$false
 
-</pre><p>
+</pre>
 Remove the enclosure group specifed by $eg. Disable confirmation prompt.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVEnclosureGroup | Remove-HPOVEnclosureGroup
-</pre><p>
+</pre>
 Search for all enclosure groups and remove them from appliance.
+
+
 
 ### Related Links
 
@@ -88,17 +104,20 @@ Search for all enclosure groups and remove them from appliance.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVEnclosureGroup
 <p>
 Remove an enclosure group.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVEnclosureGroup [-enclosureGroup] &lt;enclosureGroup&gt;[ [-force] &lt;force&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Deletes an enclosure group from the appliance.
 An enclosure group cannot be deleted if any enclosures are currently part of that enclosure group.
+
 
 ### Parameters
 
@@ -124,32 +143,45 @@ The Enclosure Group object(s), name(s) or uri(s) to be removed from management.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Array**_
-<p> Collection of Enclousre Resource Objects<p> _**System.Management.Automation.PSCustomObject**_
-<p> Single Enclosure Resource Object.<p>### Return Values
+ Collection of Enclousre Resource Objects
+ _**System.Management.Automation.PSCustomObject**_
+ Single Enclosure Resource Object.
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async removal Task.
-<p>### Examples
+ Async removal Task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVEnclosureGroup -enclosureGroup "My-EG" -force
-</pre><p>
+</pre>
 Force-remove the enclosure group specifed by name. Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $eg = Get-HPOVEnclosureGroup -name "My-EG"
 PS C:\> Remove-HPOVEnclosureGroup $enclosureGroup -confirm:$false
 
-</pre><p>
+</pre>
 Remove the enclosure group specifed by $eg. Disable confirmation prompt.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVEnclosureGroup | Remove-HPOVEnclosureGroup
-</pre><p>
+</pre>
 Search for all enclosure groups and remove them from appliance.
+
+
 
 ### Related Links
 

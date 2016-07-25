@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVEulaStatus
 <p>
 Accept the EULA and set support access for the specified appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVEulaStatus [-Appliance] &lt;String&gt; [-SupportAccess] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Accept the EULA and set support access for the specified appliance.
+
 
 ### Parameters
 
@@ -28,19 +31,29 @@ Set to 'yes' to allow HP suport access to the appliance, otherwise set to 'no'.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Version and current support access state.
-<p>### Examples
+ Version and current support access state.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVEulaStatus -Appliance appliance.contoso.com -supportAccess "yes"
-</pre><p>
+</pre>
 Connects to a specific appliance, accepting the EULA and enable Support Access.
+
+
 
 ### Related Links
 
@@ -51,16 +64,19 @@ Connects to a specific appliance, accepting the EULA and enable Support Access.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVEulaStatus
 <p>
 Accept the EULA and set support access for the specified appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVEulaStatus [-supportAccess] &lt;supportAccess&gt;[ [-appliance] &lt;appliance&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Accept the EULA and set support access for the specified appliance.
+
 
 ### Parameters
 
@@ -76,21 +92,31 @@ The hostname or IP address of the HP OneView appliance. If not specified, a conn
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Version and current support access state.
-<p>### Examples
+ Version and current support access state.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Connect-HPOVMgmt appliance.contoso.com administrator MyPassw0rd
 PS C:\> Set-HPOVEulaStatus -supportAccess "yes"
 
-</pre><p>
+</pre>
 Connects to a specific appliance, accepting the EULA and enable Support Access.
+
+
 
 ### Related Links
 

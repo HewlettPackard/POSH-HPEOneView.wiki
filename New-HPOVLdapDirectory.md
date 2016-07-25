@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVLdapDirectory
 <p>
 Add a new Directory for Authentication
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-AD] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [-BaseDN] &lt;String&gt; [-UserAttribute] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-OpenLDAP] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will create a new Directory for appliance authentication.  HPE OneView currently supports either Active Directory or LDAP (e.g. OpenLDAP) for user authentication.  The New-HPOVLdapServer Cmdlet is used to assist defining directory servers address, public SSL certificate and LDAP over SSL TCP port.
+
 
 ### Parameters
 
@@ -84,24 +87,35 @@ Directory Username to authenticate with.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Security.SecureString**_
-<p> Account Password that will be used to validate the directory.
-<p>### Return Values
+ Account Password that will be used to validate the directory.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
-<p> Configured Authentication Directory
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
-<p> Multiple configured Authentication Directories
-<p>### Examples
+ Configured Authentication Directory
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
+ Multiple configured Authentication Directories
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $ServerA,$ServerB = servera.domain.com,serverb.domain.com | New-HPOVLdapServer
 PS C:\> New-HPOVLdapDirectory -name Domain1 -AD -basedn 'dc=domain,dc=com' -servers $ServerA,$ServerB -Username MyAdminAccount@domain.com
 
-</pre><p>
+</pre>
 Add a new directory with two directory servers, and be prompted for your directory account password.
+
+
 
 ### Related Links
 
@@ -122,17 +136,20 @@ Add a new directory with two directory servers, and be prompted for your directo
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVLdapDirectory
 <p>
 Add a new Directory for Authentication
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVLdapDirectory [-Name] &lt;Name&gt; [-AD] &lt;AD&gt; [-RootDN] &lt;RootDN&gt; [-SearchContext] &lt;SearchContext&gt; [-Servers] &lt;Servers&gt; [-Username] &lt;Username&gt; [-Password] &lt;Password&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLdapDirectory [-Name] &lt;Name&gt; [-LDAP] &lt;LDAP&gt; [-RootDN] &lt;RootDN&gt; [-SearchContext] &lt;SearchContext&gt; [-Servers] &lt;Servers&gt; [-Username] &lt;Username&gt; [-Password] &lt;Password&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will create a new Directory for appliance authentication.  HP OneView currently supports either Active Directory or LDAP (e.g. OpenLDAP) for user authentication.  The New-HPOVLdapServer cmdlet is used to assist defining directory servers address, public SSL certificate and LDAP over SSL TCP port.
+
 
 ### Parameters
 
@@ -189,23 +206,32 @@ Directory Username password.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Security.SecureString**_
-<p> Account Password that will be used to validate the directory.<p>### Return Values
+ Account Password that will be used to validate the directory.
+
+
+### Return Values
 
 _**System.String**_
-<p> 
+ 
  System.String
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Certificate C:\dir\servera.cer
 PS C:\> $ServerB = New-HPOVLdapServer -Name serverb.domain.com -Certificate C:\dir\serverb.cer
 PS C:\> New-HPOVLdapDirectory -name Domain1 -AD -rootdn 'dc=domain,dc=com' -SearchContext 'ou=admins,ou=contoso' -servers @($ServerA,$ServerB)
 
-</pre><p>
+</pre>
 Add a new directory with two directory servers.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Certificate C:\dir\servera.cer
@@ -213,8 +239,10 @@ PS C:\> $ServerB = New-HPOVLdapServer -Name serverb.domain.com -Certificate C:\d
 PS C:\> $password = ConvertTo-SecureString -asplaintext "password123890" -force
 PS C:\> New-HPOVLdapDirectory -name Domain1 -AD -rootdn 'dc=domain,dc=com' -SearchContext 'ou=admins,ou=contoso+ou=groups,ou=contoso' -servers @($ServerA,$ServerB) -user Domain\Administrator -password $password
 
-</pre><p>
+</pre>
 Create and validate a new Directory with multiple Search Contexts.
+
+
 
 ### Related Links
 

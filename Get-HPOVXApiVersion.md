@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVXApiVersion
 <p>
 Get appliance API version.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVXApiVersion [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Returns the API versions supported by the appliance.  You do not need to authenticate, or call Connect-HPOVMgmt, to an appliance in order to retrieve the supported REST API Versions by the appliance.
+
 
 ### Parameters
 
@@ -27,24 +30,35 @@ Default Value: ${Global:ConnectedSessions} | ? Default)
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The current and minimum supported API versions on the appliance.
-<p>### Examples
+ The current and minimum supported API versions on the appliance.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> (Get-HPOVXApiVersion myAppliance.acme.com).minimumversion
-</pre><p>
+</pre>
 This example retrieves the minimum XApi version supported by the appliance.  An existing connection is not needed since the appliance name is provided.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> (Get-HPOVXApiVersion).minimumversion
-</pre><p>
+</pre>
 This example retrieves the minimum XApi version supported by the appliance and requires that a connection has been established by using Connect-HPOVMgmt.
+
+
 
 ### Related Links
 
@@ -55,16 +69,19 @@ This example retrieves the minimum XApi version supported by the appliance and r
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVXApiVersion
 <p>
 Get appliance API version.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVXApiVersion[ [-appliance] &lt;appliance&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Returns the API versions supported by the appliance.  You do not need to authenticate, or call Connect-HPOVMgmt, to an appliance in order to retrieve the supported REST API Versions by the appliance.
+
 
 ### Parameters
 
@@ -75,24 +92,35 @@ Optional:  The hostname or IP Address of the appliance.  If you do not authentic
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The current and minimum supported API versions on the appliance.
-<p>### Examples
+ The current and minimum supported API versions on the appliance.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> (Get-HPOVXApiVersion myAppliance.acme.com).minimumversion
-</pre><p>
+</pre>
 This example retrieves the minimum XApi version supported by the appliance.  An existing connection is not needed since the appliance name is provided.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> (Get-HPOVXApiVersion).minimumversion
-</pre><p>
+</pre>
 This example retrieves the minimum XApi version supported by the appliance and requires that a connection has been established by using Connect-HPOVMgmt.
+
+
 
 ### Related Links
 

@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVLicense
 <p>
 Install license on the appliance
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVLicense [-LicenseKey] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLicense [-File] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will install licenses on the appliance.
+
 
 ### Parameters
 
@@ -38,22 +41,31 @@ Used for adding license keys one at a time, or if only a single license key need
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> License key in String Format, from Get-Content or an Array of String.
-<p>### Return Values
+ License key in String Format, from Get-Content or an Array of String.
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The License resource just added to the appliance.
-<p>### Examples
+ The License resource just added to the appliance.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $license = 'FC9E D9MA H9PA GTVZ C7B5 HWWB Y9JL KHPL B89H MZVU DXAU 9CSM GHTG L762 2F25 HJF9 KJVT D5TM EFVW TZNJ FGTM NQ6G 2P2J 9G82 ZJKZ EWLR VW8A Y5A4 N2SK H1MQ XJJL LUQH ZUWD 9ATC NJ79 CEJC 5S86 FC4X EKSZ X4CP XZLU FSXS FKS6 KKCE 4NMU FPN5 N82E Z2RX 3QTM EFQC 29JK 29MC "ORDER_101613 E1Y94A HP_OV_3yr_24x7_Supp_Phys_1_Svr_Lic EONEJTCDT4FJ"_35HZP-CYMTH-W414S-2DGKZ-S6MPH'
 PS C:\> New-HPOVlicense $license 
 
-</pre><p>
+</pre>
 Install license on the appliance connection.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> New-HPOVlicense -file c:\licenses.txt
@@ -61,8 +73,10 @@ Install licenses from a file.
 
 PS C:\> GC C:\licenses.txt | New-HPOVlicense 
 
-</pre><p>
+</pre>
 Install licenses read from a file by Get-Content.
+
+
 
 ### Related Links
 
@@ -73,17 +87,20 @@ Install licenses read from a file by Get-Content.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVLicense
 <p>
 Install license on the appliance
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVLicense [-LicenseKey] &lt;LicenseKey&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLicense [-File] &lt;File&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will install licenses on the appliance.
+
 
 ### Parameters
 
@@ -99,26 +116,37 @@ A text file with each license key on a new line that will be installed on the ap
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The License resource just added to the apliance.
-<p>### Examples
+ The License resource just added to the apliance.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $license = "FC9E D9MA H9PA GTVZ C7B5 HWWB Y9JL KHPL B89H MZVU DXAU 9CSM GHTG L762 2F25 HJF9 KJVT D5TM EFVW TZNJ FGTM NQ6G 2P2J 9G82 ZJKZ EWLR VW8A Y5A4 N2SK H1MQ XJJL LUQH ZUWD 9ATC NJ79 CEJC 5S86 FC4X EKSZ X4CP XZLU FSXS FKS6 KKCE 4NMU FPN5 N82E Z2RX 3QTM EFQC 29JK 29MC `"ORDER_101613 E1Y94A HP_OV_3yr_24x7_Supp_Phys_1_Svr_Lic EONEJTCDT4FJ`"_35HZP-CYMTH-W414S-2DGKZ-S6MPH"
 PS C:\> New-HPOVlicense $license
 
-</pre><p>
+</pre>
 Install license.  Please note that you will need to use the escape character to use the quotation marks for the comment field in the license key.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> New-HPOVlicense -file c:\licenses.txt
-</pre><p>
+</pre>
 Install licenses from a file
+
+
 
 ### Related Links
 

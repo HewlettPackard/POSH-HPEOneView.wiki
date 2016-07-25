@@ -2,10 +2,11 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVProfileAttachVolume
 <p>
 Create volume attachment for a server profile.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVProfileAttachVolume[ [-VolumeID] &lt;VolumeID&gt;] [-Volume] &lt;Volume&gt;[ [-LunIdType] &lt;LunIdType&gt;][ [-ProfileConnectionID] &lt;ProfileConnectionID&gt;][ [-ApplianceConnection] &lt;ApplianceConnection&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -14,9 +15,11 @@ Create volume attachment for a server profile.
  <pre><code>New-HPOVProfileAttachVolume[ [-VolumeID] &lt;VolumeID&gt;] [-Name] &lt;Name&gt; [-StoragePool] &lt;StoragePool&gt;[ [-StorageSystem] &lt;StorageSystem&gt;][ [-Capacity] &lt;Capacity&gt;][ [-Full] &lt;Full&gt;][ [-Permanent] &lt;Permanent&gt;] [-LunIdType] &lt;LunIdType&gt; [-LunID] &lt;LunID&gt;[ [-ProfileConnectionID] &lt;ProfileConnectionID&gt;][ [-ApplianceConnection] &lt;ApplianceConnection&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVProfileAttachVolume[ [-VolumeID] &lt;VolumeID&gt;] [-Name] &lt;Name&gt; [-StoragePool] &lt;StoragePool&gt;[ [-StorageSystem] &lt;StorageSystem&gt;][ [-Capacity] &lt;Capacity&gt;][ [-Full] &lt;Full&gt;][ [-Permanent] &lt;Permanent&gt;][ [-LunIdType] &lt;LunIdType&gt;][ [-ProfileConnectionID] &lt;ProfileConnectionID&gt;][ [-ApplianceConnection] &lt;ApplianceConnection&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVProfileAttachVolume[ [-VolumeID] &lt;VolumeID&gt;] [-Volume] &lt;Volume&gt; [-LunIdType] &lt;LunIdType&gt; [-LunID] &lt;LunID&gt;[ [-ProfileConnectionID] &lt;ProfileConnectionID&gt;][ [-ApplianceConnection] &lt;ApplianceConnection&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will assist with creating a Storage Volume object to then attach to a new Server Profile being created (New-HPOVServerProfile), and attach either an existing Storage Volume (Get-HPOVStorageVolume) or new Ephemeral Volume to an existing Server Profile (Get-HPOVServerProfile).  If attempting to attach to an existing Server Profile, the HostOSType parameter is required, and will enable SAN Management within the Server Profile, if the Server Hardware resource supports the feature.
+
 
 ### Parameters
 
@@ -124,16 +127,23 @@ Accepted values:
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Storage Volume Name or URI<p> _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
-<p> Storage Volume Resource object<p>### Return Values
+ Storage Volume Name or URI
+ _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+ Storage Volume Resource object
+
+
+### Return Values
 
 _**HPONeView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
-<p> When attaching a one or more Storage Volumes to an existing Server Profile, an Appliance Async Task will be created.
-<p> _**HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]**_
-<p> Returns a storage volume attachment object which may be used during profile creation.  Returned resource:
+ When attaching a one or more Storage Volumes to an existing Server Profile, an Appliance Async Task will be created.
+
+ _**HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]**_
+ Returns a storage volume attachment object which may be used during profile creation.  Returned resource:
  
  Example 1. Auto Host LUN ID
  id                     : 0
@@ -164,48 +174,59 @@ _**HPONeView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**
  volumeProvisionType            : Thin
  permanent                      : False
  volumeShareable                : False
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $attachVolume = New-HPOVProfileAttachVolume -volumeid 1 -volume Volume1
-</pre><p>
+</pre>
 Create a Volume Attach object that maps to the 'Volume1' storage volume with an Auto assigned Host LUN ID.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $attachVolume = Get-HPOVStorageVolume Volume1 | New-HPOVProfileAttachVolume -volumeid 1
-</pre><p>
+</pre>
 Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume Cmdlet, and pipe the resource object to the Get-HPOVServerProfileAttachVolume Cmdlet.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $attachVolume = Get-HPOVStorageVolume Volume1 | New-HPOVProfileAttachVolume -volumeid 1 -lunidtype manual -lunid 1
-</pre><p>
+</pre>
 Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume Cmdlet, and pipe the resource object to the Get-HPOVServerProfileAttachVolume Cmdlet, providing a manual Host LUN ID.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> $attachVolume = New-HPOVStorageVolume Volume1 | Get-HPOVProfileAttachVolume -volumeid 1 -lunidtype manual -lunid 1 -evenpathdisabled
-</pre><p>
+</pre>
 Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume Cmdlet, and pipe the resource object to the Get-HPOVServerProfileAttachVolume Cmdlet, providing a manual Host LUN ID and disabling FC Even Path.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> $volume1 = Get-HPOVStorageVolume Volume1 | New-HPOVProfileAttachVolume -volumeid 1
 PS C:\> $volume2 = Get-HPOVStorageVolume SharedVolume1 | New-HPOVProfileAttachVolume -volumeid 2
 PS C:\> $attachVolumes = @($volume1,$volume2)
 
-</pre><p>
+</pre>
 Get the 'Volume1' and 'SharedVolume1' Storage Volumes via the Get-HPOVStorageVolume Cmdlet, and pipe the resource objects to the Get-HPOVServerProfileAttachVolume Cmdlet, saving to $attachVolumes array.
+
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
 PS C:\> $storagepool = Get-HPOVStoragePool HPNetworking_R1_FC
 PS C:\> $sp = Get-HPOVProfile 'chef-web01'
 PS C:\> New-HPOVProfileAttachVolume -ServerProfile $sp -Name 'Chef Web01 Vol 2' -StoragePool $storagepool | Wait-HPOVTaskComplete
 
-</pre><p>
+</pre>
 Attach a new 10Gb Ephemeral Volume to an existing Server Profile.
+
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
 PS C:\> $sp = Get-HPOVProfile 'chef-web01'
-</pre><p>
+</pre>
 PS C:\> Get-HPOVStorageVolume 'My New Volume 3' | New-HPOVProfileAttachVolume -ServerProfile $sp | Wait-HPOVTaskComplete
+
+
 
 ### Related Links
 

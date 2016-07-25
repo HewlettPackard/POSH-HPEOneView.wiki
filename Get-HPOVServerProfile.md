@@ -2,20 +2,23 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVServerProfile
 <p>
 Retrieve Server Profile resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVServerProfile [-name] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfile [-name] &lt;String&gt;[ [-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfile [-name] &lt;String&gt;[ [-detailed] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
     
 This will also provide the ability to export Server Profile objects to their own JSON encoded file.  All appliance unique properties (minus the Server Hardware Type, Enclosure Group, and Connection Network assignment) are removed.  Connection layout, assigned addresses, networks, bandwidth, BIOS, Boot Order, Firmware settings will all be retained.  Assigned Address types will change from Virtual to UserDefined in order to retain their assignment.
+
 
 ### Parameters
 
@@ -57,30 +60,41 @@ The name of the server profile resource to be returned.  All server profile reso
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> 
+ 
  System.Management.Automation.PSCustomObject
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $profiles = Get-HPOVServerProfile
-</pre><p>
+</pre>
 Return all the server profiles managed by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $profile = Get-HPOVServerProfile "SA"
-</pre><p>
+</pre>
 Return the server profile resource with name "SA".
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $profiles = Get-HPOVServerProfile profile*
-</pre><p>
+</pre>
 Return server profile resources that match 'profile*'.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVServerProfile -list
@@ -97,8 +111,9 @@ Test 1                 False             False Unassigned    Normal
 test 2                 False             False Encl1, bay 3  Normal
 test 3                 False             False Unassigned    Normal
     
-</pre><p>
+</pre>
 Generate a list of all server profiles.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Get-HPOVServerProfile -name 'test 1' -list
@@ -106,8 +121,9 @@ Profile Name   Managing BIOS Managing Firmware Assigned      State
 ------------   ------------- ----------------- --------      -----
 Test 1                 False             False Unassigned    Normal
     
-</pre><p>
+</pre>
 Generate a report of a specific server profile.
+
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
 PS C:\> Get-HPOVServerProfile -list -unassigned
@@ -117,18 +133,22 @@ Copy of test 2         False             False Unassigned    Normal
 Test 1                 False             False Unassigned    Normal
 test 3                 False             False Unassigned    Normal
     
-</pre><p>
+</pre>
 Generate a list of all Unassigned server profiles.
+
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
 PS C:\> Get-HPOVServerProfile -export -location c:\profiles
-</pre><p>
+</pre>
 Save all Server Profile objects to their own backup file to C:\profiles.
+
 
  <pre> -------------------------- EXAMPLE 8 --------------------------<p>
 PS C:\> Get-HPOVServerProfile -name Profile1 -export -location c:\profiles
-</pre><p>
+</pre>
 Save Profile1 Server Profile object to its own backup file in C:\profiles.
+
+
 
 ### Related Links
 

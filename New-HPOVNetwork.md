@@ -3,10 +3,11 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVNetwork
 <p>
 Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -14,9 +15,11 @@ Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
  <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [-ManagedSan] &lt;Object&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-LinkStabilityTime] &lt;Int32&gt; [-AutoLoginRedistribution] &lt;Boolean&gt; [-FabricType] &lt;String&gt; [-ManagedSan] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVNetwork [-ImportFile] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Create a new network resource, including its default connection type.  Network definitions can be supplied as direct Cmdlet parameters or as input from a file containing the network definition in JSON format.
+
 
 ### Parameters
 
@@ -128,82 +131,102 @@ e.g. -VLANRange "10-90,94,96,200-210"
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> ManagedSan resource object to be assigned to a Fibre Channel or FCoE Network.
-<p>### Return Values
+ ManagedSan resource object to be assigned to a Fibre Channel or FCoE Network.
+
+
+
+### Return Values
 
 _**System.Collections.ArrayList &lt;System.Management.Automation.PSCustomObject&gt;**_
-<p> A custom status object or array of objects containing the following PsCustomObject keys:
+ A custom status object or array of objects containing the following PsCustomObject keys:
  
  * Name - name of the network object attempted to be created.
  * Status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)
  * Description - Task object or Error object.
  * Exception -  System.Management.Automation.ErrorRecord object of the error generated.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500
-</pre><p>
+</pre>
 Creates new Ethernet Network type, with "MyNetwork1" name, VLAN ID 100, and specifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s.  Network will be created on all connected appliances.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500 -Appliance MyAppliance
-</pre><p>
+</pre>
 Creates new Ethernet Network type, with "MyNetwork1" name, VLAN ID 100, an dspecifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s to be created on 'MyAppliance'
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $Connection1 = Connect-HPOVMgmt MyAppliance1.domain.local Administrator MyPassword
 PS C:\> $Connection2 = Connect-HPOVMgmt MyAppliance2.domain.local Administrator MyPassword
 PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500 -Appliance $Connection1,$Connection2
 
-</pre><p>
+</pre>
 Creates new Ethernet Network type, with 'MyNetwork1' name, VLAN ID 100, an dspecifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s to be created on 'MyAppliance1' and 'MyAppliance2' using the connection objects.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_" -vlanid $_ }
-</pre><p>
+</pre>
 Create multiple Ethernet Networks.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-A" -vlanid $_ }
 PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-B" -vlanid $_ }
 
-</pre><p>
+</pre>
 Create Ethernet Networks for an Active/Active configuration.
+
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
 PS C:\> New-HPOVNetwork -name "VLAN A Side" -vlanRange "10,20,30,40,50,60"
 PS C:\> New-HPOVNetwork -name "VLAN B Side" -VlanRange "10,20,30,40,50,60"
 
-</pre><p>
+</pre>
 Create Ethernet Networks for an Active/Active configuration using the -VlanRange parameter.
+
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
 PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000
-</pre><p>
+</pre>
 Creates a new FC network type, called 'Fabric A' and preferred bandwidth is 2Gb/s and max is 4Gb/s.
+
 
  <pre> -------------------------- EXAMPLE 8 --------------------------<p>
 PS C:\> Get-HPOVManagedSan 'Fabric_A' | New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000 -fabricType FabricAttach
-</pre><p>
+</pre>
 Creates a new FC network type, called 'Fabric A', preferred bandwidth is 2Gb/s and max is 4Gb/s, and is associated with a Managed SAN Fabric.
+
 
  <pre> -------------------------- EXAMPLE 9 --------------------------<p>
 PS C:\> New-HPOVNetwork -Name 'FCOE Fabric VLAN1001' -Type FCoE -VlanId 1001
-</pre><p>
+</pre>
 Create an FCoE network, with default properties.
+
 
  <pre> -------------------------- EXAMPLE 10 --------------------------<p>
 PS C:\> Get-HPOVManagedSan 'FCoE SAN A' | New-HPOVNetwork -Name 'FCOE Fabric VLAN1001' -Type FCoE -VlanId 1001 -TypicalBandwidth 8000
-</pre><p>
+</pre>
 Create an FCoE network, associated to the specified Managed SAN object.
+
 
  <pre> -------------------------- EXAMPLE 11 --------------------------<p>
 PS C:\> New-HPOVNetwork -importFile "c:\OneViewInput\myNewNets.json"
-</pre><p>
+</pre>
 Creates the network(s) defined in the input file myNewNets.json
+
+
 
 ### Related Links
 
@@ -215,19 +238,22 @@ Creates the network(s) defined in the input file myNewNets.json
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVNetwork
 <p>
 Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVNetwork [-Name] &lt;Name&gt;[ [-type] &lt;type&gt;] [-vlanId] &lt;vlanId&gt;[ [-VLANType] &lt;VLANType&gt;][ [-purpose] &lt;purpose&gt;][ [-smartLink] &lt;smartLink&gt;][ [-privateNetwork] &lt;privateNetwork&gt;][ [-typicalBandwidth] &lt;typicalBandwidth&gt;][ [-maximumBandwidth] &lt;maximumBandwidth&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVNetwork [-Name] &lt;Name&gt;[ [-type] &lt;type&gt;] [-vlanRange] &lt;vlanRange&gt;[ [-purpose] &lt;purpose&gt;][ [-smartLink] &lt;smartLink&gt;][ [-privateNetwork] &lt;privateNetwork&gt;][ [-typicalBandwidth] &lt;typicalBandwidth&gt;][ [-maximumBandwidth] &lt;maximumBandwidth&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVNetwork [-Name] &lt;Name&gt; [-type] &lt;type&gt;[ [-fcUplinkBandwidth] &lt;fcUplinkBandwidth&gt;][ [-typicalBandwidth] &lt;typicalBandwidth&gt;][ [-maximumBandwidth] &lt;maximumBandwidth&gt;][ [-linkStabilityTime] &lt;linkStabilityTime&gt;][ [-autoLoginRedistribution] &lt;autoLoginRedistribution&gt;][ [-fabricType] &lt;fabricType&gt;][ [-managedSan] &lt;managedSan&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVNetwork [-importFile] &lt;importFile&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Create a new network resource, including its default connection type.  Network definitions can be supplied as direct CmdLet parameters or as input from a file containing the network definition in JSON format.
+
 
 ### Parameters
 
@@ -335,57 +361,73 @@ Optional.  Full path and file name of a JSON formatted input file containing net
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> ManagedSan resource object to be assigned to a Fibre Channel Network.<p>### Return Values
+ ManagedSan resource object to be assigned to a Fibre Channel Network.
+
+
+### Return Values
 
 _**System.Array**_
-<p> A custom status object or array of objects containing the following PsCustomObject keys:
+ A custom status object or array of objects containing the following PsCustomObject keys:
  
  • name - name of the network object attempted to be created.
  • status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)
  • Description - Task object or Error object.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500
-</pre><p>
+</pre>
 Creates new Ethernet Network type, with "MyNetwork1" name, VLAN ID 100, and specifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_" -vlanid $_ }
-</pre><p>
+</pre>
 Create multiple Ethernet Networks.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-A" -vlanid $_ }
 PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-B" -vlanid $_ }
 
-</pre><p>
+</pre>
 Create Ethernet Networks for an Active/Active configuration.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> New-HPOVNetwork -name "VLAN A Side" -vlanRange "10,20,30,40,50,60"
 PS C:\> New-HPOVNetwork -name "VLAN B Side" -VlanRange "10,20,30,40,50,60"
 
-</pre><p>
+</pre>
 Create Ethernet Networks for an Active/Active configuration using the -VlanRange parameter.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000
-</pre><p>
+</pre>
 Creates a new FC network type, called 'Fabric A' and preferred bandwidth is 2Gb/s and max is 4Gb/s.
+
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
 PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000 -fabricType FabricAttach -managedSAN Fabric_A
-</pre><p>
+</pre>
 Creates a new FC network type, called 'Fabric A', preferred bandwidth is 2Gb/s and max is 4Gb/s, and is associated with a Managed SAN Fabric.
+
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
 PS C:\> New-HPOVNetwork -importFile "c:\OneViewInput\myNewNets.json"
-</pre><p>
+</pre>
 Creates the network(s) defined in the input file myNewNets.json
+
+
 
 ### Related Links
 

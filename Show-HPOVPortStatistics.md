@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Show-HPOVPortStatistics
 <p>
 Display Interconnect Port Statistics.
+
 ### SYNTAX
 <p>
 <pre><code>Show-HPOVPortStatistics [-Interconnect] &lt;Object&gt; [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVPortStatistics [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will display the utilization (Format-Table view) or error (Format-List) statistics of a given Interconnect or Interconnect Port.  The default view is Format-Table.  Piping output to Format-List will display error statistics.
+
 
 ### Parameters
 
@@ -38,19 +41,29 @@ The name of the Interconnect Port ID (i.e. X1 or D5) to retrieve.  If no Port ID
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> An Interconnect Port object.
-<p>### Return Values
+ An Interconnect Port object.
+
+
+
+### Return Values
 
 _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]**_
-<p> Ethernet Uplink Port statistics.
-<p> _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
-<p> Ethernet Uplink Port statistics.
-<p> _**System.Collections.ArrayList**_
-<p> Collection of multiple Interconnect Port statistics.
-<p>### Examples
+ Ethernet Uplink Port statistics.
+
+ _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
+ Ethernet Uplink Port statistics.
+
+ _**System.Collections.ArrayList**_
+ Collection of multiple Interconnect Port statistics.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1" -port X1
@@ -60,8 +73,9 @@ Name Rx Kb/s      Tx Kb/s      Rx Packets  Tx Packets  Rx Non-Unicast PPS Tx Non
 ---- -------      -------      ----------  ----------  ------------------ ------------------
 X1   5Kbps (1min) 0Kbps (1min) 6pps (1min) 0pps (1min) 6pps (1min)        0pps (1min)
 
-</pre><p>
+</pre>
 Displays the interface throughput statistics for X1 in a Format-Table display.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1" -port X1  | FL
@@ -79,13 +93,15 @@ CRC Errors Rx/Tx            :
 MTU Exceeded Discards Rx/Tx :
 Giants Rx/Tx                :
 
-</pre><p>
+</pre>
 Displays the interface error statistics for X1 in a Format-List display.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> (Get-HPOVInterconnect 'Encl1, Interconnect 1').ports | ? name -eq X1 | Show-HPOVPortStatistics
-</pre><p>
+</pre>
 Pipe an Interconnect Port object to Show-HPOVPortStatistics and show the interface throughput statistics.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Show-HPOVPortStatistics -interconnect 'Encl1, Interconnect 1'
@@ -126,15 +142,18 @@ X1   0 MB/s        0 MB/s        56868             85074             84809592   
 X2   0 MB/s        0 MB/s        7999              7999              579644           622152
 X3   0 MB/s        0 MB/s        0                 0                 0                0
 
-</pre><p>
+</pre>
 Display all available ports of the provided Interconnect, using the Interconnect Name.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> $Interconnect = Get-HPOVInterconnect "Encl1, Interconnect 1"
 PS C:\> Show-HPOVPortStatistics $Interconnect 
 
-</pre><p>
+</pre>
 Display all available ports of the provided Interconnect, using an Interconnect PowerShell object.
+
+
 
 ### Related Links
 
@@ -146,17 +165,20 @@ Display all available ports of the provided Interconnect, using an Interconnect 
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Show-HPOVPortStatistics
 <p>
 Display Interconnect Port Statistics.
+
 ### SYNTAX
 <p>
 <pre><code>Show-HPOVPortStatistics[ [-port] &lt;port&gt;] [-interconnect] &lt;interconnect&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVPortStatistics [-port] &lt;port&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will display the utilization (Format-Table view) or error (Format-List) statistics of a given Interconnect or Interconnect Port.  The default view is Format-Table.  Piping output to Format-List will display error statistics.
+
 
 ### Parameters
 
@@ -172,18 +194,28 @@ The Interconnect resource the Port ID is a member of.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> An Interconnect Port object.<p>### Return Values
+ An Interconnect Port object.
+
+
+### Return Values
 
 _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]**_
-<p> Ethernet Uplink Port statistics.
-<p> _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
-<p> Ethernet Uplink Port statistics.
-<p> _**System.Array**_
-<p> Collection of multiple Interconnect Port statistics.
-<p>### Examples
+ Ethernet Uplink Port statistics.
+
+ _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
+ Ethernet Uplink Port statistics.
+
+ _**System.Array**_
+ Collection of multiple Interconnect Port statistics.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1" -port X1
@@ -193,8 +225,9 @@ Name Rx Kb/s      Tx Kb/s      Rx Packets  Tx Packets  Rx Non-Unicast PPS Tx Non
 ---- -------      -------      ----------  ----------  ------------------ ------------------
 X1   5Kbps (1min) 0Kbps (1min) 6pps (1min) 0pps (1min) 6pps (1min)        0pps (1min)
 
-</pre><p>
+</pre>
 Displays the interface throughput statistics for X1 in a Format-Table display.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1" -port X1 | FL
@@ -212,13 +245,15 @@ CRC Errors Rx/Tx            :
 MTU Exceeded Discards Rx/Tx :
 Giants Rx/Tx                :
 
-</pre><p>
+</pre>
 Displays the interface error statistics for X1 in a Format-List display.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> (Get-HPOVInterconnect "Encl1, Interconnect 1").ports | ? { $_.name -eq "X1" } | Show-HPOVPortStatistics
-</pre><p>
+</pre>
 Pipe an Interconnect Port object to Show-HPOVPortStatistics and show the interface throughput statistics.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1"
@@ -259,15 +294,18 @@ X1   0 MB/s        0 MB/s        56868             85074             84809592   
 X2   0 MB/s        0 MB/s        7999              7999              579644           622152
 X3   0 MB/s        0 MB/s        0                 0                 0                0
 
-</pre><p>
+</pre>
 Display all available ports of the provided Interconnect, using the Interconnect Name.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> $Interconnect = Get-HPOVInterconnect "Encl1, Interconnect 1"
 PS C:\> Show-HPOVPortStatistics $Interconnect
 
-</pre><p>
+</pre>
 Display all available ports of the provided Interconnect, using an Interconnect PowerShell object.
+
+
 
 ### Related Links
 

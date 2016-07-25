@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Search-HPOVAssociations
 <p>
 Search the association index.
+
 ### SYNTAX
 <p>
 <pre><code>Search-HPOVAssociations [-AssociationName] &lt;String&gt; [-Parent] &lt;Object&gt; [-Child] &lt;Object&gt; [-Count] &lt;Int32&gt; [-Start] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Search the association index for any associations that match the specified name or uri.
+
 
 ### Parameters
 
@@ -69,29 +72,41 @@ The index of the first association index to be returned, defaults to 0.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> An Appliance Resource Object, e.g. Get-HPOVServerProfile
-<p>### Return Values
+ An Appliance Resource Object, e.g. Get-HPOVServerProfile
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single association index entry.
-<p> _**System.Collections.ArrayList**_
-<p> Multiple association index entries.
+ Single association index entry.
+
+ _**System.Collections.ArrayList**_
+ Multiple association index entries.
  
  The matching index entries
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Search-HPOVAssociations
-</pre><p>
+</pre>
 Return all Index Resource Associations available on the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVServerProfile 'My Server Profile1' | Search-HPOVAssociations
-</pre><p>
+</pre>
 Return resource associations from the 'My Server Profile1' Server Profile object.
+
+
 
 ### Related Links
 
@@ -101,16 +116,19 @@ Return resource associations from the 'My Server Profile1' Server Profile object
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Search-HPOVAssociations
 <p>
 Search the association index.
+
 ### SYNTAX
 <p>
 <pre><code>Search-HPOVAssociations[ [-associationName] &lt;associationName&gt;][ [-startObjUri] &lt;startObjUri&gt;][ [-endObjUri] &lt;endObjUri&gt;][ [-count] &lt;count&gt;][ [-start] &lt;start&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Search the association index for any associations that match the specified name or uri.
+
 
 ### Parameters
 
@@ -158,23 +176,34 @@ The index of the first association index to be returned, defaults to 0.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p>     Single association index entry.
-<p> _**System.Array**_
-<p>     Multiple association index entries.
+     Single association index entry.
+
+ _**System.Array**_
+     Multiple association index entries.
  
  The matching index entries
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Search-HPOVAssociations BLADE_TO_PROFILE -endObjUri /rest/server-profiles/1ab4c031-a631-4288-9e7d-3cfca24d30cf
-</pre><p>
+</pre>
 Return any BLADE_TO_PROFILE associations that have an end object with the specified uri
+
+
 
 ### Related Links
 

@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVStorageSystem
 <p>
 Retrieve Storage System resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVStorageSystem [-SystemName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVStorageSystem [-SerialNumber] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will display all or a specific storage system configured on the HPE OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.  Use the List switch to display a report of the requested storage system(s).
+
 
 ### Parameters
 
@@ -49,26 +52,37 @@ Display the specific Storage System by its system name.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.StorageSystem [System.Management.Automation.PSCustomObject]**_
-<p> Single Storage System
-<p> _**System.Collections.ArrayList &lt;HPOneView.StorageSystem&gt;**_
-<p> Multiple Storage Systems
-<p>### Examples
+ Single Storage System
+
+ _**System.Collections.ArrayList &lt;HPOneView.StorageSystem&gt;**_
+ Multiple Storage Systems
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVStorageSystem
-</pre><p>
+</pre>
 Get all storage system resource objects managed by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVStorageSystem HP3Par_1
-</pre><p>
+</pre>
 Get 'HP3Par_1' storage system resource object managed by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVStorageSystem HP3Par_1 -report
@@ -101,8 +115,10 @@ Ok       HP3Par_1 TXQ1020307    HP_3PAR 7200 NoDomain       28:11:00:02:AC:00:08
              Ok      0:1:1   01:00:4A:2B:21:E1:00:11 Fabric A (DA)    Fabric A (DA)  Auto
              Ok      0:2:2   01:02:4A:2B:21:E1:00:12 Fabric A (DA)    Fabric A (DA)  Auto        
 
-</pre><p>
+</pre>
 Show a report of the managed storage system(s).
+
+
 
 ### Related Links
 
@@ -119,17 +135,20 @@ Show a report of the managed storage system(s).
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVStorageSystem
 <p>
 Retrieve Storage System resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVStorageSystem[ [-SystemName] &lt;SystemName&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVStorageSystem[ [-SerialNumber] &lt;SerialNumber&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will display all or a specific storage system configured on the HP OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.  Use the List switch to display a report of the requested storage system(s).
+
 
 ### Parameters
 
@@ -152,26 +171,37 @@ Optional.  Generate a report of the specific or all storage systems.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Stroage System
-<p> _**System.Array**_
-<p> Multiple Storage Systems
-<p>### Examples
+ Single Stroage System
+
+ _**System.Array**_
+ Multiple Storage Systems
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVStorageSystem
-</pre><p>
+</pre>
 Get all storage system resource objects managed by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVStorageSystem HP3Par_1
-</pre><p>
+</pre>
 Get 'HP3Par_1' storage system resource object managed by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVStorageSystem HP3Par_1 -report
@@ -204,8 +234,10 @@ Ok       HP3Par_1 TXQ1020307    HP_3PAR 7200 NoDomain       28:11:00:02:AC:00:08
              Ok      0:1:1   01:00:4A:2B:21:E1:00:11 Fabric A (DA)    Fabric A (DA)  Auto
              Ok      0:2:2   01:02:4A:2B:21:E1:00:12 Fabric A (DA)    Fabric A (DA)  Auto        
 
-</pre><p>
+</pre>
 Show a report of the managed storage system(s).
+
+
 
 ### Related Links
 

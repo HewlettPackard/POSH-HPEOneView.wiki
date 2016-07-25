@@ -3,35 +3,48 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Disable-HPOVMSDSC
 <p>
 Disable Microsoft DSC Support
+
 ### SYNTAX
 <p>
 <pre><code>Disable-HPOVMSDSC [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Using this Cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
 
 Use Enable-HPOVMsDSC to enable support.
 
+
 ### Parameters
 
 &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**None.**_
-<p> <p>### Examples
+ 
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Disable-HPOVMSDSC
-</pre><p>
+</pre>
 Configures Registry value to no longer overload Write-Host.
+
+
 
 ### Related Links
 
@@ -41,35 +54,48 @@ Configures Registry value to no longer overload Write-Host.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Disable-HPOVMSDSC
 <p>
 Disable Microsoft DSC Support
+
 ### SYNTAX
 <p>
 <pre><code>Disable-HPOVMSDSC [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Using this cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
 
 Use Enable-HPOVMsDSC to enable support.
 
+
 ### Parameters
 
 &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**None.**_
-<p> <p>### Examples
+ 
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Disable-HPOVMSDSC
-</pre><p>
+</pre>
 Configures Registry value to no longer overload Write-Host.
+
+
 
 ### Related Links
 

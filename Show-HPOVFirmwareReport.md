@@ -3,13 +3,15 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Show-HPOVFirmwareReport
 <p>
 Generate firmware report
+
 ### SYNTAX
 <p>
 <pre><code>Show-HPOVFirmwareReport [-Resource] &lt;Object&gt; [-Baseline] &lt;Object&gt;[ [-Export] &lt;SwitchParameter&gt;] [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to generate a Firmware Report for various object types.  Supported objects are:
@@ -18,6 +20,7 @@ Use this Cmdlet to generate a Firmware Report for various object types.  Support
 * Enclosure
 * Server
 * Interconnect
+
 
 ### Parameters
 
@@ -67,31 +70,44 @@ By specifying an Enclosure Group, all associated Logical Enclosures and Enclosur
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Firmware Baseline Object
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Resource object to generate Firmware Report for.
+ Firmware Baseline Object
+
+ _**System.Management.Automation.PSCustomObject**_
+ Resource object to generate Firmware Report for.
  
  E.g. Get-HPOVEnclosureGroup 'My EG1' | Show-HPOVFirmwareReport
- <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Collection.ArrayList&lt;HPOneView.FirmwareReport&gt;**_
-<p> Firmware report.
-<p> _**CSV File**_
-<p> When using the Export paramter, a CSV file is created.
-<p>### Examples
+ Firmware report.
+
+ _**CSV File**_
+ When using the Export paramter, a CSV file is created.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVEnclosureGroup 'Production EG' | Show-HPOVFirmwareReport
-</pre><p>
+</pre>
 Display a firmware report of all associated Logical Enclosures/Enclosures to 'Production EG' Enclosure Group currently managed by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVEnclosure Encl1 | Show-HPOVFirmwareReport
-</pre><p>
+</pre>
 Display a firmware report of the 'Encl1' Enclosure resource, and components (servers, interconnects and Onboard Administrators) currently managed by the appliance.
+
+
 
 ### Related Links
 
@@ -104,16 +120,19 @@ Display a firmware report of the 'Encl1' Enclosure resource, and components (ser
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Show-HPOVFirmwareReport
 <p>
 Generate firmware report
+
 ### SYNTAX
 <p>
 <pre><code>Show-HPOVFirmwareReport [-Resource] &lt;Resource&gt;[ [-Name] &lt;Name&gt;][ [-Baseline] &lt;Baseline&gt;][ [-Export] &lt;Export&gt;][ [-Location] &lt;Location&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Generate firmware report
+
 
 ### Parameters
 
@@ -151,25 +170,37 @@ Name of the Firmware Baseline to report against what's installed.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Firmware Baseline Object<p> _**System.String**_
-<p> Firmware Baseline Name<p>### Return Values
+ Firmware Baseline Object
+ _**System.String**_
+ Firmware Baseline Name
+
+
+### Return Values
 
 _**System.Object**_
-<p> Firmware report.
-<p>### Examples
+ Firmware report.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Show-HPOVFirmwareReport -EG 'Production EG'
-</pre><p>
+</pre>
 Display a firmware report of all associated enclosures to 'Production EG' Enclosure Group currently managed by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Show-HPOVFirmwareReport -Resource Enclosure -name "Encl1"
-</pre><p>
+</pre>
 Display a firmware report of the 'Encl1' Enclosure resource, and components (servers, interconnects and Onboard Administrators) currently managed by the appliance.
+
+
 
 ### Related Links
 

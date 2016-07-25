@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVEnclosure
 <p>
 Retrieve Enclosure resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVEnclosure [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVEnclosure [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVEnclosure [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of enclosure hardware resources which have the specified name.
+
 
 ### Parameters
 
@@ -45,28 +48,40 @@ Full path and file name to save the output of Get-HPOVEnclosure.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Object**_
-<p> Enclosure Report
-<p> _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
-<p> The matching enclosure hardware resources.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Enclosure&gt;**_
-<p> Multpiple Enclosure resources.
-<p>### Examples
+ Enclosure Report
+
+ _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+ The matching enclosure hardware resources.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Enclosure&gt;**_
+ Multpiple Enclosure resources.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $enclosures = Get-HPOVEnclosure
-</pre><p>
+</pre>
 Return all the enclosure hardware managed by this appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $enclosure = Get-HPOVEnclosure "A"
-</pre><p>
+</pre>
 Return the enclosure hardware resource with name "A".
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVEnclosure
@@ -75,8 +90,9 @@ Enclosure Name Serial Number Enclosure Model                Rack Name State     
 Encl1          SGH100X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 16/16
 Encl2          SGH102X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 9/16
 
-</pre><p>
+</pre>
 Display a brief list of the enclosures managed or monitored by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVEnclosure Encl1 -report
@@ -121,8 +137,10 @@ Encl1, interconnect 2 HP VC FlexFabric 10Gb/24-Port Module WECFSED101    4.10
         Encl1, interconnect 2 Encl1-LI             Configured OK     Consistent
         
         
-</pre><p>
+</pre>
 Generate a report of Encl1.
+
+
 
 ### Related Links
 
@@ -137,19 +155,22 @@ Generate a report of Encl1.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVEnclosure
 <p>
 Retrieve Enclosure resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVEnclosure[ [-name] &lt;name&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVEnclosure[ [-name] &lt;name&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVEnclosure[ [-name] &lt;name&gt;][ [-Report] &lt;Report&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVEnclosure[ [-name] &lt;name&gt;][ [-exportFile] &lt;exportFile&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of enclosure hardware resources which have the specified name.
+
 
 ### Parameters
 
@@ -176,26 +197,37 @@ Deprecated. Display a short list of managed enclosures.  Does not contain a full
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Object**_
-<p> Enclosure Report
-<p> _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
-<p> The matching enclosure hardware resources.
-<p>### Examples
+ Enclosure Report
+
+ _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+ The matching enclosure hardware resources.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $enclosures = Get-HPOVEnclosure
-</pre><p>
+</pre>
 Return all the enclosure hardware managed by this appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $enclosure = Get-HPOVEnclosure "A"
-</pre><p>
+</pre>
 Return the enclosure hardware resource with name "A".
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVEnclosure
@@ -204,8 +236,9 @@ Enclosure Name Serial Number Enclosure Model                Rack Name State     
 Encl1          SGH100X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 16/16
 Encl2          SGH102X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 9/16
 
-</pre><p>
+</pre>
 Display a brief list of the enclosures managed or monitored by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVEnclosure Encl1 -report
@@ -250,8 +283,10 @@ Encl1, interconnect 2 HP VC FlexFabric 10Gb/24-Port Module WECFSED101    4.10
         Encl1, interconnect 2 Encl1-LI             Configured OK     Consistent
         
         
-</pre><p>
+</pre>
 Generate a report of Encl1.
+
+
 
 ### Related Links
 

@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVBaseline
 <p>
 Delete a Baseline from an appliance repository.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVBaseline [-Baseline] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet provides the ability to remove one or more SPP Baselines from one or more appliances.
+
 
 ### Parameters
 
@@ -42,25 +45,36 @@ The SPP Baseline resource Name or Object.  Can be accepted via pipeline input.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
-<p> Source HPE OneView Baseline from Get-HPOVBaseline
-<p>### Return Values
+ Source HPE OneView Baseline from Get-HPOVBaseline
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> The progress of uploading the file to the appliance, and in-progress or completion result.
-<p>### Examples
+ The progress of uploading the file to the appliance, and in-progress or completion result.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVBaseline | Remove-HPOVBaseline
-</pre><p>
+</pre>
 Remove all baselines from any connected appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Remove-HPOVBaseline 'My Custom Baseline'
-</pre><p>
+</pre>
 Remove 'My Custom Baseline' from MyAppliance.domain.com.
+
+
 
 ### Related Links
 

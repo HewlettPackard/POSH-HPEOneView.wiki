@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVAlert
 <p>
 List alerts logged.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVAlert [-Resource] &lt;Object&gt; [-Severity] &lt;String&gt; [-HealthCategory] &lt;String&gt; [-AssignedToUser] &lt;String&gt; [-AlertState] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVAlert [-Resource] &lt;Object&gt; [-Severity] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain all the alerts for the specified resource and/or with the specified severity.
+
 
 ### Parameters
 
@@ -80,44 +83,60 @@ Alerts with given severity will be returned.  Allowed severity values are:
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Resource URI.
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Resource object (i.e. Get-HPOVServer).
-<p>### Return Values
+ Resource URI.
+
+ _**System.Management.Automation.PSCustomObject**_
+ Resource object (i.e. Get-HPOVServer).
+
+
+
+### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
-<p> Singel HPE OneView Alert.
-<p> _**System.Array**_
-<p> Collection of HPE OneView Alerts.
-<p>### Examples
+ Singel HPE OneView Alert.
+
+ _**System.Array**_
+ Collection of HPE OneView Alerts.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $alerts = Get-HPOVAlert -severity CRITICAL
-</pre><p>
+</pre>
 Return all the critical alerts.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVServer 'Encl1, Bay 2' | Get-HPOVAlert -severity CRITICAL
-</pre><p>
+</pre>
 Return all the critical alerts for server 'Encl1, Bay 2'.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVServerProfile 'Profile 1' | Get-HPOVAlert
-</pre><p>
+</pre>
 Return all the alerts for server profile 'Profile 1'.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert
-</pre><p>
+</pre>
 Get all alerts for 'Encl1, interconnect 2' interconnect module.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert -severity Critical
-</pre><p>
+</pre>
 Get 'critical' severity alerts for 'Encl1, interconnect 2' interconnect module.
+
+
 
 ### Related Links
 
@@ -127,17 +146,20 @@ Get 'critical' severity alerts for 'Encl1, interconnect 2' interconnect module.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVAlert
 <p>
 List alerts logged.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVAlert[ [-resource] &lt;resource&gt;][ [-severity] &lt;severity&gt;][ [-healthCategory] &lt;healthCategory&gt;][ [-assignedToUser] &lt;assignedToUser&gt;][ [-alertState] &lt;alertState&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVAlert[ [-resource] &lt;resource&gt;][ [-severity] &lt;severity&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain all the alerts for the specified resource and/or with the specified severity.
+
 
 ### Parameters
 
@@ -196,42 +218,58 @@ Alerts with given alert state will be returned.  State values include Active and
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Resource URI.<p> _**System.Management.Automation.PSCustomObject**_
-<p> Resource object (i.e. Get-HPOVServer).<p>### Return Values
+ Resource URI.
+ _**System.Management.Automation.PSCustomObject**_
+ Resource object (i.e. Get-HPOVServer).
+
+
+### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
-<p> Singel HP OneView Alert.
-<p> _**System.Array**_
-<p> Collection of HP OneView Alerts.
-<p>### Examples
+ Singel HP OneView Alert.
+
+ _**System.Array**_
+ Collection of HP OneView Alerts.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $alerts = Get-HPOVAlert -severity CRITICAL
-</pre><p>
+</pre>
 Return all the critical alerts.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVServer 'Encl1, Bay 2' | Get-HPOVAlert -severity CRITICAL
-</pre><p>
+</pre>
 Return all the critical alerts for server 'Encl1, Bay 2'.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVProfile 'Profile 1' | Get-HPOVAlert
-</pre><p>
+</pre>
 Return all the alerts for server profile 'Profile 1'.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert
-</pre><p>
+</pre>
 Get all alerts for 'Encl1, interconnect 2' interconnect module.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert -severity Critical
-</pre><p>
+</pre>
 Get 'critical' severity alerts for 'Encl1, interconnect 2' interconnect module.
+
+
 
 ### Related Links
 

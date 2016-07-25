@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVLogicalInterconnectGroup
 <p>
 Create new Logical Interconnect Group.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [-EnableIgmpSnooping] &lt;Boolean&gt; [-IgmpIdleTimeoutInterval] &lt;Int32&gt; [-EnableFastMacCacheFailover] &lt;Boolean&gt; [-MacRefreshInterval] &lt;Int32&gt; [-EnableNetworkLoopProtection] &lt;Boolean&gt; [-EnablePauseFloodProtection] &lt;Boolean&gt; [-SNMP] &lt;Object&gt; [-InternalNetworks] &lt;Array&gt; [-QosConfiguration] &lt;Object&gt; [-EnableLLDPTagging] &lt;Boolean&gt; [-EnableEnhancedLLDPTLV] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLogicalInterconnectGroup [-Import] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1 and 2 are required, and need to be identical.
+
 
 ### Parameters
 
@@ -163,15 +166,23 @@ SNMP Settings to define SNMP configruation.  Use New-HPOVSnmpConfiguration and N
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Collections.Hashtable**_
-<p> Hashtable containing Interconnect Bay layout and associated interconnect module.
-<p>### Return Values
+ Hashtable containing Interconnect Bay layout and associated interconnect module.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Logical Interconnect Group creation async task
-<p>### Examples
+ Logical Interconnect Group creation async task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $Dest1 = New-HPOVSnmpTrapDestination -Destination mysnmpserver.domain.local -Community MyR3adcommun1ty -SnmpFormat SNMPv1 -TrapSeverities critical,warning
@@ -180,23 +191,28 @@ PS C:\> $SnmpConfig = New-HPOVSnmpConfiguration -ReadCommunity MyR3adC0mmun1ty -
 PS C:\> $Bays = @{1 = "FlexFabric";2 = "FlexFabric"}
 PS C:\> New-HPOVLogicalInterconnectGroup "FlexFabric Production 1" -bays $Bays -snmp $SnmpConfig
 
-</pre><p>
+</pre>
 Create a Logical Interconnect Group with VC FlexFabric modules in Bays 1 and 2, and SNMP Settings
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -enableIgmpSnooping $True -igmpIdleTimeoutInterval 300 -LoopProtect $True
-</pre><p>
+</pre>
 Create a Logical Interconnect Group with VC Flex10/10D in Bays 1 and 2, FlexFabric modules in Bays 3 and 4, Enable IGMP Snooping, IGMP Idle timeout and LoopProtect
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -enableIgmpSnooping $True -igmpIdleTimeoutInterval 300 -LoopProtect $True -EnableLLDPTagging $true -EnableEnhancedLLDPTLV $true
-</pre><p>
+</pre>
 Create a Logical Interconnect Group with VC Flex10/10D in Bays 1 and 2, FlexFabric modules in Bays 3 and 4, Enable IGMP Snooping, IGMP Idle timeout, LoopProtect and enable Enhanced LLDP support.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> New-HPOVLogicalInterconnectGroup -import c:\dir\mylig.json
-</pre><p>
+</pre>
 Create a Logical Interconnect Group by using a JSON formatted input file.
+
+
 
 ### Related Links
 
@@ -210,17 +226,20 @@ Create a Logical Interconnect Group by using a JSON formatted input file.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVLogicalInterconnectGroup
 <p>
 Create new Logical Interconnect Group.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;Name&gt; [-Bays] &lt;Bays&gt;[ [-enableIgmpSnooping] &lt;enableIgmpSnooping&gt;][ [-igmpIdleTimeoutInterval] &lt;igmpIdleTimeoutInterval&gt;][ [-enableFastMacCacheFailover] &lt;enableFastMacCacheFailover&gt;][ [-macRefreshInterval] &lt;macRefreshInterval&gt;][ [-enableNetworkLoopProtection] &lt;enableNetworkLoopProtection&gt;][ [-enablePauseFloodProtection] &lt;enablePauseFloodProtection&gt;][ [-SNMP] &lt;SNMP&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLogicalInterconnectGroup [-Import] &lt;Import&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1 and 2 are required, and need to be identical.
+
 
 ### Parameters
 
@@ -351,32 +370,44 @@ Specify JSON source file to create Logical Interconnect Group.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Collections.Hashtable**_
-<p> Hashtable containing Interconnect Bay layout and associated interconnect module.<p>### Return Values
+ Hashtable containing Interconnect Bay layout and associated interconnect module.
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Logical Interconnect Group creation async task
-<p>### Examples
+ Logical Interconnect Group creation async task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $SNMP = @{readCommunity = "MyTr@p1"; enabled=$True; systemContact = "Network Admin"; snmpAccess = @("192.168.1.2/32","10.1.1.0/24");trapDestinations = @(@{trapDestination="myhost.local";communityString="MyTr@p2";trapFormat="snmpv1";trapSeverities=@("critical", "major", "minor", "warning", "normal", "info", "unknown");fcTrapCategories=@("PortStatus", "Other")})}
 PS C:\> $Bays = @{1 = "FlexFabric";2 = "FlexFabric"}
 PS C:\> New-HPOVLogicalInterconnectGroup "FlexFabric Production 1" -bays $Bays -snmp $SNMP
 
-</pre><p>
+</pre>
 Create a Logical Interconnect Group with VC FlexFabric modules in Bays 1 and 2, and SNMP Settings
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -enableIgmpSnooping $True -igmpIdleTimeoutInterval 300 -LoopProtect $True
-</pre><p>
+</pre>
 Create a Logical Interconnect Group with VC Flex10/10D in Bays 1 and 2, FlexFabric modules in Bays 3 and 4, Enable IGMP Snooping, IGMP Idle timeout and LoopProtect
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> New-HPOVLogicalInterconnectGroup -import c:\dir\mylig.json
-</pre><p>
+</pre>
 Create a Logical Interconnect Group by using a JSON formatted input file.
+
+
 
 ### Related Links
 

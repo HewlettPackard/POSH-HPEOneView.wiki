@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVStorageVolumeSnapShot
 <p>
 Retrieve Storage Volume Snapshot resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVStorageVolumeSnapShot [-Volume] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will display all of the avialable snapshots for a given Storage Volume or multiple Storage Volumes.
+
 
 ### Parameters
 
@@ -32,17 +35,26 @@ Aliases [-Name]
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
-<p> Storage Volume resource.
-<p>### Return Values
+ Storage Volume resource.
+
+
+
+### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Storage.VolumeSnapshot&gt;**_
-<p> Multiple storage volume snapshot resources
-<p> _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject]**_
-<p> Formatted table view of storage volume snapshot resources
-<p>### Examples
+ Multiple storage volume snapshot resources
+
+ _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject]**_
+ Formatted table view of storage volume snapshot resources
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVStorageVolume | Get-HPOVStorageVolumeSnapShot
@@ -55,13 +67,16 @@ hpov.domain.com Shared 1_20160224232717                    Shared 1             
 hpov.domain.com Shared 1_20160224235621                    Shared 1                    Configured (None) 1,000.00 GB
 hpov.domain.com Shared 1 Snapshot Converted_20160225214317 Shared 1 Snapshot Converted Configured (None) 1,000.00 GB
 
-</pre><p>
+</pre>
 Return all storage volume snapshot resource objects from all available storage volume resources.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVStorageVolume 'Volume 1' | Get-HPOVStorageVolumeSnapShot
-</pre><p>
+</pre>
 Get available storage volume snapshots from a specific Storage Volume.
+
+
 
 ### Related Links
 

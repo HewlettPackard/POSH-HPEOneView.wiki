@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVNetwork
 <p>
 Modify an existing network.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVNetwork [-Network] &lt;Object&gt; [-Name] &lt;String&gt; [-Purpose] &lt;String&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-Prefix] &lt;String&gt; [-Suffix] &lt;String&gt; [-Smartlink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVNetwork [-Network] &lt;Object&gt; [-Name] &lt;String&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-LinkStabilityTime] &lt;Int32&gt; [-AutoLoginRedistribution] &lt;Boolean&gt; [-ManagedSan] &lt;Object&gt; [-Prefix] &lt;String&gt; [-Suffix] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVNetwork [-TypicalBandwidth] &lt;Int32&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Modify a network and it's attributes information.  Use this Cmdlet to change the Network Name, Purpose, Enable or Disable Smartlink, Enable or Disable Private Network, and adjust the allocated bandwidth.
+
 
 ### Parameters
 
@@ -103,34 +106,46 @@ Preferred amount of bandwidth to assign within the Server Profile Connection, sp
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Network resource object.
-<p>### Return Values
+ Network resource object.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> The Update Network Resource Task object.
-<p>### Examples
+ The Update Network Resource Task object.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVNetwork "Net-11" | Set-HPOVNetwork -name NewNet-11 -Purpose Management -SmartLink $true -PrivateNetwork $false -TypicalBandwidth 500 -MaximumBandwidth 1500 | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Get the 'Net-11' Ethernet Network, pipe it to Set-HPOVNetwork to update values.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $fabricAManagedSan = Get-HPOVManagedSan "Fabric A"
 PS C:\> Get-HPOVNetwork "Prod Fabric A" | Set-HPOVNetwork -ManagedSan $fabricAManagedSan  | Wait-HPOVTaskComplete
     
-</pre><p>
+</pre>
 Update 'Prod Fabric A' FC Network with 'Fabric a' Managed SAN resource.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $NewSuffix = "-prod A"
 PS C:\> Get-HPOVNetwork -type Ethernet | % { Set-HPOVNetwork -network $_ -Suffix $NewSuffix) }
     
-</pre><p>
+</pre>
 Get all Ethernet networks, and add a Suffix to their names.
+
+
 
 ### Related Links
 
@@ -143,17 +158,20 @@ Get all Ethernet networks, and add a Suffix to their names.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVNetwork
 <p>
 Modify an existing network.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVNetwork [-network] &lt;network&gt;[ [-Name] &lt;Name&gt;][ [-prefix] &lt;prefix&gt;][ [-suffix] &lt;suffix&gt;][ [-Purpose] &lt;Purpose&gt;][ [-smartLink] &lt;smartLink&gt;][ [-privateNetwork] &lt;privateNetwork&gt;][ [-typicalBandwidth] &lt;typicalBandwidth&gt;][ [-maximumBandwidth] &lt;maximumBandwidth&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVNetwork [-network] &lt;network&gt;[ [-Name] &lt;Name&gt;][ [-prefix] &lt;prefix&gt;][ [-suffix] &lt;suffix&gt;][ [-typicalBandwidth] &lt;typicalBandwidth&gt;][ [-maximumBandwidth] &lt;maximumBandwidth&gt;][ [-linkStabilityTime] &lt;linkStabilityTime&gt;][ [-autoLoginRedistribution] &lt;autoLoginRedistribution&gt;][ [-managedSan] &lt;managedSan&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Modify a network and it's attributes information.  Use this cmdlet to change the Network Name, Purpose, Enable or Disable Smartlink, Enable or Disable Private Network, and adjust the allocated bandwidth.
+
 
 ### Parameters
 
@@ -227,33 +245,45 @@ Optional.  Managed SAN Name or URI.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Network resource object.<p>### Return Values
+ Network resource object.
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> The Update Network Resource Task object.
-<p>### Examples
+ The Update Network Resource Task object.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVNetwork "Net-11" | Set-HPOVNetwork -name NewNet-11 -Purpose Management -SmartLink $true -PrivateNetwork $false -TypicalBandwidth 500 -MaximumBandwidth 1500
-</pre><p>
+</pre>
 Get the 'Net-11' Ethernet Network, pipe it to Set-HPOVNetwork to update values.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $fabricAManagedSan = Get-HPOVManagedSan "Fabric A"
 PS C:\> Get-HPOVNetwork "Prod Fabric A" | Set-HPOVNetwork -ManagedSan $fabricAManagedSan
 
-</pre><p>
+</pre>
 Update 'Prod Fabric A' FC Network with 'Fabric a' Managed SAN resource.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $NewSuffix = "-prod A"
 PS C:\> Get-HPOVNetwork -type Ethernet | % { Set-HPOVNetwork -network $_ -Name ($_.name + $NewSuffix) }
 
-</pre><p>
+</pre>
 Get all Ethernet networks, and add a new Suffix to their names.
+
+
 
 ### Related Links
 

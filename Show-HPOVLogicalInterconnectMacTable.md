@@ -3,15 +3,17 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Show-HPOVLogicalInterconnectMacTable
 <p>
 Show the MAC Table for Logical Interconnect resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Show-HPOVLogicalInterconnectMacTable [-LogicalInterconnect] &lt;Object&gt; [-Network] &lt;String&gt; [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVLogicalInterconnectMacTable [-LogicalInterconnect] &lt;Object&gt; [-Network] &lt;String&gt; [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVLogicalInterconnectMacTable [-LogicalInterconnect] &lt;Object&gt; [-MacAddress] &lt;String&gt; [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will help show the MAC Table of Logical Interconnect resources.  The REST API currently limits the first 100 MAC addresses from the MAC table, regardless of the number of MAC Addresses learned in the table.
@@ -19,6 +21,7 @@ This Cmdlet will help show the MAC Table of Logical Interconnect resources.  The
 Use the -Network parameter to specify the Network Name to display learned MAC Addresses.  You can export the results to a CSV file, by providing the full path and filename to export to, using the -ExportFile parameter.
 
 To display the results in a formatted list, use the -List parameter.
+
 
 ### Parameters
 
@@ -55,24 +58,35 @@ Provide the Network Name to filter the MAC Table results for.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Logical Inteconnect URI or Name
-<p> _**System.Array**_
-<p> An Array of Logical Interconnect resource URI's, Names or Objects.
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Logical Interconnect Resource Object
-<p>### Return Values
+ Logical Inteconnect URI or Name
+
+ _**System.Array**_
+ An Array of Logical Interconnect resource URI's, Names or Objects.
+
+ _**System.Management.Automation.PSCustomObject**_
+ Logical Interconnect Resource Object
+
+
+
+### Return Values
 
 _**System.Array**_
-<p> Collection of MAC Address Table entries.
-<p>### Examples
+ Collection of MAC Address Table entries.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Show-HPOVLogicalInterconnectMacTable
-</pre><p>
+</pre>
 Return as many MAC Addresses allowed by the API for all Logical Interconnect resources.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100
@@ -85,13 +99,16 @@ Encl1      interconnect 2 LAG 27    38:22:D6:35:5A:62 Learned VLAN100  30
 Encl1      interconnect 1 LAG 26    38:22:D6:35:5A:62 Learned VLAN100  30
 Encl1      interconnect 1 LAG 26    78:AC:C0:72:E5:D9 Learned VLAN100  30
 
-</pre><p>
+</pre>
 Display all available MAC Addresses learned in 'VLAN100' network in all Logical Interconnect resources, and display in a formatted table.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100 -exportfile C:\reports\Encl1-LI_vlan100_mactable.csv
-</pre><p>
+</pre>
 Retrieve the available MAC Addresses learned in 'VLAN100' network, and export to C:\reports\Encl1-LI_vlan100_mactable.csv
+
+
 
 ### Related Links
 
@@ -103,14 +120,16 @@ Retrieve the available MAC Addresses learned in 'VLAN100' network, and export to
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Show-HPOVLogicalInterconnectMacTable
 <p>
 Show the MAC Table for Logical Interconnect resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Show-HPOVLogicalInterconnectMacTable[ [-LogicalInterconnect] &lt;LogicalInterconnect&gt;][ [-network] &lt;network&gt;][ [-exportFile] &lt;exportFile&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVLogicalInterconnectMacTable[ [-LogicalInterconnect] &lt;LogicalInterconnect&gt;][ [-MacAddress] &lt;MacAddress&gt;][ [-exportFile] &lt;exportFile&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will help show the MAC Table of Logical Interconnect resources.  The REST API currently limits the first 100 MAC addresses from the MAC table, regardless of the number of MAC Addresses learned in the table.
@@ -118,6 +137,7 @@ This cmdlet will help show the MAC Table of Logical Interconnect resources.  The
 Use the -Network parameter to specify the Network Name to display learned MAC Addresses.  You can export the results to a CSV file, by providing the full path and filename to export to, using the -ExportFile parameter.
 
 To display the results in a formatted list, use the -List parameter.
+
 
 ### Parameters
 
@@ -150,21 +170,32 @@ Display the results in a formatted table.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Logical Inteconnect URI or Name<p> _**System.Array**_
-<p> An Array of Logical Interconnect resource URI's, Names or Objects.<p> _**System.Management.Automation.PSCustomObject**_
-<p> Logical Interconnect Resource Object<p>### Return Values
+ Logical Inteconnect URI or Name
+ _**System.Array**_
+ An Array of Logical Interconnect resource URI's, Names or Objects.
+ _**System.Management.Automation.PSCustomObject**_
+ Logical Interconnect Resource Object
+
+
+### Return Values
 
 _**System.Array**_
-<p> Collection of MAC Address Table entries.
-<p>### Examples
+ Collection of MAC Address Table entries.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Show-HPOVLogicalInterconnectMacTable
-</pre><p>
+</pre>
 Return as many MAC Addresses allowed by the API for all Logical Interconnect resources.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100 -list
@@ -177,13 +208,16 @@ Encl1      interconnect 2 LAG 27    38:22:D6:35:5A:62 Learned VLAN100  30
 Encl1      interconnect 1 LAG 26    38:22:D6:35:5A:62 Learned VLAN100  30
 Encl1      interconnect 1 LAG 26    78:AC:C0:72:E5:D9 Learned VLAN100  30
 
-</pre><p>
+</pre>
 Display all available MAC Addresses learned in 'VLAN100' network in all Logical Interconnect resources, and display in a formatted table.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100 -exportfile C:\reports\Encl1-LI_vlan100_mactable.csv
-</pre><p>
+</pre>
 Retrieve the available MAC Addresses learned in 'VLAN100' network, and export to C:\reports\Encl1-LI_vlan100_mactable.csv
+
+
 
 ### Related Links
 

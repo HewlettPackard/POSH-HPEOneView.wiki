@@ -2,17 +2,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVProfileAssign
 <p>
 Unassign or Reassign an existing Server Profile.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVProfileAssign [-Profile] &lt;Profile&gt; [-Server] &lt;Server&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVProfileAssign [-Profile] &lt;Profile&gt;[ [-Unassigned] &lt;Unassigned&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet is used to unassign or reassign an existing HP OneView Server Profile.
+
 
 ### Parameters
 
@@ -33,26 +36,37 @@ The server hardware resource where the new profile is to be applied.  This is no
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Server Profile resource object from Get-HPOVProfile.<p>### Return Values
+ Server Profile resource object from Get-HPOVProfile.
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
-<p>### Examples
+ If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $sp = Get-HPOVProfile 'Profile 1'
 PS C:\> New-HPOVProfileAssign -Profile $sp -Server 'Encl1, Bay 10' | Wait-HPOVTaskComplete
 
-</pre><p>
+</pre>
 Get 'Profile 1' Server Profile and assign it to 'Encl1, Bay 10', then wait for the async task to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVProfile 'Profile 1' | New-HPOVProfileAssign -unassign | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Get 'Profile 1' Server Profile and unassign it, then wait for the async task to complete.
+
+
 
 ### Related Links
 

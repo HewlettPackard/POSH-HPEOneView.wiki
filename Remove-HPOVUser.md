@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVUser
 <p>
 Remove a user account.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVUser [-Name] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Remove a specific local user account from the management appliance
+
 
 ### Parameters
 
@@ -43,20 +46,30 @@ The name or object of the user account to be removed.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
-<p> HPE OneView local user account object.
-<p>### Return Values
+ HPE OneView local user account object.
+
+
+
+### Return Values
 
 _**System.String**_
-<p> Success message if user was deleted.
-<p>### Examples
+ Success message if user was deleted.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVUser Sally | Remove-HPOVUser
-</pre><p>
+</pre>
 Retrieve 'Sally' user account using Get-HPOVUser, then pipe it to Remove-HPOVUser.
+
+
 
 ### Related Links
 
@@ -72,16 +85,19 @@ Retrieve 'Sally' user account using Get-HPOVUser, then pipe it to Remove-HPOVUse
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVUser
 <p>
 Remove a user account.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVUser [-userName] &lt;userName&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Remove a specific local user account from the management appliance
+
 
 ### Parameters
 
@@ -102,19 +118,29 @@ The name of the new user account to be created.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.String**_
-<p> Success message if user was deleted.
-<p>### Examples
+ Success message if user was deleted.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVUser Sally
-</pre><p>
+</pre>
 Remove Sally's user account.
+
+
 
 ### Related Links
 

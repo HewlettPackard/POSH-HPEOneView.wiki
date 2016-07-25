@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVUplinkSet
 <p>
 Retreive Uplink Set resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVUplinkSet [-Name] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt;[ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVUplinkSet [-Type] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt;[ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will retrieve the list of all Uplink Sets or specific by the name.  The Cmdlet will only display provisioned Uplink Sets that are members of a Logical Interconnect resource.  To view Uplink Sets of a Logical Interconnect Group, use the Get-HPOVLogicalInterconnectGroup Cmdlet.
+
 
 ### Parameters
 
@@ -57,41 +60,56 @@ Export the found Uplink Set resource objects to JSON files in the specified dire
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
-<p> 
+ 
  HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]
- <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Networking.UplinkSet [System.Management.Automation.PSCustomObject]**_
-<p> Single Uplink Set
-<p> _**System.Collections.ArrayList &lt;HPOneView.Networking.UplinkSet&gt;**_
-<p> Multiple Uplink Sets
-<p> _**Collection of Uplink Sets**_
-<p> 
+ Single Uplink Set
+
+ _**System.Collections.ArrayList &lt;HPOneView.Networking.UplinkSet&gt;**_
+ Multiple Uplink Sets
+
+ _**Collection of Uplink Sets**_
+ 
  Collection of Uplink Sets
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $UplinkSets = Get-HPOVUplinkSet
-</pre><p>
+</pre>
 Get list of all Uplink Sets.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVUplinkSet -name "Production Networks"
-</pre><p>
+</pre>
 Get the 'Production Networks' Uplink Set(s).
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVUplinkSet -name "Production Networks" -report
-</pre><p>
+</pre>
 Get the 'Production Networks' Uplink Set(s), and generate a report.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVUplinkSet -name "Production Networks" -liname "Encl1-LI" -report
-</pre><p>
+</pre>
 Get the 'Production Networks' Uplink Set that is associated with 'Encl1-LI' Logical Interconnect and generate a report.
+
+
 
 ### Related Links
 
@@ -101,17 +119,20 @@ Get the 'Production Networks' Uplink Set that is associated with 'Encl1-LI' Logi
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVUplinkSet
 <p>
 Retreive Uplink Set resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVUplinkSet[ [-Name] &lt;Name&gt;][ [-LogicalInterconnect] &lt;LogicalInterconnect&gt;][ [-Report] &lt;Report&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVUplinkSet[ [-LogicalInterconnect] &lt;LogicalInterconnect&gt;][ [-Type] &lt;Type&gt;][ [-Report] &lt;Report&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  The cmdlet will only display provisioned Uplink Sets that are members of a Logical Interconnect resource.  To view Uplink Sets of a Logical Interconnect Group, use the Get-HPOVLogicalInterconnectGroup CMDLET.
+
 
 ### Parameters
 
@@ -141,41 +162,57 @@ Generate a report of the defined Uplink Sets.  Includes Uplink Set type, network
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Logical Interconnect Resources from Get-HPOVLogicalInterconnect<p>### Return Values
+ Logical Interconnect Resources from Get-HPOVLogicalInterconnect
+
+
+### Return Values
 
 _**HPOneView.Networking.LogicalInterconnect.UplinkSet.Ethernet [System.Management.Automation.PSCustomObject]**_
-<p>    Single Ethernet Uplink Set Object
-<p> _**HPOneView.Networking.LogicalInterconnect.UplinkSet.FibreChannel [System.Management.Automation.PSCustomObject]**_
-<p>    Single FibreChannel Uplink Set Object
-<p> _**System.Collections.ArrayList**_
-<p>    Multiple Uplink Set Objectss
-<p> _**Collection of Uplink Sets**_
-<p> 
+    Single Ethernet Uplink Set Object
+
+ _**HPOneView.Networking.LogicalInterconnect.UplinkSet.FibreChannel [System.Management.Automation.PSCustomObject]**_
+    Single FibreChannel Uplink Set Object
+
+ _**System.Collections.ArrayList**_
+    Multiple Uplink Set Objectss
+
+ _**Collection of Uplink Sets**_
+ 
  Collection of Uplink Sets
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $UplinkSets = Get-HPOVUplinkSet
-</pre><p>
+</pre>
 Get list of all Uplink Sets.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVUplinkSet -name "Production Networks"
-</pre><p>
+</pre>
 Get the 'Production Networks' Uplink Set(s).
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVUplinkSet -name "Production Networks" -report
-</pre><p>
+</pre>
 Get the 'Production Networks' Uplink Set(s), and generate a report.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVUplinkSet -name "Production Networks" -liname "Encl1-LI" -report
-</pre><p>
+</pre>
 Get the 'Production Networks' Uplink Set that is associated with 'Encl1-LI' Logical Interconnect and generate a report.
+
+
 
 ### Related Links
 

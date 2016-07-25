@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVUser
 <p>
 Create a new user account.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [-EmailAddress] &lt;String&gt; [-officePhone] &lt;String&gt; [-mobilePhone] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-enabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Create a new local user account on the management appliance
+
 
 ### Parameters
 
@@ -76,19 +79,29 @@ Office phone number.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> If successful, returns a user resource.
-<p>### Examples
+ If successful, returns a user resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> New-HPOVUser -username Sally -fullName "Sally Smith" -password SallysPassword -roles @("server administrator","network administrator")
-</pre><p>
+</pre>
 Create the Sally user account, and assigning to the Server Administrator and Network Administrator roles, on all connected appliances.
+
+
 
 ### Related Links
 
@@ -104,16 +117,19 @@ Create the Sally user account, and assigning to the Server Administrator and Net
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVUser
 <p>
 Create a new user account.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVUser [-userName] &lt;userName&gt; [-password] &lt;password&gt;[ [-fullName] &lt;fullName&gt;] [-roles] &lt;roles&gt;[ [-emailAddress] &lt;emailAddress&gt;][ [-officePhone] &lt;officePhone&gt;][ [-mobilePhone] &lt;mobilePhone&gt;][ [-enabled] &lt;enabled&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Create a new local user account on the management appliance
+
 
 ### Parameters
 
@@ -168,19 +184,29 @@ Default to true.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> If successful, returns a user resource.
-<p>### Examples
+ If successful, returns a user resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> New-HPOVUser -username Sally -fullName "Sally Smith" -password SallysPassword -roles @("server administrator","network administrator")
-</pre><p>
+</pre>
 Create the Sally user account, and assigning to the Server Administrator and Network Administrator roles.
+
+
 
 ### Related Links
 

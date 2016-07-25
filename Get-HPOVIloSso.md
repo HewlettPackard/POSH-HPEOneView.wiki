@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVIloSso
 <p>
 Generate iLO SSO Token
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVIloSso [-Server] &lt;Object&gt;[ [-RemoteConsoleOnly] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain an iLO SSO Token URL to authenticate to an iLO.  If the server hardware is unsupported, the resulting URL will not use SSO and the iLO web interface will prompt for credentials. Note, this is not supported on G7/iLO3 or earlier servers.
+
 
 ### Parameters
 
@@ -27,28 +30,40 @@ The Server Hardware resource object from Get-HPOVServer.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
-<p> 
+ 
  HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]
- <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> SSO Url Object
-<p> _**System.Array**_
-<p> Multiple SSO URL objects.
-<p>### Examples
+ SSO Url Object
+
+ _**System.Array**_
+ Multiple SSO URL objects.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $SSOObjects = Get-HPOVServer | Get-HPOVIloSso
-</pre><p>
+</pre>
 Generate iLO SSO Objects for all managed server resources.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $SSOObject = Get-HPOVServer 'Enc1, bay 1' | Get-HPOVIloSso
-</pre><p>
+</pre>
 Generate iLO SSO Object for the specified managed server resource.
+
+
 
 ### Related Links
 

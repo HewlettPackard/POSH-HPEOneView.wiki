@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Install-HPOVLogicalInterconnectFirmware
 <p>
 Install Logical Interconnect Firmware.
+
 ### SYNTAX
 <p>
 <pre><code>Install-HPOVLogicalInterconnectFirmware [-LogicalInterconnect] &lt;Object&gt; [-Method] &lt;String&gt; [-EthernetActivateOrder] &lt;String&gt; [-EthernetActivateDelay] &lt;Int32&gt; [-FCActivateOrder] &lt;String&gt; [-FCActivateDelay] &lt;Int32&gt; [-Baseline] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to install/update the Logical Interconnect (i.e. Virtual Connect) firmware.  You can provide the Logical Interconnect Name, URI or Object and must specify a valid SPP Baseline present on the appliance.
 
 This Cmdlet will default to performing an Update (Stage + Activate), which will cause an outage.  If you wish to avoid an outage, first stage the update usind -method stage, then -method activate.  Interconnect activation can be controlled with the -ActivateOrder parameter, which defaults to Odd interconnects.  Once the specified interconnect activation is complete, you must then call the Cmdlet again with the alternate ActivateOrder value (i.e. even.)
+
 
 ### Parameters
 
@@ -100,19 +103,29 @@ Upgrade method to perform.  Accepted values are:
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Logical Inteconnect URI or Name
-<p> _**System.Array**_
-<p> An Array of Logical Interconnect resource URI's, Names or Objects.
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Logical Interconnect Resource Object
-<p>### Return Values
+ Logical Inteconnect URI or Name
+
+ _**System.Array**_
+ An Array of Logical Interconnect resource URI's, Names or Objects.
+
+ _**System.Management.Automation.PSCustomObject**_
+ Logical Interconnect Resource Object
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task
-<p>### Examples
+ Async task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $li = Get-HPOVLogicalInterconnect Encl1-LI
@@ -122,13 +135,16 @@ PS C:\> Wait-HPOVTaskComplete $task
 PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Activate $li
 PS C:\> Wait-HPOVTaskComplete $task
 
-</pre><p>
+</pre>
 Perform a firmware update of the Encl1-LI Logical Interconnect by first staging the firmware. Then Acitate the firmware using the default OddEven Interconnect Bay order.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnect Encl1-LI | Install-HPOVLogicalInterconnectFirmware -method Update -baseline "HP Service Pack for ProLiant" -confirm:$false | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Perform a firmware update of the Encl1-LI Logical Interconnect, do not prompt for confirmation, then wait for the task to complete.
+
+
 
 ### Related Links
 
@@ -139,18 +155,21 @@ Perform a firmware update of the Encl1-LI Logical Interconnect, do not prompt fo
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Install-HPOVLogicalInterconnectFirmware
 <p>
 Install Logical Interconnect Firmware.
+
 ### SYNTAX
 <p>
 <pre><code>Install-HPOVLogicalInterconnectFirmware [-LogicalInterconnect] &lt;LogicalInterconnect&gt;[ [-Method] &lt;Method&gt;][ [-ActivateOrder] &lt;ActivateOrder&gt;][ [-Baseline] &lt;Baseline&gt;][ [-Force] &lt;Force&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this cmdlet to install/update the Logical Interconnect (i.e. Virtual Connect) firmware.  You can provide the Logical Interconnect Name, URI or Object and must specify a valid SPP Baseline present on the appliance.
 
    This cmdlet will default to performing an Update (Stage + Activate), which will cause an outage.  If you wish to avoid an outage, first stage the update usind -method stage, then -method activate.  Interconnect activation can be controlled with the -ActivateOrder parameter, which defaults to Odd interconnects.  Once the specified interconnect activation is complete, you must then call the cmdlet again with the alternate ActivateOrder value (i.e. even.)
+
 
 ### Parameters
 
@@ -201,16 +220,26 @@ Force the firmware update if the update version matches what is already installe
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Logical Inteconnect URI or Name<p> _**System.Array**_
-<p> An Array of Logical Interconnect resource URI's, Names or Objects.<p> _**System.Management.Automation.PSCustomObject**_
-<p> Logical Interconnect Resource Object<p>### Return Values
+ Logical Inteconnect URI or Name
+ _**System.Array**_
+ An Array of Logical Interconnect resource URI's, Names or Objects.
+ _**System.Management.Automation.PSCustomObject**_
+ Logical Interconnect Resource Object
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task
-<p>### Examples
+ Async task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $li = Get-HPOVLogicalInterconnect Encl1-LI
@@ -221,13 +250,16 @@ PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Activate $li
    PS C:\> Wait-HPOVTaskComplete $task
    PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Activate $li -Order Even
    PS C:\> Wait-HPOVTaskComplete $task
-</pre><p>
+</pre>
 Perform a firmware update of the Encl1-LI Logical Interconnect by first staging the firmware. Then Acitate the firmware using the default Odd Interconnect Bay order, and then Activate the Even bays.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnect Encl1-LI | Install-HPOVLogicalInterconnectFirmware -method Update -baseline "HP Service Pack for ProLiant" -confirm:$false | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Perform a firmware update of the Encl1-LI Logical Interconnect, do not prompt for confirmation, then wait for the task to complete.
+
+
 
 ### Related Links
 

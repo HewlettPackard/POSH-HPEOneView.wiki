@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVServerHardwareType
 <p>
 Retrieve Server Hardware Type resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVServerHardwareType [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of server hardware types.  This includes information about the type of server, adapter layout and features, and possible server BIOS settings.  This Cmdlet is also used with the New-HPOVServerProfile Cmdlet to retrieve the list of BIOS settings and adapters to configure.
+
 
 ### Parameters
 
@@ -39,26 +42,38 @@ The path where the resource will be exported to, in JSON text format.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Server Hardware type
-<p> _**System.Array**_
-<p> Multiple Server Hardware types.
-<p>### Examples
+ Single Server Hardware type
+
+ _**System.Array**_
+ Multiple Server Hardware types.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $sht = Get-HPOVServerHardwareType
-</pre><p>
+</pre>
 Return all the server hardware types on the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $shtBL460Gen81 = Get-HPOVServerHardwareType -name "BL460 Gen8 1"
-</pre><p>
+</pre>
 Return the "BL460 Gen8 1" server hardware type on the appliance.
+
+
 
 ### Related Links
 
@@ -69,16 +84,19 @@ Return the "BL460 Gen8 1" server hardware type on the appliance.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVServerHardwareType
 <p>
 Retrieve Server Hardware Type resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVServerHardwareType[ [-name] &lt;name&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of server hardware types.  This includes information about the type of server, adapter layout and features, and possible server BIOS settings.  This cmdlet is also used with the New-HPOVProfile cmdlet to retrieve the list of BIOS settings and adapters to configure.
+
 
 ### Parameters
 
@@ -89,26 +107,38 @@ The name or URI of the server hardware type resource to be returned.  All server
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Server Hardware type
-<p> _**System.Array**_
-<p> Multiple Server Hardware types.
-<p>### Examples
+ Single Server Hardware type
+
+ _**System.Array**_
+ Multiple Server Hardware types.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $sht = Get-HPOVServerHardwareType
-</pre><p>
+</pre>
 Return all the server hardware types on the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $shtBL460Gen81 = Get-HPOVServerHardwareType -name "BL460 Gen8 1"
-</pre><p>
+</pre>
 Return the "BL460 Gen8 1" server hardware type on the appliance.
+
+
 
 ### Related Links
 

@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVSanManager
 <p>
 Retrieve SAN Manager resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVSanManager [-SanManager] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will return the configured SAN Manager(s).
+
 
 ### Parameters
 
@@ -34,16 +37,25 @@ Provide the name of the SAN Manager to display.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
-<p> Single SAN Manager resource
-<p> _**System.Array**_
-<p> Multiple SAN Manager resources
-<p>### Examples
+ Single SAN Manager resource
+
+ _**System.Array**_
+ Multiple SAN Manager resources
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVSanManager
@@ -52,8 +64,10 @@ Name            Status State   Type                    Version  Managed SANs
 bna1.domain.com OK     Managed Brocade Network Advisor 12.3.4.5 {Fabric_A, Fabric_B}
 bna2.domain.com OK     Managed Brocade Network Advisor 12.3.4.5 {Fabric_C, Fabric_D}
     
-</pre><p>
+</pre>
 Display all SAN Managers.
+
+
 
 ### Related Links
 
@@ -67,16 +81,19 @@ Display all SAN Managers.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVSanManager
 <p>
 Retrieve SAN Manager resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVSanManager[ [-SanManager] &lt;SanManager&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will return the configured SAN Manager(s).
+
 
 ### Parameters
 
@@ -92,21 +109,31 @@ Deprecated.  Generate a table formated list of all or the specific SAN Manager.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
-<p> Single SAN Manager resource
-<p> _**System.Array**_
-<p> Multiple SAN Manager resources
-<p>### Examples
+ Single SAN Manager resource
+
+ _**System.Array**_
+ Multiple SAN Manager resources
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVSanManager
-</pre><p>
+</pre>
 Get all SAN Manager resource objects.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVSanManager
@@ -115,8 +142,10 @@ Name                        SAN Manager Type          Version  State Managed SAN
 bna.contoso.com             Brocade Network Advisor   12.1.5.5 Ready {Fabric A, Fabric B} None
 Local Direct Attach Manager Direct Attach SAN Manager 1.0.0    Ready None                 None
 
-</pre><p>
+</pre>
 Display all SAN Managers in a list.
+
+
 
 ### Related Links
 

@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Connect-HPOVMgmt
 <p>
 Initiate a connection to an HPE OneView appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Establish a connection with the specified HPE OneView appliance.  Logs the user into the appliance and establishes a session for use with subsequent requests.  Prompts will be displayed for any omitted values.
         
 Appliance hostname or IP can include an alternate TCP port number.  While the appliance does not allow the default TCP port 443 to be changed, the appliance could reside behind a firewall, which is redirecting an alternate TCP port number.
+
 
 ### Parameters
 
@@ -55,13 +58,18 @@ User name to authenticate.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.Connection**_
-<p> When a valid connection is established with an appliance, this object is then added to ${Global:ConnectedSessions} connection tracker variable.
+ When a valid connection is established with an appliance, this object is then added to ${Global:ConnectedSessions} connection tracker variable.
  
  The object returned will contain the following public properties:
  
@@ -80,9 +88,13 @@ _**HPOneView.Appliance.Connection**_
  	------------------------------------------------------------------
  	| UserName		  | String		| Username value				 |
  	------------------------------------------------------------------
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> On error, appliance response is returned.
-<p>### Examples
+
+ _**System.Management.Automation.PSCustomObject**_
+ On error, appliance response is returned.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Connect-HPOVMgmt -appliance myappliance.domain.com
@@ -90,13 +102,16 @@ ConnectionID Name                   UserName      AuthLoginDomain
 ------------ ----                   --------      ---------------
 1            myappliance.domain.com Administrator LOCAL
 
-</pre><p>
+</pre>
 Connect to a specific appliance FQDN.  The user will be prompted for authentication provider, user name and password.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Connect-HPOVMgmt -appliance myappliance.domain.com:11223
-</pre><p>
+</pre>
 Connect to a specific appliance, where the target TCP port isn't the default.  The user will be prompted for authentication provider, user name and password.
+
+
 
 ### Related Links
 
@@ -108,18 +123,21 @@ Connect to a specific appliance, where the target TCP port isn't the default.  T
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Connect-HPOVMgmt
 <p>
 Initiate a connection to an HP OneView appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Connect-HPOVMgmt [-appliance] &lt;appliance&gt;[ [-authProvider] &lt;authProvider&gt;] [-User] &lt;User&gt;[ [-password] &lt;password&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Establish a connection with the specified HP OneView appliance.  Logs the user into the appliance and establishes a session for use with subsequent requests.  Prompts will be displayed for any omitted values.
         
 Appliance hostname or IP can include an alternate TCP port number.  While the appliance does not allow the default TCP port 443 to be changed, the appliance could reside behind a firewall, which is redirecting an alternate TCP port number.
+
 
 ### Parameters
 
@@ -149,33 +167,46 @@ Password to log into the appliance.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**None.**_
-<p> On successful auth, command prompt will display [username]@[appliance].  If console prompt is disabled via the Set-HPOVPrompt cmdlet, Show-HPOVAppliance can be used.
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> On error, appliance response is returned.
-<p>### Examples
+ On successful auth, command prompt will display [username]@[appliance].  If console prompt is disabled via the Set-HPOVPrompt cmdlet, Show-HPOVAppliance can be used.
+
+ _**System.Management.Automation.PSCustomObject**_
+ On error, appliance response is returned.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Connect-HPOVMgmt -appliance myappliance.domain.com
-</pre><p>
+</pre>
 Connect to a specific appliance FQDN.  The user will be prompted for authentication provider, user name and password.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Connect-HPOVMgmt -appliance myappliance.domain.com:11223
-</pre><p>
+</pre>
 Connect to a specific appliance, where the target TCP port isn't the default.  The user will be prompted for authentication provider, user name and password.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Connect-HPOVMgmt -Appliance myappliance.domain.com -Username MyAccount@domain.com -Password MyPassword -AuthProvider MyDomain
 Connect to a specific appliance, using an Authentication Directory User Account.
 
-</pre><p>
+</pre>
 Note: MyDomain is the Display Name of the Authentication Directory configured on the appliance, and does not necessarily match the Active Directory or LDAP Authentication Realm name.
+
+
 
 ### Related Links
 

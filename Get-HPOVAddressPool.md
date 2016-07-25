@@ -3,13 +3,15 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVAddressPool
 <p>
 Retrieve Address Pool information.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVAddressPool [-Type] &lt;Array&gt;[ [-Ranges] &lt;SwitchParameter&gt;][ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will get the avilable and configured Address Pools, and their associated Ranges from the appliance.  Currently, the appliance supports the following Address Pools:
@@ -19,6 +21,7 @@ This Cmdlet will get the avilable and configured Address Pools, and their associ
     * VSN
     
 You can specify one, some or all of the Pool types.  A Range switch is provided to include the associated Range objects.  A report switch is provided to display a report of each Address Pool type.
+
 
 ### Parameters
 
@@ -48,31 +51,44 @@ The Address Pool type.  Accepted values are VMAC, VWWN, VSN, or All.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]**_
-<p> Single Address Pool and its contents.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPool&gt;**_
-<p> Collection of Address Pools and their contents.
-<p>### Examples
+ Single Address Pool and its contents.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPool&gt;**_
+ Collection of Address Pools and their contents.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVAddressPool
-</pre><p>
+</pre>
 Get the address pools.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVAddressPool -ranges
-</pre><p>
+</pre>
 Get the address pools, and associated ranges.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVAddressPool -type vmac -ranges
-</pre><p>
+</pre>
 Get the vmac address pool, and associated ranges.
+
+
 
 ### Related Links
 
@@ -82,13 +98,15 @@ Get the vmac address pool, and associated ranges.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVAddressPool
 <p>
 Retrieve Address Pool information.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVAddressPool[ [-Type] &lt;Type&gt;][ [-Ranges] &lt;Ranges&gt;][ [-Report] &lt;Report&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will get the avilable and configured Address Pools, and their associated Ranges from the appliance.  Currently, the appliance supports the following Address Pools:
@@ -98,6 +116,7 @@ This cmdlet will get the avilable and configured Address Pools, and their associ
     • VSN
     
 You can specify one, some or all of the Pool types.  A Range switch is provided to include the associated Range objects.  A report switch is provided to display a report of each Address Pool type.
+
 
 ### Parameters
 
@@ -118,31 +137,44 @@ Generate a report view of all or specified Pools.  Can include the ranges within
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Array**_
-<p> Collection of Address Pools and their contents.
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Single Address Pool and its contents.
-<p>### Examples
+ Collection of Address Pools and their contents.
+
+ _**System.Management.Automation.PSCustomObject**_
+ Single Address Pool and its contents.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVAddressPool
-</pre><p>
+</pre>
 Get the address pools.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVAddressPool -ranges
-</pre><p>
+</pre>
 Get the address pools, and associated ranges.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVAddressPool -type vmac -ranges
-</pre><p>
+</pre>
 Get the vmac address pool, and associated ranges.
+
+
 
 ### Related Links
 

@@ -3,30 +3,42 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Clear-HPOVAlert
 <p>
 [DEPRECATED] Clear an Alert status.
+
 ### SYNTAX
 <p>
 <pre><code>Clear-HPOVAlert [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 DEPRECATED as of 2.0.  Please use Set-HPOVAlert
+
 
 ### Parameters
 
 &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**None**_
-<p> 
+ 
  None
-<p>### Examples
+
+
+
+### Examples
+
 
 ### Related Links
 
@@ -37,16 +49,19 @@ _**None**_
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Clear-HPOVAlert
 <p>
 Clear an alert.
+
 ### SYNTAX
 <p>
 <pre><code>Clear-HPOVAlert [-alertUri] &lt;alertUri&gt;[ [-cleared] &lt;cleared&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Clear the specifed alert
+
 
 ### Parameters
 
@@ -62,19 +77,29 @@ This parameter is being deprecated.  Please use 'Set-HPOVAlert' to modify an Ale
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The updated alert.
-<p>### Examples
+ The updated alert.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Clear-HPOVAlert /rest/alerts/11
-</pre><p>
+</pre>
 Clears the alert.
+
+
 
 ### Related Links
 

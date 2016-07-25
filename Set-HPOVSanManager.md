@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVSanManager
 <p>
 Update SAN Manager configuration
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVSanManager [-Resource] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Port] &lt;Int32&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-EnableSsl] &lt;SwitchParameter&gt;][ [-DisableSsl] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVSanManager [-Resource] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Port] &lt;Int32&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-SnmpUserName] &lt;String&gt; [-SnmpAuthLevel] &lt;String&gt; [-SnmpAuthProtocol] &lt;String&gt; [-SnmpAuthPassword] &lt;String&gt; [-SnmpPrivProtocol] &lt;String&gt; [-SnmpPrivPassword] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Updates an existing SAN Manager configuration.  Can update the hostname/IP Address and credentials.  At least one optional parameter must be provided.
+
 
 ### Parameters
 
@@ -104,30 +107,42 @@ Updated Username used to authenticate and manage the SAN Manager.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
-<p> SAN Manager resource from Get-HPOVSanManager.
-<p>### Return Values
+ SAN Manager resource from Get-HPOVSanManager.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Update async task.
-<p>### Examples
+ Update async task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Get-HPOVSanManager bna.domain.com -ApplianceConnection hpov.domain.com | Set-HPOVSanManager -hostname bna.newdomain.com | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Get the SAN Manager using Get-HPOVSanManager, and pipling the resource in order to update the hostname value.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $task = Set-HPOVSanManager -name BNA.contoso.com -hostname bna.newdomain.com -ApplianceConnection hpov.domain.com | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Update the existing Brocade Network Advisor SAN Manager's hostname with the new value.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $task = Set-HPOVSanManager -name BNA.contoso.com -username newadmin -password updatedpassword -ApplianceConnection hpov.domain.com | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Update the existing Brocade Network Advisor SAN Manager's username and password.
+
+
 
 ### Related Links
 
@@ -140,16 +155,19 @@ Update the existing Brocade Network Advisor SAN Manager's username and password.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVSanManager
 <p>
 Update SAN Manager configuration
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVSanManager [-Name] &lt;Name&gt;[ [-Hostname] &lt;Hostname&gt;][ [-Port] &lt;Port&gt;][ [-Username] &lt;Username&gt;][ [-Password] &lt;Password&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Updates an existing SAN Manager configuration.  Can update the hostname/IP Address and credentials.  At least one optional parameter must be provided.
+
 
 ### Parameters
 
@@ -180,28 +198,39 @@ Updated Password used to authenticate and manage the SAN Manager.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Update async task.
-<p>### Examples
+ Update async task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Set-HPOVSanManager -name BNA.contoso.com -hostname bna.newdomain.com
 PS C:\> Wait-HPOVTaskComplete $task
                 
-</pre><p>
+</pre>
 Update the existing Brocade Network Advisor SAN Manager's hostname with the new value.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $task = Set-HPOVSanManager -name BNA.contoso.com -username newadmin -password updatedpassword
 PS C:\> Wait-HPOVTaskComplete $task
 
-</pre><p>
+</pre>
 Update the existing Brocade Network Advisor SAN Manager's username and password.
+
+
 
 ### Related Links
 

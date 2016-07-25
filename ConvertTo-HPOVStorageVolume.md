@@ -2,16 +2,19 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## ConvertTo-HPOVStorageVolume
 <p>
 COnvert an existing Storage Volume Snapshot to a Storage Volume.
+
 ### SYNTAX
 <p>
 <pre><code>ConvertTo-HPOVStorageVolume [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-SharingMode] &lt;String&gt; [-Snapshot] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Storage Volume Snapshots can be converted to assignable and managed Storage Volume resources.  When converting a Snapshot to a Storag Volume, it will lose its parent/child relationship.
+
 
 ### Parameters
 
@@ -46,29 +49,41 @@ Provide the snapshot resource object to convert managed by the appliance.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject]**_
-<p> Storage Volume Snapshot resource object.
-<p>### Return Values
+ Storage Volume Snapshot resource object.
+
+
+
+### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> Multiple resources
-<p> _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Create Storage Volume async task.
-<p>### Examples
+ Multiple resources
+
+ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ Create Storage Volume async task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVStorageVolume
-</pre><p>
+</pre>
 Return all storage volume resource objects.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $Snapshots = Get-HPOVStorageVolume 'Volume 1' | Get-HPOVStorageVolumeSnapshot
 PS C:\> $Snapshots | ? { ((Get-Date $_.created -Format d) -eq (Get-Date 02/23/2016 -format d)} | ConvertTo-HPOVStorageVolume -Name 'Copy of Volume 1' | Wait-HPOVTaskComplete
 
-</pre><p>
+</pre>
 Get all of the available storage volume snapshots for 'Volume 1', then convert the snapshot created on the specified date to a storage volume resource.
+
+
 
 ### Related Links
 

@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVBackup
 <p>
 Generate and download appliance backup.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVBackup [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to generate and download an appliance configuration backup file for backup purposes.  The backup file does not contain user account passwords.  The backup file is not meant to restore to other appliance for quick provisioning, as it is an encrypted TAR GZIP file.
+
 
 ### Parameters
 
@@ -34,20 +37,30 @@ The full path to where the Support Dump will be saved to.  The downloaded file n
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**The generated backup File**_
-<p> 
+ 
  The generated backup File
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> New-HPOVBackup "c:\temp"
-</pre><p>
+</pre>
 This command will save the Appliance backup file to C:\Temp
+
+
 
 ### Related Links
 
@@ -57,16 +70,19 @@ This command will save the Appliance backup file to C:\Temp
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVBackup
 <p>
 Generate and download appliance backup.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVBackup[ [-Location] &lt;Location&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this cmdlet to generate and download an appliance configuration backup file for backup purposes.  The backup file does not contain user account passwords.  The backup file is not meant to restore to other appliance for quick provisioning, as it is an encrypted TAR GZIP file.
+
 
 ### Parameters
 
@@ -77,20 +93,30 @@ OPTIONAL. The full path to where the Support Dump will be saved to.  The downloa
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**The generated backup File**_
-<p> 
+ 
  The generated backup File
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> new-HPOVbackup "c:\temp"
-</pre><p>
+</pre>
 This command will save the Appliance backup file to C:\Temp
+
+
 
 ### Related Links
 

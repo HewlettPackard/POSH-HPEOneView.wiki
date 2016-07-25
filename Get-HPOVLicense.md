@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVLicense
 <p>
 Gets the installed licenses on the appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVLicense [-Type] &lt;String&gt; [-State] &lt;String&gt;[ [-Summary] &lt;SwitchParameter&gt;][ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will retrieve licenses installed on the appliance.  You can use this to get an inventory of what's installed and what licenses are consumed.
+
 
 ### Parameters
 
@@ -47,14 +50,22 @@ Specify the type of License to retrieve.  Valid options are "HP_ONE_VIEW" or "HP
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.License**_
-<p> HPE OneView License
-<p>### Examples
+ HPE OneView License
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVLicense
@@ -82,8 +93,9 @@ ConsumedCapacity  : 7
 TotalCapacity     : 16
 UnlicensedCount   : 0
 
-</pre><p>
+</pre>
 Retrieve all installed license objects on the connected appliance(s).
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLicense -report
@@ -110,8 +122,10 @@ Encl1, bay 6  Permanent    12/8/2014
 Encl1, bay 7  Permanent    12/8/2014 
 Encl1, bay 8  Permanent    12/8/2014 
 
-</pre><p>
+</pre>
 Generate a report of licensed resources.
+
+
 
 ### Related Links
 
@@ -122,16 +136,19 @@ Generate a report of licensed resources.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVLicense
 <p>
 Gets the installed licenses on the appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVLicense[ [-Type] &lt;Type&gt;][ [-State] &lt;State&gt;][ [-Summary] &lt;Summary&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will retrieve licenses installed on the appliance.  You can use this to get an inventory of what's installed and what licenses are consumed.
+
 
 ### Parameters
 
@@ -152,19 +169,28 @@ Generate Summary Report.  If omitted, a detailed report will be generated
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.License**_
-<p> HP OneView License
-<p>### Examples
+ HP OneView License
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVLicense
-</pre><p>
+</pre>
 Get installed licenses.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLicense -summary
@@ -172,8 +198,9 @@ License Name         Available        Consumed        Total   Unlicensed
 ------------         ---------        --------        -----   ----------
 HP OneView Advanced         16              16           32            0
 
-</pre><p>
+</pre>
 Get a summary report of licenses
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVLicense -report
@@ -200,8 +227,10 @@ Encl1, bay 6  Permanent    12/8/2014
 Encl1, bay 7  Permanent    12/8/2014 
 Encl1, bay 8  Permanent    12/8/2014 
 
-</pre><p>
+</pre>
 Generate a report of licensed resources.
+
+
 
 ### Related Links
 

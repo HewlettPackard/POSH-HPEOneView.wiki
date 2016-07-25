@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVUser
 <p>
 Modify an existing user account.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt;[ [-Enabled] &lt;SwitchParameter&gt;][ [-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVUser [-UserObject] &lt;Object&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt;[ [-Enabled] &lt;SwitchParameter&gt;][ [-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Modify or update an existing local user account on the management appliance.  This Cmdlet will not update the password or roles of the currently logged in user account.  To update your HPE OneView appliance local account's password, please use the Set-HPOVUserPassword Cmdlet.
+
 
 ### Parameters
 
@@ -85,25 +88,36 @@ The object of the user account to be updated.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
-<p> HPE OneView local user account object.
-<p>### Return Values
+ HPE OneView local user account object.
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> If successful, returns a user resource.
-<p>### Examples
+ If successful, returns a user resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVUser -Username Sally -Roles @("server administrator","network administrator")
-</pre><p>
+</pre>
 Update the user account 'Sally' with new roles.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Set-HPOVUser -Username Sally -Password NewP@ssw0rd
-</pre><p>
+</pre>
 Update the user account 'Sally' with a new password.
+
+
 
 ### Related Links
 
@@ -119,16 +133,19 @@ Update the user account 'Sally' with a new password.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVUser
 <p>
 Modify an existing user account.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVUser [-userName] &lt;userName&gt;[ [-password] &lt;password&gt;][ [-fullName] &lt;fullName&gt;][ [-roles] &lt;roles&gt;][ [-emailAddress] &lt;emailAddress&gt;][ [-officePhone] &lt;officePhone&gt;][ [-mobilePhone] &lt;mobilePhone&gt;][ [-enabled] &lt;enabled&gt;][ [-disabled] &lt;disabled&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Modify or update an existing local user account on the management appliance.  This cmdlet will not update the password or roles of the currently logged in user account.  To update your HP OneView appliance local account's password, please use the Set-HPOVUserPassword cmdlet.
+
 
 ### Parameters
 
@@ -187,24 +204,35 @@ OPTIONAL. Disable the local user account.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> If successful, returns a user resource.
-<p>### Examples
+ If successful, returns a user resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVUser -username Sally -roles @("server administrator","network administrator")
-</pre><p>
+</pre>
 Update the user account 'Sally' with new roles.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Set-HPOVUser -username Sally -password NewP@ssw0rd
-</pre><p>
+</pre>
 Update the user account 'Sally' with a new password.
+
+
 
 ### Related Links
 

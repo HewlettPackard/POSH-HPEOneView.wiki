@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVLdap
 <p>
 List Global Authentication Directory settings.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVLdap [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLdap [-Save] &lt;String&gt;[ [-Export] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will display the global authentication directory settings configured on the appliance.  It will show if local logins are enabled, default authentication directory name, and configured authentication directory names.
+
 
 ### Parameters
 
@@ -40,14 +43,22 @@ Directory where the exported configured directories will be saved to.  A filenam
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.AuthGlobalDirectoryConfiguration [System.Management.Automation.PSCustomObject]**_
-<p> Global Authentication Settings object.
-<p>### Examples
+ Global Authentication Settings object.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVLdap
@@ -56,13 +67,16 @@ Allow Local Login Default Directory Configured Directories
 True              domain1           {domain1, domain2}
 True              domain2           {domain1, domain2}
 
-</pre><p>
+</pre>
 View the Global Authentication Directory configuration for all connected appliances.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLdap -export -save c:\directory
-</pre><p>
+</pre>
 Export the Global Authentication Directory configuration settings.
+
+
 
 ### Related Links
 
@@ -83,17 +97,20 @@ Export the Global Authentication Directory configuration settings.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVLdap
 <p>
 List Global Authentication Directory settings.
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVLdap[ [-Name] &lt;Name&gt;][ [-Report] &lt;Report&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLdap [-Export] &lt;Export&gt; [-Save] &lt;Save&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will display the global authentication directory settings configured on the appliance.  It will show if local logins are enabled, default authentication directory name, and configured authentication directory names.
+
 
 ### Parameters
 
@@ -121,14 +138,22 @@ Directory where the exported configured directories will be saved to.  A filenam
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.AuthGlobalDirectoryConfiguration [System.Management.Automation.PSCustomObject]**_
-<p> Global Authentication Settings object.
-<p>### Examples
+ Global Authentication Settings object.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVLdap
@@ -136,13 +161,16 @@ Allow Local Login Default Directory Configured Directories
 ----------------- ----------------- ----------------------
 True              domain1           {domain1, domain2}
 
-</pre><p>
+</pre>
 View the Global Authentication Directory configuration.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLdap -export -save c:\directory
-</pre><p>
+</pre>
 Export the Global Authentication Directory configuration settings.
+
+
 
 ### Related Links
 

@@ -3,13 +3,15 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVServer
 <p>
 Remove a rackmount server from the appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVServer [-Server] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Removes a physical server object from appliance management.
@@ -17,6 +19,7 @@ Removes a physical server object from appliance management.
 The server object can be specified by its name or its full URI on the appliance by using the -Server parameter. It can also be supplied as an object by using the -resource parameter the object variable can be piped to Remove-HPOVServer.
     
 Blade servers can only be removed by removing the enclosure (Remove-HPOVEnclosure), or phyhsically removing the blade from the enclosure.
+
 
 ### Parameters
 
@@ -54,44 +57,58 @@ The Server object(s), name(s) or uri(s) to be removed from management.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p>         
+         
  Provide the Server Resource Object
- <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async removal task.
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
-<p>### Examples
+ Async removal task.
+
+ _**System.Management.Automation.PSCustomObject**_
+ When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVServer -name "Server-1234" -force
 PS C:\> Wait-HPOVTaskComplete $task.uri
                     
-</pre><p>
+</pre>
 Force-remove the server specifed by name. Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $server = Get-HPOVServer -name "Server-1234"
 PS C:\> Remove-HPOVServer $server -confirm:$false
     
-</pre><p>
+</pre>
 Remove the server specifed by $server. Disable confirmation prompt.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $server = Get-HPOVServer -name "Server-1234"
 PS C:\> Remove-HPOVServer $server -confirm:$false -force
     
-</pre><p>
+</pre>
 Remove the server specifed by $server. Disable confirmation prompt, and force remove the server.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVServer | Remove-HPOVServer
-</pre><p>
+</pre>
 Search for all rackmount servers and remove them from appliance.
+
+
 
 ### Related Links
 
@@ -108,13 +125,15 @@ Search for all rackmount servers and remove them from appliance.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVServer
 <p>
 Remove a rackmount server from the appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVServer [-server] &lt;server&gt;[ [-force] &lt;force&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Removes a physical server object from appliance management.
@@ -122,6 +141,7 @@ Removes a physical server object from appliance management.
 The server object can be specified by its name or its full URI on the appliance by using the -Server parameter. It can also be supplied as an object by using the -resource parameter the object variable can be piped to Remove-HPOVServer.
 
 Blade servers can only be removed by removing the enclosure (Remove-HPOVEnclosure), or phyhsically removing the blade from the enclosure.
+
 
 ### Parameters
 
@@ -151,40 +171,53 @@ server from this appliance without needing to update the iLO.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Provide the Server Resource Object<p>### Return Values
+ Provide the Server Resource Object
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async removal task.
-<p>### Examples
+ Async removal task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVServer -name "Server-1234" -force
 PS C:\> Wait-HPOVTaskComplete $task.uri
                 
-</pre><p>
+</pre>
 Force-remove the server specifed by name. Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $server = Get-HPOVServer -name "Server-1234"
 PS C:\> Remove-HPOVServer $server -confirm:$false
 
-</pre><p>
+</pre>
 Remove the server specifed by $server. Disable confirmation prompt.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $server = Get-HPOVServer -name "Server-1234"
 PS C:\> Remove-HPOVServer $server -confirm:$false -force
 
-</pre><p>
+</pre>
 Remove the server specifed by $server. Disable confirmation prompt, and force remove the server.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVServer | Remove-HPOVServer
-</pre><p>
+</pre>
 Search for all rackmount servers and remove them from appliance.
+
+
 
 ### Related Links
 

@@ -2,16 +2,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Copy-HPOVProfile
 <p>
 Copy Server Profile
+
 ### SYNTAX
 <p>
 <pre><code>Copy-HPOVProfile [-SourceName] &lt;SourceName&gt;[ [-DestinationName] &lt;DestinationName&gt;][ [-assign] &lt;assign&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will copy a source Server Profile to a new instance  You can assign the copy to an existing Server Device, or specify 'unassigned'.
+
 
 ### Parameters
 
@@ -34,40 +37,55 @@ The name, URI, or object of the target server to assign the new profile to.  If 
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Server Profile resource object<p> _**System.String**_
-<p> Server Profile Name or URI<p>### Return Values
+ Server Profile resource object
+ _**System.String**_
+ Server Profile Name or URI
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Profile Create async task
-<p>### Examples
+ Profile Create async task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Copy-HPOVProfile "Profile 1"
-</pre><p>
+</pre>
 Copy "Profile 1" to a new Server Profile that is unassigned and named "Copy of Profile 1".
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Copy-HPOVProfile "Profile 1" "Profile 2"
-</pre><p>
+</pre>
 Copy "Profile 1" to a new Server Profile that is unassigned and named "Profile 2".
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Copy-HPOVProfile "Profile 1" "Profile 2" -assign "Encl1, Bay 9"
-</pre><p>
+</pre>
 Copy "Profile 1" to a new Server Profile that is assigned to "Encl1, Bay 9" named "Profile 2".
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVProfile "Profile 1" | Copy-HPOVProfile
-</pre><p>
+</pre>
 Use the Get-HPOVProfile CMDLET and pipe to Copy-HPOVProfile, where the copied profile name will be "Copy of Profile 1" and unassigned.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> 11..16 | % { Copy-HPOVProfile "Profile Template" "Profile $_" "Encl1, bay $_" }
-</pre><p>
+</pre>
 Copy 5 Server Profiles from "Profile Template" that will be assigned to bays 11 - 16 of Encl1.
+
+
 
 ### Related Links
 

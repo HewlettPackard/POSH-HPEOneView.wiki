@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVNetwork
 <p>
 Retrieve Network resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-exportFile] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of network resources which have the specified type and/or name.  The default connection information is included in the returned network resources.
+
 
 ### Parameters
 
@@ -43,51 +46,68 @@ The full path and file name to export the JSON formatted definition of the netwo
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Network Resource Name(s).
-<p>### Return Values
+ Network Resource Name(s).
+
+
+
+### Return Values
 
 _**HPOneView.Networking.EthernetNetwork [System.Management.Automation.PSCustomObject]**_
-<p> Single Ethernet Network resource.
-<p> _**HPOneView.Networking.FibreChannelNetwork [System.Management.Automation.PSCustomObject]**_
-<p> Single Fibre Channel Network resource.
-<p> _**HPOneView.Networking.FCoENetwork [System.Management.Automation.PSCustomObject]**_
-<p> Single FCoE Network resource.
-<p> _**System.Collections.ArrayList**_
-<p> Multiple Network Object resources
-<p>### Examples
+ Single Ethernet Network resource.
+
+ _**HPOneView.Networking.FibreChannelNetwork [System.Management.Automation.PSCustomObject]**_
+ Single Fibre Channel Network resource.
+
+ _**HPOneView.Networking.FCoENetwork [System.Management.Automation.PSCustomObject]**_
+ Single FCoE Network resource.
+
+ _**System.Collections.ArrayList**_
+ Multiple Network Object resources
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $net41 = Get-HPOVNetwork -name "Net-41"
-</pre><p>
+</pre>
 Return the network resource with the name "Net-41"
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $ethNets = Get-HPOVNetwork -type Ethernet
-</pre><p>
+</pre>
 Return all the Ethernet network resources
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $ethNets = Get-HPOVNetwork VLAN_19*
-</pre><p>
+</pre>
 Return all Ethernet Networks that match 'VLAN_19*'.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> $ethNets = 'Net1','Net2','Net3' | Get-HPOVNetwork -Type Ethernet
-</pre><p>
+</pre>
 Return Net1, Net2, and Net3 Ethernet Networks from the specified appliance connection.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Get-HPOVNetwork -exportFile "c:\myApplianceConfig\myNets.json"
-</pre><p>
+</pre>
 Exports all networks to the file myNets.json in JSON format.
+
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
 PS C:\> Get-HPOVNetwork -x "c:\myApplianceConfig\myNets.json" -type Ethernet
-</pre><p>
+</pre>
 Exports only the ethernet networks to the file myNets.json.
+
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
 PS C:\> Get-HPOVNetwork
@@ -149,8 +169,10 @@ FCOE3  OK     11     2500              10000
 FCOE2  OK     10     2500              10000
 FCOE12 OK     12     2500              10000
 
-</pre><p>
+</pre>
 Get all available networks.
+
+
 
 ### Related Links
 
@@ -162,16 +184,19 @@ Get all available networks.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVNetwork
 <p>
 Retrieve Network resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVNetwork[ [-name] &lt;name&gt;][ [-type] &lt;type&gt;][ [-exportFile] &lt;exportFile&gt;][ [-Report] &lt;Report&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of network resources which have the specified type and/or name.  The default connection information is included in the returned network resources.
+
 
 ### Parameters
 
@@ -198,43 +223,58 @@ Deprecated. Generate a report of the specific or all networks.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Networking.Networks.Ethernet [System.Management.Automation.PSCustomObject]**_
-<p> Single Ethernet Network resource.
-<p> _**HPOneView.Networking.Networks.FibreChannel [System.Management.Automation.PSCustomObject]**_
-<p> Single Fibre Channel Network resource.
-<p> _**System.Array**_
-<p> Multiple Network resources
-<p>### Examples
+ Single Ethernet Network resource.
+
+ _**HPOneView.Networking.Networks.FibreChannel [System.Management.Automation.PSCustomObject]**_
+ Single Fibre Channel Network resource.
+
+ _**System.Array**_
+ Multiple Network resources
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $net41 = Get-HPOVNetwork -name "Net-41"
-</pre><p>
+</pre>
 Return the network resource with the name "Net-41"
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $ethNets = Get-HPOVNetwork -type Ethernet
-</pre><p>
+</pre>
 Return all the Ethernet network resources
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $ethNets = Get-HPOVNetwork VLAN_19*
-</pre><p>
+</pre>
 Return all Ethernet Networks that match 'VLAN_19*'.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVNetwork -exportFile "c:\myApplianceConfig\myNets.json"
-</pre><p>
+</pre>
 Exports all networks to the file myNets.json in JSON format.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Get-HPOVNetwork -x "c:\myApplianceConfig\myNets.json" -type Ethernet
-</pre><p>
+</pre>
 Exports only the ethernet networks to the file myNets.json.
+
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
 PS C:\> Get-HPOVNetwork
@@ -285,8 +325,10 @@ Name              Status Type         Typical Bandwidth Max Bandwidth Auto Login
 3PAR SAN Fabric A OK     FabricAttach 4000              8000          True                      30
 3PAR SAN Fabric B OK     FabricAttach 4000              8000          True                      30
 
-</pre><p>
+</pre>
 Get all available networks, and display a report.
+
+
 
 ### Related Links
 

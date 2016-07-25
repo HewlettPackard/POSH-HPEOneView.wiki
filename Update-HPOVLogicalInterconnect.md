@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Update-HPOVLogicalInterconnect
 <p>
 Updates a Logical Interconnect.
+
 ### SYNTAX
 <p>
 <pre><code>Update-HPOVLogicalInterconnect [-Resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVLogicalInterconnect [-Resource] &lt;Object&gt;[ [-Reapply] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 When a Logical Interconnect is inconsistent with its parent Logical Interconnect Group, it can be made consistent with this Cmdlet.  Updating the Logical Interconnect with its parent could cause an network outage depending on the changes about to be applied.
+
 
 ### Parameters
 
@@ -49,38 +52,53 @@ The Logical Interconnect object(s), name(s) or uris(s) to be updated.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Logical Interconnect Name or URI
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Single Logical Interconnect resource object
-<p> _**System.Array**_
-<p> Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject
-<p>### Return Values
+ Logical Interconnect Name or URI
+
+ _**System.Management.Automation.PSCustomObject**_
+ Single Logical Interconnect resource object
+
+ _**System.Array**_
+ Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Single async Update Task.
-<p> _**System.Array**_
-<p> Multiple async Update Tasks.
-<p>### Examples
+ Single async Update Task.
+
+ _**System.Array**_
+ Multiple async Update Tasks.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Update-HPOVLogicalInterconnect -name Encl1-LI
 PS C:\> Wait-HPOVTaskComplete $task
 		            
-</pre><p>
+</pre>
 Perform an update of the Encl1-LI Logical Interconnect.  Will be prompted for confirmation.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $task = Update-HPOVLogicalInterconnect -name Encl1-LI -confirm:$false | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Perform an update of the Encl1-LI Logical Interconnect.  Disable confirmation prompt.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnect | Update-HPOVLogicalInterconnect
-</pre><p>
+</pre>
 Search for all Logical Interconnects and update them.
+
+
 
 ### Related Links
 
@@ -94,17 +112,20 @@ Search for all Logical Interconnects and update them.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Update-HPOVLogicalInterconnect
 <p>
 Updates a Logical Interconnect.
+
 ### SYNTAX
 <p>
 <pre><code>Update-HPOVLogicalInterconnect[ [-name] &lt;name&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVLogicalInterconnect[ [-name] &lt;name&gt;] [-Reapply] &lt;Reapply&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 When a Logical Interconnect is inconsistent with its parent Logical Interconnect Group, it can be made consistent with this CMDLET.  Updating the Logical Interconnect with its parent could cause an network outage depending on the changes about to be applied.
+
 
 ### Parameters
 
@@ -131,37 +152,52 @@ OPTIONAL. Switch to reapply the Logical Interconnect configuration.  This does N
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Logical Interconnect Name or URI<p> _**System.Management.Automation.PSCustomObject**_
-<p> Single Logical Interconnect resource object<p> _**System.Array**_
-<p> Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject<p>### Return Values
+ Logical Interconnect Name or URI
+ _**System.Management.Automation.PSCustomObject**_
+ Single Logical Interconnect resource object
+ _**System.Array**_
+ Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Single async Update Task.
-<p> _**System.Array**_
-<p> Multiple async Update Tasks.
-<p>### Examples
+ Single async Update Task.
+
+ _**System.Array**_
+ Multiple async Update Tasks.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Update-HPOVLogicalInterconnect -name Encl1-LI
 PS C:\> Wait-HPOVTaskComplete $task
 	            
-</pre><p>
+</pre>
 Perform an update of the Encl1-LI Logical Interconnect.  Will be prompted for confirmation.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $task = Update-HPOVLogicalInterconnect -name Encl1-LI -confirm:$false
 PS C:\> Wait-HPOVTaskComplete $task
 
-</pre><p>
+</pre>
 Perform an update of the Encl1-LI Logical Interconnect.  Disable confirmation prompt.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnect | Update-HPOVLogicalInterconnect
-</pre><p>
+</pre>
 Search for all Logical Interconnects and update them.
+
+
 
 ### Related Links
 

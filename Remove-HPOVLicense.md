@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVLicense
 <p>
 REmove installed licenses on the appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVLicense [-Resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will remove licenses installed on the appliance.  Removing installed licenses is only support via Windows PowerShell, Python or the HPE OneView REST API.  However, if a license key is currently assigned to a resource, the license key cannot be removed.
+
 
 ### Parameters
 
@@ -44,29 +47,41 @@ Provide the License URI or object to remove.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Appliance.License [System.Management.Automation.PSCustomObject]**_
-<p> HPE OneView License object.
-<p>### Return Values
+ HPE OneView License object.
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Success message.
-<p> _**System.Management.Automation.ErrorRecord**_
-<p> Error message of in-use license key.
-<p>### Examples
+ Success message.
+
+ _**System.Management.Automation.ErrorRecord**_
+ Error message of in-use license key.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $LicenseKeys = Get-HPOVlicense
 PS C:\> Remove-HPOVLicense $LicenseKeys[0]
 
-</pre><p>
+</pre>
 Get all installed licenses saving them to $LicenseKeys, then calling Remove-HPOVLicense to remove the first key in the variable.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVlicense | Remove-HPOVLicense
-</pre><p>
+</pre>
 Get all installed licenses and remove them.
+
+
 
 ### Related Links
 
@@ -77,16 +92,19 @@ Get all installed licenses and remove them.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVLicense
 <p>
 REmove installed licenses on the appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVLicense [-license] &lt;license&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will remove licenses installed on the appliance.  Removing installed licenses is only support via Windows PowerShell, Python or the HP OneView REST API.
+
 
 ### Parameters
 
@@ -107,28 +125,40 @@ Provide the License URI or object to remove.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> HP OneView License object.<p>### Return Values
+ HP OneView License object.
+
+
+### Return Values
 
 _**System.String**_
-<p> Success message.
-<p> _**System.Management.Automation.ErrorRecord**_
-<p> Error message of in-use license key.
-<p>### Examples
+ Success message.
+
+ _**System.Management.Automation.ErrorRecord**_
+ Error message of in-use license key.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $LicenseKeys = Get-HPOVlicense
 PS C:\> Remove-HPOVLicense $LicenseKeys[0]
 
-</pre><p>
+</pre>
 Get all installed licenses saving them to $LicenseKeys, then calling Remove-HPOVLicense to remove the first key in the variable.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVlicense | Remove-HPOVLicense
-</pre><p>
+</pre>
 Get all installed licenses and remove them.
+
+
 
 ### Related Links
 

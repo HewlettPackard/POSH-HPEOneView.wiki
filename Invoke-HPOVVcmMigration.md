@@ -3,15 +3,17 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Invoke-HPOVVcmMigration
 <p>
 Migrate Virtual Connect Manager to HP OneView.
+
 ### SYNTAX
 <p>
 <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [-licensingIntent] &lt;String&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [-licensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [-licensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt;[ [-Report] &lt;SwitchParameter&gt;] [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This function is used to migrate an existing Virtual Connect Manager configuration to HP OneView.  If an enclosure was added to an 
@@ -30,6 +32,7 @@ It is important to also have a Virtual Connect Domain Backup prior to migration.
     
 Please read 'Chapter 9 Planning for enclosure migration from VCM into HP OneView' in the HP OneView 1.20 User Guide for more 
 information about migration and other planning resources.
+
 
 ### Parameters
 
@@ -137,55 +140,70 @@ Accepted values are
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Valid Enclosure Group resource the appliance will migrate the source enclosure into.
-<p>### Return Values
+ Valid Enclosure Group resource the appliance will migrate the source enclosure into.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task Resource object for monitoring the enclosure import process.
-<p>### Examples
+ Async task Resource object for monitoring the enclosure import process.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVServerProfile -profile "Profile6"
 PS C:\> Wait-HPOVTaskComplete $task.uri
                         
-</pre><p>
+</pre>
 Remove the profile specifed by name. Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $profile = Get-HPOVServerProfile -name "Profile2"
 PS C:\> Remove-HPOVServerProfile $profile -confirm:$false
     
-</pre><p>
+</pre>
 Remove the profile specifed by $profile. Disable confirmation prompt.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVServerProfile | Remove-HPOVServerProfile
 Search for all profiles and remove them from appliance.PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator 
 -VCMPassword hpinvent -licensingIntent OneView
-</pre><p>
+</pre>
 Migration will occur and create a new Enclosure Group and new Logical Interconnect Group based on the enclosure serial number.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator
 -VCMPassword hpinvent -eg "EnclosureGroup1" -licensingIntent OneView
-</pre><p>
+</pre>
 Migration will occur and import the target enclosure into an existing Enclosure Group named "EnclosureGroup1"
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator
 -VCMPassword hpinvent -licensingIntent OneView -report -export "c:\VCM-MigrationReports"
 The migration report will be executed and the result saved to the file "c:\VCM-MigrationReports\{enclosureName}_{date}.report". 
-</pre><p>
+</pre>
 Migration will not be attempted.
+
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
 PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator
 -VCMPassword hpinvent -licensingIntent OneView -VCEMCMS vcemcms.contoso.com -VCEMUser Domain\Adminisrator -VCEMPassword MyPassword
-</pre><p>
+</pre>
 Perform a migration of a VCEM managed enclosure to HP OneView.
+
+
 
 ### Related Links
 
@@ -198,15 +216,17 @@ Perform a migration of a VCEM managed enclosure to HP OneView.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Invoke-HPOVVcmMigration
 <p>
 Migrate Virtual Connect Manager to HP OneView.
+
 ### SYNTAX
 <p>
 <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;OAIPAddress&gt; [-OAUserName] &lt;OAUserName&gt; [-OAPassword] &lt;OAPassword&gt; [-VCMUserName] &lt;VCMUserName&gt; [-VCMPassword] &lt;VCMPassword&gt;[ [-EnclosureGroup] &lt;EnclosureGroup&gt;][ [-LogicalInterconnectGroup] &lt;LogicalInterconnectGroup&gt;] [-licensingIntent] &lt;licensingIntent&gt;[ [-NoWait] &lt;NoWait&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;OAIPAddress&gt; [-OAUserName] &lt;OAUserName&gt; [-OAPassword] &lt;OAPassword&gt; [-VCMUserName] &lt;VCMUserName&gt; [-VCMPassword] &lt;VCMPassword&gt;[ [-EnclosureGroup] &lt;EnclosureGroup&gt;][ [-LogicalInterconnectGroup] &lt;LogicalInterconnectGroup&gt;] [-licensingIntent] &lt;licensingIntent&gt; [-VCEMCMS] &lt;VCEMCMS&gt; [-VCEMUser] &lt;VCEMUser&gt; [-VCEMPassword] &lt;VCEMPassword&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;OAIPAddress&gt; [-OAUserName] &lt;OAUserName&gt; [-OAPassword] &lt;OAPassword&gt; [-VCMUserName] &lt;VCMUserName&gt; [-VCMPassword] &lt;VCMPassword&gt;[ [-EnclosureGroup] &lt;EnclosureGroup&gt;][ [-LogicalInterconnectGroup] &lt;LogicalInterconnectGroup&gt;] [-licensingIntent] &lt;licensingIntent&gt; [-VCEMCMS] &lt;VCEMCMS&gt; [-VCEMUser] &lt;VCEMUser&gt; [-VCEMPassword] &lt;VCEMPassword&gt; [-Report] &lt;Report&gt;[ [-Export] &lt;Export&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This function is used to migrate an existing Virtual Connect Manager configuration to HP OneView.  If an enclosure was added to an HP OneView appliance as Monitor-Only, then you must first remove the enclosure from the appliance, and then use this cmdlet to migrate the enclosure.
@@ -220,6 +240,7 @@ VCEM 7.4.1 or greater users do not require the patch to be installed, as the API
 It is important to also have a Virtual Connect Domain Backup prior to migration.  You may also want to gather the output from the 'show config -includepoolinfo' VCM CLI command to review or verify resources were migrated successfully.
 
 Please read 'Chapter 9 Planning for enclosure migration from VCM into HP OneView' in the HP OneView 1.20 User Guide for more information about migration and other planning resources.
+
 
 ### Parameters
 
@@ -320,34 +341,47 @@ When attempting to migrate an existing Virtual Connect configuration to the appl
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Valid Enclosure Group resource the appliance will migrate the source enclosure into.<p>### Return Values
+ Valid Enclosure Group resource the appliance will migrate the source enclosure into.
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task Resource object for monitoring the enclosure import process.
-<p>### Examples
+ Async task Resource object for monitoring the enclosure import process.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -licensingIntent OneView
-</pre><p>
+</pre>
 Migration will occur and create a new Enclosure Group and new Logical Interconnect Group based on the enclosure serial number.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -eg "EnclosureGroup1" -licensingIntent OneView
-</pre><p>
+</pre>
 Migration will occur and import the target enclosure into an existing Enclosure Group named "EnclosureGroup1"
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -licensingIntent OneView -report -export "c:\VCM-MigrationReports"
-</pre><p>
+</pre>
 The migration report will be executed and the result saved to the file "c:\VCM-MigrationReports\{enclosureName}_{date}.report". Migration will not be attempted.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -licensingIntent OneView -VCEMCMS vcemcms.contoso.com -VCEMUser Domain\Adminisrator -VCEMPassword MyPassword
-</pre><p>
+</pre>
 Perform a migration of a VCEM managed enclosure to HP OneView.
+
+
 
 ### Related Links
 

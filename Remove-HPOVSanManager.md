@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVSanManager
 <p>
 Remove a SAN Manager.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVSanManager [-SanManager] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet is used to remove the specified SAN Manager from the appliance.  Before removing a SAN Manager, the Managed SAN resource must be removed from any configured FC or FCoE Network resources.
+
 
 ### Parameters
 
@@ -44,25 +47,36 @@ Managed SAN Name to retrieve.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOenView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
-<p> SAN Manager resource object(s)
-<p>### Return Values
+ SAN Manager resource object(s)
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> A PSCustomObject is returned indicating successful removal of the resource.
-<p>### Examples
+ A PSCustomObject is returned indicating successful removal of the resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVSanManager bna.contoso.com
-</pre><p>
+</pre>
 Remove the bna.contoso.com SAN Manager from the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVSanManager | Remove-HPOVSanManager
-</pre><p>
+</pre>
 Remove all SAN Managers from all connected appliances.
+
+
 
 ### Related Links
 
@@ -75,16 +89,19 @@ Remove all SAN Managers from all connected appliances.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVSanManager
 <p>
 Remove SAN Manager.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVSanManager [-SanManager] &lt;SanManager&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet is used to remove the specified SAN Manager from the appliance.
+
 
 ### Parameters
 
@@ -105,19 +122,29 @@ This cmdlet is used to remove the specified SAN Manager from the appliance.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single SAN Manager resource object<p>### Return Values
+ Single SAN Manager resource object
+
+
+### Return Values
 
 _**Async Task to update SAN Manager [System.Management.Automation.PSCustomObject]**_
-<p> Removal async task resource
-<p>### Examples
+ Removal async task resource
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVSanManager bna.contoso.com
-</pre><p>
+</pre>
 Remove the bna.contoso.com SAN Manager from the appliance.
+
+
 
 ### Related Links
 

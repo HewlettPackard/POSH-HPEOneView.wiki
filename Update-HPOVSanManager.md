@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Update-HPOVSanManager
 <p>
 Refresh SAN Manager and it's configuration.
+
 ### SYNTAX
 <p>
 <pre><code>Update-HPOVSanManager [-SANManager] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet is used to refresh a SAN Managers configuration.  You can provide the Name or Object of a single or multiple SAN Managers.
+
 
 ### Parameters
 
@@ -33,29 +36,42 @@ Managed SAN Name or Object to update.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
-<p> SAN Manager resource object from Get-HPOVSanManager.
-<p> _**System.Array**_
-<p> Multiple SAN Manager resource objects from Get-HPOVSanManager.
-<p>### Return Values
+ SAN Manager resource object from Get-HPOVSanManager.
+
+ _**System.Array**_
+ Multiple SAN Manager resource objects from Get-HPOVSanManager.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async Task to update SAN Manager
-<p> _**System.Array**_
-<p> Single or Multiple Resources
-<p>### Examples
+ Async Task to update SAN Manager
+
+ _**System.Array**_
+ Single or Multiple Resources
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Update-HPOVSanManager -name bna.contoso.com | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Refreshes the SAN Manager
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVSanManager | Update-HPOVSanManager | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Refreshes all SAN Managers on the appliance.
+
+
 
 ### Related Links
 
@@ -68,16 +84,19 @@ Refreshes all SAN Managers on the appliance.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Update-HPOVSanManager
 <p>
 Refresh SAN Manager and it's configuration.
+
 ### SYNTAX
 <p>
 <pre><code>Update-HPOVSanManager [-SANManager] &lt;SANManager&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet is used to refresh a SAN Managers configuration.  You can provide the Name, URI or Object of a single or multiple SAN Managers.
+
 
 ### Parameters
 
@@ -89,25 +108,37 @@ Managed SAN Name, URI or Object to update.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Array**_
-<p> Multiple Async Tasks to update SAN Managers<p> _**&gt;HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async Task to update SAN Manager<p>### Return Values
+ Multiple Async Tasks to update SAN Managers
+ _**&gt;HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ Async Task to update SAN Manager
+
+
+### Return Values
 
 _**System.Array**_
-<p> Single or Multiple Resources
-<p>### Examples
+ Single or Multiple Resources
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Update-HPOVSanManager -name bna.contoso.com
-</pre><p>
+</pre>
 Refreshes the SAN Manager
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVSanManager | Update-HPOVSanManager
-</pre><p>
+</pre>
 Refreshes all SAN Managers on the appliance.
+
+
 
 ### Related Links
 

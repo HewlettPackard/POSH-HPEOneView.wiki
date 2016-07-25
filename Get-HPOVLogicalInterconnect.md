@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVLogicalInterconnect
 <p>
 Retrieve Logical Interconnect resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVLogicalInterconnect [-Name] &lt;String&gt; [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieves a list of all Logical Interconnect or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the exportFile parameter.
+
 
 ### Parameters
 
@@ -38,39 +41,54 @@ The name of the Logical Interconnect to retrieve.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
-<p> Single Logical Interconnect
-<p> _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalInterconnect&gt;**_
-<p> Multiple Logical Interconnects
-<p> _**A Logical Interconnect or collection of Logical Interconnects**_
-<p> 
+ Single Logical Interconnect
+
+ _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalInterconnect&gt;**_
+ Multiple Logical Interconnects
+
+ _**A Logical Interconnect or collection of Logical Interconnects**_
+ 
  A Logical Interconnect or collection of Logical Interconnects
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnect
-</pre><p>
+</pre>
 Returns all Logical Interconnect defined on the appliance to standard output.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnect "Production"
-</pre><p>
+</pre>
 Returns just the Production Logical Interconnect object to standard output.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $myLogicalICs = Get-HPOVLogicalInterconnect
-</pre><p>
+</pre>
 Returns the Get-HPOVLogicalInterconnect query and stores it in the object $myLogicalICs
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnect -Export "c:\myApplianceConfig\LogicaICs.json"
-</pre><p>
+</pre>
 Returns the Get-HPOVLogicalInterconnect query results to the file c:\myApplianceConfig\LogicaICs.json
+
+
 
 ### Related Links
 
@@ -83,17 +101,20 @@ Returns the Get-HPOVLogicalInterconnect query results to the file c:\myAppliance
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVLogicalInterconnect
 <p>
 Retrieve Logical Interconnect resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVLogicalInterconnect[ [-name] &lt;name&gt;][ [-exportFile] &lt;exportFile&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLogicalInterconnect[ [-name] &lt;name&gt;][ [-Report] &lt;Report&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Retrieves a list of all Logical Interconnect or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the exportFile parameter.
+
 
 ### Parameters
 
@@ -116,39 +137,53 @@ Generate a report of all or a specific Logical Interconnect.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Logical Interconnect
-<p> _**System.Array		**_
-<p> Multiple Logical Interconnects
-<p> _**A Logical Interconnect or collection of Logical Interconnects**_
-<p> 
+ Single Logical Interconnect
+
+ _**System.Array		**_
+ Multiple Logical Interconnects
+
+ _**A Logical Interconnect or collection of Logical Interconnects**_
+ 
  A Logical Interconnect or collection of Logical Interconnects
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnect
-</pre><p>
+</pre>
 Returns all Logical Interconnect defined on the appliance to standard output.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnect "Production"
-</pre><p>
+</pre>
 Returns just the Production Logical Interconnect object to standard output.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $myLogicalICs = Get-HPOVLogicalInterconnect
-</pre><p>
+</pre>
 Returns the Get-HPOVLogicalInterconnect query and stores it in the object $myLogicalICs
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnect -exportFile "c:\myApplianceConfig\LogicaICs.json"
-</pre><p>
+</pre>
 Returns the Get-HPOVLogicalInterconnect query results to the file c:\myApplianceConfig\LogicaICs.json
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnect -report
@@ -172,8 +207,10 @@ Encl2-LI OK     Redundantly Connected MyLIG Consistent
         Encl2, interconnect 1 HP VC FlexFabric 10Gb/24-Port Module WECFSED100    4.10
         Encl2, interconnect 2 HP VC FlexFabric 10Gb/24-Port Module WECFSED101    4.10
 
-</pre><p>
+</pre>
 Generate a report of all Logical Interconnects
+
+
 
 ### Related Links
 

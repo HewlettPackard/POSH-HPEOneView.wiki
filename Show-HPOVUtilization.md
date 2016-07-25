@@ -2,13 +2,15 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Show-HPOVUtilization
 <p>
 Report server hardware Utilization.
+
 ### SYNTAX
 <p>
 <pre><code>Show-HPOVUtilization [-Resource] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to retrieve the utilization stats of a Server Hardware resource.  Collecting server utilization data requires an iLO Advanced license to be present on the managed server resource.  HPE OneView collects the following utilization data:
@@ -16,6 +18,7 @@ Use this Cmdlet to retrieve the utilization stats of a Server Hardware resource.
 * CPU
 * Power
 * Thermal
+
 
 ### Parameters
 
@@ -31,31 +34,44 @@ E.g. Get-HPOVServer 'Enclosure 1, Bay 1' | Show-HPOVFirmwareReport
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Firmware Baseline Object
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Resource object to generate Firmware Report for.
+ Firmware Baseline Object
+
+ _**System.Management.Automation.PSCustomObject**_
+ Resource object to generate Firmware Report for.
  
  E.g. Get-HPOVEnclosureGroup 'My EG1' | Show-HPOVFirmwareReport
- <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Collection.ArrayList&lt;HPOneView.FirmwareReport&gt;**_
-<p> Firmware report.
-<p> _**CSV File**_
-<p> When using the Export paramter, a CSV file is created.
-<p>### Examples
+ Firmware report.
+
+ _**CSV File**_
+ When using the Export paramter, a CSV file is created.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVEnclosureGroup 'Production EG' | Show-HPOVFirmwareReport
-</pre><p>
+</pre>
 Display a firmware report of all associated Logical Enclosures/Enclosures to 'Production EG' Enclosure Group currently managed by the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVEnclosure Encl1 | Show-HPOVFirmwareReport
-</pre><p>
+</pre>
 Display a firmware report of the 'Encl1' Enclosure resource, and components (servers, interconnects and Onboard Administrators) currently managed by the appliance.
+
+
 
 ### Related Links
 

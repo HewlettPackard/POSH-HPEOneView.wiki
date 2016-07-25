@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVResource
 <p>
 Remove existing resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVResource [-Resource] &lt;Object&gt;[ [-force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Removes a resource identified by either the resource uri or a resource object.  Remove-HPOVResource can be called with either -nameOrUri or -resource.  
         
 *** This Cmdlet will not prompt for delete confirmation. Please use with caution. ***
+
 
 ### Parameters
 
@@ -41,32 +44,44 @@ Not all resources support force-delete.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> A valid resource object first retrieved by a call to a Get-HPOV*** Cmdlet
-<p>### Return Values
+ A valid resource object first retrieved by a call to a Get-HPOV*** Cmdlet
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Removal async task.
-<p>### Examples
+ Removal async task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVResource -Resource "/rest/resource/1234-5678-9123"
-</pre><p>
+</pre>
 Removes the resource specified by the URI.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Remove-HPOVResource -nameOrUri "ServerProfile-A"
-</pre><p>
+</pre>
 Removes the resource named "ServerProfile-A".  If multiple resources exist with the name "ServerProfile-A", an error is returned.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $MyResourceObject = send-hpovrequest "/rest/resource/1234-5678-9123"
 PS C:\> Remove-HPOVResource -Resource $MyResourceObject
 
-</pre><p>
+</pre>
 Removes the resource $MyReSourceObject.
+
+
 
 ### Related Links
 
@@ -78,19 +93,22 @@ Removes the resource $MyReSourceObject.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVResource
 <p>
 Remove existing resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVResource [-nameOruri] &lt;nameOruri&gt;[ [-force] &lt;force&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVResource [-resource] &lt;resource&gt;[ [-force] &lt;force&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Removes a resource identified by either the resource uri or a resource object.  Remove-HPOVResource can be called with either -nameOrUri or -resource.  
 
 *** This cmdlet will not prompt for delete confirmation. Please use with caution. ***
+
 
 ### Parameters
 
@@ -114,31 +132,43 @@ Not all resources support force-delete.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet<p>### Return Values
+ A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Removal async task.
-<p>### Examples
+ Removal async task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVResource -nameOrUri "/rest/resource/1234-5678-9123"
-</pre><p>
+</pre>
 Removes the resource specified by the URI.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Remove-HPOVResource -nameOrUri "ServerProfile-A"
-</pre><p>
+</pre>
 Removes the resource named "ServerProfile-A".  If multiple resources exist with the name "ServerProfile-A", an error is returned.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $MyResourceObject = send-hpovrequest "/rest/resource/1234-5678-9123"
 PS C:\> Remove-HPOVResource -resource $MyResourceObject
 
-</pre><p>
+</pre>
 Removes the resource $MyReSourceObject.
+
+
 
 ### Related Links
 

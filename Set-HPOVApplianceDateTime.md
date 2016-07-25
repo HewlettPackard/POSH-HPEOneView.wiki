@@ -2,19 +2,22 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVApplianceDateTime
 <p>
 Update Appliance Date/Time Configuration.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVApplianceDateTime [-Locale] &lt;String&gt;[ [-SyncWithHost] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceDateTime [-NTPServers] &lt;Array&gt; [-PollingInterval] &lt;Int32&gt; [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Update the appliance Date and Time configuration, including Locale, NTP Servers, and NTP Polling.
 
 Using the -SyncWithHost parameter will set the NTPServers property to null.
+
 
 ### Parameters
 
@@ -53,24 +56,35 @@ Specify to configure the embedded hypervisor integration agent to sync time with
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Asyncronous task resource to monitor.
-<p>### Examples
+ Asyncronous task resource to monitor.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVApplianceDateTime -NTPServers 10.55.1.1,10.54.1.1 -PollingInterval 60
-</pre><p>
+</pre>
 This example passes in updated values to set for the appliance networking configuration.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Set-HPOVApplianceDateTime -SyncWithHost
-</pre><p>
+</pre>
 This example passes in updated values to set for the appliance networking configuration.
+
+
 
 ### Related Links
 

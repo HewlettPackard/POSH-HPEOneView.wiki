@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVLdapDefaultDirectory
 <p>
 Configure Authentication Directory default directory.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVLdapDefaultDirectory [-Directory] &lt;Object&gt;[ [-DisableLocalLogin] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to set the default Authentication Directory on the appliance.  Use Get-HPOVLdapDirectory to pass in the directory to configure as the default.  Once the Default Directory is set, the Cmdlet will configure a Registry Key (HKCU:\Software\Hewlett-Packard\HPOneView) called "AuthProvider#{ApplianceConnectionName}".  The Library will read this value upon load and use it as the default value for the -AuthDirectory parameter in Connect-HPOVMgmt.
+
 
 ### Parameters
 
@@ -47,33 +50,45 @@ Use to disable appliance local login accounts.  You cannot use this parameter if
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
-<p> Authentication Directory retrieved using Get-HPOVLdapDirectory.
-<p>### Return Values
+ Authentication Directory retrieved using Get-HPOVLdapDirectory.
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Appliance Authentication Directory setting.
-<p>### Examples
+ Appliance Authentication Directory setting.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVLdapDefaultDirectory "Domain1"
 # Cmdlet will create:
 # HKCU:\Software\Hewlett-Packard\HPOneView\AuthProvider#MyAppliance.domain.com REG_SZ, value = "Domain1"
 
-</pre><p>
+</pre>
 Set 'Domain1' as the default authentication directory for the appliance.  Then, the Cmdlet will create the REG_SZ "AuthProvider#MyAppliance.domain.com" with a value of "Domain1".
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVLdapDirectory Domain1 | Set-HPOVLdapDirectory
-</pre><p>
+</pre>
 Get the LDAP Authentication Directory, Domain1, and set it as the default.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Set-HPOVLdapDirectory Local
-</pre><p>
+</pre>
 Set the default authentication directoy to 'Local'.
+
+
 
 ### Related Links
 
@@ -93,16 +108,19 @@ Set the default authentication directoy to 'Local'.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVLdapDefaultDirectory
 <p>
 Configure Authentication Directory default directory.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVLdapDefaultDirectory [-Directory] &lt;Directory&gt;[ [-DisableLocalLogin] &lt;DisableLocalLogin&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this cmdlet to set the default Authentication Directory.  Use Get-HPOVLdapDirectory to pass in the directory to configure as the default.  Once the Default Directory is set, the CMDLET will configure a Registry Key (HKCU:\Software\Hewlett-Packard\HPOneView) called "AuthProvider".  The Library will read this value upon load and use it as the default value for the -AuthDirectory parameter in Connect-HPOVMgmt.
+
 
 ### Parameters
 
@@ -128,19 +146,29 @@ Use to disable appliance local login accounts.  You cannot use this parameter if
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
-<p> Authentication Directory retrieved using Get-HPOVLdapDirectory.<p>### Return Values
+ Authentication Directory retrieved using Get-HPOVLdapDirectory.
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Appliance Authentication Directory setting.
-<p>### Examples
+ Appliance Authentication Directory setting.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVLdapDefaultDirectory "Domain1"
-</pre><p>
+</pre>
 Set 'Domain1' as the default authentication directory for the appliance.
+
+
 
 ### Related Links
 

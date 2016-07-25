@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Wait-HPOVTaskStart
 <p>
 Wait for a task to start.
+
 ### SYNTAX
 <p>
 <pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [-resourceName] &lt;String&gt; [-timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Wait for the given task to "start" (get beyond validation phase) or timeout
+
 
 ### Parameters
 
@@ -43,20 +46,30 @@ The time or object to wait for the task to start.  Default is to wait for 20 min
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Task async object.
-<p>### Return Values
+ Task async object.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Task async object.
-<p>### Examples
+ Task async object.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $Task = Add-HPOVServer MyiLO.domain.com Administrator password | Wait-HPOVTaskstart
-</pre><p>
+</pre>
 Add a new Server Device to the appliance, wait for the asyncronous task to enter Starting State, and save the task object.
+
+
 
 ### Related Links
 
@@ -67,16 +80,19 @@ Add a new Server Device to the appliance, wait for the asyncronous task to enter
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Wait-HPOVTaskStart
 <p>
 Wait for a task to start.
+
 ### SYNTAX
 <p>
 <pre><code>Wait-HPOVTaskStart [-task] &lt;task&gt;[ [-timeout] &lt;timeout&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Wait for the given task to "start" (get beyond validation phase) or timeout
+
 
 ### Parameters
 
@@ -93,19 +109,29 @@ The time or object to wait for the task to start.  Default is to wait for 20 min
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Task completion or error message.
-<p>### Examples
+ Task completion or error message.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Wait-HPOVTaskstart /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
-</pre><p>
+</pre>
 Wait for task to start
+
+
 
 ### Related Links
 

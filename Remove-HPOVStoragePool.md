@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVStoragePool
 <p>
 Delete storage pool resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVStoragePool [-StoragePool] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVStoragePool [-StoragePool] &lt;Object&gt; [-StorageSystem] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Delete one or more storage pools from the appliance configuration.
+
 
 ### Parameters
 
@@ -55,36 +58,50 @@ Provide the Storage System Name, URI or Object when the StoragePool name is not 
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Single Storage Pool resource name.
-<p> _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
-<p> Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool.
-<p>### Return Values
+ Single Storage Pool resource name.
+
+ _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
+ Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Removal async task.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> Multiple removal async task.
-<p>### Examples
+ Removal async task.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ Multiple removal async task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVStoragePool -storagePool "yellow" | Wait-HPOVTaskComplete $task
-</pre><p>
+</pre>
 Remove the storage pool specifed by name.  Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $pool = Get-HPOVStoragePool -name "yellow"
 PS C:\> REmove-HPOVStoragePool -storagePool $pool -confirm:$false
 
-</pre><p>
+</pre>
 Remove the network specifed by $pool, and do not prompt for confirmation.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVStoragePool | Remove-HPOVStoragePool
-</pre><p>
+</pre>
 Search for all storage pools and remove them from appliance.
+
+
 
 ### Related Links
 
@@ -96,17 +113,20 @@ Search for all storage pools and remove them from appliance.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVStoragePool
 <p>
 Delete storage pool resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVStoragePool [-storagePool] &lt;storagePool&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVStoragePool [-storagePool] &lt;storagePool&gt; [-storageSystem] &lt;storageSystem&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Delete one or more storage pools from the appliance configuration.
+
 
 ### Parameters
 
@@ -134,34 +154,47 @@ Optional. Provide the Storage System Name, URI or Object when the StoragePool na
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Single Storage Pool resource name.<p> _**System.Management.Automation.PSCustomObject**_
-<p> Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool.<p>### Return Values
+ Single Storage Pool resource name.
+ _**System.Management.Automation.PSCustomObject**_
+ Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool.
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Removal task.
-<p>### Examples
+ Removal task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVStoragePool -storagePool "yellow"
 PS C:\> Wait-HPOVTaskComplete $task.uri
 
-</pre><p>
+</pre>
 Remove the storage pool specifed by name.  Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $pool = Get-HPOVStoragePool -name "yellow"
 PS C:\> REMOVE-HPOVSTORAGEPOOL -storagePool $pool -confirm:$false
 
-</pre><p>
+</pre>
 Remove the network specifed by $pool, and do not prompt for confirmation.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVStoragePool | Remove-HPOVStoragePool
-</pre><p>
+</pre>
 Search for all storage pools and remove them from appliance.
+
+
 
 ### Related Links
 

@@ -3,20 +3,23 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVAlert
 <p>
 Change status of an alert.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVAlert [-Alert] &lt;Object&gt; [-AssignToUser] &lt;String&gt; [-Notes] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVAlert [-Alert] &lt;Object&gt;[ [-Active] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVAlert [-Alert] &lt;Object&gt;[ [-Cleared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Alerts can be in one of two administratively controlled states: Active or Cleared.  This Cmdlet allows the administrator to change the status of an alert to either Active or Cleared.
 
 In order for an Administrator to change the status of an Alert, the Administrator must be assigned to the respective resource role (Network, Server, Storage, or Infrastructure.)
+
 
 ### Parameters
 
@@ -56,24 +59,36 @@ Notes of the action for the alert.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Alert Name or URI.
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Alert resource object (i.e. Get-HPOVAlert).
-<p>### Return Values
+ Alert Name or URI.
+
+ _**System.Management.Automation.PSCustomObject**_
+ Alert resource object (i.e. Get-HPOVAlert).
+
+
+
+### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
-<p> The updated alert.
-<p> _**System.Collections.ArrayLIst &lt;HPOneView.Alert&gt;**_
-<p> Multiple updated alert resources.
-<p>### Examples
+ The updated alert.
+
+ _**System.Collections.ArrayLIst &lt;HPOneView.Alert&gt;**_
+ Multiple updated alert resources.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVAlert -AlertState Active | Set-HPOVAlert -Cleared
-</pre><p>
+</pre>
 Get all alerts in an 'Active' state, and set their state to 'Cleared'.
+
+
 
 ### Related Links
 
@@ -84,19 +99,22 @@ Get all alerts in an 'Active' state, and set their state to 'Cleared'.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVAlert
 <p>
 Change status of an alert.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVAlert [-alert] &lt;alert&gt;[ [-notes] &lt;notes&gt;][ [-cleared] &lt;cleared&gt;] [-active] &lt;active&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVAlert [-alert] &lt;alert&gt;[ [-notes] &lt;notes&gt;] [-cleared] &lt;cleared&gt;[ [-active] &lt;active&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Alerts can be in one of two administratively controlled states: Active or Cleared.  This CMDLET allows the administrator to change the status of an alert to either Active or Cleared.
 
 In order for an Administrator to change the status of an Alert, the Administrator must be assigned to the respective resource role (Network, Server, Storage, or Infrastructure.)
+
 
 ### Parameters
 
@@ -122,24 +140,36 @@ Change the alert to 'Active' status.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Alert Name or URI.<p> _**System.Management.Automation.PSCustomObject**_
-<p> Alert resource object (i.e. Get-HPOVAlert).<p>### Return Values
+ Alert Name or URI.
+ _**System.Management.Automation.PSCustomObject**_
+ Alert resource object (i.e. Get-HPOVAlert).
+
+
+### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
-<p> The updated alert.
-<p>### Examples
+ The updated alert.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Clear-HPOVAlert /rest/alerts/11 -cleared
-</pre><p>
+</pre>
 Clears the alert.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVAlert
-</pre><p>
+</pre>
+
+
 
 
 ### Related Links

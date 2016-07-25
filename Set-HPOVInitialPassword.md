@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVInitialPassword
 <p>
 Change the initial password of the Administrator user account.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVInitialPassword [-UserName] &lt;String&gt; [-OldPassword] &lt;String&gt; [-NewPassword] &lt;String&gt; [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Changes the initial default password of the Administrator local appliance account to the supplied new password during first time setup (FTS.)
+
 
 ### Parameters
 
@@ -39,18 +42,28 @@ The name of the user account to be updated.  Normally Administrator.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**None.**_
-<p> <p>### Examples
+ 
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVInitialPassword -Appliance MyAppliance.domain.com
-</pre><p>
+</pre>
 Change the Administrator password, and prompted for both the original and new password.
+
+
 
 ### Related Links
 
@@ -60,18 +73,21 @@ Change the Administrator password, and prompted for both the original and new pa
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVInitialPassword
 <p>
 Change the initial password of the Administrator user account.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVInitialPassword [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVInitialPassword [-userName] &lt;userName&gt; [-oldPassword] &lt;oldPassword&gt; [-newPassword] &lt;newPassword&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVInitialPassword [-userName] &lt;userName&gt; [-oldPassword] &lt;oldPassword&gt; [-newPassword] &lt;newPassword&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Changes the initial default password of the Administrator local appliance account to the supplied new password during first time setup (FTS.)
+
 
 ### Parameters
 
@@ -92,18 +108,28 @@ New password for this account.  Will prompt for password if not supplied.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**None.**_
-<p> <p>### Examples
+ 
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVInitialPassword Administrator
-</pre><p>
+</pre>
 Change the Administrator password, and prompted for both the original and new password.
+
+
 
 ### Related Links
 

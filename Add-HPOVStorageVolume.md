@@ -3,17 +3,20 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Add-HPOVStorageVolume
 <p>
 Import an existing Storage Volume resource.
+
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-VolumeID] &lt;String&gt; [-VolumeName] &lt;String&gt; [-Description] &lt;String&gt;[ [-Shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-VolumeName] &lt;String&gt; [-Description] &lt;String&gt; [-StorageDeviceName] &lt;String&gt;[ [-Shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will help add an existing storage volume that was provisioned on the Storage System.  The volume should not be exported or assigned to a server or groups of servers.  The Storage Volume also must reside in the Managed Domain of the Stroage System that the appliance managed.  The Storage Volume's WWN will be needed.
+
 
 ### Parameters
 
@@ -61,27 +64,39 @@ Specify the Storage Volume Name.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Storage Pool Name or URI
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Storage Pool resource object
-<p>### Return Values
+ Storage Pool Name or URI
+
+ _**System.Management.Automation.PSCustomObject**_
+ Storage Pool resource object
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async create task
-<p>### Examples
+ Async create task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Add-HPOVStorageVolume -StorageSystem 3ParSys1 -VolumeID 50:00:2A:C0:03:1E:15:2C -VolumeName 'MyStorageVol1'
-</pre><p>
+</pre>
 Import the volume '50:00:2A:C0:03:1E:15:2C' from the '3ParSys1' Storage System.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVStorageSystem 3ParSys1 | Add-HPOVStorageVolume -VolumeID 50:00:2A:C0:03:1E:15:2C -VolumeName 'MyStorageVol1'
-</pre><p>
+</pre>
 Import the volume '50:00:2A:C0:03:1E:15:2C' from the '3ParSys1' Storage System.
+
+
 
 ### Related Links
 
@@ -104,16 +119,19 @@ Import the volume '50:00:2A:C0:03:1E:15:2C' from the '3ParSys1' Storage System.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Add-HPOVStorageVolume
 <p>
 Import an existing Storage Volume resource.
+
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;StorageSystem&gt; [-VolumeID] &lt;VolumeID&gt; [-volumeName] &lt;volumeName&gt;[ [-description] &lt;description&gt;][ [-shared] &lt;shared&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will help add an existing storage volume that was provisioned on the Storage System.  The volume should not be exported or assigned to a server or groups of servers.  The Storage Volume also must reside in the Managed Domain of the Stroage System that the appliance managed.  The Storage Volume's WWN will be needed.
+
 
 ### Parameters
 
@@ -147,25 +165,37 @@ Default: Private
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Storage Pool Name or URI<p> _**System.Management.Automation.PSCustomObject**_
-<p> Storage Pool resource object<p>### Return Values
+ Storage Pool Name or URI
+ _**System.Management.Automation.PSCustomObject**_
+ Storage Pool resource object
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async create task
-<p>### Examples
+ Async create task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Add-HPOVStorageVolume -StorageSystem 3ParSys1 -VolumeID 50:00:2A:C0:03:1E:15:2C -VolumeName 'MyStorageVol1'
-</pre><p>
+</pre>
 Import the volume '50:00:2A:C0:03:1E:15:2C' from the '3ParSys1' Storage System.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVStorageSystem 3ParSys1 | Add-HPOVStorageVolume -VolumeID 50:00:2A:C0:03:1E:15:2C -VolumeName 'MyStorageVol1'
-</pre><p>
+</pre>
 Import the volume '50:00:2A:C0:03:1E:15:2C' from the '3ParSys1' Storage System.
+
+
 
 ### Related Links
 

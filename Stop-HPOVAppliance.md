@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Stop-HPOVAppliance
 <p>
 Stop an HPE OneView appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Stop-HPOVAppliance [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will allow the administrator to stop/shutdown the appliance.  Shutdown of the appliance will cause all users to be disconnected and all ongoing tasks to be interrupted.
 
 Only the Infrastructure (Full) Administrator may restart the appliance.
+
 
 ### Parameters
 
@@ -39,31 +42,44 @@ Default Value: ${Global:ConnectSessions} | ? Default
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Appliance.Connection**_
-<p> Connected Appliance Session.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.Connection&gt;**_
-<p> Collection of HPOneView.Appliance.Connection objects.
-<p>### Return Values
+ Connected Appliance Session.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.Connection&gt;**_
+ Collection of HPOneView.Appliance.Connection objects.
+
+
+
+### Return Values
 
 _**System.String**_
-<p> Warning message the appliance is stopping
-<p> _**Management.Automation.ErrorRecord**_
-<p> Generated error message
-<p>### Examples
+ Warning message the appliance is stopping
+
+ _**Management.Automation.ErrorRecord**_
+ Generated error message
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Connect-HPOVMgmt appliance.contoso.com Administrator P@ssw0rd
 PS C:\> Stop-HPOVAppliance
 
-</pre><p>
+</pre>
 Shutdown the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Stop-HPOVAppliance -confirm:$false
-</pre><p>
+</pre>
 Shutdown all connected appliances, disable confirmation.
+
+
 
 ### Related Links
 
@@ -73,18 +89,21 @@ Shutdown all connected appliances, disable confirmation.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Stop-HPOVAppliance
 <p>
 Stop an HP OneView appliance.
+
 ### SYNTAX
 <p>
 <pre><code>Stop-HPOVAppliance[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will allow the administrator to stop/shutdown the appliance.  Shutdown of the appliance will cause all users to be disconnected and all ongoing tasks to be interrupted.
 
 Only the Inrfrastructure (Full) Administrator may restart the appliance.
+
 
 ### Parameters
 
@@ -100,26 +119,38 @@ Only the Inrfrastructure (Full) Administrator may restart the appliance.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.String**_
-<p> Warning message the appliance is stopping
-<p> _**Management.Automation.ErrorRecord**_
-<p> Generated error message
-<p>### Examples
+ Warning message the appliance is stopping
+
+ _**Management.Automation.ErrorRecord**_
+ Generated error message
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Stop-HPOVAppliance
-</pre><p>
+</pre>
 Shutdown the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Stop-HPOVAppliance -confirm:$false
-</pre><p>
+</pre>
 Shutdown the appliance, disable confirmation.
+
+
 
 ### Related Links
 

@@ -3,13 +3,15 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVServer
 <p>
 Retrieve Server Hardware resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVServer [-Name] &lt;String&gt;[ [-NoProfile] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of server hardware resources, a specific server with the specified name, or server hardware resources without an assigned Server Profile.  Returned resources will display:
@@ -22,6 +24,7 @@ Obtain a collection of server hardware resources, a specific server with the spe
 * Server Profile
 * Status
 * Licensing
+
 
 ### Parameters
 
@@ -46,16 +49,25 @@ Optional parameter that can be used with the report parameter to display Servers
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
-<p> Single Server Hardware resource.
-<p> _**System.Collections.ArrayList &lt;HPOneView.ServerHardware&gt;**_
-<p> Multiple Server Hardware resources.
-<p>### Examples
+ Single Server Hardware resource.
+
+ _**System.Collections.ArrayList &lt;HPOneView.ServerHardware&gt;**_
+ Multiple Server Hardware resources.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVServer
@@ -94,13 +106,15 @@ Encl2, bay 6   Disabled Off     SGH109X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2
 Encl2, bay 7   Disabled Off     SGH110X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2.03 No Profile       OneView
 Encl2, bay 8   Disabled Off     SGH111X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2.03 No Profile       OneView
 
-</pre><p>
+</pre>
 Return all the server hardware managed by this appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $bay1 = Get-HPOVServer "Encl1, bay 1"
-</pre><p>
+</pre>
 Return the server hardware resource with name "Encl1, bay 1".
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVServer -NoProfile
@@ -133,8 +147,10 @@ Encl2, bay 6   Disabled Off     SGH109X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2
 Encl2, bay 7   Disabled Off     SGH110X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2.03 No Profile     OneView
 Encl2, bay 8   Disabled Off     SGH111X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2.03 No Profile     OneView
 
-</pre><p>
+</pre>
 Display all server hardware resources without an assigned Server Profile.
+
+
 
 ### Related Links
 
@@ -148,13 +164,15 @@ Display all server hardware resources without an assigned Server Profile.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVServer
 <p>
 Retrieve Server Hardware resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVServer[ [-name] &lt;name&gt;][ [-list] &lt;list&gt;][ [-NoProfile] &lt;NoProfile&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of server hardware resources, a specific server with the specified name, or server hardware resources without an assigned Server Profile.  Returned resources will display:
@@ -167,6 +185,7 @@ Obtain a collection of server hardware resources, a specific server with the spe
 • Server Profile
 • Status
 • Licensing
+
 
 ### Parameters
 
@@ -187,16 +206,25 @@ Optional parameter that can be used with the report parameter to display Servers
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
-<p> Single Server Hardware resource.
-<p> _**System.Array**_
-<p> Multiple Server Hardware resources.
-<p>### Examples
+ Single Server Hardware resource.
+
+ _**System.Array**_
+ Multiple Server Hardware resources.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $servers = Get-HPOVServer
@@ -235,13 +263,15 @@ Encl2, bay 6   Disabled Off     SGH109X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2
 Encl2, bay 7   Disabled Off     SGH110X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2.03 No Profile       OneView
 Encl2, bay 8   Disabled Off     SGH111X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2.03 No Profile       OneView
 
-</pre><p>
+</pre>
 Return all the server hardware managed by this appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $bay1 = Get-HPOVServer "Encl1, bay 1"
-</pre><p>
+</pre>
 Return the server hardware resource with name "Encl1, bay 1".
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVServer -NoProfile
@@ -274,8 +304,10 @@ Encl2, bay 6   Disabled Off     SGH109X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2
 Encl2, bay 7   Disabled Off     SGH110X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2.03 No Profile     OneView
 Encl2, bay 8   Disabled Off     SGH111X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2.03 No Profile     OneView
 
-</pre><p>
+</pre>
 Display all server hardware resources without an assigned Server Profile.
+
+
 
 ### Related Links
 

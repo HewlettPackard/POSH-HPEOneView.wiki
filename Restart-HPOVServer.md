@@ -2,17 +2,20 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Restart-HPOVServer
 <p>
 Restart Server Resource.
+
 ### SYNTAX
 <p>
 <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt;[ [-ColdBoot] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Restart the power state of the server using the virtual power button.  By default, the Cmdlet will request a 'Reset' request to initiate a server to restart.  Using the ColdBoot will take away and present power back to the server resource.
+
 
 ### Parameters
 
@@ -52,34 +55,48 @@ A Server hardware or Server Profile resource object.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
-<p> Server Hardware Resource
-<p> _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
-<p> Server Profile Resource
-<p>### Return Values
+ Server Hardware Resource
+
+ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+ Server Profile Resource
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task that tracks the power state change
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> Multiple Async tasks.
-<p>### Examples
+ Async task that tracks the power state change
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ Multiple Async tasks.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVServer "Encl1, Bay 1" | Restart-HPOVServer | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Restart the specific server device by passing the Server Object via pipeline.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVServerProfile "MyWebServer 1" | Restart-HPOVServer | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Restart the specific server device by passing the Server Profile Object via pipeline.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVServer "Encl1, Bay 1" | Restart-HPOVServer -ColdBoot | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Restart the specific server device by passing the Server Object via pipeline, and issue a cold boot request.
+
+
 
 ### Related Links
 

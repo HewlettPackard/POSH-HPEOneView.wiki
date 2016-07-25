@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVResource
 <p>
 Update existing resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVResource [-resource] &lt;Object&gt; [-force] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will assist the user to update an existing resource.  The resource should first be retrieved with a 'Get-HPOV[resourcename]' Cmdlet.  The PowerShell resource may then be modified, followed by this 'Set-HPOVResource' Cmdlet.
+
 
 ### Parameters
 
@@ -37,23 +40,33 @@ The modified resource that is to be updated. Can be resource object, name or URI
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET Cmdlet.
-<p>### Return Values
+ Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET Cmdlet.
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The modified resource or async task depending on the resource being modified.
-<p>### Examples
+ The modified resource or async task depending on the resource being modified.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $profile = Get-HPOVServerProfile 'Profile 1'
 PS C:\> $profile.name = "New Name"
 PS C:\> Set-HPOVResource $profile
 
-</pre><p>
+</pre>
 Updates the name of the Server Profile resource.
+
+
 
 ### Related Links
 
@@ -65,16 +78,19 @@ Updates the name of the Server Profile resource.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVResource
 <p>
 Update existing resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVResource [-resource] &lt;resource&gt;[ [-force] &lt;force&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This CMDLET will assist the user to update an existing resource.  The resource should first be retrieved with a 'Get-HPOV[resourcename]' CMDLET.  The PowerShell resource may then be modified, followed by this 'Set-HPOVResource' cmdlet.
+
 
 ### Parameters
 
@@ -90,22 +106,32 @@ Set to $true to force-update the resource.  Not all resources support force-upda
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET CMDLET.<p>### Return Values
+ Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET CMDLET.
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The modified resource or async task depending on the resource being modified.
-<p>### Examples
+ The modified resource or async task depending on the resource being modified.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $profile = Get-HPOVProfile 'Profile 1'
 PS C:\> $profile.name = "New Name"
 PS C:\> Set-HPOVResource $profile
 
-</pre><p>
+</pre>
 Updates the name of the Server Profile resource.
+
+
 
 ### Related Links
 

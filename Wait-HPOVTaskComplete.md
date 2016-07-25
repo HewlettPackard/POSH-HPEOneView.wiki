@@ -3,13 +3,15 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Wait-HPOVTaskComplete
 <p>
 Wait for a task to complete.
+
 ### SYNTAX
 <p>
 <pre><code>Wait-HPOVTaskComplete [-Task] &lt;Object&gt; [-timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HPE OneView utilizes a task subsystem for operations that will take longer than 200ms, and will execute them Asyncrounously.  An async task resource object is created and returned to the caller once the request has passed validation.
@@ -17,6 +19,7 @@ HPE OneView utilizes a task subsystem for operations that will take longer than 
 This blocking Cmdlet assists a caller with monitoring a specific task resource, and will wait for the given task to "complete" (get to a terminal state, including error) or timeout.  The Cmdlet accepts either the task URI or resource object via pipeline.  
         
 Once the task is no longer in a running state, the cmlet will return the task resource object.  The caller should examine the taskState property/key for the final task status.
+
 
 ### Parameters
 
@@ -42,38 +45,51 @@ The timespan to wait for the task to complete.  Default is to wait for 20 minute
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Task URI
-<p> _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Task resource object.
-<p>### Return Values
+ Task URI
+
+ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ Task resource object.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> The finished Task object that includes the task result.
-<p>### Examples
+ The finished Task object that includes the task result.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Wait-HPOVTaskComplete /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
 PS C:\> Waiting for task to complete...Task completed successfully!
 
-</pre><p>
+</pre>
 Wait for task to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Wait-HPOVTaskComplete $task -timeout (New-TimeSpan -minute 10)
 PS C:\> Waiting for task to complete...Task completed successfully!
 
-</pre><p>
+</pre>
 Wait for task to complete, modifying the default timeout to 10 minutes.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $svr = Get-HPOVServer "ServerA"
 PS C:\> $taskResults = New-HPOVServerProfile -name "Profile 1" -server $svr  | Wait-HPOVTaskComplete
 
-</pre><p>
+</pre>
 Retreive the server details for ServerA, create a Server Profile and pass via pipeline the task resource object.
+
+
 
 ### Related Links
 
@@ -84,13 +100,15 @@ Retreive the server details for ServerA, create a Server Profile and pass via pi
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Wait-HPOVTaskComplete
 <p>
 Wait for a task to complete.
+
 ### SYNTAX
 <p>
 <pre><code>Wait-HPOVTaskComplete [-task] &lt;task&gt;[ [-timeout] &lt;timeout&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HP OneView utilizes a task subsystem for operations that will take longer than 200ms, and will execute them Asyncrounously.  An async task resource object is created and returned to the caller once the request has passed validation.
@@ -98,6 +116,7 @@ HP OneView utilizes a task subsystem for operations that will take longer than 2
 This blocking cmdlet assists a caller with monitoring a specific task resource, and will wait for the given task to "complete" (get to a terminal state, including error) or timeout.  The cmdlet accepts either the task URI or resource object via pipeline.  
 
 Once the task is no longer in a running state, the cmlet will return the task resource object.  The caller should examine the taskState property/key for the final task status.
+
 
 ### Parameters
 
@@ -114,36 +133,49 @@ The timespan to wait for the task to complete.  Default is to wait for 20 minute
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Task URI<p> _**System.Management.Automation.PSCustomObject**_
-<p> Task resource object.<p>### Return Values
+ Task URI
+ _**System.Management.Automation.PSCustomObject**_
+ Task resource object.
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> The finished Task object that includes the task result.
-<p>### Examples
+ The finished Task object that includes the task result.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Wait-HPOVTaskComplete /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
 PS C:\> Waiting for task to complete...Task completed successfully!
 
-</pre><p>
+</pre>
 Wait for task to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Wait-HPOVTaskComplete $task -timeout (New-TimeSpan -minute 10)
 PS C:\> Waiting for task to complete...Task completed successfully!
 
-</pre><p>
+</pre>
 Wait for task to complete, modifying the default timeout to 10 minutes.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $svr = Get-HPOVServer "ServerA"
 PS C:\> $taskResults = New-HPOVProfile -name "Profile 1" -server $svr | Wait-HPOVTaskComplete
 
-</pre><p>
+</pre>
 Retreive the server details for ServerA, create a Server Profile and pass via pipeline the task resource object.
+
+
 
 ### Related Links
 

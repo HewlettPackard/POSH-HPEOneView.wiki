@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVStorageVolumeTemplate
 <p>
 Delete storage volume template(s) from appliance configuration.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVStorageVolumeTemplate [-Template] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Delete one or more storage volume templates from the appliance configuration.
+
 
 ### Parameters
 
@@ -50,40 +53,56 @@ The Storage Volume Template object(s), name(s) or URI(s) to be deleted.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Storage Volume Name or URI
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Storage Volume Template resource object
-<p> _**System.Array**_
-<p> Multiple Storage Volume Template resources
-<p>### Return Values
+ Storage Volume Name or URI
+
+ _**System.Management.Automation.PSCustomObject**_
+ Storage Volume Template resource object
+
+ _**System.Array**_
+ Multiple Storage Volume Template resources
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Removal async task.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> Multiple removal async task.
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
-<p>### Examples
+ Removal async task.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ Multiple removal async task.
+
+ _**System.Management.Automation.PSCustomObject**_
+ When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVStorageVolumeTemplate -storagePool "yellow" | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Remove the storage volume template specifed by name.  Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $svt = Get-HPOVStorageVolumeTemplate -name "yellow"
 PS C:\> Remove-HPOVStorageVolumeTemplate -name $svt -confirm:$false
 
-</pre><p>
+</pre>
 Remove the network specifed by $svt, and do not prompt for confirmation.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVStoragVolumeTemplate | Remove-HPOVStorageVolumeTemplate
-</pre><p>
+</pre>
 Search for all storage volume templates and remove them from appliance.
+
+
 
 ### Related Links
 
@@ -95,16 +114,19 @@ Search for all storage volume templates and remove them from appliance.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVStorageVolumeTemplate
 <p>
 Delete storage volume template(s) from appliance configuration.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVStorageVolumeTemplate [-templateName] &lt;templateName&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Delete one or more storage volume templates from the appliance configuration.
+
 
 ### Parameters
 
@@ -126,33 +148,47 @@ Aliases [-name, -uri]
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Storage Volume Name or URI<p> _**System.Management.Automation.PSCustomObject**_
-<p> Storage Volume Template resource object<p> _**System.Array**_
-<p> Multiple Storage Volume Template resources<p>### Return Values
+ Storage Volume Name or URI
+ _**System.Management.Automation.PSCustomObject**_
+ Storage Volume Template resource object
+ _**System.Array**_
+ Multiple Storage Volume Template resources
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Removal async task.
-<p>### Examples
+ Removal async task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVStorageVolumeTemplate -storagePool "yellow"
 PS C:\> Wait-HPOVTaskComplete $task.uri
-</pre><p>
+</pre>
 Remove the storage volume template specifed by name.  Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $svt = Get-HPOVStorageVolumeTemplate -name "yellow"
 PS C:\> REMOVE-HPOVStorageVolumeTemplate -name $svt -confirm:$false
-</pre><p>
+</pre>
 Remove the network specifed by $svt, and do not prompt for confirmation.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVStoragVolumeTemplate | Remove-HPOVStorageVolumeTemplate
-</pre><p>
+</pre>
 Search for all storage volume templates and remove them from appliance.
+
+
 
 ### Related Links
 

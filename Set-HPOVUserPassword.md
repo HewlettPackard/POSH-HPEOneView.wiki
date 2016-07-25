@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVUserPassword
 <p>
 Update current user account password.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVUserPassword [-Current] &lt;String&gt; [-New] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet provides the ability to update the current user account password.  Only HPE OneView appliance local account passwords will be changed.  This Cmdlet does not assist with modifying or updating an LDAP or Active Directory user account's password.
+
 
 ### Parameters
 
@@ -41,16 +44,24 @@ The new password to be set for the user account. If omitted, the Cmdlet will pro
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
+
+
 
 ### Return Values
+
+
 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVUserPassword MyCurrentPass NewP@ssw0rd
-</pre><p>
+</pre>
 Update your HPE OneView account password to the new value on all connected appliances.
+
+
 
 ### Related Links
 
@@ -63,16 +74,19 @@ Update your HPE OneView account password to the new value on all connected appli
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVUserPassword
 <p>
 Update current user account password.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVUserPassword[ [-currentPassword] &lt;currentPassword&gt;][ [-newPassword] &lt;newPassword&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet provides the ability to update the current user account password.  Only HP OneView appliance local account passwords will be changed.  This cmdlet does not assist with modifying or updating an LDAP or Active Directory user account's password.
+
 
 ### Parameters
 
@@ -88,16 +102,24 @@ The new password to be set for the user account. If omitted, the cmdlet will pro
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
+
+
 
 ### Return Values
+
+
 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVUserPassword MyCurrentPass NewP@ssw0rd
-</pre><p>
+</pre>
 Update your HP OneView account password to the new value.
+
+
 
 ### Related Links
 

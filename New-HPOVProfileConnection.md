@@ -2,10 +2,11 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVProfileConnection
 <p>
 Create network connection for a server profile.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVProfileConnection [-connectionID] &lt;connectionID&gt; [-connectionType] &lt;connectionType&gt; [-network] &lt;network&gt;[ [-portId] &lt;portId&gt;][ [-name] &lt;name&gt;][ [-requestedBW] &lt;requestedBW&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -16,9 +17,11 @@ Create network connection for a server profile.
  <pre><code>New-HPOVProfileConnection [-connectionID] &lt;connectionID&gt; [-connectionType] &lt;connectionType&gt; [-network] &lt;network&gt;[ [-portId] &lt;portId&gt;][ [-name] &lt;name&gt;][ [-requestedBW] &lt;requestedBW&gt;] [-userDefined] &lt;userDefined&gt; [-mac] &lt;mac&gt; [-wwnn] &lt;wwnn&gt; [-wwpn] &lt;wwpn&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVProfileConnection [-connectionID] &lt;connectionID&gt; [-connectionType] &lt;connectionType&gt; [-network] &lt;network&gt;[ [-portId] &lt;portId&gt;][ [-name] &lt;name&gt;][ [-requestedBW] &lt;requestedBW&gt;] [-userDefined] &lt;userDefined&gt; [-mac] &lt;mac&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVProfileConnection [-connectionID] &lt;connectionID&gt; [-connectionType] &lt;connectionType&gt; [-network] &lt;network&gt;[ [-portId] &lt;portId&gt;][ [-name] &lt;name&gt;][ [-requestedBW] &lt;requestedBW&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 A helper function to assist with connections when creating (New-HPOVProfile) or editing (Set-HPOVProfile) a server profile.
+
 
 ### Parameters
 
@@ -108,43 +111,57 @@ Target LUN ID
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Returns a connection object which may be used during profile creation with the New-HPOVProfile CMDLET.
-<p>### Examples
+ Returns a connection object which may be used during profile creation with the New-HPOVProfile CMDLET.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $net41 = Get-HPOVNetwork "Net-41"
 PS C:\> $con41 = New-HPOVProfileConnection 1 Ethernet $net41
 
-</pre><p>
+</pre>
 Create a Network Connection ID 1, that is assigned to Net41 network, with Auto Port assignment.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $con41 = Get-HPOVNetwork "Net-41" | New-HPOVProfileConnection -connectionId 1 -connectionType Ethernet
-</pre><p>
+</pre>
 Create a Network Connection ID 1, that is assigned to Net41 network, with Auto Port assignment.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $net42 = Get-HPOVNetwork "Net-42"
 PS C:\> $con42 = New-HPOVProfileConnection -connectionId 2 -connectionType Ethernet -network $net42 -bootable -priority Primary
 
-</pre><p>
+</pre>
 Create a Server Profile Connection ID 2, assigned to Net42 that is PXE Primary bootable.
+
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> $conFabricA = Get-HPOVNetwork "Fabric A" | New-HPOVProfileConnection -connectionId 3 -connectionType FibreChannel -bootable -priority Primary -arrayWwpn '20:21:00:02:AC:00:15:2C' -lun 1
-</pre><p>
+</pre>
 Create a Server Profile Connection ID 3, assigned to Fabric A that is FC BfS Primary bootable.
+
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 PS C:\> $con41 =  Get-HPOVNetwork "Net-41" | New-HPOVProfileConnection -connectionId 1 -connectionType Ethernet -userdefined -mac 11:22:33:44:55:66 -name "VLAN41 Prod Net"
-</pre><p>
+</pre>
 Create a Network Connection ID 1, that is assigned to Net41 network, with Auto Port assignment and custom MAC Address.
+
+
 
 ### Related Links
 

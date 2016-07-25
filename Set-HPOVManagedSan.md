@@ -3,18 +3,21 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVManagedSan
 <p>
 Enable or Disable Automated SAN Zoning.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVManagedSan [-Resource] &lt;Object&gt;[ [-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [-ZoningPolicy] &lt;String&gt;[ [-EnableAliasing] &lt;SwitchParameter&gt;] [-InitiatorNameFormat] &lt;String&gt; [-TargetGroupNameFormat] &lt;String&gt; [-TargetNameFormat] &lt;String&gt; [-ZoneNameFormat] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVManagedSan [-Resource] &lt;Object&gt;[ [-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [-ZoningPolicy] &lt;String&gt;[ [-DisableAliasing] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVManagedSan [-Resource] &lt;Object&gt;[ [-DisableAutomatedZoning] &lt;SwitchParameter&gt;] [-ZoningPolicy] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet is used to Enable or Disable a Managed SAN resource on the appliance.  Disabling a Managed SAN will prevent the appliance from configuring FC Zones.
+
 
 ### Parameters
 
@@ -93,34 +96,48 @@ Policy setting that affects the way that zones are created. Allowed values:
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
-<p> Single Resource
-<p> _**System.Array &lt;HPOneView.Storage.ManagedSan&gt;**_
-<p> Multiple Resources
-<p>### Return Values
+ Single Resource
+
+ _**System.Array &lt;HPOneView.Storage.ManagedSan&gt;**_
+ Multiple Resources
+
+
+
+### Return Values
 
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
-<p> Single Updated Resource
-<p> _**System.Collections.ArrayList &lt;HPOneView.Storage.ManagedSan&gt;**_
-<p> Multiple Updated Resources
-<p>### Examples
+ Single Updated Resource
+
+ _**System.Collections.ArrayList &lt;HPOneView.Storage.ManagedSan&gt;**_
+ Multiple Updated Resources
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVManagedSan Fabric_A -EnableAutomatedZoning -ApplianceConnection hpov.domain.com
-</pre><p>
+</pre>
 Enable Automated SAN Zoning for 'Fabric_A'
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVManagedSan Fabric_A -ApplianceConnection hpov.domain.com | Set-HPOVManagedSan -DisableAutomatedZoning
-</pre><p>
+</pre>
 Disable Automated SAN Zoning for 'Fabric_A'
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVManagedSan | Set-HPOVManagedSan -EnableAutomatedZoning -ZoningPolicy SingleInitiatorAllTargets
-</pre><p>
+</pre>
 Enable Automated SAN Zoning for all managed SAN Fabrics
+
+
 
 ### Related Links
 
@@ -136,18 +153,21 @@ Enable Automated SAN Zoning for all managed SAN Fabrics
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVManagedSan
 <p>
 Enable or Disable Automated SAN Zoning.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVManagedSan [-ManagedSan] &lt;ManagedSan&gt;[ [-EnableAutomatedZoning] &lt;EnableAutomatedZoning&gt;][ [-ZoningPolicy] &lt;ZoningPolicy&gt;][ [-EnableAliasing] &lt;EnableAliasing&gt;][ [-InitiatorNameFormat] &lt;InitiatorNameFormat&gt;][ [-TargetGroupNameFormat] &lt;TargetGroupNameFormat&gt;][ [-TargetNameFormat] &lt;TargetNameFormat&gt;][ [-ZoneNameFormat] &lt;ZoneNameFormat&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVManagedSan [-ManagedSan] &lt;ManagedSan&gt;[ [-EnableAutomatedZoning] &lt;EnableAutomatedZoning&gt;][ [-ZoningPolicy] &lt;ZoningPolicy&gt;][ [-DisableAliasing] &lt;DisableAliasing&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVManagedSan [-ManagedSan] &lt;ManagedSan&gt;[ [-DisableAutomatedZoning] &lt;DisableAutomatedZoning&gt;][ [-ZoningPolicy] &lt;ZoningPolicy&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet is used to Enable or Disable a Managed SAN resource on the appliance.  Disabling a Managed SAN will prevent the appliance from configuring FC Zones.
+
 
 ### Parameters
 
@@ -215,33 +235,48 @@ Example: "{initiatorWwn}_{initiatorName}"
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Resource<p> _**System.Array**_
-<p> Multiple Resources<p> _**System.String**_
-<p> Single resource Name or URI<p>### Return Values
+ Single Resource
+ _**System.Array**_
+ Multiple Resources
+ _**System.String**_
+ Single resource Name or URI
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Resource
-<p> _**System.Array**_
-<p> Multiple Resources
-<p>### Examples
+ Single Resource
+
+ _**System.Array**_
+ Multiple Resources
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVManagedSan Fabric_A -ZoningPolicy SingleInitiatorAllTargets
-</pre><p>
+</pre>
 Enable Automated SAN Zoning for 'Fabric_A'
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Set-HPOVManagedSan Fabric_A -ZoningPolicy NoZoning
-</pre><p>
+</pre>
 Disable Automated SAN Zoning for 'Fabric_A'
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVManagedSan | Set-HPOVManagedSan -ZoningPolicy SingleInitiatorAllTargets
-</pre><p>
+</pre>
 Enable Automated SAN Zoning for all managed SAN Fabrics
+
+
 
 ### Related Links
 

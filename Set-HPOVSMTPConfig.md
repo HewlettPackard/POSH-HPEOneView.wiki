@@ -3,19 +3,22 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVSMTPConfig
 <p>
 Configure appliance SMTP Reporting settings.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVSMTPConfig [-SmtpServer] &lt;String&gt; [-SmtpPort] &lt;Int32&gt; [-Password] &lt;String&gt;[ [-alertEmailEnabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVSMTPConfig [-SmtpServer] &lt;String&gt; [-SmtpPort] &lt;Int32&gt; [-Password] &lt;String&gt;[ [-alertEmailDisabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet configures the SMTP settings for the appliance.  SMTP settings include deining the Sender EMAIL Address, SMTP relay server address, SMTP relay server TCP port, optional password, and if SMTP alerting is enabled or disabled.
 
 Currently, HPE OneView does not support Secure SMTP, even though the TCP Port can be modified.  Using the SmtpPort parameter is to specify an alternate TCP Port than the default TCP/25.
+
 
 ### Parameters
 
@@ -62,24 +65,35 @@ Enable SMTP Email Alerting
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
-<p>### Examples
+ If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVSMTPConfig -SenderEmailAddress hpov-alerts@contoso.com -alertEmailEnabled
-</pre><p>
+</pre>
 Set the appliance's SMTP Sender Email Address to 'hpov-alerts@contoso.com' and enable SMTP Email Alerting.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Set-HPOVSMTPConfig -SenderEmailAddress hpov-alerts@contoso.com -alertEmailEnabled
-</pre><p>
+</pre>
 Set the appliance's SMTP Sender Email Address to 'hpov-alerts@contoso.com' and enable SMTP Email Alerting.
+
+
 
 ### Related Links
 
@@ -90,19 +104,22 @@ Set the appliance's SMTP Sender Email Address to 'hpov-alerts@contoso.com' and e
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVSMTPConfig
 <p>
 Configure appliance SMTP Reporting settings.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;SenderEmailAddress&gt;[ [-SmtpServer] &lt;SmtpServer&gt;][ [-SmtpPort] &lt;SmtpPort&gt;][ [-Password] &lt;Password&gt;][ [-alertEmailEnabled] &lt;alertEmailEnabled&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;SenderEmailAddress&gt;[ [-SmtpServer] &lt;SmtpServer&gt;][ [-SmtpPort] &lt;SmtpPort&gt;][ [-Password] &lt;Password&gt;][ [-alertEmailDisabled] &lt;alertEmailDisabled&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet configures the SMTP settings for the appliance.  SMTP settings include deining the Sender EMAIL Address, SMTP relay server address, SMTP relay server TCP port, optional password, and if SMTP alerting is enabled or disabled.
 
 Currently, HP OneView does not support Secure SMTP, even though the TCP Port can be modified.  Using the SmtpPort parameter is to specify an alternate TCP Port than the default TCP/25.
+
 
 ### Parameters
 
@@ -140,24 +157,35 @@ Enable SMTP Email Alerting
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None. You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
-<p>### Examples
+ If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Set-HPOVSMTPConfig -SenderEmailAddress hpov-alerts@contoso.com -alertEmailEnabled
-</pre><p>
+</pre>
 Set the appliance's SMTP Sender Email Address to 'hpov-alerts@contoso.com' and enable SMTP Email Alerting.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Set-HPOVSMTPConfig -SenderEmailAddress hpov-alerts@contoso.com -alertEmailEnabled
-</pre><p>
+</pre>
 Set the appliance's SMTP Sender Email Address to 'hpov-alerts@contoso.com' and enable SMTP Email Alerting.
+
+
 
 ### Related Links
 

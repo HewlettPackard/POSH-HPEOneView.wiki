@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Get-HPOVEnclosureGroup
 <p>
 Retrieve Enclosure Group resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVEnclosureGroup [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of Enclosure Group resources, or a single Enclosure Group with the specified name.
+
 
 ### Parameters
 
@@ -38,28 +41,40 @@ Full path and file name to save the output of Get-HPOVEnclosureGroup
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
-<p> Single Enclosure Group
-<p> _**System.Collections.ArrayList &lt;HPOneView.EnclosureGroup&gt;**_
-<p> Multiple Enclosure Groups
+ Single Enclosure Group
+
+ _**System.Collections.ArrayList &lt;HPOneView.EnclosureGroup&gt;**_
+ Multiple Enclosure Groups
                          
  The matching enclosure group resources.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $enclosures = Get-HPOVEnclosureGroup
-</pre><p>
+</pre>
 Return all the enclosure groups managed by this appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $enclosure = Get-HPOVEnclosureGroup "A"
-</pre><p>
+</pre>
 Return the enclosure group resource with name "A".
+
+
 
 ### Related Links
 
@@ -71,16 +86,19 @@ Return the enclosure group resource with name "A".
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVEnclosureGroup
 <p>
 Retrieve Enclosure Group resource(s).
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVEnclosureGroup[ [-name] &lt;name&gt;][ [-exportFile] &lt;exportFile&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a collection of Enclosure Group resources, or a single Enclosure Group with the specified name.
+
 
 ### Parameters
 
@@ -97,28 +115,40 @@ Optional. Full path and file name to save the output of Get-HPOVEnclosureGroup
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
-<p> Single Enclosure Group
-<p> _**System.Array**_
-<p> Multiple Enclosure Groups
+ Single Enclosure Group
+
+ _**System.Array**_
+ Multiple Enclosure Groups
                          
  The matching enclosure group resources.
-<p>### Examples
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $enclosures = Get-HPOVEnclosureGroup
-</pre><p>
+</pre>
 Return all the enclosure groups managed by this appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $enclosure = Get-HPOVEnclosureGroup "A"
-</pre><p>
+</pre>
 Return the enclosure group resource with name "A".
+
+
 
 ### Related Links
 

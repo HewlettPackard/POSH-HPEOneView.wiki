@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVUnmanagedDevice
 <p>
 Remove an Unmanaged Device.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVUnmanagedDevice [-ApplianceConnection] &lt;Object&gt; [-UnmanagedDevice] &lt;Object&gt;[ [-force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to remove an Unmanaged Device from the appliance.
+
 
 ### Parameters
 
@@ -51,32 +54,45 @@ When the request is accepted by the appliance, it does not return an Async Task 
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
-<p> Unmanaged Device resource object.
-<p> _**System.Collections.ArrayList &lt;HPOneView.UnmanagedResource&gt;**_
-<p> Multiple Unmanaged Device resource object.
-<p>### Return Values
+ Unmanaged Device resource object.
+
+ _**System.Collections.ArrayList &lt;HPOneView.UnmanagedResource&gt;**_
+ Multiple Unmanaged Device resource object.
+
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
-<p>### Examples
+ When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVUnmanagedDevice MyDevice
-</pre><p>
+</pre>
 Remove the Unmanaged Device 'MyDevice' from the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Remove-HPOVUnmanagedDevice MyDevice -confirm:$false
-</pre><p>
+</pre>
 Remove the Unmanaged Device 'MyDevice' from the appliance and do not prompt for confirmation.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVUnmanagedDevice | Remove-HPOVUnmanagedDevice
-</pre><p>
+</pre>
 Get all Unmanaged Devices on the appliance and remove them.
+
+
 
 ### Related Links
 
@@ -87,16 +103,19 @@ Get all Unmanaged Devices on the appliance and remove them.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVUnmanagedDevice
 <p>
 Remove an Unmanaged Device.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVUnmanagedDevice [-UnmanagedDevice] &lt;UnmanagedDevice&gt;[ [-force] &lt;force&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this cmdlet to remove an Unmanaged Device from the appliance.
+
 
 ### Parameters
 
@@ -123,28 +142,40 @@ The Name, URI or Object of the Unmanaged Device to remove.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Unmanaged Device resource object.<p>### Return Values
+ Unmanaged Device resource object.
+
+
+### Return Values
 
 _**None.**_
-<p> <p>### Examples
+ 
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVUnmanagedDevice MyDevice
-</pre><p>
+</pre>
 Remove the Unmanaged Device 'MyDevice' from the appliance.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Remove-HPOVUnmanagedDevice MyDevice -confirm:$false
-</pre><p>
+</pre>
 Remove the Unmanaged Device 'MyDevice' from the appliance and do not prompt for confirmation.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVUnmanagedDevice | Remove-HPOVUnmanagedDevice
-</pre><p>
+</pre>
 Get all Unmanaged Devices on the appliance and remove them.
+
+
 
 ### Related Links
 

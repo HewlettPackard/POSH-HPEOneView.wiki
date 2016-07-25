@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVLogicalInterconnectGroup
 <p>
 Remove a Logical Interconnect Group.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVLogicalInterconnectGroup [-Resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Removes a Logical Interconnect Group from appliance management
+
 
 ### Parameters
 
@@ -48,36 +51,50 @@ Invoke switch force-delete the resource when OneView can no longer communicate w
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Logical Interconnect Group Name or URI
-<p> _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
-<p> Logical Interconnect Group resource object
-<p>### Return Values
+ Logical Interconnect Group Name or URI
+
+ _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+ Logical Interconnect Group resource object
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Removal Task.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> Multiple removal tTask resources.
-<p>### Examples
+ Removal Task.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ Multiple removal tTask resources.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVLogicalInterconnectGroup -lig "My-LIG" -force | Wait-HPOVTaskComplete
-</pre><p>
+</pre>
 Force-remove the logical interconnect group specifed by name. Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $lig = Get-HPOVLogicalInterconnectGroup -name "My-LIG"
 PS C:\> Remove-HPOVLogicalInterconnectGroup $lig -confirm:$false
 
-</pre><p>
+</pre>
 Remove the logical interconnect group specifed by $lig. Disable confirmation prompt.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnectGroup | Remove-HPOVLogicalInterconnectGroup
-</pre><p>
+</pre>
 Search for all logical interconnect groups and remove them from all connected appliances.
+
+
 
 ### Related Links
 
@@ -89,16 +106,19 @@ Search for all logical interconnect groups and remove them from all connected ap
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVLogicalInterconnectGroup
 <p>
 Remove a Logical Interconnect Group.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVLogicalInterconnectGroup [-lig] &lt;lig&gt;[ [-force] &lt;force&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Removes a Logical Interconnect Group from appliance management
+
 
 ### Parameters
 
@@ -125,33 +145,46 @@ Optional. Invoke switch force-delete the resource when OneView can no longer com
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p>       Logical Interconnect Group Name or URI<p> _**System.Management.Automation.PSCustomObject**_
-<p> Logical Interconnect Group resource object<p>### Return Values
+       Logical Interconnect Group Name or URI
+ _**System.Management.Automation.PSCustomObject**_
+ Logical Interconnect Group resource object
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Removal Task.
-<p>### Examples
+ Removal Task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = HPOVLogicalInterconnectGroup -lig "My-LIG" -force
 PS C:\> Wait-HPOVTaskComplete $task.uri
             
-</pre><p>
+</pre>
 Force-remove the logical interconnect group specifed by name. Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $lig = Get-HPOVLogicalInterconnectGroup -name "My-LIG"
 PS C:\> Remove-HPOVLogicalInterconnectGroup $lig -confirm:$false
-</pre><p>
+</pre>
 Remove the logical interconnect group specifed by $lig. Disable confirmation prompt.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVLogicalInterconnectGroup | Remove-HPOVLogicalInterconnectGroup
-</pre><p>
+</pre>
 Search for all logical interconnect groups and remove them from appliance.
+
+
 
 ### Related Links
 

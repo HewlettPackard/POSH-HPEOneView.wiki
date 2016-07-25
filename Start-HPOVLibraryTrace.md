@@ -2,13 +2,15 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Start-HPOVLibraryTrace
 <p>
 Start an HPOV Library Verbose Trace.
+
 ### SYNTAX
 <p>
 <pre><code>Start-HPOVLibraryTrace [-Location] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will assist the user in setting up the PowerShell environment to generate and capture Verbose output from HPOV Library Cmdlets.  Once this Cmdlet has been executed, the prior HPOV Cmdlets can be executed, without the need of using the `-Cerbose` switch.
@@ -18,6 +20,7 @@ Cmdlet output will be captured using the built-in Microsoft PowerShell Start-Tra
 Use the Stop-HPOVLibraryTrace to complete the verbose trace capture.
 
 Please know that this Cmdlet is currently not supported in the Windows PowerShell ISE.
+
 
 ### Parameters
 
@@ -32,18 +35,28 @@ Default Value: (PWD).Path
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**None.**_
-<p> <p>### Examples
+ 
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Start-HPOVLibraryTrace C:\Temp
-</pre><p>
+</pre>
 Start a new library trace, which will create a file in the `C:\Temp` directory.
+
+
 
 ### Related Links
 

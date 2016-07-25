@@ -2,19 +2,22 @@
 #### <a href="#200">Library Version 2.00</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Update-HPOVLogicalEnclosure
 <p>
 Update or Refresh a Logical Enclosure.
+
 ### SYNTAX
 <p>
 <pre><code>Update-HPOVLogicalEnclosure [-LogicalEnclosure] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Reapply] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVLogicalEnclosure [-LogicalEnclosure] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Update] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will update or refresh a Logical Enclosure.  A Refresh will instruct HPE OneView to go inventory the enclosure and update any missing management configurations. An Update will perform Logical Enclosure compliance remediation with the parent Enclosure Group.
 
 Use the -Refresh switch for scenarios where adding an enclosure results in a warning or critical error when a BL server cannot be managed due to an existing _HPOneViewAdmin account that cannot be reset or too many HP SSO Certificates are configured (iLO supports no more than 5) and you have manually cleared the HP SSO list and/or removed the _HPOneViewAdmin account.
+
 
 ### Parameters
 
@@ -63,34 +66,48 @@ Useing this switch will update the Logical Enclosure to be compliant with the Pa
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Enclosure resource.
-<p> _**System.Array**_
-<p> Multiple Enclosure resources.
-<p>### Return Values
+ Single Enclosure resource.
+
+ _**System.Array**_
+ Multiple Enclosure resources.
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async task Resource object for monitoring the enclosure import process.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> Multiple async task Resource object for monitoring the enclosure import process.
-<p>### Examples
+ Async task Resource object for monitoring the enclosure import process.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ Multiple async task Resource object for monitoring the enclosure import process.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Update-HPOVLogicalEnclosure -Refresh
-</pre><p>
+</pre>
 Refresh all available Logical Enclosures, from all connected sessions.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Update-HPOVLogicalEnclosure -Update
-</pre><p>
+</pre>
 Refresh all available Logical Enclosures, from all connected sessions.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Update-HPOVLogicalEnclosure Enclosure1 -Refresh
-</pre><p>
+</pre>
 Refresh 'Enclosure1' Logical Enclosure.
+
+
 
 ### Related Links
 

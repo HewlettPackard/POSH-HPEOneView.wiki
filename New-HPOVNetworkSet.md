@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## New-HPOVNetworkSet
 <p>
 Create a new Network Set.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVNetworkSet [-Name] &lt;String&gt; [-Networks] &lt;Object&gt; [-UntaggedNetwork] &lt;Object&gt; [-typicalBandwidth] &lt;Int32&gt; [-maximumBandwidth] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Create a new Network Set and connection type resource.
+
 
 ### Parameters
 
@@ -54,33 +57,46 @@ Optional preferred amount of bandwidth to assign, specified in Mbps.  Default va
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Array**_
-<p> If bandwidth settings are specified, the newly created Network Set resource is returned.
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> If no bandwidth settings specified, an async task object is returned.
-<p>### Examples
+ If bandwidth settings are specified, the newly created Network Set resource is returned.
+
+ _**System.Management.Automation.PSCustomObject**_
+ If no bandwidth settings specified, an async task object is returned.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> New-HPOVNetworkSet -name "Production Networks" -untaggedNetwork yellow -networks blue, green, yellow
-</pre><p>
+</pre>
 Create a new Network Set called "Production Networks", adding Ethernet Networks 'blue', 'green', and 'yellow', on all connected appliances.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $networks = 'blue','green','yellow' | % { Get-HPOVNetwork $_ -type Ethernet  }
 PS C:\> New-HPOVNetworkSet -name "Production Networks" -Networks $networks -UntaggedNetwork $networks[1] 
 
-</pre><p>
+</pre>
 Get Ethernet Networks 'blue', 'green', and 'yellow', then create a new Network Set, with 'Green' as the UntaggedNetowrk for the specified appliance connection.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> New-HPOVNetworkSet -name "Production Networks" -untaggedNetwork yellow -networks blue, green, yellow -TypicalBandwidth 1000 -MaximumBandwidth 5000
-</pre><p>
+</pre>
 Create a new Network Set called "Production Networks", adding Ethernet Networks 'blue', 'green', and 'yellow', setting the Typical and Maximum Bandwidth.
+
+
 
 ### Related Links
 
@@ -92,16 +108,19 @@ Create a new Network Set called "Production Networks", adding Ethernet Networks 
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## New-HPOVNetworkSet
 <p>
 Create a new Network Set.
+
 ### SYNTAX
 <p>
 <pre><code>New-HPOVNetworkSet [-name] &lt;name&gt; [-networks] &lt;networks&gt;[ [-untaggedNetwork] &lt;untaggedNetwork&gt;][ [-typicalBandwidth] &lt;typicalBandwidth&gt;][ [-maximumBandwidth] &lt;maximumBandwidth&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Create a new Network Set and connection type resource.
+
 
 ### Parameters
 
@@ -134,21 +153,31 @@ Optional maximum amount of bandwidth to assign, specified in Mbps.  Default valu
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Array**_
-<p> If bandwidth settings are specified, the newly created Network Set resource and its associated Connection Template are returned.
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> If no bandwidth settings specified, an async task object is returned.
-<p>### Examples
+ If bandwidth settings are specified, the newly created Network Set resource and its associated Connection Template are returned.
+
+ _**System.Management.Automation.PSCustomObject**_
+ If no bandwidth settings specified, an async task object is returned.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $newNetworkSet = New-HPOVNetworkSet -name "My Ethernet Networks" -networkUris @("/rest/ethernet-networks/f0aa47e7-f90c-4165-ac69-56030ae36800","/rest/ethernet-networks/6363f572-15b3-4c52-a1dc-29e5f692fb9d", "/rest/ethernet-networks/eb0cadc8-2102-47f0-b00e-31dd9a30b140") -untaggedNetworkUri "/rest/ethernet-networks/f0aa47e7-f90c-4165-ac69-56030ae36800" -typicalBandwidth 2500 -maximumbandwidth 5000
-</pre><p>
+</pre>
 Return the newly created Network Set resource.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $network20 = Get-HPOVNetwork -name "blue" -type "Ethernet"
@@ -156,13 +185,16 @@ PS C:\> $network30 = Get-HPOVNetwork -name "green" -type "Ethernet"
 PS C:\> $network40 = Get-HPOVNetwork -name "yellow" -type "Ethernet"
 PS C:\> New-HPOVNetworkSet -name "Production Networks" -untaggedNetworkUri $network20.uri -networkUris @($network20.uri,$network30.uri,$network40.uri)
 
-</pre><p>
+</pre>
 Get Ethernet Networks 'blue', 'green', and 'yellow', then create a new Network Set.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> New-HPOVNetworkSet -name "Production Networks" -untaggedNetwork yellow -networks blue, green, yellow
-</pre><p>
+</pre>
 Create a new Network Set called "Production Networks", adding Ethernet Networks 'blue', 'green', and 'yellow'.
+
+
 
 ### Related Links
 

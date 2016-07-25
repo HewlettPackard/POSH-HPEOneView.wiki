@@ -2,16 +2,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Get-HPOVProfileConnectionList
 <p>
 Retrieve Server Profile Connections
+
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVProfileConnectionList[ [-name] &lt;name&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Obtain a formatted list of server profile connection IDs, include hardware address, device mapping, and boot settings.
+
 
 ### Parameters
 
@@ -22,14 +25,22 @@ The name of the server profile resource to be returned.  All server profile reso
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
-<p> <p>### Return Values
+ 
+
+
+### Return Values
 
 _**System.Array**_
-<p>       Formatted table of Server Profile Connections.
-<p>### Examples
+       Formatted table of Server Profile Connections.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Get-HPOVProfileConnectionList "test"
@@ -38,8 +49,10 @@ serverProfile   portId    cid networkType macAddress        wwpn             boo
 test            Flb 1:1-a   1 Ethernet    36:37:6B:90:00:08 1000378079e00011 Primary                  
 test            Flb 1:1-b   2 Ethernet    36:37:6B:90:00:06 1000378079e0000d Secondary                
 
-</pre><p>
+</pre>
 List Server Profile connections for Test.
+
+
 
 ### Related Links
 

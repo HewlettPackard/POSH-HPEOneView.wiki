@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Set-HPOVNetworkSet
 <p>
 Modify an existing network set.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVNetworkSet [-NetworkSet] &lt;Object&gt; [-Name] &lt;String&gt; [-Networks] &lt;Object&gt; [-UntaggedNetwork] &lt;Object&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Modify a network set and/or its connection information.
+
 
 ### Parameters
 
@@ -59,28 +62,39 @@ The Name or URI of the Untaggged, or Native Network for the Network Set.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]**_
-<p> Single Network Set resource
-<p>### Return Values
+ Single Network Set resource
+
+
+
+### Return Values
 
 _**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Update Network Set resource task.
-<p>### Examples
+ Update Network Set resource task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $netset = Get-HPOVNetworkSet "Set-1"
 PS C:\> $netset.maximumBandwidth = 5000
 PS C:\> $netset.typicalBandwidth = 3000
 PS C:\> Set-HPOVNetworkSet $netset
-</pre><p>
+</pre>
 Modify "Set-1" to be maximum bandwidth of 5000.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVNetworkSet NetSet-1 | Set-HPOVNetworkSet -name NewNetSet-1 -networks @(bluenet,rednet,greennet) -untagged bluenet
-</pre><p>
+</pre>
 Update 'NetSet-1' with a new name, adjust the networks, and set 'bluenet' as the Untagged Network.
+
+
 
 ### Related Links
 
@@ -92,16 +106,19 @@ Update 'NetSet-1' with a new name, adjust the networks, and set 'bluenet' as the
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Set-HPOVNetworkSet
 <p>
 Modify an existing network set.
+
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVNetworkSet [-netSet] &lt;netSet&gt;[ [-name] &lt;name&gt;][ [-networks] &lt;networks&gt;][ [-untaggedNetwork] &lt;untaggedNetwork&gt;][ [-typicalBandwidth] &lt;typicalBandwidth&gt;][ [-maximumBandwidth] &lt;maximumBandwidth&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Modify a network set and/or its connection information.
+
 
 ### Parameters
 
@@ -138,27 +155,38 @@ The updated MAximum bandwidth, in Mbps.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Single Network Set resource<p>### Return Values
+ Single Network Set resource
+
+
+### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-<p> Update Network Set resource task.
-<p>### Examples
+ Update Network Set resource task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $netset = Get-HPOVNetworkSet "Set-1"
 PS C:\> $netset.maximumBandwidth = 5000
 PS C:\> $netset.typicalBandwidth = 3000
 PS C:\> Set-HPOVNetworkSet $netset
-</pre><p>
+</pre>
 Modify "Set-1" to be maximum bandwidth of 5000.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVNetworkSet NetSet-1 | Set-HPOVNetworkSet -name NewNetSet-1 -networks @(bluenet,rednet,greennet) -untagged bluenet
-</pre><p>
+</pre>
 Update 'NetSet-1' with a new name, adjust the networks, and set 'bluenet' as the Untagged Network.
+
+
 
 ### Related Links
 

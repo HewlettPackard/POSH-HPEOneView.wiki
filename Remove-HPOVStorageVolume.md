@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVStorageVolume
 <p>
 Remove a Storage Volume
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVStorageVolume [-StorageVolume] &lt;Object&gt;[ [-ExportOnly] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will remove storage volumes from the HPE OneView appliance.  Volumes must first be removed from attached Server Profiles prior to deleting the Storage Volume.
+
 
 ### Parameters
 
@@ -49,29 +52,42 @@ Storage Volume Name, URI or Object.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Storage Volume Name or URI
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Storage Volume resource object
-<p>### Return Values
+ Storage Volume Name or URI
+
+ _**System.Management.Automation.PSCustomObject**_
+ Storage Volume resource object
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async removal task resource.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> Multiple Async removal tasks resource.
-<p>### Examples
+ Async removal task resource.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ Multiple Async removal tasks resource.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVStorageVolume TestVol1
-</pre><p>
+</pre>
 Remove export and delete volume named 'TestVol1'.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Get-HPOVStorageVolume TestVol1 | Remove-HPOVStorageVolume -exportonly
-</pre><p>
+</pre>
 Remove export of volume named 'TestVol1' only, which leaves the volume still provisioned on the array and is added back to the HPE OneView Storage Volumes pool.
+
+
 
 ### Related Links
 
@@ -91,16 +107,19 @@ Remove export of volume named 'TestVol1' only, which leaves the volume still pro
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVStorageVolume
 <p>
 Remove a Storage Volume
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVStorageVolume [-storageVolume] &lt;storageVolume&gt;[ [-exportOnly] &lt;exportOnly&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This cmdlet will remove storage volumes from the HP OneView appliance.  Volumes must first be removed from attached Server Profiles prior to deleting the Storage Volume.
+
 
 ### Parameters
 
@@ -128,25 +147,37 @@ Default: Delete Export AND Volume from storage system.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Storage Volume Name or URI<p> _**System.Management.Automation.PSCustomObject**_
-<p> Storage Volume resource object<p>### Return Values
+ Storage Volume Name or URI
+ _**System.Management.Automation.PSCustomObject**_
+ Storage Volume resource object
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async removal task
-<p>### Examples
+ Async removal task
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Remove-HPOVStorageVolume TestVol1
-</pre><p>
+</pre>
 Remove export and delete volume named 'TestVol1'.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> Remove-HPOVStorageVolume TestVol1 -exportonly
-</pre><p>
+</pre>
 Remove export of volume named 'TestVol1' only, which leaves the volume still provisioned on the array and is added back to the HP OneView Storage Volumes pool.
+
+
 
 ### Related Links
 

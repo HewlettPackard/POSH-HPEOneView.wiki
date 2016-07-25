@@ -3,16 +3,19 @@
 #### <a href="#120">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
-<p>
+
 ## Remove-HPOVNetwork
 <p>
 Delete network from appliance configuration.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVNetwork [-Resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Delete a network and its corresponding default connection type.
+
 
 ### Parameters
 
@@ -49,38 +52,52 @@ The network object(s) or name(s) to be deleted.
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Network Name or URI
-<p> _**System.Management.Automation.PSCustomObject**_
-<p> Network Resource Object
-<p>### Return Values
+ Network Name or URI
+
+ _**System.Management.Automation.PSCustomObject**_
+ Network Resource Object
+
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async Removal task.
-<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-<p> Multiple Async Removal tasks.
-<p>### Examples
+ Async Removal task.
+
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+ Multiple Async Removal tasks.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVNetwork -network "yellow"
 PS C:\> Wait-HPOVTaskComplete $task
 
-</pre><p>
+</pre>
 Remove the network specifed by name.  Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $Net = Get-HPOVNetwork -name "yellow"
 PS C:\> Remove-HPOVNetwork -network $net -confirm:$false
 
-</pre><p>
+</pre>
 Remove the network specifed by $net, and do not prompt for confirmation.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVNetwork | Remove-HPOVNetwork
-</pre><p>
+</pre>
 Search for all networks and remove them from appliance.
+
+
 
 ### Related Links
 
@@ -92,16 +109,19 @@ Search for all networks and remove them from appliance.
 
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
-<p>
+
 ## Remove-HPOVNetwork
 <p>
 Delete network from appliance configuration.
+
 ### SYNTAX
 <p>
 <pre><code>Remove-HPOVNetwork [-network] &lt;network&gt;[ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Delete a network and its corresponding default connection type.
+
 
 ### Parameters
 
@@ -123,34 +143,47 @@ Aliases [-name, -uri]
 
  &lt;CommonParameters&gt;
 
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
 
 _**System.String**_
-<p> Network Name or URI<p> _**System.Management.Automation.PSCustomObject**_
-<p> Network Resource Object<p>### Return Values
+ Network Name or URI
+ _**System.Management.Automation.PSCustomObject**_
+ Network Resource Object
+
+
+### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-<p> Async Removal task.
-<p>### Examples
+ Async Removal task.
+
+
+
+### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $task = Remove-HPOVNetwork -network "yellow"
 PS C:\> Wait-HPOVTaskComplete $task.uri
 
-</pre><p>
+</pre>
 Remove the network specifed by name.  Wait for remove to complete.
+
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $Net = Get-HPOVNetwork -name "yellow"
 PS C:\> Remove-HPOVNetwork -network $net -confirm:$false
 
-</pre><p>
+</pre>
 Remove the network specifed by $net, and do not prompt for confirmation.
+
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> Get-HPOVNetwork | Remove-HPOVNetwork
-</pre><p>
+</pre>
 Search for all networks and remove them from appliance.
+
+
 
 ### Related Links
 
