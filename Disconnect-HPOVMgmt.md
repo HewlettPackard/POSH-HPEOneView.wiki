@@ -1,6 +1,6 @@
 <a name="top"></a>
-#### <a href="#200">Library Version 2.00</a>
-#### <a href="#120">Library Version 1.20</a>
+#### <a href="#2.00">Library Version 2.00</a>
+#### <a href="#1.20">Library Version 1.20</a>
 <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
 

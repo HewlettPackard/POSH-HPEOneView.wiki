@@ -1,5 +1,5 @@
 <a name="top"></a>
-#### <a href="#120">Library Version 1.20</a>
+#### <a href="#1.20">Library Version 1.20</a>
 <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
