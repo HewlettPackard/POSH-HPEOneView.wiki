@@ -1,5 +1,168 @@
 <a name="top"></a>
 #### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+<a name="2.00"></a>
+### <u>HPE OneView 2.00 Library</u>
+<p>
+## Set-HPOVSMTPConfig
+<p>
+Configure appliance SMTP Reporting settings.
+### SYNTAX
+<p>
+<pre><code>Set-HPOVSMTPConfig [-SmtpServer] &lt;String&gt; [-SmtpPort] &lt;Int32&gt; [-Password] &lt;String&gt;[ [-alertEmailEnabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVSMTPConfig [-SmtpServer] &lt;String&gt; [-SmtpPort] &lt;Int32&gt; [-Password] &lt;String&gt;[ [-alertEmailDisabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+This Cmdlet configures the SMTP settings for the appliance.  SMTP settings include deining the Sender EMAIL Address, SMTP relay server address, SMTP relay server TCP port, optional password, and if SMTP alerting is enabled or disabled.
 
+Currently, HPE OneView does not support Secure SMTP, even though the TCP Port can be modified.  Using the SmtpPort parameter is to specify an alternate TCP Port than the default TCP/25.
+
+### Parameters
+
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Password &lt;String&gt;<p>
+Provide an SMTP Password to authenticate to the SMTP Server.  This password will be sent in clear text to the SMTP server.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SenderEmailAddress &lt;String&gt;<p>
+Specify the Sender Email Address for the appliance.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SmtpPort &lt;Int32&gt;<p>
+Aliases [-port]
+Provide an alternate TCP port number than the default SMTP port value 25/TCP.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>25</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SmtpServer &lt;String&gt;<p>
+Aliases [-server]
+Specify the SMTP Relay Server if DNS does not contain a valid DNS MX record for the sender email address domain name.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -alertEmailDisabled &lt;SwitchParameter&gt;<p>
+Disable SMTP Email Alerting.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -alertEmailEnabled &lt;SwitchParameter&gt;<p>
+Enable SMTP Email Alerting
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**None. You cannot pipe objects to this Cmdlet.**_
+<p> <p>### Return Values
+
+_**System.Management.Automation.PSCustomObject**_
+<p> If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Set-HPOVSMTPConfig -SenderEmailAddress hpov-alerts@contoso.com -alertEmailEnabled
+</pre><p>
+Set the appliance's SMTP Sender Email Address to 'hpov-alerts@contoso.com' and enable SMTP Email Alerting.
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> Set-HPOVSMTPConfig -SenderEmailAddress hpov-alerts@contoso.com -alertEmailEnabled
+</pre><p>
+Set the appliance's SMTP Sender Email Address to 'hpov-alerts@contoso.com' and enable SMTP Email Alerting.
+
+### Related Links
+
+* [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig)
+* [Add-HPOVSmtpAlertEmailFilter] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
+
+<div align=right><a href="#Top">Top</a></div>
+
+<a name="1.20"></a>
+### <u>HPE OneView 1.20 Library</u>
+<p>
+## Set-HPOVSMTPConfig
+<p>
+Configure appliance SMTP Reporting settings.
+### SYNTAX
+<p>
+<pre><code>Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;SenderEmailAddress&gt;[ [-SmtpServer] &lt;SmtpServer&gt;][ [-SmtpPort] &lt;SmtpPort&gt;][ [-Password] &lt;Password&gt;][ [-alertEmailEnabled] &lt;alertEmailEnabled&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVSMTPConfig [-SenderEmailAddress] &lt;SenderEmailAddress&gt;[ [-SmtpServer] &lt;SmtpServer&gt;][ [-SmtpPort] &lt;SmtpPort&gt;][ [-Password] &lt;Password&gt;][ [-alertEmailDisabled] &lt;alertEmailDisabled&gt;] [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+This cmdlet configures the SMTP settings for the appliance.  SMTP settings include deining the Sender EMAIL Address, SMTP relay server address, SMTP relay server TCP port, optional password, and if SMTP alerting is enabled or disabled.
+
+Currently, HP OneView does not support Secure SMTP, even though the TCP Port can be modified.  Using the SmtpPort parameter is to specify an alternate TCP Port than the default TCP/25.
+
+### Parameters
+
+-SenderEmailAddress &lt;SenderEmailAddress&gt;<p>
+Specify the Sender Email Address for the appliance.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -SmtpServer &lt;SmtpServer&gt;<p>
+Aliases [-server]
+Specify the SMTP Relay Server if DNS does not contain a valid DNS MX record for the sender email address domain name.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -SmtpPort &lt;SmtpPort&gt;<p>
+Aliases [-port]
+Provide an alternate TCP port number than the default SMTP port value 25/TCP.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>25</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -Password &lt;Password&gt;<p>
+Provide an SMTP Password to authenticate to the SMTP Server.  This password will be sent in clear text to the SMTP server.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -alertEmailDisabled &lt;alertEmailDisabled&gt;<p>
+Disable SMTP Email Alerting.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -alertEmailEnabled &lt;alertEmailEnabled&gt;<p>
+Enable SMTP Email Alerting
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**None. You cannot pipe objects to this cmdlet.**_
+<p> <p>### Return Values
+
+_**System.Management.Automation.PSCustomObject**_
+<p> If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Set-HPOVSMTPConfig -SenderEmailAddress hpov-alerts@contoso.com -alertEmailEnabled
+</pre><p>
+Set the appliance's SMTP Sender Email Address to 'hpov-alerts@contoso.com' and enable SMTP Email Alerting.
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> Set-HPOVSMTPConfig -SenderEmailAddress hpov-alerts@contoso.com -alertEmailEnabled
+</pre><p>
+Set the appliance's SMTP Sender Email Address to 'hpov-alerts@contoso.com' and enable SMTP Email Alerting.
+
+### Related Links
+
+* [Get-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig)
+* [Add-HPOVSmtpAlertEmailFilter] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
+
+<div align=right><a href="#Top">Top</a></div>
 

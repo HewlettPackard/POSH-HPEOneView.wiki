@@ -1,3 +1,53 @@
 <a name="top"></a>
 #### <a href="#200">Library Version 2.00</a>
+<a name="2.00"></a>
+### <u>HPE OneView 2.00 Library</u>
+<p>
+## Restore-HPOVCustomBaseline
+<p>
+Restore a Custom Baseline after Restore of a Backup File.
+### SYNTAX
+<p>
+<pre><code>Restore-HPOVCustomBaseline [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+This Cmdlet provides the ability to restore custom SPP Baselines that were created with component hotfixes on the appliance after a backup file restore procedure has completed.  It will search for any custom Baseline resources that are in the 'Removed' state, and rebuild the baseline with the associated hotfixes.
+
+The source baseline and associated hotfixes must be present within the Baseline repository.  Use the Add-HPOVBaseline to upload the starting Baseline and hotfixes after restoring the Appliance Backup file, then use this Cmdlet to rebuild the Custom Baseline.
+
+### Parameters
+
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**None.  You cannot pipe objects to this Cmdlet.**_
+<p> <p>### Return Values
+
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+<p> The progress of in-progress or completion result.
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Restore-HPOVCustomBaseline
+</pre><p>
+Restore all Custom Baselines that were previously created on all connected appliances.
+
+### Related Links
+
+* [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBaseline)
+* [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVBaseline)
+* [Remove-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVBaseline)
+* [New-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVCustomBaseline)
+
+<div align=right><a href="#Top">Top</a></div>
 

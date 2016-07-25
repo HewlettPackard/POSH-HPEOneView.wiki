@@ -1,5 +1,161 @@
 <a name="top"></a>
 #### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+<a name="2.00"></a>
+### <u>HPE OneView 2.00 Library</u>
+<p>
+## Remove-HPOVEnclosureGroup
+<p>
+Remove an enclosure group.
+### SYNTAX
+<p>
+<pre><code>Remove-HPOVEnclosureGroup [-Resource] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+Deletes an enclosure group from the appliance.
+An enclosure group cannot be deleted if any enclosures are currently part of that enclosure group.
 
+### Parameters
+
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+
+Default Value: ${Global:ConnectSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Confirm &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Force &lt;SwitchParameter&gt;<p>
+Specify to forceably remove the resource from the appliance.
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Resource &lt;Object&gt;<p>
+Aliases [-EnclosureGroup, -uri, -name]
+
+The Enclosure Group object(s), name(s) or uri(s) to be removed from management.
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -WhatIf &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**System.Array**_
+<p> Collection of Enclousre Resource Objects
+<p> _**System.Management.Automation.PSCustomObject**_
+<p> Single Enclosure Resource Object.
+<p>### Return Values
+
+_**System.Management.Automation.PSCustomObject**_
+<p> A PSCustomObject is returned indicating successful removal of the resource.
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> $resp = Remove-HPOVEnclosureGroup -enclosureGroup "My-EG" -force
+</pre><p>
+Force-remove the enclosure group specifed by name.
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> $eg = Get-HPOVEnclosureGroup -name "My-EG"
+PS C:\> Remove-HPOVEnclosureGroup $enclosureGroup -confirm:$false
+
+</pre><p>
+Remove the enclosure group specifed by $eg. Disable confirmation prompt.
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> Get-HPOVEnclosureGroup | Remove-HPOVEnclosureGroup
+</pre><p>
+Search for all enclosure groups and remove them from appliance.
+
+### Related Links
+
+* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
+* [New-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVEnclosureGroup)
+
+<div align=right><a href="#Top">Top</a></div>
+
+<a name="1.20"></a>
+### <u>HPE OneView 1.20 Library</u>
+<p>
+## Remove-HPOVEnclosureGroup
+<p>
+Remove an enclosure group.
+### SYNTAX
+<p>
+<pre><code>Remove-HPOVEnclosureGroup [-enclosureGroup] &lt;enclosureGroup&gt;[ [-force] &lt;force&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+Deletes an enclosure group from the appliance.
+An enclosure group cannot be deleted if any enclosures are currently part of that enclosure group.
+
+### Parameters
+
+-enclosureGroup &lt;enclosureGroup&gt;<p>
+The Enclosure Group object(s), name(s) or uri(s) to be removed from management.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -force &lt;force&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -WhatIf &lt;WhatIf&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -Confirm &lt;Confirm&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**System.Array**_
+<p> Collection of Enclousre Resource Objects<p> _**System.Management.Automation.PSCustomObject**_
+<p> Single Enclosure Resource Object.<p>### Return Values
+
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+<p> Async removal Task.
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> $task = Remove-HPOVEnclosureGroup -enclosureGroup "My-EG" -force
+</pre><p>
+Force-remove the enclosure group specifed by name. Wait for remove to complete.
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> $eg = Get-HPOVEnclosureGroup -name "My-EG"
+PS C:\> Remove-HPOVEnclosureGroup $enclosureGroup -confirm:$false
+
+</pre><p>
+Remove the enclosure group specifed by $eg. Disable confirmation prompt.
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> Get-HPOVEnclosureGroup | Remove-HPOVEnclosureGroup
+</pre><p>
+Search for all enclosure groups and remove them from appliance.
+
+### Related Links
+
+* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
+* [New-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVEnclosureGroup)
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+
+<div align=right><a href="#Top">Top</a></div>
 

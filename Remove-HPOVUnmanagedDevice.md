@@ -1,5 +1,155 @@
 <a name="top"></a>
 #### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+<a name="2.00"></a>
+### <u>HPE OneView 2.00 Library</u>
+<p>
+## Remove-HPOVUnmanagedDevice
+<p>
+Remove an Unmanaged Device.
+### SYNTAX
+<p>
+<pre><code>Remove-HPOVUnmanagedDevice [-ApplianceConnection] &lt;Object&gt; [-UnmanagedDevice] &lt;Object&gt;[ [-force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+Use this Cmdlet to remove an Unmanaged Device from the appliance.
 
+### Parameters
+
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Confirm &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -UnmanagedDevice &lt;Object&gt;<p>
+Alias [-name, -uri]
+
+The Name, URI or Object of the Unmanaged Device to remove.
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -WhatIf &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -force &lt;SwitchParameter&gt;<p>
+Set to force-remove the resource.
+
+When the request is accepted by the appliance, it does not return an Async Task Resource.
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
+<p> Unmanaged Device resource object.
+<p> _**System.Collections.ArrayList &lt;HPOneView.UnmanagedResource&gt;**_
+<p> Multiple Unmanaged Device resource object.
+<p>### Return Values
+
+_**System.Management.Automation.PSCustomObject**_
+<p> When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Remove-HPOVUnmanagedDevice MyDevice
+</pre><p>
+Remove the Unmanaged Device 'MyDevice' from the appliance.
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> Remove-HPOVUnmanagedDevice MyDevice -confirm:$false
+</pre><p>
+Remove the Unmanaged Device 'MyDevice' from the appliance and do not prompt for confirmation.
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> Get-HPOVUnmanagedDevice | Remove-HPOVUnmanagedDevice
+</pre><p>
+Get all Unmanaged Devices on the appliance and remove them.
+
+### Related Links
+
+* [Get-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUnmanagedDevice)
+* [New-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUnmanagedDevice)
+
+<div align=right><a href="#Top">Top</a></div>
+
+<a name="1.20"></a>
+### <u>HPE OneView 1.20 Library</u>
+<p>
+## Remove-HPOVUnmanagedDevice
+<p>
+Remove an Unmanaged Device.
+### SYNTAX
+<p>
+<pre><code>Remove-HPOVUnmanagedDevice [-UnmanagedDevice] &lt;UnmanagedDevice&gt;[ [-force] &lt;force&gt;][ [-WhatIf] &lt;WhatIf&gt;][ [-Confirm] &lt;Confirm&gt;] [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+Use this cmdlet to remove an Unmanaged Device from the appliance.
+
+### Parameters
+
+-UnmanagedDevice &lt;UnmanagedDevice&gt;<p>
+Alias [-name, -uri]
+The Name, URI or Object of the Unmanaged Device to remove.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -force &lt;force&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -WhatIf &lt;WhatIf&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -Confirm &lt;Confirm&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**System.Management.Automation.PSCustomObject**_
+<p> Unmanaged Device resource object.<p>### Return Values
+
+_**None.**_
+<p> <p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Remove-HPOVUnmanagedDevice MyDevice
+</pre><p>
+Remove the Unmanaged Device 'MyDevice' from the appliance.
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> Remove-HPOVUnmanagedDevice MyDevice -confirm:$false
+</pre><p>
+Remove the Unmanaged Device 'MyDevice' from the appliance and do not prompt for confirmation.
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> Get-HPOVUnmanagedDevice | Remove-HPOVUnmanagedDevice
+</pre><p>
+Get all Unmanaged Devices on the appliance and remove them.
+
+### Related Links
+
+* [Get-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUnmanagedDevice)
+* [New-HPOVUnmanagedDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUnmanagedDevice)
+
+<div align=right><a href="#Top">Top</a></div>
 

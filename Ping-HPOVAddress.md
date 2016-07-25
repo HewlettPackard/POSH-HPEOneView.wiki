@@ -1,3 +1,73 @@
 <a name="top"></a>
 #### <a href="#200">Library Version 2.00</a>
+<a name="2.00"></a>
+### <u>HPE OneView 2.00 Library</u>
+<p>
+## Ping-HPOVAddress
+<p>
+Validate IP Connectivity to resources.
+### SYNTAX
+<p>
+<pre><code>Ping-HPOVAddress [-Address] &lt;String&gt; [-Packets] &lt;Int32&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+This Cmdlet provides the administrator the capability to PING (ICMP 'echo request') to a resource the appliance is or is not managing, to help validate L2 and/or L3 connectivity from the appliance.
+
+### Parameters
+
+-Address &lt;String&gt;<p>
+The IP or FQDN Address of the target device.  If using FQDN, please make sure valid DNS Servers are configured on the appliance for proper DNS resolution.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Async &lt;SwitchParameter&gt;<p>
+Using this switch will return the Async Task Object for the caller to monitor.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Packets &lt;Int32&gt;<p>
+Number of Packets to generate.
+
+Default: 5
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>5</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**None.  You cannot pipe objects to this Cmdlet.**_
+<p> <p>### Return Values
+
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+<p> 
+ HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> $results = Ping-HPOVAddress host.domain.com -Appliance appliance.contoso.com
+PS C:\> $results.progressUpdates.statusUpdate
+PING host.domain.com (192.168.1.100) 56(84) bytes of data.
+64 bytes from host.domain.com (192.168.1.100): icmp_seq=1 ttl=64 time=0.462 ms
+64 bytes from host.domain.com (192.168.1.100): icmp_seq=2 ttl=64 time=0.629 ms
+64 bytes from host.domain.com (192.168.1.100): icmp_seq=3 ttl=64 time=0.478 ms
+64 bytes from host.domain.com (192.168.1.100): icmp_seq=4 ttl=64 time=0.424 ms
+</pre><p>
+64 bytes from host.domain.com (192.168.1.100): icmp_seq=5 ttl=64 time=0.578 ms
+
+### Related Links
+
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
+* [Send-HPOVRequest] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest)
+
+<div align=right><a href="#Top">Top</a></div>
 

@@ -1,5 +1,297 @@
 <a name="top"></a>
 #### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+<a name="2.00"></a>
+### <u>HPE OneView 2.00 Library</u>
+<p>
+## Set-HPOVApplianceNetworkConfig
+<p>
+Update Appliance Date/Time Configuration.
+### SYNTAX
+<p>
+<pre><code>Set-HPOVApplianceNetworkConfig [-Hostname] &lt;String&gt; [-IPv4Type] &lt;String&gt; [-IPv4Addr] &lt;String&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;String&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;String&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4nameServers] &lt;Array&gt; [-IPv6nameServers] &lt;Array&gt; [-NtpServers] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt;[ [-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;][ [-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVApplianceNetworkConfig [-Device] &lt;String&gt; [-InterfaceName] &lt;String&gt; [-Hostname] &lt;String&gt; [-IPv4Type] &lt;String&gt; [-IPv4Addr] &lt;String&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;String&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;String&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4nameServers] &lt;Array&gt; [-IPv6nameServers] &lt;Array&gt; [-NtpServers] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt;[ [-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;][ [-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVApplianceNetworkConfig [-importFile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+Updates any or all configuration parameters for the primary network interface on the appliance. All parameters are  Current settings will be retained for any parameters NOT specified.
 
+### Parameters
+
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one HPOneView.Appliance.Connection object or Name property value.
+
+Default Value: ${Global:ConnectSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Device &lt;String&gt;<p>
+Name of the Ethernet device to be configured. Not applicable when configuring the primary Appliance network interface.  Ex. eth1, eth2
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -DomainName &lt;String&gt;<p>
+DNS domain name for the appliance: "my.com"
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>11</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Hostname &lt;String&gt;<p>
+Fully-qualified hostname for the appliance
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IPv4Addr &lt;String&gt;<p>
+"www.xxx.yyy.zzz" (leave blank for DHCP)
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>4</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IPv4Gateway &lt;String&gt;<p>
+"www.xxx.yyy.zzz" (leave blank for DHCP)
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>6</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IPv4Subnet &lt;String&gt;<p>
+"www.xxx.yyy.zzz" (leave blank for DHCP)
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>5</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IPv4Type &lt;String&gt;<p>
+"DHCP", "STATIC" or "UNCONFIGURE"
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IPv4nameServers &lt;Array&gt;<p>
+Aliases [-nameServers]
+Array of DNS servers: "www.xxx.yyy.zzz", "sss.ttt.uuu.vvv"
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>13</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IPv6Addr &lt;String&gt;<p>
+"ssss:tttt:uuuu:vvvv:wwww:xxxx:yyyy:zzzz" (leave blank for DHCP)
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>8</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IPv6Gateway &lt;String&gt;<p>
+"ssss:tttt:uuuu:vvvv:wwww:xxxx:yyyy:zzzz" (leave blank for DHCP)
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>10</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IPv6Subnet &lt;String&gt;<p>
+"ffff:ffff:ffff:ffff:0:0:0:0" (leave blank for DHCP)
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>9</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IPv6Type &lt;String&gt;<p>
+"DHCP", "STATIC" or "UNCONFIGURE"
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>7</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IPv6nameServers &lt;Array&gt;<p>
+Array of DNS servers: "fe80::200:f8ff:fe21:67cf", "fe80::200:f8ff:fe21:89cb"
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>14</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -InterfaceName &lt;String&gt;<p>
+Name that describes the usage of the interface. Valid values are Management or Deployment. Not applicable when configuring the primary Appliance network interface.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -NtpServers &lt;Array&gt;<p>
+This parameter is deprecated.  Please use the Set-HPOVApplianceDateTime Cmdlet.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>15</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -OverrideIPv4DhcpDns &lt;SwitchParameter&gt;<p>
+Aliases [-overrideDhcpDns]
+Switch to override DHCP provided DNS Servers
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -OverrideIPv6DhcpDns &lt;SwitchParameter&gt;<p>
+Switch to override DHCPv6 provided DNS Servers
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SearchDomains &lt;Array&gt;<p>
+Array of DNS search domains: "my.com", "other.com"
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>12</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -importFile &lt;Object&gt;<p>
+Aliases [-i, -import]
+ File containing JSON formatted input values for the appliance network configuration parameters.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**None.  You cannot pipe objects to this Cmdlet.**_
+<p> <p>### Return Values
+
+_**System.Management.Automation.PSCustomObject**_
+<p> Final Task status (for asynchronous appliance config).
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Set-HPOVApplianceNetworkConfig -hostname "appliance1.my.com" -ipv4Type "DHCP" -ipv6Type "UNCONFIGURE" -domainName "my.com"
+</pre><p>
+This example passes in updated values to set for the appliance networking configuration.
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> Set-HPOVApplianceNetworkConfig -importFile "c:\myNetworkInput.json" -ApplianceConnection $Connection1
+</pre><p>
+This example passes the name of an input file containing JSON formatted properties and values for the appliance network configuration.
+
+### Related Links
+
+* [Get-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceNetworkConfig)
+* [Get-HPOVApplianceDateTime] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceDateTime)
+* [Set-HPOVApplianceDateTime] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceDateTime)
+
+<div align=right><a href="#Top">Top</a></div>
+
+<a name="1.20"></a>
+### <u>HPE OneView 1.20 Library</u>
+<p>
+## Set-HPOVApplianceNetworkConfig
+<p>
+Updates the configuration parameters for the primary network interface on the appliance.
+### SYNTAX
+<p>
+<pre><code>Set-HPOVApplianceNetworkConfig[ [-hostname] &lt;hostname&gt;][ [-ipv4Type] &lt;ipv4Type&gt;][ [-ipv4Addr] &lt;ipv4Addr&gt;][ [-ipv4Subnet] &lt;ipv4Subnet&gt;][ [-ipv4Gateway] &lt;ipv4Gateway&gt;][ [-ipv6Type] &lt;ipv6Type&gt;][ [-ipv6Addr] &lt;ipv6Addr&gt;][ [-ipv6Subnet] &lt;ipv6Subnet&gt;][ [-ipv6Gateway] &lt;ipv6Gateway&gt;][ [-overrideIpv4DhcpDns] &lt;overrideIpv4DhcpDns&gt;][ [-overrideIpv6DhcpDns] &lt;overrideIpv6DhcpDns&gt;][ [-domainName] &lt;domainName&gt;][ [-searchDomains] &lt;searchDomains&gt;][ [-ipV4nameServers] &lt;ipV4nameServers&gt;][ [-ipV6nameServers] &lt;ipV6nameServers&gt;][ [-ntpServers] &lt;ntpServers&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVApplianceNetworkConfig [-device] &lt;device&gt; [-interfaceName] &lt;interfaceName&gt; [-hostname] &lt;hostname&gt;[ [-ipv4Type] &lt;ipv4Type&gt;][ [-ipv4Addr] &lt;ipv4Addr&gt;][ [-ipv4Subnet] &lt;ipv4Subnet&gt;][ [-ipv4Gateway] &lt;ipv4Gateway&gt;][ [-ipv6Type] &lt;ipv6Type&gt;][ [-ipv6Addr] &lt;ipv6Addr&gt;][ [-ipv6Subnet] &lt;ipv6Subnet&gt;][ [-ipv6Gateway] &lt;ipv6Gateway&gt;][ [-overrideIpv4DhcpDns] &lt;overrideIpv4DhcpDns&gt;][ [-overrideIpv6DhcpDns] &lt;overrideIpv6DhcpDns&gt;][ [-domainName] &lt;domainName&gt;][ [-searchDomains] &lt;searchDomains&gt;][ [-ipV4nameServers] &lt;ipV4nameServers&gt;][ [-ipV6nameServers] &lt;ipV6nameServers&gt;][ [-ntpServers] &lt;ntpServers&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVApplianceNetworkConfig [-importFile] &lt;importFile&gt; [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+Updates any or all configuration parameters for the primary network interface on the appliance. All parameters are optional.  Current settings will be retained for any parameters NOT specified.
+
+### Parameters
+
+-device &lt;device&gt;<p>
+Name of the Ethernet device to be configured. Not applicable when configuring the primary Appliance network interface.  Ex. eth1, eth2
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -interfaceName &lt;interfaceName&gt;<p>
+Name that describes the usage of the interface. Valid values are Management or Deployment. Not applicable when configuring the primary Appliance network interface.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -hostname &lt;hostname&gt;<p>
+Fully-qualified hostname for the appliance
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -ipv4Type &lt;ipv4Type&gt;<p>
+"DHCP", "STATIC" or "UNCONFIGURE"
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -ipv4Addr &lt;ipv4Addr&gt;<p>
+"www.xxx.yyy.zzz" (leave blank for DHCP)
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -ipv4Subnet &lt;ipv4Subnet&gt;<p>
+"www.xxx.yyy.zzz" (leave blank for DHCP)
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>4</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -ipv4Gateway &lt;ipv4Gateway&gt;<p>
+"www.xxx.yyy.zzz" (leave blank for DHCP)
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>5</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -ipv6Type &lt;ipv6Type&gt;<p>
+"DHCP", "STATIC" or "UNCONFIGURE"
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>6</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -ipv6Addr &lt;ipv6Addr&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>7</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -ipv6Subnet &lt;ipv6Subnet&gt;<p>
+"ffff:ffff:ffff:ffff:0:0:0:0" (leave blank for DHCP)
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>8</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -ipv6Gateway &lt;ipv6Gateway&gt;<p>
+"ssss:tttt:uuuu:vvvv:wwww:xxxx:yyyy:zzzz" (leave blank for DHCP)
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>9</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -overrideIpv4DhcpDns &lt;overrideIpv4DhcpDns&gt;<p>
+Aliases [-overrideDhcpDns]
+Switch to override DHCP provided DNS Servers
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -overrideIpv6DhcpDns &lt;overrideIpv6DhcpDns&gt;<p>
+Switch to override DHCPv6 provided DNS Servers
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -domainName &lt;domainName&gt;<p>
+DNS domain name for the appliance: "my.com"
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>10</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -searchDomains &lt;searchDomains&gt;<p>
+Array of DNS search domains: "my.com", "other.com"
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>11</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -ipV4nameServers &lt;ipV4nameServers&gt;<p>
+Aliases [-nameServers]
+Array of DNS servers: "www.xxx.yyy.zzz", "sss.ttt.uuu.vvv"
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>12</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -ipV6nameServers &lt;ipV6nameServers&gt;<p>
+Array of DNS servers: "fe80::200:f8ff:fe21:67cf", "fe80::200:f8ff:fe21:89cb"
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>13</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -ntpServers &lt;ntpServers&gt;<p>
+Array of NTP servers: "ntp.local.com", "backup.ntp.com"
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>14</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -importFile &lt;importFile&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**None.  You cannot pipe objects to this cmdlet.**_
+<p> <p>### Return Values
+
+_**System.Management.Automation.PSCustomObject**_
+<p> Final Task status (for asynchronous appliance config).
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Set-HPOVApplianceNetworkConfig -hostname "appliance1.my.com" -ipv4Type "DHCP" -ipv6Type "UNCONFIGURE" -domainName "my.com"
+</pre><p>
+This example passes in updated values to set for the appliance networking configuration.
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> Set-HPOVApplianceNetworkConfig -importFile "c:\myNetworkInput.json"
+</pre><p>
+This example passes the name of an input file containing JSON formatted properties and values for the appliance network configuration.
+
+### Related Links
+
+* [Get-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceNetworkConfig)
+
+<div align=right><a href="#Top">Top</a></div>
 

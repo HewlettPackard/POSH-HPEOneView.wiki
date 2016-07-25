@@ -1,5 +1,116 @@
 <a name="top"></a>
 #### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+<a name="2.00"></a>
+### <u>HPE OneView 2.00 Library</u>
+<p>
+## Wait-HPOVTaskStart
+<p>
+Wait for a task to start.
+### SYNTAX
+<p>
+<pre><code>Wait-HPOVTaskStart [-task] &lt;Object&gt; [-resourceName] &lt;String&gt; [-timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+Wait for the given task to "start" (get beyond validation phase) or timeout
 
+### Parameters
+
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -resourceName &lt;String&gt;<p>
+Specify the associated ResourceName to the task to display in the Write-Progress -activity parameter.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -task &lt;Object&gt;<p>
+Aliases [-taskuri]
+The uri or object of the task resource to wait for.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -timeout &lt;TimeSpan&gt;<p>
+The time or object to wait for the task to start.  Default is to wait for 20 minutes.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>$script:defaultTimeout</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+<p> Task async object.
+<p>### Return Values
+
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+<p> Task async object.
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> $Task = Add-HPOVServer MyiLO.domain.com Administrator password | Wait-HPOVTaskstart
+</pre><p>
+Add a new Server Device to the appliance, wait for the asyncronous task to enter Starting State, and save the task object.
+
+### Related Links
+
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
+
+<div align=right><a href="#Top">Top</a></div>
+
+<a name="1.20"></a>
+### <u>HPE OneView 1.20 Library</u>
+<p>
+## Wait-HPOVTaskStart
+<p>
+Wait for a task to start.
+### SYNTAX
+<p>
+<pre><code>Wait-HPOVTaskStart [-task] &lt;task&gt;[ [-timeout] &lt;timeout&gt;] [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+Wait for the given task to "start" (get beyond validation phase) or timeout
+
+### Parameters
+
+-task &lt;task&gt;<p>
+Aliases [-taskuri]
+The uri or object of the task resource to wait for.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -timeout &lt;timeout&gt;<p>
+The time or object to wait for the task to start.  Default is to wait for 20 minutes.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>$script:defaultTimeout</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**None.  You cannot pipe objects to this cmdlet.**_
+<p> <p>### Return Values
+
+_**System.Management.Automation.PSCustomObject**_
+<p> Task completion or error message.
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Wait-HPOVTaskstart /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
+</pre><p>
+Wait for task to start
+
+### Related Links
+
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+* [Get-HPOVTask] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
+
+<div align=right><a href="#Top">Top</a></div>
 

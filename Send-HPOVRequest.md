@@ -1,5 +1,217 @@
 <a name="top"></a>
 #### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+<a name="2.00"></a>
+### <u>HPE OneView 2.00 Library</u>
+<p>
+## Send-HPOVRequest
+<p>
+Sends a request to the management appliance
+### SYNTAX
+<p>
+<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-addHeader] &lt;Hashtable&gt; [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+Receives the request input, properly constructs and formats the request header and body and sends the request to the management appliance.  This is the main Cmdlet that interacts with the appliance.
 
+The message body can contain valid JSON data, with the correct URI and accepted HTTP method accepted by the target resource manager.  Please see the on-appliance Resource Model for more information (https://[appliance_IP]/help/cic/en/content/images/api/.)
+
+### Parameters
+
+-Hostname &lt;Object&gt;<p>
+The destination appliance to process the request.  When specifying a Value, it must match the HostName attribute of a valid HPOneView.Appliance.Connection object within the Global $ConnectedSessions variable.  If no match is found, or no HPOneView.Appliance.Connection objects exist, an error will be thrown.
+
+Default Value: All valid Appliance Connections within $Global:ConnectedSessions
+
+<table><tbody><tr><td>Aliases</td><td>Appliance, ApplianceConnection</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>${Global:ConnectedSessions}</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -addHeader &lt;Hashtable&gt;<p>
+If additional headers are needed/required than the defaults, include header names and values within a Hashtable.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance, ApplianceConnection</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>5</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -body &lt;Object&gt;<p>
+Body for the request.  Required if the method is POST or PUT.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance, ApplianceConnection</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -count &lt;Int32&gt;<p>
+For GETs on resource collections, this specifies the number of collection members to return.
+If not specified, all members of the collection are returned from this function.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance, ApplianceConnection</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>4</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -method &lt;String&gt;<p>
+The request HTTP Method.
+
+* "GET" (default) to get a resource from the appliance (read)
+* "POST" to create a new resource
+* "PUT" to modify a resource (write)
+* "PATCH" to modify a resource (write), with specific attributes set to values, other attributes should be set to $null.
+* "DELETE" to delete a resource
+
+<table><tbody><tr><td>Aliases</td><td>Appliance, ApplianceConnection</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>GET</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -start &lt;Int32&gt;<p>
+For GETs on resource collections, this specifies the starting index in the collection.
+If not specified, collection members starting from the beginning are returned.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance, ApplianceConnection</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -uri &lt;String&gt;<p>
+The uri that identifies the required resource on the appliance.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance, ApplianceConnection</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**None. You cannot pipe objects to this Cmdlet.**_
+<p> <p>### Return Values
+
+_**System.Management.Automation.PSCustomObject**_
+<p> Single object returned from appliance. If Async task, a Hashtable is returned with the following contents:
+ 
+     @{
+         uri = TaskUri;
+         category = "tasks";
+         type = "TaskResourceV2";
+         taskState = "New";
+         resource = @{};
+     }
+<p> _**System.Array**_
+<p> If collection of resources (.i.e. GET /rest/ethernet-networks)
+<p> _**System.Management.Automation.PSCustomObject**_
+<p> If no resources are found, a PsCustomObject is returned that contains:
+ 
+ 	@{
+ 		statusCode = [int]HTTP Status Code;
+ 		statusMessage = [string]HTTP Status Message;
+ 		lastCall = [string]URI;
+ 	}
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Send-HPOVRequest "/rest/enclosures"
+</pre><p>
+Returns all the enclosure objects managed by the appliance.
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> $e = Send-HPOVRequest "/rest/enclosures/SGH2X6J1" -Appliance MyAppliance.domain.com
+PS C:\> $e.name = "New Name"
+PS C:\> Send-HPOVRequest $e.uri "PUT" $e -Appliance MyAppliance.domain.com
+
+</pre><p>
+Updates the name of the enclosure object specified by the uri and Appliance Connection name.
+
+### Related Links
+
+* [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVmgmt)
+
+<div align=right><a href="#Top">Top</a></div>
+
+<a name="1.20"></a>
+### <u>HPE OneView 1.20 Library</u>
+<p>
+## Send-HPOVRequest
+<p>
+Sends a request to the management appliance
+### SYNTAX
+<p>
+<pre><code>Send-HPOVRequest [-uri] &lt;uri&gt;[ [-method] &lt;method&gt;][ [-body] &lt;body&gt;][ [-start] &lt;start&gt;][ [-count] &lt;count&gt;][ [-addHeader] &lt;addHeader&gt;] [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+Receives the request input, properly constructs and formats the request header and body and sends the request to the management appliance.  This is the main cmdlet that interacts with the appliance.
+
+The message body can contain valid JSON data, with the correct URI and accepted HTTP method accepted by the target resource manager.  Please see the on-appliance Resource Model for more information (https://[appliance_IP]/help/cic/en/content/images/api/.)
+
+### Parameters
+
+-uri &lt;uri&gt;<p>
+The uri that identifies the required resource on the appliance.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -method &lt;method&gt;<p>
+Optional. The request HTTP Method.
+
+• "GET" (default) to get a resource from the appliance (read)
+• "POST" to create a new resource
+• "PUT" to modify a resource (write)
+• "DELETE" to delete a resource
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>GET</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -body &lt;body&gt;<p>
+Optional. Body for the request.  Required if the method is POST or PUT.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -start &lt;start&gt;<p>
+Optional. For GETs on resource collections, this specifies the starting index in the collection.
+If not specified, collection members starting from the beginning are returned.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>4</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -count &lt;count&gt;<p>
+Optional. For GETs on resource collections, this specifies the number of collection members to return.
+If not specified, all members of the collection are returned from this function.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>5</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -addHeader &lt;addHeader&gt;<p>
+Optional. If additional headers are needed/required than the defaults, include header names and values within a Hashtable.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>6</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**None. You cannot pipe objects to this cmdlet.**_
+<p> <p>### Return Values
+
+_**System.Array**_
+<p> If collection of resources (.i.e. GET /rest/ethernet-networks)
+<p> _**System.Management.Automation.PSCustomObject**_
+<p> Single object returned from appliance
+ 
+     If Async task, a Hashtable is returned with the following contents:
+ 
+         @{
+             uri = TaskUri;
+             category = "tasks";
+             type = "TaskResourceV2";
+             taskState = "New";
+             resource = @{};
+         }
+<p> _**System.Management.Automation.PSCustomObject**_
+<p> If no resources are found, a PsCustomObject is returned that contains:
+ 
+         @{
+             statusCode = [int]HTTP Status Code;
+             statusMessage = [string]HTTP Status Message;
+             lastCall = [string]URI;
+         }
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Send-HPOVRequest "/rest/enclosures"
+</pre><p>
+Returns all the enclosure objects managed by the appliance.
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> $e = Send-HPOVRequest "/rest/enclosures/SGH2X6J1"
+PS C:\> $e.name = "New Name"
+PS C:\> Send-HPOVRequest $e.uri "PUT" $e
+
+</pre><p>
+Updates the name of the enclosure object specified by the uri.
+
+### Related Links
+
+* [Connect-HPOVmgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVmgmt)
+
+<div align=right><a href="#Top">Top</a></div>
 

@@ -1,3 +1,110 @@
 <a name="top"></a>
 #### <a href="#200">Library Version 2.00</a>
+<a name="2.00"></a>
+### <u>HPE OneView 2.00 Library</u>
+<p>
+## Get-HPOVServerProfileTemplate
+<p>
+Retrieve Server Profile Template resource(s).
+### SYNTAX
+<p>
+<pre><code>Get-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfileTemplate [-Name] &lt;String&gt;[ [-Export] &lt;SwitchParameter&gt;] [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfileTemplate [-Name] &lt;String&gt;[ [-Detailed] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+This Cmdlet will obtain a collection of Server Profile Template resources, or a specific Server Profile Template with the specified name. It returns all aspects of the Server Profile Template.
+    
+This will also provide the ability to export Server Profile Template objects to their own JSON encoded file.  All appliance unique properties (minus the Server Hardware Type, Enclosure Group, and Connection Network assignment) are removed.  Connection layout, assigned addresses, networks, bandwidth, BIOS, Boot Order, Firmware settings will all be retained.  Assigned Address types will change from Virtual to UserDefined in order to retain their assignment.
+
+### Parameters
+
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Detailed &lt;SwitchParameter&gt;<p>
+Displays detailed information about the Server Profile Template in tabular format
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Export &lt;SwitchParameter&gt;<p>
+Aliases [-x]
+Switch used to export Server Profile Template object to JSON encoded file.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Location &lt;String&gt;<p>
+Aliases [-save]
+Location where to save the Server Profile Template file.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Name &lt;String&gt;<p>
+The name of the specific Server Profile Template resource to retrieve.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**None**_
+<p> 
+ None
+ <p>### Return Values
+
+_**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
+<p> Single Server Profile Tempalte resource.
+<p> _**System.Collections.ArrayList &lt;HPOneView.ServerProfileTemplate&gt;**_
+<p> Multiple Server Profile Tempalte resources.
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> $templates = Get-HPOVServerProfileTemplate
+</pre><p>
+Return all the server profile  templates managed by the appliance.
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> Get-HPOVServerProfileTemplate -name 'Hypervisor Gen9 Compute Node Template'
+Name                                  Status Server Hardware Type Enclosure Group Affinity Server Profiles
+----                                  ------ -------------------- --------------- -------- ---------------
+Hypervisor Gen9 Compute Node Template OK     BL460c Gen9 1        Hypervisor EG 1 Bay      Node 1
+
+</pre><p>
+Return the server profile template resource with name 'Hypervisor Gen9 Compute Node Template'.
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> $profiletemplates = Get-HPOVServerProfileTemplate profile*
+</pre><p>
+Return server profile  template resources that match 'profile*'.
+
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
+PS C:\> Get-HPOVServerProfileTemplate -export -location c:\profiles
+</pre><p>
+Save all Server Profile Template objects to their own backup file to C:\profiles.
+
+ <pre> -------------------------- EXAMPLE 5 --------------------------<p>
+PS C:\> Get-HPOVServerProfileTemplate -name Profile1 -export -location c:\profiles
+</pre><p>
+Save Profile1 Server Profile  template object to its own backup file in C:\pro
+
+### Related Links
+
+* [New-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileTemplate)
+* [ConvertTo-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/ConvertTo-HPOVServerProfileTemplate)
+* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
+* [Add-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVServer)
+* [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
+* [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
+* [New-HPOVServerProfileAssign] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileAssign)
+* [Copy-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVProfile)
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+
+<div align=right><a href="#Top">Top</a></div>
 

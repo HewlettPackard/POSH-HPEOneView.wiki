@@ -1,5 +1,241 @@
 <a name="top"></a>
 #### <a href="#200">Library Version 2.00</a>
 #### <a href="#120">Library Version 1.20</a>
+<a name="2.00"></a>
+### <u>HPE OneView 2.00 Library</u>
+<p>
+## Get-HPOVTask
+<p>
+Retrieve Task resource(s).
+### SYNTAX
+<p>
+<pre><code>Get-HPOVTask [-TaskName] &lt;String&gt; [-Resource] &lt;Object&gt; [-State] &lt;String&gt; [-Count] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVTask [-TaskName] &lt;String&gt; [-ResourceCategory] &lt;String&gt; [-State] &lt;String&gt; [-Count] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+Obtain a collection of task resources which have the specified name and/or state.  The returned data will include the task name, owner, state and status.
 
+### Parameters
+
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Count &lt;Int32&gt;<p>
+Specify the maximum amount of task objects to return.  0 will return all found task objects.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Resource &lt;Object&gt;<p>
+Related resource Name, URI or Object to the task. To be used for filtering tasks specific to a resource object (i.e. Server Profile).
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -ResourceCategory &lt;String&gt;<p>
+Aliases [-Category]
+Specify the Resource Category to filter task results to.  Cannot be combined with Resource parameter.
+
+Some examples are:
+
+    * ethernet-networks
+    * fc-networks
+    * power-devices
+    * unmanaged-devices
+    * server-profiles
+    * server-hardware
+    * enclosures
+    * enclosure-groups
+    * interconnects
+    * logical-interconnects
+    * logical-interconnect-groups
+    * appliance
+    * firmware-drivers
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -State &lt;String&gt;<p>
+The state of the task resource a to be returned. May be one of the following strings:
+            
+	* Unknown
+	* New
+	* Running
+	* Suspended
+	* Terminated
+	* Killed
+	* Completed
+	* Error
+	* Warning
+	
+All states will match if omitted.  All tasks will be returned if both names and state are omitted.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -TaskName &lt;String&gt;<p>
+Aliases [-Name]
+The name of the task resource to be returned.  All names will match if omitted.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**System.String **_
+<p> Resource Name or URI
+<p> _**System.Management.Automation.PSCustomObject **_
+<p> Resource Object to retrieve task resources of.
+<p>### Return Values
+
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+<p> Single Task resource.
+<p> _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+<p> Multiple Task resources or formatted table list of tasks.
+<p> _**The matching task resources.**_
+<p> 
+ The matching task resources.
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> $tasks = Get-HPOVTask -state Error
+</pre><p>
+Return all the tasks with a taskState='Error'
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> Get-HPOVServerProfile "Server 1" | Get-HPOVTask -State Completed
+</pre><p>
+Return completed (successful) tasks associated with the 'Server 1' Server Profile.
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> Get-HPOVTask -count 10
+</pre><p>
+Display the 10 most recent tasks from the specified appliance connection.
+
+### Related Links
+
+* [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskAccepted)
+* [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+
+<div align=right><a href="#Top">Top</a></div>
+
+<a name="1.20"></a>
+### <u>HPE OneView 1.20 Library</u>
+<p>
+## Get-HPOVTask
+<p>
+Retrieve Task resource(s).
+### SYNTAX
+<p>
+<pre><code>Get-HPOVTask[ [-TaskName] &lt;TaskName&gt;][ [-Resource] &lt;Resource&gt;][ [-State] &lt;State&gt;][ [-Count] &lt;Count&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVTask[ [-TaskName] &lt;TaskName&gt;][ [-ResourceCategory] &lt;ResourceCategory&gt;][ [-State] &lt;State&gt;][ [-Count] &lt;Count&gt;][ [-List] &lt;List&gt;] [&lt;CommonParameters&gt;]</code></pre>
+### Detailed Description
+<p>
+Obtain a collection of task resources which have the specified name and/or state.  The returned data will include the task name, owner, state and status.
+
+### Parameters
+
+-TaskName &lt;TaskName&gt;<p>
+Aliases [-Name]
+The name of the task resource to be returned.  All names will match if omitted.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -Resource &lt;Resource&gt;<p>
+Related resource Name, URI or Object to the task. To be used for filtering tasks specific to a resource object (i.e. Server Profile).
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -ResourceCategory &lt;ResourceCategory&gt;<p>
+Aliases [-Category]
+Specify the Resource Category to filter task results to.  Cannot be combined with Resource parameter.
+
+Some examples are:
+
+    • ethernet-networks
+    • fc-networks
+    • power-devices
+    • unmanaged-devices
+    • server-profiles
+    • server-hardware
+    • enclosures
+    • enclosure-groups
+    • interconnects
+    • logical-interconnects
+    • logical-interconnect-groups
+    • appliance
+    • firmware-drivers
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -State &lt;State&gt;<p>
+The state of the task resource a to be returned. May be one of the following strings:
+    
+• Unknown
+• New
+• Running
+• Suspended
+• Terminated
+• Killed
+• Completed
+• Error
+• Warning
+
+All states will match if omitted.  All tasks will be returned if both names and state are omitted.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -Count &lt;Count&gt;<p>
+Specify the maximum amount of task objects to return.  0 will return all found task objects.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ -List &lt;List&gt;<p>
+Deprecated. Display task resources in a formatted table.
+
+<table><tbody><tr><td>Aliases</td><td></td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>### Input Types
+
+_**System.String **_
+<p> Resource Name or URI<p> _**System.Management.Automation.PSCustomObject **_
+<p> Resource Object to retrieve task resources of.<p>### Return Values
+
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+<p> Single Task resource.
+<p> _**System.Array**_
+<p> Multiple Task resources or formatted table list of tasks.
+<p> _**The matching task resources.**_
+<p> 
+ The matching task resources.
+<p>### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> $tasks = Get-HPOVTask -state Error
+</pre><p>
+Return all the tasks with a taskState='Error'
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> Get-HPOVProfile "Server 1" | Get-HPOVTask -State Completed
+</pre><p>
+Return completed (successful) tasks associated with the 'Server 1' Server Profile.
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> Get-HPOVTask -count 10
+</pre><p>
+Display the 10 most recent tasks.
+
+### Related Links
+
+* [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskAccepted)
+* [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+
+<div align=right><a href="#Top">Top</a></div>
 
