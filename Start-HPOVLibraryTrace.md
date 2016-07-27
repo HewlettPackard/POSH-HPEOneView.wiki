@@ -54,7 +54,7 @@ _**None.**_
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> Start-HPOVLibraryTrace C:\Temp
 </pre>
-Start a new library trace, which will create a file in the 'C:\Temp' directory.
+Start a new library trace, which will create a file in the `C:\Temp` directory.
 
 
 

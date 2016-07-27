@@ -67,7 +67,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- asynchronous task resource to monitor.
+ Asynchronous task resource to monitor.
 
 
 

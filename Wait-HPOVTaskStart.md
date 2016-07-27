@@ -67,7 +67,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $Task = Add-HPOVServer MyiLO.domain.com Administrator password | Wait-HPOVTaskstart
 </pre>
-Add a new Server Device to the appliance, wait for the asynchronous task to enter Starting State, and save the task object.
+Add a new Server Device to the appliance, wait for the Asynchronous task to enter Starting State, and save the task object.
 
 
 
