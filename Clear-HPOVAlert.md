@@ -33,8 +33,6 @@ _**None.**_
 
 _**None**_
  
- None
-
 
 
 ### Examples

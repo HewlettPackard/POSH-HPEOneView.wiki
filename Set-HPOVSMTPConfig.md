@@ -10,8 +10,8 @@ Configure appliance SMTP Reporting settings.
 
 ### SYNTAX
 <p>
-<pre><code>Set-HPOVSMTPConfig [-SmtpServer] &lt;String&gt; [-SmtpPort] &lt;Int32&gt; [-Password] &lt;String&gt;[ [-alertEmailEnabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVSMTPConfig [-SmtpServer] &lt;String&gt; [-SmtpPort] &lt;Int32&gt; [-Password] &lt;String&gt;[ [-alertEmailDisabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVSMTPConfig [-Server] &lt;String&gt; [-Port] &lt;Int32&gt; [-Password] &lt;Object&gt;[ [-AlertEmailEnabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVSMTPConfig [-Server] &lt;String&gt; [-Port] &lt;Int32&gt; [-Password] &lt;Object&gt;[ [-AlertEmailDisabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -22,7 +22,17 @@ Currently, HPE OneView does not support Secure SMTP, even though the TCP Port ca
 
 ### Parameters
 
--ApplianceConnection &lt;Object&gt;<p>
+-AlertEmailDisabled &lt;SwitchParameter&gt;<p>
+Disable SMTP Email Alerting.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -AlertEmailEnabled &lt;SwitchParameter&gt;<p>
+Enable SMTP Email Alerting
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
@@ -31,37 +41,27 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Password &lt;String&gt;<p>
-Provide an SMTP Password to authenticate to the SMTP Server.  This password will be sent in clear text to the SMTP server.
+ -Password &lt;Object&gt;<p>
+Provide an SMTP Password to authenticate to the SMTP Server.  Object can either be a String or SecureString value.  This password will be sent in clear text to the SMTP server.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Port &lt;Int32&gt;<p>
+Aliases [-SmtpPort]
+Provide an alternate TCP port number than the default SMTP port value 25/TCP.
+
+<table><tbody><tr><td>Aliases</td><td>SmtpPort</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>25</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SenderEmailAddress &lt;String&gt;<p>
 Specify the Sender Email Address for the appliance.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -SmtpPort &lt;Int32&gt;<p>
-Aliases [-port]
-Provide an alternate TCP port number than the default SMTP port value 25/TCP.
-
-<table><tbody><tr><td>Aliases</td><td>port</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>25</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -SmtpServer &lt;String&gt;<p>
-Aliases [-server]
+ -Server &lt;String&gt;<p>
+Aliases [-SmtpServer]
 Specify the SMTP Relay Server if DNS does not contain a valid DNS MX record for the sender email address domain name.
 
-<table><tbody><tr><td>Aliases</td><td>server</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -alertEmailDisabled &lt;SwitchParameter&gt;<p>
-Disable SMTP Email Alerting.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -alertEmailEnabled &lt;SwitchParameter&gt;<p>
-Enable SMTP Email Alerting
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>SmtpServer</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 

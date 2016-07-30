@@ -18,6 +18,10 @@ Retrieve available SPP Baseline information.
 <p>
 Retrieves the list of SPPs that have been uploaded to the appliance, and their detail.  You can examine the included components and their versions reported by the baseline.
 
+Please note that any file name that contains the . (period, CHAR46) character will be replaced with _ (underscore, CHAR95).
+
+Example: My.Spp.To.Upload.201605.iso will become My_Spp_To_Upload_201605.iso.
+
 
 ### Parameters
 

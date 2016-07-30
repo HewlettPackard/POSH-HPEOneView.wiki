@@ -10,7 +10,7 @@ Add SMTP Email Alert Filter
 
 ### SYNTAX
 <p>
-<pre><code>Add-HPOVSmtpAlertEmailFilter [-filter] &lt;String&gt; [-Emails] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVSmtpAlertEmailFilter[ [-Filter] &lt;String&gt;] [-Emails] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -33,14 +33,14 @@ Destination EMail address(es).
 
 <table><tbody><tr><td>Aliases</td><td>recipients</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -filter &lt;String&gt;<p>
+ -Filter &lt;String&gt;<p>
 Aliases [-query]
 
 REST API filter specifying the resource category, URI, name, and severity.  
 	
 Example:  CPU status:'warning' or status:'critical'
 
-<table><tbody><tr><td>Aliases</td><td>query</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>query</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -54,9 +54,8 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 
 ### Return Values
 
-_**System.Management.Automation.PSCustomObject**_
- If successful, returns a resource.
-
+_**HPOneview.Appliace.TaskResource [System.Management.Automation.PSCustomObject]**_
+ Returns Asynchronous task to monitor.
 
 
 ### Examples

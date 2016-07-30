@@ -63,8 +63,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  _**Async Task(s) to monitor storage pool import.**_
  
- Async Task(s) to monitor storage pool import.
-
 
 
 ### Examples

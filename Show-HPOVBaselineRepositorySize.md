@@ -5,7 +5,7 @@
 
 ## Show-HPOVBaselineRepositorySize
 <p>
-Report the current Baseline repository utilization.
+View appliance basline repository size.
 
 ### SYNTAX
 <p>
@@ -13,7 +13,7 @@ Report the current Baseline repository utilization.
 
 ### Detailed Description
 <p>
-Use this Cmdlet to report the allocated and consumed repository size currently set within an HPE OneView appliance.  This Cmdlet will only report the total and remaining size of the repository.  To get Baseline information, use the Get-HPOVBaseline Cmdlet.
+This Cmdlet will display the applinace baseline repository size
 
 
 ### Parameters
@@ -23,7 +23,7 @@ Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectSessions} | ? Default
+Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -33,42 +33,29 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**one. You cannot pipe objects to this cmdlet.**_
- 
- one. You cannot pipe objects to this cmdlet.
+_**None. You cannot pipe objects to this cmdlet.**_
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.BaselineRepository [System.Management.Automation.PSCustomObject]**_
- The appliance repository information.
-
- _**System.Collections.ArrayList &lt;HPOneView.Appliance.BaselineRepository&gt;**_
- Collection of multiple appliances repository information.
-
+ Appliance baseline repository capacity object.
 
 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Add-HPOVBaseline "C:\Users\me\Documents\SPP2012060B.2012_0525.1.iso"
+PS C:\> Show-HPOVBaselineRepositorySize
 </pre>
-Upload SPP ISO to the default connected appliance.
-
-
- <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> GCI C:\Dir1\baseline1.iso,C:\dir2\baseline2.iso | Add-HPOVBaseline
-</pre>
-"Get the baselines from the specified directory, pass them as System.IO.FileSystemInfo va the pipeline, and upload to the default connected appliance.
+Show the appliance baseline repository size.
 
 
 
 ### Related Links
 
-* [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVBaseline)
 * [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBaseline)
-* [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restore-HPOVCustomBaseline)
+* [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVBaseline)
 * [Remove-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVBaseline)
 
 
