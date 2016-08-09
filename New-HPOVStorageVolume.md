@@ -11,7 +11,7 @@ Create a Storage Volume resource.
 ### SYNTAX
 <p>
 <pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt; [-StoragePool] &lt;Object&gt; [-Capacity] &lt;Int64&gt; [-Description] &lt;String&gt; [-SnapshotStoragePool] &lt;Object&gt; [-StorageSystem] &lt;Object&gt;[ [-Full] &lt;SwitchParameter&gt;][ [-Shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVStorageVolume [-VolumeTemplate] &lt;Object&gt; [-Capacity] &lt;Int64&gt;[ [-Shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt; [-VolumeTemplate] &lt;Object&gt; [-Capacity] &lt;Int64&gt;[ [-Shared] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>

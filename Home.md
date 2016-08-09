@@ -46,6 +46,20 @@ There are 5 primary CMDLETs to interact with the HPE OneView appliance:
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Set-HPOVResource</a>
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Remove-HPOVResource</a>
 
+### Silent installation of library
+The installer technology used is provided from InnoSetup.  Included within the `2.00.604.0` release (older installers do not support full silent installation, as the installer will default to `JustMe`), a new directory called Unattended with sample INF files are provided.  The only custom key option supported within the Unattended INF answer file is `Users`.
+
+**Table 3. Supported `Users` Key value in Unattended INFF Answer File**
+
+Value | Definition | Installation Directory
+---------------------|-----|----
+0 | Install to `JustMe` |  `%UserProfile%\Documents\WindowsPowerShell\Modules`
+1 | Install to `AllUsers` |  `%WinDir%\System32\WindowsPowerShell\v1\Modules`
+
+To execute a silent installation, use the following command line parameters:
+
+`HPOneView PowerShell Library.exe /loadinf="{Unattend_File}.inf" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART`
+
 ## How to start using the 1.20 or older library
 The `Connect-HPOVMgmt` CMDLET will authenticate you to the requested appliance. From there, a variable `$ciMgmtSessionId` (Type `[PSCustomObject]`) is created in your PowerShell runtime environment that other CMDLETs will use.  This object contains a property called `sessionId` which contains the authenticated users REST API session token that the internal `RestClient` function uses to add the required `auth` HTTP header.
 
