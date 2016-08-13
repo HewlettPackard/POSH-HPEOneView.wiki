@@ -10,9 +10,9 @@ Update Appliance Date/Time Configuration.
 
 ### SYNTAX
 <p>
-<pre><code>Set-HPOVApplianceNetworkConfig [-Hostname] &lt;String&gt; [-IPv4Type] &lt;String&gt; [-IPv4Addr] &lt;String&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;String&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;String&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4nameServers] &lt;Array&gt; [-IPv6nameServers] &lt;Array&gt; [-NtpServers] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt;[ [-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;][ [-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVApplianceNetworkConfig [-Device] &lt;String&gt; [-InterfaceName] &lt;String&gt; [-Hostname] &lt;String&gt; [-IPv4Type] &lt;String&gt; [-IPv4Addr] &lt;String&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;String&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;String&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4nameServers] &lt;Array&gt; [-IPv6nameServers] &lt;Array&gt; [-NtpServers] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt;[ [-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;][ [-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVApplianceNetworkConfig [-importFile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceNetworkConfig [-Hostname] &lt;String&gt; [-IPv4Type] &lt;String&gt; [-IPv4Addr] &lt;String&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;String&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;String&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4nameServers] &lt;Array&gt; [-IPv6nameServers] &lt;Array&gt; [-NtpServers] &lt;Array&gt;[ [-ApplianceConnection] &lt;Object&gt;][ [-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;][ [-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVApplianceNetworkConfig [-Device] &lt;String&gt; [-InterfaceName] &lt;String&gt; [-Hostname] &lt;String&gt; [-IPv4Type] &lt;String&gt; [-IPv4Addr] &lt;String&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;String&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;String&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4nameServers] &lt;Array&gt; [-IPv6nameServers] &lt;Array&gt; [-NtpServers] &lt;Array&gt;[ [-ApplianceConnection] &lt;Object&gt;][ [-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;][ [-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVApplianceNetworkConfig [-importFile] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -28,7 +28,7 @@ Specify one HPOneView.Appliance.Connection object or Name property value.
 
 Default Value: ${Global:ConnectSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Device &lt;String&gt;<p>
 Name of the Ethernet device to be configured. Not applicable when configuring the primary Appliance network interface.  Ex. eth1, eth2
