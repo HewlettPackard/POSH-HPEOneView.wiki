@@ -10,7 +10,7 @@ Retrieve EULA status.
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVEulaStatus [-Appliance] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVEulaStatus [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -19,7 +19,7 @@ Determine if the EULA for the specified appliance needs to be accepted.  This is
 
 ### Parameters
 
--Appliance &lt;String&gt;<p>
+-Appliance &lt;Object&gt;<p>
 The FQDN or IP Address of an HPE OneView appliance must be provided.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

@@ -461,7 +461,7 @@ Create a new Server Profile template with 6 Connections, 4 Ethernet (including N
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> $profileName = 'SQL DB Cluster Node Template v1.0'
+PS C:\> $profileName = "SQL DB Cluster Node Template v1.0"
 PS C:\> $bl660SHT = Get-HPOVServerHardwareTypes -name "BL660c Gen9 1"
 PS C:\> #display the BL660 Gen9 BIOS Settings
 PS C:\> $bl660SHT.biosSettings
@@ -469,15 +469,13 @@ PS C:\> #Set HP Power Profile (ID 210) to Maximum Performance and HP Power Regul
 PS C:\> $bl660bios = @(@{id=210;value=3},@{id=140;value=3})
 PS C:\> $enclosuregroup = Get-HPOVEnclosureGroup "Production EG1"
 PS C:\> $con1 = Get-HPOVNetwork "Net 41-A" | New-HPOVServerProfileConnection -connectionId 1
-PS C:\> $con2 = Get-HPOVNetwork "Net 41-B" | New-HPOVServerProfileConnection -connectionId 2
-PS C:\> $con3 = Get-HPOVNetwork "fabric a" | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
+PS C:\>$con2 = Get-HPOVNetwork "Net 41-B" | New-HPOVServerProfileConnection -connectionId 2
+PS C:\> $con3 = Get-HPOVNetwork "fabric a" | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn"21:11:00:02:AC:00:72:03" -LUN 0
 PS C:\> $con4 = Get-HPOVNetwork "fabric b" | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
-PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'My Local Disk' -RAID RAID1 -NumberofDrives 2 -DiskType SasSsd 
-PS C:\> $volume1 = Get-HPOVStorageVolume SharedVolume1 -ApplianceConnection 'MyAppliance.domain.com' | New-HPOVServerProfileAttachVolume
+PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk -Name "My Local Disk" -RAID RAID1 -NumberofDrives 2 -DiskType SasSsd 
+PS C:\> $volume1 = Get-HPOVStorageVolume SharedVolume1 | New-HPOVServerProfileAttachVolume
 PS C:\> $params = @{
 >>    name                = $profileName;
->>    assignmentType      = "server"
->>    server              = $server;
 >>    connections         = $con1, $con2, $con3, $con4;
 >>    bios                = $true;
 >>    biossettings        = $bl660bios
@@ -490,35 +488,12 @@ PS C:\> $params = @{
 >>    Initialize          = $True;
 >>    LogicalDisk         = $LogicalDisk;
 >>    SANStorage          = $True;
->>    Ostype              = 'Win2k12';
->>    StorageVolume       = $volume1;
->>    ApplianceConnection = 'MyAppliance.domain.com'
+>>    HostOsType          = "Win2k12";
+>>    StorageVolume       =$volume1
 >> }
 >>    
-PS C:\> New-HPOVServerProfileTemplate @params | Wait-HPOVTaskComplete
-    
-</pre>
+PS C:\> New-HPOVServerProfileTemplate @params | Wait-HPOVTaskComplete</pre>
 Create a BL Gen9 UEFI Server Profile template with Ethernet and FC connections, local storage, SAN Storage and BIOS Settings, then pipe to Wait-HPOVTaskComplete.
-
-
- <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> New-HPOVServerProfileTemplate -import -file C:\profiles\ServerProfile1.json
-</pre>
-Basic Server Profile Template import.
-
-
- <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> (Get-Content C:\profiles\ServerProfileTemplate1.json) -join "`n" | New-HPOVServerProfileTemplate -import
-</pre>
-Read the contents from ServerProfileTemplate1.json, join each line into a single object, and pipe to New-HPOVServerProfileTemplate to import.
-
-
- <pre> -------------------------- EXAMPLE 7 --------------------------<p>
-PS C:\> $jsonProfiles = Get-ChildItem C:\profiles\*.json
-PS C:\> $jsonProfiles | foreach-object { New-HPOVServerProfileTemplate -import -file $_.fullname }
-    
-</pre>
-Retrieve list of all JSON files in C:\profiles, then pass each file and its full path to New-HPOVServerProfileTemplate.
 
 
 

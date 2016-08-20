@@ -33,7 +33,7 @@ Default is determined by examinig registry at HKCU\Software\Hewlett-Packard\HPOn
  -Hostname &lt;String&gt;<p>
 Aliases [-appliance]
 
-The hostname or IP address of the appliance.
+The hostname or IP address of the appliance.  When attempting to use an IPv6 Address, it must be encapsulated with the left backet '[' and the right backet ']'.  Example: [fde4:8dba:82e1::1] 
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -97,19 +97,39 @@ _**HPOneView.Appliance.Connection**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Connect-HPOVMgmt -appliance myappliance.domain.com
+PS C:\> Connect-HPOVMgmt -appliance myappliance.domain.com -UserName Administrator -Password MyPassword
+
+ConnectionID Name                   UserName      AuthLoginDomain Default Connection
+------------ ----                   --------      --------------- ------------------
+1            myappliance.domain.com Administrator LOCAL           True</pre>
+Connect to a specific appliance FQDN.
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> Connect-HPOVMgmt -Hostname myappliance.domain.com:11223 -Username Administrator -Password MyPassword
+</pre>
+Connect to a specific appliance, where the target TCP port isn't the default.
+
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> $MyPassword = Read-Host 'Password' -AsSecureString -Force
+PS C:\> Connect-HPOVMgmt -Hostname myappliance.domain.com -Username Administrator -Password $MyPassword 
+
 ConnectionID Name                   UserName      AuthLoginDomain
 ------------ ----                   --------      ---------------
 1            myappliance.domain.com Administrator LOCAL
 
 </pre>
-Connect to a specific appliance FQDN.  The user will be prompted for authentication provider, user name and password.
+Connect to a specific appliance FQDN, providing a SecureString object for the -Password parameter.
 
 
- <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Connect-HPOVMgmt -appliance myappliance.domain.com:11223
-</pre>
-Connect to a specific appliance, where the target TCP port isn't the default.  The user will be prompted for authentication provider, user name and password.
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
+PS C:\> Connect-HPOVMgmt -Hostname [fde4:8dba:82e1::1] -Username Administrator -Password MyPassword
+
+ConnectionID Name                UserName      AuthLoginDomain Default Connection
+------------ ----                --------      --------------- ------------------
+1            [fde4:8dba:82e1::1] Administrator LOCAL           True</pre>
+Connect to a specific appliance, using it's IPv6 Address (DHCPv6 or Static).
 
 
 
