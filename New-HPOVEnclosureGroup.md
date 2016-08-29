@@ -11,7 +11,7 @@ Create an Enclosure Group.
 ### SYNTAX
 <p>
 <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-PowerRedundantMode] &lt;String&gt; [-ConfigurationScript] &lt;String&gt;[ [-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [-LigPrefix] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [-PowerRedundantMode] &lt;String&gt; [-ConfigurationScript] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt;[ [-LogicalInterconnectGroupMapping] &lt;Object&gt;] [-PowerRedundantMode] &lt;String&gt; [-ConfigurationScript] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVEnclosureGroup [-ImportFile] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
@@ -65,7 +65,9 @@ PS C:\> $MyLig1 = Get-HPOVLogicalInterconnectGroup MyLig1
 PS C:\> $OtherLIG = Get-HPOVLogicalInterconnectGroup OtherLIG
 PS C:\> $LogicalInterConnectGroupMapping = @{ 1 = $MyLig1; 2 = $MyLig1; 5 = $OtherLIG; 6 = $OtherLIG"
 
-<table><tbody><tr><td>Aliases</td><td>logicalInterconnectGroupUri, logicalInterconnectGroup</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+Omit this parameter to create an Enclosure Group without a Logical Interconnect Group (necessary for non-HPE Virtual Connect or HPE B22 Fabric Extender environments.
+
+<table><tbody><tr><td>Aliases</td><td>logicalInterconnectGroupUri, logicalInterconnectGroup</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
 A name for the new enclosure group.
