@@ -94,6 +94,7 @@ Others have contributed example scripts to further automate management within th
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Automate-Appliance-Backup" target="_blank"> Automate Appliance Backup</a>
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Creator" target="_blank"> Create OV Resources</a>
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Creator-iLO" target="_blank"> Configure iLO settings from OneView</a>
+* <a href="https://github.com/HewlettPackard/POSH-HPOneView/releases/tag/HPSIMtoOV" target="_blank"> HPSIM to HPE OneView Tool</a>
 
 ***
 <div align=right><a href="#Top">Top</a></div>
