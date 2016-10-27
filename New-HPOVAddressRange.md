@@ -1,7 +1,7 @@
-<a name="top"></a>
-#### <a href="#2.00">Library Version 2.00</a>
-#### <a href="#1.20">Library Version 1.20</a>
-<a name="2.00"></a>
+ï»¿<a name="top"></a>
+ #### <a href="#2.00">Library Version 2.00</a>
+ #### <a href="#1.20">Library Version 1.20</a>
+ <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
 
 ## New-HPOVAddressRange
@@ -113,8 +113,7 @@ Create a new VWWN Address Pool Range with the custom addresses, for the MyApplia
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-
-<a name="1.20"></a>
+ <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
 ## New-HPOVAddressRange
@@ -136,17 +135,17 @@ If you specify a Custom Range Type, you must specify a range of addresses no sma
 
 Custom Address Ranges must adhere to the following format rules:
 
-    • The MAC Address must be IEEE Compliant, and the format must be XH:XX:XX:XX:XX:XX,
+    â€¢ The MAC Address must be IEEE Compliant, and the format must be XH:XX:XX:XX:XX:XX,
       where H must be 0, 2, 4, 6, 8, A, C or E.
 
       Example:  12:22:33:44:55:00
 
-    • The WWN Address must be IEEE compliant, and the format must be 10:00:XH:XX:XX:XX:XX:XX,
+    â€¢ The WWN Address must be IEEE compliant, and the format must be 10:00:XH:XX:XX:XX:XX:XX,
       where H must be 0, 2, 4, 6, 8, A, C or E.
 
       Example:  10:00:6C:9F:06:B0:00:00
 
-    • The Serial Number addresses must start with VCU, and cannot contain more than 10 characters total.
+    â€¢ The Serial Number addresses must start with VCU, and cannot contain more than 10 characters total.
 
       Example:  VCU1234567
 
@@ -156,17 +155,17 @@ Custom Address Ranges must adhere to the following format rules:
 -PoolType &lt;PoolType&gt;<p>
 Specify the Pool Type the new Range will be assinged to.  Accepted values are:
 
-    • VMAC
-    • VWWN
-    • VSN
+    â€¢ VMAC
+    â€¢ VWWN
+    â€¢ VSN
 
 <table><tbody><tr><td>Aliases</td><td>None.</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
 
  -RangeType &lt;RangeType&gt;<p>
 The type of Address Range to create.  Accepted values are:
 
-    • Generated
-    • Custom
+    â€¢ Generated
+    â€¢ Custom
 
 <table><tbody><tr><td>Aliases</td><td>None.</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>Generated</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
 
@@ -247,4 +246,3 @@ Create a new VMAC Address Pool Range with the custom addresses, and the returned
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-

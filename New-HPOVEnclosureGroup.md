@@ -1,7 +1,234 @@
-<a name="top"></a>
-#### <a href="#2.00">Library Version 2.00</a>
-#### <a href="#1.20">Library Version 1.20</a>
-<a name="2.00"></a>
+﻿<a name="top"></a>
+ #### <a href="#3.00">Library Version 3.00</a>
+ #### <a href="#2.00">Library Version 2.00</a>
+ #### <a href="#1.20">Library Version 1.20</a>
+ <a name="3.00"></a>
+### <u>HPE OneView 3.00 Library</u>
+
+## New-HPOVEnclosureGroup
+<p>
+Create an Enclosure Group.
+
+### SYNTAX
+<p>
+<pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-ConfigurationScript] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt;[ [-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-ConfigurationScript] &lt;String&gt;] [-LigPrefix] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [-EnclosureCount] &lt;Int32&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-IPv4AddressType] &lt;String&gt;] [-AddressPool] &lt;Object&gt;[ [-DeploymentNetworkType] &lt;String&gt;][ [-DeploymentNetwork] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-ImportFile] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
+### Detailed Description
+<p>
+Create a new Enclosure Group.  An existing Logical Interconnect Group must be created prior to creating an Enclosure Group.
+
+
+### Parameters
+
+-AddressPool &lt;Object&gt;<p>
+The IPv4 Address Pool object from Get-HPOVAddressPoolSubnet.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+
+Default Value: ${Global:ConnectSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -ConfigurationScript &lt;String&gt;<p>
+An Onboard Administrator CLI Script.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -DeploymentNetwork &lt;Object&gt;<p>
+The Ethernet Network with the purpose property set to Management.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -DeploymentNetworkType &lt;String&gt;<p>
+Specify the Synergy Image Stream deployment network type.  Allowed values:
+
+* Internal - Deployment network is an internal, managed by the Frame links.
+* External - Deployment network is connected to an External management switch.
+* None - No deployment network will be configured.
+
+Default: None
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>None</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -DiscoverFromEnclosure &lt;SwitchParameter&gt;<p>
+Use this parameter for the appliance to create an Enclosure Group and associated Logical Interconnect Group by 'discovering' the Enclosure and support interconnects.  The target Enclosure must not already be claimed by another external manager (i.e. HPE OneView), as the API will reject the request.
+
+No Uplink Sets will be created. They will need to be added using the New-HPOVUplinkSet Cmdlet once the Logical Interconnect Group resource has been created.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -EnclosureCount &lt;Int32&gt;<p>
+Specify the number of Synergy Frames will participate within the Enclosure Group.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>1</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IPv4AddressType &lt;String&gt;<p>
+Use to specify how the IPv4 Addresses will be assigned to Synergy resources management interface(s).  Allowed values:
+
+* External -  The IPv4 address is managed externally. 
+* DHCP -  The IPv4 address is assigned using DHCP. 
+* AddressPool - The IPv4 address is assigned from a pool of IP addresses specified by the AddressPool parameter. 
+
+Default: DHCP
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>DHCP</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -ImportFile &lt;String&gt;<p>
+Provide the full path and file name of the JSON file.
+
+<table><tbody><tr><td>Aliases</td><td>i, import</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -LigPrefix &lt;String&gt;<p>
+If specified, the Logical Interconnect Group that is created will be used in the '{LigPrefix} Logical Interconnect Group'.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -LogicalInterconnectGroupMapping &lt;Object&gt;<p>
+Aliases [-logicalInterconnectGroupUri, -logicalInterConnectGroup]
+
+An Enclosure Group can reference multiple Logical Interconnect Groups, once per Interconnect Bay.  If a Single Logical Interconnect Group object is provided (either via parameter variable or via Pipeline), the Logical Interconnect Group objects Logical Interconnect Bay configuration will be used.
+
+To specify a specific C-Class Logical Interconnect Group(s) for one or more Interconnect Bays, use a Hashtable, with the Bay ID as the Key, and Logical Interconnect Group Name, URI or Object as the Value.  Example:
+
+PS C:\> $LogicalInterConnectGroupMapping = @{ 1 = "MyLIg1"; 2 = "MyLig1"; 5 = "OtherLIG"; 6 = "OtherLIG"}
+
+PS C:\> $MyLig1 = Get-HPOVLogicalInterconnectGroup -Name MyLig1
+PS C:\> $OtherLIG = Get-HPOVLogicalInterconnectGroup OtherLIG
+PS C:\> $LogicalInterConnectGroupMapping = @{ 1 = $MyLig1; 2 = $MyLig1; 5 = $OtherLIG; 6 = $OtherLIG"
+
+When attempting to define a Syenrgy-based Enclosure Group, either an Array or Hashtable is allowed.  If an Array of Logical Interconnect Groups are provided, the Cmdlet will determine the Interconnect placement automatically. Example:
+
+PS C:\> $MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
+PS C:\> $LogicalInterConnectGroupMapping = $MySynergyLig1
+#or
+PS C:\>$MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
+PS C:\>$MySynergyLig2 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig2
+PS C:\> $LogicalInterConnectGroupMapping = $MySynergyLig1,$MySynergyLig2
+
+
+Do know that SAS and VC FC LIGs are bound to a single frame, and will not reference other Frames if FrameCount is greater than 1.
+
+Use a Hashtable to bind specific LIGs to specific Frames.  The Interconnect placement will be determined automatically based on either the Hashtable Key name "Frame#" (where # is the numerical value of the Frame) or Enclosure Index value (depending if a SAS or Synergy VC FC LIG).  Example:
+
+PS C:\>$3FrameVCLIG = Get-HPOVLogicalInterconnectGroup -Name "My MultiFrame Synergy LIG 1"
+PS C:\>$SasLIG = Get-HPOVLogicalInterconnectGroup -Name "My Synergy Sas LIG 1"
+PS C:\>$LogicalInterconnectGroupMapping = @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG }
+
+<table><tbody><tr><td>Aliases</td><td>logicalInterconnectGroupUri, logicalInterconnectGroup</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Name &lt;String&gt;<p>
+A name for the new enclosure group.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -OAAddress &lt;String&gt;<p>
+Provide the Onboard Administrator IP Address or FQDN.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Password &lt;String&gt;<p>
+Provide an Onboard Administrator administrator password.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -PowerRedundantMode &lt;String&gt;<p>
+The Power Redundancy Mode to set when an Enclosure is added to the appliance.
+
+Allowed Values:
+
+* RedundantPowerFeed - Provides N+N Power Redundancy Configuration
+* RedundantPowerSupply - Provided N+1 Power Redundancy Configuration
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>RedundantPowerFeed</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Username &lt;String&gt;<p>
+Provide an Onboard Administrator administrator account.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
+
+_**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+ Single Logical Interconnect Group resource object
+
+
+### Return Values
+
+_**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+ The newly created enclosure group resource
+
+
+
+### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> $mylig = Get-HPOVLogicalInterconnectGroup -name "myLogicalInterconnectGroup"
+PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -logicalInterConnectGroup $mylig
+
+</pre>
+Get the "myLogicalInterconnectGroup" object and pass it to create the "MyGroup" Enclosure Group.
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> $Prodlig = Get-HPOVLogicalInterconnectGroup -name "Production LIG"
+PS C:\> $DMZlig = Get-HPOVLogicalInterconnectGroup -name "DMZ LIG"
+PS C:\> $ConfigurationScript = '#Configure Insight Remote Support CentralConnect
+>>  ENABLE REMOTE_SUPPORT IRS 80.80.1.14 7906'
+PS C:\> New-HPOVEnclosureGroup -name "Production Enclosure Group 1" -LogicalInterconnectGroupMapping @{1 = $Prodlig; 2 = $Prodlig; 5 = $DMZlig; 6 = $DMZlig} -ConfigurationScript $ConfigurationScript
+
+</pre>
+Get two different Logical Interconnect Groups, define an OA Configuration Script, then assign the LIGs to the specific Interconnect Bays for appliance 'MyAppliance1.domain.com'.
+
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -DiscoverFromEnclosure -OAAddress MyOAIP.domain.com -Username Administrator -Password MyPassword
+</pre>
+Connect to the provided Onboard Administrator, detect the Interconnect Bay population to then create both a Logical Interconnect Group and associate it with the Enclosure Group being requested.
+
+
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
+PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -DiscoverFromEnclosure -OAAddress MyOAIP.domain.com -Username Administrator -Password MyPassword -LigPrefix 'My LIG Policy'
+</pre>
+Connect to the provided Onboard Administrator, detect the Interconnect Bay population to then create both a Logical Interconnect Group ('My LIG Policy') and associate it with the Enclosure Group being requested.
+
+
+ <pre> -------------------------- EXAMPLE 5 --------------------------<p>
+PS C:\> $MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
+PS C:\> New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping $MySynergyLig1 -EnclosureCount 3 -IPv4AddressType DHCP
+</pre>
+Create a 3-Frame Synergy Enclosure Group using a single Logical Interconnect Group.
+
+
+ <pre> -------------------------- EXAMPLE 6 --------------------------<p>
+PS C:\> $MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
+PS C:\> New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG } -EnclosureCount 3 -IPv4AddressType DHCP
+</pre>
+Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Groups specific to each Frame.
+
+
+
+### Related Links
+
+* [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup)
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup)
+* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
+
+
+***
+<div align=right><a href="#Top">Top</a></div>
+ <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
 
 ## New-HPOVEnclosureGroup
@@ -160,8 +387,7 @@ Connect to the provided Onboard Administrator, detect the Interconnect Bay popul
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-
-<a name="1.20"></a>
+ <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
 ## New-HPOVEnclosureGroup
@@ -242,4 +468,3 @@ Get the "myLogicalInterconnectGroup" object and pass it to create the "MyGroup" 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-

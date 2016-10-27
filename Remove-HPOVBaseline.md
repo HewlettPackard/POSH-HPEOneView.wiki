@@ -1,6 +1,92 @@
-<a name="top"></a>
-#### <a href="#2.00">Library Version 2.00</a>
-<a name="2.00"></a>
+﻿<a name="top"></a>
+ #### <a href="#3.00">Library Version 3.00</a>
+ #### <a href="#2.00">Library Version 2.00</a>
+ <a name="3.00"></a>
+### <u>HPE OneView 3.00 Library</u>
+
+## Remove-HPOVBaseline
+<p>
+Delete a Baseline from an appliance repository.
+
+### SYNTAX
+<p>
+<pre><code>Remove-HPOVBaseline [-Baseline] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
+### Detailed Description
+<p>
+This Cmdlet provides the ability to remove one or more SPP Baselines from one or more appliances.
+
+
+### Parameters
+
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Baseline &lt;Object&gt;<p>
+Aliases [-b]
+The SPP Baseline resource Name or Object.  Can be accepted via pipeline input.
+
+<table><tbody><tr><td>Aliases</td><td>b</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Confirm &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -WhatIf &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
+
+_**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
+ Source HPE OneView Baseline from Get-HPOVBaseline
+
+
+
+### Return Values
+
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ The progress of uploading the file to the appliance, and in-progress or completion result
+
+
+### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Get-HPOVBaseline | Remove-HPOVBaseline
+</pre>
+Remove all baselines from any connected appliance.
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> Remove-HPOVBaseline 'My Custom Baseline'
+</pre>
+Remove 'My Custom Baseline' from MyAppliance.domain.com.
+
+
+
+### Related Links
+
+* [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBaseline)
+* [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVBaseline)
+* [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restore-HPOVCustomBaseline)
+* [New-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVCustomBaseline)
+
+
+***
+<div align=right><a href="#Top">Top</a></div>
+ <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Remove-HPOVBaseline
@@ -86,4 +172,3 @@ Remove 'My Custom Baseline' from MyAppliance.domain.com.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-

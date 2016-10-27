@@ -1,0 +1,95 @@
+﻿<a name="top"></a>
+ #### <a href="#3.00">Library Version 3.00</a>
+ <a name="3.00"></a>
+### <u>HPE OneView 3.00 Library</u>
+
+## New-HPOVServerProfileLogicalDiskController
+<p>
+Create Server Profile disk controller policy object.
+
+### SYNTAX
+<p>
+<pre><code>New-HPOVServerProfileLogicalDiskController [-ControllerID] &lt;Object&gt; [-Mode] &lt;String&gt;[ [-Initialize] &lt;SwitchParameter&gt;] [-LogicalDisk] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfileLogicalDiskController [-ControllerID] &lt;Object&gt; [-Mode] &lt;String&gt;[ [-Initialize] &lt;SwitchParameter&gt;][ [-ImportExistingConfiguration] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
+### Detailed Description
+<p>
+This helper CMDLET will create a Logical Disk controller object to then be assigned to a Server Profile Template or Server Profile using the -LogicalDisk parameter.
+
+
+### Parameters
+
+-ControllerID &lt;Object&gt;<p>
+Specify the Controller ID location.  The only supported option for this parameter is 'Embedded'.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Embedded</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -ImportExistingConfiguration &lt;SwitchParameter&gt;<p>
+Specify to import any found Logical Disk configuration and add to the Server Profile as the Logical Disk policy.  This option is not available for Server Profile Templates.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Initialize &lt;SwitchParameter&gt;<p>
+Use this parameter to re-initialize the controller.  This will wipe any existing logical disk configured for the controller and deploy the new policy defined.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -LogicalDisk &lt;Object&gt;<p>
+A collection of Logical Disk objects from the New-HPOVServerProfileLogicalDisk Cmdlet.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Mode &lt;String&gt;<p>
+The mode to configure the Smart Array Controller as.  Accepted values are:
+
+* HBA
+* RAID
+
+Wen specifying HBA, you cannot also attach a Logical Disk to this policy.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>RAID</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
+
+_**HPOneView.ServerProfile.LogicalDisk [System.Management.Automation.PSCustomObject]**_
+ Logical Disk configuration policy from New-HPOVServerProfileLogicalDisk
+ _**System.Collections.ArrayList &lt;HPOneView.ServerProfile.LogicalDisk&gt;**_
+ Collection of Logical Disk configuration policy from New-HPOVServerProfileLogicalDisk
+
+
+### Return Values
+
+_**HPOneView.ServerProfile.Controller [System.Management.Automation.PSCustomObject]**_
+ Server Profile Controller configuration object
+ _**System.Collections.ArrayList &lt;HPOneView.ServerProfile.Controller&gt;**_
+ Collection of Server Profile Controller configuration objects
+
+
+### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk 'MyDisk' | New-HPOVServerProfileLogicalDiskController -Initialize
+</pre>
+Create a default Logical Disk and Controller configuration object policy.
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> New-HPOVServerProfileLogicalDiskController -Mode HBA
+</pre>
+Create an HBA controller policy, which will then set the controller to JBOD mode.
+
+
+
+### Related Links
+
+* [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
+* [New-HPOVServerProfileTemplate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileTemplate)
+* [New-HPOVServerProfileLogicalDisk] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileLogicalDisk)
+
+
+***
+<div align=right><a href="#Top">Top</a></div>

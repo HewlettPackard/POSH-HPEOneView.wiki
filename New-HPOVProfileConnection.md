@@ -1,6 +1,6 @@
-<a name="top"></a>
-#### <a href="#1.20">Library Version 1.20</a>
-<a name="1.20"></a>
+ï»¿<a name="top"></a>
+ #### <a href="#1.20">Library Version 1.20</a>
+ <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
 ## New-HPOVProfileConnection
@@ -43,7 +43,7 @@ The Network (Ethernet or Fibre Channel) or Network Set resource object to be use
 <table><tbody><tr><td>Aliases</td><td>None.</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
 
  -portId &lt;portId&gt;<p>
-Optional. Identifies the port (FlexNIC) used for this connection. The port can be automatically selected by specifying ‘Auto’ when creating the connection.  'None' is a valid portID for an unconfigured, and unmapped Connection.  If you wish to specify the specific port, the portId format is "[adapter_type_prefix] [adapter_id]:[subport_id]".
+Optional. Identifies the port (FlexNIC) used for this connection. The port can be automatically selected by specifying â€˜Autoâ€™ when creating the connection.  'None' is a valid portID for an unconfigured, and unmapped Connection.  If you wish to specify the specific port, the portId format is "[adapter_type_prefix] [adapter_id]:[subport_id]".
 
 G7 only:  For LOM ports, the valid portId prefix will be "Lom"
 Gen8 only:  For FlexLOMs, the valid portId prefix will be "Flb"
@@ -171,4 +171,3 @@ Create a Network Connection ID 1, that is assigned to Net41 network, with Auto P
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-

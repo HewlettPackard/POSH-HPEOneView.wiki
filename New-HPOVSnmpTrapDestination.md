@@ -1,6 +1,117 @@
-<a name="top"></a>
-#### <a href="#2.00">Library Version 2.00</a>
-<a name="2.00"></a>
+﻿<a name="top"></a>
+ #### <a href="#3.00">Library Version 3.00</a>
+ #### <a href="#2.00">Library Version 2.00</a>
+ <a name="3.00"></a>
+### <u>HPE OneView 3.00 Library</u>
+
+## New-HPOVSnmpTrapDestination
+<p>
+Create SNMP Trap Destination Object
+
+### SYNTAX
+<p>
+<pre><code>New-HPOVSnmpTrapDestination [-Destination] &lt;String&gt; [-Community] &lt;String&gt; [-SnmpFormat] &lt;String&gt; [-TrapSeverities] &lt;Array&gt; [-VCMTrapCategories] &lt;Array&gt; [-EnetTrapCategories] &lt;Array&gt; [-FCTrapCategories] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+
+### Detailed Description
+<p>
+This helper Cmdlet provides the capability to create a new SNMP Trap Destination object.  The object can then be used with New-HPOVSnmpConfiguration to create a new SNMP Configuration for a Logical Interconnect Group or Logical Interconnect resource.
+
+
+### Parameters
+
+-Community &lt;String&gt;<p>
+The SNMP Trap Community String to set.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>public</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Destination &lt;String&gt;<p>
+The SNMP destination IP Address or FQDN.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -EnetTrapCategories &lt;Array&gt;<p>
+A collection [System.Collections.ArrayList ] of SNMP Trap Severities to generate Traps for.  Allowed values:
+
+* Other
+* PortStatus
+* PortThresholds
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -FCTrapCategories &lt;Array&gt;<p>
+A collection [System.Collections.ArrayList ] of SNMP Trap Severities to generate Traps for.  Allowed values:
+
+* Other
+* PortStatus
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SnmpFormat &lt;String&gt;<p>
+SNMP Format type.  Allowed values:
+
+* SNMPv1
+* SNMPv2
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>SNMPv1</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -TrapSeverities &lt;Array&gt;<p>
+A collection [System.Collections.ArrayList ] of SNMP Trap Severities to generate Traps for.  Allowed values:
+
+* Critical
+* Info
+* Major
+* Minor
+* Normal
+* Unknown
+* Warning
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -VCMTrapCategories &lt;Array&gt;<p>
+A collection [System.Collections.ArrayList ] of VCM Trap Categories.  Allowed values:
+
+* Legacy
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
+
+_**None.  You cannot pipe objects to this Cmdlet.**_
+ 
+
+
+### Return Values
+
+_**HPOneView.Networking.SnmpTrapDestination [System.Management.Automation.PSCustomObject]**_
+ SNMP Trap desitnation object for an SNMP Configuration Object
+
+
+### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> $Dest1 = New-HPOVSnmpTrapDestination -Destination mysnmpserver.domain.local -Community MyR3adcommun1ty -SnmpFormat SNMPv1 -TrapSeverities critical,warning
+PS C:\> $Dest2 = New-HPOVSnmpTrapDestination 10.44.120.9 MyR3adcommun1ty SNMPv1 critical,warning legacy 'Other','PortStatus','PortThresholds' 'Other','PortStatus'
+PS C:\> $SnmpConfig = New-HPOVSnmpConfigration -ReadCommunity MyR3adC0mmun1ty -AccessList '10.44.120.9/32','172.20.148.0/22 -TrapDestinations $Dest1,$Dest2
+PS C:\> New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -SNMP $SnmpConfig
+
+</pre>
+Create a new SNMP Configuration object, with the specified Trap Destinations, and use the created object to add to a new Logical Interconnect Group.
+
+
+
+### Related Links
+
+* [New-HPOVSnmpConfiguration] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVSnmpConfiguration)
+* [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup)
+
+
+***
+<div align=right><a href="#Top">Top</a></div>
+ <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
 
 ## New-HPOVSnmpTrapDestination
@@ -111,4 +222,3 @@ Create a new SNMP Configuration object, with the specified Trap Destinations, an
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-

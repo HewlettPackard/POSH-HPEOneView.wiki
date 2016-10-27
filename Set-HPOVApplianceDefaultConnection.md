@@ -1,6 +1,93 @@
-<a name="top"></a>
-#### <a href="#2.00">Library Version 2.00</a>
-<a name="2.00"></a>
+﻿<a name="top"></a>
+ #### <a href="#3.00">Library Version 3.00</a>
+ #### <a href="#2.00">Library Version 2.00</a>
+ <a name="3.00"></a>
+### <u>HPE OneView 3.00 Library</u>
+
+## Set-HPOVApplianceDefaultConnection
+<p>
+Set the Default Appliance Connection.
+
+### SYNTAX
+<p>
+<pre><code>Set-HPOVApplianceDefaultConnection [-Connection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
+### Detailed Description
+<p>
+When establishing multiple Appliance Connections, this Cmdlet will help set one of the appliance connections stored in the ${Global:ConnectedSessions} variable to the default connection.  All Cmdlets that require a specific Appliance Connection will use the default.
+
+
+### Parameters
+
+-Connection &lt;Object&gt;<p>
+Either the HPOneView.Appliance.Connection object, full or partial value of the connection objects Name property.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
+
+_**HPOneView.Appliance.Connection**_
+ The Appliance Connection object either provided from the Connect-HPOVMgmt output or ${Global:ConnectedSessions} variable
+
+
+### Return Values
+
+_**System.Collections.ArrayList &lt;HPOneView.Appliance.Connection&gt;**_
+ Updated collection of [HPOneView.Appliance.Connection] Objects
+
+
+### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> $ConnectedSessions
+ConnectionID Name                    UserName      AuthLoginDomain Default Connection
+------------ ----                    --------      --------------- ------------------
+1            Appliance1.domain.local administrator LOCAL           True
+2            Appliance2.domain.local administrator LOCAL           False
+
+PS C:\> Set-HPOVApplianceDefaultConnection 'Appliance2'
+
+ConnectionID Name                    UserName      AuthLoginDomain Default Connection
+------------ ----                    --------      --------------- ------------------
+1            Appliance1.domain.local administrator LOCAL           False
+2            Appliance2.domain.local administrator LOCAL           True
+
+</pre>
+Display the current appliance connections, then set the new default to 'Appliance2' using the parital name value.
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> $ConnectedSessions
+ConnectionID Name                    UserName      AuthLoginDomain Default Connection
+------------ ----                    --------      --------------- ------------------
+1            Appliance1.domain.local administrator LOCAL           True
+2            Appliance2.domain.local administrator LOCAL           False
+
+PS C:\> $ConnectedSessions[1] | Set-HPOVApplianceDefaultConnection
+
+ConnectionID Name                    UserName      AuthLoginDomain Default Connection
+------------ ----                    --------      --------------- ------------------
+1            Appliance1.domain.local administrator LOCAL           False
+2            Appliance2.domain.local administrator LOCAL           True
+
+</pre>
+Display the current appliance connections, then set the new default to 'Appliance2' using the pipline by passing the HPOneView.Appliance.Connection object.
+
+
+
+### Related Links
+
+* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
+* [Disconnect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disconnect-HPOVMgmt)
+
+
+***
+<div align=right><a href="#Top">Top</a></div>
+ <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Set-HPOVApplianceDefaultConnection
@@ -88,4 +175,3 @@ Display the current appliance connections, then set the new default to 'Applianc
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-

@@ -1,6 +1,115 @@
-<a name="top"></a>
-#### <a href="#2.00">Library Version 2.00</a>
-<a name="2.00"></a>
+﻿<a name="top"></a>
+ #### <a href="#3.00">Library Version 3.00</a>
+ #### <a href="#2.00">Library Version 2.00</a>
+ <a name="3.00"></a>
+### <u>HPE OneView 3.00 Library</u>
+
+## Copy-HPOVServerProfile
+<p>
+Copy Server Profile
+
+### SYNTAX
+<p>
+<pre><code>Copy-HPOVServerProfile [-SourceName] &lt;Object&gt; [-DestinationName] &lt;String&gt; [-assign] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
+### Detailed Description
+<p>
+This cmdlet will copy a source Server Profile to a new instance  You can assign the copy to an existing Server Device, or 
+specify 'unassigned'.
+
+
+### Parameters
+
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -DestinationName &lt;String&gt;<p>
+Aliases [-dname]
+The name of the destination server profile that will be created.  If omitted, the new name will have "Copy of " 
+prefixed to the source name.
+
+<table><tbody><tr><td>Aliases</td><td>dname, dst</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SourceName &lt;Object&gt;<p>
+Aliases [-sname]
+The Name, URI or the Resource Object of the source server profile to be copied.
+
+<table><tbody><tr><td>Aliases</td><td>sname, src</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -assign &lt;Object&gt;<p>
+The name, URI, or object of the target server to assign the new profile to.  If omitted, profile will be 'unassigned'
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>unassigned</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
+
+_**System.Management.Automation.PSCustomObject**_
+ Server Profile resource object
+
+
+
+### Return Values
+
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+ Profile Create async task
+
+
+
+### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Copy-HPOVServerProfile -SourceName "Profile 1"
+</pre>
+Copy "Profile 1" to a new Server Profile that is unassigned and named "Copy of Profile 1".
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> Copy-HPOVServerProfile -SourceName "Profile 1" -DestinationName "Profile 2"
+</pre>
+Copy "Profile 1" to a new Server Profile that is unassigned and named "Profile 2".
+
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> Copy-HPOVServerProfile -SourceName "Profile 1" -DestinationName "Profile 2" -assign "Encl1, Bay 9"
+</pre>
+Copy "Profile 1" to a new Server Profile that is assigned to "Encl1, Bay 9" named "Profile 2".
+
+
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
+PS C:\> Get-HPOVServerProfile -Name "Profile 1" | Copy-HPOVServerProfile
+</pre>
+Use the Get-HPOVServerProfile CMDLET and pipe to Copy-HPOVServerProfile, where the copied profile name will be "Copy of Profile 1" and unassigned.
+
+
+ <pre> -------------------------- EXAMPLE 5 --------------------------<p>
+PS C:\> 11..16 | % { Copy-HPOVServerProfile -SourceName "Profile Template" -DestinationName "Profile $_" -Assign "Encl1, bay $_" }
+</pre>
+Copy 5 Server Profiles from "Profile Template" that will be assigned to bays 11 - 16 of Encl1.
+
+
+
+### Related Links
+
+* [Get-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
+* [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
+* [New-HPOVServerProfileAssign] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileAssign)
+* [Remove-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
+* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+
+
+***
+<div align=right><a href="#Top">Top</a></div>
+ <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Copy-HPOVServerProfile
@@ -110,4 +219,3 @@ Copy 5 Server Profiles from "Profile Template" that will be assigned to bays 11 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-

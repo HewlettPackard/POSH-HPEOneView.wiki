@@ -1,7 +1,91 @@
-<a name="top"></a>
-#### <a href="#2.00">Library Version 2.00</a>
-#### <a href="#1.20">Library Version 1.20</a>
-<a name="2.00"></a>
+ï»¿<a name="top"></a>
+ #### <a href="#3.00">Library Version 3.00</a>
+ #### <a href="#2.00">Library Version 2.00</a>
+ #### <a href="#1.20">Library Version 1.20</a>
+ <a name="3.00"></a>
+### <u>HPE OneView 3.00 Library</u>
+
+## Set-HPOVServerPower
+<p>
+[DEPRECATED] Set the power state of a server.
+
+### SYNTAX
+<p>
+<pre><code>Set-HPOVServerPower [-Server] &lt;Object&gt; [-State] &lt;String&gt; [-powerControl] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
+### Detailed Description
+<p>
+This Cmdlet is now deprecated.  Please use the Start-HPOVServer, Stop-HPOVServer or Restart-HPOVServer Cmdlets.
+
+
+### Parameters
+
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-appliance]
+The name of the appliance or list of appliances to execute the command against.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Confirm &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Server &lt;Object&gt;<p>
+Aliases [-name, -uri, -serverUri]
+
+The server object, URI or Name, or can be a Server Profile object.
+
+<table><tbody><tr><td>Aliases</td><td>name, uri, serverUri</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -State &lt;String&gt;<p>
+Optional power state.  Default is On, other option is Off
+
+<table><tbody><tr><td>Aliases</td><td>PowerState</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>On</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -WhatIf &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -powerControl &lt;String&gt;<p>
+Optional setting to control the virtual power button.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>MomentaryPress</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
+
+_**None**_
+ 
+ None
+ 
+
+
+### Return Values
+
+_**None**_
+ 
+ None
+
+
+
+### Examples
+
+
+### Related Links
+
+* [Start-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Start-HPOVServer)
+* [Stop-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVServer)
+* [Restart-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVServer)
+
+
+***
+<div align=right><a href="#Top">Top</a></div>
+ <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Set-HPOVServerPower
@@ -47,7 +131,7 @@ On            On         MomentaryPress     Exception: cannot achieve desired po
 On            On         PressAndHold       Exception: cannot achieve desired power state via the specified power control
 On            On         ColdBoot           OK
 On            On         Reset              OK
-On            Off        MomentaryPress     OK (just have to assume that there?s an OS on the server and it will power off the server someday?)
+On            Off        MomentaryPress     OK (just have to assume that thereï¿½s an OS on the server and it will power off the server somedayï¿½)
 On            Off        PressAndHold       OK
 On            Off        ColdBoot           Exception: cannot achieve desired power state via the specified power control
 On            Off        Reset              Exception: cannot achieve desired power state via the specified power control
@@ -131,8 +215,7 @@ Power on the specific server hardware by using the Server Profile object.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-
-<a name="1.20"></a>
+ <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Set-HPOVServerPower
@@ -170,7 +253,7 @@ On            On         MomentaryPress     Exception: cannot achieve desired po
 On            On         PressAndHold       Exception: cannot achieve desired power state via the specified power control
 On            On         ColdBoot           OK
 On            On         Reset              OK
-On            Off        MomentaryPress     OK (just have to assume that there’s an OS on the server and it will power off the server someday…)
+On            Off        MomentaryPress     OK (just have to assume that thereâ€™s an OS on the server and it will power off the server somedayâ€¦)
 On            Off        PressAndHold       OK
 On            Off        ColdBoot           Exception: cannot achieve desired power state via the specified power control
 On            Off        Reset              Exception: cannot achieve desired power state via the specified power control
@@ -235,4 +318,3 @@ Power on the specific server hardware by using the Server Profiles assignedToSer
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-

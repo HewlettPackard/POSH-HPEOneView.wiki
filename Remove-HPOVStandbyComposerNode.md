@@ -1,0 +1,80 @@
+﻿<a name="top"></a>
+ #### <a href="#3.00">Library Version 3.00</a>
+ <a name="3.00"></a>
+### <u>HPE OneView 3.00 Library</u>
+
+## Remove-HPOVStandbyComposerNode
+<p>
+Remove Standby Composer node.
+
+### SYNTAX
+<p>
+<pre><code>Remove-HPOVStandbyComposerNode [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
+### Detailed Description
+<p>
+This Cmdlet will help remove the Standby Composer node from the Synergy management ring.  In order to remove the Active node from the Synergy management ring, you first must use the Enable-HPOVComposerHANode Cmdlet to transition the Standby node to the Active role.
+
+
+### Parameters
+
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one HPOneView.Appliance.Connection object or Name property value.
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default -eq $true)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Async &lt;SwitchParameter&gt;<p>
+Immediately return the Asyncronous task object.  If omitted, the Cmdlet will wait for the Async task to complete.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Confirm &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -WhatIf &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
+
+_**None.  You cannot pipe objects to this cmdlet.**_
+ 
+
+
+### Return Values
+
+_**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+ The Async task resource of the remove standby node request
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.AsyncTask&gt;**_
+ Multiple Async task resources
+
+
+### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+PS C:\> Remove-HPOVStandbyComposerNode
+</pre>
+Remove the Standby Composer node in the default Appliance Connection.
+
+
+
+### Related Links
+
+* [Reset-HPOVEnclosureDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Reset-HPOVEnclosureDevice)
+* [Get-HPOVComposerNode] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVComposerNode)
+* [Enable-HPOVComposerHANode] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVComposerHANode)
+
+
+***
+<div align=right><a href="#Top">Top</a></div>

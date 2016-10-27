@@ -1,7 +1,53 @@
-<a name="top"></a>
-#### <a href="#2.00">Library Version 2.00</a>
-#### <a href="#1.20">Library Version 1.20</a>
-<a name="2.00"></a>
+﻿<a name="top"></a>
+ #### <a href="#3.00">Library Version 3.00</a>
+ #### <a href="#2.00">Library Version 2.00</a>
+ #### <a href="#1.20">Library Version 1.20</a>
+ <a name="3.00"></a>
+### <u>HPE OneView 3.00 Library</u>
+
+## Clear-HPOVAlert
+<p>
+[DEPRECATED] Clear an Alert status.
+
+### SYNTAX
+<p>
+<pre><code>Clear-HPOVAlert [&lt;CommonParameters&gt;]</code></pre>
+
+### Detailed Description
+<p>
+DEPRECATED as of 2.0.  Please use Set-HPOVAlert
+
+
+### Parameters
+
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
+
+_**None.**_
+ 
+
+
+### Return Values
+
+_**None**_
+ 
+
+
+### Examples
+
+
+### Related Links
+
+* [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert)
+* [Set-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAlert)
+
+
+***
+<div align=right><a href="#Top">Top</a></div>
+ <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Clear-HPOVAlert
@@ -46,8 +92,7 @@ _**None**_
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-
-<a name="1.20"></a>
+ <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Clear-HPOVAlert
@@ -109,4 +154,3 @@ Clears the alert.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-

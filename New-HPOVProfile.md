@@ -1,6 +1,6 @@
-<a name="top"></a>
-#### <a href="#1.20">Library Version 1.20</a>
-<a name="1.20"></a>
+ï»¿<a name="top"></a>
+ #### <a href="#1.20">Library Version 1.20</a>
+ <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
 ## New-HPOVProfile
@@ -21,14 +21,14 @@ A server profile is the configuration for a server instance. Server profiles cap
         
 A server profile includes:
         
-• Basic server identification information
-• Connectivity settings for Ethernet networks, network sets, and Fibre Channel networks
-• Firmware versions
-• Local storage settings
-• SAN storage settings
-• BIOS settings
-• Boot order
-• Physical or virtual UUIDs, MAC addresses, and WWN addresses
+â€¢ Basic server identification information
+â€¢ Connectivity settings for Ethernet networks, network sets, and Fibre Channel networks
+â€¢ Firmware versions
+â€¢ Local storage settings
+â€¢ SAN storage settings
+â€¢ BIOS settings
+â€¢ Boot order
+â€¢ Physical or virtual UUIDs, MAC addresses, and WWN addresses
         
 You can create an unassigned server profile that serves as a template. Typically, you capture best-practice configurations in a server profile template, and then copy and deploy instances as individual server profiles. Similar to virtual machine (VM) templates, profiles enable you to create a provisioning baseline for server hardware types in an enclosure.
         
@@ -152,17 +152,17 @@ Specify the Gen9 Boot Envrionment.
         
 Sets the boot mode as one of the following:
 
-• UEFI
-• UEFIOptimized
-• BIOS
+â€¢ UEFI
+â€¢ UEFIOptimized
+â€¢ BIOS
 
 If you select UEFI or UEFI optimized for an HP ProLiant DL Gen9 rack mount server, the remaining boot setting available is the PXE boot policy.
 
 For the UEFI or UEFI optimized boot mode options, the boot mode choice should be based on the expected OS and required boot features for the server hardware. UEFI optimized boot mode reduces the time the system spends in POST (Video driver initialization). In order to select the appropriate boot mode, consider the following:
 
-• If a secure boot is required, the boot mode must be set to UEFI or UEFI optimized .
-• For operating systems that do not support UEFI (such as DOS, or older versions of Windows and Linux), the boot mode must be set to BIOS.
-• When booting in UEFI mode, Windows 7, Server 2008, or 2008 R2 should not be set to UEFIOptimized.
+â€¢ If a secure boot is required, the boot mode must be set to UEFI or UEFI optimized .
+â€¢ For operating systems that do not support UEFI (such as DOS, or older versions of Windows and Linux), the boot mode must be set to BIOS.
+â€¢ When booting in UEFI mode, Windows 7, Server 2008, or 2008 R2 should not be set to UEFIOptimized.
 
 Default: BIOS
 
@@ -173,11 +173,11 @@ Controls the ordering of the network modes available to the Flexible LOM (FLB); 
 
 Select from the following policies:
 
-• Auto
-• IPv4 only
-• IPv6 only
-• IPv4 then IPv6
-• IPv6 then IPv4
+â€¢ Auto
+â€¢ IPv4 only
+â€¢ IPv6 only
+â€¢ IPv4 then IPv6
+â€¢ IPv6 then IPv4
 
 Setting the policy to Auto means the order of the existing network boot targets in the UEFI Boot Order list will not be modified, and any new network boot targets will be added to the end of the list using the System ROM's default policy.
 
@@ -229,9 +229,9 @@ RAID level of the logical drive.  Local Smart Array controller must support the 
 
 Allowed parameter values:
 
-• None
-• Raid0
-• Raid1
+â€¢ None
+â€¢ Raid0
+â€¢ Raid1
 
 <table><tbody><tr><td>Aliases</td><td>None.</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
 
@@ -245,31 +245,31 @@ Aliases [-OS]
 
 Optional. Specify the Host OS type, which will set the Host OS value when HP OneView created the Host object on the Storage System.  Accepted values:
 
-• CitrixXen = "Citrix Xen Server 5.x/6.x"
-• AIX       = "AIX"
-• IBMVIO    = "IBM VIO Server"
-• RHEL4     = "RHE Linux (Pre RHEL 5)"
-• RHEL3     = "RHE Linux (Pre RHEL 5)"
-• RHEL      = "RHE Linux (5.x, 6.x)"
-• RHEV      = "RHE Virtualization (5.x, 6.x)"
-• VMware    = "ESX 4.x/5.x"
-• Win2k3    = "Windows 2003"
-• Win2k8    = "Windows 2008/2008 R2"
-• Win2k12   = "Windows 2012 / WS2012 R2"
-• OpenVMS   = "OpenVMS"
-• Egenera   = "Egenera"
-• Exanet    = "Exanet"
-• Solaris9  = "Solaris 9/10"
-• Solaris10 = "Solaris 9/10"
-• Solaris11 = "Solaris 11"
-• ONTAP     = "NetApp/ONTAP"
-• OEL       = "OE Linux UEK (5.x, 6.x)"
-• HPUX11iv1 = "HP-UX (11i v1, 11i v2)"
-• HPUX11iv2 = "HP-UX (11i v1, 11i v2)"
-• HPUX11iv3 = "HP-UX (11i v3)"
-• SUSE      = "SuSE (10.x, 11.x)"
-• SUSE9     = "SuSE Linux (Pre SLES 10)"
-• Inform    = "InForm"
+â€¢ CitrixXen = "Citrix Xen Server 5.x/6.x"
+â€¢ AIX       = "AIX"
+â€¢ IBMVIO    = "IBM VIO Server"
+â€¢ RHEL4     = "RHE Linux (Pre RHEL 5)"
+â€¢ RHEL3     = "RHE Linux (Pre RHEL 5)"
+â€¢ RHEL      = "RHE Linux (5.x, 6.x)"
+â€¢ RHEV      = "RHE Virtualization (5.x, 6.x)"
+â€¢ VMware    = "ESX 4.x/5.x"
+â€¢ Win2k3    = "Windows 2003"
+â€¢ Win2k8    = "Windows 2008/2008 R2"
+â€¢ Win2k12   = "Windows 2012 / WS2012 R2"
+â€¢ OpenVMS   = "OpenVMS"
+â€¢ Egenera   = "Egenera"
+â€¢ Exanet    = "Exanet"
+â€¢ Solaris9  = "Solaris 9/10"
+â€¢ Solaris10 = "Solaris 9/10"
+â€¢ Solaris11 = "Solaris 11"
+â€¢ ONTAP     = "NetApp/ONTAP"
+â€¢ OEL       = "OE Linux UEK (5.x, 6.x)"
+â€¢ HPUX11iv1 = "HP-UX (11i v1, 11i v2)"
+â€¢ HPUX11iv2 = "HP-UX (11i v1, 11i v2)"
+â€¢ HPUX11iv3 = "HP-UX (11i v3)"
+â€¢ SUSE      = "SuSE (10.x, 11.x)"
+â€¢ SUSE9     = "SuSE Linux (Pre SLES 10)"
+â€¢ Inform    = "InForm"
 
 <table><tbody><tr><td>Aliases</td><td>None.</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>false</td></tr></tbody></table>
 
@@ -574,4 +574,3 @@ Retrieve list of all JSON files in C:\profiles, then pass each file and its full
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-

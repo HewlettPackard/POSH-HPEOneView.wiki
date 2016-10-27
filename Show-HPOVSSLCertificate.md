@@ -1,6 +1,6 @@
-<a name="top"></a>
-#### <a href="#1.20">Library Version 1.20</a>
-<a name="1.20"></a>
+﻿<a name="top"></a>
+ #### <a href="#1.20">Library Version 1.20</a>
+ <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Show-HPOVSSLCertificate
@@ -60,4 +60,3 @@ Show the appliance SSL Certificate status if untrusted.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
-
