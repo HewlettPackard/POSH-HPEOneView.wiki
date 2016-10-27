@@ -12,12 +12,12 @@ This PowerShell module requires the following minimum versions:
 
 Library | Components | Version
 --------|---------------------|-----
-HPE OneView 1.10|Windows Management Framework (WMF) |     3.0
-HPE OneView 1.10|.Net Client Framework |     4.0
 HPE OneView 1.20|Windows Management Framework (WMF) |     3.0
 HPE OneView 1.20|.Net Client Framework |     4.0
 HPE OneView 2.00|Windows Management Framework (WMF) |     4.0
 HPE OneView 2.00|.Net Client Framework |     4.6*
+HPE OneView 3.00|Windows Management Framework (WMF) |     4.0
+HPE OneView 3.00|.Net Client Framework |     4.6*
 All|[FormatPX](https://github.com/KirkMunro/FormatPx/releases) |v1.1.2.12 or greater**
 All|[SnippetPX](https://github.com/KirkMunro/SnippetPX/releases) |v1.0.2.13 or greater**
 
@@ -33,10 +33,9 @@ Once the package has been installed, you can launch the HPE OneView CLI shortcut
 
 HPE OneView POSH Library | Command
 ---------------------|-----
-1.06 Library | import-module HPOneView 
-1.10 Library | import-module HPOneView.110
 1.20 Library | import-module HPOneView.120
 2.00 Library | import-module HPOneView.200
+3.00 Library | import-module HPOneView.300
 
 There are 5 primary CMDLETs to interact with the HPE OneView appliance:
 
@@ -46,10 +45,10 @@ There are 5 primary CMDLETs to interact with the HPE OneView appliance:
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Set-HPOVResource</a>
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Remove-HPOVResource</a>
 
-### Silent installation of library
+### Silent installation of library (for 2.00 only)
 The installer technology used is provided from InnoSetup.  Included within the `2.00.604.0` release (older installers do not support full silent installation, as the installer will default to `JustMe`), a new directory called Unattended with sample INF files are provided.  The only custom key option supported within the Unattended INF answer file is `Users`.
 
-**Table 3. Supported `Users` Key value in Unattended INFF Answer File**
+**Table 3. Supported `Users` Key value in Unattended INF Answer File**
 
 Value | Definition | Installation Directory
 ---------------------|-----|----
@@ -59,6 +58,9 @@ Value | Definition | Installation Directory
 To execute a silent installation, use the following command line parameters:
 
 `HPOneView PowerShell Library.exe /loadinf="{Unattend_File}.inf" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART`
+
+## Updated Installation directory for 3.00 and newer library
+Starting with the HPE OneView 3.00 library, the installation directory will no longer reside in either the Windows (`$env:WinDir\System32\WindowsPowerShell\v1.0\Modules`) or Users (`$env:UserProfile\Documents\WindowsPowerShell\Modules`) directory.  Instead, the 3.00 library will now install to` $env:ProgramFiles\WindowsPowerShell\Modules\HPOneView.300`.
 
 ## How to start using the 1.20 or older library
 The `Connect-HPOVMgmt` CMDLET will authenticate you to the requested appliance. From there, a variable `$ciMgmtSessionId` (Type `[PSCustomObject]`) is created in your PowerShell runtime environment that other CMDLETs will use.  This object contains a property called `sessionId` which contains the authenticated users REST API session token that the internal `RestClient` function uses to add the required `auth` HTTP header.
@@ -75,6 +77,8 @@ Once completed, you can either close out of your PowerShell console, or issue th
 ***
 <div align=right><a href="#Top">Top</a></div>
 ## Sample Scripts
+
+__*NOTE:__ Starting with the HPE OneView 3.00 library, the installation directory (including where Samples are stored) are no longer in either the Windows or Users directory.  Instead, the 3.00 library is now within` $env:ProgramFiles\WindowsPowerShell\Modules\HPOneView.300`.
 
 To ease the use of the HPE OneView PowerShell library, we have included a number of sample scripts administrators can use to quickly get familiar with the capabilities of the library.  The sample scripts are part of the Source Code and installer.  Depending on which installation selection you chose (Just You, or For Everyone), there is a Samples directory that contain all of the sample scripts.  By no means are they exhaustive, but will help you get more familiar with the library.
 
