@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
@@ -47,7 +47,7 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
+ `nIf successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
 
 
 

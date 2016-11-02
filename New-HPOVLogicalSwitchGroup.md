@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -68,9 +68,9 @@ _**HPOneView.Networking.SwitchType [System.Management.Automation.PSCustomObject]
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- The async task resource object to monitor (if -Async was used) or results.
+ `nThe async task resource object to monitor (if -Async was used) or results.
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- Collection of remove Logical Switch async task resources.
+ `nCollection of remove Logical Switch async task resources.
 
 
 ### Examples

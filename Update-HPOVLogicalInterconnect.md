@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -47,7 +47,7 @@ Switch to reapply the Logical Interconnect configuration.  This does NOT update 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -WhatIf &lt;SwitchParameter&gt;<p>
-
+Use this parameter to identify what is different or changed from the parent group policy.
 
 <table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -68,9 +68,27 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- Single async Update Task
+ `nSingle async Update Task
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- Multiple async Update Tasks
+ `nMultiple async Update Tasks
+ _**HPOneView.Library.CompareObject**_
+ `nThe Cmdlet will return a compare object with the Parent and Child object and settings that are different.  Otherwise, no object is returned.
+
+	Property Name | Description
+	==========================================================
+	InputObject   | Compared Object Property or Setting Value
+	----------------------------------------------------------
+	ParentSetting | Name of Property or Setting
+	----------------------------------------------------------
+	ChildSetting  | Name of Property or Setting
+	----------------------------------------------------------
+	Parent        | Name of Parent Object
+	----------------------------------------------------------
+	Child         | Name of Child Object
+	----------------------------------------------------------
+	Description   | Description Name of difference
+	----------------------------------------------------------
+
 
 
 ### Examples
@@ -93,6 +111,27 @@ Perform an update of the Encl1-LI Logical Interconnect.  Disable confirmation pr
 PS C:\> Get-HPOVLogicalInterconnect | Update-HPOVLogicalInterconnect
 </pre>
 Search for all Logical Interconnects and update them.
+
+
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
+PS C:\> Get-HPOVLogicalInterconnect -Name Encl1-Default VC FF LIG | Update-HPOVLogicalInterconnect -WhatIf
+What if: Performing the operation "Update Logical Interconnect from Group 'Default VC FF LIG'. WARNING: Depending on the Update, there might be a brief outage." on target "Encl1-Default VC FF LIG".
+
+InputObject                SideIndicator ParentSetting  ChildSetting Parent            Child                   Description
+-----------                ------------- -------------  ------------ ------            -----                   -----------
+macRefreshInterval         <=>           7              5            Default VC FF LIG Encl1-Default VC FF LIG SETTING_MISMATCH
+enablePauseFloodProtection <=>           False          True         Default VC FF LIG Encl1-Default VC FF LIG SETTING_MISMATCH
+enableRichTLV              <=>           True           False        Default VC FF LIG Encl1-Default VC FF LIG SETTING_MISMATCH
+enableTaggedLldp           <=>           True           False        Default VC FF LIG Encl1-Default VC FF LIG SETTING_MISMATCH
+ActiveQosConfig            <=            CustomWithFCoE Passthrough  Default VC FF LIG Encl1-Default VC FF LIG SETTING_MISMATCH
+Uplink Set 2               <=            Heartbeat                   Default VC FF LIG Encl1-Default VC FF LIG MISSING_NETWORK
+FC Fabric B                =>                           Bay2:X8      Default VC FF LIG Encl1-Default VC FF LIG ADDITIONAL_UPLINKPORT
+FC Fabric B:Bay2:X7        <=>           Auto           2Gb          Default VC FF LIG Encl1-Default VC FF LIG LINKSPEED_MISMATCH
+UplinkSets                 <=            New Uplink Set              Default VC FF LIG Encl1-Default VC FF LIG MISSING_UPLINKSET
+InternalNetworks           =>                           Heartbeat    Default VC FF LIG Encl1-Default VC FF LIG EXTRA_NETWORK
+InternalNetworks           <=            Dev VLAN 103-A              Default VC FF LIG Encl1-Default VC FF LIG MISSING_NETWORK
+</pre>
+Refresh 'LogicalEnclosure1' Logical Enclosure.
 
 
 
@@ -176,10 +215,10 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- Single async Update Task.
+ `nSingle async Update Task.
 
  _**System.Array**_
- Multiple async Update Tasks.
+ `nMultiple async Update Tasks.
 
 
 
@@ -274,10 +313,10 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- Single async Update Task.
+ `nSingle async Update Task.
 
  _**System.Array**_
- Multiple async Update Tasks.
+ `nMultiple async Update Tasks.
 
 
 

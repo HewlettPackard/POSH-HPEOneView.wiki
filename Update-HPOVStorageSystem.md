@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -53,9 +53,9 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- Update Storage System async task object
+ `nUpdate Storage System async task object
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- Multiple Update Storage System async task objects
+ `nMultiple Update Storage System async task objects
 
 
 ### Examples
@@ -138,10 +138,10 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- Async task resource to update Storage System.
+ `nAsync task resource to update Storage System.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- Multiple Async task resources to udpate Storage Systems.
+ `nMultiple Async task resources to udpate Storage Systems.
 
 
 
@@ -218,10 +218,10 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- Single Storage System
+ `nSingle Storage System
 
  _**System.Array**_
- Multiple Storage Systems
+ `nMultiple Storage Systems
 
 
 

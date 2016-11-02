@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -53,7 +53,7 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryServer [System.Management.Automation.PSCustomObject]**_
- New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET
+ `nNew LDAP Server Resource Object to be used with New-HPOVLdap CMDLET
 
 
 ### Examples
@@ -140,10 +140,10 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryServer [System.Management.Automation.PSCustomObject]**_
- New LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
+ `nNew LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectoryServer&gt;**_
- Collection of new LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
+ `nCollection of new LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
 
 
 
@@ -227,7 +227,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Collections.Hashtable**_
- New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
+ `nNew LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
 
 
 

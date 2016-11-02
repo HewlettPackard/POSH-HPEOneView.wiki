@@ -1,6 +1,6 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -67,10 +67,10 @@ _**System.Security.SecureString**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroup [System.Management.Automation.PSCustomObject]**_
- Authentication Directory Group
+ `nAuthentication Directory Group
 
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.AuthDirectoryGroup&gt;**_
- Array of Authentication Directory Groups found
+ `nArray of Authentication Directory Groups found
 
 
 ### Examples
@@ -163,10 +163,10 @@ _**System.Security.SecureString**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroup [System.String]**_
- Authentication Directory Group
+ `nAuthentication Directory Group
 
  _**System.Array**_
- Array of Authentication Directory Groups found.
+ `nArray of Authentication Directory Groups found.
 
 
 

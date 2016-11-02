@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -54,13 +54,13 @@ _**HPOneView.Storage.System**_
 ### Return Values
 
 _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
- Single Storage Pool resource
+ `nSingle Storage Pool resource
 
  _**System.Collections.ArrayList **_
- Multiple Storage Pool resources
+ `nMultiple Storage Pool resources
 
  _**The matching storage pool resources.**_
- 
+ `n
 
 
 ### Examples
@@ -192,13 +192,13 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
- Single Storage Pool resource
+ `nSingle Storage Pool resource
 
  _**System.Array**_
- Multiple Storage Pool resources
+ `nMultiple Storage Pool resources
 
  _**The matching storage pool resources.**_
- 
+ `n
  The matching storage pool resources.
 
 
@@ -327,13 +327,13 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
- Single Storage Pool resource
+ `nSingle Storage Pool resource
 
  _**System.Array**_
- Multiple Storage Pool resources
+ `nMultiple Storage Pool resources
 
  _**The matching storage pool resources.**_
- 
+ `n
  The matching storage pool resources.
 
 

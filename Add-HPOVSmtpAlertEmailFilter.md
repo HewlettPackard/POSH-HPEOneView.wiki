@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -76,7 +76,7 @@ _**System.Array &lt;Net.Mail.MailAddress&gt;**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource {System.Management.Automation.PSCustomObject}**_
- Returns an async task resource to monitor.
+ `nReturns an async task resource to monitor.
 
 
 
@@ -157,7 +157,7 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneview.Appliace.TaskResource [System.Management.Automation.PSCustomObject]**_
- Returns Asynchronous task to monitor.
+ `nReturns Asynchronous task to monitor.
 
 
 ### Examples
@@ -222,7 +222,7 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- If successful, returns a resource.
+ `nIf successful, returns a resource.
 
 
 

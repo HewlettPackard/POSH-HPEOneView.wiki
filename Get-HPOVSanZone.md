@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -46,7 +46,7 @@ _**HPOneview.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Storage.ManagedSan.Zone [System.Management.Automation.PSCustomObject]**_
- Managed SAN Zone resource object
+ `nManaged SAN Zone resource object
 
 
 ### Examples

@@ -1,6 +1,6 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -53,9 +53,9 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Collections.ArrayList&lt;HPOneView.Appliance.AsyncTask&gt;**_
- Collection of task resource objects
+ `nCollection of task resource objects
  _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
- An HPE OneView task resource object
+ `nAn HPE OneView task resource object
 
 
 ### Examples
@@ -157,10 +157,10 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- An HPE OneView task resource object.
+ `nAn HPE OneView task resource object.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- Collection of task resource objects.
+ `nCollection of task resource objects.
 
 
 

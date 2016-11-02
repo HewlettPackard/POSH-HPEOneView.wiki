@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
@@ -63,13 +63,13 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- Single Server Profile
+ `nSingle Server Profile
 
  _**System.Array**_
- Multiple Server Profiles
+ `nMultiple Server Profiles
 
  _**The matching server profile resources.**_
- 
+ `n
  The matching server profile resources.
 
 

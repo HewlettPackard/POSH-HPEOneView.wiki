@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
@@ -140,10 +140,10 @@ _**System.String**_
 ### Return Values
 
 _**HPONeView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
- When attaching a one or more Storage Volumes to an existing Server Profile, an Appliance Async Task will be created.
+ `nWhen attaching a one or more Storage Volumes to an existing Server Profile, an Appliance Async Task will be created.
 
  _**HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]**_
- Returns a storage volume attachment object which may be used during profile creation.  Returned resource:
+ `nReturns a storage volume attachment object which may be used during profile creation.  Returned resource:
  
  Example 1. Auto Host LUN ID
  id                     : 0

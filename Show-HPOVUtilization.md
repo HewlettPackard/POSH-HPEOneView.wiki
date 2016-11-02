@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#2.00">Library Version 2.00</a>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
  <a name="2.00"></a>
 ### <u>HPE OneView 2.00 Library</u>
 
@@ -51,10 +51,10 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Collection.ArrayList&lt;HPOneView.FirmwareReport&gt;**_
- Firmware report.
+ `nFirmware report.
 
  _**CSV File**_
- When using the Export paramter, a CSV file is created.
+ `nWhen using the Export paramter, a CSV file is created.
 
 
 

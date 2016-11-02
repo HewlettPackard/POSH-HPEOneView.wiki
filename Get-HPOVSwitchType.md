@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -56,13 +56,13 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.SwitchType [System.Management.Automation.PSCustomObject]**_
- Single Switch Type resource.
+ `nSingle Switch Type resource.
 
  _**System.Collections.ArrayList &lt;HPOneView.Networking.SwitchType&gt;**_
- Multiple Switch Type resources.
+ `nMultiple Switch Type resources.
 
  _**A Switch Type or collection of Switch Types.**_
- 
+ `n
 
 
 ### Examples

@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -64,9 +64,9 @@ _**HPOneView.ServerProfile.LogicalDisk [System.Management.Automation.PSCustomObj
 ### Return Values
 
 _**HPOneView.ServerProfile.Controller [System.Management.Automation.PSCustomObject]**_
- Server Profile Controller configuration object
+ `nServer Profile Controller configuration object
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfile.Controller&gt;**_
- Collection of Server Profile Controller configuration objects
+ `nCollection of Server Profile Controller configuration objects
 
 
 ### Examples

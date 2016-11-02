@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -88,9 +88,9 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- Single association index entry
+ `nSingle association index entry
  _**System.Collections.ArrayList **_
- Multiple association index entries 
+ `nMultiple association index entries 
  The matching index entries
 
 
@@ -194,10 +194,10 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- Single association index entry.
+ `nSingle association index entry.
 
  _**System.Collections.ArrayList**_
- Multiple association index entries.
+ `nMultiple association index entries.
  
  The matching index entries
 
@@ -298,10 +298,10 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
-     Single association index entry.
+ `n    Single association index entry.
 
  _**System.Array**_
-     Multiple association index entries.
+ `n    Multiple association index entries.
  
  The matching index entries
 

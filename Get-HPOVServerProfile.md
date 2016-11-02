@@ -1,6 +1,6 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -73,31 +73,13 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- 
+ `n
 
 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $profiles = Get-HPOVServerProfile
-</pre>
-Return all the server profiles managed by the appliance.
-
-
- <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $profile = Get-HPOVServerProfile "SA"
-</pre>
-Return the server profile resource with name "SA".
-
-
- <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $profiles = Get-HPOVServerProfile profile*
-</pre>
-Return server profile resources that match 'profile*'.
-
-
- <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -list
+PS C:\> Get-HPOVServerProfile 
 Profile Name   Managing BIOS Managing Firmware Assigned      State
 ------------   ------------- ----------------- --------      -----
 Copy of test 2         False             False Unassigned    Normal
@@ -114,7 +96,19 @@ test 3                 False             False Unassigned    Normal
 Generate a list of all server profiles.
 
 
- <pre> -------------------------- EXAMPLE 5 --------------------------<p>
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+PS C:\> $profile = Get-HPOVServerProfile -Name "SA"
+</pre>
+Return the server profile resource with name "SA".
+
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> $profiles = Get-HPOVServerProfile -Name profile*
+</pre>
+Return server profile resources that match 'profile*'.
+
+
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 PS C:\> Get-HPOVServerProfile -name 'test 1' -list
 Profile Name   Managing BIOS Managing Firmware Assigned      State
 ------------   ------------- ----------------- --------      -----
@@ -123,8 +117,8 @@ Test 1                 False             False Unassigned    Normal
 Generate a report of a specific server profile.
 
 
- <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -list -unassigned
+ <pre> -------------------------- EXAMPLE 5 --------------------------<p>
+PS C:\> Get-HPOVServerProfile -unassigned
 Profile Name   Managing BIOS Managing Firmware Assigned      State
 ------------   ------------- ----------------- --------      -----
 Copy of test 2         False             False Unassigned    Normal
@@ -134,13 +128,13 @@ test 3                 False             False Unassigned    Normal
 Generate a list of all Unassigned server profiles.
 
 
- <pre> -------------------------- EXAMPLE 7 --------------------------<p>
+ <pre> -------------------------- EXAMPLE 6 --------------------------<p>
 PS C:\> Get-HPOVServerProfile -export -location c:\profiles
 </pre>
 Save all Server Profile objects to their own backup file to C:\profiles.
 
 
- <pre> -------------------------- EXAMPLE 8 --------------------------<p>
+ <pre> -------------------------- EXAMPLE 7 --------------------------<p>
 PS C:\> Get-HPOVServerProfile -name Profile1 -export -location c:\profiles
 </pre>
 Save Profile1 Server Profile object to its own backup file in C:\profiles.
@@ -153,6 +147,7 @@ Save Profile1 Server Profile object to its own backup file in C:\profiles.
 * [Copy-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVServerProfile)
 * [Update-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
 * [Remove-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
+* [Get-HPOVIloSso] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVIloSso)
 
 
 ***
@@ -228,7 +223,7 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- 
+ `n
  System.Management.Automation.PSCustomObject
 
 

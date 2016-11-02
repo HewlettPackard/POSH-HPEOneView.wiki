@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -66,9 +66,9 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
- Single Server Hardware resource
+ `nSingle Server Hardware resource
  _**System.Collections.ArrayList **_
- Multiple Server Hardware resources
+ `nMultiple Server Hardware resources
 
 
 ### Examples
@@ -171,6 +171,7 @@ Return the first available server hardware of the Server Hardware Type requested
 * [Stop-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVServer)
 * [Restart-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVServer)
 * [Update-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServer)
+* [Get-HPOVIloSso] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVIloSso)
 
 
 ***
@@ -184,7 +185,7 @@ Retrieve Server Hardware resource(s).
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVServer [-Name] &lt;String&gt;[ [-NoProfile] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServer [-Name] &lt;String&gt;[ [-NoProfile] &lt;SwitchParameter&gt;][ [-ServerHardwareType] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -221,6 +222,11 @@ Optional parameter that can be used with the report parameter to display Servers
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
+ -ServerHardwareType &lt;Object&gt;<p>
+Provide the Server Hardware Type Name or Object to filter for available server hardware.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
  &lt;CommonParameters&gt;
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
@@ -234,10 +240,10 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
- Single Server Hardware resource.
+ `nSingle Server Hardware resource.
 
  _**System.Collections.ArrayList &lt;HPOneView.ServerHardware&gt;**_
- Multiple Server Hardware resources.
+ `nMultiple Server Hardware resources.
 
 
 
@@ -325,6 +331,13 @@ Encl2, bay 8   Disabled Off     SGH111X8RN     BL460c Gen8 I31 08/02/2014 iLO4 2
 Display all server hardware resources without an assigned Server Profile.
 
 
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
+PS C:\> $sht = Get-HPOVServerHardwareType -Name "BL460c Gen9 1"
+$AvailableServer = Get-HPOVServer -NoProfile -ServerHardwareType $sht | Select -first 1
+</pre>
+Return the first available server hardware of the type requested.
+
+
 
 ### Related Links
 
@@ -392,10 +405,10 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
- Single Server Hardware resource.
+ `nSingle Server Hardware resource.
 
  _**System.Array**_
- Multiple Server Hardware resources.
+ `nMultiple Server Hardware resources.
 
 
 

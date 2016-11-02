@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -56,9 +56,9 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 ### Return Values
 
 _**HPOneView.Networking.LogicalSwitch [System.Management.Automation.PSCustomObject]**_
- Single Logical Switch resource.
+ `nSingle Logical Switch resource.
  _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalSwitch&gt;**_
- Collection of Logical Switch resources.
+ `nCollection of Logical Switch resources.
 
 
 ### Examples

@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -69,9 +69,9 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Collections.ArrayList **_
- If bandwidth settings are specified, the newly created Network Set resource is returned
+ `nIf bandwidth settings are specified, the newly created Network Set resource is returned
  _**System.Management.Automation.PSCustomObject**_
- If no bandwidth settings specified, an async task object is returned
+ `nIf no bandwidth settings specified, an async task object is returned
 
 
 ### Examples
@@ -173,10 +173,10 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- If bandwidth settings are specified, the newly created Network Set resource is returned.
+ `nIf bandwidth settings are specified, the newly created Network Set resource is returned.
 
  _**System.Management.Automation.PSCustomObject**_
- If no bandwidth settings specified, an async task object is returned.
+ `nIf no bandwidth settings specified, an async task object is returned.
 
 
 
@@ -270,10 +270,10 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- If bandwidth settings are specified, the newly created Network Set resource and its associated Connection Template are returned.
+ `nIf bandwidth settings are specified, the newly created Network Set resource and its associated Connection Template are returned.
 
  _**System.Management.Automation.PSCustomObject**_
- If no bandwidth settings specified, an async task object is returned.
+ `nIf no bandwidth settings specified, an async task object is returned.
 
 
 

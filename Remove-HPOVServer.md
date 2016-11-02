@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -71,9 +71,9 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- Async removal task
+ `nAsync removal task
  _**System.Management.Automation.PSCustomObject**_
- When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource
+ `nWhen using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource
 
 
 ### Examples
@@ -189,10 +189,10 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- Async removal task.
+ `nAsync removal task.
 
  _**System.Management.Automation.PSCustomObject**_
- When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+ `nWhen using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
 
 
 
@@ -302,7 +302,7 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- Async removal task.
+ `nAsync removal task.
 
 
 

@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -59,7 +59,7 @@ _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomOb
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]
 **_
- Result of resource removal
+ `nResult of resource removal
 
 
 ### Examples

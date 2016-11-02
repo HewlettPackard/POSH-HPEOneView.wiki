@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
@@ -36,7 +36,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Array**_
-       Formatted table of Server Profile Connections.
+ `n      Formatted table of Server Profile Connections.
 
 
 

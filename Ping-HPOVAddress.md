@@ -1,6 +1,6 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -58,7 +58,7 @@ _**System.Net.IPAddress**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- Task resource of the PING request
+ `nTask resource of the PING request
 
 
 ### Examples
@@ -141,7 +141,7 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- 
+ `n
  HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]
 
 

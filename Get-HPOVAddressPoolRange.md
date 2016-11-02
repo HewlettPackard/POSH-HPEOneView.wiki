@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -74,10 +74,10 @@ _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]
 ### Return Values
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
- Single Address Pool Range object.
+ `nSingle Address Pool Range object.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPoolRange&gt;**_
- Collection of Address Pool Range(s).
+ `nCollection of Address Pool Range(s).
 
 
 
@@ -176,10 +176,10 @@ _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]
 ### Return Values
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
- Single Address Pool Range object.
+ `nSingle Address Pool Range object.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPoolRange&gt;**_
- Collection of Address Pool Range(s).
+ `nCollection of Address Pool Range(s).
 
 
 
@@ -278,10 +278,10 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Array**_
- Collection of Address Pool Range(s).
+ `nCollection of Address Pool Range(s).
 
  _**System.Management.Automation.PSCustomObject**_
- Single Address Pool Range object.
+ `nSingle Address Pool Range object.
 
 
 

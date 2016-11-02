@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -165,7 +165,7 @@ _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Collections.ArrayList**_
- A custom status object or array of objects containing the following PsCustomObject keys:
+ `nA custom status object or array of objects containing the following PsCustomObject keys:
  
  * Name - name of the network object attempted to be created * Status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)
  * Description - Task object or Error object * Exception -  System.Management.Automation.ErrorRecord object of the error generated
@@ -306,7 +306,7 @@ Managed SAN Name or URI.
  -MaximumBandwidth &lt;Int32&gt;<p>
 Maximum amount of bandwidth to assign, specified in Mbps.  Default value is 10000.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>10000</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>20000</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
 Required object to provide a display name for the network being created.
@@ -386,7 +386,7 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Collections.ArrayList &lt;System.Management.Automation.PSCustomObject&gt;**_
- A custom status object or array of objects containing the following PsCustomObject keys:
+ `nA custom status object or array of objects containing the following PsCustomObject keys:
  
  * Name - name of the network object attempted to be created.
  * Status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)
@@ -616,7 +616,7 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Array**_
- A custom status object or array of objects containing the following PsCustomObject keys:
+ `nA custom status object or array of objects containing the following PsCustomObject keys:
  
  • name - name of the network object attempted to be created.
  • status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)

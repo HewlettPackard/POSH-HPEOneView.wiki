@@ -185,6 +185,7 @@
   * [Remove-HPOVRemoteSupportContact] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVRemoteSupportContact)
   * [Remove-HPOVResource] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResource)
   * [Remove-HPOVSanManager] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVSanManager)
+  * [Remove-HPOVScmbCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVScmbCertificate)
   * [Remove-HPOVScope] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVScope)
   * [Remove-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServer)
   * [Remove-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)

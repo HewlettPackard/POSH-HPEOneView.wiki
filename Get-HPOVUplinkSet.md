@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -72,11 +72,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- Single Uplink Set
+ `nSingle Uplink Set
  _**System.Collections.ArrayList **_
- Multiple Uplink Sets
+ `nMultiple Uplink Sets
  _**Collection of Uplink Sets**_
- 
+ `n
 
 
 ### Examples
@@ -185,13 +185,13 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 ### Return Values
 
 _**HPOneView.Networking.UplinkSet [System.Management.Automation.PSCustomObject]**_
- Single Uplink Set
+ `nSingle Uplink Set
 
  _**System.Collections.ArrayList &lt;HPOneView.Networking.UplinkSet&gt;**_
- Multiple Uplink Sets
+ `nMultiple Uplink Sets
 
  _**Collection of Uplink Sets**_
- 
+ `n
  Collection of Uplink Sets
 
 
@@ -286,16 +286,16 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Networking.LogicalInterconnect.UplinkSet.Ethernet [System.Management.Automation.PSCustomObject]**_
-    Single Ethernet Uplink Set Object
+ `n   Single Ethernet Uplink Set Object
 
  _**HPOneView.Networking.LogicalInterconnect.UplinkSet.FibreChannel [System.Management.Automation.PSCustomObject]**_
-    Single FibreChannel Uplink Set Object
+ `n   Single FibreChannel Uplink Set Object
 
  _**System.Collections.ArrayList**_
-    Multiple Uplink Set Objectss
+ `n   Multiple Uplink Set Objectss
 
  _**Collection of Uplink Sets**_
- 
+ `n
  Collection of Uplink Sets
 
 

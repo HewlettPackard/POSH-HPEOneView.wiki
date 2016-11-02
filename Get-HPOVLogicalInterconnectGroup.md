@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -64,7 +64,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 ### Return Values
 
 _**System.Collections.ArrayList **_
- A Logical Interconnect Group or collection of Logical Interconnect Groups
+ `nA Logical Interconnect Group or collection of Logical Interconnect Groups
 
 
 ### Examples
@@ -174,10 +174,10 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 ### Return Values
 
 _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
- A Logical Interconnect Group resource.
+ `nA Logical Interconnect Group resource.
 
  _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalInterconnectGroup&gt;**_
- A collection of Logical Interconnect Group resources.
+ `nA collection of Logical Interconnect Group resources.
 
 
 
@@ -272,7 +272,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Array**_
-       A Logical Interconnect Group or collection of Logical Interconnect Groups.
+ `n      A Logical Interconnect Group or collection of Logical Interconnect Groups.
 
 
 

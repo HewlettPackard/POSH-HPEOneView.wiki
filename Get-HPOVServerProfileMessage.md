@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -45,9 +45,9 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.ServerProfileMessage [System.Management.Automation.PSCustomObject]**_
- Server Profile message object.
+ `nServer Profile message object.
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfileMessage&gt;**_
- Server Profile message object.
+ `nServer Profile message object.
 
 
 ### Examples

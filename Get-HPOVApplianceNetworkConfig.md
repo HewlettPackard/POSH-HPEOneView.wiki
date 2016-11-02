@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -49,13 +49,13 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]**_
- A collection object containing the properties and values of the primary network interface of the appliance.
+ `nA collection object containing the properties and values of the primary network interface of the appliance.
 
  _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
- The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
+ `nThe applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
 
  _**System.IO.FileSystemInfo**_
- If exporting the appliance network configuration, the file object created will be returned.
+ `nIf exporting the appliance network configuration, the file object created will be returned.
 
 
 
@@ -158,10 +158,10 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]**_
- A collection object containing the properties and values of the primary network interface of the appliance.
+ `nA collection object containing the properties and values of the primary network interface of the appliance.
 
  _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
- The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
+ `nThe applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
 
 
 
@@ -253,10 +253,10 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]**_
- A collection object containing the properties and values of the primary network interface of the appliance.
+ `nA collection object containing the properties and values of the primary network interface of the appliance.
 
  _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
- The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
+ `nThe applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
 
 
 

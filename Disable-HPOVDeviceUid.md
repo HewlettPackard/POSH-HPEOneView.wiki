@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -45,10 +45,10 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject] or HPO
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
- If successful, returns Appliance Async Task object to monitor.
+ `nIf successful, returns Appliance Async Task object to monitor.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AsyncTask&gt;**_
- Collection of Appliance Async Task objects to monitor.
+ `nCollection of Appliance Async Task objects to monitor.
 
 
 

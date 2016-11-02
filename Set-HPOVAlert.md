@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -11,9 +11,9 @@ Change status of an alert.
 
 ### SYNTAX
 <p>
-<pre><code>Set-HPOVAlert [-Alert] &lt;Object&gt; [-AssignToUser] &lt;String&gt; [-Notes] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVAlert [-Alert] &lt;Object&gt;[ [-Active] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVAlert [-Alert] &lt;Object&gt;[ [-Cleared] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVAlert [-InputObject] &lt;Object&gt; [-AssignToUser] &lt;String&gt; [-Notes] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVAlert [-InputObject] &lt;Object&gt;[ [-Active] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVAlert [-InputObject] &lt;Object&gt;[ [-Cleared] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -28,11 +28,6 @@ In order for an Administrator to change the status of an Alert, the Administrato
 Change the alert to 'Active' status.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Alert &lt;Object&gt;<p>
-The alert to be cleared.  Can be URI or resource object.
-
-<table><tbody><tr><td>Aliases</td><td>alertUri</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
@@ -52,6 +47,11 @@ The users name in String value to assign the alert to.  The user name does not r
 Change the alert to 'Cleared' status.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -InputObject &lt;Object&gt;<p>
+The alert to be cleared.  Can be URI or resource object.
+
+<table><tbody><tr><td>Aliases</td><td>alertUri, Alert</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Notes &lt;String&gt;<p>
 Notes of the action for the alert.
@@ -73,13 +73,13 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
- The updated alert
+ `nThe updated alert
 
 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVAlert -Alert /rest/alerts/11 -cleared
+PS C:\> Set-HPOVAlert -InputObject $Alert -Cleared
 </pre>
 Clears the alert.
 
@@ -172,10 +172,10 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
- The updated alert.
+ `nThe updated alert.
 
  _**System.Collections.ArrayLIst &lt;HPOneView.Alert&gt;**_
- Multiple updated alert resources.
+ `nMultiple updated alert resources.
 
 
 
@@ -252,7 +252,7 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
- The updated alert.
+ `nThe updated alert.
 
 
 

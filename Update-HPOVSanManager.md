@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -48,10 +48,10 @@ _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- Async Task to update SAN Manager
+ `nAsync Task to update SAN Manager
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- Single or Multiple Resources
+ `nSingle or Multiple Resources
 
 
 
@@ -130,10 +130,10 @@ _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- Async Task to update SAN Manager
+ `nAsync Task to update SAN Manager
 
  _**System.Array**_
- Single or Multiple Resources
+ `nSingle or Multiple Resources
 
 
 
@@ -201,7 +201,7 @@ _**System.Array**_
 ### Return Values
 
 _**System.Array**_
- Single or Multiple Resources
+ `nSingle or Multiple Resources
 
 
 

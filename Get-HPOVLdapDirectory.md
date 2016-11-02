@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -54,9 +54,9 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
- Authentication Directory settings object
+ `nAuthentication Directory settings object
  _**System.Collections.ArrayList **_
- Multiple Authentication Directory settings objects
+ `nMultiple Authentication Directory settings objects
 
 
 ### Examples
@@ -151,10 +151,10 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
- Authentication Directory settings object.
+ `nAuthentication Directory settings object.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
- Multiple Authentication Directory settings objects.
+ `nMultiple Authentication Directory settings objects.
 
 
 
@@ -252,10 +252,10 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
- Authentication Directory settings object.
+ `nAuthentication Directory settings object.
 
  _**System.Array**_
- Multiple Authentication Directory settings objects.
+ `nMultiple Authentication Directory settings objects.
 
 
 

@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -45,10 +45,10 @@ _**None.  This Cmdlet does not support pipeline operations.**_
 ### Return Values
 
 _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomObject]**_
- Single IPv4 Subnet Address Pool Range.
+ `nSingle IPv4 Subnet Address Pool Range.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.IPv4AddressSubnet&gt;**_
- Collection of IPv4 Subnet Address Pool Range(s).
+ `nCollection of IPv4 Subnet Address Pool Range(s).
 
 
 

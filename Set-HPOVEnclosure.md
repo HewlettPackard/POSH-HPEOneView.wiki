@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -57,9 +57,9 @@ _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
- Single async task resource for resource name update
+ `nSingle async task resource for resource name update
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AsyncTask&gt;**_
- Collection of async tasks
+ `nCollection of async tasks
 
 
 ### Examples

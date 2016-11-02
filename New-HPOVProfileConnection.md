@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="1.20"></a>
 ### <u>HPE OneView 1.20 Library</u>
 
@@ -122,7 +122,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- Returns a connection object which may be used during profile creation with the New-HPOVProfile CMDLET.
+ `nReturns a connection object which may be used during profile creation with the New-HPOVProfile CMDLET.
 
 
 

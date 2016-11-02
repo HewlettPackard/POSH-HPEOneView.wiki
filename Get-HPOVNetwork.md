@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -58,13 +58,13 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Networking.EthernetNetwork**_
- Single Ethernet Network resource
+ `nSingle Ethernet Network resource
  _**HPOneView.Networking.FibreChannelNetwork**_
- Single Fibre Channel Network resource
+ `nSingle Fibre Channel Network resource
  _**HPOneView.Networking.FCoENetwork**_
- Single FCoE Network resource
+ `nSingle FCoE Network resource
  _**System.Collections.ArrayList**_
- Multiple Network Object resources
+ `nMultiple Network Object resources
 
 
 
@@ -237,16 +237,16 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Networking.EthernetNetwork [System.Management.Automation.PSCustomObject]**_
- Single Ethernet Network resource.
+ `nSingle Ethernet Network resource.
 
  _**HPOneView.Networking.FibreChannelNetwork [System.Management.Automation.PSCustomObject]**_
- Single Fibre Channel Network resource.
+ `nSingle Fibre Channel Network resource.
 
  _**HPOneView.Networking.FCoENetwork [System.Management.Automation.PSCustomObject]**_
- Single FCoE Network resource.
+ `nSingle FCoE Network resource.
 
  _**System.Collections.ArrayList**_
- Multiple Network Object resources
+ `nMultiple Network Object resources
 
 
 
@@ -414,13 +414,13 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.Networks.Ethernet [System.Management.Automation.PSCustomObject]**_
- Single Ethernet Network resource.
+ `nSingle Ethernet Network resource.
 
  _**HPOneView.Networking.Networks.FibreChannel [System.Management.Automation.PSCustomObject]**_
- Single Fibre Channel Network resource.
+ `nSingle Fibre Channel Network resource.
 
  _**System.Array**_
- Multiple Network resources
+ `nMultiple Network resources
 
 
 

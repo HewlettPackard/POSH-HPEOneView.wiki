@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -42,10 +42,10 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuditLogEntry [System.Management.Automation.PSCustomObject]**_
- Single Appliance Audit Log Entry
+ `nSingle Appliance Audit Log Entry
 
  _**System.Collections.ArrayList **_
- Multiple  Appliance Audit Log Entries
+ `nMultiple  Appliance Audit Log Entries
 
 
 
@@ -130,10 +130,10 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuditLogEntry [System.Management.Automation.PSCustomObject]**_
- Single Appliance Audit Log Entry
+ `nSingle Appliance Audit Log Entry
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuditLogEntry&gt;**_
- Multiple  Appliance Audit Log Entries
+ `nMultiple  Appliance Audit Log Entries
 
 
 
@@ -215,7 +215,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**The generated audit log File**_
- 
+ `n
  The generated audit log File
 
 

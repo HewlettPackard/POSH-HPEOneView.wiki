@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -53,13 +53,13 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.InterconnectType [System.Management.Automation.PSCustomObject]**_
- Single Interconnect Type resource.
+ `nSingle Interconnect Type resource.
 
  _**System.Collections.ArrayList &lt;HPOneView.Networking.InterconnectType&gt;**_
- Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
+ `nMultiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
 
  _**An Interconnect Type or collection of Interconnect Types.**_
- 
+ `n
 
 
 ### Examples
@@ -147,13 +147,13 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.InterconnectType [System.Management.Automation.PSCustomObject]**_
- Single Interconnect Type resource.
+ `nSingle Interconnect Type resource.
 
  _**System.Collections.ArrayList &lt;HPOneView.Networking.InterconnectType&gt;**_
- Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
+ `nMultiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
 
  _**An Interconnect Type or collection of Interconnect Types.**_
- 
+ `n
  An Interconnect Type or collection of Interconnect Types.
 
 
@@ -234,13 +234,13 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- Single Interconnect Type resource.
+ `nSingle Interconnect Type resource.
 
  _**System.Array**_
- Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
+ `nMultiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
 
  _**An Interconnect Type or collection of Interconnect Types.**_
- 
+ `n
  An Interconnect Type or collection of Interconnect Types.
 
 

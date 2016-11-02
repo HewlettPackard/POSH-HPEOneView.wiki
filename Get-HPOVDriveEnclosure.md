@@ -1,5 +1,5 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -45,9 +45,9 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.DriveEnclosure [System.Management.Automation.PSCustomObject]**_
- Single resource object.
+ `nSingle resource object.
  _**System.Collections.ArrayList &lt;HPOneView.Storage.DriveEnclosure&gt;**_
- Multiple resource objects.
+ `nMultiple resource objects.
 
 
 ### Examples

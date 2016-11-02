@@ -1,6 +1,6 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -46,9 +46,9 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
- If successful, returns Appliance Async Task object to monitor.
+ `nIf successful, returns Appliance Async Task object to monitor.
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AsyncTask&gt;**_
- Collection of Appliance Async Task objects to monitor.
+ `nCollection of Appliance Async Task objects to monitor.
 
 
 ### Examples
@@ -116,11 +116,11 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- 
+ `n
  If successful, returns Appliance Async Task object to monitor.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- 
+ `n
  Collection of Appliance Async Task objects to monitor.
 
 

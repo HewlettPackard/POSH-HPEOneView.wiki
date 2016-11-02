@@ -1,7 +1,7 @@
 ﻿<a name="top"></a>
- #### <a href="#3.00">Library Version 3.00</a>
- #### <a href="#2.00">Library Version 2.00</a>
- #### <a href="#1.20">Library Version 1.20</a>
+ <h4><a href="#3.00">Library Version 3.00</a></h4>
+ <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
 ### <u>HPE OneView 3.00 Library</u>
 
@@ -66,13 +66,13 @@ _**SecureString**_
 ### Return Values
 
 _**3 files will be created:**_
- 
+ `n
  * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
  * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key
  * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate
 
  _**Pkcs12/PFX certificate file**_
- If ConvertToPfX is used, the Pkcs12/PFX compliant certificate file is created, {ApplianceConnection_Name}_privateKey.pfx
+ `nIf ConvertToPfX is used, the Pkcs12/PFX compliant certificate file is created, {ApplianceConnection_Name}_privateKey.pfx
 
 
 ### Examples
@@ -155,7 +155,7 @@ _**SecureString**_
 ### Return Values
 
 _**3 files will be created:**_
- 
+ `n
      * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
      * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key
      * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate
@@ -232,7 +232,7 @@ _**SecureString**_
 ### Return Values
 
 _**3 files will be created:**_
- 
+ `n
      • ca.pem - Appliance Root Certificate Authority
      • cert.pem - Appliance managed rabbitmq_readonly user Public Key
      • privateKey.pem - Appliance managed rabbitmq_readonly user Client Certificate
