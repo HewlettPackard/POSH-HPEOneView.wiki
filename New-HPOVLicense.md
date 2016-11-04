@@ -53,7 +53,8 @@ _**System.String**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe License resource just added to the apliance
+ 
+The License resource just added to the apliance
 
 
 ### Examples
@@ -137,7 +138,8 @@ _**System.String**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe License resource just added to the appliance.
+ 
+The License resource just added to the appliance.
 
 
 
@@ -212,7 +214,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe License resource just added to the apliance.
+ 
+The License resource just added to the apliance.
 
 
 

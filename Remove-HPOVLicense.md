@@ -59,9 +59,11 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSuccess message
+ 
+Success message
  _**System.Management.Automation.ErrorRecord**_
- `nError message of in-use license key
+ 
+Error message of in-use license key
 
 
 ### Examples
@@ -147,10 +149,12 @@ _**HPOneView.Appliance.License [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSuccess message.
+ 
+Success message.
 
  _**System.Management.Automation.ErrorRecord**_
- `nError message of in-use license key.
+ 
+Error message of in-use license key.
 
 
 
@@ -225,10 +229,12 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.String**_
- `nSuccess message.
+ 
+Success message.
 
  _**System.Management.Automation.ErrorRecord**_
- `nError message of in-use license key.
+ 
+Error message of in-use license key.
 
 
 

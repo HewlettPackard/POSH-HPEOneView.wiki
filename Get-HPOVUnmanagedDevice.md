@@ -52,9 +52,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
- `nSingle Unmanaged Device resource object
+ 
+Single Unmanaged Device resource object
  _**System.Collections.ArrayList **_
- `nMultiple Unmanaged Device resource objects
+ 
+Multiple Unmanaged Device resource objects
 
 
 ### Examples
@@ -124,10 +126,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
- `nSingle Unmanaged Device resource object.
+ 
+Single Unmanaged Device resource object.
 
  _**System.Collections.ArrayList &lt;HPOneView.UnmanagedResource&gt;**_
- `nMultiple Unmanaged Device resource objects.
+ 
+Multiple Unmanaged Device resource objects.
 
 
 
@@ -190,10 +194,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
- `nSingle Unmanaged Device resource object.
+ 
+Single Unmanaged Device resource object.
 
  _**System.Array**_
- `nMultiple Unmanaged Device resource objects.
+ 
+Multiple Unmanaged Device resource objects.
 
 
 

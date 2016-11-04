@@ -88,9 +88,11 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle association index entry
+ 
+Single association index entry
  _**System.Collections.ArrayList **_
- `nMultiple association index entries 
+ 
+Multiple association index entries 
  The matching index entries
 
 
@@ -194,10 +196,12 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle association index entry.
+ 
+Single association index entry.
 
  _**System.Collections.ArrayList**_
- `nMultiple association index entries.
+ 
+Multiple association index entries.
  
  The matching index entries
 
@@ -298,10 +302,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `n    Single association index entry.
+ 
+    Single association index entry.
 
  _**System.Array**_
- `n    Multiple association index entries.
+ 
+    Multiple association index entries.
  
  The matching index entries
 

@@ -41,7 +41,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.Update.Pending [System.Management.Automation.PSCustomObject]**_
- `nPending appliance update
+ 
+Pending appliance update
 
 
 ### Examples
@@ -101,7 +102,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.Update.Pending [System.Management.Automation.PSCustomObject]**_
- `nPending appliance update.
+ 
+Pending appliance update.
 
 
 

@@ -132,7 +132,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nObject that contains the base64data property, which can then be written to a file or submitted to CA
+ 
+Object that contains the base64data property, which can then be written to a file or submitted to CA
 
 
 ### Examples
@@ -295,7 +296,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nObject that contains the base64data property, which can then be written to a file or submitted to CA.
+ 
+Object that contains the base64data property, which can then be written to a file or submitted to CA.
 
 
 
@@ -451,7 +453,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nObject that contains the base64data property, which can then be written to a file or submitted to CA.
+ 
+Object that contains the base64data property, which can then be written to a file or submitted to CA.
 
 
 

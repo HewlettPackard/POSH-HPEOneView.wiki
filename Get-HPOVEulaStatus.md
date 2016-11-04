@@ -40,7 +40,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.EulaStatus**_
- `nObject that returns the Appliance Name and if the EULA has been accepted with a boolean 'Accepted' property.
+ 
+Object that returns the Appliance Name and if the EULA has been accepted with a boolean 'Accepted' property.
 
 
 ### Examples
@@ -109,7 +110,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Boolean**_
- `nTrue if the appliance requires the EULA to be accepted, otherwise False.
+ 
+True if the appliance requires the EULA to be accepted, otherwise False.
 
 
 
@@ -166,7 +168,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Boolean**_
- `nTrue if the appliance requires the EULA to be accepted, otherwise False.
+ 
+True if the appliance requires the EULA to be accepted, otherwise False.
 
 
 

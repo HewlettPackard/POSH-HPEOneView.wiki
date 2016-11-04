@@ -48,10 +48,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
- `nSingle SAN Manager resource
+ 
+Single SAN Manager resource
 
  _**System.Collections.ArrayList &lt;HPOneView.Storage.SanManager&gt;**_
- `nMultiple SAN Manager resources
+ 
+Multiple SAN Manager resources
 
 
 
@@ -129,10 +131,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
- `nSingle SAN Manager resource
+ 
+Single SAN Manager resource
 
  _**System.Array**_
- `nMultiple SAN Manager resources
+ 
+Multiple SAN Manager resources
 
 
 
@@ -202,10 +206,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
- `nSingle SAN Manager resource
+ 
+Single SAN Manager resource
 
  _**System.Array**_
- `nMultiple SAN Manager resources
+ 
+Multiple SAN Manager resources
 
 
 

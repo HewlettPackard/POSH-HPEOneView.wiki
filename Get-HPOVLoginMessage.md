@@ -41,7 +41,8 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.LoginMessage**_
- `nIf successful, returns a resource
+ 
+If successful, returns a resource
 
 
 ### Examples
@@ -118,7 +119,8 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.LoginMessage**_
- `n
+ 
+
  If successful, returns a resource.
 
 

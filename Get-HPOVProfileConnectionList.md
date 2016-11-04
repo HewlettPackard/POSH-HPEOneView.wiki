@@ -36,7 +36,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- `n      Formatted table of Server Profile Connections.
+ 
+      Formatted table of Server Profile Connections.
 
 
 

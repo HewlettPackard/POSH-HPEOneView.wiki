@@ -98,7 +98,8 @@ _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync create task
+ 
+Async create task
 
 
 
@@ -249,7 +250,8 @@ _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync create task
+ 
+Async create task
 
 
 
@@ -391,7 +393,8 @@ _**System.String**_
 ### Return Values
 
 _**&gt;HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync create task
+ 
+Async create task
 
 
 

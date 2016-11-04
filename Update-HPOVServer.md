@@ -55,7 +55,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task that tracks the server refresh request
+ 
+Async task that tracks the server refresh request
 
 
 ### Examples
@@ -136,7 +137,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task that tracks the server refresh request.
+ 
+Async task that tracks the server refresh request.
 
 
 
@@ -209,7 +211,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task that tracks the server refresh request.
+ 
+Async task that tracks the server refresh request.
 
 
 

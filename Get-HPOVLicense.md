@@ -62,7 +62,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.License**_
- `nHPE OneView License
+ 
+HPE OneView License
 
 
 
@@ -196,7 +197,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.License**_
- `nHPE OneView License
+ 
+HPE OneView License
 
 
 
@@ -316,7 +318,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.License**_
- `nHP OneView License
+ 
+HP OneView License
 
 
 

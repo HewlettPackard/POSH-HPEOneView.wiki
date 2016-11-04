@@ -122,7 +122,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nReturns a connection object which may be used during profile creation with the New-HPOVProfile CMDLET.
+ 
+Returns a connection object which may be used during profile creation with the New-HPOVProfile CMDLET.
 
 
 

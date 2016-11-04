@@ -34,7 +34,8 @@ _**None.**_
 ### Return Values
 
 _**None.**_
- `n
+ 
+
  None
 
 
@@ -129,7 +130,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- `nFormatted table output showing the current user sessions to the appliance.
+ 
+Formatted table output showing the current user sessions to the appliance.
 
 
 

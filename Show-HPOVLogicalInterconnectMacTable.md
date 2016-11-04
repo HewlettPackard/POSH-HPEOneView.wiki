@@ -73,7 +73,8 @@ _**System.Collections.ArrayList **_
 ### Return Values
 
 _**System.Collections.ArrayList **_
- `nCollection of MAC Address Table entries
+ 
+Collection of MAC Address Table entries
 
 
 ### Examples
@@ -187,7 +188,8 @@ _**System.String**_
 ### Return Values
 
 _**System.Array**_
- `nCollection of MAC Address Table entries.
+ 
+Collection of MAC Address Table entries.
 
 
 
@@ -297,7 +299,8 @@ _**System.String**_
 ### Return Values
 
 _**System.Array**_
- `nCollection of MAC Address Table entries.
+ 
+Collection of MAC Address Table entries.
 
 
 

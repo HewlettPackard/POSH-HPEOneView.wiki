@@ -46,7 +46,8 @@ _**HPOneview.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Storage.ManagedSan.Zone [System.Management.Automation.PSCustomObject]**_
- `nManaged SAN Zone resource object
+ 
+Managed SAN Zone resource object
 
 
 ### Examples

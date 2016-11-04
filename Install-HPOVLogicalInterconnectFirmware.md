@@ -118,7 +118,8 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task
+ 
+Async task
 
 
 
@@ -271,7 +272,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task
+ 
+Async task
 
 
 
@@ -386,7 +388,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task
+ 
+Async task
 
 
 

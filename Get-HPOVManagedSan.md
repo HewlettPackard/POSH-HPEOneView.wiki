@@ -48,10 +48,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
- `nSingle Resource
+ 
+Single Resource
 
  _**System.Collections.ArrayList **_
- `nMultiple Resources
+ 
+Multiple Resources
 
 
 
@@ -131,10 +133,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
- `nSingle Resource
+ 
+Single Resource
 
  _**System.Collections.ArrayList &lt;HPOneView.Storage.ManagedSan&gt;**_
- `nMultiple Resources
+ 
+Multiple Resources
 
 
 
@@ -214,10 +218,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
- `nSingle Resource
+ 
+Single Resource
 
  _**System.Array**_
- `nMultiple Resources
+ 
+Multiple Resources
 
 
 

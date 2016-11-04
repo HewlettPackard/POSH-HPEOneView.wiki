@@ -31,7 +31,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Object**_
- `nWith a valid session ID, the Connected To appliance information is displayed.
+ 
+With a valid session ID, the Connected To appliance information is displayed.
 
 
 

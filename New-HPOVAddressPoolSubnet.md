@@ -67,7 +67,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomObject]**_
- `nNewly created IPv4 Address Subnet
+ 
+Newly created IPv4 Address Subnet
 
 
 ### Examples

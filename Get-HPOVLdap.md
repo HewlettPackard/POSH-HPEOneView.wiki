@@ -55,7 +55,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthGlobalDirectoryConfiguration [System.Management.Automation.PSCustomObject]**_
- `nGlobal Authentication Settings object
+ 
+Global Authentication Settings object
 
 
 ### Examples
@@ -149,7 +150,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthGlobalDirectoryConfiguration [System.Management.Automation.PSCustomObject]**_
- `nGlobal Authentication Settings object.
+ 
+Global Authentication Settings object.
 
 
 
@@ -245,7 +247,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthGlobalDirectoryConfiguration [System.Management.Automation.PSCustomObject]**_
- `nGlobal Authentication Settings object.
+ 
+Global Authentication Settings object.
 
 
 

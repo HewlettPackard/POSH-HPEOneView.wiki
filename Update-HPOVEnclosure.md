@@ -93,7 +93,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task Resource object for monitoring the enclosure import process
+ 
+Async task Resource object for monitoring the enclosure import process
 
 
 ### Examples
@@ -207,7 +208,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task Resource object for monitoring the enclosure import process.
+ 
+Async task Resource object for monitoring the enclosure import process.
 
 
 
@@ -302,7 +304,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task Resource object for monitoring the enclosure import process.
+ 
+Async task Resource object for monitoring the enclosure import process.
 
 
 

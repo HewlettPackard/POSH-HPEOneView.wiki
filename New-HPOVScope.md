@@ -76,7 +76,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.Scope [System.Management.Automation.PSCustomObject]**_
- `nAppliance Scope resource object.
+ 
+Appliance Scope resource object.
 
 
 ### Examples

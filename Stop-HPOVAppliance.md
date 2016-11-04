@@ -56,10 +56,12 @@ _**HPOneView.Appliance.Connection**_
 ### Return Values
 
 _**System.String**_
- `nWarning message the appliance is stopping
+ 
+Warning message the appliance is stopping
 
  _**Management.Automation.ErrorRecord**_
- `nGenerated error message
+ 
+Generated error message
 
 
 
@@ -143,10 +145,12 @@ _**HPOneView.Appliance.Connection**_
 ### Return Values
 
 _**System.String**_
- `nWarning message the appliance is stopping
+ 
+Warning message the appliance is stopping
 
  _**Management.Automation.ErrorRecord**_
- `nGenerated error message
+ 
+Generated error message
 
 
 
@@ -217,10 +221,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.String**_
- `nWarning message the appliance is stopping
+ 
+Warning message the appliance is stopping
 
  _**Management.Automation.ErrorRecord**_
- `nGenerated error message
+ 
+Generated error message
 
 
 

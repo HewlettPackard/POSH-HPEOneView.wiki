@@ -100,7 +100,8 @@ _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
- `nIf successful, returns a user resource
+ 
+If successful, returns a user resource
 
 
 ### Examples
@@ -230,7 +231,8 @@ _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nIf successful, returns a user resource.
+ 
+If successful, returns a user resource.
 
 
 
@@ -346,7 +348,8 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nIf successful, returns a user resource.
+ 
+If successful, returns a user resource.
 
 
 

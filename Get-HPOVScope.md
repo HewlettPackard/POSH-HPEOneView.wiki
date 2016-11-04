@@ -71,7 +71,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.ScopeCollection**_
- `nCollection of Appliance Scope resource objects.
+ 
+Collection of Appliance Scope resource objects.
 
 
 ### Examples

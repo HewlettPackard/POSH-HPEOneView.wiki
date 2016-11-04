@@ -98,11 +98,14 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nSingle Task resource
+ 
+Single Task resource
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple Task resources or formatted table list of tasks
+ 
+Multiple Task resources or formatted table list of tasks
  _**The matching task resources.**_
- `n
+ 
+
 
 
 ### Examples
@@ -235,13 +238,16 @@ _**System.String **_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nSingle Task resource.
+ 
+Single Task resource.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple Task resources or formatted table list of tasks.
+ 
+Multiple Task resources or formatted table list of tasks.
 
  _**The matching task resources.**_
- `n
+ 
+
  The matching task resources.
 
 
@@ -370,13 +376,16 @@ _**System.String **_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nSingle Task resource.
+ 
+Single Task resource.
 
  _**System.Array**_
- `nMultiple Task resources or formatted table list of tasks.
+ 
+Multiple Task resources or formatted table list of tasks.
 
  _**The matching task resources.**_
- `n
+ 
+
  The matching task resources.
 
 

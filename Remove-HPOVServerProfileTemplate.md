@@ -63,9 +63,11 @@ _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nA task resource that can be monitored for status of the profile deletion
+ 
+A task resource that can be monitored for status of the profile deletion
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple Async task resources.
+ 
+Multiple Async task resources.
 
 
 ### Examples

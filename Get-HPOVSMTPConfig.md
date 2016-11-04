@@ -41,7 +41,8 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nReturns SMTP Email Configurtion object from the specified appliance(s).
+ 
+Returns SMTP Email Configurtion object from the specified appliance(s).
 
 
 ### Examples
@@ -105,10 +106,12 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.SmtpConfiguration**_
- `nReturns SMTP Configuration object.
+ 
+Returns SMTP Configuration object.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.SmtpConfiguration&gt;**_
- `nMultiple SMTP Configuration objects, one per appliance connection.
+ 
+Multiple SMTP Configuration objects, one per appliance connection.
 
 
 

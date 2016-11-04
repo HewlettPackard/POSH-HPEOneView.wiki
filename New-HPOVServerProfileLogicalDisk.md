@@ -70,9 +70,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nLogical Disk configuration object
+ 
+Logical Disk configuration object
  _**System.Collections.ArrayList [System.Management.Automation.PSCustomObject]**_
- `nCollection of Logical Disk configuration objects
+ 
+Collection of Logical Disk configuration objects
 
 
 ### Examples
@@ -158,10 +160,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nLogical Disk configuration object.
+ 
+Logical Disk configuration object.
 
  _**System.Collections.ArrayList [System.Management.Automation.PSCustomObject]**_
- `nCollection of Logical Disk configuration objects.
+ 
+Collection of Logical Disk configuration objects.
 
 
 

@@ -53,13 +53,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.InterconnectType [System.Management.Automation.PSCustomObject]**_
- `nSingle Interconnect Type resource.
+ 
+Single Interconnect Type resource.
 
  _**System.Collections.ArrayList &lt;HPOneView.Networking.InterconnectType&gt;**_
- `nMultiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
+ 
+Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
 
  _**An Interconnect Type or collection of Interconnect Types.**_
- `n
+ 
+
 
 
 ### Examples
@@ -147,13 +150,16 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.InterconnectType [System.Management.Automation.PSCustomObject]**_
- `nSingle Interconnect Type resource.
+ 
+Single Interconnect Type resource.
 
  _**System.Collections.ArrayList &lt;HPOneView.Networking.InterconnectType&gt;**_
- `nMultiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
+ 
+Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
 
  _**An Interconnect Type or collection of Interconnect Types.**_
- `n
+ 
+
  An Interconnect Type or collection of Interconnect Types.
 
 
@@ -234,13 +240,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle Interconnect Type resource.
+ 
+Single Interconnect Type resource.
 
  _**System.Array**_
- `nMultiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
+ 
+Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
 
  _**An Interconnect Type or collection of Interconnect Types.**_
- `n
+ 
+
  An Interconnect Type or collection of Interconnect Types.
 
 

@@ -52,7 +52,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe newly created resource, or async task
+ 
+The newly created resource, or async task
 
 
 ### Examples
@@ -123,7 +124,8 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe newly created resource, or async task.
+ 
+The newly created resource, or async task.
 
 
 
@@ -186,7 +188,8 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe newly created resource, or async task.
+ 
+The newly created resource, or async task.
 
 
 

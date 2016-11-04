@@ -112,10 +112,12 @@ _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle Resource
+ 
+Single Resource
 
  _**System.Collections.ArrayList **_
- `nMultiple Resources
+ 
+Multiple Resources
 
 
 
@@ -263,10 +265,12 @@ _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
- `nSingle Updated Resource
+ 
+Single Updated Resource
 
  _**System.Collections.ArrayList &lt;HPOneView.Storage.ManagedSan&gt;**_
- `nMultiple Updated Resources
+ 
+Multiple Updated Resources
 
 
 
@@ -403,10 +407,12 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle Resource
+ 
+Single Resource
 
  _**System.Array**_
- `nMultiple Resources
+ 
+Multiple Resources
 
 
 

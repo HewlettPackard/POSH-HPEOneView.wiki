@@ -78,7 +78,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAdd Storage System Async Task.
+ 
+Add Storage System Async Task.
 
 
 
@@ -195,7 +196,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOenView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAdd Storage System Async Task.
+ 
+Add Storage System Async Task.
 
 
 
@@ -292,7 +294,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nAdd Storage System Async Task.
+ 
+Add Storage System Async Task.
 
 
 

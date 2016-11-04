@@ -67,7 +67,8 @@ _**System.Collections.ArrayList **_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nResource Removed Status
+ 
+Resource Removed Status
 
 
 
@@ -169,7 +170,8 @@ _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObjec
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nResource Removed Status
+ 
+Resource Removed Status
 
 
 
@@ -255,7 +257,8 @@ _**System.Array**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync removal task
+ 
+Async removal task
 
 
 

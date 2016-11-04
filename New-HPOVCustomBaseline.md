@@ -66,7 +66,8 @@ _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsyncronous task object to monitor.
+ 
+Asyncronous task object to monitor.
 
 
 ### Examples
@@ -150,7 +151,8 @@ _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nThe progress of in-progress or completion result.
+ 
+The progress of in-progress or completion result.
 
 
 

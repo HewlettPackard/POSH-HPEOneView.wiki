@@ -42,7 +42,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.HealthStatus [System.Management.Automation.PSCustomObject]**_
- `nAppliance health report in table format.
+ 
+Appliance health report in table format.
 
 
 
@@ -101,7 +102,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.HealthStatus [System.Management.Automation.PSCustomObject]**_
- `nAppliance health report in table format.
+ 
+Appliance health report in table format.
 
 
 
@@ -151,7 +153,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.HealthStatus [System.Management.Automation.PSCustomObject]**_
- `nAppliance health report in table format.
+ 
+Appliance health report in table format.
 
 
 

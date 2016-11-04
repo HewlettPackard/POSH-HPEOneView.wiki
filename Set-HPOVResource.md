@@ -52,7 +52,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe modified resource or async task depending on the resource being modified
+ 
+The modified resource or async task depending on the resource being modified
 
 
 ### Examples
@@ -127,7 +128,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe modified resource or async task depending on the resource being modified.
+ 
+The modified resource or async task depending on the resource being modified.
 
 
 
@@ -193,7 +195,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe modified resource or async task depending on the resource being modified.
+ 
+The modified resource or async task depending on the resource being modified.
 
 
 

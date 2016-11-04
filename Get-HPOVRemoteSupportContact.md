@@ -45,7 +45,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe configured Remote Support Contact.
+ 
+The configured Remote Support Contact.
 
 
 

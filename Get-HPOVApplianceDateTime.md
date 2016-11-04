@@ -45,7 +45,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceServerDateTime [System.Management.Automation.PSCustomObject]**_
- `nDate/Time object.
+ 
+Date/Time object.
 
 
 
@@ -115,7 +116,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nDate/Time object.
+ 
+Date/Time object.
 
 
 

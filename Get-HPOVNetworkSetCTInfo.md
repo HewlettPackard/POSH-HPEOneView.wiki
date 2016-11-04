@@ -37,13 +37,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `n   Single Network Set
+ 
+   Single Network Set
 
  _**System.Array**_
- `nMultiple Network Sets
+ 
+Multiple Network Sets
 
  _**The network set resources with included default connection information.**_
- `n
+ 
+
  The network set resources with included default connection information.
 
 

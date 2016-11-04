@@ -42,7 +42,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.GlobalSetting [System.Management.Automation.PSCustomObject]**_
- `nObject resource with the global setting value
+ 
+Object resource with the global setting value
 
 
 ### Examples
@@ -112,7 +113,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.GlobalSetting [System.Management.Automation.PSCustomObject]**_
- `nObject resource with the global setting value.
+ 
+Object resource with the global setting value.
 
 
 
@@ -174,7 +176,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Boolean**_
- `nTrue if the global setting is enabled
+ 
+True if the global setting is enabled
  False if the global setting is disabled
 
 

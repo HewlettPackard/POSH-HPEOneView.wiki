@@ -70,7 +70,8 @@ _**HPOneView.Appliance.ScopeCollection**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsyncronous task resource that updates the Scope and associated resources.
+ 
+Asyncronous task resource that updates the Scope and associated resources.
 
 
 ### Examples

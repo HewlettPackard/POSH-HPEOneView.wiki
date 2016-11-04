@@ -72,11 +72,14 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle Uplink Set
+ 
+Single Uplink Set
  _**System.Collections.ArrayList **_
- `nMultiple Uplink Sets
+ 
+Multiple Uplink Sets
  _**Collection of Uplink Sets**_
- `n
+ 
+
 
 
 ### Examples
@@ -185,13 +188,16 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 ### Return Values
 
 _**HPOneView.Networking.UplinkSet [System.Management.Automation.PSCustomObject]**_
- `nSingle Uplink Set
+ 
+Single Uplink Set
 
  _**System.Collections.ArrayList &lt;HPOneView.Networking.UplinkSet&gt;**_
- `nMultiple Uplink Sets
+ 
+Multiple Uplink Sets
 
  _**Collection of Uplink Sets**_
- `n
+ 
+
  Collection of Uplink Sets
 
 
@@ -286,16 +292,20 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Networking.LogicalInterconnect.UplinkSet.Ethernet [System.Management.Automation.PSCustomObject]**_
- `n   Single Ethernet Uplink Set Object
+ 
+   Single Ethernet Uplink Set Object
 
  _**HPOneView.Networking.LogicalInterconnect.UplinkSet.FibreChannel [System.Management.Automation.PSCustomObject]**_
- `n   Single FibreChannel Uplink Set Object
+ 
+   Single FibreChannel Uplink Set Object
 
  _**System.Collections.ArrayList**_
- `n   Multiple Uplink Set Objectss
+ 
+   Multiple Uplink Set Objectss
 
  _**Collection of Uplink Sets**_
- `n
+ 
+
  Collection of Uplink Sets
 
 

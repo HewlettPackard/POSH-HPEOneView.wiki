@@ -63,10 +63,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
- `nSingle Storage System
+ 
+Single Storage System
 
  _**System.Collections.ArrayList &lt;HPOneView.Storage.System&gt;**_
- `nMultiple Storage Systems
+ 
+Multiple Storage Systems
 
 
 
@@ -200,10 +202,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.StorageSystem [System.Management.Automation.PSCustomObject]**_
- `nSingle Storage System
+ 
+Single Storage System
 
  _**System.Collections.ArrayList &lt;HPOneView.StorageSystem&gt;**_
- `nMultiple Storage Systems
+ 
+Multiple Storage Systems
 
 
 
@@ -320,10 +324,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle Stroage System
+ 
+Single Stroage System
 
  _**System.Array**_
- `nMultiple Storage Systems
+ 
+Multiple Storage Systems
 
 
 

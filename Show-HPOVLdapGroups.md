@@ -67,10 +67,12 @@ _**System.Security.SecureString**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroup [System.Management.Automation.PSCustomObject]**_
- `nAuthentication Directory Group
+ 
+Authentication Directory Group
 
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.AuthDirectoryGroup&gt;**_
- `nArray of Authentication Directory Groups found
+ 
+Array of Authentication Directory Groups found
 
 
 ### Examples
@@ -163,10 +165,12 @@ _**System.Security.SecureString**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroup [System.String]**_
- `nAuthentication Directory Group
+ 
+Authentication Directory Group
 
  _**System.Array**_
- `nArray of Authentication Directory Groups found.
+ 
+Array of Authentication Directory Groups found.
 
 
 

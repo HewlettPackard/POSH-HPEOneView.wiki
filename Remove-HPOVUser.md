@@ -58,7 +58,8 @@ _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Collections.Hashtable**_
- `nSuccess message if user was deleted
+ 
+Success message if user was deleted
 
 
 ### Examples
@@ -140,7 +141,8 @@ _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.String**_
- `nSuccess message if user was deleted.
+ 
+Success message if user was deleted.
 
 
 
@@ -212,7 +214,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.String**_
- `nSuccess message if user was deleted.
+ 
+Success message if user was deleted.
 
 
 

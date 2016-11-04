@@ -48,7 +48,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices 
+ 
+Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices 
  #.EXAMPLE
  PS C:\> $Task = gc C:\dir\hpov.cer | Install-HPOVApplianceCertificate | Wait-HPOVTaskComplete
  
@@ -123,7 +124,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
+ 
+Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
  
  #.EXAMPLE
  PS C:\> $Task = gc C:\dir\hpov.cer | Install-HPOVApplianceCertificate | Wait-HPOVTaskComplete
@@ -191,7 +193,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
+ 
+Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
  
  #.EXAMPLE
  PS C:\> $Task = gc C:\dir\hpov.cer | Install-HPOVApplianceCertificate | Wait-HPOVTaskComplete

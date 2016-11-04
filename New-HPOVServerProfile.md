@@ -455,7 +455,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nIf successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned
+ 
+If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned
 
 
 ### Examples
@@ -1082,7 +1083,8 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nIf successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
+ 
+If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
 
 
 

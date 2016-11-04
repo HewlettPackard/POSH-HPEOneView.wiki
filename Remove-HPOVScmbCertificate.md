@@ -51,7 +51,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nResource deleted response.
+ 
+Resource deleted response.
 
 
 

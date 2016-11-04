@@ -69,9 +69,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Collections.ArrayList **_
- `nIf bandwidth settings are specified, the newly created Network Set resource is returned
+ 
+If bandwidth settings are specified, the newly created Network Set resource is returned
  _**System.Management.Automation.PSCustomObject**_
- `nIf no bandwidth settings specified, an async task object is returned
+ 
+If no bandwidth settings specified, an async task object is returned
 
 
 ### Examples
@@ -173,10 +175,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- `nIf bandwidth settings are specified, the newly created Network Set resource is returned.
+ 
+If bandwidth settings are specified, the newly created Network Set resource is returned.
 
  _**System.Management.Automation.PSCustomObject**_
- `nIf no bandwidth settings specified, an async task object is returned.
+ 
+If no bandwidth settings specified, an async task object is returned.
 
 
 
@@ -270,10 +274,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- `nIf bandwidth settings are specified, the newly created Network Set resource and its associated Connection Template are returned.
+ 
+If bandwidth settings are specified, the newly created Network Set resource and its associated Connection Template are returned.
 
  _**System.Management.Automation.PSCustomObject**_
- `nIf no bandwidth settings specified, an async task object is returned.
+ 
+If no bandwidth settings specified, an async task object is returned.
 
 
 

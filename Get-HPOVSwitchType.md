@@ -56,13 +56,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.SwitchType [System.Management.Automation.PSCustomObject]**_
- `nSingle Switch Type resource.
+ 
+Single Switch Type resource.
 
  _**System.Collections.ArrayList &lt;HPOneView.Networking.SwitchType&gt;**_
- `nMultiple Switch Type resources.
+ 
+Multiple Switch Type resources.
 
  _**A Switch Type or collection of Switch Types.**_
- `n
+ 
+
 
 
 ### Examples

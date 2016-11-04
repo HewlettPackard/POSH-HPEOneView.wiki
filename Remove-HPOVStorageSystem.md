@@ -65,7 +65,8 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync Task
+ 
+Async Task
 
 
 
@@ -160,7 +161,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync Task resource.
+ 
+Async Task resource.
 
 
 
@@ -248,7 +250,8 @@ _**System.String**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nAsync Task
+ 
+Async Task
 
 
 

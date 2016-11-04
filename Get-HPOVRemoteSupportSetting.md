@@ -47,7 +47,8 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.RemoteSupport.ResourceSetting [System.Management.Automation.PSCustomObject]**_
- `nRemote Support Settings object.
+ 
+Remote Support Settings object.
 
 
 

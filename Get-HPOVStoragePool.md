@@ -54,13 +54,16 @@ _**HPOneView.Storage.System**_
 ### Return Values
 
 _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
- `nSingle Storage Pool resource
+ 
+Single Storage Pool resource
 
  _**System.Collections.ArrayList **_
- `nMultiple Storage Pool resources
+ 
+Multiple Storage Pool resources
 
  _**The matching storage pool resources.**_
- `n
+ 
+
 
 
 ### Examples
@@ -192,13 +195,16 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
- `nSingle Storage Pool resource
+ 
+Single Storage Pool resource
 
  _**System.Array**_
- `nMultiple Storage Pool resources
+ 
+Multiple Storage Pool resources
 
  _**The matching storage pool resources.**_
- `n
+ 
+
  The matching storage pool resources.
 
 
@@ -327,13 +333,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
- `nSingle Storage Pool resource
+ 
+Single Storage Pool resource
 
  _**System.Array**_
- `nMultiple Storage Pool resources
+ 
+Multiple Storage Pool resources
 
  _**The matching storage pool resources.**_
- `n
+ 
+
  The matching storage pool resources.
 
 

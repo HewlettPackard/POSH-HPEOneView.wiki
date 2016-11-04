@@ -56,7 +56,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nRemoval async task
+ 
+Removal async task
 
 
 ### Examples
@@ -146,7 +147,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nRemoval async task.
+ 
+Removal async task.
 
 
 
@@ -234,7 +236,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nRemoval async task.
+ 
+Removal async task.
 
 
 

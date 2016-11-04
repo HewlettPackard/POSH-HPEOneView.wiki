@@ -36,7 +36,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**PKI.HPOneView.Certificate**_
- `nIf Certificate is untrusted, the cert object will be displayed to the user.
+ 
+If Certificate is untrusted, the cert object will be displayed to the user.
 
 
 

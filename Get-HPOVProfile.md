@@ -63,13 +63,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle Server Profile
+ 
+Single Server Profile
 
  _**System.Array**_
- `nMultiple Server Profiles
+ 
+Multiple Server Profiles
 
  _**The matching server profile resources.**_
- `n
+ 
+
  The matching server profile resources.
 
 

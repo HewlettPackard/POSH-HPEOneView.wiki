@@ -48,7 +48,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.RemtoeSupport.Schedule [System.Management.Automation.PSCustomObject]**_
- `nThe configured Remote Support data collection schedule.
+ 
+The configured Remote Support data collection schedule.
 
 
 

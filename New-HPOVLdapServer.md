@@ -53,7 +53,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryServer [System.Management.Automation.PSCustomObject]**_
- `nNew LDAP Server Resource Object to be used with New-HPOVLdap CMDLET
+ 
+New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET
 
 
 ### Examples
@@ -140,10 +141,12 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryServer [System.Management.Automation.PSCustomObject]**_
- `nNew LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
+ 
+New LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectoryServer&gt;**_
- `nCollection of new LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
+ 
+Collection of new LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
 
 
 
@@ -227,7 +230,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Collections.Hashtable**_
- `nNew LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
+ 
+New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET.
 
 
 

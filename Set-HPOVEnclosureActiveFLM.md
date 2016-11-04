@@ -56,10 +56,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Object**_
- `nEnclosure Report
+ 
+Enclosure Report
 
  _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task resource to monitor
+ 
+Async task resource to monitor
 
 
 ### Examples

@@ -87,7 +87,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.SnmpTrapDestination [System.Management.Automation.PSCustomObject]**_
- `nSNMP Trap desitnation object for an SNMP Configuration Object
+ 
+SNMP Trap desitnation object for an SNMP Configuration Object
 
 
 ### Examples
@@ -197,7 +198,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.SnmpTrapDestination [System.Management.Automation.PSCustomObject]**_
- `nSNMP Trap desitnation object for an SNMP Configuration Object.
+ 
+SNMP Trap desitnation object for an SNMP Configuration Object.
 
 
 

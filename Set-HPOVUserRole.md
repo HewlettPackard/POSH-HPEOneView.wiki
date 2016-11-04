@@ -61,7 +61,8 @@ _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
- `nUpdated user account with new role(s)
+ 
+Updated user account with new role(s)
 
 
 ### Examples
@@ -141,7 +142,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**Updated user account with new role(s).**_
- `n
+ 
+
  Updated user account with new role(s).
 
 
@@ -212,7 +214,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**Updated user account with new role(s).**_
- `n
+ 
+
  Updated user account with new role(s).
 
 

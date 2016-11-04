@@ -66,9 +66,11 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.Task {System.Management.Automation.PSCustomObject}**_
- `nAsync update task
+ 
+Async update task
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.Task&gt;**_
- `nMultiple Async update tasks
+ 
+Multiple Async update tasks
 
 
 ### Examples
@@ -161,10 +163,12 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.Task {System.Management.Automation.PSCustomObject}**_
- `nAsync update task.
+ 
+Async update task.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.Task&gt;**_
- `nMultiple Async update tasks.
+ 
+Multiple Async update tasks.
 
 
 

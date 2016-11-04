@@ -85,7 +85,8 @@ _**HPOneView.Storage.System.Pool [System.Management.Automation.PSCustomObject]**
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nCreated Storage Volume Template resource
+ 
+Created Storage Volume Template resource
 
 
 ### Examples
@@ -210,7 +211,8 @@ _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nCreated Storage Volume Template resource.
+ 
+Created Storage Volume Template resource.
 
 
 
@@ -320,7 +322,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nCreated Storage Volume Template resource.
+ 
+Created Storage Volume Template resource.
 
 
 

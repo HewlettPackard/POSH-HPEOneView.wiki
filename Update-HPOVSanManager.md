@@ -48,10 +48,12 @@ _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync Task to update SAN Manager
+ 
+Async Task to update SAN Manager
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nSingle or Multiple Resources
+ 
+Single or Multiple Resources
 
 
 
@@ -130,10 +132,12 @@ _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync Task to update SAN Manager
+ 
+Async Task to update SAN Manager
 
  _**System.Array**_
- `nSingle or Multiple Resources
+ 
+Single or Multiple Resources
 
 
 
@@ -201,7 +205,8 @@ _**System.Array**_
 ### Return Values
 
 _**System.Array**_
- `nSingle or Multiple Resources
+ 
+Single or Multiple Resources
 
 
 

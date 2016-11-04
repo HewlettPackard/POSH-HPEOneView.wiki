@@ -121,7 +121,8 @@ _**HPOneView.Networking.EthernetNetwork [System.Management.Automation.PSCustomOb
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nThe Update Network Resource Task object
+ 
+The Update Network Resource Task object
 
 
 ### Examples
@@ -273,7 +274,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nThe Update Network Resource Task object.
+ 
+The Update Network Resource Task object.
 
 
 
@@ -412,7 +414,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nThe Update Network Resource Task object.
+ 
+The Update Network Resource Task object.
 
 
 

@@ -87,7 +87,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nNewly created and assigned Address Pool Range resource object.
+ 
+Newly created and assigned Address Pool Range resource object.
 
 
 
@@ -192,7 +193,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `n    Newly created and assigned Address Pool Range resource object.
+ 
+    Newly created and assigned Address Pool Range resource object.
 
 
 

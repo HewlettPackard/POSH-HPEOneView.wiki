@@ -60,7 +60,8 @@ _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nA PSCustomObject is returned indicating successful removal of the resource
+ 
+A PSCustomObject is returned indicating successful removal of the resource
 
 
 ### Examples
@@ -146,7 +147,8 @@ _**HPOenView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nA PSCustomObject is returned indicating successful removal of the resource.
+ 
+A PSCustomObject is returned indicating successful removal of the resource.
 
 
 
@@ -221,7 +223,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**Async Task to update SAN Manager [System.Management.Automation.PSCustomObject]**_
- `nRemoval async task resource
+ 
+Removal async task resource
 
 
 

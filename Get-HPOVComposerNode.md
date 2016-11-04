@@ -40,9 +40,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.ComposerNode [System.Management.Automation.PSCustomObject]**_
- `nSingle Synergy Compose node.
+ 
+Single Synergy Compose node.
  _**System.Collections.ArrayList &lt;HPOneView.ComposerNode&gt;**_
- `nMultiple Synergy Compose nodes.
+ 
+Multiple Synergy Compose nodes.
 
 
 ### Examples

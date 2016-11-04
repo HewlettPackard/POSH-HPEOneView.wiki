@@ -124,7 +124,8 @@ _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nUpdate async task
+ 
+Update async task
 
 
 ### Examples
@@ -276,7 +277,8 @@ _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nUpdate async task.
+ 
+Update async task.
 
 
 
@@ -367,7 +369,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nUpdate async task.
+ 
+Update async task.
 
 
 

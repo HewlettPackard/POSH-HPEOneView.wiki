@@ -41,7 +41,8 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe updated alert.
+ 
+The updated alert.
 
 
 

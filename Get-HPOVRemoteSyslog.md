@@ -41,9 +41,11 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.RemoteSyslog [System.Management.Automation.PSCustomObject]**_
- `nIf successful, returns Appliance Syslog settings
+ 
+If successful, returns Appliance Syslog settings
  _**System.Collections.ArrayList &lt;HPOneView.RemoteSyslog&gt;**_
- `nCollection of Appliance Syslog settings
+ 
+Collection of Appliance Syslog settings
 
 
 ### Examples
@@ -119,11 +121,13 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.RemoteSyslog [System.Management.Automation.PSCustomObject]**_
- `n
+ 
+
  If successful, returns Appliance Syslog settings.
 
  _**System.Collections.ArrayList &lt;HPOneView.RemoteSyslog&gt;**_
- `n
+ 
+
  Collection of Appliance Syslog settings.
 
 

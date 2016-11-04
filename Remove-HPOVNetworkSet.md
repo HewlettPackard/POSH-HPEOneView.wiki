@@ -59,7 +59,8 @@ _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nRemoval task
+ 
+Removal task
 
 
 ### Examples
@@ -154,10 +155,12 @@ _**System.Name**_
 ### Return Values
 
 _**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nRemoval async task.
+ 
+Removal async task.
 
  _**System.Collections.ArrayList &lt;HPOneView.Applinace.TaskResource&gt;**_
- `nMultiple removal async tasks.
+ 
+Multiple removal async tasks.
 
 
 
@@ -242,7 +245,8 @@ _**System.Name**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nRemoval task.
+ 
+Removal task.
 
 
 

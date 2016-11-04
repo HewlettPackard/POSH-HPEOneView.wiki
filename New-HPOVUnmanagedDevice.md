@@ -77,7 +77,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
- `nNewly created Unmanaged Device resource
+ 
+Newly created Unmanaged Device resource
 
 
 ### Examples
@@ -178,7 +179,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
- `nNewly created Unmanaged Device resource.
+ 
+Newly created Unmanaged Device resource.
 
 
 
@@ -256,7 +258,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
- `nNewly created Unmanaged Device resource.
+ 
+Newly created Unmanaged Device resource.
 
 
 

@@ -53,9 +53,11 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Collections.ArrayList&lt;HPOneView.Appliance.AsyncTask&gt;**_
- `nCollection of task resource objects
+ 
+Collection of task resource objects
  _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
- `nAn HPE OneView task resource object
+ 
+An HPE OneView task resource object
 
 
 ### Examples
@@ -157,10 +159,12 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAn HPE OneView task resource object.
+ 
+An HPE OneView task resource object.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nCollection of task resource objects.
+ 
+Collection of task resource objects.
 
 
 

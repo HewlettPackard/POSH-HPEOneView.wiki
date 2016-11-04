@@ -52,7 +52,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nAppliance Authentication Directory setting.
+ 
+Appliance Authentication Directory setting.
 
 
 
@@ -132,10 +133,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
- `nAuthentication Directory settings object.
+ 
+Authentication Directory settings object.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
- `nMultiple Authentication Directory settings objects.
+ 
+Multiple Authentication Directory settings objects.
 
 
 
@@ -196,7 +199,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nAppliance Authentication Directory setting.
+ 
+Appliance Authentication Directory setting.
 
 
 

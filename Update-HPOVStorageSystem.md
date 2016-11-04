@@ -53,9 +53,11 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nUpdate Storage System async task object
+ 
+Update Storage System async task object
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple Update Storage System async task objects
+ 
+Multiple Update Storage System async task objects
 
 
 ### Examples
@@ -138,10 +140,12 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task resource to update Storage System.
+ 
+Async task resource to update Storage System.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple Async task resources to udpate Storage Systems.
+ 
+Multiple Async task resources to udpate Storage Systems.
 
 
 
@@ -218,10 +222,12 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle Storage System
+ 
+Single Storage System
 
  _**System.Array**_
- `nMultiple Storage Systems
+ 
+Multiple Storage Systems
 
 
 

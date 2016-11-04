@@ -47,11 +47,14 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle User resource
+ 
+Single User resource
  _**System.Collections.ArrayList **_
- `nMultiple User resourses, or formatted table displaying a report of user accounts
+ 
+Multiple User resourses, or formatted table displaying a report of user accounts
  _**User Account Information**_
- `n
+ 
+
 
 
 ### Examples
@@ -125,13 +128,16 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
- `nSingle User resource.
+ 
+Single User resource.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.User&gt;**_
- `nMultiple User resourses, or formatted table displaying a report of user accounts.
+ 
+Multiple User resourses, or formatted table displaying a report of user accounts.
 
  _**User Account Information**_
- `n
+ 
+
  User Account Information
 
 
@@ -203,13 +209,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `n      Single User resource.
+ 
+      Single User resource.
 
  _**System.Array**_
- `n      Multiple User resourses, or formatted table displaying a report of user accounts.
+ 
+      Multiple User resourses, or formatted table displaying a report of user accounts.
 
  _**User Account Information**_
- `n
+ 
+
  User Account Information
 
 

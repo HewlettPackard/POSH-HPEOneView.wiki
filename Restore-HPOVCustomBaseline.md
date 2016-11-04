@@ -41,7 +41,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nThe progress of in-progress or completion result
+ 
+The progress of in-progress or completion result
 
 
 ### Examples
@@ -105,7 +106,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nThe progress of in-progress or completion result.
+ 
+The progress of in-progress or completion result.
 
 
 

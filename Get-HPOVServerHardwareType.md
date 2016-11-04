@@ -54,10 +54,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.ServerHardwareType [System.Management.Automation.PSCustomObject]**_
- `nSingle Server Hardware type
+ 
+Single Server Hardware type
 
  _**System.Collections.ArrayList **_
- `nMultiple Server Hardware types
+ 
+Multiple Server Hardware types
 
 
 ### Examples
@@ -135,10 +137,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle Server Hardware type
+ 
+Single Server Hardware type
 
  _**System.Array**_
- `nMultiple Server Hardware types.
+ 
+Multiple Server Hardware types.
 
 
 
@@ -201,10 +205,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle Server Hardware type
+ 
+Single Server Hardware type
 
  _**System.Array**_
- `nMultiple Server Hardware types.
+ 
+Multiple Server Hardware types.
 
 
 

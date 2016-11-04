@@ -32,7 +32,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.IO.File**_
- `n{filename}.trace file is generated in the location specified in the Start-HPOVLibraryTrace Cmdlet
+ 
+{filename}.trace file is generated in the location specified in the Start-HPOVLibraryTrace Cmdlet
 
 
 ### Examples
@@ -82,7 +83,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.IO.File**_
- `n{filename}.trace file is generated in the location specified in the Start-HPOVLibraryTrace Cmdlet.
+ 
+{filename}.trace file is generated in the location specified in the Start-HPOVLibraryTrace Cmdlet.
 
 
 

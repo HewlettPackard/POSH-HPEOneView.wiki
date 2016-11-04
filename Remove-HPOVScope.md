@@ -57,7 +57,8 @@ _**HPOneView.Appliance.ScopeCollection**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nResponse indicating the resource was deleted successfully.
+ 
+Response indicating the resource was deleted successfully.
 
 
 ### Examples

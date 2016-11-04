@@ -66,9 +66,11 @@ _**HPOneView.Networking.LogicalSwitch [System.Management.Automation.PSCustomObje
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nThe async task resource object to monitor (if -Async was used) or results.
+ 
+The async task resource object to monitor (if -Async was used) or results.
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nCollection of remove Logical Switch async task resources.
+ 
+Collection of remove Logical Switch async task resources.
 
 
 ### Examples

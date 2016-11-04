@@ -53,11 +53,14 @@ _**HPOneView.Netwroking.Interconnect.Port [System.Management.Automation.PSCustom
 ### Return Values
 
 _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]**_
- `nEthernet Uplink Port statistics
+ 
+Ethernet Uplink Port statistics
  _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
- `nEthernet Uplink Port statistics
+ 
+Ethernet Uplink Port statistics
  _**System.Collections.ArrayList **_
- `nCollection of multiple Interconnect Port statistics
+ 
+Collection of multiple Interconnect Port statistics
 
 
 ### Examples
@@ -213,13 +216,16 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]**_
- `nEthernet Uplink Port statistics.
+ 
+Ethernet Uplink Port statistics.
 
  _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
- `nEthernet Uplink Port statistics.
+ 
+Ethernet Uplink Port statistics.
 
  _**System.Collections.ArrayList**_
- `nCollection of multiple Interconnect Port statistics.
+ 
+Collection of multiple Interconnect Port statistics.
 
 
 
@@ -366,13 +372,16 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]**_
- `nEthernet Uplink Port statistics.
+ 
+Ethernet Uplink Port statistics.
 
  _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
- `nEthernet Uplink Port statistics.
+ 
+Ethernet Uplink Port statistics.
 
  _**System.Array**_
- `nCollection of multiple Interconnect Port statistics.
+ 
+Collection of multiple Interconnect Port statistics.
 
 
 

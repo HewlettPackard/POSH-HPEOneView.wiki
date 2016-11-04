@@ -42,7 +42,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe current and minimum supported API versions on the appliance
+ 
+The current and minimum supported API versions on the appliance
 
 
 ### Examples
@@ -108,7 +109,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe current and minimum supported API versions on the appliance.
+ 
+The current and minimum supported API versions on the appliance.
 
 
 
@@ -171,7 +173,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe current and minimum supported API versions on the appliance.
+ 
+The current and minimum supported API versions on the appliance.
 
 
 

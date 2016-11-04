@@ -41,7 +41,8 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.BaselineRepository [System.Management.Automation.PSCustomObject]**_
- `nAppliance baseline repository capacity object.
+ 
+Appliance baseline repository capacity object.
 
 
 ### Examples
@@ -102,7 +103,8 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.BaselineRepository [System.Management.Automation.PSCustomObject]**_
- `nAppliance baseline repository capacity object.
+ 
+Appliance baseline repository capacity object.
 
 
 ### Examples

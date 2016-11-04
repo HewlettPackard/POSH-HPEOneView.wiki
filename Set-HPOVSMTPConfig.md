@@ -82,7 +82,8 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nIf successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation
+ 
+If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation
 
 
 ### Examples
@@ -184,7 +185,8 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nIf successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
+ 
+If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
 
 
 
@@ -277,7 +279,8 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nIf successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
+ 
+If successful, returns an async task resource that can be monitored with status and progress of the saved email notification operation.
 
 
 

@@ -57,7 +57,8 @@ _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomO
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nResult of resource removal
+ 
+Result of resource removal
 
 
 ### Examples

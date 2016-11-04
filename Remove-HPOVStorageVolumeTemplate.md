@@ -69,9 +69,11 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nRemoval async task
+ 
+Removal async task
  _**System.Management.Automation.PSCustomObject**_
- `nWhen using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource
+ 
+When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource
 
 
 ### Examples
@@ -176,13 +178,16 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nRemoval async task.
+ 
+Removal async task.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple removal async task.
+ 
+Multiple removal async task.
 
  _**System.Management.Automation.PSCustomObject**_
- `nWhen using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+ 
+When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
 
 
 
@@ -269,7 +274,8 @@ _**System.String**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nRemoval async task.
+ 
+Removal async task.
 
 
 

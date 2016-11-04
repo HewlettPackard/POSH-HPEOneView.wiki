@@ -152,7 +152,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nFinal Task status (for asynchronous appliance config)
+ 
+Final Task status (for asynchronous appliance config)
 
 
 ### Examples
@@ -323,7 +324,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nFinal Task status (for asynchronous appliance config).
+ 
+Final Task status (for asynchronous appliance config).
 
 
 
@@ -481,7 +483,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nFinal Task status (for asynchronous appliance config).
+ 
+Final Task status (for asynchronous appliance config).
 
 
 

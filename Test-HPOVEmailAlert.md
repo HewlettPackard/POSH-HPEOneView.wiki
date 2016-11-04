@@ -55,7 +55,8 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nIf successful, returns an object with the test message details.
+ 
+If successful, returns an object with the test message details.
 
 
 ### Examples

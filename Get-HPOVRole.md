@@ -33,7 +33,8 @@ _**None.**_
 ### Return Values
 
 _**None.**_
- `n
+ 
+
 
 
 ### Examples
@@ -132,10 +133,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.UserRole [System.Management.Automation.PSCustomObject]**_
- `nSingle Role
+ 
+Single Role
 
  _**System.Array**_
- `n      Multiple Roles
+ 
+      Multiple Roles
 
 
 

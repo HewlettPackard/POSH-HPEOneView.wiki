@@ -53,7 +53,8 @@ _**HPOneview.Storage.ManagedSan**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task
+ 
+Async task
 
 
 ### Examples
@@ -172,7 +173,8 @@ _**HPOneview.Storage.ManagedSan**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task.
+ 
+Async task.
 
 
 

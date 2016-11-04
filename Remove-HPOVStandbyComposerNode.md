@@ -55,9 +55,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
- `nThe Async task resource of the remove standby node request
+ 
+The Async task resource of the remove standby node request
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AsyncTask&gt;**_
- `nMultiple Async task resources
+ 
+Multiple Async task resources
 
 
 ### Examples

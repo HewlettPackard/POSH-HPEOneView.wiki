@@ -46,7 +46,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Collections.ArrayList **_
- `nFormatted table of Server Profile Connections
+ 
+Formatted table of Server Profile Connections
 
 
 ### Examples
@@ -115,7 +116,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- `nFormatted table of Server Profile Connections.
+ 
+Formatted table of Server Profile Connections.
 
 
 

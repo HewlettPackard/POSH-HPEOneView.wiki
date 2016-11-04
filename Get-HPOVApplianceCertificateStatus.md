@@ -42,7 +42,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceSslCertificateStatus [System.Management.Automation.PSCustomObject]**_
- `nFormatted table display of the SSL Certificate object.
+ 
+Formatted table display of the SSL Certificate object.
 
 
 
@@ -105,7 +106,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceSslCertificateStatus [System.Management.Automation.PSCustomObject]**_
- `nFormatted table display of the SSL Certificate object.
+ 
+Formatted table display of the SSL Certificate object.
 
 
 
@@ -160,7 +162,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceSslCertificateStatus [System.Management.Automation.PSCustomObject]**_
- `nFormatted table display of the SSL Certificate object.
+ 
+Formatted table display of the SSL Certificate object.
 
 
 

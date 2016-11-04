@@ -99,10 +99,12 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
- `nSingel HPE OneView Alert.
+ 
+Singel HPE OneView Alert.
 
  _**System.Collections.ArrayList **_
- `nCollection of HPE OneView Alerts.
+ 
+Collection of HPE OneView Alerts.
 
 
 
@@ -243,10 +245,12 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
- `nSingel HPE OneView Alert.
+ 
+Singel HPE OneView Alert.
 
  _**System.Array**_
- `nCollection of HPE OneView Alerts.
+ 
+Collection of HPE OneView Alerts.
 
 
 
@@ -377,10 +381,12 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
- `nSingel HP OneView Alert.
+ 
+Singel HP OneView Alert.
 
  _**System.Array**_
- `nCollection of HP OneView Alerts.
+ 
+Collection of HP OneView Alerts.
 
 
 

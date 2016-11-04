@@ -53,7 +53,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe HPE OneView PowerShell Library or Appliance version information
+ 
+The HPE OneView PowerShell Library or Appliance version information
 
 
 ### Examples
@@ -153,7 +154,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe HPE OneView PowerShell Library or Appliance version information.
+ 
+The HPE OneView PowerShell Library or Appliance version information.
 
 
 
@@ -245,7 +247,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe HP OneView PowerShell Library or Appliance version information.
+ 
+The HP OneView PowerShell Library or Appliance version information.
 
 
 

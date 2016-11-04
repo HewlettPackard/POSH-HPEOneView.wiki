@@ -33,7 +33,8 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nResource deleted response.
+ 
+Resource deleted response.
 
 
 

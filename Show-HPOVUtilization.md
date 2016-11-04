@@ -51,10 +51,12 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Collection.ArrayList&lt;HPOneView.FirmwareReport&gt;**_
- `nFirmware report.
+ 
+Firmware report.
 
  _**CSV File**_
- `nWhen using the Export paramter, a CSV file is created.
+ 
+When using the Export paramter, a CSV file is created.
 
 
 

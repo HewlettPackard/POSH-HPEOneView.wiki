@@ -111,7 +111,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.QosTrafficClassifier [System.Management.Automation.PSCustomObject]**_
- `nQoS Traffic Classifier Object
+ 
+QoS Traffic Classifier Object
  
  @{ 
  	qosTrafficClass = [PSCustomObject]@{
@@ -276,7 +277,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.QosTrafficClassifier [System.Management.Automation.PSCustomObject]**_
- `nQoS Traffic Classifier Object
+ 
+QoS Traffic Classifier Object
  
  @{ 
  	qosTrafficClass = [PSCustomObject]@{

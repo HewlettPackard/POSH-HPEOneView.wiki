@@ -62,7 +62,8 @@ _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomO
 ### Return Values
 
 _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomObject]**_
- `nUpdated IPv4 Address Subnet
+ 
+Updated IPv4 Address Subnet
 
 
 ### Examples

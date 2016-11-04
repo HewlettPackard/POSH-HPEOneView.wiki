@@ -58,7 +58,8 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nTask async object
+ 
+Task async object
 
 
 ### Examples
@@ -135,7 +136,8 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nTask async object.
+ 
+Task async object.
 
 
 
@@ -198,7 +200,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nTask completion or error message.
+ 
+Task completion or error message.
 
 
 

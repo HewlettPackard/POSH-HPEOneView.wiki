@@ -73,7 +73,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
- `nThe updated alert
+ 
+The updated alert
 
 
 ### Examples
@@ -172,10 +173,12 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
- `nThe updated alert.
+ 
+The updated alert.
 
  _**System.Collections.ArrayLIst &lt;HPOneView.Alert&gt;**_
- `nMultiple updated alert resources.
+ 
+Multiple updated alert resources.
 
 
 
@@ -252,7 +255,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
- `nThe updated alert.
+ 
+The updated alert.
 
 
 

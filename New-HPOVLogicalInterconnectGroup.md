@@ -227,7 +227,8 @@ _**System.Collections.Hashtable**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nLogical Interconnect Group creation async task
+ 
+Logical Interconnect Group creation async task
 
 
 
@@ -464,7 +465,8 @@ _**System.Collections.Hashtable**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nLogical Interconnect Group creation async task
+ 
+Logical Interconnect Group creation async task
 
 
 
@@ -668,7 +670,8 @@ _**System.Collections.Hashtable**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nLogical Interconnect Group creation async task
+ 
+Logical Interconnect Group creation async task
 
 
 

@@ -48,13 +48,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.VolumeTemplate [System.Management.Automation.PSCustomObject]**_
- `nSingle Storage Volume Template
+ 
+Single Storage Volume Template
 
  _**System.COllections.ArrayList &lt;HPOneView.Storage.VolumeTemplate&gt;**_
- `nMultiple Storage Volume Template
+ 
+Multiple Storage Volume Template
 
  _**The matching Storage Volume Template resource(s).**_
- `n
+ 
+
 
 
 ### Examples
@@ -128,13 +131,16 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle Storage Volume Template
+ 
+Single Storage Volume Template
 
  _**System.Array**_
- `nMultiple Storage Volume Template
+ 
+Multiple Storage Volume Template
 
  _**The matching Storage Volume Template resource(s).**_
- `n
+ 
+
  The matching Storage Volume Template resource(s).
 
 
@@ -206,13 +212,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle Storage Volume Template
+ 
+Single Storage Volume Template
 
  _**System.Array**_
- `nMultiple Storage Volume Template
+ 
+Multiple Storage Volume Template
 
  _**The matching Storage Volume Template resource(s).**_
- `n
+ 
+
  The matching Storage Volume Template resource(s).
 
 

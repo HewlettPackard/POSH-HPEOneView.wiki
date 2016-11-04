@@ -45,7 +45,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.RemoteSupport.Partner [System.Management.Automation.PSCustomObject]**_
- `nDefined HPE authorized reseller and/or support partners.
+ 
+Defined HPE authorized reseller and/or support partners.
 
 
 

@@ -49,13 +49,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]**_
- `nA collection object containing the properties and values of the primary network interface of the appliance.
+ 
+A collection object containing the properties and values of the primary network interface of the appliance.
 
  _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
- `nThe applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
+ 
+The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
 
  _**System.IO.FileSystemInfo**_
- `nIf exporting the appliance network configuration, the file object created will be returned.
+ 
+If exporting the appliance network configuration, the file object created will be returned.
 
 
 
@@ -158,10 +161,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]**_
- `nA collection object containing the properties and values of the primary network interface of the appliance.
+ 
+A collection object containing the properties and values of the primary network interface of the appliance.
 
  _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
- `nThe applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
+ 
+The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
 
 
 
@@ -253,10 +258,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automation.PSCustomObject]**_
- `nA collection object containing the properties and values of the primary network interface of the appliance.
+ 
+A collection object containing the properties and values of the primary network interface of the appliance.
 
  _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
- `nThe applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
+ 
+The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
 
 
 

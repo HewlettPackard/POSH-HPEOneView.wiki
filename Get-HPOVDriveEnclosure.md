@@ -45,9 +45,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Storage.DriveEnclosure [System.Management.Automation.PSCustomObject]**_
- `nSingle resource object.
+ 
+Single resource object.
  _**System.Collections.ArrayList &lt;HPOneView.Storage.DriveEnclosure&gt;**_
- `nMultiple resource objects.
+ 
+Multiple resource objects.
 
 
 ### Examples

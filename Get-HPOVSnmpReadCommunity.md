@@ -42,7 +42,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe SNMP Read Community
+ 
+The SNMP Read Community
 
 
 ### Examples
@@ -101,7 +102,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe SNMP Read Community.
+ 
+The SNMP Read Community.
 
 
 
@@ -152,7 +154,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe SNMP Read Community.
+ 
+The SNMP Read Community.
 
 
 

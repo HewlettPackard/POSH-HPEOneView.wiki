@@ -64,7 +64,8 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 ### Return Values
 
 _**System.Collections.ArrayList **_
- `nA Logical Interconnect Group or collection of Logical Interconnect Groups
+ 
+A Logical Interconnect Group or collection of Logical Interconnect Groups
 
 
 ### Examples
@@ -174,10 +175,12 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 ### Return Values
 
 _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
- `nA Logical Interconnect Group resource.
+ 
+A Logical Interconnect Group resource.
 
  _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalInterconnectGroup&gt;**_
- `nA collection of Logical Interconnect Group resources.
+ 
+A collection of Logical Interconnect Group resources.
 
 
 
@@ -272,7 +275,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- `n      A Logical Interconnect Group or collection of Logical Interconnect Groups.
+ 
+      A Logical Interconnect Group or collection of Logical Interconnect Groups.
 
 
 

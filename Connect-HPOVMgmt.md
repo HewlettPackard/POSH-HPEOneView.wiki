@@ -70,7 +70,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.Connection**_
- `nWhen a valid connection is established with an appliance, this object is then added to ${Global:ConnectedSessions} connection tracker variable.
+ 
+When a valid connection is established with an appliance, this object is then added to ${Global:ConnectedSessions} connection tracker variable.
  
  The object returned will contain the following public properties:
  
@@ -91,7 +92,8 @@ _**HPOneView.Appliance.Connection**_
  	------------------------------------------------------------------
 
  _**System.Management.Automation.PSCustomObject**_
- `nOn error, appliance response is returned.
+ 
+On error, appliance response is returned.
 
 
 
@@ -191,7 +193,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.Connection**_
- `nWhen a valid connection is established with an appliance, this object is then added to ${Global:ConnectedSessions} connection tracker variable.
+ 
+When a valid connection is established with an appliance, this object is then added to ${Global:ConnectedSessions} connection tracker variable.
  
  The object returned will contain the following public properties:
  
@@ -212,7 +215,8 @@ _**HPOneView.Appliance.Connection**_
  	------------------------------------------------------------------
 
  _**System.Management.Automation.PSCustomObject**_
- `nOn error, appliance response is returned.
+ 
+On error, appliance response is returned.
 
 
 
@@ -321,10 +325,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**None.**_
- `nOn successful auth, command prompt will display [username]@[appliance].  If console prompt is disabled via the Set-HPOVPrompt cmdlet, Show-HPOVAppliance can be used.
+ 
+On successful auth, command prompt will display [username]@[appliance].  If console prompt is disabled via the Set-HPOVPrompt cmdlet, Show-HPOVAppliance can be used.
 
  _**System.Management.Automation.PSCustomObject**_
- `nOn error, appliance response is returned.
+ 
+On error, appliance response is returned.
 
 
 

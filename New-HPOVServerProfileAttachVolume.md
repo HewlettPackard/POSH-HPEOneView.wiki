@@ -151,9 +151,11 @@ _**System.String**_
 ### Return Values
 
 _**HPONeView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
- `nWhen attaching a one or more Storage Volumes to an existing Server Profile, an Appliance Async Task will be created
+ 
+When attaching a one or more Storage Volumes to an existing Server Profile, an Appliance Async Task will be created
  _**HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]**_
- `nReturns a storage volume attachment object which may be used during profile creation.  Returned resource:
+ 
+Returns a storage volume attachment object which may be used during profile creation.  Returned resource:
  
  Example 1. Auto Host LUN ID
  id                     : 0
@@ -396,10 +398,12 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nWhen attaching a one or more Storage Volumes to an existing Server Profile, an Appliance Async Task will be created.
+ 
+When attaching a one or more Storage Volumes to an existing Server Profile, an Appliance Async Task will be created.
 
  _**HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]**_
- `nReturns a storage volume attachment object which may be used during profile creation.  Returned resource:
+ 
+Returns a storage volume attachment object which may be used during profile creation.  Returned resource:
  
  Example 1. Auto Host LUN ID
  id                     : 0

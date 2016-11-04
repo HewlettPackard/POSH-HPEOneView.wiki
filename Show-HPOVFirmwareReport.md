@@ -72,7 +72,8 @@ _**HPOneView.EnclosureGroup or HPOneView.Enclosure or HPOneView.ServerHardware o
 ### Return Values
 
 _**System.Object**_
- `nFirmware report
+ 
+Firmware report
 
 
 ### Examples
@@ -184,10 +185,12 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Collection.ArrayList&lt;HPOneView.FirmwareReport&gt;**_
- `nFirmware report.
+ 
+Firmware report.
 
  _**CSV File**_
- `nWhen using the Export paramter, a CSV file is created.
+ 
+When using the Export paramter, a CSV file is created.
 
 
 
@@ -281,7 +284,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Object**_
- `nFirmware report.
+ 
+Firmware report.
 
 
 

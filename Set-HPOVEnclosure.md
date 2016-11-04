@@ -57,9 +57,11 @@ _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
- `nSingle async task resource for resource name update
+ 
+Single async task resource for resource name update
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AsyncTask&gt;**_
- `nCollection of async tasks
+ 
+Collection of async tasks
 
 
 ### Examples

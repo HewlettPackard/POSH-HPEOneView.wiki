@@ -53,7 +53,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Boolean**_
- `nReturned boolean value after changing policy
+ 
+Returned boolean value after changing policy
 
 
 ### Examples
@@ -141,7 +142,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Boolean**_
- `nReturned boolean value after changing policy.
+ 
+Returned boolean value after changing policy.
 
 
 
@@ -222,7 +224,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Boolean**_
- `nReturned boolean value after changing policy.
+ 
+Returned boolean value after changing policy.
 
 
 

@@ -45,10 +45,12 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject] or HPO
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
- `nIf successful, returns Appliance Async Task object to monitor.
+ 
+If successful, returns Appliance Async Task object to monitor.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AsyncTask&gt;**_
- `nCollection of Appliance Async Task objects to monitor.
+ 
+Collection of Appliance Async Task objects to monitor.
 
 
 

@@ -64,7 +64,8 @@ _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task Resource object
+ 
+Async task Resource object
 
 
 ### Examples

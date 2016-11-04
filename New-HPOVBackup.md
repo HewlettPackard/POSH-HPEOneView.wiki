@@ -65,9 +65,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**The generated backup File if appliance is not setup for remote storage or the Force parameter is used.**_
- `n
+ 
+
  _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
- `nAsync task to create the backup file.
+ 
+Async task to create the backup file.
 
 
 ### Examples
@@ -142,7 +144,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**The generated backup File**_
- `n
+ 
+
  The generated backup File
 
 
@@ -199,7 +202,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**The generated backup File**_
- `n
+ 
+
  The generated backup File
 
 

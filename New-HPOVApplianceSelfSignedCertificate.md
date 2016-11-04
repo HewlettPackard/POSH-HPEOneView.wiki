@@ -131,7 +131,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nObject that contains the 'base64data' property of the certificate
+ 
+Object that contains the 'base64data' property of the certificate
 
 
 ### Examples
@@ -282,7 +283,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nObject that contains the 'base64data' property of the certificate.
+ 
+Object that contains the 'base64data' property of the certificate.
 
 
 
@@ -426,7 +428,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nObject that contains the 'base64data' property of the certificate.
+ 
+Object that contains the 'base64data' property of the certificate.
 
 
 

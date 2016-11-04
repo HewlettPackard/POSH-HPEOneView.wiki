@@ -55,10 +55,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]**_
- `nSingle Network Set
+ 
+Single Network Set
 
  _**System.Collections.ArrayList &lt;HPOneView.Networking.NetworkSet&gt;**_
- `nMultiple Network Sets
+ 
+Multiple Network Sets
 
 
 
@@ -150,10 +152,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle Network Set
+ 
+Single Network Set
 
  _**System.Array**_
- `nMultiple Network Sets
+ 
+Multiple Network Sets
 
 
 
@@ -241,13 +245,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `n      Single Network Set
+ 
+      Single Network Set
 
  _**System.Array**_
- `nMultiple Network Sets
+ 
+Multiple Network Sets
 
  _**A Network Set or Network Sets collection object.**_
- `n
+ 
+
  A Network Set or Network Sets collection object.
 
 

@@ -52,7 +52,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.SnmpConfiguration [System.Management.Automation.PSCustomObject]**_
- `nSNMP Configuration object for a Logical Interconnect Group or Logical Interconnect resource
+ 
+SNMP Configuration object for a Logical Interconnect Group or Logical Interconnect resource
 
 
 ### Examples
@@ -125,7 +126,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.SnmpConfiguration [System.Management.Automation.PSCustomObject]**_
- `nSNMP Configuration object for a Logical Interconnect Group or Logical Interconnect resource.
+ 
+SNMP Configuration object for a Logical Interconnect Group or Logical Interconnect resource.
 
 
 

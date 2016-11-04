@@ -86,10 +86,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Object**_
- `nEnclosure Report
+ 
+Enclosure Report
 
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
- `nThe matching enclosure hardware resources
+ 
+The matching enclosure hardware resources
 
 
 ### Examples

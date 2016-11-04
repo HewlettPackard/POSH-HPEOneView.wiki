@@ -126,9 +126,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAppliance async task to monitor
+ 
+Appliance async task to monitor
  _**System.Collections.Arraylist &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple appliance async task to monitor
+ 
+Multiple appliance async task to monitor
 
 
 ### Examples

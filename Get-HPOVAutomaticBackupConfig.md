@@ -44,10 +44,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AutomaticBackupConfig [System.Management.Automation.PSCustomObject]**_
- `nAppliance automatic backup configuration object.
+ 
+Appliance automatic backup configuration object.
 
  _**System.Collections.Arraylist &lt;HPOneView.Appliance.AutomaticBackupConfig&gt;**_
- `nMultiple appliance automatic backup configuration objects.
+ 
+Multiple appliance automatic backup configuration objects.
 
 
 

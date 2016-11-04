@@ -68,7 +68,8 @@ _**None**_
 ### Return Values
 
 _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
- `nServer Profile template resource
+ 
+Server Profile template resource
 
 
 ### Examples
@@ -208,10 +209,12 @@ _**None**_
 ### Return Values
 
 _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
- `nSingle Server Profile Tempalte resource.
+ 
+Single Server Profile Tempalte resource.
 
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfileTemplate&gt;**_
- `nMultiple Server Profile Tempalte resources.
+ 
+Multiple Server Profile Tempalte resources.
 
 
 

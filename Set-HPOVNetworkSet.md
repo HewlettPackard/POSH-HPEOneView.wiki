@@ -75,7 +75,8 @@ _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nUpdate Network Set resource task
+ 
+Update Network Set resource task
 
 
 ### Examples
@@ -179,7 +180,8 @@ _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]
 ### Return Values
 
 _**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nUpdate Network Set resource task.
+ 
+Update Network Set resource task.
 
 
 
@@ -272,7 +274,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nUpdate Network Set resource task.
+ 
+Update Network Set resource task.
 
 
 

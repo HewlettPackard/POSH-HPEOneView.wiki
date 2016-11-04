@@ -80,7 +80,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.RemoteSupport.Contact [System.Management.Automation.PSCustomObject]**_
- `nThe created Remote Support Contact.
+ 
+The created Remote Support Contact.
 
 
 

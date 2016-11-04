@@ -85,10 +85,12 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Collections.ArrayList **_
- `nIf collection of resources (.i.e. GET /rest/ethernet-networks)
+ 
+If collection of resources (.i.e. GET /rest/ethernet-networks)
 
  _**System.Management.Automation.PSCustomObject**_
- `nSingle object returned from appliance
+ 
+Single object returned from appliance
  
      If Async task, a Hashtable is returned with the following contents:
  
@@ -101,7 +103,8 @@ _**System.Collections.ArrayList **_
          }
 
  _**System.Management.Automation.PSCustomObject**_
- `nIf no resources are found, a PsCustomObject is returned that contains:
+ 
+If no resources are found, a PsCustomObject is returned that contains:
  
          @{
              statusCode = [int]HTTP Status Code;
@@ -214,7 +217,8 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nSingle object returned from appliance. If Async task, a Hashtable is returned with the following contents:
+ 
+Single object returned from appliance. If Async task, a Hashtable is returned with the following contents:
  
      @{
          uri = TaskUri;
@@ -225,10 +229,12 @@ _**System.Management.Automation.PSCustomObject**_
      }
 
  _**System.Array**_
- `nIf collection of resources (.i.e. GET /rest/ethernet-networks)
+ 
+If collection of resources (.i.e. GET /rest/ethernet-networks)
 
  _**System.Management.Automation.PSCustomObject**_
- `nIf no resources are found, a PsCustomObject is returned that contains:
+ 
+If no resources are found, a PsCustomObject is returned that contains:
  
  	@{
  		statusCode = [int]HTTP Status Code;
@@ -333,10 +339,12 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- `nIf collection of resources (.i.e. GET /rest/ethernet-networks)
+ 
+If collection of resources (.i.e. GET /rest/ethernet-networks)
 
  _**System.Management.Automation.PSCustomObject**_
- `nSingle object returned from appliance
+ 
+Single object returned from appliance
  
      If Async task, a Hashtable is returned with the following contents:
  
@@ -349,7 +357,8 @@ _**System.Array**_
          }
 
  _**System.Management.Automation.PSCustomObject**_
- `nIf no resources are found, a PsCustomObject is returned that contains:
+ 
+If no resources are found, a PsCustomObject is returned that contains:
  
          @{
              statusCode = [int]HTTP Status Code;

@@ -62,10 +62,12 @@ _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple resources
+ 
+Multiple resources
 
  _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nCreate Storage Volume async task.
+ 
+Create Storage Volume async task.
 
 
 
@@ -166,10 +168,12 @@ _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple resources
+ 
+Multiple resources
 
  _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nCreate Storage Volume async task.
+ 
+Create Storage Volume async task.
 
 
 

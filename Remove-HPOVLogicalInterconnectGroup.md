@@ -67,7 +67,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nRemoval Task
+ 
+Removal Task
 
 
 ### Examples
@@ -167,10 +168,12 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nRemoval Task.
+ 
+Removal Task.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple removal tTask resources.
+ 
+Multiple removal tTask resources.
 
 
 
@@ -260,7 +263,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nRemoval Task.
+ 
+Removal Task.
 
 
 

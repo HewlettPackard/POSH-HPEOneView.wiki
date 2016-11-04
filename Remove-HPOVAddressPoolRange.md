@@ -59,7 +59,8 @@ _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomOb
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]
 **_
- `nResult of resource removal
+ 
+Result of resource removal
 
 
 ### Examples

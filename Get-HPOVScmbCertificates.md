@@ -66,13 +66,15 @@ _**SecureString**_
 ### Return Values
 
 _**3 files will be created:**_
- `n
+ 
+
  * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
  * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key
  * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate
 
  _**Pkcs12/PFX certificate file**_
- `nIf ConvertToPfX is used, the Pkcs12/PFX compliant certificate file is created, {ApplianceConnection_Name}_privateKey.pfx
+ 
+If ConvertToPfX is used, the Pkcs12/PFX compliant certificate file is created, {ApplianceConnection_Name}_privateKey.pfx
 
 
 ### Examples
@@ -155,7 +157,8 @@ _**SecureString**_
 ### Return Values
 
 _**3 files will be created:**_
- `n
+ 
+
      * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
      * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key
      * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate
@@ -179,6 +182,7 @@ Prompt for secure password input and pipe the value to Get-HPOVScmbCertificates 
 
 ### Related Links
 
+* [Remove-HPOVScmbCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVScmbCertificate)
 
 
 ***
@@ -232,7 +236,8 @@ _**SecureString**_
 ### Return Values
 
 _**3 files will be created:**_
- `n
+ 
+
      • ca.pem - Appliance Root Certificate Authority
      • cert.pem - Appliance managed rabbitmq_readonly user Public Key
      • privateKey.pem - Appliance managed rabbitmq_readonly user Client Certificate

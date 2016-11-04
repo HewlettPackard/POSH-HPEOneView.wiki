@@ -93,7 +93,8 @@ _**HPOneView.Storage.VolumeTemplate [System.Management.Automation.PSCustomObject
 ### Return Values
 
 _**HPOneView.Storage.VolumeTemplate [System.Management.Automation.PSCustomObject]**_
- `nUpdated Storage Volume Template object.
+ 
+Updated Storage Volume Template object.
 
 
 ### Examples

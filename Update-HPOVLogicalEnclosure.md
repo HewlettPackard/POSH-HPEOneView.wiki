@@ -98,7 +98,8 @@ _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task Resource object for monitoring the enclosure import process
+ 
+Async task Resource object for monitoring the enclosure import process
 
 
 ### Examples
@@ -218,7 +219,7 @@ Useing this switch will update the Logical Enclosure to be compliant with the Pa
 <table><tbody><tr><td>Aliases</td><td>UpdateFromGroup</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -WhatIf &lt;SwitchParameter&gt;<p>
-
+Use this parameter to identify what is different or changed from the parent group policy.
 
 <table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -239,10 +240,31 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task Resource object for monitoring the enclosure import process.
+ 
+Async task Resource object for monitoring the enclosure import process.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple async task Resource object for monitoring the enclosure import process.
+ 
+Multiple async task Resource object for monitoring the enclosure import process.
+
+ _**HPOneView.Library.CompareObject**_
+ 
+The Cmdlet will return a compare object with the Parent and Child object and settings that are different.  Otherwise, no object is returned.
+
+	Property Name | Description
+	==========================================================
+	InputObject   | Compared Object Property or Setting Value
+	----------------------------------------------------------
+	ParentSetting | Name of Property or Setting
+	----------------------------------------------------------
+	ChildSetting  | Name of Property or Setting
+	----------------------------------------------------------
+	Parent        | Name of Parent Object
+	----------------------------------------------------------
+	Child         | Name of Child Object
+	----------------------------------------------------------
+	Description   | Description Name of difference
+	----------------------------------------------------------
 
 
 
@@ -264,6 +286,27 @@ Refresh all available Logical Enclosures, from all connected sessions.
 PS C:\> Update-HPOVLogicalEnclosure Enclosure1 -Refresh
 </pre>
 Refresh 'Enclosure1' Logical Enclosure.
+
+
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
+PS C:\> Get-HPOVLogicalEnclosure -Name Encl1 | Update-HPOVLogicalEnclosure -Update -WhatIf
+What if: Performing the operation "Update Logical Enclosure configuration. WARNING: Depending on this action, there might be a brief outage." on target "Encl1".
+
+InputObject                SideIndicator ParentSetting  ChildSetting Parent            Child                   Description
+-----------                ------------- -------------  ------------ ------            -----                   -----------
+macRefreshInterval         <=>           7              5            Default VC FF LIG Encl1-Default VC FF LIG SETTING_MISMATCH
+enablePauseFloodProtection <=>           False          True         Default VC FF LIG Encl1-Default VC FF LIG SETTING_MISMATCH
+enableRichTLV              <=>           True           False        Default VC FF LIG Encl1-Default VC FF LIG SETTING_MISMATCH
+enableTaggedLldp           <=>           True           False        Default VC FF LIG Encl1-Default VC FF LIG SETTING_MISMATCH
+ActiveQosConfig            <=            CustomWithFCoE Passthrough  Default VC FF LIG Encl1-Default VC FF LIG SETTING_MISMATCH
+Uplink Set 2               <=            Heartbeat                   Default VC FF LIG Encl1-Default VC FF LIG MISSING_NETWORK
+FC Fabric B                =>                           Bay2:X8      Default VC FF LIG Encl1-Default VC FF LIG ADDITIONAL_UPLINKPORT
+FC Fabric B:Bay2:X7        <=>           Auto           2Gb          Default VC FF LIG Encl1-Default VC FF LIG LINKSPEED_MISMATCH
+UplinkSets                 <=            New Uplink Set              Default VC FF LIG Encl1-Default VC FF LIG MISSING_UPLINKSET
+InternalNetworks           =>                           Heartbeat    Default VC FF LIG Encl1-Default VC FF LIG EXTRA_NETWORK
+InternalNetworks           <=            Dev VLAN 103-A              Default VC FF LIG Encl1-Default VC FF LIG MISSING_NETWORK
+</pre>
+Refresh 'LogicalEnclosure1' Logical Enclosure.
 
 
 

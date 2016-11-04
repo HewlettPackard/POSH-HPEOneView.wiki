@@ -43,7 +43,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nVersion and current support access state
+ 
+Version and current support access state
 
 
 ### Examples
@@ -104,7 +105,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nVersion and current support access state.
+ 
+Version and current support access state.
 
 
 
@@ -166,7 +168,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nVersion and current support access state.
+ 
+Version and current support access state.
 
 
 

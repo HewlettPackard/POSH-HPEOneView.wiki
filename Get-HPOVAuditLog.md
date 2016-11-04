@@ -42,10 +42,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuditLogEntry [System.Management.Automation.PSCustomObject]**_
- `nSingle Appliance Audit Log Entry
+ 
+Single Appliance Audit Log Entry
 
  _**System.Collections.ArrayList **_
- `nMultiple  Appliance Audit Log Entries
+ 
+Multiple  Appliance Audit Log Entries
 
 
 
@@ -130,10 +132,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuditLogEntry [System.Management.Automation.PSCustomObject]**_
- `nSingle Appliance Audit Log Entry
+ 
+Single Appliance Audit Log Entry
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuditLogEntry&gt;**_
- `nMultiple  Appliance Audit Log Entries
+ 
+Multiple  Appliance Audit Log Entries
 
 
 
@@ -215,7 +219,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**The generated audit log File**_
- `n
+ 
+
  The generated audit log File
 
 

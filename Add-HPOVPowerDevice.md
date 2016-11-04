@@ -72,7 +72,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync Task resource to monitor progress.
+ 
+Async Task resource to monitor progress.
 
 
 
@@ -164,7 +165,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync Task resource to monitor progress.
+ 
+Async Task resource to monitor progress.
 
 
 
@@ -237,7 +239,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nAsync Task resource to monitor progress.
+ 
+Async Task resource to monitor progress.
 
 
 

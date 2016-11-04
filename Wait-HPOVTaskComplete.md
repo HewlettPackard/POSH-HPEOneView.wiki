@@ -60,7 +60,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nThe finished Task object that includes the task result
+ 
+The finished Task object that includes the task result
 
 
 ### Examples
@@ -157,7 +158,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nThe finished Task object that includes the task result.
+ 
+The finished Task object that includes the task result.
 
 
 
@@ -244,7 +246,8 @@ _**System.String**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe finished Task object that includes the task result.
+ 
+The finished Task object that includes the task result.
 
 
 

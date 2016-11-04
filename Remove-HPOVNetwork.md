@@ -68,7 +68,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync Removal task
+ 
+Async Removal task
 
 
 ### Examples
@@ -171,10 +172,12 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync Removal task.
+ 
+Async Removal task.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple Async Removal tasks.
+ 
+Multiple Async Removal tasks.
 
 
 
@@ -261,7 +264,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync Removal task.
+ 
+Async Removal task.
 
 
 

@@ -82,7 +82,8 @@ _**System.SecureString**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nNew LDAP Group object with role assignment(s)
+ 
+New LDAP Group object with role assignment(s)
 
 
 ### Examples
@@ -195,7 +196,8 @@ _**System.SecureString**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nNew LDAP Group object with role assignment(s).
+ 
+New LDAP Group object with role assignment(s).
 
 
 
@@ -299,7 +301,8 @@ _**System.SecureString**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nNew LDAP Group object with role assignment(s).
+ 
+New LDAP Group object with role assignment(s).
 
 
 

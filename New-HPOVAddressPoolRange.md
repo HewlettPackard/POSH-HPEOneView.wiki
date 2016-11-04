@@ -101,7 +101,8 @@ _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomO
 ### Return Values
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
- `nNewly created and assigned Address Pool Range resource object
+ 
+Newly created and assigned Address Pool Range resource object
 
 
 ### Examples

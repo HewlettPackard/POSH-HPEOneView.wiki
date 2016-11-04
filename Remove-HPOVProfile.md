@@ -55,7 +55,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nA task resource that can be monitored for status of the profile deletion.
+ 
+A task resource that can be monitored for status of the profile deletion.
 
 
 

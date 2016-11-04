@@ -48,7 +48,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Collections.ArrayList**_
- `nCollection of matching potential power device connection objects
+ 
+Collection of matching potential power device connection objects
 
 
 ### Examples
@@ -122,7 +123,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Collections.ArrayList**_
- `nCollection of matching potential power device connection objects.
+ 
+Collection of matching potential power device connection objects.
 
 
 
@@ -187,7 +189,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Array**_
- `nCollection of matching potential power device connection objects.
+ 
+Collection of matching potential power device connection objects.
 
 
 

@@ -135,7 +135,8 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource {System.Management.Automation.PSCustomObject}**_
- `nAsync Task Resource object
+ 
+Async Task Resource object
 
 
 ### Examples
@@ -318,7 +319,8 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync Task Resource object.
+ 
+Async Task Resource object.
 
 
 
@@ -470,7 +472,8 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nAsync Task Resource object.
+ 
+Async Task Resource object.
 
 
 

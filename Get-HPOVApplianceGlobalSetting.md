@@ -47,7 +47,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Collections.ArrayList **_
- `nName, value, description, and uri for the global setting(s)
+ 
+Name, value, description, and uri for the global setting(s)
 
 
 
@@ -112,7 +113,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- `nName, value, description, and uri for the global setting(s)
+ 
+Name, value, description, and uri for the global setting(s)
 
 
 
@@ -168,7 +170,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- `nName, value, description, and uri for the global setting(s)
+ 
+Name, value, description, and uri for the global setting(s)
 
 
 

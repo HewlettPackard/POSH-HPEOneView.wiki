@@ -69,7 +69,8 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject] objects.**_
- `nAsyncronous task of the Server Profile Template creation request.
+ 
+Asyncronous task of the Server Profile Template creation request.
 
 
 
@@ -164,7 +165,8 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject] objects.**_
- `nAsynchronous task of the Server Profile Template creation request.
+ 
+Asynchronous task of the Server Profile Template creation request.
 
 
 

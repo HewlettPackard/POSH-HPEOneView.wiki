@@ -53,10 +53,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Storage.Volume&gt;**_
- `nMultiple storage volume resources
+ 
+Multiple storage volume resources
 
  _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
- `nFormatted table view of storage volume resources
+ 
+Formatted table view of storage volume resources
 
 
 
@@ -147,10 +149,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Storage.Volume&gt;**_
- `nMultiple storage volume resources
+ 
+Multiple storage volume resources
 
  _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
- `nFormatted table view of storage volume resources
+ 
+Formatted table view of storage volume resources
 
 
 
@@ -240,10 +244,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- `nMultiple storage volume resources
+ 
+Multiple storage volume resources
 
  _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
- `nFormatted table view of storage volume resources
+ 
+Formatted table view of storage volume resources
 
 
 

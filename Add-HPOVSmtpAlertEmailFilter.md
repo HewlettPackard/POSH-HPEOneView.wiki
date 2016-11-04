@@ -76,7 +76,8 @@ _**System.Array &lt;Net.Mail.MailAddress&gt;**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource {System.Management.Automation.PSCustomObject}**_
- `nReturns an async task resource to monitor.
+ 
+Returns an async task resource to monitor.
 
 
 
@@ -157,7 +158,8 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneview.Appliace.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nReturns Asynchronous task to monitor.
+ 
+Returns Asynchronous task to monitor.
 
 
 ### Examples
@@ -222,7 +224,8 @@ _**None. You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nIf successful, returns a resource.
+ 
+If successful, returns a resource.
 
 
 

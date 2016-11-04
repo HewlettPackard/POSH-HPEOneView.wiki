@@ -66,7 +66,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task Resource object for monitoring the enclosure import process.
+ 
+Async task Resource object for monitoring the enclosure import process.
 
 
 

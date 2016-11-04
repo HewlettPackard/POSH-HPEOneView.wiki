@@ -71,10 +71,12 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task that tracks the power state change
+ 
+Async task that tracks the power state change
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple Async tasks
+ 
+Multiple Async tasks
 
 
 ### Examples
@@ -178,10 +180,12 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task that tracks the power state change
+ 
+Async task that tracks the power state change
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `nMultiple Async tasks.
+ 
+Multiple Async tasks.
 
 
 

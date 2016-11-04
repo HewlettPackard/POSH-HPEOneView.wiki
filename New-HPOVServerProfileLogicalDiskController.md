@@ -64,9 +64,11 @@ _**HPOneView.ServerProfile.LogicalDisk [System.Management.Automation.PSCustomObj
 ### Return Values
 
 _**HPOneView.ServerProfile.Controller [System.Management.Automation.PSCustomObject]**_
- `nServer Profile Controller configuration object
+ 
+Server Profile Controller configuration object
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfile.Controller&gt;**_
- `nCollection of Server Profile Controller configuration objects
+ 
+Collection of Server Profile Controller configuration objects
 
 
 ### Examples

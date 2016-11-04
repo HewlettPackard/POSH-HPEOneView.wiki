@@ -73,7 +73,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe restore process object.  This is not an Async Task
+ 
+The restore process object.  This is not an Async Task
 
 
 ### Examples
@@ -163,7 +164,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe restore process object.  This is not an Async Task.
+ 
+The restore process object.  This is not an Async Task.
 
 
 
@@ -244,7 +246,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe restore process object.  This is not an Async Task.
+ 
+The restore process object.  This is not an Async Task.
 
 
 

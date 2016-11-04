@@ -63,7 +63,8 @@ _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObjec
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nAppliance Authentication Directory setting
+ 
+Appliance Authentication Directory setting
 
 
 ### Examples
@@ -156,7 +157,8 @@ _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObjec
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nAppliance Authentication Directory setting.
+ 
+Appliance Authentication Directory setting.
 
 
 
@@ -252,7 +254,8 @@ _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObjec
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nAppliance Authentication Directory setting.
+ 
+Appliance Authentication Directory setting.
 
 
 

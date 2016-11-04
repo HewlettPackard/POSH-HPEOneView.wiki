@@ -54,9 +54,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automation.PSCustomObject]**_
- `nConfigured Directory Group role mapping
+ 
+Configured Directory Group role mapping
  _**System.Collections.ArrayList **_
- `nMultiple configured Directory Group role mappings
+ 
+Multiple configured Directory Group role mappings
 
 
 ### Examples
@@ -155,10 +157,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automation.PSCustomObject]**_
- `nConfigured Directory Group role mapping.
+ 
+Configured Directory Group role mapping.
 
  _**System.Array**_
- `nMultiple configured Directory Group role mappings.
+ 
+Multiple configured Directory Group role mappings.
 
 
 
@@ -254,10 +258,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automation.PSCustomObject]**_
- `nConfigured Directory Group role mapping.
+ 
+Configured Directory Group role mapping.
 
  _**System.Array**_
- `nMultiple configured Directory Group role mappings.
+ 
+Multiple configured Directory Group role mappings.
 
 
 

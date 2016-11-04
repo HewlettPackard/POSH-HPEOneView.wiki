@@ -61,7 +61,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nA PSCustomObject is returned indicating successful removal of the resource
+ 
+A PSCustomObject is returned indicating successful removal of the resource
 
 
 ### Examples
@@ -151,7 +152,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nA PSCustomObject is returned indicating successful removal of the resource.
+ 
+A PSCustomObject is returned indicating successful removal of the resource.
 
 
 
@@ -230,7 +232,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nRemoval Async task.
+ 
+Removal Async task.
 
 
 

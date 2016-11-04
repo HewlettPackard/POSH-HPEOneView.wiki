@@ -72,7 +72,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.RemoteSupportConfig [System.Management.Automation.PSCustomObject]**_
- `nThe appliance Remote Support configuration applied.
+ 
+The appliance Remote Support configuration applied.
 
 
 ### Examples

@@ -56,9 +56,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 ### Return Values
 
 _**HPOneView.Networking.LogicalSwitch [System.Management.Automation.PSCustomObject]**_
- `nSingle Logical Switch resource.
+ 
+Single Logical Switch resource.
  _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalSwitch&gt;**_
- `nCollection of Logical Switch resources.
+ 
+Collection of Logical Switch resources.
 
 
 ### Examples

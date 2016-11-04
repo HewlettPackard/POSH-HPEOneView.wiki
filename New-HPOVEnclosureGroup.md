@@ -167,7 +167,8 @@ _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.P
 ### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
- `nThe newly created enclosure group resource
+ 
+The newly created enclosure group resource
 
 
 
@@ -340,7 +341,8 @@ _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.P
 ### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
- `nThe newly created enclosure group resource
+ 
+The newly created enclosure group resource
 
 
 
@@ -443,7 +445,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe newly created enclosure group resource
+ 
+The newly created enclosure group resource
 
 
 

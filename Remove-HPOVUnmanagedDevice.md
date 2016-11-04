@@ -66,7 +66,8 @@ _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nWhen using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource
+ 
+When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource
 
 
 ### Examples
@@ -166,7 +167,8 @@ _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nWhen using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+ 
+When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
 
 
 

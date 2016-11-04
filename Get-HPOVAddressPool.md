@@ -54,10 +54,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]**_
- `nSingle Address Pool and its contents.
+ 
+Single Address Pool and its contents.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPool&gt;**_
- `nCollection of Address Pools and their contents.
+ 
+Collection of Address Pools and their contents.
 
 
 
@@ -150,10 +152,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]**_
- `nSingle Address Pool and its contents.
+ 
+Single Address Pool and its contents.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPool&gt;**_
- `nCollection of Address Pools and their contents.
+ 
+Collection of Address Pools and their contents.
 
 
 
@@ -237,10 +241,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- `nCollection of Address Pools and their contents.
+ 
+Collection of Address Pools and their contents.
 
  _**System.Management.Automation.PSCustomObject**_
- `nSingle Address Pool and its contents.
+ 
+Single Address Pool and its contents.
 
 
 

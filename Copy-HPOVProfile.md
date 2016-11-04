@@ -50,7 +50,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nProfile Create async task
+ 
+Profile Create async task
 
 
 

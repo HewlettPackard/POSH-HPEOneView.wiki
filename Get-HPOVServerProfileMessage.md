@@ -45,9 +45,11 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**HPOneView.ServerProfileMessage [System.Management.Automation.PSCustomObject]**_
- `nServer Profile message object.
+ 
+Server Profile message object.
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfileMessage&gt;**_
- `nServer Profile message object.
+ 
+Server Profile message object.
 
 
 ### Examples

@@ -165,7 +165,8 @@ _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
 ### Return Values
 
 _**System.Collections.ArrayList**_
- `nA custom status object or array of objects containing the following PsCustomObject keys:
+ 
+A custom status object or array of objects containing the following PsCustomObject keys:
  
  * Name - name of the network object attempted to be created * Status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)
  * Description - Task object or Error object * Exception -  System.Management.Automation.ErrorRecord object of the error generated
@@ -386,7 +387,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Collections.ArrayList &lt;System.Management.Automation.PSCustomObject&gt;**_
- `nA custom status object or array of objects containing the following PsCustomObject keys:
+ 
+A custom status object or array of objects containing the following PsCustomObject keys:
  
  * Name - name of the network object attempted to be created.
  * Status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)
@@ -616,7 +618,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Return Values
 
 _**System.Array**_
- `nA custom status object or array of objects containing the following PsCustomObject keys:
+ 
+A custom status object or array of objects containing the following PsCustomObject keys:
  
  • name - name of the network object attempted to be created.
  • status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)

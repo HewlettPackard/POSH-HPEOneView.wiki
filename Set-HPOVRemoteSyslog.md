@@ -63,9 +63,11 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
- `nIf successful, returns Appliance Async Task object to monitor
+ 
+If successful, returns Appliance Async Task object to monitor
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AsyncTask&gt;**_
- `nCollection of Appliance Async Task objects to monitor
+ 
+Collection of Appliance Async Task objects to monitor
 
 
 ### Examples
@@ -144,11 +146,13 @@ _**None. You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource {System.Management.Automation.PSCustomObject}**_
- `n
+ 
+
  If successful, returns Appliance Async Task object to monitor.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
- `n
+ 
+
  Collection of Appliance Async Task objects to monitor.
 
 

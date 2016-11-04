@@ -53,9 +53,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
- `nSingle Enclosure Group
+ 
+Single Enclosure Group
  _**System.Collections.ArrayList **_
- `nThe matching enclosure group resources.
+ 
+The matching enclosure group resources.
 
 
 ### Examples
@@ -133,10 +135,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
- `nSingle Enclosure Group
+ 
+Single Enclosure Group
 
  _**System.Collections.ArrayList &lt;HPOneView.EnclosureGroup&gt;**_
- `nMultiple Enclosure Groups
+ 
+Multiple Enclosure Groups
                          
  The matching enclosure group resources.
 
@@ -208,10 +212,12 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
- `nSingle Enclosure Group
+ 
+Single Enclosure Group
 
  _**System.Array**_
- `nMultiple Enclosure Groups
+ 
+Multiple Enclosure Groups
                          
  The matching enclosure group resources.
 

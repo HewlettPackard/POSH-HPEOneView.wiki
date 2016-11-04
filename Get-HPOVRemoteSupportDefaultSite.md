@@ -40,7 +40,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nConfigured Remote Support default site.
+ 
+Configured Remote Support default site.
 
 
 

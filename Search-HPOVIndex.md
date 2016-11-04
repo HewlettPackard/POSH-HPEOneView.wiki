@@ -81,7 +81,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Collections.ArrayList **_
- `nThe matching index entries
+ 
+The matching index entries
 
 
 ### Examples
@@ -185,10 +186,12 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.IndexResource [System.Management.Automation.PSCustomObject]**_
- `nThe matching index entry.
+ 
+The matching index entry.
 
  _**System.Array**_
- `nThe matching index entries.
+ 
+The matching index entries.
 
 
 
@@ -284,7 +287,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Array**_
- `nThe matching index entries.
+ 
+The matching index entries.
 
 
 

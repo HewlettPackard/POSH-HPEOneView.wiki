@@ -68,7 +68,8 @@ _**None**_
 ### Return Values
 
 _**None**_
- `n
+ 
+
  None
 
 
@@ -182,7 +183,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task that tracks the power state change
+ 
+Async task that tracks the power state change
 
 
 
@@ -283,7 +285,8 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nAsync task that tracks the power state change
+ 
+Async task that tracks the power state change
 
 
 

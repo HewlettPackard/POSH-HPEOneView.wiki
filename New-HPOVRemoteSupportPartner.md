@@ -60,7 +60,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.RemoteSupport.Partner [System.Management.Automation.PSCustomObject]**_
- `nNewly created Remote Support Partner.
+ 
+Newly created Remote Support Partner.
 
 
 

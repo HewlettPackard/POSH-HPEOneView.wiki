@@ -94,10 +94,12 @@ _**System.Security.SecureString**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nConfigured Authentication Directory
+ 
+Configured Authentication Directory
 
  _**System.Collections.ArrayList **_
- `nMultiple configured Authentication Directories
+ 
+Multiple configured Authentication Directories
 
 
 
@@ -228,10 +230,12 @@ _**System.Security.SecureString**_
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
- `nConfigured Authentication Directory
+ 
+Configured Authentication Directory
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
- `nMultiple configured Authentication Directories
+ 
+Multiple configured Authentication Directories
 
 
 
@@ -347,7 +351,8 @@ _**System.Security.SecureString**_
 ### Return Values
 
 _**System.String**_
- `n
+ 
+
  System.String
 
 

@@ -58,7 +58,8 @@ _**System.Net.IPAddress**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `nTask resource of the PING request
+ 
+Task resource of the PING request
 
 
 ### Examples
@@ -141,7 +142,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
- `n
+ 
+
  HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]
 
 

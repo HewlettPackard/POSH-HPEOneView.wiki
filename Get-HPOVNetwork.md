@@ -58,13 +58,17 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Networking.EthernetNetwork**_
- `nSingle Ethernet Network resource
+ 
+Single Ethernet Network resource
  _**HPOneView.Networking.FibreChannelNetwork**_
- `nSingle Fibre Channel Network resource
+ 
+Single Fibre Channel Network resource
  _**HPOneView.Networking.FCoENetwork**_
- `nSingle FCoE Network resource
+ 
+Single FCoE Network resource
  _**System.Collections.ArrayList**_
- `nMultiple Network Object resources
+ 
+Multiple Network Object resources
 
 
 
@@ -237,16 +241,20 @@ _**System.String**_
 ### Return Values
 
 _**HPOneView.Networking.EthernetNetwork [System.Management.Automation.PSCustomObject]**_
- `nSingle Ethernet Network resource.
+ 
+Single Ethernet Network resource.
 
  _**HPOneView.Networking.FibreChannelNetwork [System.Management.Automation.PSCustomObject]**_
- `nSingle Fibre Channel Network resource.
+ 
+Single Fibre Channel Network resource.
 
  _**HPOneView.Networking.FCoENetwork [System.Management.Automation.PSCustomObject]**_
- `nSingle FCoE Network resource.
+ 
+Single FCoE Network resource.
 
  _**System.Collections.ArrayList**_
- `nMultiple Network Object resources
+ 
+Multiple Network Object resources
 
 
 
@@ -414,13 +422,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.Networks.Ethernet [System.Management.Automation.PSCustomObject]**_
- `nSingle Ethernet Network resource.
+ 
+Single Ethernet Network resource.
 
  _**HPOneView.Networking.Networks.FibreChannel [System.Management.Automation.PSCustomObject]**_
- `nSingle Fibre Channel Network resource.
+ 
+Single Fibre Channel Network resource.
 
  _**System.Array**_
- `nMultiple Network resources
+ 
+Multiple Network resources
 
 
 

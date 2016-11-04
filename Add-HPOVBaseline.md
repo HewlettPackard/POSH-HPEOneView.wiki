@@ -56,7 +56,8 @@ _**System.IO.FileSystemInfo**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe progress of uploading the file to the appliance, and in-progress or completion result.
+ 
+The progress of uploading the file to the appliance, and in-progress or completion result.
 
 
 
@@ -134,7 +135,8 @@ _**System.String**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe progress of uploading the file to the appliance, and in-progress or completion result.
+ 
+The progress of uploading the file to the appliance, and in-progress or completion result.
 
 
 
@@ -199,7 +201,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nThe progress of uploading the file to the appliance, and completion result.
+ 
+The progress of uploading the file to the appliance, and completion result.
 
 
 

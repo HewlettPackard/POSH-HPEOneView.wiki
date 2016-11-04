@@ -63,7 +63,8 @@ _**HPOneView.Appliance.Connection**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `n
+ 
+
 
 
 ### Examples
@@ -136,7 +137,8 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `n
+ 
+
  System.Management.Automation.PSCustomObject
 
 
@@ -202,7 +204,8 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `n
+ 
+
  System.Management.Automation.PSCustomObject
 
 

@@ -51,11 +51,14 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.SasInterconnectType [System.Management.Automation.PSCustomObject]**_
- `nSingle SAS Interconnect Type resource
+ 
+Single SAS Interconnect Type resource
  _**System.Collections.ArrayList &lt;HPOneView.Networking.SasInterconnectType&gt;**_
- `nMultiple SAS Interconnect Type resources or formatted table dispalying basic Interconnect Type information
+ 
+Multiple SAS Interconnect Type resources or formatted table dispalying basic Interconnect Type information
  _**A SAS Interconnect Type or collection of SAS Interconnect Types.**_
- `n
+ 
+
 
 
 ### Examples

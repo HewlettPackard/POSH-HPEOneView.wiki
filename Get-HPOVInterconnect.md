@@ -53,16 +53,20 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]**_
- `nSingle Interconnect object.
+ 
+Single Interconnect object.
 
  _**HPOneView.Networking.SasInterconnect [System.Management.Automation.PSCustomObject]**_
- `nSingle SAS Interconnect object.
+ 
+Single SAS Interconnect object.
 
  _**System.Collections.ArrayList **_
- `nMultiple Interconnect objects.
+ 
+Multiple Interconnect objects.
 
  _**An Interconnect or collection of Interconnects**_
- `n
+ 
+
 
 
 ### Examples
@@ -153,13 +157,16 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]**_
- `nSingle Interconnect object.
+ 
+Single Interconnect object.
 
  _**System.Array**_
- `nMultiple Interconnect objects.
+ 
+Multiple Interconnect objects.
 
  _**An Interconnect or collection of Interconnects**_
- `n
+ 
+
  An Interconnect or collection of Interconnects
 
 
@@ -249,13 +256,16 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 ### Return Values
 
 _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]**_
- `nSingle Interconnect object.
+ 
+Single Interconnect object.
 
  _**System.Array**_
- `nMultiple Interconnect objects.
+ 
+Multiple Interconnect objects.
 
  _**An Interconnect or collection of Interconnects**_
- `n
+ 
+
  An Interconnect or collection of Interconnects
 
 

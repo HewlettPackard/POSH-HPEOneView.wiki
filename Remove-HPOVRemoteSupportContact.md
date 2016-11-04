@@ -55,7 +55,8 @@ _**HPOneView.Appliance.RemoteSupport.Contact [System.Management.Automation.PSCus
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
- `nResource deleted response.
+ 
+Resource deleted response.
 
 
 
