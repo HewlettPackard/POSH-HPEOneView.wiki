@@ -114,15 +114,15 @@ Create a new Appliance generated VMAC Pool Range.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:> New-HPOVAddressPoolRange vwwn Custom 10:00:6C:9F:06:B0:00:00 10:00:6C:9F:06:BF:FF:FF
+PS C:> New-HPOVAddressPoolRange -PoolType vwwn -RangeType Custom -Start 10:00:6C:9F:06:B0:00:00 -End 10:00:6C:9F:06:BF:FF:FF
 </pre>
 Create a new VWWN Address Pool Range with the custom addresses, for the MyAppliance1.domain.com appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:> Get-HPOVAddressPool 192.168.20.0  | New-HPOVAddressPoolRange -Name 'VLAN20 Mgmt' -Start 192.168.20.100 -end 192.168.20.200
+PS C:> Get-HPOVAddressPoolSubnet -NetworkId 192.168.20.0 | New-HPOVAddressPoolRange -Name 'VLAN20 Mgmt' -Start 192.168.20.100 -end 192.168.20.200
 </pre>
-Create a new IPv4 Address Pool Range , for the MyAppliance1.domain.com appliance connection.
+Create a new IPv4 Address Pool Range, for the MyAppliance1.domain.com appliance connection.
 
 
 

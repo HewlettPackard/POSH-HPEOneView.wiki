@@ -11,20 +11,28 @@ Create an Enclosure Group.
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-ConfigurationScript] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt;[ [-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-ConfigurationScript] &lt;String&gt;] [-LigPrefix] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [-EnclosureCount] &lt;Int32&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-IPv4AddressType] &lt;String&gt;] [-AddressPool] &lt;Object&gt;[ [-DeploymentNetworkType] &lt;String&gt;][ [-DeploymentNetwork] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-ImportFile] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-ConfigurationScript] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt;[ [-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-ConfigurationScript] &lt;String&gt;] [-LigPrefix] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [-EnclosureCount] &lt;Int32&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-IPv4AddressType] &lt;String&gt;] [-AddressPool] &lt;Object&gt;[ [-DeploymentNetworkType] &lt;String&gt;][ [-DeploymentNetwork] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-ImportFile] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
-Create a new Enclosure Group.  An existing Logical Interconnect Group must be created prior to creating an Enclosure Group.
+An enclosure group is a logical resource that defines a standard configuration for member logical enclosures. The network connectivity for an enclosure group is defined by the logical interconnect groups associated with the enclosure group. When configuring an HPE Synergy enclosure group, it may contain up to five enclosures.  When configuring an HPE BladeSystem C-Class enclosure group, it will only contain a single enclosure.
+
+Enclosure groups and logical interconnect groups
+
+* A logical interconnect group that is assigned to a bay within an enclosure group must have that bay populated within the logical interconnect group.
+* All populated bays in a logical interconnect group must be assigned to the enclosure group. For example, a logical interconnect group that has bays 1 and 2 populated must be assigned to bays 1 and 2 of the enclosure group in order for the enclosure group to be created.
+* An enclosure group can contain logical interconnect groups that are highly available, redundant, A-side only, or A-side and B-side. See About interconnect bay sets.
+* Synergy multiple-enclosure logical interconnect groups must have the proper bays populated in all enclosures in the interconnect link topology.
+* Synergy single-enclosure logical interconnect groups, such as a Serial Attached SCSI (SAS) logical interconnect group, can be applied to individual bays in individual enclosures in the interconnect link topology.
 
 
 ### Parameters
 
 -AddressPool &lt;Object&gt;<p>
-The IPv4 Address Pool object from Get-HPOVAddressPoolSubnet.
+The IPv4 Address Pool object from Get-HPOVAddressPoolRange.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -35,22 +43,22 @@ Specify one HPOneView.Appliance.Connection object or Name property value. If Res
 
 Default Value: ${Global:ConnectSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ConfigurationScript &lt;String&gt;<p>
-An Onboard Administrator CLI Script.
+An Onboard Administrator CLI Script. Only applicable for HPE BladeSystem C-Class.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -DeploymentNetwork &lt;Object&gt;<p>
-The Ethernet Network with the purpose property set to Management.
+The Ethernet Network with the purpose property set to Management.  Must also include DeploymentNetworkType parameter, value must be 'External', with the Ethernet Network associated with a non-ImageStreamer Uplink Set.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -DeploymentNetworkType &lt;String&gt;<p>
 Specify the Synergy Image Stream deployment network type.  Allowed values:
 
-* Internal - Deployment network is an internal, managed by the Frame links.
+* Internal - Deployment network is an internal, managed by the Frame links, which Logical Intercoonect Group must have an ImageStreamer Uplink Set.
 * External - Deployment network is connected to an External management switch.
 * None - No deployment network will be configured.
 
@@ -73,9 +81,9 @@ Specify the number of Synergy Frames will participate within the Enclosure Group
  -IPv4AddressType &lt;String&gt;<p>
 Use to specify how the IPv4 Addresses will be assigned to Synergy resources management interface(s).  Allowed values:
 
-* External -  The IPv4 address is managed externally. 
+* External -  The IPv4 address is managed externally, static assignment. 
 * DHCP -  The IPv4 address is assigned using DHCP. 
-* AddressPool - The IPv4 address is assigned from a pool of IP addresses specified by the AddressPool parameter. 
+* AddressPool - The IPv4 address is assigned from a pool of IP addresses specified by the AddressPool parameter, similar to HPE BladeSystem C-Class 'Enclosure Bay IP Addressing' (aka EBIPA). 
 
 Default: DHCP
 
@@ -219,12 +227,32 @@ PS C:\> New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInte
 Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Groups specific to each Frame.
 
 
+ <pre> -------------------------- EXAMPLE 7 --------------------------<p>
+PS C:\> $AddressPool = Get-HPOVAddressPoolSubnet -NetworkId '10.140.51.0' -ErrorAction Stop | Get-HPOVAddressPoolRange
+PS C:\> $MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
+PS C:\> New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG } -EnclosureCount 3 -IPv4AddressType AddressPool -AddressPool $AddressPool -DeploymentNetworkType Internal
+</pre>
+Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Groups specific to each Frame, with ImageStreamer support using a LIG with an ImageStreamer Uplink Set (aka Internal)..
+
+
+ <pre> -------------------------- EXAMPLE 8 --------------------------<p>
+PS C:\> $AddressPool = Get-HPOVAddressPoolSubnet -NetworkId '10.140.51.0' -ErrorAction Stop | Get-HPOVAddressPoolRange
+PS C:\> $DeploymentNetwork = Get-HPOVNetwork -Name 'Deployment Network' -ErrorAction Stop
+PS C:\> $MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
+PS C:\> New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG } -EnclosureCount 3 -IPv4AddressType AddressPool -AddressPool $AddressPool -DeploymentNetworkType External -DeploymentNetwork $DeploymentNetwork
+</pre>
+Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Groups specific to each Frame, with ImageStreamer support using a LIG without an ImageStreamer Uplink Set and specifying which Ethernet Network object is the deployment network (aka External).
+
+
 
 ### Related Links
 
 * [Get-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup)
 * [New-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup)
+* [Remove-HPOVLogicalInterconnectGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLogicalInterconnectGroup)
 * [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
+* [Remove-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVEnclosureGroup)
+* [Add-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVEnclosure)
 
 
 ***

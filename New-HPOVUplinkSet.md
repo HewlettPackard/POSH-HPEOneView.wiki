@@ -185,6 +185,12 @@ PS C:\> Get-HPOVLogicalInterconnectGroup -Name 'My Synergy Prod LIG' | New-HPOVU
 Create a Synergy MLAG Uplink Set using 10Gb subports of QSFP transceiver slots.
 
 
+ <pre> -------------------------- EXAMPLE 7 --------------------------<p>
+PS C:\> $ImageStreamerDeploymentNetworkObject = Get-HPOVNetwork -Name 'Deployment Network' -ErrorAction Stop
+PS C:\> Get-HPOVLogicalInterconnectGroup -Name 'My Synergy VC+ImageStreamer LIG' -ErrorAction Stop | New-HPOVUplinkSet -Name 'Image Streamer Uplink Set' -Type ImageStreamer -Networks $ImageStreamerDeploymentNetworkObject -UplinkPorts "Enclosure1:Bay3:Q3.1","Enclosure1:Bay3:Q4.1","Enclosure2:Bay6:Q3.1","Enclosure2:Bay6:Q4.1"</pre>
+Create a Synergy ImageStreamer Uplink Set.
+
+
 
 ### Related Links
 
