@@ -67,6 +67,7 @@ Remove the SCMB (rabbitmq_readonly) certificate key pair from an appliance.
 
 ### Related Links
 
+* [Get-HPOVScmbCertificate] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVScmbCertificate)
 
 
 ***

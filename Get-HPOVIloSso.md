@@ -6,7 +6,7 @@
 
 ## Get-HPOVIloSso
 <p>
-Generate iLO SSO Token
+Generate iLO SSO Token.
 
 ### SYNTAX
 <p>
@@ -14,7 +14,7 @@ Generate iLO SSO Token
 
 ### Detailed Description
 <p>
-Obtain an iLO SSO Token URL to authenticate to an iLO.  If the server hardware is unsupported, the resulting URL will not use SSO and the iLO web interface will prompt for credentials. Note, this is not supported on G7/iLO3 or earlier servers.
+Obtain an iLO SSO Token URL to authenticate to an iLO.  If the server hardware is unsupported, the resulting URL will not use SSO and the iLO web interface will prompt for credentials. Note, this is not supported on G7 or earlier servers.
 
 
 ### Parameters
@@ -78,7 +78,7 @@ PS C:\> $SSOObject = Get-HPOVServer -Name 'Enc1, bay 1' | Get-HPOVIloSso
 Generate iLO SSO Object for the specified managed server resource.
 
 
- <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $SSOObject = Get-HPOVServerProfile -Name 'My Server Profile' | Get-HPOVIloSso
 </pre>
 Generate iLO SSO Object for the specified managed server resource.

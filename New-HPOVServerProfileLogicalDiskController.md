@@ -85,6 +85,14 @@ PS C:\> New-HPOVServerProfileLogicalDiskController -Mode HBA
 Create an HBA controller policy, which will then set the controller to JBOD mode.
 
 
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> $LogicalDisk1 = New-HPOVServerProfileLogicalDisk 'MyDisk'
+PS C:\> $LogicalDisk2 = New-HPOVServerProfileLogicalDisk 'MyDisk2'
+PS C:\> $Controller = New-HPOVServerProfileLogicalDiskController -Initialize -LogicalDisk $LogicalDisk1,$LogicalDisk2
+</pre>
+Create a default Logical Disk and Controller configuration object policy.
+
+
 
 ### Related Links
 
