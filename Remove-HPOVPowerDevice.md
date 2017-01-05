@@ -11,7 +11,7 @@ Remove power device (iPDU)
 
 ### SYNTAX
 <p>
-<pre><code>Remove-HPOVPowerDevice [-PowerDevice] &lt;Object&gt;[ [-force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVPowerDevice [-PowerDevice] &lt;Object&gt;[ [-force] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -27,7 +27,7 @@ Specify one HPOneView.Appliance.Connection object or Name property value. If Res
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Confirm &lt;SwitchParameter&gt;<p>
 
@@ -74,14 +74,14 @@ When using the -Force parameter, a PSCustomObject is returned indicating success
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Remove-HPOVPowerDevice -powerDevice "iPDU16" | Wait-HPOVTaskComplete
+PS C:\> $task = Remove-HPOVPowerDevice -PowerDevice "iPDU16" | Wait-HPOVTaskComplete
 </pre>
 Remove the power device specifed by name. Wait for remove to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 PS C:\> $ipdu = Get-HPOVPowerDevice -name "iPDU24"
-PS C:\> Remove-HPOVPowerDevice $ipdu -force -confirm:$false
+PS C:\> Remove-HPOVPowerDevice -PowerDevice $ipdu -force -confirm:$false
 
 </pre>
 Force-Remove the profile specifed by $ipdu. Disable confirmation prompt.

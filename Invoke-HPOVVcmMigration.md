@@ -11,9 +11,9 @@ Migrate Virtual Connect Manager to HP OneView.
 
 ### SYNTAX
 <p>
-<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [-licensingIntent] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [-licensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [-licensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt;[ [-Report] &lt;SwitchParameter&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [-VCEMUser] &lt;String&gt; [-VCEMPassword] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt; [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt; [-LicensingIntent] &lt;String&gt;[ [-Report] &lt;SwitchParameter&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -64,6 +64,17 @@ REQUIRED if the -report switch is provided.  The directory path in which to save
 * Filename will be created in the format: [path]\{enclsoureName}_{date}.report
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -LicensingIntent &lt;String&gt;<p>
+Aliases [-license, -l]
+REQUIRED. Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses to the servers in the enclosure being imported.
+                
+Accepted values are
+                    
+* OneView
+* OneViewNoiLO
+
+<table><tbody><tr><td>Aliases</td><td>license, l</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -LogicalInterconnectGroup &lt;Object&gt;<p>
 Aliases [-lig]
@@ -124,17 +135,6 @@ Aliases [-vu]
 
 
 <table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -licensingIntent &lt;String&gt;<p>
-Aliases [-license, -l]
-REQUIRED. Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses to the servers in the enclosure being imported.
-                
-Accepted values are
-                    
-* OneView
-* OneViewNoiLO
-
-<table><tbody><tr><td>Aliases</td><td>license, l</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 

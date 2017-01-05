@@ -74,7 +74,7 @@ Collection of Server Profile Controller configuration objects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk 'MyDisk' | New-HPOVServerProfileLogicalDiskController -Initialize
+PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'MyDisk' | New-HPOVServerProfileLogicalDiskController -Initialize
 </pre>
 Create a default Logical Disk and Controller configuration object policy.
 
@@ -86,8 +86,8 @@ Create an HBA controller policy, which will then set the controller to JBOD mode
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $LogicalDisk1 = New-HPOVServerProfileLogicalDisk 'MyDisk'
-PS C:\> $LogicalDisk2 = New-HPOVServerProfileLogicalDisk 'MyDisk2'
+PS C:\> $LogicalDisk1 = New-HPOVServerProfileLogicalDisk -Name 'MyDisk'
+PS C:\> $LogicalDisk2 = New-HPOVServerProfileLogicalDisk -Name 'MyDisk2'
 PS C:\> $Controller = New-HPOVServerProfileLogicalDiskController -Initialize -LogicalDisk $LogicalDisk1,$LogicalDisk2
 </pre>
 Create a default Logical Disk and Controller configuration object policy.
