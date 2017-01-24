@@ -119,6 +119,8 @@ Add a new directory with two directory servers, and be prompted for your directo
 * [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap)
 * [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapDirectory)
 * [New-HPOVLdapServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapServer)
+* [Add-HPOVLdapServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVLdapServer)
+* [Remove-HPOVLdapServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdapServer)
 * [Remove-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdapDirectory)
 * [Set-HPOVLdapDefaultDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVLdapDefaultDirectory)
 * [Enable-HPOVLdapLocalLogin] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVLdapLocalLogin)

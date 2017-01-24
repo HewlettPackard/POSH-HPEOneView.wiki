@@ -11,7 +11,7 @@ Retrieve Server Hardware resource(s).
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVServer [-Name] &lt;String&gt;[ [-NoProfile] &lt;SwitchParameter&gt;][ [-ServerHardwareType] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServer [-Name] &lt;String&gt;[ [-NoProfile] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -38,6 +38,12 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
+ -InputObject &lt;Object&gt;<p>
+Aliases [-ServerHardwareType, -ServerProfileTemplate]
+Provide the Server Hardware Type or Server Profile Template Object to filter for available server hardware.
+
+<table><tbody><tr><td>Aliases</td><td>ServerHardwareType, ServerProfileTemplate</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
  -Name &lt;String&gt;<p>
 The name of the server hardware resource to be returned.  All server hardware resources will be returned if omitted.  Supports * wildcard character.
 
@@ -48,19 +54,16 @@ Optional parameter that can be used with the report parameter to display Servers
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -ServerHardwareType &lt;Object&gt;<p>
-Provide the Server Hardware Type Name or Object to filter for available server hardware.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
  &lt;CommonParameters&gt;
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
- 
+_**HPOneView.ServerHardwareType [System.Management.Automation.PSCustomObject]**_
+ Server Hardware Type resource object.
+ _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
+ Server Profile Template resource object.
 
 
 ### Return Values
@@ -162,6 +165,12 @@ PS C:\> $sht = Get-HPOVServerHardwareType -Name "BL460c Gen9 1"
 $AvailableServer = Get-HPOVServer -NoProfile -ServerHardwareType $sht | Select -first 1
 </pre>
 Return the first available server hardware of the Server Hardware Type requested.
+
+
+ <pre> -------------------------- EXAMPLE 5 --------------------------<p>
+PS C:\> $AvailableServer = Get-HPOVServerProfileTemplate -Name "My Template 1" | Get-HPOVServer -NoProfile | Select -first 1
+</pre>
+Return the first available server hardware designed for the specific Server Profile Template.
 
 
 

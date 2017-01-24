@@ -10,8 +10,8 @@ Create a Server Profile Template
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-Connections] &lt;Array&gt; [-EnclosureGroup] &lt;Object&gt; [-ServerHardwareType] &lt;Object&gt;[ [-Firmware] &lt;SwitchParameter&gt;] [-FirmwareMode] &lt;String&gt; [-Baseline] &lt;Object&gt;[ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-Bios] &lt;SwitchParameter&gt;] [-BiosSettings] &lt;Array&gt; [-BootMode] &lt;String&gt; [-PxeBootPolicy] &lt;String&gt;[ [-ManageBoot] &lt;SwitchParameter&gt;] [-BootOrder] &lt;Array&gt;[ [-LocalStorage] &lt;SwitchParameter&gt;][ [-Initialize] &lt;SwitchParameter&gt;] [-ControllerMode] &lt;String&gt; [-StorageController] &lt;Object&gt; [-Affinity] &lt;String&gt; [-MacAssignment] &lt;String&gt; [-WwnAssignment] &lt;String&gt; [-SnAssignment] &lt;String&gt; [-HideUnusedFlexNics] &lt;Boolean&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt;[ [-SANStorage] &lt;SwitchParameter&gt;] [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt; [-Description] &lt;String&gt; [-Connections] &lt;Array&gt; [-EnclosureGroup] &lt;Object&gt; [-ServerHardwareType] &lt;Object&gt;[ [-Firmware] &lt;SwitchParameter&gt;] [-FirmwareMode] &lt;String&gt; [-Baseline] &lt;Object&gt;[ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-Bios] &lt;SwitchParameter&gt;] [-BiosSettings] &lt;Array&gt; [-BootMode] &lt;String&gt; [-PxeBootPolicy] &lt;String&gt;[ [-ManageBoot] &lt;SwitchParameter&gt;] [-BootOrder] &lt;Array&gt;[ [-LocalStorage] &lt;SwitchParameter&gt;][ [-Initialize] &lt;SwitchParameter&gt;] [-ControllerMode] &lt;String&gt; [-StorageController] &lt;Object&gt;[ [-EvenPathDisabled] &lt;SwitchParameter&gt;][ [-OddPathDisabled] &lt;SwitchParameter&gt;] [-Affinity] &lt;String&gt; [-MacAssignment] &lt;String&gt; [-WwnAssignment] &lt;String&gt; [-SnAssignment] &lt;String&gt; [-HideUnusedFlexNics] &lt;Boolean&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-Initialize] &lt;SwitchParameter&gt;][ [-ControllerMode] &lt;String&gt;][ [-StorageController] &lt;Object&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-SANStorage] &lt;SwitchParameter&gt;][ [-HostOStype] &lt;String&gt;][ [-StorageVolume] &lt;Object&gt;][ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-Initialize] &lt;SwitchParameter&gt;][ [-ControllerMode] &lt;String&gt;][ [-StorageController] &lt;Object&gt;][ [-EvenPathDisabled] &lt;SwitchParameter&gt;][ [-OddPathDisabled] &lt;SwitchParameter&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -50,7 +50,7 @@ In a server profile, the Affinity control sets the remove-and-replace behavior f
         
 Accepted values are either 'Bay' or 'BayAndServer'.  Default is 'Bay'.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Bay</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Bay</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Object&gt;<p>
 Aliases [-appliance]
@@ -61,7 +61,7 @@ The name of the appliance or list of appliances to execute the command against.
  -Baseline &lt;Object&gt;<p>
 Firmware baseline to assign.  Can be either Baseline Name or URI.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Bios &lt;SwitchParameter&gt;<p>
 Enable BIOS Settings Management.  Cannot be enabled with Server Hardware Type does not support BIOS Management (i.e. BL G7 
@@ -72,7 +72,7 @@ servers.)
  -BiosSettings &lt;Array&gt;<p>
 BIOS Settings that are to be managed.  You can get the BIOS settings available from Get-HPOVServerHarwareType and the returned biosSettings property.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -BootMode &lt;String&gt;<p>
 Specify the Gen9 Boot Envrionment.
@@ -94,7 +94,7 @@ set to BIOS.
         
 Default: BIOS
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>BIOS</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>BIOS</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -BootOrder &lt;Array&gt;<p>
 Boot Order settings to be managed.
@@ -105,7 +105,7 @@ Gen7/8 BIOS Default Boot Order: 'CD','Floppy','USB','HardDisk','PXE'
 Gen9 Legacy BIOS Boot Order: 'CD','USB','HardDisk','PXE'
 Gen9 UEFI Default Boot Order: 'HardDisk'
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Connections &lt;Array&gt;<p>
 The network connections that are to be part of this new server profile.  This an array of profile conneciton objects which may be created with 'New-HPOVServerProfileConnection'.
@@ -153,23 +153,23 @@ Expected Connection Format:
         
 Default: No connections
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ControllerMode &lt;String&gt;<p>
 Deprecated.  Please refer to the New-HPOVServerProfileLogicalDisk and New-HPOVServerProfileLogicalDiskController Cmdlets.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>RAID</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>RAID</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Description &lt;String&gt;<p>
-Optional description for this server profile.
+Optional description for this server profile template.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -EnclosureGroup &lt;Object&gt;<p>
 Aliases [-eg]
 The Enclosure Group resource the Server Profile Template will be bound to.  When assigning to an Enclosure Group, OneView will then determine what farbic connectivity and storage devices are available. 
 
-<table><tbody><tr><td>Aliases</td><td>eg</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>eg</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -EvenPathDisabled &lt;SwitchParameter&gt;<p>
 Aliases [-even]
@@ -190,7 +190,7 @@ Define the mode a firmware baseline will be deployed.  Allowed value:
 * FirmwareAndSoftware - Updates the firmware and OS drivers without powering down the server hardware using HP Smart Update Tools.
 * FirmwareOffline - Manages the firmware through HP OneView. Selecting this option requires the server hardware to be powered down.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>FirmwareAndSoftware</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>FirmwareAndSoftware</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ForceInstallFirmware &lt;SwitchParameter&gt;<p>
 Using this parameter will force the bundled firmware components to install when the Server Profile is applied to a server.  This will downgrade firmware if the component firmware is newer than what the SPP Baseline contains.
@@ -210,7 +210,7 @@ FlexNICs are hidden in pairs, starting with the fourth pair. For example, if the
         
 By default, Hide Unused FlexNICs is enabled. This setting can be changed only when the server is powered off.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>True</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>True</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -HostOStype &lt;String&gt;<p>
 Aliases [-OS]
@@ -243,7 +243,7 @@ Optional. Specify the Host OS type, which will set the Host OS value when HP One
 * SUSE9     = "SuSE Linux (Pre SLES 10)"
 * Inform    = "InForm"
 
-<table><tbody><tr><td>Aliases</td><td>OS</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>OS</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Initialize &lt;SwitchParameter&gt;<p>
 Deprecated.  Please refer to the New-HPOVServerProfileLogicalDisk and New-HPOVServerProfileLogicalDiskController Cmdlets.
@@ -258,7 +258,7 @@ Enable local storage settings to be managed on the server.
  -MacAssignment &lt;String&gt;<p>
 Optional setting for MAC address assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVServerProfileConnection helper CMDLET.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Virtual</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Virtual</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ManageBoot &lt;SwitchParameter&gt;<p>
 Aliases [-boot]
@@ -296,7 +296,7 @@ Setting the policy to Auto means the order of the existing network boot targets 
         
 Default: Auto
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Auto</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Auto</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SANStorage &lt;SwitchParameter&gt;<p>
 Optional.  Enable SAN Storage Management within the Server Profile.
@@ -309,17 +309,22 @@ The Server Hardware Type reource the Server Profile Template will be bound to.
 
 <table><tbody><tr><td>Aliases</td><td>sht</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
+ -ServerProfileDescription &lt;String&gt;<p>
+Optional description for created server profiles from this template.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
  -SnAssignment &lt;String&gt;<p>
 Optional setting for serial number and UUID assignment.  May be Virtual, Physical or UserDefined.
         
 Default: Virtual serial number and UUID assignment
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Virtual</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Virtual</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -StorageController &lt;Object&gt;<p>
 A resource object containing the StorageController, LogicalDisk or SasJbod configuration.  Please refer to the New-HPOVServerProfileLogicalDisk and New-HPOVServerProfileLogicalDiskController Cmdlets.
 
-<table><tbody><tr><td>Aliases</td><td>LogicalDisk</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>LogicalDisk</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -StorageVolume &lt;Object&gt;<p>
 Optional. Array of Storage Volume resources to attach.  Can be created by using the New-HPOVServerProfileAttachVolume cmdlet.  This parameter does not accept a Storage Volume resource from the Get-HPOVStorageVolume cmdlet.
@@ -344,12 +349,12 @@ The format of the Storage Volume resource should be a PsCustomObject PowerShell 
         )
 }
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -WwnAssignment &lt;String&gt;<p>
 Optional setting for WWN assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVServerProfileConnection helper CMDLET.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Virtual</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Virtual</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 

@@ -11,7 +11,7 @@ Define LDAP Directory Server object.
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVLdapServer [-Name] &lt;String&gt; [-SSLPort] &lt;Int32&gt; [-Certificate] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLdapServer [-Hostname] &lt;String&gt; [-SSLPort] &lt;Int32&gt; [-Certificate] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -26,10 +26,11 @@ Directory Server SSL Certificate, either location to Base64 Cert or multi-line s
 
 <table><tbody><tr><td>Aliases</td><td>cert</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Name &lt;String&gt;<p>
+ -Hostname &lt;String&gt;<p>
+Aliases [-Name]
 Directory server name or IP Address to add.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Name</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SSLPort &lt;Int32&gt;<p>
 Aliases [-port]
@@ -80,6 +81,8 @@ Create two new authentication directory servers, with the CMDLET retrieving the 
 
 ### Related Links
 
+* [Add-HPOVLapServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVLapServer)
+* [Remove-HPOVLapServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLapServer)
 * [Get-HPOVLap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLap)
 * [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapDirectory)
 * [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapDirectory)

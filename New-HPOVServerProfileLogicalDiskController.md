@@ -20,17 +20,22 @@ This helper CMDLET will create a Logical Disk controller object to then be assig
 ### Parameters
 
 -ControllerID &lt;Object&gt;<p>
-Specify the Controller ID location.  The only supported option for this parameter is 'Embedded'.
+Specify the Controller ID location.  Supported options for this parameter are
+	 * Embedded
+	 * Mezz 1
+	 * Mezz 2
+	 * Mezz 3
+Please note that Mezz 1, Mezz 2 and Mezz 3 are only supported with HPE Synergy Compute nodes connected to the HPE Synergy D3940 disk shelf.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Embedded</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ImportExistingConfiguration &lt;SwitchParameter&gt;<p>
-Specify to import any found Logical Disk configuration and add to the Server Profile as the Logical Disk policy.  This option is not available for Server Profile Templates.
+Specify to import any found Logical Disk configuration and add to the Server Profile as the Logical Disk policy.  This option is not available for Server Profile Templates.  Not supported when ControllerID is 'Mezz 1', 'Mezz 2', or 'Mezz 3'.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Initialize &lt;SwitchParameter&gt;<p>
-Use this parameter to re-initialize the controller.  This will wipe any existing logical disk configured for the controller and deploy the new policy defined.
+Use this parameter to re-initialize the controller.  This will wipe any existing logical disk configured for the controller and deploy the new policy defined.  Not supported when ControllerID is 'Mezz 1', 'Mezz 2', or 'Mezz 3'.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -45,7 +50,7 @@ The mode to configure the Smart Array Controller as.  Accepted values are:
 * HBA
 * RAID
 
-Wen specifying HBA, you cannot also attach a Logical Disk to this policy.
+When specifying HBA, you cannot attach a RAID Logical Disk to this policy.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>RAID</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -91,6 +96,14 @@ PS C:\> $LogicalDisk2 = New-HPOVServerProfileLogicalDisk -Name 'MyDisk2'
 PS C:\> $Controller = New-HPOVServerProfileLogicalDiskController -Initialize -LogicalDisk $LogicalDisk1,$LogicalDisk2
 </pre>
 Create a default Logical Disk and Controller configuration object policy.
+
+
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
+PS C:\> $LogicalDisk1 = New-HPOVServerProfileLogicalDisk -Name Boot -RAID RAID1 -MinDriveSize 300 -MaxDriveSize 300 -DriveType SAS -Bootable $True
+PS C:\> $LogicalDisk2 = New-HPOVServerProfileLogicalDisk -Name Data -RAID RAID5 -NumberofDrives 5 -MinDriveSize 300 -MaxDriveSize 300 -DriveType SAS
+PS C:\> $Controller = New-HPOVServerProfileLogicalDiskController -ControllerID 'Mezz 1' -Mode RAID -LogicalDisk $LogicalDisk1,$LogicalDisk2
+</pre>
+Create a HPE Synergy D3940 RAID disk policy, with a bootable volume.
 
 
 

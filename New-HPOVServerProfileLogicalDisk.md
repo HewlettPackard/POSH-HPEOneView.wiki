@@ -11,7 +11,7 @@ Create Server Profile Logical Disk object.
 ### SYNTAX
 <p>
 <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt;[ [-RAID] &lt;String&gt;][ [-NumberofDrives] &lt;Int32&gt;][ [-DriveType] &lt;String&gt;][ [-Bootable] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt; [-MinDriveSize] &lt;Int32&gt; [-MaxDriveSize] &lt;Int32&gt;[ [-RAID] &lt;String&gt;][ [-NumberofDrives] &lt;Int32&gt;][ [-DriveType] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt; [-MinDriveSize] &lt;Int32&gt;[ [-RAID] &lt;String&gt;][ [-NumberofDrives] &lt;Int32&gt;][ [-DriveType] &lt;String&gt;][ [-MaxDriveSize] &lt;Int32&gt;][ [-Bootable] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -33,16 +33,17 @@ Defines the interface type for drives that will be used to build the logical dri
 	*SASSSD
 	*SATASSD
 	*Auto
+NOTE: Auto is not supported when attempting to create an HPE Synergy D3940 Logical or JBOD disk.  You must specify a disk technology type.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Auto</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -MaxDriveSize &lt;Int32&gt;<p>
-Only for Synergy BigBird
+Only for HPE Synergy D3940.  If the parameter is not specified, the MinDriveSize parameter value will be used.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -MinDriveSize &lt;Int32&gt;<p>
-Only for Synergy BigBird
+Only for HPE Synergy D3940.  Specify the minimum size disk to request.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -59,7 +60,7 @@ The number of physical drives to be used to build the logical drive. The provide
  -RAID &lt;String&gt;<p>
 The RAID level of the logical drive. Supported values depend on the local storage capabilities of the selected server hardware type.
 
-Only RAID0 and RAID1 are supported for embedded BL disk policies.  RAID5, RAID6, RAID10 are supported with DL servers with SmartArray controller that supports the RAID type.
+Only RAID0 and RAID1 are supported for embedded BL disk policies.  RAID5, RAID6, RAID10 are supported with DL servers with SmartArray controller that supports the RAID type.  RAID0, RAID1ADM, RAID10, RAID5, and RAID6 are supported values with HPE Synergy D3940 disk shelf.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>RAID1</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -78,7 +79,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 _**System.Management.Automation.PSCustomObject**_
  
 Logical Disk configuration object
- _**System.Collections.ArrayList [System.Management.Automation.PSCustomObject]**_
+ _**System.Collections.ArrayList&lt;System.Management.Automation.PSCustomObject&gt;**_
  
 Collection of Logical Disk configuration objects
 
@@ -92,9 +93,15 @@ Create a default Logical Disk configuration object.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $ld1 = New-HPOVServerProfileLogicalDisk -Name 'Boot Disk' -RAID RAID1 -NumberofDrives 2 -DriveType SAS -Bootable $True
+PS C:\> $ld1 = New-HPOVServerProfileLogicalDisk -Name 'Boot Disk' -RAID RAID1 -NumberofDrives 2 -Bootable $True
 </pre>
 Create a custom Logical Disk with the provided parameter values.
+
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PS C:\> $ld1 = New-HPOVServerProfileLogicalDisk -Name 'Boot Disk' -RAID RAID1 -NumberofDrives 2 -DriveType SAS -MinDriveSize 300 -Bootable $True
+</pre>
+Create a custom HPE Synergy D3940 bootable RAID Logical Disk with the provided parameter values.
 
 
 

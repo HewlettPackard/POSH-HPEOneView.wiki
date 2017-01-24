@@ -10,7 +10,7 @@ Retrieve Server Profile resource(s).
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt;[ [-NonCompliant] &lt;SwitchParameter&gt;][ [-Unassigned] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfile[ [-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfile[ [-Detailed] &lt;SwitchParameter&gt;] [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -42,6 +42,11 @@ Aliases [-profile]
 The name of the server profile resource to be returned.  All server profile resources will be returned if omitted.  Supports * wildcard character.
 
 <table><tbody><tr><td>Aliases</td><td>profile</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -NonCompliant &lt;SwitchParameter&gt;<p>
+Return collection of Server Profiles that are not compliant with their template.  Will not return Server Profiles that have no Template association.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Unassigned &lt;SwitchParameter&gt;<p>
 Optional parameter that can be included with the List switch parameter to only display unassigned Server Profiles.  Can also be combined with the name parameter for Server Profile wildcard name search.

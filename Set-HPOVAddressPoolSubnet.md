@@ -9,7 +9,7 @@ Update an IPv4 Subnet Pool configuration.
 
 ### SYNTAX
 <p>
-<pre><code>Set-HPOVAddressPoolSubnet [-IPv4Subnet] &lt;Object&gt;[ [-Gateway] &lt;IPAddress&gt;][ [-Domain] &lt;String&gt;][ [-DNSServers] &lt;Array&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVAddressPoolSubnet [-InputObject] &lt;Object&gt;[ [-SubnetMask] &lt;IPAddress&gt;][ [-Gateway] &lt;IPAddress&gt;][ [-Domain] &lt;String&gt;][ [-DNSServers] &lt;Array&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -42,10 +42,17 @@ IPv4 Address of the default gateway for the subnet.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -IPv4Subnet &lt;Object&gt;<p>
+ -InputObject &lt;Object&gt;<p>
+Aliases [-Subnet, -IPv4Subnet]
+
 The IPv4 Subnet resource object to update.
 
-<table><tbody><tr><td>Aliases</td><td>Subnet</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Subnet, IPv4Subnet</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SubnetMask &lt;IPAddress&gt;<p>
+IPv4 Subnet Mask of the subnet.  Please know that if the Subnet is associated with another resource (Ethernet Network, Logical Enclosure or Deployment Server), there will be an error as the mask cannot be changed until it is unassociated with the resource.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 

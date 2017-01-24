@@ -13,7 +13,7 @@ Delete Server Profile Template Resource(s).
 
 ### Detailed Description
 <p>
-Delete one or multiple profiles.
+Delete one or multiple Server Profile Template resource(s).  A Server Profile Template cannot be removed if there are linked Server Profiles.
 
 
 ### Parameters
@@ -34,7 +34,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
  -ServerProfileTemplate &lt;Object&gt;<p>
 Aliases [-spt, -name]
-The server profile tempalte object(s) or name(s) to be removed.
+The server profile template object(s) or name(s) to be removed.
 
 <table><tbody><tr><td>Aliases</td><td>spt, name</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
