@@ -101,31 +101,32 @@ Define LDAP Directory Server object.
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVLdapServer [-Name] &lt;String&gt; [-SSLPort] &lt;Int32&gt; [-Certificate] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLdapServer [-Hostname] &lt;String&gt; [-SSLPort] &lt;Int32&gt; [-Certificate] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
-A helper Cmdlet that will define an LDAP Directory Server object to be used with the New-HPOVLdapDirectory Cmdlet.
+A helper cmdlet that will define an LDAP Directory Server object to be used with the New-HPOVLdapDirectory cmdlet.
 
 
 ### Parameters
 
 -Certificate &lt;Object&gt;<p>
 Aliases [-cert]
-Directory Server SSL Certificate, either location to Base64 Cert or multi-line string value.  If omitted, the Cmdlet will attempt to retrieve the Directory Servers Secure LDAP Certiciate.
+Directory Server SSL Certificate, either location to Base64 Cert or multi-line string value.  If omitted, the CMDLET will attempt to retrieve the Directory Servers Secure LDAP Certiciate.
 
-<table><tbody><tr><td>Aliases</td><td>cert</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>cert</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Name &lt;String&gt;<p>
+ -Hostname &lt;String&gt;<p>
+Aliases [-Name]
 Directory server name or IP Address to add.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Name</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SSLPort &lt;Int32&gt;<p>
 Aliases [-port]
 Directory Server's LDAP SSL Port.
 
-<table><tbody><tr><td>Aliases</td><td>port</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>636</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>port</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>636</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -136,21 +137,15 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 _**System.String**_
  Directory Server Name or IP Address
 
- _**System.Array**_
- Mutlple Directory Server Name or IP Address System.String values.
-
+ _**System.Collections.ArrayList **_
+ Mutlple Directory Server Name or IP Address System.String values
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryServer [System.Management.Automation.PSCustomObject]**_
  
-New LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
-
- _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectoryServer&gt;**_
- 
-Collection of new LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet.
-
+New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET
 
 
 ### Examples
@@ -170,12 +165,14 @@ Define a new Directory Server, ServerA, specifying the Base64 Public Certificate
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 PS C:\> $dc1,$dc2 = 'dc1.mydomain.com','dc2.mydomain.com' | New-HPOVLdapServer
 </pre>
-Create two new authentication directory servers, with the Cmdlet retrieving the certificate directly from the auth servers.
+Create two new authentication directory servers, with the CMDLET retrieving the certificate directly from the auth servers.
 
 
 
 ### Related Links
 
+* [Add-HPOVLapServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVLapServer)
+* [Remove-HPOVLapServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLapServer)
 * [Get-HPOVLap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLap)
 * [Get-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapDirectory)
 * [New-HPOVLdapDirectory] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapDirectory)

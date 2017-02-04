@@ -76,22 +76,22 @@ BIOS Settings that are to be managed.  You can get the BIOS settings available f
 
  -BootMode &lt;String&gt;<p>
 Specify the Gen9 Boot Envrionment.
-                
+
 Sets the boot mode as one of the following:
-        
-* UEFI
-* UEFIOptimized
-* BIOS
-        
+
+	* UEFI
+	* UEFIOptimized
+	* BIOS
+	* Unmanaged
+
 If you select UEFI or UEFI optimized for an HP ProLiant DL Gen9 rack mount server, the remaining boot setting available is the PXE boot policy.
-        
+
 For the UEFI or UEFI optimized boot mode options, the boot mode choice should be based on the expected OS and required boot features for the server hardware. UEFI optimized boot mode reduces the time the system spends in POST (Video driver initialization). In order to select the appropriate boot mode, consider the following:
-        
+	
 * If a secure boot is required, the boot mode must be set to UEFI or UEFI optimized .
-* For operating systems that do not support UEFI (such as DOS, or older versions of Windows and Linux), the boot mode must be 
-set to BIOS.
+* For operating systems that do not support UEFI (such as DOS, or older versions of Windows and Linux), the boot mode must be set to BIOS.
 * When booting in UEFI mode, Windows 7, Server 2008, or 2008 R2 should not be set to UEFIOptimized.
-        
+
 Default: BIOS
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>BIOS</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
