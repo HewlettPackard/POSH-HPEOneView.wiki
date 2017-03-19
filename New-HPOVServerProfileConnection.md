@@ -2,6 +2,7 @@
  <h4><a href="#3.00">Library Version 3.00</a></h4>
  <h4><a href="#2.00">Library Version 2.00</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## New-HPOVServerProfileConnection
@@ -276,13 +277,14 @@ Create a Network Connection ID 3, that is assigned to a FibreChannel network, wi
 
 ### Related Links
 
-* [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
-* [Get-HPOVServerProfileConnetionList] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnetionList)
+* [New-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
+* [Get-HPOVServerProfileConnetionList](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnetionList)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="2.00"></a>
+
 ### <u>HPE OneView 2.00 Library</u>
 
 ## New-HPOVServerProfileConnection
@@ -470,8 +472,8 @@ Create a Network Connection ID 3, that is assigned to a FibreChannel network, wi
 
 ### Related Links
 
-* [New-HPOVServerProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
-* [Get-HPOVServerProfileConnetionList] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnetionList)
+* [New-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
+* [Get-HPOVServerProfileConnetionList](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnetionList)
 
 
 ***

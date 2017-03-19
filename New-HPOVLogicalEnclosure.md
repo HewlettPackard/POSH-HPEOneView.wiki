@@ -1,6 +1,7 @@
 ﻿<a name="top"></a>
  <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## New-HPOVLogicalEnclosure
@@ -81,8 +82,8 @@ The async task resource
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $EG = Get-HPOVEnclosureGroup 'Prod Synergy EG 1'
-PS C:\> Get-HPOVEnclosure 0000A66101 | New-HPOVLogicalEnclosure 'My Synergy LE 1' -EnclosureGroup $EG
+PS C:\> $EG = Get-HPOVEnclosureGroup -Name 'Prod Synergy EG 1'
+PS C:\> Get-HPOVEnclosure -Name 0000A66101 | New-HPOVLogicalEnclosure 'My Synergy LE 1' -EnclosureGroup $EG
 
 </pre>
 Create a new Logical Enclosure, 'My Synergy LE 1', using the specified Enclosure Group and a specific Synergy Frame.
@@ -91,12 +92,12 @@ Create a new Logical Enclosure, 'My Synergy LE 1', using the specified Enclosure
 
 ### Related Links
 
-* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
-* [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBaseline)
-* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
-* [Get-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
-* [Update-HPOVEnclosureGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVEnclosureGroup)
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+* [Get-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
+* [Get-HPOVBaseline](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBaseline)
+* [Get-HPOVEnclosureGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
+* [Get-HPOVEnclosureGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
+* [Update-HPOVEnclosureGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVEnclosureGroup)
+* [Wait-HPOVTaskComplete](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 ***

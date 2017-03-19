@@ -3,6 +3,7 @@
  <h4><a href="#2.00">Library Version 2.00</a></h4>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Get-HPOVApplianceNetworkConfig
@@ -108,14 +109,15 @@ Outputs the configuration of the primary network interface of the appliance to t
 
 ### Related Links
 
-* [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
-* [Set-HPOVApplianceDateTime] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceDateTime)
-* [Get-HPOVApplianceDateTime] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceDateTime)
+* [Set-HPOVApplianceNetworkConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
+* [Set-HPOVApplianceDateTime](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceDateTime)
+* [Get-HPOVApplianceDateTime](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceDateTime)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="2.00"></a>
+
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Get-HPOVApplianceNetworkConfig
@@ -216,12 +218,13 @@ Outputs the configuration of the primary network interface of the appliance to t
 
 ### Related Links
 
-* [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
+* [Set-HPOVApplianceNetworkConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Get-HPOVApplianceNetworkConfig
@@ -312,7 +315,7 @@ Outputs the configuration of the primary network interface of the appliance to t
 
 ### Related Links
 
-* [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
+* [Set-HPOVApplianceNetworkConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
 
 ***

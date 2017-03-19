@@ -1,6 +1,7 @@
 ﻿<a name="top"></a>
  <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Disable-HPOVDeviceUid
@@ -65,8 +66,8 @@ Disable the UID for 'MyEncl, Bay 1' server.
 
 ### Related Links
 
-* [Enable-HPOVDeviceUid] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVDeviceUid)
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+* [Enable-HPOVDeviceUid](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVDeviceUid)
+* [Wait-HPOVTaskComplete](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 ***

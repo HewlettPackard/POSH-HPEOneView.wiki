@@ -1,6 +1,7 @@
 ﻿<a name="top"></a>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Get-HPOVNetworkSetCTInfo
@@ -63,7 +64,7 @@ Get the network set resource & connection information for /rest/network-sets/fbf
 
 ### Related Links
 
-* [Get-HPOVNetworkSet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetworkSet)
+* [Get-HPOVNetworkSet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetworkSet)
 
 
 ***

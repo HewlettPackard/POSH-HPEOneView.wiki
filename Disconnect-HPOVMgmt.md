@@ -3,6 +3,7 @@
  <h4><a href="#2.00">Library Version 2.00</a></h4>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Disconnect-HPOVMgmt
@@ -69,12 +70,13 @@ Disconnect all appliance sessions.
 
 ### Related Links
 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
+* [Connect-HPOVMgmt](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="2.00"></a>
+
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Disconnect-HPOVMgmt
@@ -134,12 +136,13 @@ Disconnect all appliance sessions.
 
 ### Related Links
 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
+* [Connect-HPOVMgmt](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Disconnect-HPOVMgmt
@@ -184,7 +187,7 @@ Disconnect from the appliance.
 
 ### Related Links
 
-* [Connect-HPOVMgmt] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
+* [Connect-HPOVMgmt](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
 
 ***

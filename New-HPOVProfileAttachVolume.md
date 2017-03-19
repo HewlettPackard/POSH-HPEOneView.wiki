@@ -1,6 +1,7 @@
 ﻿<a name="top"></a>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## New-HPOVProfileAttachVolume
@@ -232,9 +233,9 @@ PS C:\> Get-HPOVStorageVolume 'My New Volume 3' | New-HPOVProfileAttachVolume -S
 
 ### Related Links
 
-* [New-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfile)
-* [Get-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVProfile)
-* [Get-HPOVStorageVolume] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStorageVolume)
+* [New-HPOVProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfile)
+* [Get-HPOVProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVProfile)
+* [Get-HPOVStorageVolume](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStorageVolume)
 
 
 ***

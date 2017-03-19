@@ -1,6 +1,7 @@
 ﻿<a name="top"></a>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## New-HPOVProfile
@@ -561,16 +562,16 @@ Retrieve list of all JSON files in C:\profiles, then pass each file and its full
 
 ### Related Links
 
-* [Get-HPOVServer] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
-* [Copy-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVProfile)
-* [New-HPOVProfileAssign] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfileAssign)
-* [Remove-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVProfile)
-* [Get-HPOVEnclosure] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
-* [Get-HPOVServerHardwareType] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerHardwareType)
-* [New-HPOVProfileConnection] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfileConnection)
-* [Get-HPOVProfileConnectionList] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVProfileConnectionList)
-* [New-HPOVProfileAttachVolume] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfileAttachVolume)
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+* [Get-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
+* [Copy-HPOVProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVProfile)
+* [New-HPOVProfileAssign](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfileAssign)
+* [Remove-HPOVProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVProfile)
+* [Get-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
+* [Get-HPOVServerHardwareType](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerHardwareType)
+* [New-HPOVProfileConnection](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfileConnection)
+* [Get-HPOVProfileConnectionList](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVProfileConnectionList)
+* [New-HPOVProfileAttachVolume](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfileAttachVolume)
+* [Wait-HPOVTaskComplete](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 ***

@@ -2,6 +2,7 @@
  <h4><a href="#3.00">Library Version 3.00</a></h4>
  <h4><a href="#2.00">Library Version 2.00</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Remove-HPOVBaseline
@@ -79,15 +80,16 @@ Remove 'My Custom Baseline' from MyAppliance.domain.com, using the -Name alias t
 
 ### Related Links
 
-* [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBaseline)
-* [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVBaseline)
-* [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restore-HPOVCustomBaseline)
-* [New-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVCustomBaseline)
+* [Get-HPOVBaseline](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBaseline)
+* [Add-HPOVBaseline](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVBaseline)
+* [Restore-HPOVCustomBaseline](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restore-HPOVCustomBaseline)
+* [New-HPOVCustomBaseline](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVCustomBaseline)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="2.00"></a>
+
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Remove-HPOVBaseline
@@ -166,10 +168,10 @@ Remove 'My Custom Baseline' from MyAppliance.domain.com.
 
 ### Related Links
 
-* [Get-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBaseline)
-* [Add-HPOVBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVBaseline)
-* [Restore-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restore-HPOVCustomBaseline)
-* [New-HPOVCustomBaseline] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVCustomBaseline)
+* [Get-HPOVBaseline](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBaseline)
+* [Add-HPOVBaseline](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVBaseline)
+* [Restore-HPOVCustomBaseline](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restore-HPOVCustomBaseline)
+* [New-HPOVCustomBaseline](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVCustomBaseline)
 
 
 ***

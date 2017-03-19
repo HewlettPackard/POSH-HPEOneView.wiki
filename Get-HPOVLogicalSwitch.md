@@ -1,6 +1,7 @@
 ﻿<a name="top"></a>
  <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Get-HPOVLogicalSwitch
@@ -80,13 +81,13 @@ Retrieve the specified MyLogicalSwitch1 resource from the default appliance conn
 
 ### Related Links
 
-* [New-HPOVLogicalSwitch] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalSwitch)
-* [Update-HPOVLogicalSwitch] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalSwitch)
-* [Remove-HPOVLogicalSwitch] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLogicalSwitch)
-* [Get-HPOVSwitch] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSwitch)
-* [Get-HPOVLogicalSwitchGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalSwitchGroup)
-* [New-HPOVLogicalSwitchGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalSwitchGroup)
-* [Remove-HPOVLogicalSwitchGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLogicalSwitchGroup)
+* [New-HPOVLogicalSwitch](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalSwitch)
+* [Update-HPOVLogicalSwitch](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalSwitch)
+* [Remove-HPOVLogicalSwitch](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLogicalSwitch)
+* [Get-HPOVSwitch](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSwitch)
+* [Get-HPOVLogicalSwitchGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalSwitchGroup)
+* [New-HPOVLogicalSwitchGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalSwitchGroup)
+* [Remove-HPOVLogicalSwitchGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLogicalSwitchGroup)
 
 
 ***

@@ -2,6 +2,7 @@
  <h4><a href="#3.00">Library Version 3.00</a></h4>
  <h4><a href="#2.00">Library Version 2.00</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Get-HPOVSMTPConfig
@@ -56,15 +57,16 @@ Get SMTP Email Alert configuration from the default appliance connection.
 
 ### Related Links
 
-* [Set-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSMTPConfig)
-* [Test-HPOVEmailAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Test-HPOVEmailAlert)
-* [Add-HPOVSmtpAlertEmailFilter] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
-* [Get-HPOVSmtpAlertEmailFilter] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSmtpAlertEmailFilter)
+* [Set-HPOVSMTPConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSMTPConfig)
+* [Test-HPOVEmailAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Test-HPOVEmailAlert)
+* [Add-HPOVSmtpAlertEmailFilter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
+* [Get-HPOVSmtpAlertEmailFilter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSmtpAlertEmailFilter)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="2.00"></a>
+
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Get-HPOVSMTPConfig
@@ -132,8 +134,8 @@ Get current SMPT configuration from the MyAppliance.domain.com connected applian
 
 ### Related Links
 
-* [Set-HPOVSMTPConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSMTPConfig)
-* [Add-HPOVSmtpAlertEmailFilter] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
+* [Set-HPOVSMTPConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSMTPConfig)
+* [Add-HPOVSmtpAlertEmailFilter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
 
 
 ***

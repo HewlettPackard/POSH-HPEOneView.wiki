@@ -2,6 +2,7 @@
  <h4><a href="#3.00">Library Version 3.00</a></h4>
  <h4><a href="#2.00">Library Version 2.00</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Get-HPOVApplianceDateTime
@@ -66,13 +67,14 @@ This example passes in updated values to set for the appliance networking config
 
 ### Related Links
 
-* [Set-HPOVApplianceDateTime] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceDateTime)
-* [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
+* [Set-HPOVApplianceDateTime](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceDateTime)
+* [Set-HPOVApplianceNetworkConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="2.00"></a>
+
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Get-HPOVApplianceDateTime
@@ -137,7 +139,7 @@ This example passes in updated values to set for the appliance networking config
 
 ### Related Links
 
-* [Set-HPOVApplianceNetworkConfig] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
+* [Set-HPOVApplianceNetworkConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
 
 ***

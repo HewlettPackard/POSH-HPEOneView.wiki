@@ -1,6 +1,7 @@
 ﻿<a name="top"></a>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## New-HPOVProfileConnection
@@ -166,8 +167,8 @@ Create a Network Connection ID 1, that is assigned to Net41 network, with Auto P
 
 ### Related Links
 
-* [New-HPOVProfile] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfile)
-* [Get-HPOVProfileConnetionList] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVProfileConnetionList)
+* [New-HPOVProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVProfile)
+* [Get-HPOVProfileConnetionList](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVProfileConnetionList)
 
 
 ***

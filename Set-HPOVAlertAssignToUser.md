@@ -1,6 +1,7 @@
 ﻿<a name="top"></a>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Set-HPOVAlertAssignToUser
@@ -57,9 +58,9 @@ Assign alert to user John using the URI of the account.
 
 ### Related Links
 
-* [Get-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert)
-* [Set-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAlert)
-* [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
+* [Get-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert)
+* [Set-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAlert)
+* [Clear-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
 
 
 ***

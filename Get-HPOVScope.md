@@ -1,6 +1,7 @@
 ﻿<a name="top"></a>
  <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Get-HPOVScope
@@ -98,10 +99,10 @@ Use wildcard search for a specific scope on all connected appliances.
 
 ### Related Links
 
-* [New-HPOVScope] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVScope)
-* [Remove-HPOVScope] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVScope)
-* [Add-HPOVResourceToScope] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVResourceToScope)
-* [Remove-HPOVResourceToScope] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceToScope)
+* [New-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVScope)
+* [Remove-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVScope)
+* [Add-HPOVResourceToScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVResourceToScope)
+* [Remove-HPOVResourceToScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceToScope)
 
 
 ***

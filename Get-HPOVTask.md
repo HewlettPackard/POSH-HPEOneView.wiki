@@ -3,6 +3,7 @@
  <h4><a href="#2.00">Library Version 2.00</a></h4>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Get-HPOVTask
@@ -131,14 +132,15 @@ Display the 10 most recent tasks from the specified appliance connection.
 
 ### Related Links
 
-* [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskAccepted)
-* [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+* [Wait-HPOVTaskAccepted](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskAccepted)
+* [Wait-HPOVTaskStart](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
+* [Wait-HPOVTaskComplete](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="2.00"></a>
+
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Get-HPOVTask
@@ -275,14 +277,15 @@ Display the 10 most recent tasks from the specified appliance connection.
 
 ### Related Links
 
-* [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskAccepted)
-* [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+* [Wait-HPOVTaskAccepted](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskAccepted)
+* [Wait-HPOVTaskStart](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
+* [Wait-HPOVTaskComplete](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Get-HPOVTask
@@ -413,9 +416,9 @@ Display the 10 most recent tasks.
 
 ### Related Links
 
-* [Wait-HPOVTaskAccepted] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskAccepted)
-* [Wait-HPOVTaskStart] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
-* [Wait-HPOVTaskComplete] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+* [Wait-HPOVTaskAccepted](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskAccepted)
+* [Wait-HPOVTaskStart](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
+* [Wait-HPOVTaskComplete](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 ***

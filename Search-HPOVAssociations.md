@@ -3,6 +3,7 @@
  <h4><a href="#2.00">Library Version 2.00</a></h4>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Search-HPOVAssociations
@@ -108,12 +109,13 @@ Return any BLADE_TO_PROFILE associations that have an end object with the specif
 
 ### Related Links
 
-* [Search-HPOVIndex] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVIndex)
+* [Search-HPOVIndex](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVIndex)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="2.00"></a>
+
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Search-HPOVAssociations
@@ -224,12 +226,13 @@ Return resource associations from the 'My Server Profile1' Server Profile object
 
 ### Related Links
 
-* [Search-HPOVIndex] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVIndex)
+* [Search-HPOVIndex](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVIndex)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Search-HPOVAssociations
@@ -324,7 +327,7 @@ Return any BLADE_TO_PROFILE associations that have an end object with the specif
 
 ### Related Links
 
-* [Search-HPOVIndex] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVIndex)
+* [Search-HPOVIndex](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVIndex)
 
 
 ***

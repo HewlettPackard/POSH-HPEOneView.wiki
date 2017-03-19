@@ -1,6 +1,7 @@
 ﻿<a name="top"></a>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Set-HPOVPrompt
@@ -73,7 +74,7 @@ Disable the HPOneView POSH Library prompt for the current user, and return to or
 
 ### Related Links
 
-* [Show-HPOVAppliance] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVAppliance)
+* [Show-HPOVAppliance](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVAppliance)
 
 
 ***

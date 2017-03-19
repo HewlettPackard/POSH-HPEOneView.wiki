@@ -3,6 +3,7 @@
  <h4><a href="#2.00">Library Version 2.00</a></h4>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Get-HPOVAlert
@@ -187,12 +188,13 @@ Return all alerts Starting at 2016-12-01 to 2016-12-09.
 
 ### Related Links
 
-* [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
+* [Clear-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="2.00"></a>
+
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Get-HPOVAlert
@@ -333,12 +335,13 @@ Get 'critical' severity alerts for 'Encl1, interconnect 2' interconnect module.
 
 ### Related Links
 
-* [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
+* [Clear-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Get-HPOVAlert
@@ -469,7 +472,7 @@ Get 'critical' severity alerts for 'Encl1, interconnect 2' interconnect module.
 
 ### Related Links
 
-* [Clear-HPOVAlert] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
+* [Clear-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
 
 
 ***

@@ -3,6 +3,7 @@
  <h4><a href="#2.00">Library Version 2.00</a></h4>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Get-HPOVPowerDevice
@@ -71,13 +72,14 @@ Return the power device resource with name "iPDU_A".
 
 ### Related Links
 
-* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice)
-* [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPowerDevice)
+* [Add-HPOVPowerDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice)
+* [Remove-HPOVPowerDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPowerDevice)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="2.00"></a>
+
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Get-HPOVPowerDevice
@@ -148,13 +150,14 @@ Return the power device resource with name "iPDU_A".
 
 ### Related Links
 
-* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice)
-* [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPowerDevice)
+* [Add-HPOVPowerDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice)
+* [Remove-HPOVPowerDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPowerDevice)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Get-HPOVPowerDevice
@@ -212,8 +215,8 @@ Return the power device resource with name "iPDU_A".
 
 ### Related Links
 
-* [Add-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice)
-* [Remove-HPOVPowerDevice] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPowerDevice)
+* [Add-HPOVPowerDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice)
+* [Remove-HPOVPowerDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPowerDevice)
 
 
 ***

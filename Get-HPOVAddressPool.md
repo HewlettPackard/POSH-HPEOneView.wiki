@@ -3,6 +3,7 @@
  <h4><a href="#2.00">Library Version 2.00</a></h4>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Get-HPOVAddressPool
@@ -80,18 +81,19 @@ Get the vmac address pool.
 
 ### Related Links
 
-* [Get-HPOVAddressPoolRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressPoolRange)
-* [New-HPOVAddressPoolRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressPoolRange)
-* [Remove-HPOVAddressPoolRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVAddressPoolRange)
-* [Get-HPOVAddressPoolSubnet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressPoolSubnet)
-* [New-HPOVAddressPoolSubnet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressPoolSubnet)
-* [Set-HPOVAddressPoolSubnet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAddressPoolSubnet)
-* [Remove-HPOVAddressPoolSubnet] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVAddressPoolSubnet)
+* [Get-HPOVAddressPoolRange](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressPoolRange)
+* [New-HPOVAddressPoolRange](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressPoolRange)
+* [Remove-HPOVAddressPoolRange](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVAddressPoolRange)
+* [Get-HPOVAddressPoolSubnet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAddressPoolSubnet)
+* [New-HPOVAddressPoolSubnet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressPoolSubnet)
+* [Set-HPOVAddressPoolSubnet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAddressPoolSubnet)
+* [Remove-HPOVAddressPoolSubnet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVAddressPoolSubnet)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="2.00"></a>
+
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Get-HPOVAddressPool
@@ -184,12 +186,13 @@ Get the vmac address pool, and associated ranges.
 
 ### Related Links
 
-* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
+* [New-HPOVAddressRange](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Get-HPOVAddressPool
@@ -273,7 +276,7 @@ Get the vmac address pool, and associated ranges.
 
 ### Related Links
 
-* [New-HPOVAddressRange] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
+* [New-HPOVAddressRange](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressRange)
 
 
 ***

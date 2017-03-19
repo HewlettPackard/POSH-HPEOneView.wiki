@@ -3,6 +3,7 @@
  <h4><a href="#2.00">Library Version 2.00</a></h4>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Remove-HPOVLdapGroup
@@ -82,16 +83,17 @@ Get all groups and remove them from all connected appliances.
 
 ### Related Links
 
-* [Get-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapGroup)
-* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapGroup)
-* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap)
-* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdap)
-* [Remove-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdap)
+* [Get-HPOVLdapGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapGroup)
+* [New-HPOVLdapGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapGroup)
+* [Get-HPOVLdap](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap)
+* [New-HPOVLdap](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdap)
+* [Remove-HPOVLdap](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdap)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="2.00"></a>
+
 ### <u>HPE OneView 2.00 Library</u>
 
 ## Remove-HPOVLdapGroup
@@ -174,16 +176,17 @@ Get all groups and remove them from all connected appliances.
 
 ### Related Links
 
-* [Get-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapGroup)
-* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapGroup)
-* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap)
-* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdap)
-* [Remove-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdap)
+* [Get-HPOVLdapGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapGroup)
+* [New-HPOVLdapGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapGroup)
+* [Get-HPOVLdap](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap)
+* [New-HPOVLdap](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdap)
+* [Remove-HPOVLdap](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdap)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
  <a name="1.20"></a>
+
 ### <u>HPE OneView 1.20 Library</u>
 
 ## Remove-HPOVLdapGroup
@@ -254,11 +257,11 @@ Get all groups and remove them from the appliance.
 
 ### Related Links
 
-* [Get-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapGroup)
-* [New-HPOVLdapGroup] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapGroup)
-* [Get-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap)
-* [New-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdap)
-* [Remove-HPOVLdap] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdap)
+* [Get-HPOVLdapGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdapGroup)
+* [New-HPOVLdapGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapGroup)
+* [Get-HPOVLdap](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLdap)
+* [New-HPOVLdap](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdap)
+* [Remove-HPOVLdap](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdap)
 
 
 ***

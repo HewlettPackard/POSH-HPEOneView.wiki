@@ -1,6 +1,7 @@
 ﻿<a name="top"></a>
  <h4><a href="#3.00">Library Version 3.00</a></h4>
  <a name="3.00"></a>
+
 ### <u>HPE OneView 3.00 Library</u>
 
 ## Remove-HPOVScope
@@ -72,9 +73,9 @@ Remove the specified scope.
 
 ### Related Links
 
-* [Get-HPOVScope] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVScope)
-* [New-HPOVScope] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVScope)
-* [Remove-HPOVResourceToScope] (https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceToScope)
+* [Get-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVScope)
+* [New-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVScope)
+* [Remove-HPOVResourceToScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceToScope)
 
 
 ***
