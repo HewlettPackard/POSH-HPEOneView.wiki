@@ -6,15 +6,16 @@
 
 ## New-HPOVRack
 <p>
-Create a new defined Rack.
+Create a new facilities Rack.
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVRack [-Name] &lt;String&gt;[ [-ThermalLimit] &lt;Int&gt;][ [-SerialNumber] &lt;String&gt;][ [-PartNumber] &lt;String&gt;][ [-Depth] &lt;Int&gt;][ [-Height] &lt;Int&gt;] [-UHeight] &lt;Int&gt;[ [-Width] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRack [-Name] &lt;String&gt;[ [-ThermalLimit] &lt;Int&gt;][ [-SerialNumber] &lt;String&gt;][ [-PartNumber] &lt;String&gt;][ [-Depth] &lt;Int&gt;][ [-Height] &lt;Int&gt;][ [-UHeight] &lt;Int&gt;][ [-Width] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
 A rack is a physical structure that contains IT equipment such as enclosures, servers, power delivery devices, and unmanaged devices (an unmanaged device uses slots in the rack and consumes power or exhausts heat, but it is not managed by the appliance). You can manage your racks and the equipment in them by adding them to the appliance. Having your racks managed by the appliance enables you to use the appliance for space and power planning. The appliance also gathers statistical data and monitors the power and temperature of the racks it manages.
+
 When you add an enclosure to the appliance, it automatically creates a rack and places the enclosure in it. The appliance places into the rack all enclosures connected by management link cables. When enclosures are added, the appliance places them in the rack from top to bottom. When an enclosure is placed in an Intelligent Series Rack, the enclosure slots are automatically detected. For other racks, to accurately depict the layout of your enclosures within the rack you must edit the rack to place the enclosure in the proper slots.
 
 You can use the appliance to view and manage your rack configuration and power delivery topology. You can specify the physical dimensions of the rack (width, height, and depth), the number of U slots, and the location of each piece of equipment in the rack. You can specify the rack PDUs that provide power to the rack, and their physical position in the rack or on either side. You can also describe how the devices in the rack are connected to those PDUs.
@@ -74,7 +75,7 @@ The rack unit height of the rack.
 
 Default: 40
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>40</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>220</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>220</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Width &lt;Int&gt;<p>
 Width of rack, in millimeters.
@@ -106,7 +107,7 @@ Newly created rack.
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:\> $Params = @{
 
-Name         = 'Rack-230';
+	Name         = 'Rack-230';
 	ThermalLimit = 10000;
 	SerialNumber = 'AABB1122CCDD';
 	PartNumber   = 'AF046A';
