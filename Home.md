@@ -76,9 +76,10 @@ Once completed, you can either close out of your PowerShell console, or issue th
 
 ***
 <div align=right><a href="#Top">Top</a></div>
+
 ## Sample Scripts
 
-__*NOTE:__ Starting with the HPE OneView 3.00 library, the installation directory (including where Samples are stored) are no longer in either the Windows or Users directory.  Instead, the 3.00 library is now within` $env:ProgramFiles\WindowsPowerShell\Modules\HPOneView.300`.
+**NOTE:** Starting with the HPE OneView 3.00 library, the installation directory (including where Samples are stored) are no longer in either the Windows or Users directory.  Instead, the 3.00 library is now within` $env:ProgramFiles\WindowsPowerShell\Modules\HPOneView.300`.
 
 To ease the use of the HPE OneView PowerShell library, we have included a number of sample scripts administrators can use to quickly get familiar with the capabilities of the library.  The sample scripts are part of the Source Code and installer.  Depending on which installation selection you chose (Just You, or For Everyone), there is a Samples directory that contain all of the sample scripts.  By no means are they exhaustive, but will help you get more familiar with the library.
 
@@ -102,6 +103,7 @@ Others have contributed example scripts to further automate management within th
 
 ***
 <div align=right><a href="#Top">Top</a></div>
+
 ## Additional Resources
 
 #### HPE OneView Python Library
