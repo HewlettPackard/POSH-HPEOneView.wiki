@@ -13,7 +13,7 @@ Initiate a connection to an HPE OneView appliance.
 ### SYNTAX
 <p>
 <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-UserName] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Password] &lt;Object&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Credential] &lt;PSCredential&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential&gt; [-AuthLoginDomain] &lt;String&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
