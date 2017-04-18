@@ -12,7 +12,7 @@ Retrieve Server Hardware resource(s).
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVServer [-Name] &lt;String&gt;[ [-NoProfile] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServer [-Name] &lt;String&gt;[ [-NoProfile] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -45,6 +45,11 @@ Provide the Server Hardware Type or Server Profile Template Object to filter for
 
 <table><tbody><tr><td>Aliases</td><td>ServerHardwareType, ServerProfileTemplate</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
+ -Label &lt;String&gt;<p>
+Specify the label associated with resources.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
  -Name &lt;String&gt;<p>
 The name of the server hardware resource to be returned.  All server hardware resources will be returned if omitted.  Supports * wildcard character.
 
@@ -54,6 +59,11 @@ The name of the server hardware resource to be returned.  All server hardware re
 Optional parameter that can be used with the report parameter to display Servers without a Server Profile assigned.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Scope &lt;HPOneView.Appliance.ScopeCollection&gt;<p>
+Specify the scope object the resource is associated with.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 

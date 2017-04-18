@@ -12,7 +12,7 @@ Retrieve Storage Volume resource(s).
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVStorageVolume [-Name] &lt;String&gt;[ [-Available] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolume [-Name] &lt;String&gt;[ [-Available] &lt;SwitchParameter&gt;][ [-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -32,6 +32,11 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
  -Available &lt;SwitchParameter&gt;<p>
 Use to display Storage Volumes that are available for attachment.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Label &lt;String&gt;<p>
+Specify the label associated with resources.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 

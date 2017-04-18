@@ -12,7 +12,7 @@ Sends a request to the management appliance
 
 ### SYNTAX
 <p>
-<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-addHeader] &lt;Hashtable&gt;[ [-OverrideContentType] &lt;String&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-AddHeader] &lt;Hashtable&gt;[ [-OverrideContentType] &lt;String&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -23,7 +23,12 @@ The message body can contain valid JSON data, with the correct URI and accepted 
 
 ### Parameters
 
--Hostname &lt;Object&gt;<p>
+-AddHeader &lt;Hashtable&gt;<p>
+If additional headers are needed/required than the defaults, include header names and values within a Hashtable.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>5</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Hostname &lt;Object&gt;<p>
 The destination appliance to process the request.  When specifying a Value, it must match the HostName attribute of a valid HPOneView.Appliance.Connection object within the Global $ConnectedSessions variable.  If no match is found, or no HPOneView.Appliance.Connection objects exist, an error will be thrown.
 
 Default Value: All valid Appliance Connections within $Global:ConnectedSessions
@@ -34,11 +39,6 @@ Default Value: All valid Appliance Connections within $Global:ConnectedSessions
 Workaround to override ContentType where needed (e.g. PATCH /rest/scopes/{GUID}.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>6</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -addHeader &lt;Hashtable&gt;<p>
-If additional headers are needed/required than the defaults, include header names and values within a Hashtable.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>5</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -body &lt;Object&gt;<p>
 Body for the request.  Required if the method is POST or PUT.

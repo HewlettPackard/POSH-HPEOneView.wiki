@@ -11,9 +11,11 @@ Create network connection for a server profile.
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [-ConnectionType] &lt;String&gt; [-PortId] &lt;String&gt; [-Name] &lt;String&gt; [-RequestedBW] &lt;Int32&gt;[ [-UserDefined] &lt;SwitchParameter&gt;] [-MAC] &lt;String&gt; [-Virtualfunctions] &lt;Int32&gt;[ [-Bootable] &lt;SwitchParameter&gt;] [-Priority] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [-ConnectionType] &lt;String&gt; [-PortId] &lt;String&gt; [-Name] &lt;String&gt; [-RequestedBW] &lt;Int32&gt;[ [-UserDefined] &lt;SwitchParameter&gt;] [-MAC] &lt;String&gt;[ [-Bootable] &lt;SwitchParameter&gt;] [-Priority] &lt;String&gt;[ [-LUN] &lt;Int32&gt;] [-ISCSIInitatorName] &lt;String&gt; [-IscsiIPv4Address] &lt;IPAddress&gt; [-IscsiIPv4SubnetMask] &lt;String&gt; [-IscsiIPv4Gateway] &lt;IPAddress&gt; [-IscsiBootTargetIqn] &lt;String&gt; [-IscsiPrimaryBootTargetAddress] &lt;IPAddress&gt; [-IscsiPrimaryBootTargetPort] &lt;Int32&gt; [-IscsiSecondaryBootTargetAddress] &lt;IPAddress&gt; [-IscsiSecondaryBootTargetPort] &lt;Int32&gt; [-IscsiAuthenticationProtocol] &lt;String&gt; [-ChapName] &lt;String&gt; [-ChapSecret] &lt;SecureString&gt; [-MutualChapName] &lt;String&gt; [-MutualChapSecret] &lt;SecureString&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [-ConnectionType] &lt;String&gt; [-PortId] &lt;String&gt; [-Name] &lt;String&gt; [-RequestedBW] &lt;Int32&gt;[ [-UserDefined] &lt;SwitchParameter&gt;] [-MAC] &lt;String&gt; [-WWNN] &lt;String&gt; [-WWPN] &lt;String&gt;[ [-Bootable] &lt;SwitchParameter&gt;] [-BootVolumeSource] &lt;String&gt; [-Priority] &lt;String&gt; [-TargetWwpn] &lt;String&gt;[ [-LUN] &lt;Int32&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [-ConnectionType] &lt;String&gt; [-PortId] &lt;String&gt; [-Name] &lt;String&gt; [-RequestedBW] &lt;Int32&gt;[ [-UserDefined] &lt;SwitchParameter&gt;] [-MAC] &lt;String&gt; [-Virtualfunctions] &lt;Int32&gt;[ [-Bootable] &lt;SwitchParameter&gt;][ [-Priority] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [-ConnectionType] &lt;String&gt; [-PortId] &lt;String&gt; [-Name] &lt;String&gt; [-RequestedBW] &lt;Int32&gt;[ [-UserDefined] &lt;SwitchParameter&gt;] [-MAC] &lt;String&gt;[ [-Bootable] &lt;SwitchParameter&gt;][ [-Priority] &lt;String&gt;][ [-LUN] &lt;Int32&gt;][ [-ISCSIInitatorName] &lt;String&gt;][ [-IscsiIPv4Address] &lt;IPAddress&gt;] [-IscsiIPv4SubnetMask] &lt;String&gt;[ [-IscsiIPv4Gateway] &lt;IPAddress&gt;][ [-IscsiBootTargetIqn] &lt;String&gt;][ [-IscsiPrimaryBootTargetAddress] &lt;IPAddress&gt;][ [-IscsiPrimaryBootTargetPort] &lt;Int32&gt;][ [-IscsiSecondaryBootTargetAddress] &lt;IPAddress&gt;][ [-IscsiSecondaryBootTargetPort] &lt;Int32&gt;][ [-IscsiAuthenticationProtocol] &lt;String&gt;][ [-ChapName] &lt;String&gt;][ [-ChapSecret] &lt;SecureString&gt;][ [-MutualChapName] &lt;String&gt;][ [-MutualChapSecret] &lt;SecureString
+
+When configuring an Image Streamer Connection, this parameter must not be set.&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [-ConnectionType] &lt;String&gt; [-PortId] &lt;String&gt; [-Name] &lt;String&gt; [-RequestedBW] &lt;Int32&gt;[ [-UserDefined] &lt;SwitchParameter&gt;] [-MAC] &lt;String&gt; [-WWNN] &lt;String&gt; [-WWPN] &lt;String&gt;[ [-Bootable] &lt;SwitchParameter&gt;][ [-BootVolumeSource] &lt;String&gt;][ [-Priority] &lt;String&gt;][ [-TargetWwpn] &lt;String&gt;][ [-LUN] &lt;Int32&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -40,24 +42,28 @@ Specify how the Boot Volume Source will be set.  Allowed values are:
 
 Default: AdapterBIOS
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>AdapterBIOS</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>AdapterBIOS</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Bootable &lt;SwitchParameter&gt;<p>
 Specify to configure bootable settings.  If omitted, then the connection is not bootable, and -priority is set to NotBootable.
-            
-Default: False
+
+	Default: False
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ChapName &lt;String&gt;<p>
-The CHAP challange name.
+The CHAP challange name.  Value is ignored when creating a Connection for a Server Profile Template.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+When configuring an Image Streamer Connection, this parameter must not be set.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ChapSecret &lt;SecureString&gt;<p>
 The CHAP challange secret.  Accepts ASCII or HEX values.  If providing an ASCII secret value, the length must be bewteen 12 and 16 characters.  If HEX, it must start with 0x and with 24-32 characters.  Value is ignored when creating a Connection for a Server Profile Template.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+When configuring an Image Streamer Connection, this parameter must not be set.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ConnectionID &lt;Int32&gt;<p>
 Aliases [-id]
@@ -74,54 +80,72 @@ Deprecated parameter.  Connection type is now derived from the provided Network 
  -ISCSIInitatorName &lt;String&gt;<p>
 Value to provide for the iSCSI Initiator.  All iSCSI Connections will share this value.  If no value is provided, the connection will default to using the Server Profile Name.
 
-If configuring a Connection for a Server Profile Template, the value will be ignored
+If configuring a Connection for a Server Profile Template, the value will be ignored.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -IscsiAuthenticationProtocol &lt;String&gt;<p>
 Specify the Authentication protocol to use.  Allowed values are None, CHAP, MutualCHAP.  When creating a Server Profile Connection for a Server Profile Template, the CHAP and Mutual CHAP credential parameters are ignored.  They will be enforced when creating a Server Profile from a Server Profile Template.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+When configuring an Image Streamer Connection, this parameter must not be set.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -IscsiBootTargetIqn &lt;String&gt;<p>
-The IQN of the target iSCSI host.
+The IQN of the target iSCSI host.  This parameter value is ignored when assiging the Connection to a Server Profile Template.  It will be enforced when creating a Server Profile from a Server Profile Template.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+When configuring an Image Streamer Connection, this parameter must not be set.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -IscsiIPv4Address &lt;IPAddress&gt;<p>
 The IPv4 Address to allocate for the initiator.  This parameter value is ignored when assiging the Connection to a Server Profile Template.  It will be enforced when creating a Server Profile from a Server Profile Template.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+When configuring an Image Streamer Connection, this parameter must not be set.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -IscsiIPv4Gateway &lt;IPAddress&gt;<p>
 The IPv4 Gateway.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+When configuring an Image Streamer Connection, this parameter must not be set.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -IscsiIPv4SubnetMask &lt;String&gt;<p>
 The IPv4 Subnet Mask in full or CIDR bit value.
+
+When configuring an Image Streamer Connection, this parameter must not be set.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -IscsiPrimaryBootTargetAddress &lt;IPAddress&gt;<p>
 The Primary Boot Target IPv4 Address.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+When configuring an Image Streamer Connection, this parameter must not be set.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -IscsiPrimaryBootTargetPort &lt;Int32&gt;<p>
 The Primary Boot Target TCP Port.  Default is 3260 if not otherwise specified.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>3260</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+When configuring an Image Streamer Connection, this parameter must not be set.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>3260</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -IscsiSecondaryBootTargetAddress &lt;IPAddress&gt;<p>
 The Secondary Boot Target IPv4 Address.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+When configuring an Image Streamer Connection, this parameter must not be set.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -IscsiSecondaryBootTargetPort &lt;Int32&gt;<p>
 The Secondary Boot Target TCP Port.  Default is 3260 if not otherwise specified.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>3260</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+When configuring an Image Streamer Connection, this parameter must not be set.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>3260</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -LUN &lt;Int32&gt;<p>
 Target LUN ID, if BootVolumeSource is set to UserDefined.
@@ -134,14 +158,18 @@ Requested MAC address of the connection.  Must be specified if setting WWPN and 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -MutualChapName &lt;String&gt;<p>
-The Mutual CHAP challange.
+The Mutual CHAP challange.  Value is ignored when creating a Connection for a Server Profile Template.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+When configuring an Image Streamer Connection, this parameter must not be set.
 
- -MutualChapSecret &lt;SecureString&gt;<p>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -MutualChapSecret &lt;SecureString
+
+When configuring an Image Streamer Connection, this parameter must not be set.&gt;<p>
 The Mutual CHAP challange secret.  Accepts ASCII or HEX values.  If providing an ASCII secret value, the length must be bewteen 12 and 16 characters.  If HEX, it must start with 0x and with 24-32 characters.  Value is ignored when creating a Connection for a Server Profile Template.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
 A string used to identify the respective connection. The connection name is case insensitive, limited to 63 characters and must be unique within the profile.
@@ -165,11 +193,21 @@ An example of a FlexLOM 1, FlexNIC 1a interface would be "Flb 1:1a".  An example
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Auto</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Priority &lt;String&gt;<p>
-Optional boot option for this connection, but Required if -bootable is specified.  Accepted values are NotBootable, UseBIOS, Primary or Secondary. When the Connection Type is Ethernet, this affects PXE boot.  If the Connection Type is FibreChannel, this enables BfS settings. 
-        
-Default: NotBootable
+Optional boot option for this connection, but Required if -bootable is specified.  Allowed values:
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>NotBootable</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+	* NotBootable
+	* UseBIOS
+
+	* Primary
+	* Secondary
+	* IscsiPrimary
+	* IscsiSecondary
+
+When the Connection Type is Ethernet, this affects PXE boot.  If the Connection Type is FibreChannel, this enables BfS settings.
+
+	Default: NotBootable
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>NotBootable</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -RequestedBW &lt;Int32&gt;<p>
 Requested bandwidth (in Mbps) to be used for this connection.
@@ -183,7 +221,7 @@ Aliases [-ArrayWwpn]
 
 Target FC array WWPN.
 
-<table><tbody><tr><td>Aliases</td><td>ArrayWwpn</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>ArrayWwpn</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -UserDefined &lt;SwitchParameter&gt;<p>
 Use to specify user defined address values
@@ -211,15 +249,21 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
- 
+_**HPOneView.Networking.EthernetNetwork {System.Management.Automation.PSCustomObject}**_
+ An Ethernet network resource from Get-HPOVNetwork.
+ _**HPOneView.Networking.FCNetwork {System.Management.Automation.PSCustomObject}**_
+ A Fibre Channel network resource from Get-HPOVNetwork.
+ _**HPOneView.Networking.FCoENetwork {System.Management.Automation.PSCustomObject}**_
+ A Fibre Channel over Ethernet (FCoE) network resource from Get-HPOVNetwork.
+ _**HPOneView.Networking.NetworkSet {System.Management.Automation.PSCustomObject}**_
+ A Network Set resource from Get-HPOVNetworkSet.
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
  
-Returns a connection object which may be used during profile creation with the New-HPOVServerProfile CMDLET
+Returns a connection object which may be used during profile creation with the New-HPOVServerProfile or New-HPOVServerProfileTemplate Cmdlets.
 
 
 ### Examples
@@ -272,6 +316,13 @@ Create a Network Connection ID 3, that is assigned to a FibreChannel network, wi
 PS C:\> $con41 =  Get-HPOVNetwork -Name 'Fabric A' | New-HPOVServerProfileConnection -ConnectionID 3 -ConnectionType FibreChannel -userdefined -mac 11:22:33:44:55:66 -wwpn 10:00:00:00:a1:55:1b:8f -wwnn 20:00:00:00:a1:55:1b:8f -name "VC FF Fabric A Connection"
 </pre>
 Create a Network Connection ID 3, that is assigned to a FibreChannel network, with Auto Port assignment and user defined hardware address values.
+
+
+ <pre> -------------------------- EXAMPLE 9 --------------------------<p>
+PS C:\> $ImageStreamerCon1 =  Get-HPOVNetwork -Name 'ImageStreamer Network' | New-HPOVServerProfileConnection -ConnectionID 1 -ConnectionType iSCSI -name "ImageStreamer Connection 1" -Bootable -Priority Primary
+PS C:\> $ImageStreamerCon2 =  Get-HPOVNetwork -Name 'ImageStreamer Network' | New-HPOVServerProfileConnection -ConnectionID 1 -ConnectionType iSCSI -name "ImageStreamer Connection 2" -Bootable -Priority Secondary
+</pre>
+Create redundant Image Streamer connections to be assigned to an HP Synergy Server Profile for Image Streamer boot.
 
 
 

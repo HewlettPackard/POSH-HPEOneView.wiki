@@ -12,8 +12,8 @@ Initiate a connection to an HPE OneView appliance.
 
 ### SYNTAX
 <p>
-<pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-UserName] &lt;String&gt; [-Password] &lt;Object&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-PSCredential] &lt;PSCredential&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-UserName] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Password] &lt;Object&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Credential] &lt;PSCredential&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -33,6 +33,13 @@ Default is determined by connecting to the requested appliance and retrieving th
 
 <table><tbody><tr><td>Aliases</td><td>authProvider</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>LOCAL</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
+ -Credential &lt;PSCredential&gt;<p>
+Aliases [-PSCredential]
+
+Use this parameter if you want to provide a PSCredential object instead.
+
+<table><tbody><tr><td>Aliases</td><td>PSCredential</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
  -Hostname &lt;String&gt;<p>
 Aliases [-Appliance, -Computername]
 
@@ -44,11 +51,6 @@ The hostname or IP address of the appliance.
 When a Login Message has been configured and acknowledgement is Required, use this parameter to acknowledge it during the initial call.  Otherwise, if omitted, and a Login Banner acknowledgement is required, the caller will be prompted.  This prompt does not support the -Confirm parameter.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -PSCredential &lt;PSCredential&gt;<p>
-Use this parameter if you want to provide a PSCredential object instead.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Password &lt;Object&gt;<p>
 Aliases [-p]
@@ -100,7 +102,7 @@ When a valid connection is established with an appliance, this object is then ad
 
  _**System.Management.Automation.PSCustomObject**_
  
-On error, appliance response is returned.
+On error, appliance response is returned.  Connection or API errors can be found in the global $ErrorResponseObject PSCustom object.  It will contain an entry per connected appliance if an error was generated.
 
 
 

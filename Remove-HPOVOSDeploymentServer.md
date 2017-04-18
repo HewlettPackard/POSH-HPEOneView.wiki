@@ -10,7 +10,7 @@ Remove an HPE Synergy Image Streamer OS Deployment server.
 
 ### SYNTAX
 <p>
-<pre><code>Remove-HPOVOSDeploymentServer [-InputObject] &lt;HPOneView.Appliance.OSDeploymentServer&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVOSDeploymentServer [-InputObject] &lt;HPOneView.Appliance.OSDeploymentServer&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -39,6 +39,11 @@ Specify to return asyncronous task after file upload has completed.
 
 
 <table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td></td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Force &lt;SwitchParameter&gt;<p>
+Forceably remove an OS Deployment Server.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;HPOneView.Appliance.OSDeploymentServer&gt;<p>
 OS Deployment Server object, from Get-HPOVOSDeploymentServer.

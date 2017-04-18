@@ -11,9 +11,9 @@ Retrieve Server Profile Template resource(s).
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVServerProfileTemplate[ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfileTemplate[ [-Export] &lt;SwitchParameter&gt;][ [-Location] &lt;String&gt;][ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfileTemplate[ [-Detailed] &lt;SwitchParameter&gt;][ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerProfileTemplate[ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfileTemplate[ [-Export] &lt;SwitchParameter&gt;][ [-Location] &lt;String&gt;][ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfileTemplate[ [-Detailed] &lt;SwitchParameter&gt;][ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -44,6 +44,11 @@ Aliases [-x]
 Switch used to export Server Profile Template object to JSON encoded file.
 
 <table><tbody><tr><td>Aliases</td><td>x</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Label &lt;String&gt;<p>
+Specify the label associated with resources.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Location &lt;String&gt;<p>
 Aliases [-save]
