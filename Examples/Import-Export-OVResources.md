@@ -1,5 +1,7 @@
 ##Overview
 
+##  NEW RELEASE V3.x - Work for both BladeSystem and Synergy!!
+
 ###Export-OVResources
 Export-OVResources.ps1 is a PowerShell script that exports the following OV resources to CSV files:
 
@@ -18,20 +20,25 @@ Each resource is exported to a separate csv file.
 
 Import-OVResources.ps1 is a PowerShell script that imports the following OV resources from CSV files
 
+* IP Address/ MAC Address / WWN pools
 * Ethernet networks
 * FibreChannel networks
+* SAN Storage 
+* Volume Templates / Volumes
 * Logical Interconnect Group
 * Uplinks
 * Enclosure Group
 * Enclosure
-* Profile Connections
+* Network Profile Connections
+* Storage Profile Connections
+* Server Profile Templates
 * Server Profile
 
 The CSV files are created from the Export-OVresources script. If you create your own CSV files, ensure that they have the same header definitions as created by the Export function.
 
 ###Use cases for the Import and Export functions
 
-* You want to replicate configured resources from an HP OneView production environment to POC/Lab for troubleshooting.
+* You want to replicate configured resources from an HPE OneView production environment to POC/Lab for troubleshooting.
 * You want to do parallel upgrade instead of in-place upgrade of OneView. You keep your existing environment running and build a new one with the same config.
 * You distribute management of your environment through multiple instances of OneView and want to have a single configuration across all instances.
 * You want to create a report/documentation of your environment.
@@ -39,10 +46,10 @@ The CSV files are created from the Export-OVresources script. If you create your
 
 ##Pre-requisites</h1>
 
-* HP OneView appliance v1.20 or above
+* HPE OneView v3.0 or above
 * Enclosure managed by OneView
 * PowerSHell v3.0
-* [HP OneView PowerShell 1.20 Library] (https://github.com/HewlettPackard/POSH-HPOneView/releases)
+* [HP OneView PowerShell 3.x Library] (https://github.com/HewlettPackard/POSH-HPOneView/releases)
 
 ###Syntax
 
