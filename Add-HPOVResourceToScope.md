@@ -44,12 +44,12 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Async &lt;SwitchParameter&gt;<p>
-Immediately return appliance Async task resource to be monitored by the caller.
+Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Specify to return asyncronous task after file upload has completed.
+Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
 
 <table><tbody><tr><td>Aliases</td><td>Resource</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -90,7 +90,7 @@ Add the resources collected to the MyScope scope.
 
 * [Get-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVScope)
 * [New-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVScope)
-* [Remove-HPOVResourceToScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceToScope)
+* [Remove-HPOVResourceFromScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceFromScope)
 
 
 ***

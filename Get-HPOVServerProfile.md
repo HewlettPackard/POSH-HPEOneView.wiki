@@ -11,8 +11,8 @@ Retrieve Server Profile resource(s).
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt;[ [-NonCompliant] &lt;SwitchParameter&gt;][ [-Unassigned] &lt;SwitchParameter&gt;][ [-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfile[ [-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;][ [-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt;[ [-NonCompliant] &lt;SwitchParameter&gt;][ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfile[ [-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfile[ [-Detailed] &lt;SwitchParameter&gt;] [-Name] &lt;String&gt;[ [-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
@@ -37,6 +37,11 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 Display detailed report list of Server Profiles
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -InputObject &lt;Object&gt;<p>
+Filter the results based on associated Server Profile Template or Server Hardware Type objects.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Label &lt;String&gt;<p>
 Specify the label associated with resources.

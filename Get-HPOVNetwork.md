@@ -12,8 +12,8 @@ Retrieve Network resource(s).
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVNetwork [-Type] &lt;String&gt; [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVNetwork[ [-Name] &lt;String&gt;][ [-Type] &lt;String&gt;][ [-Purpose] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVNetwork[ [-Type] &lt;String&gt;] [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -39,7 +39,22 @@ Specify the label name the network resource is associated with.  Cannot be combi
  -Name &lt;String&gt;<p>
 The name of the network resource to be returned.  All network resources will be returned if omitted.  Supports '*' wildcard character.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Purpose &lt;String&gt;<p>
+Specify the Ethernet Purpose value to filter on.
+
+Supported Values:
+
+	* General
+	* Management
+	* VMMigration
+	* FaultTolerance
+	* ISCSI
+
+	Note: When using this parameter, only Ethernet networks will be returned.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Scope &lt;HPOneView.Appliance.ScopeCollection&gt;<p>
 Specify the scope resource the resource is associated with.
@@ -49,7 +64,7 @@ Specify the scope resource the resource is associated with.
  -Type &lt;String&gt;<p>
 The type of the network resource to be returned.  Valid types are "Ethernet" for Ethernet networks, "FC" or "FibreChannel" for Fibre Channel networks.  All network resources will be returned if omitted.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -exportFile &lt;String&gt;<p>
 Aliases  [-x, -export]

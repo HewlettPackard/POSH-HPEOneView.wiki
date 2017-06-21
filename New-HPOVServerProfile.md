@@ -20,7 +20,7 @@ Create or Import a Server Profile
 ### Detailed Description
 <p>
 This cmdlet is used to create or import an HP OneView Server Profile.
-                
+
 A server profile is the configuration for a server instance. Server profiles capture the entire server configuration in one place, enabling you to consistently replicate new server profiles and to rapidly modify them to reflect changes in your data center.
             
 A server profile includes:
@@ -205,7 +205,7 @@ The Enclosure Group resource the Server Profile will be bound to.  Only required
 
  -EvenPathDisabled &lt;SwitchParameter&gt;<p>
 Aliases [-even]
-        
+
 Enable to disable even paths in the attached storage volume(s).
 
 <table><tbody><tr><td>Aliases</td><td>Even</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -231,7 +231,7 @@ Using this parameter will force the bundled firmware components to install when 
 
  -HideUnusedFlexNics &lt;Boolean&gt;<p>
 This setting provides the ability to hide unused FlexNICs from the operating system.
-        
+
 If Hide Unused FlexNICs is set to $True (default/enabled), FlexNICs that do not map to any server profile connections are not presented to the operating system. For example, if you have a full complement of eight FlexNICs defined in your server profile but map only four, your operating system will see only the four mapped FlexNICs instead of eight.
         
 If Hide Unused FlexNICs is set to $False (disabled), eight FlexNICs are enumerated in the operating system as network interfaces for each Flex-10 or FlexFabric adapter.
@@ -349,7 +349,7 @@ The HPE Synergy Image Streamer OS deployment plan from Get-HPOVOSDeploymentPlan.
 
  -OddPathDisabled &lt;SwitchParameter&gt;<p>
 Aliases [-odd]
-        
+
 Enable to disable odd paths in the attached storage volume(s).
 
 <table><tbody><tr><td>Aliases</td><td>Odd</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -405,7 +405,7 @@ Provide a Server Profile Template Object or Resource Name.
 
  -SnAssignment &lt;String&gt;<p>
 Optional setting for serial number and UUID assignment.  May be Virtual, Physical or UserDefined.
-        
+
 Default: Virtual serial number and UUID assignment
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Virtual</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -588,22 +588,50 @@ PS C:\> $params = @{
 >>    
 PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete
 </pre>
-Create a BL Gen9 UEFI Server Profile template, and pipe to Wait-HPOVTaskComplete.
+Create a BL Gen9 UEFI Server Profile, and pipe to Wait-HPOVTaskComplete.
 
 
  <pre> -------------------------- EXAMPLE 9 --------------------------<p>
+PS C:\> $profileName = 'Synergy Hypervisor Cluster Node 1'
+PS C:\> $sht = Get-HPOVServerHardwareType -Name "SY480 Gen9 1"
+PS C:\> $server = Get-HPOVServer -NoProfile -ServerHardwareType $sht | ? { $_.cpuCount -ge 4 -and $_.memoryMb -ge 524288 } | Select -First 1
+PS C:\> $con1 = Get-HPOVNetwork -Name "Net-41-A" | New-HPOVServerProfileConnection -connectionId 1
+PS C:\> $con2 = Get-HPOVNetwork -Name "Net-41-B" | New-HPOVServerProfileConnection -connectionId 2
+PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'Data Drive' -RAID RAID1 -NumberofDrives 5 -DiskType SasSsd
+PS C:\> $Controller = New-HPOVServerProfileLogicalDiskController -ControllerID 'Mezz 1' -Initialize -LogicalDisk $LogicalDisk
+PS C:\> $params = @{
+>>    name                = $profileName;
+>>    assignmentType      = "server"
+>>    server              = $server;
+>>    connections         = $con1, $con2
+>>    manageboot          = $True;
+>>    bootMode            = "UEFI";
+>>    pxeBootPolicy       = "IPv4ThenIPv6";
+>>    bootOrder           = "HardDisk";
+>>    HideUnusedFlexnics  = $True;
+>>    LocalStorage        = $True;
+>>    Initialize          = $True;
+>>    LogicalDisk         = $LogicalDisk
+>> }
+>>    
+PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete
+</pre>
+Create a Synergy Gen9 Server Profile by looking for the first available SY480 Gen9 with 4 CPU's and 512GB of RAM, configuring with D3940 Disk Storage.
+
+
+ <pre> -------------------------- EXAMPLE 10 --------------------------<p>
 PS C:\> New-HPOVServerProfile -import -file C:\profiles\ServerProfile1.json
 </pre>
 Basic Server Profile import.
 
 
- <pre> -------------------------- EXAMPLE 10 --------------------------<p>
+ <pre> -------------------------- EXAMPLE 11 --------------------------<p>
 PS C:\> (Get-Content C:\profiles\ServerProfile1.json) -join "`n" | New-HPOVServerProfile -import
 </pre>
 Read the contents from ServerProfile1.json, join each line into a single object, and pipe to New-HPOVServerProfile to import.
 
 
- <pre> -------------------------- EXAMPLE 11 --------------------------<p>
+ <pre> -------------------------- EXAMPLE 12 --------------------------<p>
 PS C:\> $jsonProfiles = Get-ChildItem C:\profiles\*.json
 PS C:\> $jsonProfiles | foreach-object { New-HPOVServerProfile -import -file $_.fullname }
 </pre>

@@ -102,7 +102,7 @@ Use wildcard search for a specific scope on all connected appliances.
 * [New-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVScope)
 * [Remove-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVScope)
 * [Add-HPOVResourceToScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVResourceToScope)
-* [Remove-HPOVResourceToScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceToScope)
+* [Remove-HPOVResourceFromScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceFromScope)
 
 
 ***

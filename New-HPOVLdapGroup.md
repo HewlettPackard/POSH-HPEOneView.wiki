@@ -32,13 +32,13 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
  -Directory &lt;Object&gt;<p>
 Aliases [-d, -domain, -AuthProvider]
-LDAP/Active Directory Domain Name
+LDAP/Active Directory Domain object.
 
 <table><tbody><tr><td>Aliases</td><td>d, domain, authProvider</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Group &lt;Object&gt;<p>
 Aliases [-g, -GroupName, -name]
-Directroy Group to add
+Directroy Group to add.  Can either be a string value of a Cononical Name of directory group, or object from Show-HPOVLdapGroups.
 
 <table><tbody><tr><td>Aliases</td><td>g, GroupName, name</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 

@@ -75,7 +75,7 @@ Remove the specified scope.
 
 * [Get-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVScope)
 * [New-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVScope)
-* [Remove-HPOVResourceToScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceToScope)
+* [Remove-HPOVResourceFromScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceFromScope)
 
 
 ***
