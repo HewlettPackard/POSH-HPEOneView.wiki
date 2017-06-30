@@ -6,7 +6,7 @@
 
 ## Reset-HPOVEnclosureDevice
 <p>
-Power reset Enclosure component.
+Power reset or EFuse HPS Synergy Frame component.
 
 ### SYNTAX
 <p>
@@ -15,7 +15,11 @@ Power reset Enclosure component.
 
 ### Detailed Description
 <p>
-Obtain a collection of enclosure hardware resources which have the specified name.
+This Cmdlet will assist Server Administrators in performing various power operations with enclosure resources.  The following resources are supported with their supported operation:
+
+	* HPE Synergy Appliance Bay - EFuse
+	* HPE Synergy Frame Link Module - EFuse or Resetn	* Device Bay - EFuse or Resetn	* HPE Synergy Fabric Module Device - EFuse
+
 
 
 ### Parameters
@@ -80,50 +84,31 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
- 
+_**HPOneView.Enclosure**_
+ Resource from Get-HPOVEnclosure.
 
 
 ### Return Values
 
-_**System.Object**_
+_**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
  
-Enclosure Report
-
- _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
- 
-The matching enclosure hardware resources
+Asyncronous task resource to monitor
 
 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $enclosures = Get-HPOVEnclosure
+PS C:\> $Enclosure = Get-HPOVEnclosure -Name Enclosure1 -ErrorAction Stop
+PS C:\> Reset-HPOVEnclosureDevice -Component FLM -DeviceID 1 -EFuse
 </pre>
-Return all the enclosure hardware managed by this appliance.
+Reset the FLM in slot 1 by performing an EFuse.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $enclosure = Get-HPOVEnclosure "A"
+PS C:\> $Enclosure = Get-HPOVEnclosure -Name Enclosure1 -ErrorAction Stop
+PS C:\> Reset-HPOVEnclosureDevice -Component Device -DeviceID 4 -Reset
 </pre>
-Return the enclosure hardware resource with name "A".
-
-
- <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVEnclosure
-Enclosure Name Serial Number Enclosure Model                Rack Name State      EG          Populated Bays
--------------- ------------- ---------------                --------- -----      --          --------------
-Encl1          SGH100X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 16/16
-Encl2          SGH102X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 9/16
-
-</pre>
-Display a brief list of the enclosures managed or monitored by the appliance.
-
-
- <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVEnclosure Encl1 -report
-</pre>
-Generate a report of Encl1.
+Reset the device in bay 4 by requesting it to reset itself.
 
 
 
