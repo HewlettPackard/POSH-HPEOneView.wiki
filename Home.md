@@ -12,18 +12,22 @@ This PowerShell module requires the following minimum versions:
 
 Library | Components | Version
 --------|---------------------|-----
-HPE OneView 1.20|Windows Management Framework (WMF) |     3.0
-HPE OneView 1.20|.Net Client Framework |     4.0
+HPE OneView 1.20*|Windows Management Framework (WMF) |     3.0
+HPE OneView 1.20*|.Net Client Framework |     4.0
 HPE OneView 2.00|Windows Management Framework (WMF) |     4.0
-HPE OneView 2.00|.Net Client Framework |     4.6*
+HPE OneView 2.00|.Net Client Framework |     4.6**
 HPE OneView 3.00|Windows Management Framework (WMF) |     4.0
-HPE OneView 3.00|.Net Client Framework |     4.6*
-All|[FormatPX](https://github.com/KirkMunro/FormatPx/releases) |v1.1.2.12 or greater**
-All|[SnippetPX](https://github.com/KirkMunro/SnippetPX/releases) |v1.0.2.13 or greater**
+HPE OneView 3.00|.Net Client Framework |     4.6**
+HPE OneView 3.10|Windows Management Framework (WMF) |     4.0
+HPE OneView 3.10|.Net Client Framework |     4.6**
+All|[FormatPX](https://github.com/KirkMunro/FormatPx/releases) |v1.1.2.12 or greater***
+All|[SnippetPX](https://github.com/KirkMunro/SnippetPX/releases) |v1.0.2.13 or greater***
 
-__*NOTE:__ Windows Server 2008 R2 SP1 will be required to install the 4.6 .Net Client Framework.
+__*NOTE:__ The HPOneView 1.20 library is now in maintenance mode, and only critical fixes will be released.
 
-__**NOTE:__ Already included within the Signed Installer.
+__**NOTE:__ Windows Server 2008 R2 SP1 will be required to install the 4.6 .Net Client Framework.
+
+__***NOTE:__ Already included within the Signed Installer.
 
 The installer will verify if your system does not meet the minimum requirements, and provides method to obtain them.
 
@@ -36,6 +40,7 @@ HPE OneView POSH Library | Command
 1.20 Library | import-module HPOneView.120
 2.00 Library | import-module HPOneView.200
 3.00 Library | import-module HPOneView.300
+3.10 Library | import-module HPOneView.310
 
 There are 5 primary CMDLETs to interact with the HPE OneView appliance:
 
@@ -60,7 +65,7 @@ To execute a silent installation, use the following command line parameters:
 `HPOneView PowerShell Library.exe /loadinf="{Unattend_File}.inf" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART`
 
 ## Updated Installation directory for 3.00 and newer library
-Starting with the HPE OneView 3.00 library, the installation directory will no longer reside in either the Windows (`$env:WinDir\System32\WindowsPowerShell\v1.0\Modules`) or Users (`$env:UserProfile\Documents\WindowsPowerShell\Modules`) directory.  Instead, the 3.00 library will now install to` $env:ProgramFiles\WindowsPowerShell\Modules\HPOneView.300`.
+Starting with the HPE OneView 3.00 library, the installation directory will no longer reside in either the Windows (`$env:WinDir\System32\WindowsPowerShell\v1.0\Modules`) or Users (`$env:UserProfile\Documents\WindowsPowerShell\Modules`) directory.  Instead, the 3.00 library will now install to` $env:ProgramFiles\WindowsPowerShell\Modules\HPOneView.{VERSION}`, which follows the new common location Windows Management Framework 4 introduced.
 
 ## How to start using the 1.20 or older library
 The `Connect-HPOVMgmt` CMDLET will authenticate you to the requested appliance. From there, a variable `$ciMgmtSessionId` (Type `[PSCustomObject]`) is created in your PowerShell runtime environment that other CMDLETs will use.  This object contains a property called `sessionId` which contains the authenticated users REST API session token that the internal `RestClient` function uses to add the required `auth` HTTP header.
@@ -79,7 +84,7 @@ Once completed, you can either close out of your PowerShell console, or issue th
 
 ## Sample Scripts
 
-**NOTE:** Starting with the HPE OneView 3.00 library, the installation directory (including where Samples are stored) are no longer in either the Windows or Users directory.  Instead, the 3.00 library is now within` $env:ProgramFiles\WindowsPowerShell\Modules\HPOneView.300`.
+**NOTE:** Starting with the HPE OneView 3.00 library, the installation directory (including where Samples are stored) are no longer in either the Windows or Users directory.  Instead, the 3.00 library is now within` $env:ProgramFiles\WindowsPowerShell\Modules\HPOneView.{VERSION}`.
 
 To ease the use of the HPE OneView PowerShell library, we have included a number of sample scripts administrators can use to quickly get familiar with the capabilities of the library.  The sample scripts are part of the Source Code and installer.  Depending on which installation selection you chose (Just You, or For Everyone), there is a Samples directory that contain all of the sample scripts.  By no means are they exhaustive, but will help you get more familiar with the library.
 
