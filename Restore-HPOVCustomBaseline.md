@@ -50,7 +50,7 @@ The progress of in-progress or completion result
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Restore-HPOVCustomBaseline
+Restore-HPOVCustomBaseline
 </pre>
 Restore all Custom Baselines that were previously created on all connected appliances.
 

@@ -100,7 +100,7 @@ If successful, returns a user resource
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> New-HPOVUser -username Sally -fullName "Sally Smith" -password SallysPassword -roles "server administrator","network administrator"
+New-HPOVUser -username Sally -fullName "Sally Smith" -password SallysPassword -roles "server administrator","network administrator"
 </pre>
 Create the Sally user account, and assigning to the Server Administrator and Network Administrator roles, on all connected appliances.
 

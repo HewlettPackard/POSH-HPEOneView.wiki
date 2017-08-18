@@ -66,7 +66,7 @@ Multiple Authentication Directory settings objects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLdapDirectory
+Get-HPOVLdapDirectory
 Appliance    Name    Type Root              Search Context         Directory Servers
 ---------    ----    ---- ----              --------------         -----------------
 MyAppliance1 domain1 AD   dc=domain1,dc=com ou=Admins,ou=domain1... {dc1.domain1.com:636, dc2.domain1.com:636}
@@ -79,7 +79,7 @@ View the configured authentication directories, for all connected appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLdap -export -save c:\directory
+Get-HPOVLdap -export -save c:\directory
 </pre>
 Export the Global Directory Configuration settings.
 

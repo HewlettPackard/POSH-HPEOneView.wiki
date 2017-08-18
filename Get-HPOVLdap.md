@@ -64,7 +64,7 @@ Global Authentication Settings object
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLdap
+Get-HPOVLdap
 Allow Local Login Default Directory Configured Directories
 ----------------- ----------------- ----------------------
 True              domain1           {domain1, domain2}
@@ -75,7 +75,7 @@ View the Global Authentication Directory configuration for all connected applian
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLdap -export -save c:\directory
+Get-HPOVLdap -export -save c:\directory
 </pre>
 Export the Global Authentication Directory configuration settings.
 

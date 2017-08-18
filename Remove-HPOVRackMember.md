@@ -73,8 +73,8 @@ Async task object of updating the associated rack.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $RackMember = Get-HPOVRack -Name Rack-221 -ErrorAction Stop | Get-HPOVRackMember -Name DL380-1 -ErrorAction Stop
-PS C:\> Remove-HPOVRackMember -InputObject $Rack1Member</pre>
+$RackMember = Get-HPOVRack -Name Rack-221 -ErrorAction Stop | Get-HPOVRackMember -Name DL380-1 -ErrorAction Stop
+Remove-HPOVRackMember -InputObject $Rack1Member</pre>
 Remove 'Rack-221' rack resource from the appliance.
 
 

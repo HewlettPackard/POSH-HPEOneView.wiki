@@ -77,13 +77,13 @@ Resource Removed Status
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Remove-HPOVLdapDirectory -Directory "My Directory1"
+Remove-HPOVLdapDirectory -Directory "My Directory1"
 </pre>
 Remove "My Directroy Group1" from the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLdapDirectory | Remove-HPOVLdapDirectory
+Get-HPOVLdapDirectory | Remove-HPOVLdapDirectory
 </pre>
 Get all Directories and remove them from the default connected appliance.
 

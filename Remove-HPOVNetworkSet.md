@@ -68,21 +68,21 @@ Removal task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Remove-HPOVNetworkSet -networkSet "MyNetSet"
-PS C:\> Wait-HPOVTaskComplete $task
+$task = Remove-HPOVNetworkSet -networkSet "MyNetSet"
+Wait-HPOVTaskComplete $task
 
 </pre>
 Remove the network set specifed by name.  Wait for remove to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $netSet = Get-HPOVNetworkSet -name "MyNetSet" | Remove-HPOVNetwork
+$netSet = Get-HPOVNetworkSet -name "MyNetSet" | Remove-HPOVNetwork
 </pre>
 Remove the specified network set.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVNetworkSet | Remove-HPOVNetworkSet
+Get-HPOVNetworkSet | Remove-HPOVNetworkSet
 </pre>
 Search for all network sets and remove them from appliance.
 

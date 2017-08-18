@@ -135,21 +135,21 @@ The Update Network Resource Task object
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVNetwork "Net-11" | Set-HPOVNetwork -name NewNet-11 -Purpose Management -SmartLink $true -PrivateNetwork $false -TypicalBandwidth 500 -MaximumBandwidth 1500 | Wait-HPOVTaskComplete
+Get-HPOVNetwork "Net-11" | Set-HPOVNetwork -name NewNet-11 -Purpose Management -SmartLink $true -PrivateNetwork $false -TypicalBandwidth 500 -MaximumBandwidth 1500 | Wait-HPOVTaskComplete
 </pre>
 Get the 'Net-11' Ethernet Network, pipe it to Set-HPOVNetwork to update values.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $fabricAManagedSan = Get-HPOVManagedSan -Name "Fabric A"
-PS C:\> Get-HPOVNetwork "Prod Fabric A" | Set-HPOVNetwork -ManagedSan $fabricAManagedSan  | Wait-HPOVTaskComplete
+$fabricAManagedSan = Get-HPOVManagedSan -Name "Fabric A"
+Get-HPOVNetwork "Prod Fabric A" | Set-HPOVNetwork -ManagedSan $fabricAManagedSan  | Wait-HPOVTaskComplete
 </pre>
 Update 'Prod Fabric A' FC Network with 'Fabric a' Managed SAN resource.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $NewSuffix = "-prod A"
-PS C:\> Get-HPOVNetwork -type Ethernet | Set-HPOVNetwork -Suffix $NewSuffix
+$NewSuffix = "-prod A"
+Get-HPOVNetwork -type Ethernet | Set-HPOVNetwork -Suffix $NewSuffix
 </pre>
 Get all Ethernet networks, and add a Suffix to their names.
 

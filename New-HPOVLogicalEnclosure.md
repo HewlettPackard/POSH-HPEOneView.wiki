@@ -83,8 +83,8 @@ The async task resource
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $EG = Get-HPOVEnclosureGroup -Name 'Prod Synergy EG 1'
-PS C:\> Get-HPOVEnclosure -Name 0000A66101 | New-HPOVLogicalEnclosure 'My Synergy LE 1' -EnclosureGroup $EG
+$EG = Get-HPOVEnclosureGroup -Name 'Prod Synergy EG 1'
+Get-HPOVEnclosure -Name 0000A66101 | New-HPOVLogicalEnclosure 'My Synergy LE 1' -EnclosureGroup $EG
 
 </pre>
 Create a new Logical Enclosure, 'My Synergy LE 1', using the specified Enclosure Group and a specific Synergy Frame.

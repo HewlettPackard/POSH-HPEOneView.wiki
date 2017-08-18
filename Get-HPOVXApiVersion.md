@@ -51,13 +51,13 @@ The current and minimum supported API versions on the appliance
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> (Get-HPOVXApiVersion myAppliance.domain.com).minimumversion
+(Get-HPOVXApiVersion myAppliance.domain.com).minimumversion
 </pre>
 This example retrieves the minimum XApi version supported by the appliance.  An existing connection is not needed since the appliance name is provided.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> (Get-HPOVXApiVersion).minimumversion
+(Get-HPOVXApiVersion).minimumversion
 </pre>
 This example retrieves the minimum XApi version supported by the appliance and requires that a connection has been established by using Connect-HPOVMgmt.
 

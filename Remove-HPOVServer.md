@@ -83,29 +83,29 @@ When using the -Force parameter, a PSCustomObject is returned indicating success
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Remove-HPOVServer -name "Server-1234" -force
-PS C:\> Wait-HPOVTaskComplete $task
+$task = Remove-HPOVServer -name "Server-1234" -force
+Wait-HPOVTaskComplete $task
                     
 </pre>
 Force-remove the server specifed by name. Wait for remove to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $server = Get-HPOVServer -name "Server-1234"
-PS C:\> Remove-HPOVServer $server -confirm:$false
+$server = Get-HPOVServer -name "Server-1234"
+Remove-HPOVServer $server -confirm:$false
 </pre>
 Remove the server specifed by $server. Disable confirmation prompt.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $server = Get-HPOVServer -name "Server-1234"
-PS C:\> Remove-HPOVServer $server -confirm:$false -force
+$server = Get-HPOVServer -name "Server-1234"
+Remove-HPOVServer $server -confirm:$false -force
 </pre>
 Remove the server specifed by $server. Disable confirmation prompt, and force remove the server.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVServer | Remove-HPOVServer
+Get-HPOVServer | Remove-HPOVServer
 </pre>
 Search for all rackmount servers and remove them from appliance.
 

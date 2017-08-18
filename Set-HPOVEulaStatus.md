@@ -52,7 +52,7 @@ Version and current support access state
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVEulaStatus -Appliance appliance.contoso.com -supportAccess "yes"
+Set-HPOVEulaStatus -Appliance appliance.contoso.com -supportAccess "yes"
 </pre>
 Connects to a specific appliance, accepting the EULA and enable Support Access.
 

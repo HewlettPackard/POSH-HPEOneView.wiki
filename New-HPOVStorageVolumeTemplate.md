@@ -160,27 +160,27 @@ Created Storage Volume Template resource
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> New-HPOVStorageVolumeTemplate -templateName yellow-svt -storagePool yellow -capacity 40
+New-HPOVStorageVolumeTemplate -templateName yellow-svt -storagePool yellow -capacity 40
 </pre>
 Create a new Storage Volume Template, setting the max size to 40GB, Thin Provisioning and Private.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $storageVolTemplate = New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -storagePool R5-CPG12 -capacity 250 -shared
+$storageVolTemplate = New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -storagePool R5-CPG12 -capacity 250 -shared
 </pre>
 Create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning and Shareable.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $storagePool = Get-HPOVStoragePool R5-CPG12
-PS C:\> $storageVolTemplate = New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -storagePool $storagePool -capacity 250 -shared
+$storagePool = Get-HPOVStoragePool R5-CPG12
+$storageVolTemplate = New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -storagePool $storagePool -capacity 250 -shared
 
 </pre>
 Use the Get-HPOVStoragePool cmdlet to get the 'R5-CPG12' pool, and create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning and Shareable.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> $svt = Get-HPOVStoragePool R5-CPG12 | New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -SnapshotStoragePool 'MySnapShotPool' -capacity 250 -shared
+$svt = Get-HPOVStoragePool R5-CPG12 | New-HPOVStorageVolumeTemplate -templateName vmware-shared-svt -SnapshotStoragePool 'MySnapShotPool' -capacity 250 -shared
 </pre>
 Use the Get-HPOVStoragePool cmdlet to get the 'R5-CPG12' pool, and create a new Storage Volume Template, setting the max size to 250GB, Thin Provisioning, Shareable, and providing the Snapshot Storage Pool.
 

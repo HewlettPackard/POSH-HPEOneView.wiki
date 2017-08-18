@@ -53,17 +53,17 @@ _**None.**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Connection = Connect-HPOVMgmt Myappliance.domain.com Administrator MyP@ssword
-PS C:\> Import-HPOVSslCertificate
+$Connection = Connect-HPOVMgmt Myappliance.domain.com Administrator MyP@ssword
+Import-HPOVSslCertificate
 
 </pre>
 Import the SSL certificate from the specific appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Connect-HPOVMgmt Myappliance.domain.com Administrator MyP@ssword
-PS C:\> Connect-HPOVMgmt Myappliance2.domain.com Administrator MyP@ssword
-PS C:\> $ConnectedSessions | Import-HPOVSslCertificate 
+Connect-HPOVMgmt Myappliance.domain.com Administrator MyP@ssword
+Connect-HPOVMgmt Myappliance2.domain.com Administrator MyP@ssword
+$ConnectedSessions | Import-HPOVSslCertificate 
 
 </pre>
 Import the SSL Certificate from all connected sessions.

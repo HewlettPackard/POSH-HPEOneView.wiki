@@ -62,7 +62,7 @@ Appliance Authentication Directory setting.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Enable-HPOVLdapLocalLogin
+Enable-HPOVLdapLocalLogin
 </pre>
 Enable local logins on the appliance.
 

@@ -77,21 +77,21 @@ A PSCustomObject is returned indicating successful removal of the resource
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $resp = Remove-HPOVEnclosureGroup -enclosureGroup "My-EG" -force
+$resp = Remove-HPOVEnclosureGroup -enclosureGroup "My-EG" -force
 </pre>
 Force-remove the enclosure group specifed by name.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $eg = Get-HPOVEnclosureGroup -name "My-EG"
-PS C:\> Remove-HPOVEnclosureGroup $enclosureGroup -confirm:$false
+$eg = Get-HPOVEnclosureGroup -name "My-EG"
+Remove-HPOVEnclosureGroup $enclosureGroup -confirm:$false
 
 </pre>
 Remove the enclosure group specifed by $eg. Disable confirmation prompt.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVEnclosureGroup | Remove-HPOVEnclosureGroup
+Get-HPOVEnclosureGroup | Remove-HPOVEnclosureGroup
 </pre>
 Search for all enclosure groups and remove them from appliance.
 

@@ -61,9 +61,9 @@ The modified resource or async task depending on the resource being modified
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $profile = Get-HPOVServerProfile 'Profile 1'
-PS C:\> $profile.name = "New Name"
-PS C:\> Set-HPOVResource $profile
+$profile = Get-HPOVServerProfile 'Profile 1'
+$profile.name = "New Name"
+Set-HPOVResource $profile
 
 </pre>
 Updates the name of the Server Profile resource.

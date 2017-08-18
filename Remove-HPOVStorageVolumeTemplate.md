@@ -81,21 +81,21 @@ When using the -Force parameter, a PSCustomObject is returned indicating success
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Remove-HPOVStorageVolumeTemplate -storagePool "yellow" | Wait-HPOVTaskComplete
+$task = Remove-HPOVStorageVolumeTemplate -storagePool "yellow" | Wait-HPOVTaskComplete
 </pre>
 Remove the storage volume template specifed by name.  Wait for remove to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $svt = Get-HPOVStorageVolumeTemplate -name "yellow"
-PS C:\> Remove-HPOVStorageVolumeTemplate -name $svt -confirm:$false
+$svt = Get-HPOVStorageVolumeTemplate -name "yellow"
+Remove-HPOVStorageVolumeTemplate -name $svt -confirm:$false
 
 </pre>
 Remove the network specifed by $svt, and do not prompt for confirmation.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVStoragVolumeTemplate | Remove-HPOVStorageVolumeTemplate
+Get-HPOVStoragVolumeTemplate | Remove-HPOVStorageVolumeTemplate
 </pre>
 Search for all storage volume templates and remove them from appliance.
 

@@ -113,19 +113,19 @@ Multiple Task resources or formatted table list of tasks
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $tasks = Get-HPOVTask -state Error
+$tasks = Get-HPOVTask -state Error
 </pre>
 Return all the tasks with a taskState='Error'
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -Name "Server 1" | Get-HPOVTask -State Completed
+Get-HPOVServerProfile -Name "Server 1" | Get-HPOVTask -State Completed
 </pre>
 Return completed (successful) tasks associated with the 'Server 1' Server Profile.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVTask -count 10
+Get-HPOVTask -count 10
 </pre>
 Display the 10 most recent tasks from the specified appliance connection.
 

@@ -52,19 +52,19 @@ A disk type object that defines available quantity of drives based on interface,
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVSasLogicalInterconnect | Get-HPOVAvailableDriveType
+Get-HPOVSasLogicalInterconnect | Get-HPOVAvailableDriveType
 </pre>
 Return all available disk drives from all SAS Logical Interconnects.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVSasLogicalInterconnect -Name 'LE1-Default SAS Synergy LIG-3' -ErrorAction Stop | Get-HPOVAvailableDriveType
+Get-HPOVSasLogicalInterconnect -Name 'LE1-Default SAS Synergy LIG-3' -ErrorAction Stop | Get-HPOVAvailableDriveType
 </pre>
 Return all available disk drives from the specific SAS Logical Interconnect.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVDriveEnclosure -Name 'EnclosureName, Bay 1' -ErrorAction Stop | Get-HPOVAvailableDriveType
+Get-HPOVDriveEnclosure -Name 'EnclosureName, Bay 1' -ErrorAction Stop | Get-HPOVAvailableDriveType
 </pre>
 Return all available disk drives from the specific D3940 Drive Enclosure.
 

@@ -80,24 +80,24 @@ Array of Authentication Directory Groups found
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Show-HPOVLdapGroups -u 'Sarah Peterson' -d Domain1
+Show-HPOVLdapGroups -u 'Sarah Peterson' -d Domain1
 </pre>
 Get list of Directory Groups from Domain1 and prompt for password.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $password = convertto-securestring -asplaintext "password123890" -force
-PS C:\> $Directory = Get-HPOVLdapDirectory 'Domain99'
-PS C:\> Show-HPOVLdapGroups -u 'Sarah Peterson' -p $password -d $Directory
+$password = convertto-securestring -asplaintext "password123890" -force
+$Directory = Get-HPOVLdapDirectory 'Domain99'
+Show-HPOVLdapGroups -u 'Sarah Peterson' -p $password -d $Directory
 
 </pre>
 Automate list of Directory Groups from Domain99 with the provided password.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $password = convertto-securestring -asplaintext "password123890" -force
-PS C:\> $Directory = Get-HPOVLdapDirectory 'Domain99'
-PS C:\> Show-HPOVLdapGroups -u 'Sarah Peterson' -p $password -d $Directory -GroupName 'Admins'
+$password = convertto-securestring -asplaintext "password123890" -force
+$Directory = Get-HPOVLdapDirectory 'Domain99'
+Show-HPOVLdapGroups -u 'Sarah Peterson' -p $password -d $Directory -GroupName 'Admins'
 
 </pre>
 Automate list of Directory Groups from Domain99 with the provided password, searching for group names that contain 'Admins'.

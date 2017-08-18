@@ -133,19 +133,19 @@ Update async task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Get-HPOVSanManager bna.domain.com -ApplianceConnection hpov.domain.com | Set-HPOVSanManager -hostname bna.newdomain.com | Wait-HPOVTaskComplete
+$task = Get-HPOVSanManager bna.domain.com -ApplianceConnection hpov.domain.com | Set-HPOVSanManager -hostname bna.newdomain.com | Wait-HPOVTaskComplete
 </pre>
 Get the SAN Manager using Get-HPOVSanManager, and pipling the resource in order to update the hostname value.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $task = Set-HPOVSanManager -name BNA.contoso.com -hostname bna.newdomain.com -ApplianceConnection hpov.domain.com | Wait-HPOVTaskComplete
+$task = Set-HPOVSanManager -name BNA.contoso.com -hostname bna.newdomain.com -ApplianceConnection hpov.domain.com | Wait-HPOVTaskComplete
 </pre>
 Update the existing Brocade Network Advisor SAN Manager's hostname with the new value.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $task = Set-HPOVSanManager -name BNA.contoso.com -username newadmin -password updatedpassword -ApplianceConnection hpov.domain.com | Wait-HPOVTaskComplete
+$task = Set-HPOVSanManager -name BNA.contoso.com -username newadmin -password updatedpassword -ApplianceConnection hpov.domain.com | Wait-HPOVTaskComplete
 </pre>
 Update the existing Brocade Network Advisor SAN Manager's username and password.
 

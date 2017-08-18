@@ -57,7 +57,7 @@ Server Profile message object.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVServerProfile MyProfile | Get-HPOVServerProfileMessage
+Get-HPOVServerProfile MyProfile | Get-HPOVServerProfileMessage
 </pre>
 Display the Server Profile messages for the provided resource.
 

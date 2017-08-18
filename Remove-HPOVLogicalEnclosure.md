@@ -73,7 +73,7 @@ Async task Resource object
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLogicalEnclosure LogicalEnclosure1 | Remove-HPOVLogicalEnclosure
+Get-HPOVLogicalEnclosure LogicalEnclosure1 | Remove-HPOVLogicalEnclosure
 </pre>
 Remove 'LogicalEnclosure1' Logical Enclosure resource.
 

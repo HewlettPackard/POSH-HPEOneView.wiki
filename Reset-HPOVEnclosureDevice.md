@@ -99,15 +99,15 @@ Asyncronous task resource to monitor
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Enclosure = Get-HPOVEnclosure -Name Enclosure1 -ErrorAction Stop
-PS C:\> Reset-HPOVEnclosureDevice -Component FLM -DeviceID 1 -EFuse
+$Enclosure = Get-HPOVEnclosure -Name Enclosure1 -ErrorAction Stop
+Reset-HPOVEnclosureDevice -Component FLM -DeviceID 1 -EFuse
 </pre>
 Reset the FLM in slot 1 by performing an EFuse.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $Enclosure = Get-HPOVEnclosure -Name Enclosure1 -ErrorAction Stop
-PS C:\> Reset-HPOVEnclosureDevice -Component Device -DeviceID 4 -Reset
+$Enclosure = Get-HPOVEnclosure -Name Enclosure1 -ErrorAction Stop
+Reset-HPOVEnclosureDevice -Component Device -DeviceID 4 -Reset
 </pre>
 Reset the device in bay 4 by requesting it to reset itself.
 

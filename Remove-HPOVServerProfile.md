@@ -76,22 +76,22 @@ Multiple Async task resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Remove-HPOVServerProfile -profile "Profile6"
-PS C:\> Wait-HPOVTaskComplete $task.uri
+$task = Remove-HPOVServerProfile -profile "Profile6"
+Wait-HPOVTaskComplete $task.uri
                         
 </pre>
 Remove the profile specifed by name. Wait for remove to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $profile = Get-HPOVServerProfile -name "Profile2"
-PS C:\> Remove-HPOVServerProfile $profile -confirm:$false
+$profile = Get-HPOVServerProfile -name "Profile2"
+Remove-HPOVServerProfile $profile -confirm:$false
 </pre>
 Remove the profile specifed by $profile. Disable confirmation prompt.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVServerProfile | Remove-HPOVServerProfile
+Get-HPOVServerProfile | Remove-HPOVServerProfile
 </pre>
 Search for all profiles and remove them from appliance.
 

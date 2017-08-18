@@ -67,7 +67,7 @@ Multiple Resources
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVManagedSan
+Get-HPOVManagedSan
 Name     State Status Network              Zoned Automated Zoning
 ----     ----- ------ -------              ----- ----------------
 Fabric A Ready OK     BNA Managed Fabric A Zoned             True
@@ -76,7 +76,7 @@ Return all managed SAN resources.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVManagedSan "Fabric A"
+Get-HPOVManagedSan "Fabric A"
 </pre>
 Show the 'Fabric A' Managed SAN resource object.
 

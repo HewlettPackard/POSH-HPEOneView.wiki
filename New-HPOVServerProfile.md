@@ -481,25 +481,25 @@ If successful returns a task resource which may be polled to follow the progress
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $svr = Get-HPOVServer -Name "Encl1, Bay 1"
-PS C:\> New-HPOVServerProfile -name "My Basic Server Profile" -server $svr   | Wait-HPOVTaskComplete
+$svr = Get-HPOVServer -Name "Encl1, Bay 1"
+New-HPOVServerProfile -name "My Basic Server Profile" -server $svr   | Wait-HPOVTaskComplete
 </pre>
 Create a simple profile for 'ServerA', and wait for it to be applied.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $spt = Get-HPOVServerProfileTemplate -Name 'Hypervisor Cluster Node Template v1'
-PS C:\> Get-HPOVServer -Name "Encl1, Bay 1" | New-HPOVServerProfile -name "Hyp-Clus-01" -ServerProfileTemplate $spt | Wait-HPOVTaskComplete
+$spt = Get-HPOVServerProfileTemplate -Name 'Hypervisor Cluster Node Template v1'
+Get-HPOVServer -Name "Encl1, Bay 1" | New-HPOVServerProfile -name "Hyp-Clus-01" -ServerProfileTemplate $spt | Wait-HPOVTaskComplete
 </pre>
 Create a Server Profile from the 'Hypervisor Cluster Node Template v1' Server Profile Template, assigning to 'Encl1, Bay 1' server device.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $profileName = "Web Server 10"
-PS C:\> $svr         = Get-HPOVServer -Name "Encl1, Bay 1"
-PS C:\> $con1        = Get-HPOVNetwork -Name "Net-41-A" | New-HPOVServerProfileConnection -ConnectionId 1
-PS C:\> $con2        = Get-HPOVNetwork -Name "Net-41-B" | New-HPOVServerProfileConnection -ConnectionId 2
-PS C:\> $params = @{
+$profileName = "Web Server 10"
+$svr         = Get-HPOVServer -Name "Encl1, Bay 1"
+$con1        = Get-HPOVNetwork -Name "Net-41-A" | New-HPOVServerProfileConnection -ConnectionId 1
+$con2        = Get-HPOVNetwork -Name "Net-41-B" | New-HPOVServerProfileConnection -ConnectionId 2
+$params = @{
 >>    name                = $profileName;
 >>    assignmentType      = "server";
 >>    server = $svr;
@@ -507,78 +507,78 @@ PS C:\> $params = @{
 >>    ApplianceConnection = 'MyAppliance.domain.com'
 >>    }
 >>    
-PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete
+New-HPOVServerProfile @params | Wait-HPOVTaskComplete
 </pre>
 Create a BL Gen8 Server Profile template, and pipe to Wait-HPOVTaskComplete.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> $profileName = 'Hypervisor Cluster Node 1'
-PS C:\> $svr = Get-HPOVServer -Name "Encl1, Bay 1"
-PS C:\> $con1 = Get-HPOVNetwork -Name "Net-41" | New-HPOVServerProfileConnection -id 1 -type Ethernet
-PS C:\> $con2 = Get-HPOVNetwork -Name "Net-42" | New-HPOVServerProfileConnection -id 2 -type Ethernet
-PS C:\> $con3 = Get-HPOVNetwork -Name "fabric a" | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
-PS C:\> $con4 = Get-HPOVNetwork "fabric b" | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
-PS C:\> $conList = $con1, $con2, $con3, $con4
-PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType 'unassigned' -connections $conList | Wait-HPOVTaskComplete
+$profileName = 'Hypervisor Cluster Node 1'
+$svr = Get-HPOVServer -Name "Encl1, Bay 1"
+$con1 = Get-HPOVNetwork -Name "Net-41" | New-HPOVServerProfileConnection -id 1 -type Ethernet
+$con2 = Get-HPOVNetwork -Name "Net-42" | New-HPOVServerProfileConnection -id 2 -type Ethernet
+$con3 = Get-HPOVNetwork -Name "fabric a" | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
+$con4 = Get-HPOVNetwork "fabric b" | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
+$conList = $con1, $con2, $con3, $con4
+$task = New-HPOVServerProfile -name $profileName -assignmentType 'unassigned' -connections $conList | Wait-HPOVTaskComplete
 </pre>
 Create an unassigned server profile which includes networks 'Net-41' and 'Net-42', adds FC Connections for BfS.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> $profileName = 'Hypervisor Cluster Node 1'
-PS C:\> $svr = Get-HPOVServer -Name "Encl1, Bay 1"
-PS C:\> $con1 = Get-HPOVNetwork -Name "Net-41" | New-HPOVServerProfileConnection -id 1 -type Ethernet
-PS C:\> $con2 = Get-HPOVNetwork -Name "Net-42" | New-HPOVServerProfileConnection -id 2 -type Ethernet
-PS C:\> $con3 = Get-HPOVNetwork -Name "fabric a" | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
-PS C:\> $con4 = Get-HPOVNetwork -Name "fabric b" | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
-PS C:\> $conList = $con1, $con2, $con3, $con4
-PS C:\> $volume1 = Get-HPOVStorageVolume Volume1  | New-HPOVServerProfileAttachVolume -volumeid 1
-PS C:\> $volume2 = Get-HPOVStorageVolume SharedVolume1  | New-HPOVServerProfileAttachVolume -volumeid 2
-PS C:\> $attachVolumes = @($volume1,$volume2)
-PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType 'unassigned' -connections $conList -SANStorage -ostype VMware -StorageVolume $attachVolumes | Wait-HPOVTaskComplete
+$profileName = 'Hypervisor Cluster Node 1'
+$svr = Get-HPOVServer -Name "Encl1, Bay 1"
+$con1 = Get-HPOVNetwork -Name "Net-41" | New-HPOVServerProfileConnection -id 1 -type Ethernet
+$con2 = Get-HPOVNetwork -Name "Net-42" | New-HPOVServerProfileConnection -id 2 -type Ethernet
+$con3 = Get-HPOVNetwork -Name "fabric a" | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
+$con4 = Get-HPOVNetwork -Name "fabric b" | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
+$conList = $con1, $con2, $con3, $con4
+$volume1 = Get-HPOVStorageVolume Volume1  | New-HPOVServerProfileAttachVolume -volumeid 1
+$volume2 = Get-HPOVStorageVolume SharedVolume1  | New-HPOVServerProfileAttachVolume -volumeid 2
+$attachVolumes = @($volume1,$volume2)
+$task = New-HPOVServerProfile -name $profileName -assignmentType 'unassigned' -connections $conList -SANStorage -ostype VMware -StorageVolume $attachVolumes | Wait-HPOVTaskComplete
 
 </pre>
 Create an unassigned server profile which includes networks 'Net-41' and 'Net-42', and attaches two storage volumes.
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> $profileName = 'Hypervisor Cluster Node 1'
-PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen8 1"
-PS C:\> $enclosure = Get-HPOVEnclosure -Name "Encl1"
-PS C:\> $bay = 12
-PS C:\> $con1 = Get-HPOVNetwork -Name "Net-41" | New-HPOVServerProfileConnection -id 1 -type Ethernet
-PS C:\> $con2 = Get-HPOVNetwork -Name "Net-42" | New-HPOVServerProfileConnection -id 2 -type Ethernet
-PS C:\> $con3 = Get-HPOVNetwork -Name "fabric a" | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
-PS C:\> $con4 = Get-HPOVNetwork -Name "fabric b" | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
-PS C:\> $conList = $con1, $con2, $con3, $con4
-PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType bay -connections $conList -sht $bl460SHT -enclosure $enclosure -bay $bay | Wait-HPOVTaskComplete
+$profileName = 'Hypervisor Cluster Node 1'
+$bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen8 1"
+$enclosure = Get-HPOVEnclosure -Name "Encl1"
+$bay = 12
+$con1 = Get-HPOVNetwork -Name "Net-41" | New-HPOVServerProfileConnection -id 1 -type Ethernet
+$con2 = Get-HPOVNetwork -Name "Net-42" | New-HPOVServerProfileConnection -id 2 -type Ethernet
+$con3 = Get-HPOVNetwork -Name "fabric a" | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
+$con4 = Get-HPOVNetwork -Name "fabric b" | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
+$conList = $con1, $con2, $con3, $con4
+$task = New-HPOVServerProfile -name $profileName -assignmentType bay -connections $conList -sht $bl460SHT -enclosure $enclosure -bay $bay | Wait-HPOVTaskComplete
 </pre>
 Create a profile which includes networks 'Net-41' and 'Net-42', adds FC Connections for BfS, and assign to Bay 12 of 'Encl1' which is currently empty.
 
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
-PS C:\> $profileName = 'Hypervisor Cluster Node 1'
-PS C:\> $server = Get-HPOVServer -Name "Encl1, Bay 1"
-PS C:\> #display the BL460 Gen8 BIOS Settings
-PS C:\> $bl460SHT.biosSettings
-PS C:\> #Set HP Power Profile (ID 210) to Maximum Performance and HP Power Regulator (ID 140) to HP Static High Performance Mode.
-PS C:\> $bl460bios = @(@{id=210;value=3},@{id=140;value=3})
-PS C:\> $con41 = Get-HPOVNetwork -Name "Net-41" | New-HPOVServerProfileConnection -ID 1 -bootable -priority Primary
-PS C:\> $con42 = Get-HPOVNetwork -Name "Net-42" | New-HPOVServerProfileConnection -ID 2 -bootable -priority Secondary
-PS C:\> $conList = @($con41, $con42)
-PS C:\> $task = New-HPOVServerProfile -name $profileName -assignmentType 'server' -server $server -connections $conList -manageboot -bootorder @("PXE","HardDisk","CD","Floppy","USB") -bios -biossettings $bl460bios | Wait-HPOVTaskComplete
+$profileName = 'Hypervisor Cluster Node 1'
+$server = Get-HPOVServer -Name "Encl1, Bay 1"
+#display the BL460 Gen8 BIOS Settings
+$bl460SHT.biosSettings
+#Set HP Power Profile (ID 210) to Maximum Performance and HP Power Regulator (ID 140) to HP Static High Performance Mode.
+$bl460bios = @(@{id=210;value=3},@{id=140;value=3})
+$con41 = Get-HPOVNetwork -Name "Net-41" | New-HPOVServerProfileConnection -ID 1 -bootable -priority Primary
+$con42 = Get-HPOVNetwork -Name "Net-42" | New-HPOVServerProfileConnection -ID 2 -bootable -priority Secondary
+$conList = @($con41, $con42)
+$task = New-HPOVServerProfile -name $profileName -assignmentType 'server' -server $server -connections $conList -manageboot -bootorder @("PXE","HardDisk","CD","Floppy","USB") -bios -biossettings $bl460bios | Wait-HPOVTaskComplete
 </pre>
 Create a profile which includes networks 'Net-41' and 'Net-42', sets the boot order, and sets the BIOS. Then pipes to Wait-HPOVTaskComplete.
 
 
  <pre> -------------------------- EXAMPLE 8 --------------------------<p>
-PS C:\> $profileName = 'Hypervisor Cluster Node 1'
-PS C:\> $server = Get-HPOVServer -Name "Encl1, Bay 1" #Gen9 Server
-PS C:\> $con1 = Get-HPOVNetwork -Name "Net-41-A" | New-HPOVServerProfileConnection -connectionId 1
-PS C:\> $con2 = Get-HPOVNetwork -Name "Net-41-B" | New-HPOVServerProfileConnection -connectionId 2
-PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'My Local Disk' -RAID RAID1 -NumberofDrives 2 -DiskType SasSsd
-PS C:\> $params = @{
+$profileName = 'Hypervisor Cluster Node 1'
+$server = Get-HPOVServer -Name "Encl1, Bay 1" #Gen9 Server
+$con1 = Get-HPOVNetwork -Name "Net-41-A" | New-HPOVServerProfileConnection -connectionId 1
+$con2 = Get-HPOVNetwork -Name "Net-41-B" | New-HPOVServerProfileConnection -connectionId 2
+$LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'My Local Disk' -RAID RAID1 -NumberofDrives 2 -DiskType SasSsd
+$params = @{
 >>    name                = $profileName;
 >>    assignmentType      = "server"
 >>    server              = $server;
@@ -593,20 +593,20 @@ PS C:\> $params = @{
 >>    LogicalDisk         = $LogicalDisk
 >> }
 >>    
-PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete
+New-HPOVServerProfile @params | Wait-HPOVTaskComplete
 </pre>
 Create a BL Gen9 UEFI Server Profile, and pipe to Wait-HPOVTaskComplete.
 
 
  <pre> -------------------------- EXAMPLE 9 --------------------------<p>
-PS C:\> $profileName = 'Synergy Hypervisor Cluster Node 1'
-PS C:\> $sht = Get-HPOVServerHardwareType -Name "SY480 Gen9 1"
-PS C:\> $server = Get-HPOVServer -NoProfile -ServerHardwareType $sht | ? { $_.cpuCount -ge 4 -and $_.memoryMb -ge 524288 } | Select -First 1
-PS C:\> $con1 = Get-HPOVNetwork -Name "Net-41-A" | New-HPOVServerProfileConnection -connectionId 1
-PS C:\> $con2 = Get-HPOVNetwork -Name "Net-41-B" | New-HPOVServerProfileConnection -connectionId 2
-PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'Data Drive' -RAID RAID1 -NumberofDrives 5 -DiskType SasSsd
-PS C:\> $Controller = New-HPOVServerProfileLogicalDiskController -ControllerID 'Mezz 1' -Initialize -LogicalDisk $LogicalDisk
-PS C:\> $params = @{
+$profileName = 'Synergy Hypervisor Cluster Node 1'
+$sht = Get-HPOVServerHardwareType -Name "SY480 Gen9 1"
+$server = Get-HPOVServer -NoProfile -ServerHardwareType $sht | ? { $_.cpuCount -ge 4 -and $_.memoryMb -ge 524288 } | Select -First 1
+$con1 = Get-HPOVNetwork -Name "Net-41-A" | New-HPOVServerProfileConnection -connectionId 1
+$con2 = Get-HPOVNetwork -Name "Net-41-B" | New-HPOVServerProfileConnection -connectionId 2
+$LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'Data Drive' -RAID RAID1 -NumberofDrives 5 -DiskType SasSsd
+$Controller = New-HPOVServerProfileLogicalDiskController -ControllerID 'Mezz 1' -Initialize -LogicalDisk $LogicalDisk
+$params = @{
 >>    name                = $profileName;
 >>    assignmentType      = "server"
 >>    server              = $server;
@@ -621,26 +621,26 @@ PS C:\> $params = @{
 >>    LogicalDisk         = $LogicalDisk
 >> }
 >>    
-PS C:\> New-HPOVServerProfile @params | Wait-HPOVTaskComplete
+New-HPOVServerProfile @params | Wait-HPOVTaskComplete
 </pre>
 Create a Synergy Gen9 Server Profile by looking for the first available SY480 Gen9 with 4 CPU's and 512GB of RAM, configuring with D3940 Disk Storage.
 
 
  <pre> -------------------------- EXAMPLE 10 --------------------------<p>
-PS C:\> New-HPOVServerProfile -import -file C:\profiles\ServerProfile1.json
+New-HPOVServerProfile -import -file C:\profiles\ServerProfile1.json
 </pre>
 Basic Server Profile import.
 
 
  <pre> -------------------------- EXAMPLE 11 --------------------------<p>
-PS C:\> (Get-Content C:\profiles\ServerProfile1.json) -join "`n" | New-HPOVServerProfile -import
+(Get-Content C:\profiles\ServerProfile1.json) -join "`n" | New-HPOVServerProfile -import
 </pre>
 Read the contents from ServerProfile1.json, join each line into a single object, and pipe to New-HPOVServerProfile to import.
 
 
  <pre> -------------------------- EXAMPLE 12 --------------------------<p>
-PS C:\> $jsonProfiles = Get-ChildItem C:\profiles\*.json
-PS C:\> $jsonProfiles | foreach-object { New-HPOVServerProfile -import -file $_.fullname }
+$jsonProfiles = Get-ChildItem C:\profiles\*.json
+$jsonProfiles | foreach-object { New-HPOVServerProfile -import -file $_.fullname }
 </pre>
 Retrieve list of all JSON files in C:\profiles, then pass each file and its full path to New-HPOVServerProfile.
 

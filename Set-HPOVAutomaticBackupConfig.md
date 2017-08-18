@@ -138,17 +138,17 @@ Multiple appliance async task to monitor
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $HostSSHKey = Get-Content C:\host.key
-PS C:\> Set-HPOVAutomaticBackupConfig -Hostname scphost.domain.com -Username backupadmin -Password (ConvertTo-SecureString password -AsPlainText -Force) -HostSSHKey $HostSSHKey -Protocol SCP -Interval Weekly -Days 'MON','WED','FRI' -Time 18:00
+$HostSSHKey = Get-Content C:\host.key
+Set-HPOVAutomaticBackupConfig -Hostname scphost.domain.com -Username backupadmin -Password (ConvertTo-SecureString password -AsPlainText -Force) -HostSSHKey $HostSSHKey -Protocol SCP -Interval Weekly -Days 'MON','WED','FRI' -Time 18:00
 
 </pre>
 This command will configure automatic appliance backup, based on a weekly Monday, Wednesday and Friday schedule to execute at 18:00 (6:00PM).
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $HostSSHKey = Get-Content C:\host.key
-PS C:\> Set-HPOVAutomaticBackupConfig -Hostname scphost.domain.com -Username backupadmin -Password (ConvertTo-SecureString password -AsPlainText -Force) -HostSSHKey $HostSSHKey -Protocol SCP -Interval Weekly -Days 'MON','WED','FRI' -Time 18:00
-PS C:\> New-HPOVBackup
+$HostSSHKey = Get-Content C:\host.key
+Set-HPOVAutomaticBackupConfig -Hostname scphost.domain.com -Username backupadmin -Password (ConvertTo-SecureString password -AsPlainText -Force) -HostSSHKey $HostSSHKey -Protocol SCP -Interval Weekly -Days 'MON','WED','FRI' -Time 18:00
+New-HPOVBackup
 
 </pre>
 This command will configure automatic appliance backup, based on a weekly Monday, Wednesday and Friday schedule to execute at 18:00 (6:00PM).  Then, a call to New-HPOVBackup will be made, which will generate and copy the backup file to the remote location configured.

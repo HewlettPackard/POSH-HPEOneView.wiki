@@ -67,13 +67,13 @@ The progress of uploading the file to the appliance, and in-progress or completi
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVBaseline | Remove-HPOVBaseline
+Get-HPOVBaseline | Remove-HPOVBaseline
 </pre>
 Remove all baselines from any connected appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Remove-HPOVBaseline -Name 'My Custom Baseline'
+Remove-HPOVBaseline -Name 'My Custom Baseline'
 </pre>
 Remove 'My Custom Baseline' from MyAppliance.domain.com, using the -Name alias to the InputObject parameter.
 

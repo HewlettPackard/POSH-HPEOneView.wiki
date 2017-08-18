@@ -65,13 +65,13 @@ The matching enclosure group resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $enclosures = Get-HPOVEnclosureGroup
+$enclosures = Get-HPOVEnclosureGroup
 </pre>
 Return all the enclosure groups managed by this appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $enclosure = Get-HPOVEnclosureGroup "A"
+$enclosure = Get-HPOVEnclosureGroup "A"
 </pre>
 Return the enclosure group resource with name "A".
 

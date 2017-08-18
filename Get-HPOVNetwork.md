@@ -103,43 +103,43 @@ Multiple Network Object resources
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $net41 = Get-HPOVNetwork -name "Net-41"
+$net41 = Get-HPOVNetwork -name "Net-41"
 </pre>
 Return the network resource with the name "Net-41"
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $ethNets = Get-HPOVNetwork -type Ethernet
+$ethNets = Get-HPOVNetwork -type Ethernet
 </pre>
 Return all the Ethernet network resources
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $ethNets = Get-HPOVNetwork -Name VLAN_19*
+$ethNets = Get-HPOVNetwork -Name VLAN_19*
 </pre>
 Return all Ethernet Networks that match 'VLAN_19*'.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> $ethNets = 'Net1','Net2','Net3' | Get-HPOVNetwork -Type Ethernet
+$ethNets = 'Net1','Net2','Net3' | Get-HPOVNetwork -Type Ethernet
 </pre>
 Return Net1, Net2, and Net3 Ethernet Networks from the specified appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> Get-HPOVNetwork -exportFile "c:\myApplianceConfig\myNets.json"
+Get-HPOVNetwork -exportFile "c:\myApplianceConfig\myNets.json"
 </pre>
 Exports all networks to the file myNets.json in JSON format.
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> Get-HPOVNetwork -x "c:\myApplianceConfig\myNets.json" -type Ethernet
+Get-HPOVNetwork -x "c:\myApplianceConfig\myNets.json" -type Ethernet
 </pre>
 Exports only the ethernet networks to the file myNets.json.
 
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
-PS C:\> Get-HPOVNetwork
+Get-HPOVNetwork
 Type: Ethernet
 
 

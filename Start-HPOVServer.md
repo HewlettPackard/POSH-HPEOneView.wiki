@@ -70,19 +70,19 @@ Multiple Async tasks
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVServer "Encl1, Bay 1" | Start-HPOVServer
+Get-HPOVServer "Encl1, Bay 1" | Start-HPOVServer
 </pre>
 Power on the specific server device by passing the Server Object via pipeline.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVServer "Encl1, *" | Start-HPOVServer -Async
+Get-HPOVServer "Encl1, *" | Start-HPOVServer -Async
 </pre>
 Power on the server devices found by passing the Server Object via pipeline, and return the async task immediately.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVServerProfile "MyWebServer 1" | Start-HPOVServer
+Get-HPOVServerProfile "MyWebServer 1" | Start-HPOVServer
 </pre>
 Power on the specific server device by passing the Server Profile Object via pipeline.
 

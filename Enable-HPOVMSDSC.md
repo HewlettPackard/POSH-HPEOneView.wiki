@@ -44,7 +44,7 @@ _**None.**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Enable-HPOVMSDSC
+Enable-HPOVMSDSC
 </pre>
 Configures Registry value to overload Write-Host, which then uses Write-Verbose.
 

@@ -12,7 +12,8 @@ Generate iLO SSO Token.
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt;[ [-RemoteConsoleOnly] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt;[ [-RemoteConsoleOnly] &lt;SwitchParameter&gt;][ [-IloRestSession] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt;[ [-IloRestSession] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -29,6 +30,11 @@ Specify one or more HPOneView.Appliance.Connection object(s) or Name property va
 Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IloRestSession &lt;SwitchParameter&gt;<p>
+Generate an HPRESTCmdlets compliant IloSession object.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
 The Server Hardware or Server Profile resource object from Get-HPOVServer or Get-HPOVServerProfile.
@@ -69,21 +75,27 @@ Multiple SSO URL objects.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $SSOObjects = Get-HPOVServer | Get-HPOVIloSso
+$SSOObjects = Get-HPOVServer | Get-HPOVIloSso
 </pre>
 Generate iLO SSO Objects for all managed server resources.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $SSOObject = Get-HPOVServer -Name 'Enc1, bay 1' | Get-HPOVIloSso
+$SSOObject = Get-HPOVServer -Name 'Enc1, bay 1' | Get-HPOVIloSso
 </pre>
 Generate iLO SSO Object for the specified managed server resource.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $SSOObject = Get-HPOVServerProfile -Name 'My Server Profile' | Get-HPOVIloSso
+$SSOObject = Get-HPOVServerProfile -Name 'My Server Profile' | Get-HPOVIloSso
 </pre>
 Generate iLO SSO Object for the specified managed server resource.
+
+
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
+$IloSession = Get-HPOVServer -Name 'Enc1, bay 1' | Get-HPOVIloSso -IloRestSession
+</pre>
+Generate iLO SSO Object that can then be used with the HPRESTCmdlets.
 
 
 

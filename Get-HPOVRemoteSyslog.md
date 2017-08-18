@@ -53,7 +53,7 @@ Collection of Appliance Syslog settings
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVRemoteSyslog
+Get-HPOVRemoteSyslog
 Appliance             Destination Port Enabled
 ---------             ----------- ---- -------
 appliance1.domain.com                  False
@@ -64,7 +64,7 @@ Get the current configuration from all connected appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVRemoteSyslog -ApplianceConnection appliance1.domain.com
+Get-HPOVRemoteSyslog -ApplianceConnection appliance1.domain.com
 Appliance             Destination Port Enabled
 ---------             ----------- ---- -------
 appliance1.domain.com                  False

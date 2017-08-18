@@ -62,13 +62,13 @@ Multiple User resourses, or formatted table displaying a report of user accounts
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVUser
+Get-HPOVUser
 </pre>
 List all user accounts from all connected appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVUser "Sally"
+Get-HPOVUser "Sally"
 </pre>
 List Sally's user account from MyAppliance.domain.com.
 

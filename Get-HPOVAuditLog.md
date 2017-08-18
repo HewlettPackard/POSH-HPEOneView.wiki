@@ -91,7 +91,7 @@ Multiple  Appliance Audit Log Entries
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVAuditLog
+Get-HPOVAuditLog
 Appliance : hpov.mydomain.com
 Date      : 2015-10-05 18:14:17.679 UTC
 Source    : AUTHENTICATION
@@ -123,7 +123,7 @@ Source IP :
 
 
  <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVAuditLog
+Get-HPOVAuditLog
 Appliance : hpov.mydomain.com
 Date      : 2015-10-05 18:14:17.679 UTC
 Source    : AUTHENTICATION
@@ -155,7 +155,7 @@ Return the audit logs from the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVAuditLog -Start ([DateTime]::Now).AddDays('-5') </pre>
+Get-HPOVAuditLog -Start ([DateTime]::Now).AddDays('-5') </pre>
 Return the audit logs from the appliance from 5 days ago from today.
 
 

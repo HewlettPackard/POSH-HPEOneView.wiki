@@ -73,12 +73,12 @@ Object with status confirmation the resource was deleted.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVRack -Name Rack-221 | Remove-HPOVRack</pre>
+Get-HPOVRack -Name Rack-221 | Remove-HPOVRack</pre>
 Remove 'Rack-221' rack resource from the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVRack | Remove-HPOVRack</pre>
+Get-HPOVRack | Remove-HPOVRack</pre>
 Remove rack resources from the appliance.
 
 

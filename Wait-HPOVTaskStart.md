@@ -67,7 +67,7 @@ Task async object
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Task = Add-HPOVServer MyiLO.domain.com Administrator password | Wait-HPOVTaskstart
+$Task = Add-HPOVServer MyiLO.domain.com Administrator password | Wait-HPOVTaskstart
 </pre>
 Add a new Server Device to the appliance, wait for the asyncronous task to enter Starting State, and save the task object.
 

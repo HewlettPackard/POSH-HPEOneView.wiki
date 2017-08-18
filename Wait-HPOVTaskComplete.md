@@ -69,24 +69,24 @@ The finished Task object that includes the task result
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Wait-HPOVTaskComplete /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
-PS C:\> Waiting for task to complete...Task completed successfully!
+Wait-HPOVTaskComplete /rest/tasks/F08EE040-DBA7-4806-BB62-993DD0CB4250
+Waiting for task to complete...Task completed successfully!
 
 </pre>
 Wait for task to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Wait-HPOVTaskComplete $task -timeout (New-TimeSpan -minute 10)
-PS C:\> Waiting for task to complete...Task completed successfully!
+Wait-HPOVTaskComplete $task -timeout (New-TimeSpan -minute 10)
+Waiting for task to complete...Task completed successfully!
 
 </pre>
 Wait for task to complete, modifying the default timeout to 10 minutes.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $svr = Get-HPOVServer "ServerA"
-PS C:\> $taskResults = New-HPOVServerProfile -name "Profile 1" -server $svr | Wait-HPOVTaskComplete
+$svr = Get-HPOVServer "ServerA"
+$taskResults = New-HPOVServerProfile -name "Profile 1" -server $svr | Wait-HPOVTaskComplete
 
 </pre>
 Retreive the server details for ServerA, create a Server Profile and pass via pipeline the task resource object.

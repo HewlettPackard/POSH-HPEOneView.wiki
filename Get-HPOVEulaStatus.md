@@ -49,7 +49,7 @@ Object that returns the Appliance Name and if the EULA has been accepted with a 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVEulaStatus -Appliance myappliance.domain.com
+Get-HPOVEulaStatus -Appliance myappliance.domain.com
 
 Appliance              Accepted
 ---------              --------
@@ -58,8 +58,8 @@ Get the EULA status from myappliance.domain.com
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $Connection = Connect-HPOVMgmt -Appliance myappliance.domain.com -Username Administrator -Password MyPassw0rd
-PS C:\> Get-HPOVEulaStatus -Appliance $Connection
+$Connection = Connect-HPOVMgmt -Appliance myappliance.domain.com -Username Administrator -Password MyPassw0rd
+Get-HPOVEulaStatus -Appliance $Connection
 
 Appliance              Accepted
 ---------              --------

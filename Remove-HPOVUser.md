@@ -67,7 +67,7 @@ Success message if user was deleted
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVUser Sally | Remove-HPOVUser
+Get-HPOVUser Sally | Remove-HPOVUser
 </pre>
 Retrieve 'Sally' user account using Get-HPOVUser, then pipe it to Remove-HPOVUser.
 

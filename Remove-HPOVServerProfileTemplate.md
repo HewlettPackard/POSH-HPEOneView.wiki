@@ -75,22 +75,22 @@ Multiple Async task resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Remove-HPOVServerProfileTemplate -ServerProfileTemplate "My Template Profile"
-PS C:\> Wait-HPOVTaskComplete $task.uri
+$task = Remove-HPOVServerProfileTemplate -ServerProfileTemplate "My Template Profile"
+Wait-HPOVTaskComplete $task.uri
                         
 </pre>
 Remove the profile template specifed by name. Wait for remove to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $spt = Get-HPOVServerProfileTemplate -name "My Template Profile"
-PS C:\> Remove-HPOVServerProfileTemplate $spt -confirm:$false
+$spt = Get-HPOVServerProfileTemplate -name "My Template Profile"
+Remove-HPOVServerProfileTemplate $spt -confirm:$false
 </pre>
 Remove the profile template specifed by $spt. Disable confirmation prompt.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVServerProfileTemplate | Remove-HPOVServerProfileTemplate
+Get-HPOVServerProfileTemplate | Remove-HPOVServerProfileTemplate
 </pre>
 Search for all profile template resources and remove them from appliance.
 

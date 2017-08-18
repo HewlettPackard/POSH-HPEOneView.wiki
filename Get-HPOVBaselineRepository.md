@@ -64,13 +64,13 @@ Multiple resource objects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Repositories = Get-HPOVBaselineRepository
+$Repositories = Get-HPOVBaselineRepository
 </pre>
 Retrieves all repository objects from the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVBaselineRepository -Type External
+Get-HPOVBaselineRepository -Type External
 </pre>
 Retrieves only the configured external repository on the appliance.
 

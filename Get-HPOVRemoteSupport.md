@@ -61,7 +61,7 @@ _**The setting object with updated parameters.**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVRemoteSupport
+Get-HPOVRemoteSupport
 Appliance              Enabled Company   AutoEnableDevices MarketingOptIn InsightOnlineEnabled
 ---------              ------- -------   ----------------- -------------- --------------------
 myappliance.domain.com True    MyCompany False             False          False</pre>
@@ -83,6 +83,8 @@ Returns the existing Remote Support configuration of the appliance.
 * [New-HPOVRemoteSupportPartner](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRemoteSupportPartner)
 * [Get-HPOVRemoteSupportDataCollectionSchedule](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportDataCollectionSchedule)
 * [Set-HPOVRemoteSupportDataCollectionSchedule](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVRemoteSupportDataCollectionSchedule)
+* [Get-HPOVRemoteSupportEntitlementStatus](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportEntitlementStatus)
+* [Update-HPOVRemoteSupportEntitlementStatus](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVRemoteSupportEntitlementStatus)
 
 
 ***

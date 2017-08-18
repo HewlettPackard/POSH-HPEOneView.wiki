@@ -87,11 +87,11 @@ The async task for each Server Profile that will be re-assigned for the caller t
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $LE = Get-HPOVLogicalEnclosure -Name MyLE1 -ErrorAction Stop
-PS C:\> $UplinkPorts = @("Enclosure1:Bay3:Q3.1","Enclosure1:Bay3:Q4.1","Enclosure2:Bay6:Q3.1","Enclosure2:Bay6:Q4.1")
-PS C:\> $UplinkSetName = 'ImageStreamer UplinkSet'
-PS C:\> $DeploymentNetwork = Get-HPOVNetwork -Name 'ImageStreamer Deployment' -ErrorAction Stop
-PS C:\> ConvertTo-HPOVImageStreamerConfiguration -InputObject $le -UplinkSetName $UplinkSetName -UplinkPorts $UplinkPorts -DeploymentNetwork $DeploymentNetwork -IgnoreSasLogicalInterconnects</pre>
+$LE = Get-HPOVLogicalEnclosure -Name MyLE1 -ErrorAction Stop
+$UplinkPorts = @("Enclosure1:Bay3:Q3.1","Enclosure1:Bay3:Q4.1","Enclosure2:Bay6:Q3.1","Enclosure2:Bay6:Q4.1")
+$UplinkSetName = 'ImageStreamer UplinkSet'
+$DeploymentNetwork = Get-HPOVNetwork -Name 'ImageStreamer Deployment' -ErrorAction Stop
+ConvertTo-HPOVImageStreamerConfiguration -InputObject $le -UplinkSetName $UplinkSetName -UplinkPorts $UplinkPorts -DeploymentNetwork $DeploymentNetwork -IgnoreSasLogicalInterconnects</pre>
 Convert the MyLE1 Logical Enclosure to support Image Streamer, specifying uplink ports, OS Deployment Network and to ignore found SAS Logical Interconnects if found.
 
 

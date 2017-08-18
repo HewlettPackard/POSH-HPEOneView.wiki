@@ -77,13 +77,13 @@ Asyncronous task resource to monitor
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVApplianceDateTime -NTPServers 10.55.1.1,10.54.1.1 -PollingInterval 60
+Set-HPOVApplianceDateTime -NTPServers 10.55.1.1,10.54.1.1 -PollingInterval 60
 </pre>
 This example passes in updated values to set for the appliance networking configuration.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Set-HPOVApplianceDateTime -SyncWithHost
+Set-HPOVApplianceDateTime -SyncWithHost
 </pre>
 This example passes in updated values to set for the appliance networking configuration.
 

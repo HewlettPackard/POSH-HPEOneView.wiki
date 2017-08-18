@@ -67,7 +67,7 @@ Multiple Async task resources
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Remove-HPOVStandbyComposerNode
+Remove-HPOVStandbyComposerNode
 </pre>
 Remove the Standby Composer node in the default Appliance Connection.
 

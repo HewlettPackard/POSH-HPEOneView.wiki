@@ -114,26 +114,26 @@ Add Storage System Async Task.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Add-HPOVStorageSystem -hostname "3par-array.consoto.com" -username 3paradm -password 3pardata -Async
-PS C:\> Wait-HPOVTaskComplete $task
+$task = Add-HPOVStorageSystem -hostname "3par-array.consoto.com" -username 3paradm -password 3pardata -Async
+Wait-HPOVTaskComplete $task
 
 </pre>
 Add the Storage System using default settings, and let the appliance detect the connected Storage System Ports.  (A supported SAN Manager must first be added, and Managed SANs mapped to the specific FC Network resources.)
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $StorageSystemPorts = @{"1:1:1" = "Fabric A"; "2:1:1" = "Fabric A"; "1:1:2" = "Fabric B"; "2:1:2" = "Fabric B"}
-PS C:\> $StoragePortGroups = @{"1:1:1"= 'PG1';  "2:1:1" = "PG1"; "1:1:2" = "PG2"; "2:1:2" = "PG2"}
-PS C:\> Add-HPOVStorageSystem -hostname "3par-array.consoto.com" -username 3paradm -password 3pardata -Domain VirtaulDomain1 -Ports $StorageSystemPorts -PortGroups $StoragePortGroups | Wait-HPOVTaskComplete
+$StorageSystemPorts = @{"1:1:1" = "Fabric A"; "2:1:1" = "Fabric A"; "1:1:2" = "Fabric B"; "2:1:2" = "Fabric B"}
+$StoragePortGroups = @{"1:1:1"= 'PG1';  "2:1:1" = "PG1"; "1:1:2" = "PG2"; "2:1:2" = "PG2"}
+Add-HPOVStorageSystem -hostname "3par-array.consoto.com" -username 3paradm -password 3pardata -Domain VirtaulDomain1 -Ports $StorageSystemPorts -PortGroups $StoragePortGroups | Wait-HPOVTaskComplete
 </pre>
 Add the Storage System using default settings, and specify the Storage System Ports that will be assigned to the Expected Networks.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $IscsiNetwork = Get-HPOVNetwork -Name "IscsiNetwork" -ErrorAction Stop
-PS C:\> $StoreVirtualAddress = "storevirtual1.domain.com"
-PS C:\> $StorageSystemPSCredential = Get-Credential -Username administrator
-PS C:\> Add-HPOVStorageSystem -Family StoreVirtual -Hostname $StoreVirtualAddress -Credential $StorageSystemPSCredential -VIPS @{ "192.168.191.22" = $IscsiNetwork }</pre>
+$IscsiNetwork = Get-HPOVNetwork -Name "IscsiNetwork" -ErrorAction Stop
+$StoreVirtualAddress = "storevirtual1.domain.com"
+$StorageSystemPSCredential = Get-Credential -Username administrator
+Add-HPOVStorageSystem -Family StoreVirtual -Hostname $StoreVirtualAddress -Credential $StorageSystemPSCredential -VIPS @{ "192.168.191.22" = $IscsiNetwork }</pre>
 Add a StoreVirtual storage system with PSCredential object.
 
 

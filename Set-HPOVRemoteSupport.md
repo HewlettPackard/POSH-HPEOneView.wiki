@@ -13,6 +13,8 @@ Configure Remote Support and authorize appliance.
 <p>
 <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt;[ [-OptimizeOptIn] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [-InsighOnlineUsername] &lt;String&gt; [-InsightOnlinePassword] &lt;SecureString&gt;[ [-OptimizeOptIn] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupport [-Enable] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupport [-Disable] &lt;SwitchParameter&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -43,6 +45,16 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
  -CompanyName &lt;String&gt;<p>
 The company name Remote Support will be authorized for.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Disable &lt;SwitchParameter&gt;<p>
+Use this parameter to disable remote support globally on the appliance.  Use the -Enable parameter to re-enable Remote Support.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Enable &lt;SwitchParameter&gt;<p>
+Use this parameter to enable remote support on an appliance, only if the appliance was previously configured for Remote Support and it was disabled.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -81,21 +93,35 @@ The appliance Remote Support configuration applied.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVRemoteSupport -CompanyName MyCompany
+Set-HPOVRemoteSupport -CompanyName MyCompany
 </pre>
 Configure and register the applinace for Remote Support.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Set-HPOVRemoteSupport -CompanyName MyCompany -InsightOnlineUsername mypassport@domain.local -InsightOnlinePassword (ConvertTo-SecureString -String MyPassword -AsPlainText -Force)
+Set-HPOVRemoteSupport -CompanyName MyCompany -InsightOnlineUsername mypassport@domain.local -InsightOnlinePassword (ConvertTo-SecureString -String MyPassword -AsPlainText -Force)
 </pre>
 Configure and register the applinace for Remote Support, and enable Insight Online portal registration.
+
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+Set-HPOVRemoteSupport -Disable
+</pre>
+Disable Remote Support on the appliance.
+
+
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
+Set-HPOVRemoteSupport -Enable -ApplianceConnection $Appliance2
+</pre>
+Enable Remote Support after it was previously disabled for the specific appliance.
 
 
 
 ### Related Links
 
 * [Get-HPOVRemoteSupport](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupport)
+* [Enable-HPOVRemoteSupport](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVRemoteSupport)
+* [Disable-HPOVRemoteSupport](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVRemoteSupport)
 * [Get-HPOVRemoteSupportContact](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportContact)
 * [New-HPOVRemoteSupportContact](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRemoteSupportContact)
 * [Remove-HPOVRemoteSupportContact](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVRemoteSupportContact)
@@ -107,6 +133,8 @@ Configure and register the applinace for Remote Support, and enable Insight Onli
 * [New-HPOVRemoteSupportPartner](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRemoteSupportPartner)
 * [Get-HPOVRemoteSupportDataCollectionSchedule](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportDataCollectionSchedule)
 * [Set-HPOVRemoteSupportDataCollectionSchedule](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVRemoteSupportDataCollectionSchedule)
+* [Get-HPOVRemoteSupportEntitlementStatus](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportEntitlementStatus)
+* [Update-HPOVRemoteSupportEntitlementStatus](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVRemoteSupportEntitlementStatus)
 
 
 ***

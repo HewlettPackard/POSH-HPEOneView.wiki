@@ -157,42 +157,42 @@ Async task Resource object for monitoring the enclosure import process
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Remove-HPOVServerProfile -profile "Profile6"
-PS C:\> Wait-HPOVTaskComplete $task.uri
+$task = Remove-HPOVServerProfile -profile "Profile6"
+Wait-HPOVTaskComplete $task.uri
                         
 </pre>
 Remove the profile specifed by name. Wait for remove to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $profile = Get-HPOVServerProfile -name "Profile2"
-PS C:\> Remove-HPOVServerProfile $profile -confirm:$false
+$profile = Get-HPOVServerProfile -name "Profile2"
+Remove-HPOVServerProfile $profile -confirm:$false
 </pre>
 Remove the profile specifed by $profile. Disable confirmation prompt.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVServerProfile | Remove-HPOVServerProfile
-Search for all profiles and remove them from appliance.PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -licensingIntent OneView
+Get-HPOVServerProfile | Remove-HPOVServerProfile
+Search for all profiles and remove them from appliance.Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -licensingIntent OneView
 </pre>
 Migration will occur and create a new Enclosure Group and new Logical Interconnect Group based on the enclosure serial number.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -eg "EnclosureGroup1" -licensingIntent OneView
+Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -eg "EnclosureGroup1" -licensingIntent OneView
 </pre>
 Migration will occur and import the target enclosure into an existing Enclosure Group named "EnclosureGroup1"
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -licensingIntent OneView -report -export "c:\VCM-MigrationReports"
+Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -licensingIntent OneView -report -export "c:\VCM-MigrationReports"
 The migration report will be executed and the result saved to the file "c:\VCM-MigrationReports\{enclosureName}_{date}.report". 
 </pre>
 Migration will not be attempted.
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -licensingIntent OneView -VCEMCMS vcemcms.contoso.com -VCEMUser Domain\Adminisrator -VCEMPassword MyPassword
+Invoke-HPOVVcmMigration -OAIPAddress 192.168.19.40 -OAUserName Administrator -OAPassword hpinvent -VCMUserName Administrator -VCMPassword hpinvent -licensingIntent OneView -VCEMCMS vcemcms.contoso.com -VCEMUser Domain\Adminisrator -VCEMPassword MyPassword
 </pre>
 Perform a migration of a VCEM managed enclosure to HP OneView.
 

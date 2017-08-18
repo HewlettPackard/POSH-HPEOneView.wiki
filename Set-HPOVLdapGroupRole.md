@@ -96,15 +96,15 @@ Updated LDAP Group object with new role assignment(s)
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVLdapGroupRole -d Domain1 -GroupName "MY Directory Group1" -roles "Server administrator" -u 'Sarah Peterson'
+Set-HPOVLdapGroupRole -d Domain1 -GroupName "MY Directory Group1" -roles "Server administrator" -u 'Sarah Peterson'
 </pre>
 Add "MY Directory Group1" from Domain1 with Server Administrator role and prompt for password for group validation.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $roles = "Server administrator","Backup administrator"
-PS C:\> $password = convertto-securestring -asplaintext "password123890" -force
-PS C:\> Set-HPOVLdapGroupRole -d Domain1 -GroupName "MY Directory Group1" -roles $roles -u 'Sarah Peterson' -p $password
+$roles = "Server administrator","Backup administrator"
+$password = convertto-securestring -asplaintext "password123890" -force
+Set-HPOVLdapGroupRole -d Domain1 -GroupName "MY Directory Group1" -roles $roles -u 'Sarah Peterson' -p $password
 </pre>
 Set "MY Directory Group1" from Domain1 with Server and Backup administrator roles, and specify password for group validation.
 

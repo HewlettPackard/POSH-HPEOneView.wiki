@@ -59,7 +59,7 @@ Collection of IPv4 Subnet Address Pool Range(s).
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVAddressPoolSubnet
+Get-HPOVAddressPoolSubnet
 Appliance            Network ID   Subnet Mask   Gateway        DNS Server                   Domain Name       Ranges
 ---------            ----------   -----------   -------        ----------                   -----------       ------
 hpov-tot1.domain.com 172.20.0.0   255.255.0.0   172.20.0.1     {10.250.33.12, 10.250.34.80} domain.com        Prod1
@@ -71,7 +71,7 @@ Get the configured IPv4 Address Pools from all appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVAddressPoolSubnet -NetworkId 192.168.20.0
+Get-HPOVAddressPoolSubnet -NetworkId 192.168.20.0
 Appliance            Network ID   Subnet Mask   Gateway        DNS Server                   Domain Name       Ranges
 ---------            ----------   -----------   -------        ----------                   -----------       ------
 hpov-tot1.domain.com 192.168.20.0 255.255.255.0 192.168.20.254 {10.250.33.12, 10.250.34.80} vlan20.domain.lab VLAN20Prod

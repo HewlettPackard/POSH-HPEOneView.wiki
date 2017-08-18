@@ -72,13 +72,13 @@ Multiple Server Hardware types
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $sht = Get-HPOVServerHardwareType
+$sht = Get-HPOVServerHardwareType
 </pre>
 Return all the server hardware types on the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $shtBL460Gen81 = Get-HPOVServerHardwareType -name "BL460 Gen8 1"
+$shtBL460Gen81 = Get-HPOVServerHardwareType -name "BL460 Gen8 1"
 </pre>
 Return the "BL460 Gen8 1" server hardware type on the appliance.
 

@@ -128,19 +128,19 @@ Async task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $li = Get-HPOVLogicalInterconnect Encl1-LI
-PS C:\> $spp = Get-HPOVSppFile "HP Service Pack for ProLiant" 
-PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Stage $li $spp 
-PS C:\> Wait-HPOVTaskComplete $task
-PS C:\> $task = Install-HPOVLogicalInterconnectFirmware Activate $li 
-PS C:\> Wait-HPOVTaskComplete $task
+$li = Get-HPOVLogicalInterconnect Encl1-LI
+$spp = Get-HPOVSppFile "HP Service Pack for ProLiant" 
+$task = Install-HPOVLogicalInterconnectFirmware Stage $li $spp 
+Wait-HPOVTaskComplete $task
+$task = Install-HPOVLogicalInterconnectFirmware Activate $li 
+Wait-HPOVTaskComplete $task
 
 </pre>
 Perform a firmware update of the Encl1-LI Logical Interconnect by first staging the firmware. Then Acitate the firmware using the default OddEven Interconnect Bay order.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLogicalInterconnect Encl1-LI  | Install-HPOVLogicalInterconnectFirmware -method Update -baseline "HP Service Pack for ProLiant" -confirm:$false | Wait-HPOVTaskComplete
+Get-HPOVLogicalInterconnect Encl1-LI  | Install-HPOVLogicalInterconnectFirmware -method Update -baseline "HP Service Pack for ProLiant" -confirm:$false | Wait-HPOVTaskComplete
 </pre>
 Perform a firmware update of the Encl1-LI Logical Interconnect, do not prompt for confirmation, then wait for the task to complete.
 

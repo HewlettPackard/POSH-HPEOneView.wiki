@@ -70,19 +70,19 @@ Multiple Interconnect Type resources or formatted table dispalying basic Interco
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVInterconnectType
+Get-HPOVInterconnectType
 </pre>
 Returns all Interconnect Types available from all connected appliances to standard output.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVInterconnect -name "HP VC FlexFabric 10Gb/24-Port Module"
+Get-HPOVInterconnect -name "HP VC FlexFabric 10Gb/24-Port Module"
 </pre>
 Returns just the 'HP VC FlexFabric 10Gb/24-Port Module' Interconnect Type object to standard output.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVInterconnect -name "571956-B21"
+Get-HPOVInterconnect -name "571956-B21"
 </pre>
 Returns just the partnumber '571956-B21' Interconnect Type object to standard output.
 

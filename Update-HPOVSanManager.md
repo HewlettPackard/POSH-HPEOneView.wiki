@@ -62,13 +62,13 @@ Single or Multiple Resources
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVSanManager -name bna.contoso.com | Update-HPOVSanManager | Wait-HPOVTaskComplete
+Get-HPOVSanManager -name bna.contoso.com | Update-HPOVSanManager | Wait-HPOVTaskComplete
 </pre>
 Refreshes the SAN Manager.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVSanManager | Update-HPOVSanManager | Wait-HPOVTaskComplete
+Get-HPOVSanManager | Update-HPOVSanManager | Wait-HPOVTaskComplete
 </pre>
 Refreshes all SAN Managers on the appliance.
 

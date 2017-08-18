@@ -80,12 +80,12 @@ Collection of Logical Switch Group resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLogicalSwitchGroup</pre>
+Get-HPOVLogicalSwitchGroup</pre>
 Get all logical switch group resources found on the default appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLogicalSwitchGroup -Name "My Logical Switch Group Policy 1"</pre>
+Get-HPOVLogicalSwitchGroup -Name "My Logical Switch Group Policy 1"</pre>
 Get the "My Logical Switch Group Policy 1" resource.
 
 

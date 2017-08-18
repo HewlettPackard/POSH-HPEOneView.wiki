@@ -62,7 +62,7 @@ Multiple SAN Manager resources
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVSanManager
+Get-HPOVSanManager
 Name            Status State   Type                    Version  Managed SANs
 ----            ------ -----   ----                    -------  ------------
 bna1.domain.com OK     Managed Brocade Network Advisor 12.3.4.5 {Fabric_A, Fabric_B}

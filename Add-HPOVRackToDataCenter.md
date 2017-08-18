@@ -81,7 +81,7 @@ Updated DataCenter object with the newly added Rack resource in the contents pro
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $DC = Get-HPOVDataCenter -Name Houston_DC1 -ErrorAction Stop
+$DC = Get-HPOVDataCenter -Name Houston_DC1 -ErrorAction Stop
 $X = 10
 $Y = 12
 Get-HPOVRack -Name MyRack -ErrorAction Stop | Add-HPOVRackToDataCenter -DataCenter $DC -X $X -Y $Y </pre>

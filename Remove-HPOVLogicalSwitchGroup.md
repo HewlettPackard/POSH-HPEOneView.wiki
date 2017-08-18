@@ -73,12 +73,12 @@ Collection of remove Logical Switch async task resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLogicalSwitchGroup | Remove-HPOVLogicalSwitchGroup</pre>
+Get-HPOVLogicalSwitchGroup | Remove-HPOVLogicalSwitchGroup</pre>
 Remove all logical switch group resources found on the default appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLogicalSwitchGroup -Name "My Logical Switch Group Policy 1" | Remove-HPOVLogicalSwitchGroup -confirm:$false</pre>
+Get-HPOVLogicalSwitchGroup -Name "My Logical Switch Group Policy 1" | Remove-HPOVLogicalSwitchGroup -confirm:$false</pre>
 Remove the "My Logical SwitchGroup Policy 1" resource.
 
 

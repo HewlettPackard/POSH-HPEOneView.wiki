@@ -82,7 +82,7 @@ The restore process object.  This is not an Async Task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> New-HPOVRestore "C:\Users\me\Documents\appliance_backup_2013-11-01_110203.bkp"
+New-HPOVRestore "C:\Users\me\Documents\appliance_backup_2013-11-01_110203.bkp"
 </pre>
 Upload a backup file to restore in the appliance.
 

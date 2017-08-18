@@ -78,12 +78,12 @@ Collection of remove Logical Switch async task resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLogicalSwitch | Remove-HPOVLogicalSwitch</pre>
+Get-HPOVLogicalSwitch | Remove-HPOVLogicalSwitch</pre>
 Remove all logical switch resources found on the default appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLogicalSwitch -Name "My Logical Switch 1" | Remove-HPOVLogicalSwitch -confirm:$false</pre>
+Get-HPOVLogicalSwitch -Name "My Logical Switch 1" | Remove-HPOVLogicalSwitch -confirm:$false</pre>
 Remove the "My Logical Switch 1" resource.
 
 

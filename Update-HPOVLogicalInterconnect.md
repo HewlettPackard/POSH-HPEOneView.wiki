@@ -99,27 +99,27 @@ The Cmdlet will return a compare object with the Parent and Child object and set
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Update-HPOVLogicalInterconnect -name Encl1-LI
-PS C:\> Wait-HPOVTaskComplete $task
+$task = Update-HPOVLogicalInterconnect -name Encl1-LI
+Wait-HPOVTaskComplete $task
 		            
 </pre>
 Perform an update of the Encl1-LI Logical Interconnect.  Will be prompted for confirmation.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $task = Update-HPOVLogicalInterconnect -name Encl1-LI -confirm:$false | Wait-HPOVTaskComplete
+$task = Update-HPOVLogicalInterconnect -name Encl1-LI -confirm:$false | Wait-HPOVTaskComplete
 </pre>
 Perform an update of the Encl1-LI Logical Interconnect.  Disable confirmation prompt.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVLogicalInterconnect | Update-HPOVLogicalInterconnect
+Get-HPOVLogicalInterconnect | Update-HPOVLogicalInterconnect
 </pre>
 Search for all Logical Interconnects and update them.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVLogicalInterconnect -Name Encl1-Default VC FF LIG | Update-HPOVLogicalInterconnect -WhatIf
+Get-HPOVLogicalInterconnect -Name Encl1-Default VC FF LIG | Update-HPOVLogicalInterconnect -WhatIf
 What if: Performing the operation "Update Logical Interconnect from Group 'Default VC FF LIG'. WARNING: Depending on the Update, there might be a brief outage." on target "Encl1-Default VC FF LIG".
 
 InputObject                SideIndicator ParentSetting  ChildSetting Parent            Child                   Description

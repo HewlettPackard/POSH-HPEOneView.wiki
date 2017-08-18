@@ -51,7 +51,7 @@ Object resource with the global setting value
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVStorageVolumeTemplatePolicy
+Get-HPOVStorageVolumeTemplatePolicy
 Appliance               Name                          Value
 ---------               ----                          -----
 MyAppliance.domain.com  StorageVolumeTemplateRequired true

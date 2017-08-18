@@ -79,21 +79,21 @@ Removal task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Remove-HPOVStoragePool -storagePool "yellow" | Wait-HPOVTaskComplete $task
+$task = Remove-HPOVStoragePool -storagePool "yellow" | Wait-HPOVTaskComplete $task
 </pre>
 Remove the storage pool specifed by name.  Wait for remove to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $pool = Get-HPOVStoragePool -name "yellow"
-PS C:\> Remove-HPOVStoragePool -storagePool $pool -confirm:$false
+$pool = Get-HPOVStoragePool -name "yellow"
+Remove-HPOVStoragePool -storagePool $pool -confirm:$false
 
 </pre>
 Remove the network specifed by $pool, and do not prompt for confirmation.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVStoragePool | Remove-HPOVStoragePool
+Get-HPOVStoragePool | Remove-HPOVStoragePool
 </pre>
 Search for all storage pools and remove them from appliance.
 

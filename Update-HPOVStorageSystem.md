@@ -65,13 +65,13 @@ Multiple Update Storage System async task objects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVStorageSystem | Update-HPOVStorageSystem
+Get-HPOVStorageSystem | Update-HPOVStorageSystem
 </pre>
 Get all managed Storage Systems and refresh them.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVStorageSystem -Name MyStorageSystem | Update-HPOVStorageSystem
+Get-HPOVStorageSystem -Name MyStorageSystem | Update-HPOVStorageSystem
 </pre>
 Get the "MyStorageSystem" managed Storage Systems and refresh it.
 

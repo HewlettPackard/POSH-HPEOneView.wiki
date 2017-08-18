@@ -147,19 +147,19 @@ Multiple Resources
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVManagedSan Fabric_A -ZoningPolicy SingleInitiatorAllTargets
+Set-HPOVManagedSan Fabric_A -ZoningPolicy SingleInitiatorAllTargets
 </pre>
 Enable Automated SAN Zoning for 'Fabric_A'
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Set-HPOVManagedSan Fabric_A -ZoningPolicy NoZoning
+Set-HPOVManagedSan Fabric_A -ZoningPolicy NoZoning
 </pre>
 Disable Automated SAN Zoning for 'Fabric_A'
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVManagedSan | Set-HPOVManagedSan -ZoningPolicy SingleInitiatorAllTargets
+Get-HPOVManagedSan | Set-HPOVManagedSan -ZoningPolicy SingleInitiatorAllTargets
 </pre>
 Enable Automated SAN Zoning for all managed SAN Fabrics
 

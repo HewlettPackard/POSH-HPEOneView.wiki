@@ -90,13 +90,13 @@ The matching index entries
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Search-HPOVIndex "Profile1"
+Search-HPOVIndex "Profile1"
 </pre>
 Return all the index entries which include this string.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Search-HPOVIndex -categroy uplink-sets
+Search-HPOVIndex -categroy uplink-sets
 </pre>
 Search for all Uplink Set resources.
 

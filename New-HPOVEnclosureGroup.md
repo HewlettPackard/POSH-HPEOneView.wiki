@@ -108,29 +108,29 @@ An Enclosure Group can reference multiple Logical Interconnect Groups, once per 
 
 To specify a specific C-Class Logical Interconnect Group(s) for one or more Interconnect Bays, use a Hashtable, with the Bay ID as the Key, and Logical Interconnect Group Name, URI or Object as the Value.  Example:
 
-PS C:\> $LogicalInterConnectGroupMapping = @{ 1 = "MyLIg1"; 2 = "MyLig1"; 5 = "OtherLIG"; 6 = "OtherLIG"}
+$LogicalInterConnectGroupMapping = @{ 1 = "MyLIg1"; 2 = "MyLig1"; 5 = "OtherLIG"; 6 = "OtherLIG"}
 
-PS C:\> $MyLig1 = Get-HPOVLogicalInterconnectGroup -Name MyLig1
-PS C:\> $OtherLIG = Get-HPOVLogicalInterconnectGroup OtherLIG
-PS C:\> $LogicalInterConnectGroupMapping = @{ 1 = $MyLig1; 2 = $MyLig1; 5 = $OtherLIG; 6 = $OtherLIG"
+$MyLig1 = Get-HPOVLogicalInterconnectGroup -Name MyLig1
+$OtherLIG = Get-HPOVLogicalInterconnectGroup OtherLIG
+$LogicalInterConnectGroupMapping = @{ 1 = $MyLig1; 2 = $MyLig1; 5 = $OtherLIG; 6 = $OtherLIG"
 
 When attempting to define a Syenrgy-based Enclosure Group, either an Array or Hashtable is allowed.  If an Array of Logical Interconnect Groups are provided, the Cmdlet will determine the Interconnect placement automatically. Example:
 
-PS C:\> $MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
-PS C:\> $LogicalInterConnectGroupMapping = $MySynergyLig1
+$MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
+$LogicalInterConnectGroupMapping = $MySynergyLig1
 #or
-PS C:\>$MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
-PS C:\>$MySynergyLig2 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig2
-PS C:\> $LogicalInterConnectGroupMapping = $MySynergyLig1,$MySynergyLig2
+$MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
+$MySynergyLig2 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig2
+$LogicalInterConnectGroupMapping = $MySynergyLig1,$MySynergyLig2
 
 
 Do know that SAS and VC FC LIGs are bound to a single frame, and will not reference other Frames if FrameCount is greater than 1.
 
 Use a Hashtable to bind specific LIGs to specific Frames.  The Interconnect placement will be determined automatically based on either the Hashtable Key name "Frame#" (where # is the numerical value of the Frame) or Enclosure Index value (depending if a SAS or Synergy VC FC LIG).  Example:
 
-PS C:\>$3FrameVCLIG = Get-HPOVLogicalInterconnectGroup -Name "My MultiFrame Synergy LIG 1"
-PS C:\>$SasLIG = Get-HPOVLogicalInterconnectGroup -Name "My Synergy Sas LIG 1"
-PS C:\>$LogicalInterconnectGroupMapping = @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG }
+$3FrameVCLIG = Get-HPOVLogicalInterconnectGroup -Name "My MultiFrame Synergy LIG 1"
+$SasLIG = Get-HPOVLogicalInterconnectGroup -Name "My Synergy Sas LIG 1"
+$LogicalInterconnectGroupMapping = @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG }
 
 <table><tbody><tr><td>Aliases</td><td>logicalInterconnectGroupUri, logicalInterconnectGroup</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -185,63 +185,63 @@ The newly created enclosure group resource
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $mylig = Get-HPOVLogicalInterconnectGroup -name "myLogicalInterconnectGroup"
-PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -logicalInterConnectGroup $mylig
+$mylig = Get-HPOVLogicalInterconnectGroup -name "myLogicalInterconnectGroup"
+New-HPOVEnclosureGroup -name "MyGroup" -logicalInterConnectGroup $mylig
 
 </pre>
 Get the "myLogicalInterconnectGroup" object and pass it to create the "MyGroup" Enclosure Group.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $Prodlig = Get-HPOVLogicalInterconnectGroup -name "Production LIG"
-PS C:\> $DMZlig = Get-HPOVLogicalInterconnectGroup -name "DMZ LIG"
-PS C:\> $ConfigurationScript = '#Configure Insight Remote Support CentralConnect
+$Prodlig = Get-HPOVLogicalInterconnectGroup -name "Production LIG"
+$DMZlig = Get-HPOVLogicalInterconnectGroup -name "DMZ LIG"
+$ConfigurationScript = '#Configure Insight Remote Support CentralConnect
 >>  ENABLE REMOTE_SUPPORT IRS 80.80.1.14 7906'
-PS C:\> New-HPOVEnclosureGroup -name "Production Enclosure Group 1" -LogicalInterconnectGroupMapping @{1 = $Prodlig; 2 = $Prodlig; 5 = $DMZlig; 6 = $DMZlig} -ConfigurationScript $ConfigurationScript
+New-HPOVEnclosureGroup -name "Production Enclosure Group 1" -LogicalInterconnectGroupMapping @{1 = $Prodlig; 2 = $Prodlig; 5 = $DMZlig; 6 = $DMZlig} -ConfigurationScript $ConfigurationScript
 
 </pre>
 Get two different Logical Interconnect Groups, define an OA Configuration Script, then assign the LIGs to the specific Interconnect Bays for appliance 'MyAppliance1.domain.com'.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -DiscoverFromEnclosure -OAAddress MyOAIP.domain.com -Username Administrator -Password MyPassword
+New-HPOVEnclosureGroup -name "MyGroup" -DiscoverFromEnclosure -OAAddress MyOAIP.domain.com -Username Administrator -Password MyPassword
 </pre>
 Connect to the provided Onboard Administrator, detect the Interconnect Bay population to then create both a Logical Interconnect Group and associate it with the Enclosure Group being requested.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> New-HPOVEnclosureGroup -name "MyGroup" -DiscoverFromEnclosure -OAAddress MyOAIP.domain.com -Username Administrator -Password MyPassword -LigPrefix 'My LIG Policy'
+New-HPOVEnclosureGroup -name "MyGroup" -DiscoverFromEnclosure -OAAddress MyOAIP.domain.com -Username Administrator -Password MyPassword -LigPrefix 'My LIG Policy'
 </pre>
 Connect to the provided Onboard Administrator, detect the Interconnect Bay population to then create both a Logical Interconnect Group ('My LIG Policy') and associate it with the Enclosure Group being requested.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> $MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
-PS C:\> New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping $MySynergyLig1 -EnclosureCount 3 -IPv4AddressType DHCP
+$MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
+New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping $MySynergyLig1 -EnclosureCount 3 -IPv4AddressType DHCP
 </pre>
 Create a 3-Frame Synergy Enclosure Group using a single Logical Interconnect Group.
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> $MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
-PS C:\> New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG } -EnclosureCount 3 -IPv4AddressType DHCP
+$MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
+New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG } -EnclosureCount 3 -IPv4AddressType DHCP
 </pre>
 Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Groups specific to each Frame.
 
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
-PS C:\> $AddressPool = Get-HPOVAddressPoolSubnet -NetworkId '10.140.51.0' -ErrorAction Stop | Get-HPOVAddressPoolRange
-PS C:\> $MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
-PS C:\> New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG } -EnclosureCount 3 -IPv4AddressType AddressPool -AddressPool $AddressPool -DeploymentNetworkType Internal
+$AddressPool = Get-HPOVAddressPoolSubnet -NetworkId '10.140.51.0' -ErrorAction Stop | Get-HPOVAddressPoolRange
+$MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
+New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG } -EnclosureCount 3 -IPv4AddressType AddressPool -AddressPool $AddressPool -DeploymentNetworkType Internal
 </pre>
 Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Groups specific to each Frame, with ImageStreamer support using a LIG with an ImageStreamer Uplink Set (aka Internal)..
 
 
  <pre> -------------------------- EXAMPLE 8 --------------------------<p>
-PS C:\> $AddressPool = Get-HPOVAddressPoolSubnet -NetworkId '10.140.51.0' -ErrorAction Stop | Get-HPOVAddressPoolRange
-PS C:\> $DeploymentNetwork = Get-HPOVNetwork -Name 'Deployment Network' -ErrorAction Stop
-PS C:\> $MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
-PS C:\> New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG } -EnclosureCount 3 -IPv4AddressType AddressPool -AddressPool $AddressPool -DeploymentNetworkType External -DeploymentNetwork $DeploymentNetwork
+$AddressPool = Get-HPOVAddressPoolSubnet -NetworkId '10.140.51.0' -ErrorAction Stop | Get-HPOVAddressPoolRange
+$DeploymentNetwork = Get-HPOVNetwork -Name 'Deployment Network' -ErrorAction Stop
+$MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
+New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG } -EnclosureCount 3 -IPv4AddressType AddressPool -AddressPool $AddressPool -DeploymentNetworkType External -DeploymentNetwork $DeploymentNetwork
 </pre>
 Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Groups specific to each Frame, with ImageStreamer support using a LIG without an ImageStreamer Uplink Set and specifying which Ethernet Network object is the deployment network (aka External).
 

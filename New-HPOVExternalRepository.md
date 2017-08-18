@@ -104,7 +104,7 @@ Multiple async task resource objects.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Params = @{
+$Params = @{
 
 	Name        = 'MyRepoName';
 	Hostname    = 'webserver.domain.local';
@@ -113,13 +113,13 @@ PS C:\> $Params = @{
 	Certificate = (Get-Content -Path C:\Directory\Base64.cer -Raw)
 
 }
-PS C:\> New-HPOVExternalRepository @Params
+New-HPOVExternalRepository @Params
 </pre>
 Create an external repository using a PSCredential object.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> New-HPOVExternalRepository -Name MyRepoName -Hostname webserver.domain.local -Directory OneViewRepo -Http
+New-HPOVExternalRepository -Name MyRepoName -Hostname webserver.domain.local -Directory OneViewRepo -Http
 </pre>
 Configure an external repository using anonymous authentication, and HTTP protocol.
 

@@ -50,7 +50,7 @@ Returns SMTP Email Configurtion object from the specified appliance(s).
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVSMTPConfig
+Get-HPOVSMTPConfig
 </pre>
 Get SMTP Email Alert configuration from the default appliance connection.
 

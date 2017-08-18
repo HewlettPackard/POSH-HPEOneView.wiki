@@ -70,15 +70,15 @@ Generated error message
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Connect-HPOVMgmt appliance.contoso.com Administrator P@ssw0rd
-PS C:\> Restart-HPOVAppliance
+Connect-HPOVMgmt appliance.contoso.com Administrator P@ssw0rd
+Restart-HPOVAppliance
 
 </pre>
 Restart the appliance
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Restart-HPOVAppliance -confirm:$false
+Restart-HPOVAppliance -confirm:$false
 </pre>
 Restart all connected appliances without confirmation.
 

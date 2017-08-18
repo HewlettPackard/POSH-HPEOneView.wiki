@@ -85,19 +85,19 @@ Multiple SPP resource objects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $sppCollection = Get-HPOVBaseline
+$sppCollection = Get-HPOVBaseline
 </pre>
 Retrieves all SPP objects from the appliance and stores them in the sppCollection object
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $sppObject = Get-HPOVBaseline -Filename SPP2012060B.2012_0525.1.iso
+$sppObject = Get-HPOVBaseline -Filename SPP2012060B.2012_0525.1.iso
 </pre>
 Retrieves an SPP object with the filename SPP2012060B.2012_0525.1.iso
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $sppObject = Get-HPOVBaseline -SppName "HP Service Pack for ProLiant"
+$sppObject = Get-HPOVBaseline -SppName "HP Service Pack for ProLiant"
 </pre>
 Retrieves an SPP object with the SPP Name 'HP Service Pack for ProLiant'
 

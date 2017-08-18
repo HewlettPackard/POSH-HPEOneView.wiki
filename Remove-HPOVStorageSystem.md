@@ -75,7 +75,7 @@ Async Task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Remove-HPOVStorageSystem HP3PAR_2
+Remove-HPOVStorageSystem HP3PAR_2
 </pre>
 Remove 'HP3PAR_2' storage system from the appliance.
 

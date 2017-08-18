@@ -71,31 +71,31 @@ Profile Create async task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Copy-HPOVServerProfile -SourceName "Profile 1"
+Copy-HPOVServerProfile -SourceName "Profile 1"
 </pre>
 Copy "Profile 1" to a new Server Profile that is unassigned and named "Copy of Profile 1".
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Copy-HPOVServerProfile -SourceName "Profile 1" -DestinationName "Profile 2"
+Copy-HPOVServerProfile -SourceName "Profile 1" -DestinationName "Profile 2"
 </pre>
 Copy "Profile 1" to a new Server Profile that is unassigned and named "Profile 2".
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Copy-HPOVServerProfile -SourceName "Profile 1" -DestinationName "Profile 2" -assign "Encl1, Bay 9"
+Copy-HPOVServerProfile -SourceName "Profile 1" -DestinationName "Profile 2" -assign "Encl1, Bay 9"
 </pre>
 Copy "Profile 1" to a new Server Profile that is assigned to "Encl1, Bay 9" named "Profile 2".
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -Name "Profile 1" | Copy-HPOVServerProfile
+Get-HPOVServerProfile -Name "Profile 1" | Copy-HPOVServerProfile
 </pre>
 Use the Get-HPOVServerProfile CMDLET and pipe to Copy-HPOVServerProfile, where the copied profile name will be "Copy of Profile 1" and unassigned.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> 11..16 | % { Copy-HPOVServerProfile -SourceName "Profile Template" -DestinationName "Profile $_" -Assign "Encl1, bay $_" }
+11..16 | % { Copy-HPOVServerProfile -SourceName "Profile Template" -DestinationName "Profile $_" -Assign "Encl1, bay $_" }
 </pre>
 Copy 5 Server Profiles from "Profile Template" that will be assigned to bays 11 - 16 of Encl1.
 

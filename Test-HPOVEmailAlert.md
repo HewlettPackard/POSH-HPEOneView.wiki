@@ -64,13 +64,13 @@ If successful, returns an object with the test message details.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Test-HPOVEmailAlert -Recipients user1@contoso.com
+Test-HPOVEmailAlert -Recipients user1@contoso.com
 </pre>
 Generate a test email message to 'user1@contoso.com'.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Test-HPOVEmailAlert -Recipients user1@contoso.com.,user2@contoso.com -Subject "This is a test email message." 
+Test-HPOVEmailAlert -Recipients user1@contoso.com.,user2@contoso.com -Subject "This is a test email message." 
 </pre>
 Generate a test email message to multiple recipients with a custom subject.
 

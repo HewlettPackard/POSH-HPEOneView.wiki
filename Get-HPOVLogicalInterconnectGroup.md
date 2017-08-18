@@ -83,27 +83,27 @@ A Logical Interconnect Group or collection of Logical Interconnect Groups
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLogicalInterconnectGroup
+Get-HPOVLogicalInterconnectGroup
 </pre>
 Returns all Logical Interconnect Groups defined on the appliance to standard output.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLogicalInterconnectGroup -Name "Production"
+Get-HPOVLogicalInterconnectGroup -Name "Production"
 </pre>
 Returns just the Production Logical Interconnect Group object to standard output.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $myLigs = Get-HPOVLogicalInterconnectGroup
+$myLigs = Get-HPOVLogicalInterconnectGroup
 </pre>
 Returns the Get-HPOVLogicalInterconnectGroup query and stores it in the object $myLigs
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> $LigName = 'VC FF Virt Prod'
-PS C:\> $CreatedLig = New-HPOVLogicalInterconnectGroup -Name $LigName -bays @{1 = "FlexFabric";2 = "FlexFabric"} -EnableIgmpSnooping $True -InternalNetworks 'VMMigration Network' | Wait-HPOVTaskComplete | Get-HPOVLogicalInterconnectGroup
-PS C:\> $CreatedLig
+$LigName = 'VC FF Virt Prod'
+$CreatedLig = New-HPOVLogicalInterconnectGroup -Name $LigName -bays @{1 = "FlexFabric";2 = "FlexFabric"} -EnableIgmpSnooping $True -InternalNetworks 'VMMigration Network' | Wait-HPOVTaskComplete | Get-HPOVLogicalInterconnectGroup
+$CreatedLig
 
 Name            Enclosure Groups
 ----            ----------------
@@ -114,7 +114,7 @@ Create a new Logical Interconnect Group resource, wait for the task to complete,
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> Get-HPOVLogicalInterconnectGroup -exportFile "c:\myApplianceConfig\LogicaICGs.json"
+Get-HPOVLogicalInterconnectGroup -exportFile "c:\myApplianceConfig\LogicaICGs.json"
 </pre>
 Returns the Get-HPOVLogicalInterconnectGroup query results to the file c:\myApplianceConfig\LogicaICGs.json
 

@@ -12,8 +12,8 @@ Create a Server Profile Template
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-ManageConnections] &lt;Boolean&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-SANStorage] &lt;SwitchParameter&gt;][ [-HostOStype] &lt;String&gt;][ [-StorageVolume] &lt;Object&gt;][ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-ManageConnections] &lt;Boolean&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-EvenPathDisabled] &lt;SwitchParameter&gt;][ [-OddPathDisabled] &lt;SwitchParameter&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-ManageConnections] &lt;Boolean&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-OSDeploymentPlan] &lt;Object&gt;] [-OSDeploymentPlanAttributes] &lt;&gt;[ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-SANStorage] &lt;SwitchParameter&gt;][ [-HostOStype] &lt;String&gt;][ [-StorageVolume] &lt;Object&gt;][ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-ManageConnections] &lt;Boolean&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-OSDeploymentPlan] &lt;Object&gt;] [-OSDeploymentPlanAttributes] &lt;&gt;[ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-EvenPathDisabled] &lt;SwitchParameter&gt;][ [-OddPathDisabled] &lt;SwitchParameter&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -287,6 +287,16 @@ The name of the server profile resource to be created.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
+ -OSDeploymentPlan &lt;Object&gt;<p>
+The HPE Synergy Image Streamer OS deployment plan from Get-HPOVOSDeploymentPlan.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -OSDeploymentPlanAttributes &lt;&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td></td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
  -OddPathDisabled &lt;SwitchParameter&gt;<p>
 Aliases [-odd]
 
@@ -389,12 +399,12 @@ If successful returns a task resource which may be polled to follow the progress
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Name = "HP ProLiant BL460 Gen9 Profile Template"
-PS C:\> $con1 = Get-HPOVNetwork "Net 41-A"  | New-HPOVServerProfileConnection -connectionId 1
-PS C:\> $con2 = Get-HPOVNetwork "Net 41-B"  | New-HPOVServerProfileConnection -connectionId 2
-PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen9 1"
-PS C:\> $eg = Get-HPOVEnclosureGroup "Default EG1"
-PS C:\> $params = @{
+$Name = "HP ProLiant BL460 Gen9 Profile Template"
+$con1 = Get-HPOVNetwork "Net 41-A"  | New-HPOVServerProfileConnection -connectionId 1
+$con2 = Get-HPOVNetwork "Net 41-B"  | New-HPOVServerProfileConnection -connectionId 2
+$bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen9 1"
+$eg = Get-HPOVEnclosureGroup "Default EG1"
+$params = @{
 >>    name                = $Name;
 >>    serverHardwareType  = $bl460SHT;
 >>    enclosureGroup      = $eg;
@@ -404,53 +414,53 @@ PS C:\> $params = @{
 >>    ApplianceConnection = 'MyAppliance1.domain.com'
 >>}
 >>
-PS C:\> New-HPOVServerProfileTemplate @params | Wait-HPOVTaskComplete
+New-HPOVServerProfileTemplate @params | Wait-HPOVTaskComplete
 </pre>
 Create a BL Gen8 Server Profile template, and pipe to Wait-HPOVTaskComplete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $net41 = Get-HPOVNetwork "Net-41"
-PS C:\> $con41 = New-HPOVServerProfileConnection -network $net41 -connectionType Ethernet -connectionId 1
-PS C:\> $net42 = Get-HPOVNetwork "Net-42"
-PS C:\> $con42 = New-HPOVServerProfileConnection -network $net42 -connectionType Ethernet -connectionId 2
-PS C:\> $conList = @($con41, $con42)
-PS C:\> $task = New-HPOVServerProfileTemplate -name $Name -serverHardwareType "bl460c Gen8 1" -enclosureGroup "Production Encl Grp1" -connections $conList  | Wait-HPOVTaskComplete
+$net41 = Get-HPOVNetwork "Net-41"
+$con41 = New-HPOVServerProfileConnection -network $net41 -connectionType Ethernet -connectionId 1
+$net42 = Get-HPOVNetwork "Net-42"
+$con42 = New-HPOVServerProfileConnection -network $net42 -connectionType Ethernet -connectionId 2
+$conList = @($con41, $con42)
+$task = New-HPOVServerProfileTemplate -name $Name -serverHardwareType "bl460c Gen8 1" -enclosureGroup "Production Encl Grp1" -connections $conList  | Wait-HPOVTaskComplete
 </pre>
 Create a server profile template which includes networks 'Net-41' and 'Net-42'.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $profileName = 'Hypervisor Cluster Node Template v1.0'
-PS C:\> $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen9 1"
-PS C:\> $enclosuregroup = Get-HPOVEnclosureGroup "Production EG1"
-PS C:\> $con1 = Get-HPOVNetwork "Net 41-a"  | New-HPOVServerProfileConnection -id 1
-PS C:\> $con2 = Get-HPOVNetwork "Net 41-b"  | New-HPOVServerProfileConnection -id 2
-PS C:\> $con3 = Get-HPOVNetworkSet "Prod Networks A"  | New-HPOVServerProfileConnection -id 3
-PS C:\> $con4 = Get-HPOVNetworkSet "Prod Networks A"  | New-HPOVServerProfileConnection -id 4
-PS C:\> $con5 = Get-HPOVNetwork "fabric a"  | New-HPOVServerProfileConnection -id 5 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
-PS C:\> $con6 = Get-HPOVNetwork "fabric b"  | New-HPOVServerProfileConnection -id 6 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
-PS C:\> $conList = $con1, $con2, $con3, $con4, $con5, $con6
-PS C:\> $task = New-HPOVServerProfileTemplate -name $profileName -connections $conList -sht $bl460SHT -eg $enclosuregroup -ManageBoot | Wait-HPOVTaskComplete
+$profileName = 'Hypervisor Cluster Node Template v1.0'
+$bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen9 1"
+$enclosuregroup = Get-HPOVEnclosureGroup "Production EG1"
+$con1 = Get-HPOVNetwork "Net 41-a"  | New-HPOVServerProfileConnection -id 1
+$con2 = Get-HPOVNetwork "Net 41-b"  | New-HPOVServerProfileConnection -id 2
+$con3 = Get-HPOVNetworkSet "Prod Networks A"  | New-HPOVServerProfileConnection -id 3
+$con4 = Get-HPOVNetworkSet "Prod Networks A"  | New-HPOVServerProfileConnection -id 4
+$con5 = Get-HPOVNetwork "fabric a"  | New-HPOVServerProfileConnection -id 5 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
+$con6 = Get-HPOVNetwork "fabric b"  | New-HPOVServerProfileConnection -id 6 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
+$conList = $con1, $con2, $con3, $con4, $con5, $con6
+$task = New-HPOVServerProfileTemplate -name $profileName -connections $conList -sht $bl460SHT -eg $enclosuregroup -ManageBoot | Wait-HPOVTaskComplete
 </pre>
 Create a new Server Profile template with 6 Connections, 4 Ethernet (including Network Sets) and 2 Fibre Channel (with BfS configured).
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> $profileName = 'SQL DB Cluster Node Template v1.0'
-PS C:\> $bl660SHT = Get-HPOVServerHardwareTypes -name "BL660c Gen9 1"
-PS C:\> #display the BL660 Gen9 BIOS Settings
-PS C:\> $bl660SHT.biosSettings
-PS C:\> #Set HP Power Profile (ID 210) to Maximum Performance and HP Power Regulator (ID 140) to HP Static High Performance Mode.
-PS C:\> $bl660bios = @(@{id=210;value=3},@{id=140;value=3})
-PS C:\> $enclosuregroup = Get-HPOVEnclosureGroup "Production EG1"
-PS C:\> $con1 = Get-HPOVNetwork "Net 41-A" | New-HPOVServerProfileConnection -connectionId 1
-PS C:\> $con2 = Get-HPOVNetwork "Net 41-B" | New-HPOVServerProfileConnection -connectionId 2
-PS C:\> $con3 = Get-HPOVNetwork "fabric a"  | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
-PS C:\> $con4 = Get-HPOVNetwork "fabric b"  | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
-PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'My Local Disk' -RAID RAID1 -NumberofDrives 2 -DiskType SasSsd 
-PS C:\> $volume1 = Get-HPOVStorageVolume SharedVolume1  | New-HPOVServerProfileAttachVolume
-PS C:\> $params = @{
+$profileName = 'SQL DB Cluster Node Template v1.0'
+$bl660SHT = Get-HPOVServerHardwareTypes -name "BL660c Gen9 1"
+#display the BL660 Gen9 BIOS Settings
+$bl660SHT.biosSettings
+#Set HP Power Profile (ID 210) to Maximum Performance and HP Power Regulator (ID 140) to HP Static High Performance Mode.
+$bl660bios = @(@{id=210;value=3},@{id=140;value=3})
+$enclosuregroup = Get-HPOVEnclosureGroup "Production EG1"
+$con1 = Get-HPOVNetwork "Net 41-A" | New-HPOVServerProfileConnection -connectionId 1
+$con2 = Get-HPOVNetwork "Net 41-B" | New-HPOVServerProfileConnection -connectionId 2
+$con3 = Get-HPOVNetwork "fabric a"  | New-HPOVServerProfileConnection -id 3 -type FibreChannel -bootable -priority Primary -arrayWWPn "21:11:00:02:AC:00:72:03" -LUN 0
+$con4 = Get-HPOVNetwork "fabric b"  | New-HPOVServerProfileConnection -id 4 -type FibreChannel -bootable -priority Secondary -arrayWWPn "22:12:00:02:AC:00:72:03" -LUN 0
+$LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'My Local Disk' -RAID RAID1 -NumberofDrives 2 -DiskType SasSsd 
+$volume1 = Get-HPOVStorageVolume SharedVolume1  | New-HPOVServerProfileAttachVolume
+$params = @{
 >>    name                = $profileName;
 >>    connections         = $con1, $con2, $con3, $con4;
 >>    bios                = $true;
@@ -467,7 +477,7 @@ PS C:\> $params = @{
 >>    StorageVolume       = $volume1;
 }
 >>    
-PS C:\> New-HPOVServerProfileTemplate @params | Wait-HPOVTaskComplete
+New-HPOVServerProfileTemplate @params | Wait-HPOVTaskComplete
 </pre>
 Create a BL Gen9 UEFI Server Profile template with Ethernet and FC connections, local storage, SAN Storage and BIOS Settings, then pipe to Wait-HPOVTaskComplete.
 

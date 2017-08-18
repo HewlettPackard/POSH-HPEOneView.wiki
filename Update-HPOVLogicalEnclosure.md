@@ -107,25 +107,25 @@ Async task Resource object for monitoring the enclosure import process
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLogicalEnclosure | Update-HPOVLogicalEnclosure -Refresh
+Get-HPOVLogicalEnclosure | Update-HPOVLogicalEnclosure -Refresh
 </pre>
 Refresh all available Logical Enclosures, for the default connected session.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLogicalEnclosure -ApplianceConnect $ConnectedSessions | Update-HPOVLogicalEnclosure -Update
+Get-HPOVLogicalEnclosure -ApplianceConnect $ConnectedSessions | Update-HPOVLogicalEnclosure -Update
 </pre>
 Refresh all available Logical Enclosures, for the all connected sessions.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVLogicalEnclosure -Name LogicalEnclosure1 | Update-HPOVLogicalEnclosure -Refresh
+Get-HPOVLogicalEnclosure -Name LogicalEnclosure1 | Update-HPOVLogicalEnclosure -Refresh
 </pre>
 Refresh 'LogicalEnclosure1' Logical Enclosure.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVLogicalEnclosure -Name Encl1 | Update-HPOVLogicalEnclosure -Update -WhatIf
+Get-HPOVLogicalEnclosure -Name Encl1 | Update-HPOVLogicalEnclosure -Update -WhatIf
 What if: Performing the operation "Update Logical Enclosure configuration. WARNING: Depending on this action, there might be a brief outage." on target "Encl1".
 
 InputObject                SideIndicator ParentSetting  ChildSetting Parent            Child                   Description

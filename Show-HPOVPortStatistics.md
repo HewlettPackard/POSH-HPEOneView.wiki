@@ -68,7 +68,7 @@ Collection of multiple Interconnect Port statistics
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1" -port X1
+Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1" -port X1
 Port Type: Ethernet
 
 Name Rx Kb/s      Tx Kb/s      Rx Packets  Tx Packets  Rx Non-Unicast PPS Tx Non-Unicast PPS
@@ -80,7 +80,7 @@ Displays the interface throughput statistics for X1 in a Format-Table display.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1" -port X1 | FL
+Show-HPOVPortStatistics -interconnect "Encl1, Interconnect 1" -port X1 | FL
 Port Type: Ethernet
 
 
@@ -100,13 +100,13 @@ Displays the interface error statistics for X1 in a Format-List display.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> (Get-HPOVInterconnect 'Encl1, Interconnect 1').ports | ? name -eq X1 | Show-HPOVPortStatistics
+(Get-HPOVInterconnect 'Encl1, Interconnect 1').ports | ? name -eq X1 | Show-HPOVPortStatistics
 </pre>
 Pipe an Interconnect Port object to Show-HPOVPortStatistics and show the interface throughput statistics.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Show-HPOVPortStatistics -interconnect 'Encl1, Interconnect 1'
+Show-HPOVPortStatistics -interconnect 'Encl1, Interconnect 1'
 Port Type: Ethernet
 
 Name Rx Kb/s      Tx Kb/s       Rx Packets  Tx Packets   Rx Non-Unicast PPS Tx Non-Unicast PPS
@@ -149,8 +149,8 @@ Display all available ports of the provided Interconnect, using the Interconnect
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> $Interconnect = Get-HPOVInterconnect "Encl1, Interconnect 1"
-PS C:\> Show-HPOVPortStatistics $Interconnect
+$Interconnect = Get-HPOVInterconnect "Encl1, Interconnect 1"
+Show-HPOVPortStatistics $Interconnect
 
 </pre>
 Display all available ports of the provided Interconnect, using an Interconnect PowerShell object.

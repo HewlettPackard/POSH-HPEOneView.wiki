@@ -69,13 +69,13 @@ Multiple Async task resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Enable-HPOVComposerHANode
+Enable-HPOVComposerHANode
 </pre>
 Transition the Standby Composer node in the default Appliance Connection.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Enable-HPOVComposerHANode
+Enable-HPOVComposerHANode
 </pre>
 Transition the Standby Composer node in the specific Appliance Connection.
 

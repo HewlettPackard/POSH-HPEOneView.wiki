@@ -110,7 +110,7 @@ Async create task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVStorageVolume ProdVol1 | Set-HPOVStorageVolume  -Size 160
+Get-HPOVStorageVolume ProdVol1 | Set-HPOVStorageVolume  -Size 160
 </pre>
 Update 'ProdVol1' volume size to 160GB.
 

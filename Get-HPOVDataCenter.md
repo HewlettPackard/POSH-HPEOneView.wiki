@@ -60,17 +60,17 @@ A DataCenter resource object.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVDataCenter</pre>
+Get-HPOVDataCenter</pre>
 Retrieve all defined DataCenters on the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVDataCenter -Name DC*</pre>
+Get-HPOVDataCenter -Name DC*</pre>
 Locate all DataCenter objects that begin with 'DC'.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVDataCenter | Select -ExpandProperty RemoteSupportLocation</pre>
+Get-HPOVDataCenter | Select -ExpandProperty RemoteSupportLocation</pre>
 Retrieve the Remote Support Location property from the found DataCenter resource objects.
 
 

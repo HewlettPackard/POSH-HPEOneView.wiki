@@ -78,13 +78,13 @@ Collection of Logical Switch resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLogicalSwitch
+Get-HPOVLogicalSwitch
 </pre>
 Retrieve all Logical Switch resources from the default appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLogicalSwitch -Name MyLogicalSwitch1
+Get-HPOVLogicalSwitch -Name MyLogicalSwitch1
 </pre>
 Retrieve the specified MyLogicalSwitch1 resource from the default appliance connection.
 

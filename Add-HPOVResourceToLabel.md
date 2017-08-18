@@ -63,9 +63,9 @@ The created or modified Label resource.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Resources = Get-HPOVNetwork -Name Finance* -ErrorAction Stop
-PS C:\> $Resources += Get-HPOVServerHardware -Name Finance*
-PS C:\> Add-HPOVResourceToLabel -Name Finance -InputObject $Resources</pre>
+$Resources = Get-HPOVNetwork -Name Finance* -ErrorAction Stop
+$Resources += Get-HPOVServerHardware -Name Finance*
+Add-HPOVResourceToLabel -Name Finance -InputObject $Resources</pre>
 Collect various resources for Finance, creating a new label called 'Finance'.
 
 

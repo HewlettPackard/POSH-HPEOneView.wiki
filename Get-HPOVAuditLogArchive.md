@@ -51,7 +51,7 @@ _**The generated audit log File**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVAuditLogArchive c:\temp
+Get-HPOVAuditLogArchive c:\temp
 </pre>
 Save the Appliance audit log archive to C:\Temp
 

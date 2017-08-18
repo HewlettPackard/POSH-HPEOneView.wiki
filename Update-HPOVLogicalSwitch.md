@@ -73,12 +73,12 @@ Collection of Update Logical Switch async task resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLogicalSwitch | Update-HPOVLogicalSwitch</pre>
+Get-HPOVLogicalSwitch | Update-HPOVLogicalSwitch</pre>
 Update all logical switch resources found on the default appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLogicalSwitch -Name "My Logical Switch 1" | Update-HPOVLogicalSwitch -confirm:$false</pre>
+Get-HPOVLogicalSwitch -Name "My Logical Switch 1" | Update-HPOVLogicalSwitch -confirm:$false</pre>
 Update the "My Logical Switch 1" resource.
 
 

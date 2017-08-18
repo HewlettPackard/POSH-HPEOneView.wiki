@@ -49,21 +49,21 @@ _**None.**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Connection1 = Connect-HPOVMgmt MyAppliance.domain.com
-PS C:\> Disconnect-HPOVMgmt -Hostname $Connection1
+$Connection1 = Connect-HPOVMgmt MyAppliance.domain.com
+Disconnect-HPOVMgmt -Hostname $Connection1
 
 </pre>
 Disconnect from the specific appliance session.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Disconnect-HPOVMgmt -Hostname 1
+Disconnect-HPOVMgmt -Hostname 1
 </pre>
 Disconnect ConnectionID 1 appliance session.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $ConnectedSessions | Disconnect-HPOVMgmt
+$ConnectedSessions | Disconnect-HPOVMgmt
 </pre>
 Disconnect all appliance sessions.
 

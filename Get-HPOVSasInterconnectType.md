@@ -66,13 +66,13 @@ Multiple SAS Interconnect Type resources or formatted table dispalying basic Int
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVSasInterconnectType
+Get-HPOVSasInterconnectType
 </pre>
 Returns all SAS Interconnect Types available from all connected appliances to standard output.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVSasInterconnectType -name "Synergy 12Gb SAS Connection Module"
+Get-HPOVSasInterconnectType -name "Synergy 12Gb SAS Connection Module"
 </pre>
 Returns just the 'Synergy 12Gb SAS Connection Module' SAS Interconnect Type object to standard output.
 

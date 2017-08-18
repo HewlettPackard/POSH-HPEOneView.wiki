@@ -82,13 +82,13 @@ If ConvertToPfX is used, the Pkcs12/PFX compliant certificate file is created, {
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVScmbCertificates
+Get-HPOVScmbCertificates
 </pre>
 Get the HPE OneView appliance SCMB SSL certificates, and save them in the current directory.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> read-host 'Password' -AsSecureString | Get-HPOVScmbCertificates -Location C:\scmbcerts -ExportToPfx
+read-host 'Password' -AsSecureString | Get-HPOVScmbCertificates -Location C:\scmbcerts -ExportToPfx
 </pre>
 Prompt for secure password input and pipe the value to Get-HPOVScmbCertificates to convert the cert.pem to PFX format with the pipeline secure password.
 

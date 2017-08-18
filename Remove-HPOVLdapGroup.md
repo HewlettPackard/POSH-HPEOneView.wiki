@@ -70,13 +70,13 @@ A PSCustomObject is returned indicating successful removal of the resource
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Remove-HPOVLdapGroup -Group "My Directory Group1"
+Remove-HPOVLdapGroup -Group "My Directory Group1"
 </pre>
 Remove "My Directroy Group1" from the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLdapGroup | Remove-HPOVLdapGroup
+Get-HPOVLdapGroup | Remove-HPOVLdapGroup
 </pre>
 Get all groups and remove them from all connected appliances.
 

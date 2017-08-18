@@ -102,19 +102,19 @@ Async task Resource object for monitoring the enclosure import process
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVEnclosure | Update-HPOVEnclosure -Refresh
+Get-HPOVEnclosure | Update-HPOVEnclosure -Refresh
 </pre>
 Refresh all available enclosures, from all connected sessions.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVEnclosure -Name Enclosure1 | Update-HPOVEnclosure -Refresh
+Get-HPOVEnclosure -Name Enclosure1 | Update-HPOVEnclosure -Refresh
 </pre>
 Refresh 'Enclosure1' enclosure.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $AsyncTaskToMonitor = Get-HPOVEnclosure -Name Enclosure1 | Update-HPOVEnclosure -Refresh -Hostname UpdatedOAFQDN.domain.local -Username Administrator -Password MyOAPassw0rd -Async
+$AsyncTaskToMonitor = Get-HPOVEnclosure -Name Enclosure1 | Update-HPOVEnclosure -Refresh -Hostname UpdatedOAFQDN.domain.local -Username Administrator -Password MyOAPassw0rd -Async
 </pre>
 Refresh 'Enclosure1' enclosure, supplying the updated OA FQDN and administrator credentials
 

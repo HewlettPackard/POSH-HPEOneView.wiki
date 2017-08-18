@@ -79,23 +79,23 @@ When using the -Force parameter, a PSCustomObject is returned indicating success
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Remove-HPOVEnclosure -enclosure "Enclosure-1234" -force
-PS C:\> Wait-HPOVTaskComplete $task
+$task = Remove-HPOVEnclosure -enclosure "Enclosure-1234" -force
+Wait-HPOVTaskComplete $task
                         
 </pre>
 Force-remove the enclosure specifed by name. Wait for remove to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $enclosure = Get-HPOVEnclosure -name "Enclosure1"
-PS C:\> Remove-HPOVEnclosure $enclosure -confirm:$false
+$enclosure = Get-HPOVEnclosure -name "Enclosure1"
+Remove-HPOVEnclosure $enclosure -confirm:$false
 
 </pre>
 Remove the enclosure specifed by $enclosure. Disable confirmation prompt.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVEnclosure | Remove-HPOVEnclosure
+Get-HPOVEnclosure | Remove-HPOVEnclosure
 </pre>
 Search for all enclosures and remove them from appliance.
 

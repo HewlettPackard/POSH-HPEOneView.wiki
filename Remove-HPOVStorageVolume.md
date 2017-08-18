@@ -80,14 +80,14 @@ Async removal task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $VolumeToRemove = Get-HPOVStorageVolume -Name TestVol1 -ErrorAction Stop
-PS C:\> Remove-HPOVStorageVolume -InputObject $VolumeToRemove
+$VolumeToRemove = Get-HPOVStorageVolume -Name TestVol1 -ErrorAction Stop
+Remove-HPOVStorageVolume -InputObject $VolumeToRemove
 </pre>
 Remove export and delete volume named 'TestVol1'.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVStorageVolume -Name TestVol1 -ErrorAction Stop | Remove-HPOVStorageVolume -exportonly
+Get-HPOVStorageVolume -Name TestVol1 -ErrorAction Stop | Remove-HPOVStorageVolume -exportonly
 </pre>
 Remove export of volume named 'TestVol1' only, which leaves the volume still provisioned on the array and is added back to the HPE OneView Storage Volumes pool.
 

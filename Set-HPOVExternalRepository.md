@@ -107,20 +107,20 @@ Multiple async task resource objects.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVBaselineRepository -Name MyRepoName -ErrorAction Stop | Set-HPOVExternalRepository -Name UpdatedRepoName
+Get-HPOVBaselineRepository -Name MyRepoName -ErrorAction Stop | Set-HPOVExternalRepository -Name UpdatedRepoName
 </pre>
 Modify an existing external repository with a new name.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVBaselineRepository -Name MyRepoName MyRepoName -ErrorAction Stop | Set-HPOVExternalRepository -Credential (Get-PSCredential -Username 'Domain\MyUpdatedAccountName')
+Get-HPOVBaselineRepository -Name MyRepoName MyRepoName -ErrorAction Stop | Set-HPOVExternalRepository -Credential (Get-PSCredential -Username 'Domain\MyUpdatedAccountName')
 </pre>
 Modify an existing repository with new credentials.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $UpdatedSslCertificate = Get-Content C:\Dir\UpdatedCert.cer -raw
-PS C:\> Get-HPOVBaselineRepository -Name MyRepoName -ErrorAction Stop | Set-HPOVExternalRepository -Certificate $UpdatedSslCertificate
+$UpdatedSslCertificate = Get-Content C:\Dir\UpdatedCert.cer -raw
+Get-HPOVBaselineRepository -Name MyRepoName -ErrorAction Stop | Set-HPOVExternalRepository -Certificate $UpdatedSslCertificate
 </pre>
 Modify an existing repository with new Base64 SSL public certificate.
 

@@ -86,7 +86,7 @@ Multiple Storage Pool resources
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVStoragePool
+Get-HPOVStoragePool
 Status Name     Storage System    Storage Domain Drive Type RAID  Total          Allocated   Free           
 ------ ----     --------------    -------------- ---------- ----  --------       ----------- -------        
 OK     FC_NO_DN ThreePAR7200-5706 NoDomain       FC         RAID5 1,048,576.00GB 22.13GB     1,048,553.88GB 
@@ -97,7 +97,7 @@ Get all available storage pools.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVStoragePool | format-list
+Get-HPOVStoragePool | format-list
 Name             : FC_NO_DN
 Status           : OK
 Storage System   : ThreePAR7200-5706
@@ -128,25 +128,25 @@ Get all available storage pools, display using Format-List to see extended infor
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $myPool = Get-HPOVStoragePool -name "HP_CPG1"
+$myPool = Get-HPOVStoragePool -name "HP_CPG1"
 </pre>
 Return the storage pool resource(s) with the name "HP_CPG1"
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> $myPools = Get-HPOVStoragePool
+$myPools = Get-HPOVStoragePool
 </pre>
 Return all the storage pool resources
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> Get-HPOVStoragePool -StorageSystem "HP_3PAR_1"
+Get-HPOVStoragePool -StorageSystem "HP_3PAR_1"
 </pre>
 Returns all managed storage pool resources on the storage system "HP_3PAR_1"
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> Get-HPOVStoragePool -poolName "HP_CPG1" -systemName "HP_3PAR_1"
+Get-HPOVStoragePool -poolName "HP_CPG1" -systemName "HP_3PAR_1"
 </pre>
 Returns the storage pool resource "HP_CPG1" on the storage system "HP_3PAR_1"
 

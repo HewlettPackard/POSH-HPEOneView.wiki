@@ -67,7 +67,7 @@ _**The setting object with updated parameters.**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVApplianceGlobalSetting alertMax 75000
+Set-HPOVApplianceGlobalSetting alertMax 75000
 </pre>
 Returns the 'alertMax' setting object with the updated value of 75000
 

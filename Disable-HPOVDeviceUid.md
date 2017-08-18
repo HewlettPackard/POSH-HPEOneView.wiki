@@ -59,7 +59,7 @@ Collection of Appliance Async Task objects to monitor.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVServer 'MyEncl, Bay 1' | Disable-HPOVDeviceUid | Wait-HPOVTaskComplete
+Get-HPOVServer 'MyEncl, Bay 1' | Disable-HPOVDeviceUid | Wait-HPOVTaskComplete
 </pre>
 Disable the UID for 'MyEncl, Bay 1' server.
 

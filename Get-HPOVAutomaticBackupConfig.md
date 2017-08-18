@@ -58,7 +58,7 @@ Multiple appliance automatic backup configuration objects.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVAutomaticBackupConfig
+Get-HPOVAutomaticBackupConfig
 Appliance Enabled Server             Protocol Directory Interval Days         Time
 --------- ------- ------             -------- --------- -------- ----         ----
 Appliance True    scphost.domain.com SCP                WEEKLY   {MO, WE, FR} 18:00

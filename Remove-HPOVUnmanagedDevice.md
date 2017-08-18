@@ -75,19 +75,19 @@ When using the -Force parameter, a PSCustomObject is returned indicating success
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Remove-HPOVUnmanagedDevice MyDevice
+Remove-HPOVUnmanagedDevice MyDevice
 </pre>
 Remove the Unmanaged Device 'MyDevice' from the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Remove-HPOVUnmanagedDevice MyDevice -confirm:$false
+Remove-HPOVUnmanagedDevice MyDevice -confirm:$false
 </pre>
 Remove the Unmanaged Device 'MyDevice' from the appliance and do not prompt for confirmation.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVUnmanagedDevice | Remove-HPOVUnmanagedDevice
+Get-HPOVUnmanagedDevice | Remove-HPOVUnmanagedDevice
 </pre>
 Get all Unmanaged Devices on the appliance and remove them.
 

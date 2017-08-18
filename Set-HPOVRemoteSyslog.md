@@ -75,7 +75,7 @@ Collection of Appliance Async Task objects to monitor
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVRemoteSyslog -Destination 10.150.20.1 -SendTestMessage -Async | Wait-HPOVTaskComplete
+Set-HPOVRemoteSyslog -Destination 10.150.20.1 -SendTestMessage -Async | Wait-HPOVTaskComplete
 </pre>
 Set the remote syslog to the provided destination, using the default destination TCP port, and send a test message for all connected appliances.
 

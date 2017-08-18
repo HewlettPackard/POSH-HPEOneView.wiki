@@ -66,13 +66,13 @@ Result of resource removal
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVAddressPoolSubnet | Remove-HPOVAddressPoolSubnet
+Get-HPOVAddressPoolSubnet | Remove-HPOVAddressPoolSubnet
 </pre>
 Remove all IPv4 Subnet Address Pools from any connected appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVAddressPoolSubnet 192.168.20.0 | Remove-HPOVAddressPoolSubnet
+Get-HPOVAddressPoolSubnet 192.168.20.0 | Remove-HPOVAddressPoolSubnet
 </pre>
 Remove '192.168.20.0' IPv4 Subnet Address Pool from MyAppliance.domain.com.
 

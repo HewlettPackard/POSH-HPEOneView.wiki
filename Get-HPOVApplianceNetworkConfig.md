@@ -67,7 +67,7 @@ If exporting the appliance network configuration, the file object created will b
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVApplianceNetworkConfig
+Get-HPOVApplianceNetworkConfig
 Hostname         IPv4Type IPv4Address    IPv4DNS                      IPv6Type    IPv6Address IPv6DNS
 --------         -------- -----------    -------                      --------    ----------- -------
 hpov1.domain.com STATIC   172.20.51.4\24 {172.20.10.41, 172.20.10.42} UNCONFIGURE             {}
@@ -78,7 +78,7 @@ Outputs the configuration of the primary network interface to standard output.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVApplianceNetworkConfig -Appliance hpov1.domain.com | fl
+Get-HPOVApplianceNetworkConfig -Appliance hpov1.domain.com | fl
 Hostname    : hpov1.domain.com 
 IPv4Type    : STATIC
 IPv4Address : 172.20.51.4
@@ -96,13 +96,13 @@ Outputs the configuration of the primary network interface and pipe to Format-Li
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $myAppNetConfig = Get-HPOVApplianceNetworkConfig -Appliance hpov1.domain.com
+$myAppNetConfig = Get-HPOVApplianceNetworkConfig -Appliance hpov1.domain.com
 </pre>
 Outputs the configuration of the primary network interface of the appliance to the object variable $myAppNetConfig
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVApplianceNetworkConfig -Location .
+Get-HPOVApplianceNetworkConfig -Location .
 </pre>
 Outputs the configuration of the primary network interface of the appliance to the current directory.
 
@@ -111,8 +111,17 @@ Outputs the configuration of the primary network interface of the appliance to t
 ### Related Links
 
 * [Set-HPOVApplianceNetworkConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
-* [Set-HPOVApplianceDateTime](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceDateTime)
 * [Get-HPOVApplianceDateTime](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceDateTime)
+* [Add-HPOVApplianceTrustedCertificate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVApplianceTrustedCertificate)
+* [Get-HPOVApplianceTrustedCertificate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceTrustedCertificate)
+* [Remove-HPOVApplianceTrustedCertificate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVApplianceTrustedCertificate)
+* [New-HPOVApplianceCsr](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVApplianceCsr)
+* [Install-HPOVApplianceCertificate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Install-HPOVApplianceCertificate)
+* [Set-HPOVApplianceDateTime
+
+https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceNetworkConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceDateTime
+
+https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceNetworkConfig)
 
 
 ***

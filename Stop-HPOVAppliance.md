@@ -70,15 +70,15 @@ Generated error message
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Connect-HPOVMgmt appliance.contoso.com Administrator P@ssw0rd
-PS C:\> Stop-HPOVAppliance
+Connect-HPOVMgmt appliance.contoso.com Administrator P@ssw0rd
+Stop-HPOVAppliance
 
 </pre>
 Shutdown the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Stop-HPOVAppliance -confirm:$false
+Stop-HPOVAppliance -confirm:$false
 </pre>
 Shutdown all connected appliances, disable confirmation.
 

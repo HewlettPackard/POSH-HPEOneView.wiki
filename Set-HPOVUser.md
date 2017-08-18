@@ -109,13 +109,13 @@ If successful, returns a user resource
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVUser -username Sally -roles @("server administrator","network administrator")
+Set-HPOVUser -username Sally -roles @("server administrator","network administrator")
 </pre>
 Update the user account 'Sally' with new roles.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Set-HPOVUser -username Sally -password NewP@ssw0rd
+Set-HPOVUser -username Sally -password NewP@ssw0rd
 </pre>
 Update the user account 'Sally' with a new password.
 

@@ -70,13 +70,13 @@ Async task Resource object for modifying the Remote Support Collection schedules
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVRemoteSupportDataCollectionSchedule -DateTime "11/01/2016 20:00"
+Set-HPOVRemoteSupportDataCollectionSchedule -DateTime "11/01/2016 20:00"
 </pre>
 Set a new Remote Support schedule for November 11, 2016, which is a Monday, at 20:00 (8:00pm).
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Set-HPOVRemoteSupportDataCollectionSchedule -Type AHS -DateTime "11/01/2016 20:00"
+Set-HPOVRemoteSupportDataCollectionSchedule -Type AHS -DateTime "11/01/2016 20:00"
 </pre>
 Set a new schedule to collect AHS logs every Monday of every week, at 20:00 (8:00pm).
 
@@ -94,6 +94,8 @@ Set a new schedule to collect AHS logs every Monday of every week, at 20:00 (8:0
 * [Get-HPOVRemoteSupportSetting](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportSetting)
 * [Get-HPOVRemoteSupportPartner](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportPartner)
 * [Get-HPOVRemoteSupportDataCollectionSchedule](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportDataCollectionSchedule)
+* [Get-HPOVRemoteSupportEntitlementStatus](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportEntitlementStatus)
+* [Update-HPOVRemoteSupportEntitlementStatus](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVRemoteSupportEntitlementStatus)
 
 
 ***

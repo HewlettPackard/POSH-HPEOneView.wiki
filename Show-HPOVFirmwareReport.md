@@ -81,13 +81,13 @@ Firmware report
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVEnclosureGroup 'Production EG' | Show-HPOVFirmwareReport</pre>
+Get-HPOVEnclosureGroup 'Production EG' | Show-HPOVFirmwareReport</pre>
 Display a firmware report of all associated enclosures to 'Production EG' Enclosure Group currently managed by the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $Baseline = Get-HPOVBaseline -SppName 'Production EG'
-PS C:\> Get-HPOVEnclosureGroup 'Production EG' | Show-HPOVFirmwareReport -Baseline $Baseline</pre>
+$Baseline = Get-HPOVBaseline -SppName 'Production EG'
+Get-HPOVEnclosureGroup 'Production EG' | Show-HPOVFirmwareReport -Baseline $Baseline</pre>
 Display a firmware report of the 'Production EG' resource, and components (servers, interconnects and Onboard Administrators) currently managed by the appliance, and compare to the provided Baseline.
 
 

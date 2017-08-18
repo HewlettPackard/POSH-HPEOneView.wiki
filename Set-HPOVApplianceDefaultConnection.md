@@ -46,13 +46,13 @@ Updated collection of [HPOneView.Appliance.Connection] Objects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $ConnectedSessions
+$ConnectedSessions
 ConnectionID Name                    UserName      AuthLoginDomain Default Connection
 ------------ ----                    --------      --------------- ------------------
 1            Appliance1.domain.local administrator LOCAL           True
 2            Appliance2.domain.local administrator LOCAL           False
 
-PS C:\> Set-HPOVApplianceDefaultConnection 'Appliance2'
+Set-HPOVApplianceDefaultConnection 'Appliance2'
 
 ConnectionID Name                    UserName      AuthLoginDomain Default Connection
 ------------ ----                    --------      --------------- ------------------
@@ -64,13 +64,13 @@ Display the current appliance connections, then set the new default to 'Applianc
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $ConnectedSessions
+$ConnectedSessions
 ConnectionID Name                    UserName      AuthLoginDomain Default Connection
 ------------ ----                    --------      --------------- ------------------
 1            Appliance1.domain.local administrator LOCAL           True
 2            Appliance2.domain.local administrator LOCAL           False
 
-PS C:\> $ConnectedSessions[1] | Set-HPOVApplianceDefaultConnection
+$ConnectedSessions[1] | Set-HPOVApplianceDefaultConnection
 
 ConnectionID Name                    UserName      AuthLoginDomain Default Connection
 ------------ ----                    --------      --------------- ------------------

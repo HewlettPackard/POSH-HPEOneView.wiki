@@ -68,13 +68,13 @@ Collection of Address Pools and their contents.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVAddressPool
+Get-HPOVAddressPool
 </pre>
 Get the address pools.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVAddressPool -type vmac
+Get-HPOVAddressPool -type vmac
 </pre>
 Get the vmac address pool.
 

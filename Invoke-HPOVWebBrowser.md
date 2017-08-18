@@ -49,8 +49,8 @@ _**None.**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Connect-HPOVMgmt -Hostname MyAppliance.domain.com -Username MyAccount -Password $MySecurePassword
-PS C:\> Invoke-HPOVWebBrowser</pre>
+Connect-HPOVMgmt -Hostname MyAppliance.domain.com -Username MyAccount -Password $MySecurePassword
+Invoke-HPOVWebBrowser</pre>
 Connect to the appliance, then launch default web browser to the appliance dashboard.
 
 

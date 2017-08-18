@@ -72,7 +72,7 @@ HPE OneView License
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLicense
+Get-HPOVLicense
 Product           : HP OneView Advanced
 AvailableCapacity : 1
 ConsumedCapacity  : 0
@@ -102,7 +102,7 @@ Retrieve all installed license objects on the connected appliance(s).
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLicense -report
+Get-HPOVLicense -report
 License Name        Available Total Associated Nodes
 ------------        --------- ----- ----------------
 HPE OneView Advanced       242   256               14

@@ -66,7 +66,7 @@ Response indicating the resource was deleted successfully.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVScope MyScope | Remove-HPOVScope
+Get-HPOVScope MyScope | Remove-HPOVScope
 </pre>
 Remove the specified scope.
 

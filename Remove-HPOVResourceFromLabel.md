@@ -79,12 +79,12 @@ The created or modified Label resource.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVNetwork -Name Finance* | Remove-HPOVResourceFromLabel -Name Finance</pre>
+Get-HPOVNetwork -Name Finance* | Remove-HPOVResourceFromLabel -Name Finance</pre>
 Remove the Finance network resources from the 'Finance' label.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVNetwork | Remove-HPOVResourceFromLabel -RemoveAllLabelsFromResource</pre>
+Get-HPOVNetwork | Remove-HPOVResourceFromLabel -RemoveAllLabelsFromResource</pre>
 Remove all label associations from network resources.
 
 

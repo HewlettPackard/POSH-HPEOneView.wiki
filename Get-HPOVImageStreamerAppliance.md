@@ -59,13 +59,13 @@ A collection of HPE Synergy Image Streamer appliance objects.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVImageStreamerAppliance
+Get-HPOVImageStreamerAppliance
 </pre>
 List all HPE Synergy Image Streamer appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVImageStreamerAppliance -Name "0000A66102, appliance 2"
+Get-HPOVImageStreamerAppliance -Name "0000A66102, appliance 2"
 </pre>
 Retrieve the Image Streamer Appliance "0000A66102, appliance 2".
 

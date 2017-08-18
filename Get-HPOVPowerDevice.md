@@ -59,13 +59,13 @@ The matching power device resources
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $powerDevices = Get-HPOVPowerDevice
+$powerDevices = Get-HPOVPowerDevice
 </pre>
 Return all the power devices managed by this appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $powerDeviceA = Get-HPOVPowerDevice "iPDU_A"
+$powerDeviceA = Get-HPOVPowerDevice "iPDU_A"
 </pre>
 Return the power device resource with name "iPDU_A".
 

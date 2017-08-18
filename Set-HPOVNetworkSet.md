@@ -84,17 +84,17 @@ Update Network Set resource task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $netset = Get-HPOVNetworkSet "Set-1"
-PS C:\> $netset.maximumBandwidth = 5000
-PS C:\> $netset.typicalBandwidth = 3000
-PS C:\> Set-HPOVNetworkSet $netset
+$netset = Get-HPOVNetworkSet "Set-1"
+$netset.maximumBandwidth = 5000
+$netset.typicalBandwidth = 3000
+Set-HPOVNetworkSet $netset
 
 </pre>
 Modify "Set-1" to be maximum bandwidth of 5000.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVNetworkSet NetSet-1 | Set-HPOVNetworkSet -name NewNetSet-1 -networks @(bluenet,rednet,greennet) -untagged bluenet
+Get-HPOVNetworkSet NetSet-1 | Set-HPOVNetworkSet -name NewNetSet-1 -networks @(bluenet,rednet,greennet) -untagged bluenet
 </pre>
 Update 'NetSet-1' with a new name, adjust the networks, and set 'bluenet' as the Untagged Network.
 

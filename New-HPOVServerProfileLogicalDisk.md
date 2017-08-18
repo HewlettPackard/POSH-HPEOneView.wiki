@@ -118,26 +118,26 @@ Collection of Logical Disk configuration objects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'MyDisk'
+$LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'MyDisk'
 </pre>
 Create a default Logical Disk configuration object.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $ld1 = New-HPOVServerProfileLogicalDisk -Name 'Boot Disk' -RAID RAID1 -NumberofDrives 2 -Bootable $True
+$ld1 = New-HPOVServerProfileLogicalDisk -Name 'Boot Disk' -RAID RAID1 -NumberofDrives 2 -Bootable $True
 </pre>
 Create a custom Logical Disk with the provided parameter values.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $ld1 = New-HPOVServerProfileLogicalDisk -Name 'Boot Disk' -RAID RAID1 -NumberofDrives 2 -DriveType SAS -MinDriveSize 300 -Bootable $True
+$ld1 = New-HPOVServerProfileLogicalDisk -Name 'Boot Disk' -RAID RAID1 -NumberofDrives 2 -DriveType SAS -MinDriveSize 300 -Bootable $True
 </pre>
 Create a custom HPE Synergy D3940 bootable RAID Logical Disk with the provided parameter values.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> $AvailableDriveType = Get-HPOVSasLogicalInterconnect -Name 'LE1-Default SAS Synergy LIG-3' -ErrorAction Stop | Get-HPOVAvailableDriveType  | ? { $_.Type -eq 'SASHDD' -and $_.capacity -eq 900 }
-PS C:\> $NewLogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'LD1_RAID5_900GB_SASHDD' -DriveSelectionBy DriveType -NumberofDrives 6 -RAID RAID5 -AvailableDriveType $AvailableDriveType
+$AvailableDriveType = Get-HPOVSasLogicalInterconnect -Name 'LE1-Default SAS Synergy LIG-3' -ErrorAction Stop | Get-HPOVAvailableDriveType  | ? { $_.Type -eq 'SASHDD' -and $_.capacity -eq 900 }
+$NewLogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'LD1_RAID5_900GB_SASHDD' -DriveSelectionBy DriveType -NumberofDrives 6 -RAID RAID5 -AvailableDriveType $AvailableDriveType
 </pre>
 Create a RAID5 Logical Disk for a Server Profile using D3940 storage, and a specific available drive type, 900GB capacity and SASHDD type..
 

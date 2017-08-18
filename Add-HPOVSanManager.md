@@ -142,8 +142,8 @@ Async task.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Add-HPOVSanManager -type BNA -hostname BNA.contoso.com -username Administrator -password password -usessl
-PS C:\> Wait-HPOVTaskComplete $task
+$task = Add-HPOVSanManager -type BNA -hostname BNA.contoso.com -username Administrator -password password -usessl
+Wait-HPOVTaskComplete $task
                         
 </pre>
 Add a new Brocade Network Advisor SAN Manager.

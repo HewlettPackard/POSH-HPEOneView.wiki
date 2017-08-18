@@ -67,8 +67,8 @@ Task resource of the PING request
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $results = Ping-HPOVAddress host.domain.com -Appliance appliance.contoso.com
-PS C:\> $results.progressUpdates.statusUpdate
+$results = Ping-HPOVAddress host.domain.com -Appliance appliance.contoso.com
+$results.progressUpdates.statusUpdate
 PING host.domain.com (192.168.1.100) 56(84) bytes of data.
 64 bytes from host.domain.com (192.168.1.100): icmp_seq=1 ttl=64 time=0.462 ms
 64 bytes from host.domain.com (192.168.1.100): icmp_seq=2 ttl=64 time=0.629 ms

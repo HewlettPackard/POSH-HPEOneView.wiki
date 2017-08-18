@@ -72,13 +72,13 @@ Multiple Logical Interconnects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVSasLogicalInterconnect
+Get-HPOVSasLogicalInterconnect
 </pre>
 Returns all SAS Logical Interconnect defined on the appliance to standard output.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVSasLogicalInterconnect -Name "LE1-SasProduction" -ErrorAction Stop
+Get-HPOVSasLogicalInterconnect -Name "LE1-SasProduction" -ErrorAction Stop
 </pre>
 Returns just the specific SAS Logical Interconnect object to standard output.
 

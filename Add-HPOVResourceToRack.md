@@ -69,10 +69,10 @@ Updated DataCenter object with the newly added Rack resource in the contents pro
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Rack = Get-HPOVRack -Name MyRack221 -ErrorAction Stop
-PS C:\> $Servers = Get-HPOVServers -Name Prod221* -ErrorAction Stop
-PS C:\> $_U = 1
-PS C:\> ForEach ($Server in $Servers) {
+$Rack = Get-HPOVRack -Name MyRack221 -ErrorAction Stop
+$Servers = Get-HPOVServers -Name Prod221* -ErrorAction Stop
+$_U = 1
+ForEach ($Server in $Servers) {
 	Add-HPOVResourceToRack -InputObject $Server -Rack $Rack -ULocation $_U
 	$_U += $Server.formFactor.Replace("U",$null)
 }</pre>
@@ -80,10 +80,10 @@ Add 'Prod221' (DL) servers to 'MyRack221' rack object, starting at Rack U 1, and
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $Rack = Get-HPOVRack -Name MyRack222 -ErrorAction Stop
-PS C:\> $Enclosures = Get-HPOVEnclosures -Name Encl-Prod* -ErrorAction Stop | ? rackName -eq $Rack.name
-PS C:\> $_U = 1
-PS C:\> ForEach ($Enclosure in $Enclosures) {
+$Rack = Get-HPOVRack -Name MyRack222 -ErrorAction Stop
+$Enclosures = Get-HPOVEnclosures -Name Encl-Prod* -ErrorAction Stop | ? rackName -eq $Rack.name
+$_U = 1
+ForEach ($Enclosure in $Enclosures) {
 	Add-HPOVResourceToRack -InputObject $Enclosure -Rack $Rack -ULocation $_U
 	$_U += 10
 }</pre>

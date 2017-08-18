@@ -66,7 +66,7 @@ The progress of uploading the file to the appliance, and in-progress or completi
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Add-HPOVBaseline "C:\Users\me\Documents\SPP2012060B.2012.0525.1.iso"
+Add-HPOVBaseline "C:\Users\me\Documents\SPP2012060B.2012.0525.1.iso"
 </pre>
 Upload SPP ISO to all connected appliances.
 

@@ -99,27 +99,27 @@ When performing stage and install (no switch options provided), the return will 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Install-HPOVUpdate -file C:\Path\update.bin
+Install-HPOVUpdate -file C:\Path\update.bin
 </pre>
 Install the Update.bin package to the appliance.  User will be prompted to accept the upgrade EULA, and if a reboot is required also be prompted to confirm.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage -DisplayReleaseNotes
+Install-HPOVUpdate -file C:\Path\update.bin -Stage -DisplayReleaseNotes
 </pre>
 Stage the update on the appliance, and display the Release Notes to the PowerShell console.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Install-HPOVUpdate -file C:\Path\update.bin -Stage
-PS C:\> Install-HPOVUpdate -EULA Accept -InstallNow
+Install-HPOVUpdate -file C:\Path\update.bin -Stage
+Install-HPOVUpdate -EULA Accept -InstallNow
 
 </pre>
 Stage the Update.bin package to the appliance. After update has been staged, install the update now on specified appliance.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Install-HPOVUpdate -ListPending -DisplayReleaseNotes
+Install-HPOVUpdate -ListPending -DisplayReleaseNotes
 </pre>
 List a pending, staged updates on the appliance, then display the Release Notes to the PowerShell console.
 

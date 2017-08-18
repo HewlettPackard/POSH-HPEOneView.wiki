@@ -50,7 +50,7 @@ Pending appliance update
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVPendingUpdate
+Get-HPOVPendingUpdate
 </pre>
 Retrieve pending update from all connected appliance sessions.
 

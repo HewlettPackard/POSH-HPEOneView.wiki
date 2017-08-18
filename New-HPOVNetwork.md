@@ -177,62 +177,62 @@ A custom status object or array of objects containing the following PsCustomObje
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500
+New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500
 </pre>
 Creates new Ethernet Network type, with "MyNetwork1" name, VLAN ID 100, and specifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s.  Network will be created on all connected appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500 -Appliance MyAppliance
+New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500 -Appliance MyAppliance
 </pre>
 Creates new Ethernet Network type, with "MyNetwork1" name, VLAN ID 100, an dspecifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s to be created on 'MyAppliance'
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $Connection1 = Connect-HPOVMgmt MyAppliance1.domain.local Administrator MyPassword
-PS C:\> $Connection2 = Connect-HPOVMgmt MyAppliance2.domain.local Administrator MyPassword
-PS C:\> New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500 -Appliance $Connection1,$Connection2
+$Connection1 = Connect-HPOVMgmt MyAppliance1.domain.local Administrator MyPassword
+$Connection2 = Connect-HPOVMgmt MyAppliance2.domain.local Administrator MyPassword
+New-HPOVNetwork -type Ethernet -name MyNetwork1 -vlanid 100 -typicalbandwidth 5000 -maximumbandwidth 7500 -Appliance $Connection1,$Connection2
 
 </pre>
 Creates new Ethernet Network type, with 'MyNetwork1' name, VLAN ID 100, an dspecifies preferred bandwidth to 5Gb/s and max to 7.5Gb/s to be created on 'MyAppliance1' and 'MyAppliance2' using the connection objects.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_" -vlanid $_ }
+10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_" -vlanid $_ }
 </pre>
 Create multiple Ethernet Networks.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-A" -vlanid $_ }
-PS C:\> 10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-B" -vlanid $_ }
+10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-A" -vlanid $_ }
+10,20,30,40,50,60 | % { New-HPOVNetwork -type Ethernet -name "VLAN $_-B" -vlanid $_ }
 
 </pre>
 Create Ethernet Networks for an Active/Active configuration.
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> New-HPOVNetwork -name "VLAN A Side" -vlanRange "10,20,30,40,50,60"
-PS C:\> New-HPOVNetwork -name "VLAN B Side" -VlanRange "10,20,30,40,50,60"
+New-HPOVNetwork -name "VLAN A Side" -vlanRange "10,20,30,40,50,60"
+New-HPOVNetwork -name "VLAN B Side" -VlanRange "10,20,30,40,50,60"
 
 </pre>
 Create Ethernet Networks for an Active/Active configuration using the -VlanRange parameter.
 
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
-PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000
+New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000
 </pre>
 Creates a new FC network type, called 'Fabric A' and preferred bandwidth is 2Gb/s and max is 4Gb/s.
 
 
  <pre> -------------------------- EXAMPLE 8 --------------------------<p>
-PS C:\> New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000 -fabricType FabricAttach -managedSAN Fabric_A
+New-HPOVNetwork -type FC -name "Fabric A" -typicalBandwidth 2000 -maximumBandwidth 4000 -fabricType FabricAttach -managedSAN Fabric_A
 </pre>
 Creates a new FC network type, called 'Fabric A', preferred bandwidth is 2Gb/s and max is 4Gb/s, and is associated with a Managed SAN Fabric.
 
 
  <pre> -------------------------- EXAMPLE 9 --------------------------<p>
-PS C:\> New-HPOVNetwork -importFile "c:\OneViewInput\myNewNets.json"
+New-HPOVNetwork -importFile "c:\OneViewInput\myNewNets.json"
 </pre>
 Creates the network(s) defined in the input file myNewNets.json
 

@@ -96,7 +96,7 @@ Multiple Server Hardware resources
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVServer
+Get-HPOVServer
 Name           Status   Power   Serial Number  Model       ROM            iLO       Server Profile   License
 ----           ------   -----   -------------  -----       ---            ---       --------------   -------
 172.18.6.15    Disabled Off     MXQ1000207     DL360p Gen8 P71 02/10/2014 iLO4 2.03 No Profile       OneViewNoiLO
@@ -137,13 +137,13 @@ Return all the server hardware managed by this appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $bay1 = Get-HPOVServer -Name "Encl1, bay 1"
+$bay1 = Get-HPOVServer -Name "Encl1, bay 1"
 </pre>
 Return the server hardware resource with name "Encl1, bay 1".
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVServer -NoProfile
+Get-HPOVServer -NoProfile
 Name           Status   Power   Serial Number  Model       ROM            iLO       Server Profile License
 ----           ------   -----   -------------  -----       ---            ---       -------------- -------
 172.18.6.15    Disabled Off     MXQ1000207     DL360p Gen8 P71 02/10/2014 iLO4 2.03 No Profile     OneViewNoiLO
@@ -178,14 +178,14 @@ Display all server hardware resources without an assigned Server Profile.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> $sht = Get-HPOVServerHardwareType -Name "BL460c Gen9 1"
+$sht = Get-HPOVServerHardwareType -Name "BL460c Gen9 1"
 $AvailableServer = Get-HPOVServer -NoProfile -ServerHardwareType $sht | Select -first 1
 </pre>
 Return the first available server hardware of the Server Hardware Type requested.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> $AvailableServer = Get-HPOVServerProfileTemplate -Name "My Template 1" | Get-HPOVServer -NoProfile | Select -first 1
+$AvailableServer = Get-HPOVServerProfileTemplate -Name "My Template 1" | Get-HPOVServer -NoProfile | Select -first 1
 </pre>
 Return the first available server hardware designed for the specific Server Profile Template.
 

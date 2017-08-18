@@ -210,53 +210,53 @@ Returns a storage volume attachment object which may be used during profile crea
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $attachVolume = New-HPOVServerProfileAttachVolume -volumeid 1 -volume Volume1
+$attachVolume = New-HPOVServerProfileAttachVolume -volumeid 1 -volume Volume1
 </pre>
 Create a Volume Attach object that maps to the 'Volume1' storage volume with an Auto assigned Host LUN ID.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $attachVolume = Get-HPOVStorageVolume Volume1 | New-HPOVServerProfileAttachVolume -volumeid 1
+$attachVolume = Get-HPOVStorageVolume Volume1 | New-HPOVServerProfileAttachVolume -volumeid 1
 </pre>
 Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume Cmdlet, and pipe the resource object to the Get-HPOVServerProfileAttachVolume Cmdlet.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $attachVolume = Get-HPOVStorageVolume Volume1 | New-HPOVServerProfileAttachVolume -volumeid 1 -lunidtype manual -lunid 1
+$attachVolume = Get-HPOVStorageVolume Volume1 | New-HPOVServerProfileAttachVolume -volumeid 1 -lunidtype manual -lunid 1
 </pre>
 Get the 'Volume1' Storage Volume via the Get-HPOVStorageVolume Cmdlet, and pipe the resource object to the Get-HPOVServerProfileAttachVolume Cmdlet, providing a manual Host LUN ID.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> $volume1 = Get-HPOVStorageVolume Volume1 | New-HPOVServerProfileAttachVolume -volumeid 1
-PS C:\> $volume2 = Get-HPOVStorageVolume SharedVolume1 | New-HPOVServerProfileAttachVolume -volumeid 2
-PS C:\> $attachVolumes = @($volume1,$volume2)
+$volume1 = Get-HPOVStorageVolume Volume1 | New-HPOVServerProfileAttachVolume -volumeid 1
+$volume2 = Get-HPOVStorageVolume SharedVolume1 | New-HPOVServerProfileAttachVolume -volumeid 2
+$attachVolumes = @($volume1,$volume2)
 
 </pre>
 Get the 'Volume1' and 'SharedVolume1' Storage Volumes via the Get-HPOVStorageVolume Cmdlet, and pipe the resource objects to the Get-HPOVServerProfileAttachVolume Cmdlet, saving to $attachVolumes array.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> $storagepool = Get-HPOVStoragePool R1_FC
-PS C:\> $sp = Get-HPOVServerProfile 'chef-web01'
-PS C:\> New-HPOVServerProfileAttachVolume -ServerProfile $sp -Name 'Chef Web01 Vol 2' -StoragePool $storagepool  | Wait-HPOVTaskComplete
+$storagepool = Get-HPOVStoragePool R1_FC
+$sp = Get-HPOVServerProfile 'chef-web01'
+New-HPOVServerProfileAttachVolume -ServerProfile $sp -Name 'Chef Web01 Vol 2' -StoragePool $storagepool  | Wait-HPOVTaskComplete
 
 </pre>
 Attach a new 10Gb Ephemeral Volume to an existing Server Profile.
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> $sp = Get-HPOVServerProfile 'chef-web01'
-PS C:\> Get-HPOVStorageVolume 'My New Volume 3' | New-HPOVServerProfileAttachVolume -ServerProfile $sp  | Wait-HPOVTaskComplete
+$sp = Get-HPOVServerProfile 'chef-web01'
+Get-HPOVStorageVolume 'My New Volume 3' | New-HPOVServerProfileAttachVolume -ServerProfile $sp  | Wait-HPOVTaskComplete
 
 </pre>
 Attach an existing Storage Volume to a Server Profile.
 
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
-PS C:\> $storagepool = Get-HPOVStoragePool R1_FC
-PS C:\> $sp = Get-HPOVServerProfile 'My Server Profile'
-PS C:\> New-HPOVServerProfileAttachVolume -Name 'My Server Profile Boot Vol' -ServerProfile $sp -StoragePool $storagepool -Bootable  | Wait-HPOVTaskComplete
+$storagepool = Get-HPOVStoragePool R1_FC
+$sp = Get-HPOVServerProfile 'My Server Profile'
+New-HPOVServerProfileAttachVolume -Name 'My Server Profile Boot Vol' -ServerProfile $sp -StoragePool $storagepool -Bootable  | Wait-HPOVTaskComplete
 
 </pre>
 Add a bootable volume to an existing Server Profile.

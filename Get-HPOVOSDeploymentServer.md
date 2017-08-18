@@ -65,7 +65,7 @@ A collection of HPE Synergy Image Streamer appliance objects.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVOSDeploymentServer
+Get-HPOVOSDeploymentServer
 </pre>
 List all HPE Synergy OS Deployment servers.
 

@@ -119,15 +119,15 @@ If no resources are found, a PsCustomObject is returned that contains:
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Send-HPOVRequest "/rest/enclosures"
+Send-HPOVRequest "/rest/enclosures"
 </pre>
 Returns all the enclosure objects managed by the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $e = Send-HPOVRequest "/rest/enclosures/SGH2X6J1" -Appliance MyAppliance.domain.com
-PS C:\> $e.name = "New Name"
-PS C:\> Send-HPOVRequest $e.uri "PUT" $e -Appliance MyAppliance.domain.com
+$e = Send-HPOVRequest "/rest/enclosures/SGH2X6J1" -Appliance MyAppliance.domain.com
+$e.name = "New Name"
+Send-HPOVRequest $e.uri "PUT" $e -Appliance MyAppliance.domain.com
 
 </pre>
 Updates the name of the enclosure object specified by the uri and Appliance Connection name.

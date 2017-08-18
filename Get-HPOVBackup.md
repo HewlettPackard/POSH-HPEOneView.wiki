@@ -63,13 +63,13 @@ _**The generated backup File if appliance is not setup for remote storage or the
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVBackup
+Get-HPOVBackup
 </pre>
 This command will return any appliance backs present on the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVBackup -Before [datetime]'2017/01/01'</pre>
+Get-HPOVBackup -Before [datetime]'2017/01/01'</pre>
 This command will return applinace backups that were created before 2017/01/01.
 
 

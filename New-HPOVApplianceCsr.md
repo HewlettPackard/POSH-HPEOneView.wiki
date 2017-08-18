@@ -141,7 +141,7 @@ Object that contains the base64data property, which can then be written to a fil
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $CSR = @{
+$CSR = @{
 >> 	Country = "US";
 >>  State = "California";
 >>  City = "Palo Alto";
@@ -150,8 +150,8 @@ PS C:\> $CSR = @{
 >>  AlternativeName = "hpov.example.com,192.168.1.1,hpov"
 >> }
 >>
-PS C:\> $request = New-HPOVApplianceCsr @CSR -ApplianceConnection Appliance.domain.com
-PS C:\> Set-Content -path C:\dir\hpov.csr -value $request.base64Data -Force
+$request = New-HPOVApplianceCsr @CSR -ApplianceConnection Appliance.domain.com
+Set-Content -path C:\dir\hpov.csr -value $request.base64Data -Force
 
 </pre>
 Create a CSR request to submit to CA.

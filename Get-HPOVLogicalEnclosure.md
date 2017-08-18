@@ -59,13 +59,13 @@ Multiple Enclosure Groups
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLogicalEnclosure
+Get-HPOVLogicalEnclosure
 </pre>
 Return all the Logical Enclosure resources managed by all appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $LogicalEnclosures = Get-HPOVLogicalEnclosure
+$LogicalEnclosures = Get-HPOVLogicalEnclosure
 </pre>
 Return all found Logical Enclosure resources on MyAppliance.domain.com appliance.
 

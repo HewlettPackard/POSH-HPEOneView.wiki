@@ -70,13 +70,13 @@ Multiple Storage Volume Template
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVStorageVolumeTemplate
+Get-HPOVStorageVolumeTemplate
 </pre>
 Get all available Storage Volume Templates.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVStorageVolumeTemplate -templateName R5SVT-1
+Get-HPOVStorageVolumeTemplate -templateName R5SVT-1
 </pre>
 Get the 'R5SVT-1' template.
 

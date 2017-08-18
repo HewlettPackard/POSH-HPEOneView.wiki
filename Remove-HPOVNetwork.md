@@ -77,23 +77,23 @@ Async Removal task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Remove-HPOVNetwork -network "yellow"
-PS C:\> Wait-HPOVTaskComplete $task
+$task = Remove-HPOVNetwork -network "yellow"
+Wait-HPOVTaskComplete $task
 
 </pre>
 Remove the network specifed by name.  Wait for remove to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $Net = Get-HPOVNetwork -name "yellow"
-PS C:\> Remove-HPOVNetwork -network $net -confirm:$false
+$Net = Get-HPOVNetwork -name "yellow"
+Remove-HPOVNetwork -network $net -confirm:$false
 
 </pre>
 Remove the network specifed by $net, and do not prompt for confirmation.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVNetwork | Remove-HPOVNetwork
+Get-HPOVNetwork | Remove-HPOVNetwork
 </pre>
 Search for all networks and remove them from appliance.
 

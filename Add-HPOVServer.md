@@ -98,13 +98,13 @@ Async Task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Add-HPOVServer -hostname serverilo.contoso.com -username Administrator -password password -licenseintent OneView
+Add-HPOVServer -hostname serverilo.contoso.com -username Administrator -password password -licenseintent OneView
 </pre>
 Add serverilo.contoso.com to the appliance, with the OneView license.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Add-HPOVServer serverilo2.contoso.com Administrator password -monitored
+Add-HPOVServer serverilo2.contoso.com Administrator password -monitored
 </pre>
 Add serverilo2.contoso.com to the appliance as a monitored only device.
 

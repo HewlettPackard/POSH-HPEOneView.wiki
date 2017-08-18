@@ -73,19 +73,19 @@ Multiple Switch Type resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVSwitchType
+Get-HPOVSwitchType
 </pre>
 Returns all Switch Types available from all connected appliances to standard output.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVInterconnect -Name "Cisco Nexus 55xx"
+Get-HPOVInterconnect -Name "Cisco Nexus 55xx"
 </pre>
 Returns just the 'Cisco Nexus 55xx' Switch Type object to standard output.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVInterconnect -Name "N5K-C55XX"
+Get-HPOVInterconnect -Name "N5K-C55XX"
 </pre>
 Returns just the partnumber 'N5K-C55XX' Switch Type object to standard output.
 

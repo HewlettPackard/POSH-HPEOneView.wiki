@@ -58,13 +58,13 @@ Collection of Appliance Async Task objects to monitor.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Disable-HPOVRemoteSyslog
+Disable-HPOVRemoteSyslog
 </pre>
 Disable remote syslog configuration on all connected appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Disable-HPOVRemoteSyslog -ApplianceConnection appliance1.domain.com -Async | Wait-HPOVTaskComplete
+Disable-HPOVRemoteSyslog -ApplianceConnection appliance1.domain.com -Async | Wait-HPOVTaskComplete
 </pre>
 Disable remote syslog configuration on the specific connected appliance.
 

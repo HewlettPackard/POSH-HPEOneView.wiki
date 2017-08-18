@@ -55,7 +55,7 @@ Date/Time object.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVApplianceDateTime
+Get-HPOVApplianceDateTime
 Appliance        Time                 Time Zone NTP Servers           NTP Polling
 ---------        ----                 --------- -----------           -----------
 hpov1.domain.com 2/11/2016 2:12:46 PM UTC       {10.55.1.1,10.54.1.1}

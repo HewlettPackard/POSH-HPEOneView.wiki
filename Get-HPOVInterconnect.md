@@ -84,25 +84,25 @@ Multiple Interconnect objects.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVInterconnect
+Get-HPOVInterconnect
 </pre>
 Returns all Interconnects managed by all connected appliances to standard output.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVInterconnect "Encl1, Interconnect 1"
+Get-HPOVInterconnect "Encl1, Interconnect 1"
 </pre>
 Returns just the Encl1, Interconnect 1 Interconnect object to standard output.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $myICs = Get-HPOVInterconnect
+$myICs = Get-HPOVInterconnect
 </pre>
 Returns the Get-HPOVInterconnect query and stores it in the object $myICs
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVInterconnect -exportFile "c:\myApplianceConfig\ICs.json"
+Get-HPOVInterconnect -exportFile "c:\myApplianceConfig\ICs.json"
 </pre>
 Returns the Get-HPOVInterconnect query results to the file c:\myApplianceConfig\ICs.json
 

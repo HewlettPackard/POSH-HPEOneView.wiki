@@ -69,7 +69,7 @@ Multiple Unmanaged Device resource objects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVUnmanagedDevice
+Get-HPOVUnmanagedDevice
 </pre>
 Get all unmanaged devices.
 

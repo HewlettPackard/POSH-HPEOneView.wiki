@@ -78,7 +78,7 @@ Resource removal async task.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVOSDeploymentServer | Remove-HPOVOSDeploymentServer</pre>
+Get-HPOVOSDeploymentServer | Remove-HPOVOSDeploymentServer</pre>
 Remove OS Deployment Servers from the appliance.
 
 

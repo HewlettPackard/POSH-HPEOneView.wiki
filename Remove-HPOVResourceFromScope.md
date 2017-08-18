@@ -79,9 +79,9 @@ Asyncronous task resource that updates the Scope and associated resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Resources += Get-HPOVNetwork -Name ProdVLan* 
-PS C:\> $Resources += Get-HPOVServer -Name Encl1* 
-PS C:\> Get-HPOVScope -Name MyScope | Add-HPOVResourceToScope -InputObject $Resources
+$Resources += Get-HPOVNetwork -Name ProdVLan* 
+$Resources += Get-HPOVServer -Name Encl1* 
+Get-HPOVScope -Name MyScope | Add-HPOVResourceToScope -InputObject $Resources
 </pre>
 Add the resources collected to the MyScope scope.
 

@@ -237,43 +237,43 @@ Logical Interconnect Group creation async task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Dest1 = New-HPOVSnmpTrapDestination -Destination mysnmpserver.domain.local -Community MyR3adcommun1ty -SnmpFormat SNMPv1 -TrapSeverities critical,warning
-PS C:\> $Dest2 = New-HPOVSnmpTrapDestination 10.44.120.9 MyR3adcommun1ty SNMPv1 critical,warning legacy 'Other','PortStatus','PortThresholds' 'Other','PortStatus'
-PS C:\> $SnmpConfig = New-HPOVSnmpConfiguration -ReadCommunity MyR3adC0mmun1ty -AccessList '10.44.120.9/32','172.20.148.0/22' -TrapDestinations $Dest1,$Dest2
-PS C:\> $Bays = @{1 = "FlexFabric";2 = "FlexFabric"}
-PS C:\> New-HPOVLogicalInterconnectGroup "FlexFabric Production 1" -bays $Bays -snmp $SnmpConfig
+$Dest1 = New-HPOVSnmpTrapDestination -Destination mysnmpserver.domain.local -Community MyR3adcommun1ty -SnmpFormat SNMPv1 -TrapSeverities critical,warning
+$Dest2 = New-HPOVSnmpTrapDestination 10.44.120.9 MyR3adcommun1ty SNMPv1 critical,warning legacy 'Other','PortStatus','PortThresholds' 'Other','PortStatus'
+$SnmpConfig = New-HPOVSnmpConfiguration -ReadCommunity MyR3adC0mmun1ty -AccessList '10.44.120.9/32','172.20.148.0/22' -TrapDestinations $Dest1,$Dest2
+$Bays = @{1 = "FlexFabric";2 = "FlexFabric"}
+New-HPOVLogicalInterconnectGroup "FlexFabric Production 1" -bays $Bays -snmp $SnmpConfig
 
 </pre>
 Create a Logical Interconnect Group with VC FlexFabric modules in Bays 1 and 2, and SNMP Settings
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $InternalNetworks = Get-HPOVNetwork -Name "My Internal VLANs*"
-PS C:\> New-HPOVLogicalInterconnectGroup -Name 'Synergy VC Prod' -FrameCount 3 -InterconnectBaySet 3 -FabricModuleType 'SEVC40F8' -Bays @{Frame1 = @{Bay3 = 'SEVC40f8' ; Bay6 = 'SE20ILM'};Frame2 = @{Bay3 = 'SE20ILM'; Bay6 = 'SEVC40f8' };Frame3 = @{Bay3 = 'SE20ILM'; Bay6 = 'SE20ILM'}} -FabricRedundancy 'HighlyAvailable' -InternalNetworks $InternalNetworks
+$InternalNetworks = Get-HPOVNetwork -Name "My Internal VLANs*"
+New-HPOVLogicalInterconnectGroup -Name 'Synergy VC Prod' -FrameCount 3 -InterconnectBaySet 3 -FabricModuleType 'SEVC40F8' -Bays @{Frame1 = @{Bay3 = 'SEVC40f8' ; Bay6 = 'SE20ILM'};Frame2 = @{Bay3 = 'SE20ILM'; Bay6 = 'SEVC40f8' };Frame3 = @{Bay3 = 'SE20ILM'; Bay6 = 'SE20ILM'}} -FabricRedundancy 'HighlyAvailable' -InternalNetworks $InternalNetworks
 </pre>
 Create a Synergy Virtual Connect multi-Frame Logical Interconnect Group resource, using Bay Set 3 and Synergy 20Gb Satellite modules.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -enableIgmpSnooping $True -igmpIdleTimeoutInterval 300 -LoopProtect $True
+New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -enableIgmpSnooping $True -igmpIdleTimeoutInterval 300 -LoopProtect $True
 </pre>
 Create a Logical Interconnect Group with VC Flex10/10D in Bays 1 and 2, FlexFabric modules in Bays 3 and 4, Enable IGMP Snooping, IGMP Idle timeout and LoopProtect
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> New-HPOVLogicalInterconnectGroup -Name 'Synergy SAS Prod' -FrameCount 1 -InterconnectBaySet 1 -FabricModuleType 'SAS' -Bays @{Frame1 = @{Bay1 = 'SE12SAS' ; Bay4 = 'SE12SAS'}}
+New-HPOVLogicalInterconnectGroup -Name 'Synergy SAS Prod' -FrameCount 1 -InterconnectBaySet 1 -FabricModuleType 'SAS' -Bays @{Frame1 = @{Bay1 = 'SE12SAS' ; Bay4 = 'SE12SAS'}}
 </pre>
 Create a Synergy SAS Logical Interconnect Group resource.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> New-HPOVLogicalInterconnectGroup -Name 'Synergy VC FC Prod' -FrameCount 1 -InterconnectBaySet 2 -FabricModuleType 'SEVCFC' -Bays @{Frame1 = @{Bay2 = 'SEVC16GbFC' ; Bay5 = 'SEVC16GbFC'}}
+New-HPOVLogicalInterconnectGroup -Name 'Synergy VC FC Prod' -FrameCount 1 -InterconnectBaySet 2 -FabricModuleType 'SEVCFC' -Bays @{Frame1 = @{Bay2 = 'SEVC16GbFC' ; Bay5 = 'SEVC16GbFC'}}
 </pre>
 Create a Synergy Virtual Connect Fibre Channel Logical Interconnect Group resource.
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> New-HPOVLogicalInterconnectGroup -import c:\dir\mylig.json
+New-HPOVLogicalInterconnectGroup -import c:\dir\mylig.json
 </pre>
 Create a Logical Interconnect Group by using a JSON formatted input file.
 

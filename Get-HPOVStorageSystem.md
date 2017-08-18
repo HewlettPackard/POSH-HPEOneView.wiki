@@ -87,13 +87,13 @@ Multiple Storage Systems
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVStorageSystem
+Get-HPOVStorageSystem
 </pre>
 Get all storage system resource objects managed by the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVStorageSystem HP3Par_1
+Get-HPOVStorageSystem HP3Par_1
 Status   Name     Serial Number Model        Storage Domain WWN                     Firmware
 ------   ----     ------------- -----        -------------- ---                     --------
 Ok       HP3Par_1 TXQ1020307    HP_3PAR 7200 NoDomain       28:11:00:02:AC:00:08:7D 3.1.3
@@ -103,7 +103,7 @@ Get 'HP3Par_1' storage system resource object managed by the appliance.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVStorageSystem HP3Par_1 -report
+Get-HPOVStorageSystem HP3Par_1 -report
 Status   Name     Serial Number Model        Storage Domain WWN                     Firmware
 ------   ----     ------------- -----        -------------- ---                     --------
 Ok       HP3Par_1 TXQ1020307    HP_3PAR 7200 NoDomain       28:11:00:02:AC:00:08:7D 3.1.3

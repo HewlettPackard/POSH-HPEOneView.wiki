@@ -57,7 +57,7 @@ Label resource.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLabel</pre>
+Get-HPOVLabel</pre>
 Return all labels from the appliance.
 
 

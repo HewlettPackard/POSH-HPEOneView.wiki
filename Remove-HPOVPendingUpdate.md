@@ -62,13 +62,13 @@ _**None.**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Remove-HPOVPendingUpdate
+Remove-HPOVPendingUpdate
 </pre>
 Remove any found pending update any connectioned appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Remove-HPOVPendingUpdate
+Remove-HPOVPendingUpdate
 </pre>
 Remove any found pending update specified appliance connection.
 

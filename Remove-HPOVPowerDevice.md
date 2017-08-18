@@ -76,21 +76,21 @@ When using the -Force parameter, a PSCustomObject is returned indicating success
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $task = Remove-HPOVPowerDevice -PowerDevice "iPDU16" | Wait-HPOVTaskComplete
+$task = Remove-HPOVPowerDevice -PowerDevice "iPDU16" | Wait-HPOVTaskComplete
 </pre>
 Remove the power device specifed by name. Wait for remove to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $ipdu = Get-HPOVPowerDevice -name "iPDU24"
-PS C:\> Remove-HPOVPowerDevice -PowerDevice $ipdu -force -confirm:$false
+$ipdu = Get-HPOVPowerDevice -name "iPDU24"
+Remove-HPOVPowerDevice -PowerDevice $ipdu -force -confirm:$false
 
 </pre>
 Force-Remove the profile specifed by $ipdu. Disable confirmation prompt.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVPowerDevice | Remove-HPOVPowerDevice
+Get-HPOVPowerDevice | Remove-HPOVPowerDevice
 </pre>
 Search for all power devices and remove them from appliance.
 

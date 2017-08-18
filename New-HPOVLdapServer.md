@@ -63,19 +63,19 @@ New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Certificate C:\dir\servera.cer
+$ServerA = New-HPOVLdapServer -Name servera.domain.com -Certificate C:\dir\servera.cer
 </pre>
 Define a new Directory Server, ServerA, specifying the Base64 Public Certificate and using the default LDAP SSL port 636.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $ServerA = New-HPOVLdapServer -Name servera.domain.com -Port 2636 -Certificate C:\dir\servera.cer
+$ServerA = New-HPOVLdapServer -Name servera.domain.com -Port 2636 -Certificate C:\dir\servera.cer
 </pre>
 Define a new Directory Server, ServerA, specifying the Base64 Public Certificate, using a custom LDAP SSL port.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $dc1,$dc2 = 'dc1.mydomain.com','dc2.mydomain.com' | New-HPOVLdapServer
+$dc1,$dc2 = 'dc1.mydomain.com','dc2.mydomain.com' | New-HPOVLdapServer
 </pre>
 Create two new authentication directory servers, with the CMDLET retrieving the certificate directly from the auth servers.
 

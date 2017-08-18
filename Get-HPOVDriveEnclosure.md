@@ -57,7 +57,7 @@ Multiple resource objects.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVDriveEnclosure
+Get-HPOVDriveEnclosure
 Appliance Name              State Status    Serial Number Drive Bays I/O Adapters
 --------- ----              ----- ------    ------------- ---------- ------------
 appliance 0000A66101, bay 1 On    Monitored SN123100      40/40      2

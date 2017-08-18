@@ -69,13 +69,13 @@ A PSCustomObject is returned indicating successful removal of the resource
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Remove-HPOVSanManager bna.contoso.com
+Remove-HPOVSanManager bna.contoso.com
 </pre>
 Remove the bna.contoso.com SAN Manager from the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVSanManager | Remove-HPOVSanManager
+Get-HPOVSanManager | Remove-HPOVSanManager
 </pre>
 Remove all SAN Managers from all connected appliances.
 

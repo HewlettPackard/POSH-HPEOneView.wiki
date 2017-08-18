@@ -80,25 +80,25 @@ Multiple Logical Interconnects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLogicalInterconnect
+Get-HPOVLogicalInterconnect
 </pre>
 Returns all Logical Interconnect defined on the appliance to standard output.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLogicalInterconnect "Production"
+Get-HPOVLogicalInterconnect "Production"
 </pre>
 Returns just the Production Logical Interconnect object to standard output.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $myLogicalICs = Get-HPOVLogicalInterconnect
+$myLogicalICs = Get-HPOVLogicalInterconnect
 </pre>
 Returns the Get-HPOVLogicalInterconnect query and stores it in the object $myLogicalICs
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVLogicalInterconnect -Export "c:\myApplianceConfig\LogicaICs.json"
+Get-HPOVLogicalInterconnect -Export "c:\myApplianceConfig\LogicaICs.json"
 </pre>
 Returns the Get-HPOVLogicalInterconnect query results to the file c:\myApplianceConfig\LogicaICs.json
 

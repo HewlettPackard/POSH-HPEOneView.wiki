@@ -62,13 +62,13 @@ The HPE OneView PowerShell Library or Appliance version information
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVVersion
+Get-HPOVVersion
 </pre>
 Get the HPE OneView PowerShell library version
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVVersion -ApplianceVer
+Get-HPOVVersion -ApplianceVer
 PowerShell Library Version : 1.20.208.0
 Library Path               : C:\Users\user\Documents\WindowsPowerShell\Modules\HPOneView.120
 Appliance Major Version    : 1
@@ -81,7 +81,7 @@ Get the HPE OneView PowerShell library, Appliance and X-API version information
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVVersion -CheckOnline
+Get-HPOVVersion -CheckOnline
 PowerShell Library Version : 1.20.166.0
 Library Path               : C:\Users\user\Documents\WindowsPowerShell\Modules\hponeview.120
 

@@ -50,7 +50,7 @@ If successful, returns a resource
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLoginMessage
+Get-HPOVLoginMessage
 Appliance   : hpov1.domain.com
 Message     : ************************************
               *****        WARNING        ********

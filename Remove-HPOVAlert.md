@@ -66,7 +66,7 @@ Status object indicating the resource was removed.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVAlert -State Cleared | Remove-HPOVAlert
+Get-HPOVAlert -State Cleared | Remove-HPOVAlert
 </pre>
 Remove all cleared alerts on the appliance.
 

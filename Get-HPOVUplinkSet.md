@@ -87,25 +87,25 @@ Multiple Uplink Sets
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $UplinkSets = Get-HPOVUplinkSet
+$UplinkSets = Get-HPOVUplinkSet
 </pre>
 Get list of all Uplink Sets.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVUplinkSet -name "Production Networks"
+Get-HPOVUplinkSet -name "Production Networks"
 </pre>
 Get the 'Production Networks' Uplink Set(s).
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVUplinkSet -name "Production Networks" -report
+Get-HPOVUplinkSet -name "Production Networks" -report
 </pre>
 Get the 'Production Networks' Uplink Set(s), and generate a report.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVUplinkSet -name "Production Networks" -liname "Encl1-LI" -report
+Get-HPOVUplinkSet -name "Production Networks" -liname "Encl1-LI" -report
 </pre>
 Get the 'Production Networks' Uplink Set that is associated with 'Encl1-LI' Logical Interconnect and generate a report.
 

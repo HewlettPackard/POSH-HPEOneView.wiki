@@ -82,13 +82,13 @@ The updated alert
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVAlert -InputObject $Alert -Cleared
+Set-HPOVAlert -InputObject $Alert -Cleared
 </pre>
 Clears the alert.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVAlert -AlertState Active | Set-HPOVAlert -Cleared
+Get-HPOVAlert -AlertState Active | Set-HPOVAlert -Cleared
 </pre>
 Get all alerts in an 'Active' state, and set their state to 'Cleared'.
 

@@ -71,12 +71,12 @@ Object with status confirmation the resource was deleted.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVDataCenter -Name DC2 | Remove-HPOVDataCenter</pre>
+Get-HPOVDataCenter -Name DC2 | Remove-HPOVDataCenter</pre>
 Remove 'DC2' datacenter resource from the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVDataCenter | Remove-HPOVDataCenter</pre>
+Get-HPOVDataCenter | Remove-HPOVDataCenter</pre>
 Remove Datacenter resources from the appliance.
 
 

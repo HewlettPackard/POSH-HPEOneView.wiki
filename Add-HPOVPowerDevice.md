@@ -82,7 +82,7 @@ Async Task resource to monitor progress.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Add-HPOVPowerDevice ipdu24.example.com admin password
+Add-HPOVPowerDevice ipdu24.example.com admin password
 </pre>
 Add the iPDU to the appliance.
 

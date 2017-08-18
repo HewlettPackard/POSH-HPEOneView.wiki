@@ -69,13 +69,13 @@ Async task that tracks the server refresh request
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVServer "Encl1, Bay 1" | Update-HPOVServer | Wait-HPOVTaskComplete
+Get-HPOVServer "Encl1, Bay 1" | Update-HPOVServer | Wait-HPOVTaskComplete
 </pre>
 Refresh the state of the provided server hardware device.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $task = Get-HPOVServerProfile "Profile1" | Update-HPOVServer
+$task = Get-HPOVServerProfile "Profile1" | Update-HPOVServer
 </pre>
 Refresh the state of the server hardware device assigned to the Server Profile object.
 

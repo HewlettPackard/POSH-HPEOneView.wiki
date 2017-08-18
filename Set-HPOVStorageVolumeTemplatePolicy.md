@@ -62,12 +62,12 @@ Returned boolean value after changing policy
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVStorageVolumeTemplatePolicy
+Get-HPOVStorageVolumeTemplatePolicy
 Appliance               Name                          Value
 ---------               ----                          -----
 MyAppliance.domain.com  StorageVolumeTemplateRequired true
 
-PS C:\> Set-HPOVStorageVolumeTemplatePolicy -disable -ApplianceConnection $ConnectedSessions
+Set-HPOVStorageVolumeTemplatePolicy -disable -ApplianceConnection $ConnectedSessions
 
 Appliance               Name                          Value
 ---------               ----                          -----

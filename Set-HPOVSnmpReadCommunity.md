@@ -57,7 +57,7 @@ _**None.**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVSnmpReadCommunity -name "MySNMPC0mmunity"
+Set-HPOVSnmpReadCommunity -name "MySNMPC0mmunity"
 </pre>
 Set the appliance SNMP Read Community string to the new value.
 

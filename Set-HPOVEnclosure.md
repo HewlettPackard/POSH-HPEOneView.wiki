@@ -69,13 +69,13 @@ Collection of async tasks
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVEnclosure -Name '0000A66101' -ErrorAction Stop | Set-HPOVEnclosure -Name 'MyEnclName1' | Wait-HPOVTaskComplete
+Get-HPOVEnclosure -Name '0000A66101' -ErrorAction Stop | Set-HPOVEnclosure -Name 'MyEnclName1' | Wait-HPOVTaskComplete
 </pre>
 Set the provided Synergy Frame resource Name to a new value.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVEnclosure -Name '0000A66101' -ErrorAction Stop | Set-HPOVEnclosure -Name 'MyEnclName1' -RackName 'DC11-Rack4A' | Wait-HPOVTaskComplete
+Get-HPOVEnclosure -Name '0000A66101' -ErrorAction Stop | Set-HPOVEnclosure -Name 'MyEnclName1' -RackName 'DC11-Rack4A' | Wait-HPOVTaskComplete
 </pre>
 Set the provided Synergy Frame resource Name and RackName to a new value.
 

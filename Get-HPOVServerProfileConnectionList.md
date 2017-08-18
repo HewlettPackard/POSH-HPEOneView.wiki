@@ -55,7 +55,7 @@ Formatted table of Server Profile Connections
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVServerProfileConnectionList "test"
+Get-HPOVServerProfileConnectionList "test"
 serverProfile   portId    cid networkType macAddress        wwpn             boot      arrayTarget lun
 -------------   --------  --- ----------- ----------        ----             ----      ----------- ---                     
 test            Flb 1:1-a   1 Ethernet    36:37:6B:90:00:08 1000378079e00011 Primary                  

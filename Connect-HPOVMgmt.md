@@ -108,7 +108,7 @@ On error, appliance response is returned.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Connect-HPOVMgmt -appliance myappliance.domain.com
+Connect-HPOVMgmt -appliance myappliance.domain.com
 ConnectionID Name                   UserName      AuthLoginDomain
 ------------ ----                   --------      ---------------
 1            myappliance.domain.com Administrator LOCAL
@@ -118,7 +118,7 @@ Connect to a specific appliance FQDN.  The user will be prompted for authenticat
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Connect-HPOVMgmt -appliance myappliance.domain.com:11223
+Connect-HPOVMgmt -appliance myappliance.domain.com:11223
 </pre>
 Connect to a specific appliance, where the target TCP port isn't the default.  The user will be prompted for authentication provider, user name and password.
 

@@ -127,24 +127,24 @@ Newly created datacenter.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $DataCenter1Name = 'LA DC 12'
+$DataCenter1Name = 'LA DC 12'
 
-PS C:\> $DataCenter1Width = 30
+$DataCenter1Width = 30
 
-PS C:\> $DataCenter1Depth = 30
+$DataCenter1Depth = 30
 
-PS C:\> $DataCenter1Voltage = 220
+$DataCenter1Voltage = 220
 
-PS C:\> $DataCenter1PowerCosts = 0.07
+$DataCenter1PowerCosts = 0.07
 
-PS C:\> $DataCenter1CoolingCapacity = 250
+$DataCenter1CoolingCapacity = 250
 
-PS C:\> New-HPOVDataCenter -Name $DataCenter1Name -Width $DataCenter1Width -Depth $DataCenter1Depth -DefaultVoltage $DataCenter1Voltage -PowerCosts $DataCenter1PowerCosts -CoolingCapacity $DataCenter1CoolingCapacity</pre>
+New-HPOVDataCenter -Name $DataCenter1Name -Width $DataCenter1Width -Depth $DataCenter1Depth -DefaultVoltage $DataCenter1Voltage -PowerCosts $DataCenter1PowerCosts -CoolingCapacity $DataCenter1CoolingCapacity</pre>
 Create new 'LA DC 12' datacenter.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $NewDCParams = @{
+$NewDCParams = @{
 
 Name             = 'Houston DC1';
 	Width            = 10668;

@@ -78,13 +78,13 @@ Formatted table view of storage volume resources
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVStorageVolume
+Get-HPOVStorageVolume
 </pre>
 Return all storage volume resource objects.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVStorageVolume
+Get-HPOVStorageVolume
 Name                          Provisioning Provisioned Sharing Storage System Storage Pool Used By
 ----                          ------------ ----------- ------- -------------- ------------ -------
 My Volume 1                   Thin         10.00 GB    Private HP-P10000-2    R1_FC        No server profiles

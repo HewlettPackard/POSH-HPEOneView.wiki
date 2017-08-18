@@ -61,7 +61,7 @@ Resource deleted response.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Remove-HPOVScmbCertificates
+Remove-HPOVScmbCertificates
 </pre>
 Remove the SCMB (rabbitmq_readonly) certificate key pair from an appliance.
 

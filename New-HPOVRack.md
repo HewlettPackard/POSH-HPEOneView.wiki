@@ -106,7 +106,7 @@ Newly created rack.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Params = @{
+$Params = @{
 
 	Name         = 'Rack-230';
 	ThermalLimit = 10000;
@@ -118,7 +118,7 @@ PS C:\> $Params = @{
 	Width        = 600
 
 }
-PS C:\> New-HPOVRack @Params</pre>
+New-HPOVRack @Params</pre>
 Create new 'Rack-230' rack resource.
 
 

@@ -51,7 +51,7 @@ The SNMP Read Community
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVSnmpReadCommunity
+Get-HPOVSnmpReadCommunity
 </pre>
 Retrieve the SNMP Read Community string the appliance is configured to use from all connected sessions.
 

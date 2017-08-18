@@ -55,7 +55,7 @@ Managed SAN Zone resource object
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVSanZone
+Get-HPOVSanZone
 Appliance SAN    Name       State   Status Members
 --------- ---    ----       -----   ------ -------
 appliance SAN1_1 dummy_zone Managed OK
@@ -68,7 +68,7 @@ Return all SAN Zones from the appliance(s).
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVManagedSan SAN1_0 | Get-HPOVSanZone
+Get-HPOVManagedSan SAN1_0 | Get-HPOVSanZone
 Appliance SAN    Name       State   Status Members
 --------- ---    ----       -----   ------ -------
 appliance SAN1_0 dummy_zone Managed OK
@@ -79,15 +79,15 @@ Return the specific SAN Zone for the specified Managed SAN resource from the app
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVManagedSan SAN1_0 | Get-HPOVSanZone
-PS C:\> $Zones = Get-HPOVManagedSan SAN1_0 | Get-HPOVSanZone
-PS C:\> $Zones | ? Name -eq 'Node_1_7'
+Get-HPOVManagedSan SAN1_0 | Get-HPOVSanZone
+$Zones = Get-HPOVManagedSan SAN1_0 | Get-HPOVSanZone
+$Zones | ? Name -eq 'Node_1_7'
 
 Appliance SAN    Name     State   Status Members
 --------- ---    ----     -----   ------ -------
 hpov-tot2 SAN1_0 Node_1_7 Managed OK     {Initiator_Node_1_7, Target_ThreePAR72004506_0_2_1, Target_ThreePAR72004506_1_2_1}
 
-PS C:\> ($Zones | ? Name -eq 'Node_1_7').members
+($Zones | ? Name -eq 'Node_1_7').members
 
 Name                          WWN
 ----                          ---

@@ -41,7 +41,7 @@ _**System.IO.File**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Stop-HPOVLibraryTrace
+Stop-HPOVLibraryTrace
 </pre>
 Transcript stopped, output file is C:\Users\Administrator\1604251128_HPOV_transcript.trace
 

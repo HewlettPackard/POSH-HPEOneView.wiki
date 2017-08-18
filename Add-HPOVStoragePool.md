@@ -74,14 +74,14 @@ Multiple async task resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Add-HPOVStoragePool -StorageSystem "HP3PAR_1" -PoolName "HP_CPG1"
+Add-HPOVStoragePool -StorageSystem "HP3PAR_1" -PoolName "HP_CPG1"
 </pre>
 Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.  PoolName parameter data type will be converted from System.String to System.Collections.ArrayList .
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $myPools = "cpg1","cpg2"
-PS C:\> Add-HPOVStoragePool "HP3PAR_1" $myPools
+$myPools = "cpg1","cpg2"
+Add-HPOVStoragePool "HP3PAR_1" $myPools
 
 </pre>
 Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.

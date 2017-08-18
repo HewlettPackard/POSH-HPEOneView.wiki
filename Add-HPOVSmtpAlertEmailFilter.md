@@ -86,13 +86,13 @@ Returns an async task resource to monitor.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Add-HPOVSmtpAlertEmailFilter -Name 'Monitor CPU Error and Warning conditions' -query 'CPU status:warning or status:critical' -emails admin1@domain.com,admin2@domain.com
+Add-HPOVSmtpAlertEmailFilter -Name 'Monitor CPU Error and Warning conditions' -query 'CPU status:warning or status:critical' -emails admin1@domain.com,admin2@domain.com
 </pre>
 Set SMTP Alert to notify when system CPU status is either 'warning' or 'critical', and email 2 addresses.
 
 
  <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $Script:NewAlertFilterResults = Add-HPOVSmtpAlertEmailFilter -Name 'My Test Filter 3' -Filter 'status:critical' -Emails 'user1@domain.com','user2@domain.com' -Scope 'My new Scope','My new Scope2' -Async
+$Script:NewAlertFilterResults = Add-HPOVSmtpAlertEmailFilter -Name 'My Test Filter 3' -Filter 'status:critical' -Emails 'user1@domain.com','user2@domain.com' -Scope 'My new Scope','My new Scope2' -Async
 </pre>
 Create a new email critical alert for the two scope names, and return the Async Task object without waiting.
 

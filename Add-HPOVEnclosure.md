@@ -135,20 +135,20 @@ Async task Resource object for monitoring the enclosure import process.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Add-HPOVEnclosure -oa "192.168.1.1" -enclGroupName EG1 -user admin -pass hpinvent -license OneView
+Add-HPOVEnclosure -oa "192.168.1.1" -enclGroupName EG1 -user admin -pass hpinvent -license OneView
 </pre>
 Add a new enclosure to the appliance, using the EG1 Enclosure Group.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Add-HPOVEnclosure -oa "192.168.1.1" -enclGroupName EG1 -user admin -pass hpinvent -license OneView -confirm:$false
+Add-HPOVEnclosure -oa "192.168.1.1" -enclGroupName EG1 -user admin -pass hpinvent -license OneView -confirm:$false
 Add a new enclosure to the appliance, using the EG1 Enclosure Group, and force add the target enclosure.
 </pre>
 THIS IS A DISTRUCTIVE PROCESS IF AN EXISTING VC DOMAIN EXISTS.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Add-HPOVEnclosure -oa "192.168.1.1" -user admin -pass hpinvent -monitored
+Add-HPOVEnclosure -oa "192.168.1.1" -user admin -pass hpinvent -monitored
 </pre>
 Add a new enclosure to the appliance for monitoring only.
 

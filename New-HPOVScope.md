@@ -85,19 +85,19 @@ Appliance Scope resource object.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> New-HPOVScope -Name MyFinanceScope
+New-HPOVScope -Name MyFinanceScope
 </pre>
 Create a 'MyFinanceScope' for the default appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> New-HPOVScope -Name MyFinanceScope -Descrition 'Finance Scope of resources'
+New-HPOVScope -Name MyFinanceScope -Descrition 'Finance Scope of resources'
 </pre>
 Create a 'MyFinanceScope' with a descrition for the default appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> New-HPOVScope -Name MyFinanceScope -Descrition 'Finance Scope of resources' -ApplianceConnection $ConnectedSessions
+New-HPOVScope -Name MyFinanceScope -Descrition 'Finance Scope of resources' -ApplianceConnection $ConnectedSessions
 </pre>
 Create a 'MyFinanceScope' with a descrition for all appliance connections.
 

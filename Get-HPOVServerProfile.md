@@ -97,7 +97,7 @@ _**System.Management.Automation.PSCustomObject**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVServerProfile 
+Get-HPOVServerProfile 
 Profile Name   Managing BIOS Managing Firmware Assigned      State
 ------------   ------------- ----------------- --------      -----
 Copy of test 2         False             False Unassigned    Normal
@@ -115,19 +115,19 @@ Generate a list of all server profiles.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $profile = Get-HPOVServerProfile -Name "SA"
+$profile = Get-HPOVServerProfile -Name "SA"
 </pre>
 Return the server profile resource with name "SA".
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $profiles = Get-HPOVServerProfile -Name profile*
+$profiles = Get-HPOVServerProfile -Name profile*
 </pre>
 Return server profile resources that match 'profile*'.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -name 'test 1' -list
+Get-HPOVServerProfile -name 'test 1' -list
 Profile Name   Managing BIOS Managing Firmware Assigned      State
 ------------   ------------- ----------------- --------      -----
 Test 1                 False             False Unassigned    Normal
@@ -136,7 +136,7 @@ Generate a report of a specific server profile.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -unassigned
+Get-HPOVServerProfile -unassigned
 Profile Name   Managing BIOS Managing Firmware Assigned      State
 ------------   ------------- ----------------- --------      -----
 Copy of test 2         False             False Unassigned    Normal
@@ -147,13 +147,13 @@ Generate a list of all Unassigned server profiles.
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -export -location c:\profiles
+Get-HPOVServerProfile -export -location c:\profiles
 </pre>
 Save all Server Profile objects to their own backup file to C:\profiles.
 
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -name Profile1 -export -location c:\profiles
+Get-HPOVServerProfile -name Profile1 -export -location c:\profiles
 </pre>
 Save Profile1 Server Profile object to its own backup file in C:\profiles.
 

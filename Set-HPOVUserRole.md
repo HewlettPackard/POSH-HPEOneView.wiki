@@ -70,7 +70,7 @@ Updated user account with new role(s)
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVUserRole -user Sally -roleName "Server Administrator"
+Set-HPOVUserRole -user Sally -roleName "Server Administrator"
 </pre>
 Set the Server Administrator role for Sally's user account.
 

@@ -71,15 +71,15 @@ Error message of in-use license key
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $LicenseKeys = Get-HPOVlicense
-PS C:\> Remove-HPOVLicense $LicenseKeys[0]
+$LicenseKeys = Get-HPOVlicense
+Remove-HPOVLicense $LicenseKeys[0]
 
 </pre>
 Get all installed licenses saving them to $LicenseKeys, then calling Remove-HPOVLicense to remove the first key in the variable.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVlicense | Remove-HPOVLicense
+Get-HPOVlicense | Remove-HPOVLicense
 </pre>
 Get all installed licenses and remove them.
 

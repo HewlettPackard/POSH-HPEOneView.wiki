@@ -80,19 +80,19 @@ Collection of Appliance Scope resource objects.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVScope
+Get-HPOVScope
 </pre>
 List all available scopes on the connected default appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVScope -Name MyFinanceScope
+Get-HPOVScope -Name MyFinanceScope
 </pre>
 Return the 'MyFinanceScope' scope resource from the conncted default appliance.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVScope -Name My* -ApplianceConnection $ConnectedSessions
+Get-HPOVScope -Name My* -ApplianceConnection $ConnectedSessions
 </pre>
 Use wildcard search for a specific scope on all connected appliances.
 

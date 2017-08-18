@@ -140,7 +140,7 @@ Object that contains the 'base64data' property of the certificate
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $CSR = @{
+$CSR = @{
 >> 	Country = "US";
 >>  State = "California";
 >>  City = "Palo Alto";
@@ -149,7 +149,7 @@ PS C:\> $CSR = @{
 >>  AlternativeName = "hpov.example.com,192.168.1.1,hpov"
 >> }
 >>
-PS C:\> New-HPOVApplianceSelfSignedCertificate @CSR -ApplianceConnection Appliance.domain.com
+New-HPOVApplianceSelfSignedCertificate @CSR -ApplianceConnection Appliance.domain.com
 
 </pre>
 Generate Self-Signed Certificate for the appliance.

@@ -81,36 +81,36 @@ Collection of Server Profile Controller configuration objects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'MyDisk' | New-HPOVServerProfileLogicalDiskController -Initialize
+$LogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'MyDisk' | New-HPOVServerProfileLogicalDiskController -Initialize
 </pre>
 Create a default Logical Disk and Controller configuration object policy.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> New-HPOVServerProfileLogicalDiskController -Mode HBA
+New-HPOVServerProfileLogicalDiskController -Mode HBA
 </pre>
 Create an HBA controller policy, which will then set the controller to JBOD mode.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $LogicalDisk1 = New-HPOVServerProfileLogicalDisk -Name 'MyDisk'
-PS C:\> $LogicalDisk2 = New-HPOVServerProfileLogicalDisk -Name 'MyDisk2'
-PS C:\> $Controller = New-HPOVServerProfileLogicalDiskController -Initialize -LogicalDisk $LogicalDisk1,$LogicalDisk2
+$LogicalDisk1 = New-HPOVServerProfileLogicalDisk -Name 'MyDisk'
+$LogicalDisk2 = New-HPOVServerProfileLogicalDisk -Name 'MyDisk2'
+$Controller = New-HPOVServerProfileLogicalDiskController -Initialize -LogicalDisk $LogicalDisk1,$LogicalDisk2
 </pre>
 Create a default Logical Disk and Controller configuration object policy.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> $LogicalDisk1 = New-HPOVServerProfileLogicalDisk -Name Boot -RAID RAID1 -MinDriveSize 300 -MaxDriveSize 300 -DriveType SAS -Bootable $True
-PS C:\> $LogicalDisk2 = New-HPOVServerProfileLogicalDisk -Name Data -RAID RAID5 -NumberofDrives 5 -MinDriveSize 300 -MaxDriveSize 300 -DriveType SAS
-PS C:\> $Controller = New-HPOVServerProfileLogicalDiskController -ControllerID 'Mezz 1' -Mode RAID -LogicalDisk $LogicalDisk1,$LogicalDisk2
+$LogicalDisk1 = New-HPOVServerProfileLogicalDisk -Name Boot -RAID RAID1 -MinDriveSize 300 -MaxDriveSize 300 -DriveType SAS -Bootable $True
+$LogicalDisk2 = New-HPOVServerProfileLogicalDisk -Name Data -RAID RAID5 -NumberofDrives 5 -MinDriveSize 300 -MaxDriveSize 300 -DriveType SAS
+$Controller = New-HPOVServerProfileLogicalDiskController -ControllerID 'Mezz 1' -Mode RAID -LogicalDisk $LogicalDisk1,$LogicalDisk2
 </pre>
 Create a HPE Synergy D3940 RAID disk policy, with a bootable volume.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> $AvailableDriveType = Get-HPOVSasLogicalInterconnect -Name 'LE1-Default SAS Synergy LIG-3' -ErrorAction Stop | Get-HPOVAvailableDriveType  | ? { $_.Type -eq 'SASHDD' -and $_.capacity -eq 900 }
-PS C:\> $NewLogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'LD1_RAID5_900GB_SASHDD' -DriveSelectionBy DriveType -NumberofDrives 6 -RAID RAID5 -AvailableDriveType $AvailableDriveType
+$AvailableDriveType = Get-HPOVSasLogicalInterconnect -Name 'LE1-Default SAS Synergy LIG-3' -ErrorAction Stop | Get-HPOVAvailableDriveType  | ? { $_.Type -eq 'SASHDD' -and $_.capacity -eq 900 }
+$NewLogicalDisk = New-HPOVServerProfileLogicalDisk -Name 'LD1_RAID5_900GB_SASHDD' -DriveSelectionBy DriveType -NumberofDrives 6 -RAID RAID5 -AvailableDriveType $AvailableDriveType
 C:\> $Controller = New-HPOVServerProfileLogicalDiskController -ControllerID 'Mezz 1' -Mode RAID -LogicalDisk $NewLogicalDisk
 </pre>
 Create a RAID5 Logical Disk for a Server Profile using D3940 storage, and a specific available drive type, 900GB capacity and SASHDD type, and assign it to a new Controller.

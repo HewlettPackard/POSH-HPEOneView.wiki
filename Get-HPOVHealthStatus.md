@@ -52,7 +52,7 @@ Appliance health report in table format.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVHealthStatus
+Get-HPOVHealthStatus
 </pre>
 Get the HPE OneView appliance health.
 

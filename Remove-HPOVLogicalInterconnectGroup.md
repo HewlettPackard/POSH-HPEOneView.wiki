@@ -76,15 +76,15 @@ Removal Task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $lig = Get-HPOVLogicalInterconnectGroup -Name "My-LIG"
-PS C:\> Remove-HPOVLogicalInterconnectGroup $lig -confirm:$false
+$lig = Get-HPOVLogicalInterconnectGroup -Name "My-LIG"
+Remove-HPOVLogicalInterconnectGroup $lig -confirm:$false
 
 </pre>
 Remove the logical interconnect group specifed by $lig. Disable confirmation prompt.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLogicalInterconnectGroup | Remove-HPOVLogicalInterconnectGroup
+Get-HPOVLogicalInterconnectGroup | Remove-HPOVLogicalInterconnectGroup
 </pre>
 Search for all logical interconnect groups and remove them from all connected appliances.
 

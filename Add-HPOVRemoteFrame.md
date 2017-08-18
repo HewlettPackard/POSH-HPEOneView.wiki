@@ -53,14 +53,14 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  
-Async task Resource object for monitoring the enclosure import process.
+Async task Resource object for monitoring.
 
 
 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Add-HPOVRemoteFrame -Hostname fe80::c8f:fbcb:aa8a:97c8</pre>
+Add-HPOVRemoteFrame -Hostname fe80::c8f:fbcb:aa8a:97c8</pre>
 Add the specified remote HPE Synergy Frame.
 
 

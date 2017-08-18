@@ -108,8 +108,8 @@ Multiple configured Authentication Directories
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $ServerA,$ServerB = servera.domain.com,serverb.domain.com | New-HPOVLdapServer
-PS C:\> New-HPOVLdapDirectory -name Domain1 -AD -basedn 'dc=domain,dc=com' -servers $ServerA,$ServerB -Username MyAdminAccount@domain.com
+$ServerA,$ServerB = servera.domain.com,serverb.domain.com | New-HPOVLdapServer
+New-HPOVLdapDirectory -name Domain1 -AD -basedn 'dc=domain,dc=com' -servers $ServerA,$ServerB -Username MyAdminAccount@domain.com
 
 </pre>
 Add a new directory with two directory servers, and be prompted for your directory account password.

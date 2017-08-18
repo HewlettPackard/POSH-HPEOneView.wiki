@@ -80,7 +80,7 @@ Collection of remove Logical Switch async task resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVSwitchType -Name "Cisco Nexus 56xx" | New-HPOVLogicalSwitchGroup -Name 'My Logical Switch Group Policy 1' -NumberOfSwitches 2 </pre>
+Get-HPOVSwitchType -Name "Cisco Nexus 56xx" | New-HPOVLogicalSwitchGroup -Name 'My Logical Switch Group Policy 1' -NumberOfSwitches 2 </pre>
 Create a Logical Switch Group fro the "Cisco Nexus 5600" series, specifying 2 expected switches.
 
 

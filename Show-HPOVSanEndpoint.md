@@ -62,7 +62,7 @@ Async task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Show-HPOVSanEndpoint
+Show-HPOVSanEndpoint
 Appliance WWN                     Port Type Online SAN Name Zone Name
 --------- ---                     --------- ------ -------- ---------
 hpov-tot2 10:00:F6:9F:5F:70:00:02 N_Port    False  SAN1_1   Node_1_8
@@ -86,7 +86,7 @@ Return all SAN Endpoints from the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVManagedSan SAN1_1 | Show-HPOVSanEndpoint
+Get-HPOVManagedSan SAN1_1 | Show-HPOVSanEndpoint
 Appliance WWN                     Port Type Online SAN Name Zone Name
 --------- ---                     --------- ------ -------- ---------
 hpov-tot2 20:00:00:02:AC:00:08:E3 N_Port    True   SAN1_1   Node_1_8
@@ -102,7 +102,7 @@ Return all SAN Endpoints for the specified Managed SAN resource from the applian
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Show-HPOVSanEndpoint -WWN 10:00:F6:9F:5F:70:00:02
+Show-HPOVSanEndpoint -WWN 10:00:F6:9F:5F:70:00:02
 Appliance WWN                     Port Type Online SAN Name Zone Name
 --------- ---                     --------- ------ -------- ---------
 hpov-tot2 10:00:F6:9F:5F:70:00:02 N_Port    False  SAN1_1   Node_1_8

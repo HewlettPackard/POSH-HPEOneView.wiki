@@ -80,25 +80,25 @@ Multiple Network Sets
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVNetworkSet
+Get-HPOVNetworkSet
 </pre>
 Returns all Network Sets defined on the appliance to standard output.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVNetworkSet -Name "Production"
+Get-HPOVNetworkSet -Name "Production"
 </pre>
 Returns just the Production Network Set object to standard output.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $myNetSets = Get-HPOVNetworkSet
+$myNetSets = Get-HPOVNetworkSet
 </pre>
 Returns the Get-HPOVNetworkSet query and stores it in the object $myNetSets
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVNetworkSet -exportFile "c:\myApplianceConfig\Network-Sets.json"
+Get-HPOVNetworkSet -exportFile "c:\myApplianceConfig\Network-Sets.json"
 </pre>
 Returns the Get-HPOVNetworkSet query results to the file c:\myApplianceConfig\Network-Sets.json
 

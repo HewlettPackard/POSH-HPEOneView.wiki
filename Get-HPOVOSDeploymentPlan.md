@@ -15,7 +15,7 @@ Retreive an HPE Synergy Image Streamer OS Deployment Plan.
 
 ### Detailed Description
 <p>
-Not implemented
+Use this Cmdlet to return defined OS Deployment Plans on an HPE Synergy Image Streamer appliance.  The OS Deployment Plan will define the delivery of the stateless OS.  The resource object will also provide the custom attributes allowed.  Use the Get-HPOVOSDeploymentAttribute to return the collection object of attributes.
 
 
 ### Parameters
@@ -59,12 +59,12 @@ A collection or HPE Synergy Image Streamer OS Deployment plan objects.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVOSDeploymentPlan</pre>
+Get-HPOVOSDeploymentPlan</pre>
 Retrieve all defined OS Deployment Plans found on the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVOSDeploymentPlan -Name "My OS Deployment Plan"</pre>
+Get-HPOVOSDeploymentPlan -Name "My OS Deployment Plan"</pre>
 Retrieve the specified OS Deployment Plan on the appliance.
 
 

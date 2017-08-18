@@ -82,13 +82,13 @@ Collection of MAC Address Table entries
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Show-HPOVLogicalInterconnectMacTable
+Show-HPOVLogicalInterconnectMacTable
 </pre>
 Return as many MAC Addresses allowed by the API for all Logical Interconnect resources.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100
+Show-HPOVLogicalInterconnectMacTable -network VLAN100
 Enclosure Interconnect    Interface Address           Type    Network   VLAN
 --------- ------------    --------- -------           ----    -------   ----
 Encl1      interconnect 2 LAG 27    38:22:D6:35:5A:62 Learned VLAN100  30
@@ -100,7 +100,7 @@ Display all available MAC Addresses learned in 'VLAN100' network in all Logical 
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Show-HPOVLogicalInterconnectMacTable -network VLAN100 -exportfile C:\reports\Encl1-LI_vlan100_mactable.csv
+Show-HPOVLogicalInterconnectMacTable -network VLAN100 -exportfile C:\reports\Encl1-LI_vlan100_mactable.csv
 </pre>
 Retrieve the available MAC Addresses learned in 'VLAN100' network, and export to C:\reports\Encl1-LI_vlan100_mactable.csv
 

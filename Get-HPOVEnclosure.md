@@ -82,19 +82,19 @@ The matching enclosure hardware resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $enclosures = Get-HPOVEnclosure
+$enclosures = Get-HPOVEnclosure
 </pre>
 Return all the enclosure hardware managed by this appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $enclosure = Get-HPOVEnclosure -Name "A"
+$enclosure = Get-HPOVEnclosure -Name "A"
 </pre>
 Return the enclosure hardware resource with name "A".
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVEnclosure
+Get-HPOVEnclosure
 Enclosure Name Serial Number Enclosure Model                Rack Name State      EG          Populated Bays
 -------------- ------------- ---------------                --------- -----      --          --------------
 Encl1          SGH100X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 16/16
@@ -105,7 +105,7 @@ Display a brief list of the enclosures managed or monitored by the appliance.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVEnclosure -Name Encl1 -report
+Get-HPOVEnclosure -Name Encl1 -report
 Enclosure Name Serial Number Enclosure Model                Rack Name FW Managed Baseline Name
 -------------- ------------- ---------------                --------- ---------- -------------
 Encl1          SGH100X6J1    BladeSystem c7000 Enclosure G2 Rack-173       False

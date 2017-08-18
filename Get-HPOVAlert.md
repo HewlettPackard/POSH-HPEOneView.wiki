@@ -133,55 +133,55 @@ Collection of HPE OneView Alerts.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $alerts = Get-HPOVAlert -severity CRITICAL
+$alerts = Get-HPOVAlert -severity CRITICAL
 </pre>
 Return all the critical alerts.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVServer 'Encl1, Bay 2' | Get-HPOVAlert -severity CRITICAL
+Get-HPOVServer 'Encl1, Bay 2' | Get-HPOVAlert -severity CRITICAL
 </pre>
 Return all the critical alerts for server 'Encl1, Bay 2'.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVServerProfile 'Profile 1' | Get-HPOVAlert
+Get-HPOVServerProfile 'Profile 1' | Get-HPOVAlert
 </pre>
 Return all the alerts for server profile 'Profile 1'.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert
+Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert
 </pre>
 Get all alerts for 'Encl1, interconnect 2' interconnect module.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert -severity Critical
+Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert -severity Critical
 </pre>
 Get 'critical' severity alerts for 'Encl1, interconnect 2' interconnect module.
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> Get-HPOVAlert -severity Critical -Count 5
+Get-HPOVAlert -severity Critical -Count 5
 </pre>
 Return the first 5 'critical' severity alerts.
 
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
-PS C:\> Get-HPOVAlert -severity Critical -Timespan (New-TimeSpan -Days 8)
+Get-HPOVAlert -severity Critical -Timespan (New-TimeSpan -Days 8)
 </pre>
 Return 'critical' severity alerts for the past 8 days.
 
 
  <pre> -------------------------- EXAMPLE 8 --------------------------<p>
-PS C:\> Get-HPOVAlert -severity Critical -Start '2016-12-01'
+Get-HPOVAlert -severity Critical -Start '2016-12-01'
 </pre>
 Return 'critical' severity alerts Starting at 2016-12-01 to now.
 
 
  <pre> -------------------------- EXAMPLE 9 --------------------------<p>
-PS C:\> Get-HPOVAlert -Start '2016-12-01' -End '2016-12-09
+Get-HPOVAlert -Start '2016-12-01' -End '2016-12-09
 </pre>
 Return all alerts Starting at 2016-12-01 to 2016-12-09.
 

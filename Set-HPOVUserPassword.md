@@ -60,7 +60,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVUserPassword MyCurrentPass NewP@ssw0rd
+Set-HPOVUserPassword MyCurrentPass NewP@ssw0rd
 </pre>
 Update your HPE OneView account password to the new value on all connected appliances.
 

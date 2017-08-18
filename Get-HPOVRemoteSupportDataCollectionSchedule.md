@@ -11,7 +11,8 @@ Retrieve Remote Support Schedule settings on an appliance.
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVRemoteSupportDataCollectionSchedule[ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVRemoteSupportDataCollectionSchedule [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVRemoteSupportDataCollectionSchedule[ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -58,7 +59,7 @@ The configured Remote Support data collection schedule.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVRemoteSupportDataCollectionSchedule"
+Get-HPOVRemoteSupportDataCollectionSchedule"
 </pre>
 Get the Remote Support data collection schedules.
 
@@ -76,6 +77,8 @@ Get the Remote Support data collection schedules.
 * [Get-HPOVRemoteSupportSetting](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportSetting)
 * [Get-HPOVRemoteSupportPartner](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportPartner)
 * [Set-HPOVRemoteSupportDataCollectionSchedule](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVRemoteSupportDataCollectionSchedule)
+* [Get-HPOVRemoteSupportEntitlementStatus](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportEntitlementStatus)
+* [Update-HPOVRemoteSupportEntitlementStatus](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVRemoteSupportEntitlementStatus)
 
 
 ***

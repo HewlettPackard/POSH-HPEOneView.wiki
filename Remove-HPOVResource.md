@@ -65,20 +65,20 @@ Removal async task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Remove-HPOVResource -Resource "/rest/resource/1234-5678-9123"
+Remove-HPOVResource -Resource "/rest/resource/1234-5678-9123"
 </pre>
 Removes the resource specified by the URI.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Remove-HPOVResource -nameOrUri "ServerProfile-A"
+Remove-HPOVResource -nameOrUri "ServerProfile-A"
 </pre>
 Removes the resource named "ServerProfile-A".  If multiple resources exist with the name "ServerProfile-A", an error is returned.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $MyResourceObject = send-hpovrequest "/rest/resource/1234-5678-9123"
-PS C:\> Remove-HPOVResource -Resource $MyResourceObject
+$MyResourceObject = send-hpovrequest "/rest/resource/1234-5678-9123"
+Remove-HPOVResource -Resource $MyResourceObject
 
 </pre>
 Removes the resource $MyReSourceObject.

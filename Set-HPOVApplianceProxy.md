@@ -69,20 +69,20 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
  
-Async task Resource object for monitoring the enclosure import process.
+Async task Resource object for monitoring.
 
 
 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVApplianceProxy -Hostname MyProxy.domain.com -Port 8080
+Set-HPOVApplianceProxy -Hostname MyProxy.domain.com -Port 8080
 </pre>
 Configure the appliance proxy server by providing the required Hostname and Port values.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Set-HPOVApplianceProxy -Hostname MyProxy.domain.com -Port 8080 -Username MyUserAccount -Password (ConvertTo-SecureString -String MyPassword -AsPlainText -Force)
+Set-HPOVApplianceProxy -Hostname MyProxy.domain.com -Port 8080 -Username MyUserAccount -Password (ConvertTo-SecureString -String MyPassword -AsPlainText -Force)
 </pre>
 Configure the appliance proxy server by providing the required Hostname and Port values, and using proxy authentication.
 

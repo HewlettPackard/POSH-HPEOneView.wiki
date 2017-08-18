@@ -57,13 +57,13 @@ Collection of matching potential power device connection objects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVPowerDevice "iPDU_A" | Get-HPOVPowerPotentialDeviceConnection
+Get-HPOVPowerDevice "iPDU_A" | Get-HPOVPowerPotentialDeviceConnection
 </pre>
 Return the potential power device connections for the "iPDU_A" power delivery device.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVPowerPotentialDeviceConnection "iPDU_A"
+Get-HPOVPowerPotentialDeviceConnection "iPDU_A"
 </pre>
 Return the potential power device connections for the "iPDU_A" power delivery device.
 

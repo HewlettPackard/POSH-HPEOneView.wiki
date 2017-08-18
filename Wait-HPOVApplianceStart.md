@@ -56,7 +56,7 @@ The Write-Progress cmdlet is used to display the startup progress
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Wait-HPOVApplianceStart -Appliance appliance.contoso.com
+Wait-HPOVApplianceStart -Appliance appliance.contoso.com
 </pre>
 Wait for the appliance to start, and specify the appliance name.
 

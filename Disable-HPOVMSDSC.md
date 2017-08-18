@@ -44,7 +44,7 @@ _**None.**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Disable-HPOVMSDSC
+Disable-HPOVMSDSC
 </pre>
 Configures Registry value to no longer overload Write-Host.
 

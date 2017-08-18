@@ -68,13 +68,13 @@ The individual rack member resource object.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVRack -Name Rack-221 | Get-HPOVRackMember</pre>
+Get-HPOVRack -Name Rack-221 | Get-HPOVRackMember</pre>
 Retrieve all rack members from the specified rack.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $Rack = Get-HPOVRack -Name Rack-221
-PS C:\> Get-HPOVRackMember -InputObject $Rack -Name ProdDL380*</pre>
+$Rack = Get-HPOVRack -Name Rack-221
+Get-HPOVRackMember -InputObject $Rack -Name ProdDL380*</pre>
 Retrieve rack members that begin with 'ProdDL380' within the 'Rack-221' rack resource.
 
 

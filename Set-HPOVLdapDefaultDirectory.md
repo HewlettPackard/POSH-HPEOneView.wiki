@@ -72,7 +72,7 @@ Appliance Authentication Directory setting
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVLdapDefaultDirectory -InputObject "Domain1"
+Set-HPOVLdapDefaultDirectory -InputObject "Domain1"
 # CMDLET will create:
 # HKCU:\Software\Hewlett-Packard\HPOneView\AuthProvider#MyAppliance.domain.com REG_SZ, value = "Domain1"
 

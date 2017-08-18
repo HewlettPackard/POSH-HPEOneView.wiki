@@ -67,8 +67,8 @@ Modified rack member object with the updated Rack Unit location.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $RackMember = Get-HPOVRack -Name 'Rack-221' -ErrorAction Stop | Get-HPOVRackMember -Name 'DL380 1' -ErrorAction Stop
-PS C:\> Set-HPOVRackMemberLocation -InputObject $RackMember -ULocation ($RackMember.ULocation + 5)</pre>
+$RackMember = Get-HPOVRack -Name 'Rack-221' -ErrorAction Stop | Get-HPOVRackMember -Name 'DL380 1' -ErrorAction Stop
+Set-HPOVRackMemberLocation -InputObject $RackMember -ULocation ($RackMember.ULocation + 5)</pre>
 Update the 'DL380 1' rack member raising its current rack unit location by 5.
 
 

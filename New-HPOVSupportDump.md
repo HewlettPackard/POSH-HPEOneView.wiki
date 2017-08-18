@@ -84,31 +84,31 @@ _**The generated Support Dump File**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> New-HPOVSupportDump c:\temp appliance
+New-HPOVSupportDump c:\temp appliance
 </pre>
 This command will save the Appliance support dump to C:\Temp, for Myappliance.domain.com Appliance Connection.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> New-HPOVSupportDump c:\temp appliance
+New-HPOVSupportDump c:\temp appliance
 </pre>
 This command will save the Appliance support dump to C:\Temp, for all Appliance Connections.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> New-HPOVSupportDump c:\temp li ENC1-LI
+New-HPOVSupportDump c:\temp li ENC1-LI
 </pre>
 This command will save the Logical Interconnect ENC1-LI to C:\Temp.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVlogicalinterconnect ENC1-LI | New-HPOVSupportDump c:\temp
+Get-HPOVlogicalinterconnect ENC1-LI | New-HPOVSupportDump c:\temp
 </pre>
 Accepting the response from Get-HPOVLogicalInterconnect CMDLET.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> Get-HPOVlogicalinterconnect | New-HPOVSupportDump c:\temp
+Get-HPOVlogicalinterconnect | New-HPOVSupportDump c:\temp
 </pre>
 Accepting the response from Get-HPOVLogicalInterconnect CMDLET for all Logical Interconnects and creating support dumps for all.
 

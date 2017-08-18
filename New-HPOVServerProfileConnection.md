@@ -247,58 +247,58 @@ Returns a connection object which may be used during profile creation with the N
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $net41 = Get-HPOVNetwork -Name "Net-41" -ErrorAction Stop
-PS C:\> $con41 = New-HPOVServerProfileConnection -ConnectionID 1 -ConnectionType Ethernet -Network $net41
+$net41 = Get-HPOVNetwork -Name "Net-41" -ErrorAction Stop
+$con41 = New-HPOVServerProfileConnection -ConnectionID 1 -ConnectionType Ethernet -Network $net41
 </pre>
 Create a Network Connection ID 1, that is assigned to Net41 network, with Auto Port assignment.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $con41 = Get-HPOVNetwork -Name "Net-41" -ErrorAction Stop | New-HPOVServerProfileConnection -ConnectionID 1
+$con41 = Get-HPOVNetwork -Name "Net-41" -ErrorAction Stop | New-HPOVServerProfileConnection -ConnectionID 1
 </pre>
 Create a Network Connection ID 1, that is assigned to Net41 network, with Auto Port assignment.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $con41 = Get-HPOVNetwork -Name "FCoE Fabric A" -ErrorAction Stop | New-HPOVServerProfileConnection -ConnectionID 1 -ConnectionType FibreChannel
+$con41 = Get-HPOVNetwork -Name "FCoE Fabric A" -ErrorAction Stop | New-HPOVServerProfileConnection -ConnectionID 1 -ConnectionType FibreChannel
 </pre>
 Create a Network Connection ID 1, that is assigned to the FCoE network 'FCoE Fabric A', with Auto Port assignment.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> $net42 = Get-HPOVNetwork -Name "Net-42" -ErrorAction Stop
-PS C:\> $con42 = New-HPOVServerProfileConnection -ConnectionID 2 -ConnectionType Ethernet -network $net42 -bootable -priority Primary
+$net42 = Get-HPOVNetwork -Name "Net-42" -ErrorAction Stop
+$con42 = New-HPOVServerProfileConnection -ConnectionID 2 -ConnectionType Ethernet -network $net42 -bootable -priority Primary
 </pre>
 Create a Server Profile Connection ID 2, assigned to Net42 that is PXE Primary bootable.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> $conFabricA = Get-HPOVNetwork "Fabric A" -ErrorAction Stop | New-HPOVServerProfileConnection -ConnectionID 3 -ConnectionType FibreChannel -bootable -priority Primary -Bootable
+$conFabricA = Get-HPOVNetwork "Fabric A" -ErrorAction Stop | New-HPOVServerProfileConnection -ConnectionID 3 -ConnectionType FibreChannel -bootable -priority Primary -Bootable
 </pre>
 Create a Server Profile Connection ID 3, assigned to Fabric A that is FC BfS Primary bootable.
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> $con41 =  Get-HPOVNetwork -Name "Net-41" -ErrorAction Stop | New-HPOVServerProfileConnection -ConnectionID 1 -ConnectionType Ethernet -userdefined -mac 11:22:33:44:55:66 -name "VLAN41 Prod Net"
+$con41 =  Get-HPOVNetwork -Name "Net-41" -ErrorAction Stop | New-HPOVServerProfileConnection -ConnectionID 1 -ConnectionType Ethernet -userdefined -mac 11:22:33:44:55:66 -name "VLAN41 Prod Net"
 </pre>
 Create a Network Connection ID 1, that is assigned to Net41 network, with Auto Port assignment and custom MAC Address.
 
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
-PS C:\> $con41 =  Get-HPOVNetwork -Name 'Fabric A' | New-HPOVServerProfileConnection -ConnectionID 3 -ConnectionType FibreChannel -userdefined -mac 11:22:33:44:55:66 -wwpn 10:00:00:00:a1:55:1b:8f -wwnn 20:00:00:00:a1:55:1b:8f -name "VC FF Fabric A Connection"
+$con41 =  Get-HPOVNetwork -Name 'Fabric A' | New-HPOVServerProfileConnection -ConnectionID 3 -ConnectionType FibreChannel -userdefined -mac 11:22:33:44:55:66 -wwpn 10:00:00:00:a1:55:1b:8f -wwnn 20:00:00:00:a1:55:1b:8f -name "VC FF Fabric A Connection"
 </pre>
 Create a Network Connection ID 3, that is assigned to a FibreChannel network, with Auto Port assignment and user defined hardware address values.
 
 
  <pre> -------------------------- EXAMPLE 8 --------------------------<p>
-PS C:\> $con41 =  Get-HPOVNetwork -Name 'Fabric A' -ErrorAction Stop | New-HPOVServerProfileConnection -ConnectionID 3 -ConnectionType FibreChannel -userdefined -mac 11:22:33:44:55:66 -wwpn 10:00:00:00:a1:55:1b:8f -wwnn 20:00:00:00:a1:55:1b:8f -name "VC FF Fabric A Connection"
+$con41 =  Get-HPOVNetwork -Name 'Fabric A' -ErrorAction Stop | New-HPOVServerProfileConnection -ConnectionID 3 -ConnectionType FibreChannel -userdefined -mac 11:22:33:44:55:66 -wwpn 10:00:00:00:a1:55:1b:8f -wwnn 20:00:00:00:a1:55:1b:8f -name "VC FF Fabric A Connection"
 </pre>
 Create a Network Connection ID 3, that is assigned to a FibreChannel network, with Auto Port assignment and user defined hardware address values.
 
 
  <pre> -------------------------- EXAMPLE 9 --------------------------<p>
-PS C:\> $ISCSINetwork = Get-HPOVNetwork -Name "ImageStreamer Boot Network" -ErrorAction Stop
-PS C:\> $IscsiParams = @{
+$ISCSINetwork = Get-HPOVNetwork -Name "ImageStreamer Boot Network" -ErrorAction Stop
+$IscsiParams = @{
 	ConnectionID                  = 1;
 	Name                          = "ImageStreamer Connection 1";
 	ConnectionType                = "Ethernet";
@@ -307,7 +307,7 @@ PS C:\> $IscsiParams = @{
 	Priority                      = "Primary";
 	IscsiIPv4AddressSource    = "SubnetPool"
 }
-PS C:\> $ImageStreamerBootConnection1 = New-HPOVServerProfileConnection @IscsiParams</pre>
+$ImageStreamerBootConnection1 = New-HPOVServerProfileConnection @IscsiParams</pre>
 Create an HPE Synergy Image Streamer compliant connection.
 
 

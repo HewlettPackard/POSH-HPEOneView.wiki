@@ -61,7 +61,7 @@ _**HPOneView.Appliance.LoginMessage**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVLoginMessage -Message '************************************
+Set-HPOVLoginMessage -Message '************************************
 >> *****        WARNING        ********
 >> ************************************
 >> Updated Message: This management appliance is a company owned asset and provided for the exclusive use of authorized personnel. Unauthorized use or
@@ -73,13 +73,13 @@ Set the Login Message from all connected appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $Message = '************************************
+$Message = '************************************
 >> *****        WARNING        ********
 >> ************************************
 >> Updated Message: This management appliance is a company owned asset and provided for the exclusive use of authorized personnel. Unauthorized use or
 >> abuse of this system may lead to corrective action including termination, civil and/or criminal penalties.'
 >>
-PS C:\> Set-HPOVLoginMessage -Message $Message -Acknowledgment $true 
+Set-HPOVLoginMessage -Message $Message -Acknowledgment $true 
 
 </pre>
 Set the Login Message from the specified appliance connection.

@@ -52,7 +52,7 @@ Formatted table display of the SSL Certificate object.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVApplianceCertificateStatus
+Get-HPOVApplianceCertificateStatus
 </pre>
 
 

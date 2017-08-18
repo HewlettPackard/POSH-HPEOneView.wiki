@@ -62,12 +62,12 @@ A Rack resource object.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVRack</pre>
+Get-HPOVRack</pre>
 Retrieve all defined DataCenters on the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVRack -Name Rack22*</pre>
+Get-HPOVRack -Name Rack22*</pre>
 Locate all racks objects that begin with 'Rack22'.
 
 

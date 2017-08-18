@@ -57,7 +57,7 @@ Name, value, description, and uri for the global setting(s)
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVApplianceGlobalSetting
+Get-HPOVApplianceGlobalSetting
 </pre>
 Return appliance Global Settings and their values.
 

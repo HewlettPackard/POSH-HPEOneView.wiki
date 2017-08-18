@@ -87,25 +87,25 @@ Server Profile template resource
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $templates = Get-HPOVServerProfileTemplate
+$templates = Get-HPOVServerProfileTemplate
 </pre>
 Return all the server profile  templates managed by the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $template = Get-HPOVServerProfileTemplate "SA"
+$template = Get-HPOVServerProfileTemplate "SA"
 </pre>
 Return the server profile template resource with name "SA".
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $profiletemplates = Get-HPOVServerProfileTemplate profile*
+$profiletemplates = Get-HPOVServerProfileTemplate profile*
 </pre>
 Return server profile  template resources that match 'profile*'.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVServerProfileTemplate
+Get-HPOVServerProfileTemplate
 Profile Name   Managing BIOS Managing Firmware Assigned      State
 ------------   ------------- ----------------- --------      -----
 Copy of test 2         False             False Unassigned    Normal
@@ -116,7 +116,7 @@ Generate a list of all server profiles.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> Get-HPOVServerProfileTemplate -name 'test 1'
+Get-HPOVServerProfileTemplate -name 'test 1'
 Profile Name   Managing BIOS Managing Firmware Assigned      State
 ------------   ------------- ----------------- --------      -----
 Test 1                 False             False Unassigned    Normal
@@ -125,13 +125,13 @@ Show a specific Server Profile Template, 'test 1'.
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> Get-HPOVServerProfileTemplate -export -location c:\profiles
+Get-HPOVServerProfileTemplate -export -location c:\profiles
 </pre>
 Save all Server Profile Template objects to their own backup file to C:\profiles.
 
 
  <pre> -------------------------- EXAMPLE 7 --------------------------<p>
-PS C:\> Get-HPOVServerProfileTemplate -name Profile1 -export -location c:\profiles
+Get-HPOVServerProfileTemplate -name Profile1 -export -location c:\profiles
 </pre>
 Save Profile1 Server Profile  template object to its own backup file in C:\pro
 

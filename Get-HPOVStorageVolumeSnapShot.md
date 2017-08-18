@@ -62,7 +62,7 @@ Formatted table view of storage volume snapshot resources
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVStorageVolume | Get-HPOVStorageVolumeSnapShot
+Get-HPOVStorageVolume | Get-HPOVStorageVolumeSnapShot
 Appliance       Name                                       Parent Volume               State             Capacity
 ---------       ----                                       -------------               -----             --------
 hpov.domain.com Vol1_20160211220746                        Vol1                        Configured (None) 10.00 GB
@@ -77,7 +77,7 @@ Return all storage volume snapshot resource objects from all available storage v
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVStorageVolume 'Volume 1' | Get-HPOVStorageVolumeSnapShot
+Get-HPOVStorageVolume 'Volume 1' | Get-HPOVStorageVolumeSnapShot
 </pre>
 Get available storage volume snapshots from a specific Storage Volume.
 

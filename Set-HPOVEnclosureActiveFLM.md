@@ -69,19 +69,19 @@ Async task resource to monitor
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> EXAMPLE1
+EXAMPLE1
 </pre>
 Return all the enclosure hardware managed by this appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Example2
+Example2
 </pre>
 Return the enclosure hardware resource with name "A".
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> EXAMPLE3
+EXAMPLE3
 </pre>
 Display a brief list of the enclosures managed or monitored by the appliance.
 

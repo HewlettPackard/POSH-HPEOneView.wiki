@@ -69,12 +69,12 @@ Collection of Logical Switch Group resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVSwitch</pre>
+Get-HPOVSwitch</pre>
 Get all logical switch group resources found on the default appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVSwitch -Name "10.1.1.1"</pre>
+Get-HPOVSwitch -Name "10.1.1.1"</pre>
 Get the "10.1.1.1" switch resource.
 
 

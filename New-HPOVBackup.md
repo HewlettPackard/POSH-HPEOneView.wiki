@@ -77,13 +77,13 @@ Async task to create the backup file.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> New-HPOVBackup
+New-HPOVBackup
 </pre>
 This command will generate a new backup, and if a remote location is configured, will initiate the file transfer.  If not configured, then the Cmdlet will download the file to the current working directory.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> New-HPOVBackup "c:\temp" -Force
+New-HPOVBackup "c:\temp" -Force
 </pre>
 This command will save the Appliance backup file to C:\Temp
 

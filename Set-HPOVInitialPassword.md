@@ -58,7 +58,7 @@ _**None.**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Set-HPOVInitialPassword -Appliance MyAppliance.domain.com
+Set-HPOVInitialPassword -Appliance MyAppliance.domain.com
 </pre>
 Change the Administrator password, and prompted for both the original and new password.
 

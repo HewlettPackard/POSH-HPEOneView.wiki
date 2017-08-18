@@ -78,8 +78,8 @@ Async task Resource object for modifying the Remote Support Collection schedules
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $ManagementNetwork = Get-HPOVNetwork -Type Ethernet -Name "Deployment Network"
-PS C:\> Get-HPOVImageStreamerAppliance | Select -First 1 | New-HPOVOSDeploymentServer -Name "MY OS Deployment Server" -ManagementNetwork $ManagementNetwork</pre>
+$ManagementNetwork = Get-HPOVNetwork -Type Ethernet -Name "Deployment Network"
+Get-HPOVImageStreamerAppliance | Select -First 1 | New-HPOVOSDeploymentServer -Name "MY OS Deployment Server" -ManagementNetwork $ManagementNetwork</pre>
 Get the Ethernet network resource object, then pass via the pipeline the first HPE Synergy Image Streamer object, and create a new OS Deployment Server.
 
 

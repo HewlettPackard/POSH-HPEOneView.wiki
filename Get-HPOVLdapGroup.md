@@ -66,7 +66,7 @@ Multiple configured Directory Group role mappings
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVLdapGroup
+Get-HPOVLdapGroup
 Name                              Directory                               Roles
 ----                              ---------                               -----
 My Directory Group1               domain1                                 {Storage administrator}
@@ -77,7 +77,7 @@ Get list of configured Directory Groups.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> Get-HPOVLdapGroup -Group "My Directory Group1"
+Get-HPOVLdapGroup -Group "My Directory Group1"
 Name                              Directory                               Roles
 ----                              ---------                               -----
 My Directory Group1               domain1                                 {Storage administrator}
@@ -87,7 +87,7 @@ Display My Directroy Group1 and the assigned roles
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> Get-HPOVLdapGroup -export C:\dir\directorygroups.json
+Get-HPOVLdapGroup -export C:\dir\directorygroups.json
 </pre>
 Export configured Directory Groups to c:\dir\directorygroups.json
 
