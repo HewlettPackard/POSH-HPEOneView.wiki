@@ -223,7 +223,7 @@ Retrieve Network resource(s).
 ### SYNTAX
 <p>
 <pre><code>Get-HPOVNetwork[ [-Name] &lt;String&gt;][ [-Type] &lt;String&gt;][ [-Purpose] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVNetwork[ [-Type] &lt;String&gt;] [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVNetwork[ [-Type] &lt;String&gt;][ [-Purpose] &lt;String&gt;] [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>

@@ -155,7 +155,7 @@ Configure supported resource Remote Support settings.
 
 ### SYNTAX
 <p>
-<pre><code>Set-HPOVRemoteSupportSetting [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-PrimaryContact] &lt;Object&gt;[ [-SecondaryContact] &lt;Object&gt;][ [-ServicePartner] &lt;Object&gt;][ [-Reseller] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-Async] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -164,7 +164,46 @@ Use this Cmdlet to configure a supported resources Remote Support collection set
 
 ### Parameters
 
-&lt;CommonParameters&gt;
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>5</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Async &lt;&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td></td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -InputObject &lt;Object&gt;<p>
+Either a Server Hardware or Enclosure resource to get the configured Remote Support collection settings.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -PrimaryContact &lt;Object&gt;<p>
+Primary Remote Support Contact user object.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Reseller &lt;Object&gt;<p>
+Authorized HPE reseller partner object from Get-HPOVRemoteSupportPartner.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>4</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SecondaryContact &lt;Object&gt;<p>
+Secondary Remote Support Contact user object.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -ServicePartner &lt;Object&gt;<p>
+Authorized HPE service partner object from Get-HPOVRemoteSupportPartner.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
 
 This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
@@ -178,18 +217,32 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 
 ### Return Values
 
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
  
-Resource deleted response.
-
+Asyncronous task resource to monitor
 
 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> Get-HPOVEnclosure -Name Encl1 | Set-HPOVRemoteSupportSetting
+$NewReseller = Get-HPOVRemoteSupportContact -Name 'New Reseller Name'
+Get-HPOVEnclosure -Name Encl1 | Set-HPOVRemoteSupportSetting -Reseller $NewReseller
 </pre>
-Get the configured Remote Support collection settings for "Encl1" Enclosure resource.
+Update 'Encl1' with a new reseller contact that was added to the appliance.
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+Get-HPOVServer -Name Prd-host-* | Set-HPOVRemoteSupportSetting -ContractType SupportAgreement -SupportID 111199990 
+</pre>
+Update the servers with a new support agreement.
+
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+PrimaryContact = Get-HPOVRemoteSupportContact -Name 'Gladi Chua'
+$SecondaryContact = Get-HPOVRemoteSupportContact -Name 'Luke Smith' 
+Get-HPOVEnclosure -Name Prod* | Set-HPOVRemoteSupportSetting -PrimaryContact $PrimaryContact -SecondaryContact $SecondaryContact -Async -OutVariable Tasks
+</pre>
+Update the Enclosures with new primary and secondary contacts, returning async tasks to monitor using the OutVariable Common Parameter.
 
 
 

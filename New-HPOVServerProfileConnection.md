@@ -330,11 +330,12 @@ Create network connection for a server profile.
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [-ConnectionType] &lt;String&gt; [-PortId] &lt;String&gt; [-Name] &lt;String&gt; [-RequestedBW] &lt;Int32&gt;[ [-UserDefined] &lt;SwitchParameter&gt;] [-MAC] &lt;String&gt; [-Virtualfunctions] &lt;Int32&gt;[ [-Bootable] &lt;SwitchParameter&gt;][ [-Priority] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [-ConnectionType] &lt;String&gt; [-PortId] &lt;String&gt; [-Name] &lt;String&gt; [-RequestedBW] &lt;Int32&gt;[ [-UserDefined] &lt;SwitchParameter&gt;] [-MAC] &lt;String&gt;[ [-Bootable] &lt;SwitchParameter&gt;][ [-Priority] &lt;String&gt;][ [-LUN] &lt;Int32&gt;][ [-ISCSIInitatorName] &lt;String&gt;][ [-IscsiIPv4Address] &lt;IPAddress&gt;] [-IscsiIPv4SubnetMask] &lt;String&gt;[ [-IscsiIPv4Gateway] &lt;IPAddress&gt;][ [-IscsiBootTargetIqn] &lt;String&gt;][ [-IscsiPrimaryBootTargetAddress] &lt;IPAddress&gt;][ [-IscsiPrimaryBootTargetPort] &lt;Int32&gt;][ [-IscsiSecondaryBootTargetAddress] &lt;IPAddress&gt;][ [-IscsiSecondaryBootTargetPort] &lt;Int32&gt;][ [-IscsiAuthenticationProtocol] &lt;String&gt;][ [-ChapName] &lt;String&gt;][ [-ChapSecret] &lt;SecureString&gt;][ [-MutualChapName] &lt;String&gt;][ [-MutualChapSecret] &lt;SecureString
+<pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [-ConnectionType] &lt;String&gt; [-PortId] &lt;String&gt; [-Name] &lt;String&gt; [-RequestedBW] &lt;Int32&gt;[ [-Bootable] &lt;SwitchParameter&gt;][ [-BootVolumeSource] &lt;String&gt;][ [-Priority] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [-ConnectionType] &lt;String&gt; [-PortId] &lt;String&gt; [-Name] &lt;String&gt; [-RequestedBW] &lt;Int32&gt;[ [-UserDefined] &lt;SwitchParameter&gt;] [-MAC] &lt;String&gt;[ [-Bootable] &lt;SwitchParameter&gt;][ [-BootVolumeSource] &lt;String&gt;][ [-Priority] &lt;String&gt;][ [-LUN] &lt;Int32&gt;] [-IscsiIPv4AddressSource] &lt;&gt;[ [-ISCSIInitatorName] &lt;String&gt;][ [-IscsiIPv4Address] &lt;IPAddress&gt;] [-IscsiIPv4SubnetMask] &lt;String&gt;[ [-IscsiIPv4Gateway] &lt;IPAddress&gt;][ [-IscsiBootTargetIqn] &lt;String&gt;][ [-IscsiPrimaryBootTargetAddress] &lt;IPAddress&gt;][ [-IscsiPrimaryBootTargetPort] &lt;Int32&gt;][ [-IscsiSecondaryBootTargetAddress] &lt;IPAddress&gt;][ [-IscsiSecondaryBootTargetPort] &lt;Int32&gt;][ [-IscsiAuthenticationProtocol] &lt;String&gt;][ [-ChapName] &lt;String&gt;][ [-ChapSecret] &lt;SecureString&gt;][ [-MutualChapName] &lt;String&gt;][ [-MutualChapSecret] &lt;SecureString
 
 When configuring an Image Streamer Connection, this parameter must not be set.&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [-ConnectionType] &lt;String&gt; [-PortId] &lt;String&gt; [-Name] &lt;String&gt; [-RequestedBW] &lt;Int32&gt;[ [-UserDefined] &lt;SwitchParameter&gt;] [-MAC] &lt;String&gt; [-WWNN] &lt;String&gt; [-WWPN] &lt;String&gt;[ [-Bootable] &lt;SwitchParameter&gt;][ [-BootVolumeSource] &lt;String&gt;][ [-Priority] &lt;String&gt;][ [-TargetWwpn] &lt;String&gt;][ [-LUN] &lt;Int32&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [-ConnectionType] &lt;String&gt; [-PortId] &lt;String&gt; [-Name] &lt;String&gt; [-RequestedBW] &lt;Int32&gt;[ [-UserDefined] &lt;SwitchParameter&gt;] [-MAC] &lt;String&gt; [-Virtualfunctions] &lt;Int32&gt;[ [-Bootable] &lt;SwitchParameter&gt;][ [-Priority] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -423,6 +424,11 @@ The IPv4 Address to allocate for the initiator.  This parameter value is ignored
 When configuring an Image Streamer Connection, this parameter must not be set.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -IscsiIPv4AddressSource &lt;&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td></td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -IscsiIPv4Gateway &lt;IPAddress&gt;<p>
 The IPv4 Gateway.
