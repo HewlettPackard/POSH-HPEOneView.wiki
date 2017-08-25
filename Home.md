@@ -50,6 +50,12 @@ There are 5 primary CMDLETs to interact with the HPE OneView appliance:
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Set-HPOVResource</a>
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Remove-HPOVResource</a>
 
+### How to install the library
+The library can be installed in one of two ways:
+
+* Any release, go to the Code then Releases tab in this repository, and download the current release for the version you wish to download.
+* Starting with the HPE OneView 3.10 library release, it is now published on the PowerShellGallery.  `Install-Module HPOneView.310` or `Save-Module HPOneView.310` can be used for those using PowerShell 4.0 (with the <a href="https://github.com/powerShell/powershellget" target="_blank">PowerShellGet module</a>) or newer
+
 ### Silent installation of library (for 2.00 only)
 The installer technology used is provided from InnoSetup.  Included within the `2.00.604.0` release (older installers do not support full silent installation, as the installer will default to `JustMe`), a new directory called Unattended with sample INF files are provided.  The only custom key option supported within the Unattended INF answer file is `Users`.
 
