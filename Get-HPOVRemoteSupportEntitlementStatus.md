@@ -40,16 +40,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  A Gen8 or newer generation server hardware resource object from Get-HPOVServer.
+
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  A Gen8 or newer generation server hardware resource object from Get-HPOVServer.
+
 
 
 ### Return Values
 
 _**HPOneView.RemoteSupport.ContractAndWarrantyStatus**_
+
  
+
 The object with the current contract and warranty status.
+
 
 
 

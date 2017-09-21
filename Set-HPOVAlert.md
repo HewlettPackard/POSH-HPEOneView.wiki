@@ -67,16 +67,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Alert URI
+
  _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+
  Alert resource object (i.e. Get-HPOVAlert)
+
 
 
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+
  
+
 The updated alert
+
 
 
 ### Examples
@@ -166,16 +173,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Alert URI
+
  _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+
  Alert resource object (i.e. Get-HPOVAlert)
+
 
 
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+
  
+
 The updated alert
+
 
 
 ### Examples
@@ -265,22 +279,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Alert Name or URI.
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Alert resource object (i.e. Get-HPOVAlert).
+
 
 
 
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+
  
+
 The updated alert.
 
+
  _**System.Collections.ArrayLIst &lt;HPOneView.Alert&gt;**_
+
  
+
 Multiple updated alert resources.
+
 
 
 

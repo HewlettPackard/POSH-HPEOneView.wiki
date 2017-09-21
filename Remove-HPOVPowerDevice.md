@@ -60,17 +60,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.PowerDeliveryDevice [System.Management.Automation.PSCustomObject]**_
+
  Power Device (iPDU) Resource Object
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async remove task
+
  _**System.Management.Automation.PSCustomObject**_
+
  
+
 When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource
+
 
 
 ### Examples
@@ -162,17 +170,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.PowerDeliveryDevice [System.Management.Automation.PSCustomObject]**_
+
  Power Device (iPDU) Resource Object
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async remove task
+
  _**System.Management.Automation.PSCustomObject**_
+
  
+
 When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource
+
 
 
 ### Examples
@@ -264,19 +280,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.PowerDeliveryDevice  [System.Management.Automation.PSCustomObject]**_
+
  Power Device (iPDU) Resource Object.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async remove task.
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  
+
 When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+
 
 
 

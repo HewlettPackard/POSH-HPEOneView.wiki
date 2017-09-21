@@ -41,17 +41,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  Server Profile resource object from Get-HPOVServerProfile
+
 
 
 ### Return Values
 
 _**HPOneView.ServerProfileMessage [System.Management.Automation.PSCustomObject]**_
+
  
+
 Server Profile message object.
+
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfileMessage&gt;**_
+
  
+
 Server Profile message object.
+
 
 
 ### Examples
@@ -110,17 +118,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  Server Profile resource object from Get-HPOVServerProfile
+
 
 
 ### Return Values
 
 _**HPOneView.ServerProfileMessage [System.Management.Automation.PSCustomObject]**_
+
  
+
 Server Profile message object.
+
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfileMessage&gt;**_
+
  
+
 Server Profile message object.
+
 
 
 ### Examples

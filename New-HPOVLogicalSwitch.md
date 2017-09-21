@@ -159,17 +159,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.LogicalSwitchGroup [System.Management.Automation.PSCustomObject]**_
+
  Logical Switch Group resource.
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.LogicalSwitch [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Logical Switch resource.
+
  _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalSwitch&gt;**_
+
  
+
 Collection of Logical Switch resources.
+
 
 
 ### Examples
@@ -360,17 +368,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.LogicalSwitchGroup [System.Management.Automation.PSCustomObject]**_
+
  Logical Switch Group resource.
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.LogicalSwitch [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Logical Switch resource.
+
  _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalSwitch&gt;**_
+
  
+
 Collection of Logical Switch resources.
+
 
 
 ### Examples

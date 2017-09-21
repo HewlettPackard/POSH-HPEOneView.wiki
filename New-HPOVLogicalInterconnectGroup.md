@@ -223,14 +223,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Collections.Hashtable**_
+
  Hashtable containing Interconnect Bay layout and associated interconnect module
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Logical Interconnect Group creation async task
+
 
 
 
@@ -510,14 +515,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Collections.Hashtable**_
+
  Hashtable containing Interconnect Bay layout and associated interconnect module
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Logical Interconnect Group creation async task
+
 
 
 
@@ -748,15 +758,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Collections.Hashtable**_
+
  Hashtable containing Interconnect Bay layout and associated interconnect module.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Logical Interconnect Group creation async task
+
 
 
 

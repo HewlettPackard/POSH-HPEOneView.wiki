@@ -66,17 +66,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Object**_
+
  
+
 Enclosure Report
+
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  
+
 The matching enclosure hardware resources.
+
 
 
 ### Examples
@@ -228,17 +236,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Object**_
+
  
+
 Enclosure Report
+
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  
+
 The matching enclosure hardware resources.
+
 
 
 ### Examples
@@ -380,22 +396,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.Object**_
+
  
+
 Enclosure Report
 
+
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  
+
 The matching enclosure hardware resources.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Enclosure&gt;**_
+
  
+
 Multpiple Enclosure resources.
+
 
 
 

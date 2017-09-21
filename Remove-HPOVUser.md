@@ -54,14 +54,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  HPE OneView User Account object created on an appliance
+
 
 
 ### Return Values
 
 _**System.Collections.Hashtable**_
+
  
+
 Success message if user was deleted
+
 
 
 ### Examples
@@ -137,14 +142,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  HPE OneView User Account object created on an appliance
+
 
 
 ### Return Values
 
 _**System.Collections.Hashtable**_
+
  
+
 Success message if user was deleted
+
 
 
 ### Examples
@@ -220,15 +230,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  HPE OneView local user account object.
+
 
 
 
 ### Return Values
 
 _**System.String**_
+
  
+
 Success message if user was deleted.
+
 
 
 

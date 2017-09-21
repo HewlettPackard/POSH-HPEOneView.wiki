@@ -57,17 +57,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.LogicalSwitchGroup [System.Management.Automation.PSCustomObject]**_
+
  Logical Switch Group resource.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The async task resource object results.
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Collection of remove Logical Switch async task resources.
+
 
 
 ### Examples
@@ -151,17 +159,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.LogicalSwitchGroup [System.Management.Automation.PSCustomObject]**_
+
  Logical Switch Group resource.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The async task resource object results.
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Collection of remove Logical Switch async task resources.
+
 
 
 ### Examples

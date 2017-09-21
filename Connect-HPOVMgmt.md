@@ -72,13 +72,17 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.Connection**_
+
  
+
 When a valid connection is established with an appliance, this object is then added to ${Global:ConnectedSessions} connection tracker variable.
  
  The object returned will contain the following public properties:
@@ -99,9 +103,13 @@ When a valid connection is established with an appliance, this object is then ad
  	| UserName        | String      | Username value                 |
  	------------------------------------------------------------------
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  
+
 On error, appliance response is returned.
+
 
 
 
@@ -205,13 +213,17 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.Connection**_
+
  
+
 When a valid connection is established with an appliance, this object is then added to ${Global:ConnectedSessions} connection tracker variable.
  
  The object returned will contain the following public properties:
@@ -232,9 +244,13 @@ When a valid connection is established with an appliance, this object is then ad
  	| UserName        | String      | Username value                 |
  	------------------------------------------------------------------
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  
+
 On error, appliance response is returned.  Connection or API errors can be found in the global $ErrorResponseObject PSCustom object.  It will contain an entry per connected appliance if an error was generated.
+
 
 
 
@@ -330,13 +346,17 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.Connection**_
+
  
+
 When a valid connection is established with an appliance, this object is then added to ${Global:ConnectedSessions} connection tracker variable.
  
  The object returned will contain the following public properties:
@@ -357,9 +377,13 @@ When a valid connection is established with an appliance, this object is then ad
  	| UserName		  | String		| Username value				 |
  	------------------------------------------------------------------
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  
+
 On error, appliance response is returned.
+
 
 
 

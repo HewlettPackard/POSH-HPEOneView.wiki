@@ -51,17 +51,24 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The Async task resource of the remove standby node request
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple Async task resources
+
 
 
 ### Examples
@@ -132,17 +139,24 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+
  
+
 The Async task resource of the remove standby node request
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AsyncTask&gt;**_
+
  
+
 Multiple Async task resources
+
 
 
 ### Examples

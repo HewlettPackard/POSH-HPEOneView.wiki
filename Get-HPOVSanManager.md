@@ -44,18 +44,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single SAN Manager resource
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Storage.SanManager&gt;**_
+
  
+
 Multiple SAN Manager resources
+
 
 
 
@@ -127,18 +135,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single SAN Manager resource
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Storage.SanManager&gt;**_
+
  
+
 Multiple SAN Manager resources
+
 
 
 
@@ -211,18 +227,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single SAN Manager resource
 
+
  _**System.Array**_
+
  
+
 Multiple SAN Manager resources
+
 
 
 

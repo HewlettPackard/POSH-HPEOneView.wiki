@@ -54,14 +54,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Net.IPAddress**_
+
  IP Address of target node to ping
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Task resource of the PING request
+
 
 
 ### Examples
@@ -139,14 +144,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Net.IPAddress**_
+
  IP Address of target node to ping
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Task resource of the PING request
+
 
 
 ### Examples
@@ -224,15 +234,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
 
+
  HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]
+
 
 
 

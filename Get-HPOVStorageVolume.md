@@ -60,18 +60,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Storage.Volume&gt;**_
+
  
+
 Multiple storage volume resources
 
+
  _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+
  
+
 Formatted table view of storage volume resources
+
 
 
 
@@ -168,18 +176,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Storage.Volume&gt;**_
+
  
+
 Multiple storage volume resources
 
+
  _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+
  
+
 Formatted table view of storage volume resources
+
 
 
 
@@ -265,18 +281,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Storage.Volume&gt;**_
+
  
+
 Multiple storage volume resources
 
+
  _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+
  
+
 Formatted table view of storage volume resources
+
 
 
 

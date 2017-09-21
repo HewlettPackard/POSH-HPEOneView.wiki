@@ -63,15 +63,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.OSDeploymentServer**_
+
  HPE Synergy Image Streamer OS Deployment Server from Get-HPOVOSDeploymentServer
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Resource removal async task.
+
 
 
 
@@ -156,15 +161,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.OSDeploymentServer**_
+
  HPE Synergy Image Streamer OS Deployment Server from Get-HPOVOSDeploymentServer
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Resource removal async task.
+
 
 
 

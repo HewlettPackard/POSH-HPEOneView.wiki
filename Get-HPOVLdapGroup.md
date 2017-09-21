@@ -50,17 +50,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automation.PSCustomObject]**_
+
  
+
 Configured Directory Group role mapping
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple configured Directory Group role mappings
+
 
 
 ### Examples
@@ -154,17 +162,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automation.PSCustomObject]**_
+
  
+
 Configured Directory Group role mapping
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple configured Directory Group role mappings
+
 
 
 ### Examples
@@ -258,18 +274,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automation.PSCustomObject]**_
+
  
+
 Configured Directory Group role mapping.
 
+
  _**System.Array**_
+
  
+
 Multiple configured Directory Group role mappings.
+
 
 
 

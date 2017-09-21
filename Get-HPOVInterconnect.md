@@ -59,25 +59,39 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Interconnect object.
 
+
  _**HPOneView.Networking.SasInterconnect [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single SAS Interconnect object.
 
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Interconnect objects.
 
+
  _**An Interconnect or collection of Interconnects**_
+
  
+
+
 
 
 
@@ -174,25 +188,39 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Interconnect object.
 
+
  _**HPOneView.Networking.SasInterconnect [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single SAS Interconnect object.
 
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Interconnect objects.
 
+
  _**An Interconnect or collection of Interconnects**_
+
  
+
+
 
 
 
@@ -279,23 +307,33 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Interconnect object.
 
+
  _**System.Array**_
+
  
+
 Multiple Interconnect objects.
 
+
  _**An Interconnect or collection of Interconnects**_
+
  
 
+
  An Interconnect or collection of Interconnects
+
 
 
 

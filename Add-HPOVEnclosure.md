@@ -120,15 +120,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+
  Enclosure Group Resource that will be used to set the Enlosure policy.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object for monitoring the enclosure import process.
+
 
 
 
@@ -287,15 +292,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+
  Enclosure Group Resource that will be used to set the Enlosure policy.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object for monitoring the enclosure import process.
+
 
 
 
@@ -449,14 +459,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object for monitoring the enclosure import process.
+
 
 
 

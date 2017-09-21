@@ -55,16 +55,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  A Gen8 or newer generation server hardware resource object from Get-HPOVServer.
+
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  A Gen8 or newer generation server hardware resource object from Get-HPOVServer.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+
  
+
 Asyncronous task resource to monitor
+
 
 
 ### Examples
@@ -150,16 +157,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  A Gen8 or newer generation server hardware resource object from Get-HPOVServer.
+
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  A Gen8 or newer generation server hardware resource object from Get-HPOVServer.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+
  
+
 Asyncronous task resource to monitor
+
 
 
 ### Examples

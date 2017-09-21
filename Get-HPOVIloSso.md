@@ -53,22 +53,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  Server Hardware resource object.
 
+
  _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  Server Profile resource object.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 SSO Url Object
 
+
  _**System.Array**_
+
  
+
 Multiple SSO URL objects.
+
 
 
 
@@ -155,22 +165,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  Server Hardware resource object.
 
+
  _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  Server Profile resource object.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 SSO Url Object
 
+
  _**System.Array**_
+
  
+
 Multiple SSO URL objects.
+
 
 
 
@@ -242,20 +262,28 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  
  HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]
  
 
 
+
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 SSO Url Object
 
+
  _**System.Array**_
+
  
+
 Multiple SSO URL objects.
+
 
 
 

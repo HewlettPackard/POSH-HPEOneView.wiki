@@ -65,17 +65,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Collections.ArrayList **_
+
  
+
 If bandwidth settings are specified, the newly created Network Set resource is returned
+
  _**System.Management.Automation.PSCustomObject**_
+
  
+
 If no bandwidth settings specified, an async task object is returned
+
 
 
 ### Examples
@@ -172,17 +180,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Collections.ArrayList **_
+
  
+
 If bandwidth settings are specified, the newly created Network Set resource is returned
+
  _**System.Management.Automation.PSCustomObject**_
+
  
+
 If no bandwidth settings specified, an async task object is returned
+
 
 
 ### Examples
@@ -279,18 +295,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.Array**_
+
  
+
 If bandwidth settings are specified, the newly created Network Set resource is returned.
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  
+
 If no bandwidth settings specified, an async task object is returned.
+
 
 
 

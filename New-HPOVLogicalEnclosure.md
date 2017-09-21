@@ -70,14 +70,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  Single Enclosure (Synergy Frame) resource object
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The async task resource
+
 
 
 ### Examples
@@ -172,14 +177,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  Single Enclosure (Synergy Frame) resource object
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The async task resource
+
 
 
 ### Examples

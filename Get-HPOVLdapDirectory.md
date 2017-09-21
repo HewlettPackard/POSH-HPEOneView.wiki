@@ -50,17 +50,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+
  
+
 Authentication Directory settings object
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Authentication Directory settings objects
+
 
 
 ### Examples
@@ -150,17 +158,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+
  
+
 Authentication Directory settings object
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Authentication Directory settings objects
+
 
 
 ### Examples
@@ -250,18 +266,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+
  
+
 Authentication Directory settings object.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
+
  
+
 Multiple Authentication Directory settings objects.
+
 
 
 

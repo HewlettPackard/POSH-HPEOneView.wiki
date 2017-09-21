@@ -37,16 +37,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.SASLogicalInterconnect**_
+
  A SAS Logical Interconnect resource from Get-HPOVSasLogicalInterconnect Cmdlet.
+
  _**HPOneView.Storage.DiskEnclosure**_
+
  A D3940 Drive Enclosure from Get-HPOVSasLogicalInterconnect Cmdlet.
+
 
 
 ### Return Values
 
 _**HPOneView.Storage.AvailableDriveType**_
+
  
+
 A disk type object that defines available quantity of drives based on interface, media type and capacity, organized by SAS Logical Interconnect.
+
 
 
 ### Examples

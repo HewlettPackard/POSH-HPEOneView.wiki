@@ -57,14 +57,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  HPE OneView applinace user account
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  
+
 Updated user account with new role(s)
+
 
 
 ### Examples
@@ -139,14 +144,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  HPE OneView applinace user account
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  
+
 Updated user account with new role(s)
+
 
 
 ### Examples
@@ -221,15 +231,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**Updated user account with new role(s).**_
+
  
 
+
  Updated user account with new role(s).
+
 
 
 

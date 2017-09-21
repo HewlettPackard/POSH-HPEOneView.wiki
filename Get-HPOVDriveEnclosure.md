@@ -41,17 +41,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Storage.DriveEnclosure [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single resource object.
+
  _**System.Collections.ArrayList &lt;HPOneView.Storage.DriveEnclosure&gt;**_
+
  
+
 Multiple resource objects.
+
 
 
 ### Examples
@@ -116,17 +124,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Storage.DriveEnclosure [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single resource object.
+
  _**System.Collections.ArrayList &lt;HPOneView.Storage.DriveEnclosure&gt;**_
+
  
+
 Multiple resource objects.
+
 
 
 ### Examples

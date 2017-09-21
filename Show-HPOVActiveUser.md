@@ -36,15 +36,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.OSDeploymentPlan [System.Management.Automation.PSCustomObject]**_
+
  The OS Deployment Plan from Get-HPOVOSDeploymentPlan.
+
 
 
 
 ### Return Values
 
 _**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
+
  
+
 The object containined the Name of the parameter, and its default Value.
+
 
 
 
@@ -102,15 +107,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.OSDeploymentPlan [System.Management.Automation.PSCustomObject]**_
+
  The OS Deployment Plan from Get-HPOVOSDeploymentPlan.
+
 
 
 
 ### Return Values
 
 _**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
+
  
+
 The object containined the Name of the parameter, and its default Value.
+
 
 
 

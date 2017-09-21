@@ -58,14 +58,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.License**_
+
  
+
 HPE OneView License
+
 
 
 
@@ -194,14 +199,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.License**_
+
  
+
 HPE OneView License
+
 
 
 
@@ -330,14 +340,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.License**_
+
  
+
 HPE OneView License
+
 
 
 

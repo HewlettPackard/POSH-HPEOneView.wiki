@@ -41,18 +41,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.OSDeploymentPlan**_
+
  
+
 An HPE Synergy Image Streamer OS Deployment plan object.
 
+
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.OSDeploymentPlan&gt;**_
+
  
+
 A collection or HPE Synergy Image Streamer OS Deployment plan objects.
+
 
 
 
@@ -119,18 +127,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.OSDeploymentPlan**_
+
  
+
 An HPE Synergy Image Streamer OS Deployment plan object.
 
+
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.OSDeploymentPlan&gt;**_
+
  
+
 A collection or HPE Synergy Image Streamer OS Deployment plan objects.
+
 
 
 

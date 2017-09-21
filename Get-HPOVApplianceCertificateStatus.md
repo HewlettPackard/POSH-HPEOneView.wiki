@@ -38,14 +38,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceSslCertificateStatus [System.Management.Automation.PSCustomObject]**_
+
  
+
 Formatted table display of the SSL Certificate object.
+
 
 
 
@@ -103,14 +108,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceSslCertificateStatus [System.Management.Automation.PSCustomObject]**_
+
  
+
 Formatted table display of the SSL Certificate object.
+
 
 
 
@@ -168,14 +178,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.ApplianceSslCertificateStatus [System.Management.Automation.PSCustomObject]**_
+
  
+
 Formatted table display of the SSL Certificate object.
+
 
 
 

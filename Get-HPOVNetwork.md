@@ -80,23 +80,37 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Network Resource Name(s)
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.EthernetNetwork**_
+
  
+
 Single Ethernet Network resource
+
  _**HPOneView.Networking.FibreChannelNetwork**_
+
  
+
 Single Fibre Channel Network resource
+
  _**HPOneView.Networking.FCoENetwork**_
+
  
+
 Single FCoE Network resource
+
  _**System.Collections.ArrayList**_
+
  
+
 Multiple Network Object resources
+
 
 
 
@@ -289,23 +303,37 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Network Resource Name(s)
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.EthernetNetwork**_
+
  
+
 Single Ethernet Network resource
+
  _**HPOneView.Networking.FibreChannelNetwork**_
+
  
+
 Single Fibre Channel Network resource
+
  _**HPOneView.Networking.FCoENetwork**_
+
  
+
 Single FCoE Network resource
+
  _**System.Collections.ArrayList**_
+
  
+
 Multiple Network Object resources
+
 
 
 
@@ -472,27 +500,41 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Network Resource Name(s).
+
 
 
 
 ### Return Values
 
 _**HPOneView.Networking.EthernetNetwork [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Ethernet Network resource.
 
+
  _**HPOneView.Networking.FibreChannelNetwork [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Fibre Channel Network resource.
 
+
  _**HPOneView.Networking.FCoENetwork [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single FCoE Network resource.
 
+
  _**System.Collections.ArrayList**_
+
  
+
 Multiple Network Object resources
+
 
 
 

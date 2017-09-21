@@ -466,16 +466,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  The full path to the Server Profile JSON export file
+
  _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  Server Hardware resource object
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned
+
 
 
 ### Examples
@@ -643,6 +650,18 @@ $jsonProfiles = Get-ChildItem C:\profiles\*.json
 $jsonProfiles | foreach-object { New-HPOVServerProfile -import -file $_.fullname }
 </pre>
 Retrieve list of all JSON files in C:\profiles, then pass each file and its full path to New-HPOVServerProfile.
+
+
+ <pre> -------------------------- EXAMPLE 13 --------------------------<p>
+$spt = Get-HPOVServerProfileTemplate -Name is-hypervisor-3par-SPT -ErrorAction Stop
+$osdpattrib = Get-HPOVOSDeploymentPlanAttribute -InputObject $spt
+($osdpattrib | ? name -eq 'Password').value = "MyP@ssw0rd"
+($osdpattrib | ? name -eq 'Hostname').value = "dc1-hyp-1"
+$server = Get-HPOVServer -Unassigned -InputObject $spt | Select -first 1
+New-HPOVServerProfile -Name 'dc1-hyp-1' -ServerProfileTemplate $spt -Assignment Server -Server $server -OSDeploymentAttributes $osdpattrib
+
+</pre>
+Create an Image Streamer enabled Server Profile from a Server Profile Template, customizing plan attributes and assigning to an available, specific Server Hardware resource.
 
 
 
@@ -1128,16 +1147,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  The full path to the Server Profile JSON export file
+
  _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  Server Hardware resource object
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned
+
 
 
 ### Examples
@@ -1786,15 +1812,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  Server Hardware resource object.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned.
+
 
 
 

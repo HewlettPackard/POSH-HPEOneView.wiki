@@ -234,14 +234,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Returns a connection object which may be used during profile creation with the New-HPOVServerProfile CMDLET
+
 
 
 ### Examples
@@ -575,20 +580,31 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.EthernetNetwork {System.Management.Automation.PSCustomObject}**_
+
  An Ethernet network resource from Get-HPOVNetwork.
+
  _**HPOneView.Networking.FCNetwork {System.Management.Automation.PSCustomObject}**_
+
  A Fibre Channel network resource from Get-HPOVNetwork.
+
  _**HPOneView.Networking.FCoENetwork {System.Management.Automation.PSCustomObject}**_
+
  A Fibre Channel over Ethernet (FCoE) network resource from Get-HPOVNetwork.
+
  _**HPOneView.Networking.NetworkSet {System.Management.Automation.PSCustomObject}**_
+
  A Network Set resource from Get-HPOVNetworkSet.
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Returns a connection object which may be used during profile creation with the New-HPOVServerProfile or New-HPOVServerProfileTemplate Cmdlets.
+
 
 
 ### Examples
@@ -786,14 +802,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Returns a connection object which may be used during profile creation with the New-HPOVServerProfile Cmdlet.
+
 
 
 

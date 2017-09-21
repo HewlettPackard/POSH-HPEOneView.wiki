@@ -64,14 +64,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject [HPOneView.Appliance.ImageStreamerAppliance]**_
+
  HPE Synergy Image Streamer Appliance object from Get-HPOVImageStreamerAppliance.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object for modifying the Remote Support Collection schedules.
+
 
 
 
@@ -158,14 +163,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject [HPOneView.Appliance.ImageStreamerAppliance]**_
+
  HPE Synergy Image Streamer Appliance object from Get-HPOVImageStreamerAppliance.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object for modifying the Remote Support Collection schedules.
+
 
 
 

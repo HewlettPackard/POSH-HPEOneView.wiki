@@ -49,21 +49,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Server Hardware Name
 
- _**System.Management.Automation.PSCustomObject**_
- Server Hardware Resource
 
  _**System.Management.Automation.PSCustomObject**_
+
+ Server Hardware Resource
+
+
+ _**System.Management.Automation.PSCustomObject**_
+
  Server Profile Resource
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task that tracks the server refresh request
+
 
 
 ### Examples
@@ -137,21 +146,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Server Hardware Name
 
- _**System.Management.Automation.PSCustomObject**_
- Server Hardware Resource
 
  _**System.Management.Automation.PSCustomObject**_
+
+ Server Hardware Resource
+
+
+ _**System.Management.Automation.PSCustomObject**_
+
  Server Profile Resource
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task that tracks the server refresh request
+
 
 
 ### Examples
@@ -220,21 +238,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Server Hardware Name
 
+
  _**HPOneview.ServerHardware {System.Management.Automation.PSCustomObject}**_
+
  Server Hardware Resource
 
+
  _**HPOneview.ServerProfile {System.Management.Automation.PSCustomObject}**_
+
  Server Profile Resource
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task that tracks the server refresh request.
+
 
 
 

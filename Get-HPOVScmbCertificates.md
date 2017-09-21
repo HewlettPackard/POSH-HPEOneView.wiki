@@ -61,22 +61,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**SecureString**_
+
  Password for PFX file
+
 
 
 
 ### Return Values
 
 _**3 files will be created:**_
+
  
+
 
  * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
  * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key
  * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate
 
+
  _**Pkcs12/PFX certificate file**_
+
  
+
 If ConvertToPfX is used, the Pkcs12/PFX compliant certificate file is created, {ApplianceConnection_Name}_privateKey.pfx
+
 
 
 ### Examples
@@ -159,22 +167,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**SecureString**_
+
  Password for PFX file
+
 
 
 
 ### Return Values
 
 _**3 files will be created:**_
+
  
+
 
  * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
  * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key
  * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate
 
+
  _**Pkcs12/PFX certificate file**_
+
  
+
 If ConvertToPfX is used, the Pkcs12/PFX compliant certificate file is created, {ApplianceConnection_Name}_privateKey.pfx
+
 
 
 ### Examples
@@ -252,18 +268,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**SecureString**_
+
  Password for PFX file
+
 
 
 
 ### Return Values
 
 _**3 files will be created:**_
+
  
+
 
      * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
      * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key
      * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate
+
 
 
 

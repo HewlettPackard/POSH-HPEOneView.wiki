@@ -41,18 +41,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  This Cmdlet does not support pipeline operations.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single IPv4 Subnet Address Pool Range.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.IPv4AddressSubnet&gt;**_
+
  
+
 Collection of IPv4 Subnet Address Pool Range(s).
+
 
 
 
@@ -136,18 +144,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  This Cmdlet does not support pipeline operations.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single IPv4 Subnet Address Pool Range.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.IPv4AddressSubnet&gt;**_
+
  
+
 Collection of IPv4 Subnet Address Pool Range(s).
+
 
 
 

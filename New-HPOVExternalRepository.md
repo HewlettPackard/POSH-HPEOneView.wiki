@@ -88,17 +88,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The async task for the caller to monitor.
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple async task resource objects.
+
 
 
 ### Examples

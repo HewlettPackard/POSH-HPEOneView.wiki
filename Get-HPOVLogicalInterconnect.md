@@ -59,21 +59,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPoneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Logical Interconnect
 
+
  _**System.Collections.ArrayList &lt;HPoneView.Networking.LogicalInterconnect&gt;	**_
+
  
+
 Multiple Logical Interconnects
 
+
  _**A Logical Interconnect or collection of Logical Interconnects**_
+
  
+
+
 
 
 
@@ -171,21 +182,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPoneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Logical Interconnect
 
+
  _**System.Collections.ArrayList &lt;HPoneView.Networking.LogicalInterconnect&gt;	**_
+
  
+
 Multiple Logical Interconnects
 
+
  _**A Logical Interconnect or collection of Logical Interconnects**_
+
  
+
+
 
 
 
@@ -272,23 +294,33 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Logical Interconnect
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalInterconnect&gt;**_
+
  
+
 Multiple Logical Interconnects
 
+
  _**A Logical Interconnect or collection of Logical Interconnects**_
+
  
 
+
  A Logical Interconnect or collection of Logical Interconnects
+
 
 
 

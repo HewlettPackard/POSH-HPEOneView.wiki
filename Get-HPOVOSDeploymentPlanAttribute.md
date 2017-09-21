@@ -30,7 +30,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-The OS Deployment Plan from Get-HPOVOSDeploymentPlan.
+The OS Deployment Plan from Get-HPOVOSDeploymentPlan, or Server Profile Template from Get-HPOVServerProfileTemplate.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -41,15 +41,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.OSDeploymentPlan [System.Management.Automation.PSCustomObject]**_
+
  The OS Deployment Plan from Get-HPOVOSDeploymentPlan.
+
+
+ _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
+
+ A Server Profile Template resource object from Get-HPOVServerProfileTemplate.
+
 
 
 
 ### Return Values
 
 _**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
+
  
-The object containined the Name of the parameter, and its default Value.
+
+The object containing the Name of the parameter, and its default Value.
+
 
 
 
@@ -58,6 +68,13 @@ The object containined the Name of the parameter, and its default Value.
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-HPOVOSDeploymentPlan -Name 'RHEL 7.2 OS' -ErrorAction Stop | Get-HPOVOSDeploymentPlanAttribute</pre>
 Return OS Deployment Plan parameters from the 'RHEL 7.2 OS' deployment plan.
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+$SPT = Get-HPOVServerProfileTemplate -Name "My Hypervisor Template" -ErrorAction Stop
+Get-HPOVOSDeploymentPlanAttribute -InputObject $SPT
+</pre>
+Return OS Deployment Plan attributes from the 'My Hypervisor Template' Server Profile Template resource.
 
 
 
@@ -112,15 +129,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.OSDeploymentPlan [System.Management.Automation.PSCustomObject]**_
+
  The OS Deployment Plan from Get-HPOVOSDeploymentPlan.
+
 
 
 
 ### Return Values
 
 _**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
+
  
+
 The object containined the Name of the parameter, and its default Value.
+
 
 
 

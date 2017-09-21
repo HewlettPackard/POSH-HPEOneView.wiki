@@ -41,18 +41,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject] or HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  Server Hardware or Enclosure resource.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 If successful, returns Appliance Async Task object to monitor.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Collection of Appliance Async Task objects to monitor.
+
 
 
 
@@ -113,18 +121,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject] or HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  Server Hardware or Enclosure resource.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+
  
+
 If successful, returns Appliance Async Task object to monitor.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AsyncTask&gt;**_
+
  
+
 Collection of Appliance Async Task objects to monitor.
+
 
 
 

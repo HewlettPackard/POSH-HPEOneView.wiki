@@ -55,17 +55,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  HPE OneView License object
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Success message
+
  _**System.Management.Automation.ErrorRecord**_
+
  
+
 Error message of in-use license key
+
 
 
 ### Examples
@@ -145,17 +153,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  HPE OneView License object
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Success message
+
  _**System.Management.Automation.ErrorRecord**_
+
  
+
 Error message of in-use license key
+
 
 
 ### Examples
@@ -235,19 +251,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.License [System.Management.Automation.PSCustomObject]**_
+
  HPE OneView License object.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Success message.
 
+
  _**System.Management.Automation.ErrorRecord**_
+
  
+
 Error message of in-use license key.
+
 
 
 

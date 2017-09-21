@@ -66,17 +66,24 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Collections.ArrayList **_
+
  An Array of Logical Interconnect resource URI's, Names or Objects
+
  _**System.Management.Automation.PSCustomObject**_
+
  Logical Interconnect Resource Object
+
 
 
 
 ### Return Values
 
 _**System.Collections.ArrayList **_
+
  
+
 Collection of MAC Address Table entries
+
 
 
 ### Examples
@@ -178,17 +185,24 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Collections.ArrayList **_
+
  An Array of Logical Interconnect resource URI's, Names or Objects
+
  _**System.Management.Automation.PSCustomObject**_
+
  Logical Interconnect Resource Object
+
 
 
 
 ### Return Values
 
 _**System.Collections.ArrayList **_
+
  
+
 Collection of MAC Address Table entries
+
 
 
 ### Examples
@@ -290,21 +304,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Logical Inteconnect URI or Name
 
+
  _**System.Array**_
+
  An Array of Logical Interconnect resource URI's, Names or Objects.
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Logical Interconnect Resource Object
+
 
 
 
 ### Return Values
 
 _**System.Array**_
+
  
+
 Collection of MAC Address Table entries.
+
 
 
 

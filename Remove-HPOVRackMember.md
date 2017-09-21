@@ -58,15 +58,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Facilities.RackMember**_
+
  Rack member resource from Get-HPOVRackMember.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource**_
+
  
+
 Async task object of updating the associated rack.
+
 
 
 
@@ -157,15 +162,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Facilities.RackMember**_
+
  Rack member resource from Get-HPOVRackMember.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask**_
+
  
+
 Async task object of updating the associated rack.
+
 
 
 

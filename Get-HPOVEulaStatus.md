@@ -36,14 +36,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.EulaStatus**_
+
  
+
 Object that returns the Appliance Name and if the EULA has been accepted with a boolean 'Accepted' property.
+
 
 
 ### Examples
@@ -109,14 +114,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.EulaStatus**_
+
  
+
 Object that returns the Appliance Name and if the EULA has been accepted with a boolean 'Accepted' property.
+
 
 
 ### Examples
@@ -180,14 +190,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.Boolean**_
+
  
+
 True if the appliance requires the EULA to be accepted, otherwise False.
+
 
 
 

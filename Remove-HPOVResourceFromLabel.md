@@ -64,15 +64,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Resource to remove label association.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 The created or modified Label resource.
+
 
 
 
@@ -160,15 +165,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Resource to remove label association.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 The created or modified Label resource.
+
 
 
 

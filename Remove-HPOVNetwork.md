@@ -60,18 +60,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Network Name or URI
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Network Resource Object
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async Removal task
+
 
 
 ### Examples
@@ -165,18 +172,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Network Name or URI
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Network Resource Object
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async Removal task
+
 
 
 ### Examples
@@ -270,22 +284,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Network Name or URI
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Network Resource Object
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async Removal task.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple Async Removal tasks.
+
 
 
 

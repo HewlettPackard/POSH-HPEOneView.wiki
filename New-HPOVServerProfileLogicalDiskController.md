@@ -63,19 +63,29 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile.LogicalDisk [System.Management.Automation.PSCustomObject]**_
+
  Logical Disk configuration policy from New-HPOVServerProfileLogicalDisk
+
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfile.LogicalDisk&gt;**_
+
  Collection of Logical Disk configuration policy from New-HPOVServerProfileLogicalDisk
+
 
 
 ### Return Values
 
 _**HPOneView.ServerProfile.Controller [System.Management.Automation.PSCustomObject]**_
+
  
+
 Server Profile Controller configuration object
+
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfile.Controller&gt;**_
+
  
+
 Collection of Server Profile Controller configuration objects
+
 
 
 ### Examples
@@ -189,19 +199,29 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile.LogicalDisk [System.Management.Automation.PSCustomObject]**_
+
  Logical Disk configuration policy from New-HPOVServerProfileLogicalDisk
+
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfile.LogicalDisk&gt;**_
+
  Collection of Logical Disk configuration policy from New-HPOVServerProfileLogicalDisk
+
 
 
 ### Return Values
 
 _**HPOneView.ServerProfile.Controller [System.Management.Automation.PSCustomObject]**_
+
  
+
 Server Profile Controller configuration object
+
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfile.Controller&gt;**_
+
  
+
 Collection of Server Profile Controller configuration objects
+
 
 
 ### Examples

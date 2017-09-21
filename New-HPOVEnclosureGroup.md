@@ -171,14 +171,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+
  Single Logical Interconnect Group resource object
+
 
 
 ### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+
  
+
 The newly created enclosure group resource
+
 
 
 
@@ -427,14 +432,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+
  Single Logical Interconnect Group resource object
+
 
 
 ### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+
  
+
 The newly created enclosure group resource
+
 
 
 
@@ -621,15 +631,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+
  Single Logical Interconnect Group resource object.
+
 
 
 
 ### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+
  
+
 The newly created enclosure group resource
+
 
 
 

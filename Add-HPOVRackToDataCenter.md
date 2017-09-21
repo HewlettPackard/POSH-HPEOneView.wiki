@@ -67,15 +67,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Facilities.Rack [System.Management.Automation.PSCustomObject]**_
+
  Rack resource object from Get-HPOVRack.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Facilities.DataCenter [System.Management.Automation.PSCustomObject]**_
+
  
+
 Updated DataCenter object with the newly added Rack resource in the contents property.
+
 
 
 ### Examples
@@ -171,15 +176,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Facilities.Rack [System.Management.Automation.PSCustomObject]**_
+
  Rack resource object from Get-HPOVRack.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Facilities.DataCenter [System.Management.Automation.PSCustomObject]**_
+
  
+
 Updated DataCenter object with the newly added Rack resource in the contents property.
+
 
 
 ### Examples

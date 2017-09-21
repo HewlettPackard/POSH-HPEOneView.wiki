@@ -77,15 +77,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.SecureString**_
+
  Directory User Account password
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 New LDAP Group object with role assignment(s)
+
 
 
 ### Examples
@@ -192,15 +197,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.SecureString**_
+
  Directory User Account password
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 New LDAP Group object with role assignment(s)
+
 
 
 ### Examples
@@ -307,15 +317,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.SecureString**_
+
  Directory User Account password
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 New LDAP Group object with role assignment(s).
+
 
 
 

@@ -53,15 +53,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Facilities.Rack**_
+
  Rack resource object from Get-HPOVRack.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Facilities.RackMember**_
+
  
+
 The individual rack member resource object.
+
 
 
 
@@ -147,15 +152,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Facilities.Rack**_
+
  Rack resource object from Get-HPOVRack.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Facilities.RackMember**_
+
  
+
 The individual rack member resource object.
+
 
 
 

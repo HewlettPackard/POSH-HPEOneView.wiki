@@ -72,14 +72,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.Scope [System.Management.Automation.PSCustomObject]**_
+
  
+
 Appliance Scope resource object.
+
 
 
 ### Examples
@@ -184,14 +189,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.Scope [System.Management.Automation.PSCustomObject]**_
+
  
+
 Appliance Scope resource object.
+
 
 
 ### Examples

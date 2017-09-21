@@ -96,14 +96,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Facilities.DataCenter**_
+
  DataCenter facility object from Get-HPOVDataCenter.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AyncTask**_
+
  
+
 Modified datacenter Remote Support location asyncronous task.
+
 
 
 
@@ -230,14 +235,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Facilities.DataCenter**_
+
  DataCenter facility object from Get-HPOVDataCenter.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AyncTask**_
+
  
+
 Modified datacenter REmote Support location asyncronous task.
+
 
 
 

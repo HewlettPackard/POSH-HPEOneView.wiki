@@ -66,18 +66,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  A Server Profile resource object from Get-HPOVServerProfile.
 
+
  _**System.Collections.ArrayList **_
+
  Multiple HPOneView.ServerProfile [System.Management.Automation.PSCustomObject] objects.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject] objects.**_
+
  
+
 Asyncronous task of the Server Profile Template creation request.
+
 
 
 
@@ -168,18 +175,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  A Server Profile resource object from Get-HPOVServerProfile.
 
+
  _**System.Collections.ArrayList **_
+
  Multiple HPOneView.ServerProfile [System.Management.Automation.PSCustomObject] objects.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject] objects.**_
+
  
+
 Asyncronous task of the Server Profile Template creation request.
+
 
 
 
@@ -265,18 +279,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  A Server Profile resource object from Get-HPOVServerProfile.
 
+
  _**System.Array**_
+
  Multiple HPOneView.ServerProfile [System.Management.Automation.PSCustomObject] objects.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject] objects.**_
+
  
+
 Asynchronous task of the Server Profile Template creation request.
+
 
 
 

@@ -96,14 +96,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  HPE OneView User Account object created on an appliance
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  
+
 If successful, returns a user resource
+
 
 
 ### Examples
@@ -227,14 +232,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  HPE OneView User Account object created on an appliance
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  
+
 If successful, returns a user resource
+
 
 
 ### Examples
@@ -358,15 +368,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  HPE OneView local user account object.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 If successful, returns a user resource.
+
 
 
 

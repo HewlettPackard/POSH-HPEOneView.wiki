@@ -69,18 +69,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Storage System
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Storage.System&gt;**_
+
  
+
 Multiple Storage Systems
+
 
 
 
@@ -208,18 +216,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Storage System
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Storage.System&gt;**_
+
  
+
 Multiple Storage Systems
+
 
 
 
@@ -348,18 +364,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.StorageSystem [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Storage System
 
+
  _**System.Collections.ArrayList &lt;HPOneView.StorageSystem&gt;**_
+
  
+
 Multiple Storage Systems
+
 
 
 

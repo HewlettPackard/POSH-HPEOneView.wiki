@@ -52,14 +52,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.IO.FileSystemInfo**_
+
  File System bject from Get-ChildItem
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 The progress of uploading the file to the appliance, and in-progress or completion result.
+
 
 
 
@@ -130,14 +135,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.IO.FileSystemInfo**_
+
  File System bject from Get-ChildItem
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 The progress of uploading the file to the appliance, and in-progress or completion result.
+
 
 
 
@@ -206,18 +216,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  The File object FullName.
 
+
  _**System.IO.FileSystemInfo**_
+
  The File object(s) from Get-ChildItem (GCI).
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 The progress of uploading the file to the appliance, and in-progress or completion result.
+
 
 
 

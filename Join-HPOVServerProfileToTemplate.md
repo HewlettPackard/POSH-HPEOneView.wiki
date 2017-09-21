@@ -48,18 +48,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  A PSCustom object representing a server profile template resource retrieved from the HPE OneView appliance
+
 
 
 
 ### Return Values
 
 _**System.Collections.ArrayList&lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Collection of task resource objects
+
  _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 An HPE OneView task resource object
+
 
 
 ### Examples
@@ -145,18 +153,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  A PSCustom object representing a server profile template resource retrieved from the HPE OneView appliance
+
 
 
 
 ### Return Values
 
 _**System.Collections.ArrayList&lt;HPOneView.Appliance.AsyncTask&gt;**_
+
  
+
 Collection of task resource objects
+
  _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+
  
+
 An HPE OneView task resource object
+
 
 
 ### Examples
@@ -252,19 +268,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  A PSCustom object representing a server profile template resource retrieved from the HPE OneView appliance
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 An HPE OneView task resource object.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Collection of task resource objects.
+
 
 
 

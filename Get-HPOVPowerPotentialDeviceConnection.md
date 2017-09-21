@@ -44,14 +44,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Potential managed/unmanaged device Power Delivery Device connection object
+
 
 
 ### Return Values
 
 _**System.Collections.ArrayList**_
+
  
+
 Collection of matching potential power device connection objects
+
 
 
 ### Examples
@@ -119,14 +124,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Potential managed/unmanaged device Power Delivery Device connection object
+
 
 
 ### Return Values
 
 _**System.Collections.ArrayList**_
+
  
+
 Collection of matching potential power device connection objects
+
 
 
 ### Examples
@@ -194,15 +204,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Potential managed/unmanaged device Power Delivery Device connection object.
+
 
 
 
 ### Return Values
 
 _**System.Collections.ArrayList**_
+
  
+
 Collection of matching potential power device connection objects.
+
 
 
 

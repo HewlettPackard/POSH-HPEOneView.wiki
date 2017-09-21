@@ -37,14 +37,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None. You cannot pipe objects to this cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Returns SMTP Email Configurtion object from the specified appliance(s).
+
 
 
 ### Examples
@@ -101,14 +105,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None. You cannot pipe objects to this cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Returns SMTP Email Configurtion object from the specified appliance(s).
+
 
 
 ### Examples
@@ -167,18 +175,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.SmtpConfiguration**_
+
  
+
 Returns SMTP Configuration object.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.SmtpConfiguration&gt;**_
+
  
+
 Multiple SMTP Configuration objects, one per appliance connection.
+
 
 
 

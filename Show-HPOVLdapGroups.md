@@ -63,18 +63,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Security.SecureString**_
+
  Directory User Account password
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroup [System.Management.Automation.PSCustomObject]**_
+
  
+
 Authentication Directory Group
 
+
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.AuthDirectoryGroup&gt;**_
+
  
+
 Array of Authentication Directory Groups found
+
 
 
 ### Examples
@@ -179,18 +187,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Security.SecureString**_
+
  Directory User Account password
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectoryGroup [System.Management.Automation.PSCustomObject]**_
+
  
+
 Authentication Directory Group
 
+
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.AuthDirectoryGroup&gt;**_
+
  
+
 Array of Authentication Directory Groups found
+
 
 
 ### Examples

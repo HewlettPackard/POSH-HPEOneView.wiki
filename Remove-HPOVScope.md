@@ -53,14 +53,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.ScopeCollection**_
+
  Scope resource object from Get-HPOVScope.
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Response indicating the resource was deleted successfully.
+
 
 
 ### Examples
@@ -133,14 +138,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.ScopeCollection**_
+
  Scope resource object from Get-HPOVScope.
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Response indicating the resource was deleted successfully.
+
 
 
 ### Examples

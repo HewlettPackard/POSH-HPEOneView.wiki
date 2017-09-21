@@ -53,14 +53,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Facilities.RackMember**_
+
  DataCenter facility object from Get-HPOVDataCenter.
+
 
 
 ### Return Values
 
 _**HPOneView.Facilities.RackMember**_
+
  
+
 Modified rack member object with the updated Rack Unit location.
+
 
 
 
@@ -144,14 +149,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Facilities.RackMember**_
+
  DataCenter facility object from Get-HPOVDataCenter.
+
 
 
 ### Return Values
 
 _**HPOneView.Facilities.RackMember**_
+
  
+
 Modified rack member object with the updated Rack Unit location.
+
 
 
 

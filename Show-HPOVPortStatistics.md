@@ -49,20 +49,31 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Netwroking.Interconnect.Port [System.Management.Automation.PSCustomObject]**_
+
  An Interconnect Port object
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]**_
+
  
+
 Ethernet Uplink Port statistics
+
  _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
+
  
+
 Ethernet Uplink Port statistics
+
  _**System.Collections.ArrayList **_
+
  
+
 Collection of multiple Interconnect Port statistics
+
 
 
 ### Examples
@@ -212,20 +223,31 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Netwroking.Interconnect.Port [System.Management.Automation.PSCustomObject]**_
+
  An Interconnect Port object
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]**_
+
  
+
 Ethernet Uplink Port statistics
+
  _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
+
  
+
 Ethernet Uplink Port statistics
+
  _**System.Collections.ArrayList **_
+
  
+
 Collection of multiple Interconnect Port statistics
+
 
 
 ### Examples
@@ -375,23 +397,34 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  An Interconnect Port object.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]**_
+
  
+
 Ethernet Uplink Port statistics.
+
 
  _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
+
  
+
 Ethernet Uplink Port statistics.
 
+
  _**System.Collections.ArrayList**_
+
  
+
 Collection of multiple Interconnect Port statistics.
+
 
 
 

@@ -65,15 +65,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System.Volume [System.Management.Automation.PSCustomObject]**_
+
  Storage Volume resource object
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async removal task
+
 
 
 
@@ -173,15 +178,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System.Volume [System.Management.Automation.PSCustomObject]**_
+
  Storage Volume resource object
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async removal task
+
 
 
 
@@ -274,22 +284,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Storage Volume Name or URI
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Storage Volume resource object
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async removal task resource.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple Async removal tasks resource.
+
 
 
 

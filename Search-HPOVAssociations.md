@@ -84,18 +84,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Resource Object to find associated resources
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Single association index entry
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple association index entries 
  The matching index entries
+
 
 
 
@@ -196,18 +204,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Resource Object to find associated resources
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Single association index entry
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple association index entries 
  The matching index entries
+
 
 
 
@@ -304,21 +320,29 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  An Appliance Resource Object, e.g. Get-HPOVServerProfile
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Single association index entry.
 
+
  _**System.Collections.ArrayList**_
+
  
+
 Multiple association index entries.
  
  The matching index entries
+
 
 
 

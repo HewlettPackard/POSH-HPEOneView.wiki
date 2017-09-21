@@ -41,14 +41,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.IO.FileInfo**_
+
  The filesystem object of the X.509 public SSL certificate to add.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TrustedCertificate [System.Management.Automation.PSCustomObject]**_
+
  
+
 Appliance trusted certificate object.
+
 
 
 ### Examples
@@ -118,14 +123,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.IO.FileInfo**_
+
  The filesystem object of the X.509 public SSL certificate to add.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TrustedCertificate [System.Management.Automation.PSCustomObject]**_
+
  
+
 Appliance trusted certificate object.
+
 
 
 ### Examples

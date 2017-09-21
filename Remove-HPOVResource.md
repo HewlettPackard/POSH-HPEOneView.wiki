@@ -51,15 +51,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Removal async task
+
 
 
 ### Examples
@@ -142,15 +147,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Removal async task
+
 
 
 ### Examples
@@ -234,15 +244,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  A valid resource object first retrieved by a call to a Get-HPOV*** Cmdlet
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Removal async task.
+
 
 
 

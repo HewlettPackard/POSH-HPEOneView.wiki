@@ -43,19 +43,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Single User resource
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple User resourses, or formatted table displaying a report of user accounts
+
  _**User Account Information**_
+
  
+
+
 
 
 
@@ -125,19 +136,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Single User resource
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple User resourses, or formatted table displaying a report of user accounts
+
  _**User Account Information**_
+
  
+
+
 
 
 
@@ -207,23 +229,33 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single User resource.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.User&gt;**_
+
  
+
 Multiple User resourses, or formatted table displaying a report of user accounts.
 
+
  _**User Account Information**_
+
  
 
+
  User Account Information
+
 
 
 

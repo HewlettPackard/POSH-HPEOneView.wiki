@@ -118,18 +118,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.EthernetNetwork [System.Management.Automation.PSCustomObject]**_
+
  Ethernet Network resource object
+
  _**HPOneView.Networking.FCNetwork [System.Management.Automation.PSCustomObject]**_
+
  FC Network resource object
+
  _**HPOneView.Networking.FCoENetwork [System.Management.Automation.PSCustomObject]**_
+
  FCoE Network resource object
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The Update Network Resource Task object
+
 
 
 ### Examples
@@ -281,18 +290,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.EthernetNetwork [System.Management.Automation.PSCustomObject]**_
+
  Ethernet Network resource object
+
  _**HPOneView.Networking.FCNetwork [System.Management.Automation.PSCustomObject]**_
+
  FC Network resource object
+
  _**HPOneView.Networking.FCoENetwork [System.Management.Automation.PSCustomObject]**_
+
  FCoE Network resource object
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The Update Network Resource Task object
+
 
 
 ### Examples
@@ -440,15 +458,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Network resource object.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The Update Network Resource Task object.
+
 
 
 

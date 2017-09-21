@@ -42,18 +42,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Enclosure Group
 
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Enclosure Groups
+
 
 
 ### Examples
@@ -122,18 +130,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Enclosure Group
 
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Enclosure Groups
+
 
 
 ### Examples
@@ -202,20 +218,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Enclosure Group
 
+
  _**System.Collections.ArrayList &lt;HPOneView.EnclosureGroup&gt;**_
+
  
+
 Multiple Enclosure Groups
                          
  The matching enclosure group resources.
+
 
 
 

@@ -55,16 +55,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Single Group resource object
+
  _**System.Collections.ArrayList **_
+
  Collection of Group resource objects
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 A PSCustomObject is returned indicating successful removal of the resource
+
 
 
 ### Examples
@@ -145,16 +152,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Single Group resource object
+
  _**System.Collections.ArrayList **_
+
  Collection of Group resource objects
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 A PSCustomObject is returned indicating successful removal of the resource
+
 
 
 ### Examples
@@ -235,18 +249,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Single Group resource object.
 
+
  _**System.Array**_
+
  Collection of Group resource objects.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 A PSCustomObject is returned indicating successful removal of the resource.
+
 
 
 

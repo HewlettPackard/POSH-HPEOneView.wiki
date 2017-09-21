@@ -28,14 +28,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.IO.File**_
+
  
+
 {filename}.trace file is generated in the location specified in the Start-HPOVLibraryTrace Cmdlet
+
 
 
 ### Examples
@@ -80,14 +84,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.IO.File**_
+
  
+
 {filename}.trace file is generated in the location specified in the Start-HPOVLibraryTrace Cmdlet
+
 
 
 ### Examples
@@ -132,14 +140,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.IO.File**_
+
  
+
 {filename}.trace file is generated in the location specified in the Start-HPOVLibraryTrace Cmdlet.
+
 
 
 

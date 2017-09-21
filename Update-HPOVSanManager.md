@@ -42,20 +42,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
+
  SAN Manager resource object from Get-HPOVSanManager
+
  _**System.Collections.ArrayList &lt;HPOneView.Storage.SanManager&gt;**_
+
  Multiple SAN Manager resource objects from Get-HPOVSanManager
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async Task to update SAN Manager
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Single or Multiple Resources
+
 
 
 
@@ -123,20 +133,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
+
  SAN Manager resource object from Get-HPOVSanManager
+
  _**System.Collections.ArrayList &lt;HPOneView.Storage.SanManager&gt;**_
+
  Multiple SAN Manager resource objects from Get-HPOVSanManager
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async Task to update SAN Manager
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Single or Multiple Resources
+
 
 
 
@@ -206,22 +226,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
+
  SAN Manager resource object from Get-HPOVSanManager.
 
+
  _**System.Array**_
+
  Multiple SAN Manager resource objects from Get-HPOVSanManager.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async Task to update SAN Manager
 
+
  _**System.Array**_
+
  
+
 Single or Multiple Resources
+
 
 
 

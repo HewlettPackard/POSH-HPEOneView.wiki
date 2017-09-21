@@ -102,17 +102,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.AvailableDriveType**_
+
  An available disk drive type from Get-HPOVAvailableDriveType Cmdlet.
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Logical Disk configuration object
+
  _**System.Collections.ArrayList&lt;System.Management.Automation.PSCustomObject&gt;**_
+
  
+
 Collection of Logical Disk configuration objects
+
 
 
 ### Examples
@@ -223,17 +231,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Logical Disk configuration object
+
  _**System.Collections.ArrayList&lt;System.Management.Automation.PSCustomObject&gt;**_
+
  
+
 Collection of Logical Disk configuration objects
+
 
 
 ### Examples
@@ -320,18 +336,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Logical Disk configuration object.
 
+
  _**System.Collections.ArrayList [System.Management.Automation.PSCustomObject]**_
+
  
+
 Collection of Logical Disk configuration objects.
+
 
 
 

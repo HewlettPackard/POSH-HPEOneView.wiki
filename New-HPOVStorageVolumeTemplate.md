@@ -147,14 +147,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System.Pool [System.Management.Automation.PSCustomObject]**_
+
  Managed Storage Pool resource
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Created Storage Volume Template resource
+
 
 
 ### Examples
@@ -273,14 +278,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System.Pool [System.Management.Automation.PSCustomObject]**_
+
  Managed Storage Pool resource
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Created Storage Volume Template resource
+
 
 
 ### Examples
@@ -399,15 +409,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
+
  Managed Storage Pool resource.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Created Storage Volume Template resource.
+
 
 
 

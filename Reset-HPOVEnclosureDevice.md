@@ -86,14 +86,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Enclosure**_
+
  Resource from Get-HPOVEnclosure.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+
  
+
 Asyncronous task resource to monitor
+
 
 
 ### Examples
@@ -213,14 +218,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Enclosure**_
+
  Resource from Get-HPOVEnclosure.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+
  
+
 Asyncronous task resource to monitor
+
 
 
 ### Examples

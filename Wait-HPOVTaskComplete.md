@@ -53,17 +53,24 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Task URI
 
+
  _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  Task resource object
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The finished Task object that includes the task result
+
 
 
 ### Examples
@@ -151,17 +158,24 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Task URI
 
+
  _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  Task resource object
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The finished Task object that includes the task result
+
 
 
 ### Examples
@@ -249,18 +263,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Task URI
 
+
  _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  Task resource object.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The finished Task object that includes the task result.
+
 
 
 

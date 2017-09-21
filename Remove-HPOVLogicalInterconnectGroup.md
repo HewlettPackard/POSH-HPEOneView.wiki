@@ -59,18 +59,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Logical Interconnect Group Name or URI
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Logical Interconnect Group resource object
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Removal Task
+
 
 
 ### Examples
@@ -155,18 +162,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Logical Interconnect Group Name or URI
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Logical Interconnect Group resource object
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Removal Task
+
 
 
 ### Examples
@@ -257,22 +271,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Logical Interconnect Group Name or URI
 
+
  _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+
  Logical Interconnect Group resource object
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Removal Task.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple removal tTask resources.
+
 
 
 

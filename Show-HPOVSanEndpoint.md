@@ -48,15 +48,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneview.Storage.ManagedSan**_
+
  Managed SAN resource from Get-HPOVManagedSan
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task
+
 
 
 ### Examples
@@ -169,15 +174,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneview.Storage.ManagedSan**_
+
  Managed SAN resource from Get-HPOVManagedSan
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task
+
 
 
 ### Examples
@@ -290,15 +300,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneview.Storage.ManagedSan**_
+
  Managed SAN resource from Get-HPOVManagedSan
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task.
+
 
 
 

@@ -57,19 +57,29 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
+
  Server Profile Template resource object.
+
  _**System.String**_
+
  Server Profile Template resource name.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 A task resource that can be monitored for status of the profile deletion
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple Async task resources.
+
 
 
 ### Examples
@@ -163,19 +173,29 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
+
  Server Profile Template resource object.
+
  _**System.String**_
+
  Server Profile Template resource name.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 A task resource that can be monitored for status of the profile deletion
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple Async task resources.
+
 
 
 ### Examples

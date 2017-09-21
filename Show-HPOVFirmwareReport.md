@@ -67,15 +67,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.EnclosureGroup or HPOneView.Enclosure or HPOneView.ServerHardware or HPOneView.Networking.Interconnect**_
+
  HPE OneView Managed Resource object
+
 
 
 
 ### Return Values
 
 _**System.Object**_
+
  
+
 Firmware report
+
 
 
 ### Examples
@@ -165,15 +170,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.EnclosureGroup or HPOneView.Enclosure or HPOneView.ServerHardware or HPOneView.Networking.Interconnect**_
+
  HPE OneView Managed Resource object
+
 
 
 
 ### Return Values
 
 _**System.Object**_
+
  
+
 Firmware report
+
 
 
 ### Examples
@@ -274,24 +284,34 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Firmware Baseline Object
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Resource object to generate Firmware Report for.
  
  E.g. Get-HPOVEnclosureGroup 'My EG1' | Show-HPOVFirmwareReport
  
 
 
+
 ### Return Values
 
 _**System.Collection.ArrayList&lt;HPOneView.FirmwareReport&gt;**_
+
  
+
 Firmware report.
 
+
  _**CSV File**_
+
  
+
 When using the Export paramter, a CSV file is created.
+
 
 
 

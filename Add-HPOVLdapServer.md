@@ -72,14 +72,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+
  Authentication Directory object that will have the LDAP Server added to.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+
  
+
 Updated Authentication Directory.
+
 
 
 ### Examples
@@ -174,14 +179,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+
  Authentication Directory object that will have the LDAP Server added to.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+
  
+
 Updated Authentication Directory.
+
 
 
 ### Examples
@@ -276,14 +286,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+
  Authentication Directory object that will have the LDAP Server added to.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+
  
+
 Updated Authentication Directory.
+
 
 
 ### Examples

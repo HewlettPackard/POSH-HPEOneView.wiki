@@ -78,19 +78,29 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardwareType [System.Management.Automation.PSCustomObject]**_
+
  Server Hardware Type resource object.
+
  _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
+
  Server Profile Template resource object.
+
 
 
 ### Return Values
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Server Hardware resource
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Server Hardware resources
+
 
 
 ### Examples
@@ -274,19 +284,29 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardwareType [System.Management.Automation.PSCustomObject]**_
+
  Server Hardware Type resource object.
+
  _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
+
  Server Profile Template resource object.
+
 
 
 ### Return Values
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Server Hardware resource
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Server Hardware resources
+
 
 
 ### Examples
@@ -459,18 +479,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Server Hardware resource.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.ServerHardware&gt;**_
+
  
+
 Multiple Server Hardware resources.
+
 
 
 

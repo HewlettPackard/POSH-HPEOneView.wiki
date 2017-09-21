@@ -58,16 +58,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
+
  Single Logical Enclosure resource
+
  _**System.Collections.ArrayList **_
+
  Multiple Logical Enclosure resources
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object
+
 
 
 ### Examples
@@ -150,16 +157,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
+
  Single Logical Enclosure resource
+
  _**System.Collections.ArrayList **_
+
  Multiple Logical Enclosure resources
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object
+
 
 
 ### Examples

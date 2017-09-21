@@ -37,17 +37,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.RemoteSyslog [System.Management.Automation.PSCustomObject]**_
+
  
+
 If successful, returns Appliance Syslog settings
+
  _**System.Collections.ArrayList &lt;HPOneView.RemoteSyslog&gt;**_
+
  
+
 Collection of Appliance Syslog settings
+
 
 
 ### Examples
@@ -118,17 +126,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.RemoteSyslog [System.Management.Automation.PSCustomObject]**_
+
  
+
 If successful, returns Appliance Syslog settings
+
  _**System.Collections.ArrayList &lt;HPOneView.RemoteSyslog&gt;**_
+
  
+
 Collection of Appliance Syslog settings
+
 
 
 ### Examples
@@ -199,20 +215,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.RemoteSyslog [System.Management.Automation.PSCustomObject]**_
+
  
+
 
  If successful, returns Appliance Syslog settings.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.RemoteSyslog&gt;**_
+
  
 
+
  Collection of Appliance Syslog settings.
+
 
 
 

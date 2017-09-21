@@ -46,14 +46,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Facilities.DataCenter**_
+
  
+
 A DataCenter resource object.
+
 
 
 
@@ -136,14 +141,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Facilities.DataCenter**_
+
  
+
 A DataCenter resource object.
+
 
 
 

@@ -66,14 +66,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.ScopeCollection**_
+
  Scope resource object from Get-HPOVScope.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Asyncronous task resource that updates the Scope and associated resources.
+
 
 
 ### Examples
@@ -161,14 +166,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.ScopeCollection**_
+
  Scope resource object from Get-HPOVScope.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Asyncronous task resource that updates the Scope and associated resources.
+
 
 
 ### Examples

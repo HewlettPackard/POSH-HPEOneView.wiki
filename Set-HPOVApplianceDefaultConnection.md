@@ -33,14 +33,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.Connection**_
+
  The Appliance Connection object either provided from the Connect-HPOVMgmt output or ${Global:ConnectedSessions} variable
+
 
 
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Appliance.Connection&gt;**_
+
  
+
 Updated collection of [HPOneView.Appliance.Connection] Objects
+
 
 
 ### Examples
@@ -121,14 +126,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.Connection**_
+
  The Appliance Connection object either provided from the Connect-HPOVMgmt output or ${Global:ConnectedSessions} variable
+
 
 
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Appliance.Connection&gt;**_
+
  
+
 Updated collection of [HPOneView.Appliance.Connection] Objects
+
 
 
 ### Examples
@@ -209,15 +219,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.Connection**_
+
  The Appliance Connection object either provided from the Connect-HPOVMgmt output or ${Global:ConnectedSessions} variable.
+
 
 
 
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Appliance.Connection&gt;**_
+
  
+
 Updated collection of [HPOneView.Appliance.Connection] Objects.
+
 
 
 

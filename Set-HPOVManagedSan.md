@@ -125,22 +125,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
+
  Single Resource
 
+
  _**System.Collection.ArrayList &lt;HPOneView.Storage.ManagedSan&gt;**_
+
  Multiple Resources
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Single Resource
 
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Resources
+
 
 
 
@@ -300,22 +310,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
+
  Single Resource
 
+
  _**System.Collection.ArrayList &lt;HPOneView.Storage.ManagedSan&gt;**_
+
  Multiple Resources
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Single Resource
 
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Resources
+
 
 
 
@@ -454,22 +474,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
+
  Single Resource
 
+
  _**System.Array &lt;HPOneView.Storage.ManagedSan&gt;**_
+
  Multiple Resources
+
 
 
 
 ### Return Values
 
 _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Updated Resource
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Storage.ManagedSan&gt;**_
+
  
+
 Multiple Updated Resources
+
 
 
 

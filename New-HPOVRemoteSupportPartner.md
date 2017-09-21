@@ -56,14 +56,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.RemoteSupport.Partner [System.Management.Automation.PSCustomObject]**_
+
  
+
 Newly created Remote Support Partner.
+
 
 
 
@@ -157,14 +162,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.RemoteSupport.Partner [System.Management.Automation.PSCustomObject]**_
+
  
+
 Newly created Remote Support Partner.
+
 
 
 

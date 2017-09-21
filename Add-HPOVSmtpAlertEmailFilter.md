@@ -72,14 +72,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Array &lt;Net.Mail.MailAddress&gt;**_
+
  Array of email address recipient(s).
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource {System.Management.Automation.PSCustomObject}**_
+
  
+
 Returns an async task resource to monitor.
+
 
 
 
@@ -175,14 +180,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Array &lt;Net.Mail.MailAddress&gt;**_
+
  Array of email address recipient(s).
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource {System.Management.Automation.PSCustomObject}**_
+
  
+
 Returns an async task resource to monitor.
+
 
 
 
@@ -258,14 +268,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneview.Appliace.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Returns Asynchronous task to monitor.
+
 
 
 ### Examples

@@ -63,22 +63,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  Server Hardware Resource
 
+
  _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  Server Profile Resource
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task that tracks the power state change
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple Async tasks
+
 
 
 ### Examples
@@ -173,22 +183,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  Server Hardware Resource
 
+
  _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  Server Profile Resource
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task that tracks the power state change
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple Async tasks
+
 
 
 ### Examples
@@ -283,22 +303,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  Server Hardware Resource
 
+
  _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  Server Profile Resource
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task that tracks the power state change
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple Async tasks.
+
 
 
 

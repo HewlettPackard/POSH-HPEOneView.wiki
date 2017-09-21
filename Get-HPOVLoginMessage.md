@@ -37,14 +37,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.LoginMessage**_
+
  
+
 If successful, returns a resource
+
 
 
 ### Examples
@@ -116,14 +121,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.LoginMessage**_
+
  
+
 If successful, returns a resource
+
 
 
 ### Examples
@@ -195,15 +205,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None. You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.LoginMessage**_
+
  
 
+
  If successful, returns a resource.
+
 
 
 

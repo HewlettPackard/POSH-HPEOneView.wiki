@@ -90,18 +90,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Security.SecureString**_
+
  Account Password that will be used to validate the directory
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Configured Authentication Directory
 
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple configured Authentication Directories
+
 
 
 
@@ -223,18 +231,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Security.SecureString**_
+
  Account Password that will be used to validate the directory
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Configured Authentication Directory
 
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple configured Authentication Directories
+
 
 
 
@@ -361,19 +377,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Security.SecureString**_
+
  Account Password that will be used to validate the directory.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
+
  
+
 Configured Authentication Directory
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
+
  
+
 Multiple configured Authentication Directories
+
 
 
 

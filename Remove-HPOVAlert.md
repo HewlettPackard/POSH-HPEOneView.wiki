@@ -53,14 +53,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+
  Alert resource object (i.e. Get-HPOVAlert)
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Status object indicating the resource was removed.
+
 
 
 ### Examples
@@ -132,14 +137,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+
  Alert resource object (i.e. Get-HPOVAlert)
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Status object indicating the resource was removed.
+
 
 
 ### Examples

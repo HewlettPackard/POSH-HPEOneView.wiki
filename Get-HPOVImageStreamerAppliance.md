@@ -41,18 +41,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject [HPOneView.Appliance.ImageStreamerAppliance]**_
+
  
+
 An HPE Synergy Image Streamer appliance object.
 
+
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.ImageStreamerAppliance&gt;**_
+
  
+
 A collection of HPE Synergy Image Streamer appliance objects.
+
 
 
 
@@ -122,18 +130,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject [HPOneView.Appliance.ImageStreamerAppliance]**_
+
  
+
 An HPE Synergy Image Streamer appliance object.
 
+
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.ImageStreamerAppliance&gt;**_
+
  
+
 A collection of HPE Synergy Image Streamer appliance objects.
+
 
 
 

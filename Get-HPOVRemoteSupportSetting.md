@@ -41,16 +41,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  Server hardware resource object.
+
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  Enclosure resource object.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.RemoteSupport.ResourceSetting [System.Management.Automation.PSCustomObject]**_
+
  
+
 Remote Support Settings object.
+
 
 
 
@@ -128,16 +135,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
+
  Server hardware resource object.
+
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  Enclosure resource object.
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.RemoteSupport.ResourceSetting [System.Management.Automation.PSCustomObject]**_
+
  
+
 Remote Support Settings object.
+
 
 
 

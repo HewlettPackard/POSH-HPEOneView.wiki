@@ -52,22 +52,33 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
+
  Storage System resource object from Get-HPOVStorageSystem.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task resource.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple async task resources.
 
+
  _**Async Task(s) to monitor storage pool import.**_
+
  
+
+
 
 
 
@@ -146,22 +157,33 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
+
  Storage System resource object from Get-HPOVStorageSystem.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task resource.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple async task resources.
 
+
  _**Async Task(s) to monitor storage pool import.**_
+
  
+
+
 
 
 
@@ -240,22 +262,33 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
+
  Storage System resource object from Get-HPOVStorageSystem.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task resource.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple async task resources.
 
+
  _**Async Task(s) to monitor storage pool import.**_
+
  
+
+
 
 
 

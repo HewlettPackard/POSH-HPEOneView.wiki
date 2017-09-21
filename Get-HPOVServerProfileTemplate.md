@@ -74,14 +74,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
+
  
+
 Server Profile template resource
+
 
 
 ### Examples
@@ -225,14 +230,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
+
  
+
 Server Profile template resource
+
 
 
 ### Examples
@@ -365,20 +375,28 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None**_
+
  
  None
  
 
 
+
 ### Return Values
 
 _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Server Profile Tempalte resource.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfileTemplate&gt;**_
+
  
+
 Multiple Server Profile Tempalte resources.
+
 
 
 

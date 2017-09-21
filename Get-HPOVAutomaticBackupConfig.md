@@ -40,18 +40,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AutomaticBackupConfig [System.Management.Automation.PSCustomObject]**_
+
  
+
 Appliance automatic backup configuration object.
 
+
  _**System.Collections.Arraylist &lt;HPOneView.Appliance.AutomaticBackupConfig&gt;**_
+
  
+
 Multiple appliance automatic backup configuration objects.
+
 
 
 
@@ -115,18 +123,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AutomaticBackupConfig [System.Management.Automation.PSCustomObject]**_
+
  
+
 Appliance automatic backup configuration object.
 
+
  _**System.Collections.Arraylist &lt;HPOneView.Appliance.AutomaticBackupConfig&gt;**_
+
  
+
 Multiple appliance automatic backup configuration objects.
+
 
 
 

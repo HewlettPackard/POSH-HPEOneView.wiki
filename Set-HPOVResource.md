@@ -48,14 +48,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET CMDLET
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 The modified resource or async task depending on the resource being modified
+
 
 
 ### Examples
@@ -124,14 +129,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET CMDLET
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 The modified resource or async task depending on the resource being modified
+
 
 
 ### Examples
@@ -200,15 +210,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET Cmdlet.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 The modified resource or async task depending on the resource being modified.
+
 
 
 

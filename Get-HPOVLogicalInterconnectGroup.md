@@ -70,14 +70,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  Successfully Completed Async task resource from Wait-HPOVTaskComplete or other supported method
+
 
 
 ### Return Values
 
 _**System.Collections.ArrayList **_
+
  
+
 A Logical Interconnect Group or collection of Logical Interconnect Groups
+
 
 
 ### Examples
@@ -196,14 +201,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  Successfully Completed Async task resource from Wait-HPOVTaskComplete or other supported method
+
 
 
 ### Return Values
 
 _**System.Collections.ArrayList **_
+
  
+
 A Logical Interconnect Group or collection of Logical Interconnect Groups
+
 
 
 ### Examples
@@ -307,19 +317,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  Successfully Completed Async task resource from Wait-HPOVTaskComplete or other supported method.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+
  
+
 A Logical Interconnect Group resource.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalInterconnectGroup&gt;**_
+
  
+
 A collection of Logical Interconnect Group resources.
+
 
 
 

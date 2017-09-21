@@ -65,21 +65,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System**_
+
  Managed Storage System
+
 
 
 ### Return Values
 
 _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Storage Pool resource
 
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Storage Pool resources
 
+
  _**The matching storage pool resources.**_
+
  
+
+
 
 
 
@@ -212,21 +223,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System**_
+
  Managed Storage System
+
 
 
 ### Return Values
 
 _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Storage Pool resource
 
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Storage Pool resources
 
+
  _**The matching storage pool resources.**_
+
  
+
+
 
 
 
@@ -354,23 +376,33 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Storage Pool resource
 
+
  _**System.Array**_
+
  
+
 Multiple Storage Pool resources
 
+
  _**The matching storage pool resources.**_
+
  
 
+
  The matching storage pool resources.
+
 
 
 

@@ -97,14 +97,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomObject]**_
+
  IPv4 Address Subnet resource object from Get-HPOVAddressPoolSubnet
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
+
  
+
 Newly created and assigned Address Pool Range resource object
+
 
 
 ### Examples
@@ -232,14 +237,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomObject]**_
+
  IPv4 Address Subnet resource object from Get-HPOVAddressPoolSubnet
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
+
  
+
 Newly created and assigned Address Pool Range resource object
+
 
 
 ### Examples

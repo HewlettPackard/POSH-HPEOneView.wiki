@@ -131,18 +131,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
+
  Logical Interconnect Resource from Get-HPOVLogicalInterconnect
 
+
  _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+
  Logical Interconnect Group Resource from Get-HPOVLogicalInterconnectGroup
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource {System.Management.Automation.PSCustomObject}**_
+
  
+
 Async Task Resource object
+
 
 
 ### Examples
@@ -336,18 +343,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
+
  Logical Interconnect Resource from Get-HPOVLogicalInterconnect
 
+
  _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+
  Logical Interconnect Group Resource from Get-HPOVLogicalInterconnectGroup
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource {System.Management.Automation.PSCustomObject}**_
+
  
+
 Async Task Resource object
+
 
 
 ### Examples
@@ -527,18 +541,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
+
  Logical Interconnect Resource from Get-HPOVLogicalInterconnect
 
+
  _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
+
  Logical Interconnect Group Resource from Get-HPOVLogicalInterconnectGroup
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async Task Resource object.
+
 
 
 

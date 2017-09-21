@@ -61,17 +61,24 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Collections.ArrayList **_
+
  Collection of Enclousre Resource Objects
 
+
  _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+
  Single Enclosure Grou Resource Object
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 A PSCustomObject is returned indicating successful removal of the resource
+
 
 
 ### Examples
@@ -163,17 +170,24 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Collections.ArrayList **_
+
  Collection of Enclousre Resource Objects
 
+
  _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
+
  Single Enclosure Grou Resource Object
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 A PSCustomObject is returned indicating successful removal of the resource
+
 
 
 ### Examples
@@ -265,18 +279,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Array**_
+
  Collection of Enclousre Resource Objects
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Single Enclosure Resource Object.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 A PSCustomObject is returned indicating successful removal of the resource.
+
 
 
 

@@ -36,15 +36,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.ScriptBlock**_
+
  A ScriptBlock containing the Cmdlet and its parameters needed to capture verbose output.
+
 
 
 
 ### Return Values
 
 _**System.IO.FileInfo**_
+
  
+
 The file object of the captured output.
+
 
 
 

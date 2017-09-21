@@ -57,18 +57,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
+
  Storage System resource object
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Storage.System&gt;**_
+
  Collections of Storage System resource objects
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async Task
+
 
 
 
@@ -149,18 +156,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
+
  Storage System resource object
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Storage.System&gt;**_
+
  Collections of Storage System resource objects
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async Task
+
 
 
 
@@ -243,21 +257,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Storage System Name or URI
 
+
  _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
+
  Storage System resource object
 
+
  _**System.Array &lt;HPOneView.Storage.System&gt;**_
+
  Collections of Storage System resource objects
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async Task resource.
+
 
 
 

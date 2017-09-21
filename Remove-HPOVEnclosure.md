@@ -61,19 +61,29 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Collections.ArrayList **_
+
  Collection of Enclosure Resources
+
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  Single Enclosure resource object
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Removal async task
+
  _**System.Management.Automation.PSCustomObject**_
+
  
+
 When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource
+
 
 
 ### Examples
@@ -168,19 +178,29 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Collections.ArrayList **_
+
  Collection of Enclosure Resources
+
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
+
  Single Enclosure resource object
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Removal async task
+
  _**System.Management.Automation.PSCustomObject**_
+
  
+
 When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource
+
 
 
 ### Examples
@@ -275,22 +295,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Collections.ArrayList &lt;HPOneView.Enclousre&gt;**_
+
  Collection of Enclosure Resources.
 
+
  _**HPOneView.Enclousre [System.Management.Automation.PSCustomObject]**_
+
  Single Enclosure resource object.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Removal task.
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  
+
 When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
+
 
 
 

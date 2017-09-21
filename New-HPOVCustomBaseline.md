@@ -61,15 +61,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
+
  Source HPE OneView Baseline from Get-HPOVBaseline
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Asyncronous task object to monitor.
+
 
 
 ### Examples
@@ -152,15 +157,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
+
  Source HPE OneView Baseline from Get-HPOVBaseline
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Asyncronous task object to monitor.
+
 
 
 ### Examples
@@ -238,15 +248,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
+
  Source HPE OneView Baseline from Get-HPOVBaseline
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The progress of in-progress or completion result.
+
 
 
 

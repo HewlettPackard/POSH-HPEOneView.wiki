@@ -68,19 +68,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Single Uplink Set
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Uplink Sets
+
  _**Collection of Uplink Sets**_
+
  
+
+
 
 
 
@@ -183,19 +194,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Single Uplink Set
+
  _**System.Collections.ArrayList **_
+
  
+
 Multiple Uplink Sets
+
  _**Collection of Uplink Sets**_
+
  
+
+
 
 
 
@@ -298,25 +320,36 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
+
  
  HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]
  
 
 
+
 ### Return Values
 
 _**HPOneView.Networking.UplinkSet [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Uplink Set
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Networking.UplinkSet&gt;**_
+
  
+
 Multiple Uplink Sets
 
+
  _**Collection of Uplink Sets**_
+
  
 
+
  Collection of Uplink Sets
+
 
 
 

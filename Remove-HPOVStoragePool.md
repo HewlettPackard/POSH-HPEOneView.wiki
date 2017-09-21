@@ -66,14 +66,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System.Pool [System.Management.Automation.PSCustomObject]**_
+
  Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Removal task
+
 
 
 ### Examples
@@ -171,14 +176,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.System.Pool [System.Management.Automation.PSCustomObject]**_
+
  Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Removal task
+
 
 
 ### Examples
@@ -276,22 +286,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Single Storage Pool resource name.
 
+
  _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
+
  Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Removal async task.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple removal async task.
+
 
 
 

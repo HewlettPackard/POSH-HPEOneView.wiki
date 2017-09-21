@@ -91,17 +91,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.BaselineRepository [System.Management.Automation.PSCustomObject]**_
+
  The external repository object from Get-HPOVBaselineRepository
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The async task for the caller to monitor.
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple async task resource objects.
+
 
 
 ### Examples

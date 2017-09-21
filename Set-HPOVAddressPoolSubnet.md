@@ -63,14 +63,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomObject]**_
+
  IPv4 Address Subnet
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomObject]**_
+
  
+
 Updated IPv4 Address Subnet
+
 
 
 ### Examples
@@ -156,14 +161,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomObject]**_
+
  IPv4 Address Subnet
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomObject]**_
+
  
+
 Updated IPv4 Address Subnet
+
 
 
 ### Examples

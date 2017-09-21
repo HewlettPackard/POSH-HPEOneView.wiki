@@ -41,15 +41,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneview.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
+
  Managed SAN resource from Get-HPOVManagedSan
+
 
 
 
 ### Return Values
 
 _**HPOneView.Storage.ManagedSan.Zone [System.Management.Automation.PSCustomObject]**_
+
  
+
 Managed SAN Zone resource object
+
 
 
 ### Examples
@@ -151,15 +156,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneview.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
+
  Managed SAN resource from Get-HPOVManagedSan
+
 
 
 
 ### Return Values
 
 _**HPOneView.Storage.ManagedSan.Zone [System.Management.Automation.PSCustomObject]**_
+
  
+
 Managed SAN Zone resource object
+
 
 
 ### Examples

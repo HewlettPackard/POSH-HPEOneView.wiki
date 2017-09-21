@@ -144,14 +144,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Valid Enclosure Group resource the appliance will migrate the source enclosure into
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object for monitoring the enclosure import process
+
 
 
 ### Examples
@@ -349,14 +354,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Valid Enclosure Group resource the appliance will migrate the source enclosure into
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object for monitoring the enclosure import process
+
 
 
 ### Examples
@@ -558,15 +568,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Valid Enclosure Group resource the appliance will migrate the source enclosure into.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object for monitoring the enclosure import process.
+
 
 
 

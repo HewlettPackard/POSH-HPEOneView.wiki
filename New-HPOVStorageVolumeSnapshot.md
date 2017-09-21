@@ -54,17 +54,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+
  Storage volume resource object
+
 
 
 ### Return Values
 
 _**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task to create storage volume snapshot
+
  _**System.Collections.ArrayList &lt;HPOneView.Applinace.TaskResource&gt;**_
+
  
+
 Multiple async tasks
+
 
 
 
@@ -146,17 +154,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+
  Storage volume resource object
+
 
 
 ### Return Values
 
 _**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task to create storage volume snapshot
+
  _**System.Collections.ArrayList &lt;HPOneView.Applinace.TaskResource&gt;**_
+
  
+
 Multiple async tasks
+
 
 
 
@@ -238,20 +254,28 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+
  
  HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]
  
 
 
+
 ### Return Values
 
 _**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task to create storage volume snapshot.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Applinace.TaskResource&gt;**_
+
  
+
 Multiple async tasks
+
 
 
 

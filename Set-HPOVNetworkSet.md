@@ -70,15 +70,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]**_
+
  Single Network Set resource
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Update Network Set resource task
+
 
 
 ### Examples
@@ -176,15 +181,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]**_
+
  Single Network Set resource
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Update Network Set resource task
+
 
 
 ### Examples
@@ -282,15 +292,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]**_
+
  Single Network Set resource
+
 
 
 
 ### Return Values
 
 _**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Update Network Set resource task.
+
 
 
 

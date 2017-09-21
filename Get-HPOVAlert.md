@@ -111,22 +111,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Resource URI.
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Resource object (i.e. Get-HPOVServer).
+
 
 
 
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+
  
+
 Singel HPE OneView Alert.
 
+
  _**System.Collections.ArrayList **_
+
  
+
 Collection of HPE OneView Alerts.
+
 
 
 
@@ -302,22 +312,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Resource URI.
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Resource object (i.e. Get-HPOVServer).
+
 
 
 
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+
  
+
 Singel HPE OneView Alert.
 
+
  _**System.Collections.ArrayList **_
+
  
+
 Collection of HPE OneView Alerts.
+
 
 
 
@@ -474,22 +494,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Resource URI.
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Resource object (i.e. Get-HPOVServer).
+
 
 
 
 ### Return Values
 
 _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
+
  
+
 Singel HPE OneView Alert.
 
+
  _**System.Array**_
+
  
+
 Collection of HPE OneView Alerts.
+
 
 
 

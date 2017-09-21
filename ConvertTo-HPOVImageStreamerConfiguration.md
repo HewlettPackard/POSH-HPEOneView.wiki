@@ -70,18 +70,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
+
  HPE Synergy Logical Enclosure to convert.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 If the Logical Enclosure cannot be removed or re-created, as PSCustomObject with original Server Profile location is provided.  Object properties are Name, ProfileUri, ServerSerialNumber.
+
  _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 The async task for each Server Profile that will be re-assigned for the caller to monitor.
+
 
 
 ### Examples
@@ -178,18 +186,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
+
  HPE Synergy Logical Enclosure to convert.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 If the Logical Enclosure cannot be removed or re-created, as PSCustomObject with original Server Profile location is provided.  Object properties are Name, ProfileUri, ServerSerialNumber.
+
  _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**_
+
  
+
 The async task for each Server Profile that will be re-assigned for the caller to monitor.
+
 
 
 ### Examples

@@ -71,13 +71,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**Accepts pipeline input from Get-HPOVLogicalInterconnect only.**_
+
  
+
 
 
 ### Return Values
 
 _**The generated Support Dump File**_
+
  
+
+
 
 
 
@@ -189,13 +194,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**Accepts pipeline input from Get-HPOVLogicalInterconnect only.**_
+
  
+
 
 
 ### Return Values
 
 _**The generated Support Dump File**_
+
  
+
+
 
 
 
@@ -307,17 +317,22 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**Accepts pipeline input from Get-HPOVLogicalInterconnect only.**_
+
  
  Accepts pipeline input from Get-HPOVLogicalInterconnect only.
  
 
 
+
 ### Return Values
 
 _**The generated Support Dump File**_
+
  
 
+
  The generated Support Dump File
+
 
 
 

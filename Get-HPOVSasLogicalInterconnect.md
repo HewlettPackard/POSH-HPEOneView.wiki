@@ -51,21 +51,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPoneView.Storage.SasLogicalInterconnect [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Logical Interconnect
 
+
  _**System.Collections.ArrayList &lt;HPoneView.Storage.SasLogicalInterconnect&gt;	**_
+
  
+
 Multiple Logical Interconnects
 
+
  _**A SAS Logical Interconnect or collection of SAS Logical Interconnects**_
+
  
+
+
 
 
 

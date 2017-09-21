@@ -49,14 +49,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  License key in String Format, from Get-Content or an Array of String
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 The License resource just added to the apliance
+
 
 
 ### Examples
@@ -134,14 +139,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  License key in String Format, from Get-Content or an Array of String
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 The License resource just added to the apliance
+
 
 
 ### Examples
@@ -219,15 +229,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  License key in String Format, from Get-Content or an Array of String.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 The License resource just added to the appliance.
+
 
 
 

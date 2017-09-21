@@ -45,19 +45,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.BaselineRepository [System.Management.Automation.PSCustomObject]**_
+
  
+
 Either and Internal or External repository object
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.BaselineRepository&gt;**_
+
  
+
 Multiple resource objects
+
  _**The configured baseline repositories are returned if no parameters are provided.**_
+
  
+
+
 
 
 

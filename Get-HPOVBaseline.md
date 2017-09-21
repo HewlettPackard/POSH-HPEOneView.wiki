@@ -66,19 +66,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single SPP resource object
+
  _**System.Collections.ArrayList  (HPOneView.Appliance.Baseline)**_
+
  
+
 Multiple SPP resource objects
+
  _**The firmware-baseline object or collection of firmware-baseline objects if no sppFile is provided in the command.**_
+
  
+
+
 
 
 
@@ -181,19 +192,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single SPP resource object
+
  _**System.Collections.ArrayList  (HPOneView.Appliance.Baseline)**_
+
  
+
 Multiple SPP resource objects
+
  _**The firmware-baseline object or collection of firmware-baseline objects if no sppFile is provided in the command.**_
+
  
+
+
 
 
 
@@ -291,23 +313,33 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single SPP resource object
 
+
  _**System.Array (HPOneView.Appliance.Baseline)**_
+
  
+
 Multiple SPP resource objects
 
+
  _**The firmware-baseline object or collection of firmware-baseline objects if no sppFile is provided in the command.**_
+
  
 
+
  The firmware-baseline object or collection of firmware-baseline objects if no sppFile is provided in the command.
+
 
 
 

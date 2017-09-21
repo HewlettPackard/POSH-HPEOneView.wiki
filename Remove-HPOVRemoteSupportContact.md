@@ -52,14 +52,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.RemoteSupport.Contact [System.Management.Automation.PSCustomObject]**_
+
  A Remote Support Contact from Get-HPOVRemoteSupportContact.
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Resource deleted response.
+
 
 
 
@@ -143,14 +148,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.RemoteSupport.Contact [System.Management.Automation.PSCustomObject]**_
+
  A Remote Support Contact from Get-HPOVRemoteSupportContact.
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Resource deleted response.
+
 
 
 

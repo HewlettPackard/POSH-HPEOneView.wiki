@@ -83,14 +83,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.SnmpTrapDestination [System.Management.Automation.PSCustomObject]**_
+
  
+
 SNMP Trap desitnation object for an SNMP Configuration Object
+
 
 
 ### Examples
@@ -195,14 +200,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.SnmpTrapDestination [System.Management.Automation.PSCustomObject]**_
+
  
+
 SNMP Trap desitnation object for an SNMP Configuration Object
+
 
 
 ### Examples
@@ -307,14 +317,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Networking.SnmpTrapDestination [System.Management.Automation.PSCustomObject]**_
+
  
+
 SNMP Trap desitnation object for an SNMP Configuration Object.
+
 
 
 

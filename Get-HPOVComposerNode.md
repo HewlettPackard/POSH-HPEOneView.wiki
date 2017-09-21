@@ -36,17 +36,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.ComposerNode [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Synergy Compose node.
+
  _**System.Collections.ArrayList &lt;HPOneView.ComposerNode&gt;**_
+
  
+
 Multiple Synergy Compose nodes.
+
 
 
 ### Examples
@@ -107,17 +115,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.ComposerNode [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Synergy Compose node.
+
  _**System.Collections.ArrayList &lt;HPOneView.ComposerNode&gt;**_
+
  
+
 Multiple Synergy Compose nodes.
+
 
 
 ### Examples

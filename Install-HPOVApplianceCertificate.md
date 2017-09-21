@@ -47,18 +47,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Certificate file read by Get-Content -Raw
+
  _**System.IO.FileInfo**_
+
  Certificate file path
+
  _**System.Collections.ArrayList**_
+
  Certificate file read by Get-Content
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task resource object to monitor committing certificate, and deploying HPE SSO certificate update to managed/monitored devices
+
 
 
 ### Examples
@@ -132,15 +141,21 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Certificate file read by Get-Content -Raw
+
  _**System.Collections.ArrayList **_
+
  Certificate file read by Get-Content
+
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices 
  #.EXAMPLE
  PS C:\> $Task = gc C:\dir\hpov.cer | Install-HPOVApplianceCertificate | Wait-HPOVTaskComplete
@@ -151,6 +166,7 @@ Async task resource object to monitor committing certificate, and deploying HP S
  PS C:\> Install-HPOVApplianceCertificate $Cert | Wait-HPOVTaskComplete
  
  Read the signed SSL certificate private key and install it on the appliance, and wait for the task to complete
+
 
 
 ### Examples
@@ -207,17 +223,23 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Certificate file read by Get-Content -Raw.
 
+
  _**System.Array**_
+
  Certificate file read by Get-Content.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task resource object to monitor committing certificate, and deploying HP SIM SSO certificate update to managed/monitored devices.
  
  #.EXAMPLE
@@ -230,6 +252,7 @@ Async task resource object to monitor committing certificate, and deploying HP S
  PS C:\> Install-HPOVApplianceCertificate $Cert | Wait-HPOVTaskComplete
  
  Read the signed SSL certificate private key and install it on the appliance, and wait for the task to complete.
+
 
 
 

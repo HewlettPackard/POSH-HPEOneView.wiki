@@ -62,18 +62,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Network Set
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Networking.NetworkSet&gt;**_
+
  
+
 Multiple Network Sets
+
 
 
 
@@ -171,18 +179,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Network Set
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Networking.NetworkSet&gt;**_
+
  
+
 Multiple Network Sets
+
 
 
 
@@ -269,18 +285,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Single Network Set
 
+
  _**System.Array**_
+
  
+
 Multiple Network Sets
+
 
 
 

@@ -107,13 +107,17 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.QosTrafficClassifier [System.Management.Automation.PSCustomObject]**_
+
  
+
 QoS Traffic Classifier Object
  
  @{ 
@@ -136,6 +140,7 @@ QoS Traffic Classifier Object
  	}
  
  }
+
 
 
 
@@ -264,13 +269,17 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.QosTrafficClassifier [System.Management.Automation.PSCustomObject]**_
+
  
+
 QoS Traffic Classifier Object
  
  @{ 
@@ -293,6 +302,7 @@ QoS Traffic Classifier Object
  	}
  
  }
+
 
 
 
@@ -431,13 +441,16 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Networking.QosTrafficClassifier [System.Management.Automation.PSCustomObject]**_
+
  
+
 QoS Traffic Classifier Object
  
  @{ 
@@ -460,6 +473,7 @@ QoS Traffic Classifier Object
  	}
  
  }
+
 
 
 

@@ -44,18 +44,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+
  Storage Volume resource
+
 
 
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Storage.VolumeSnapshot&gt;**_
+
  
+
 Multiple storage volume snapshot resources
 
+
  _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject]**_
+
  
+
 Formatted table view of storage volume snapshot resources
+
 
 
 
@@ -141,18 +149,26 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+
  Storage Volume resource
+
 
 
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Storage.VolumeSnapshot&gt;**_
+
  
+
 Multiple storage volume snapshot resources
 
+
  _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject]**_
+
  
+
 Formatted table view of storage volume snapshot resources
+
 
 
 
@@ -239,19 +255,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+
  Storage Volume resource.
+
 
 
 
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Storage.VolumeSnapshot&gt;**_
+
  
+
 Multiple storage volume snapshot resources
 
+
  _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject]**_
+
  
+
 Formatted table view of storage volume snapshot resources
+
 
 
 

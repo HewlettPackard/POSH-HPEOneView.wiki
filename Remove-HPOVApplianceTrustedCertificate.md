@@ -53,14 +53,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.TrustedCertificate**_
+
  A trusted certificate from Get-HPOVApplinaceTrustedCertificate.
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Status oject of successfull deletion of trusted certificate.
+
 
 
 ### Examples
@@ -142,14 +147,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.TrustedCertificate**_
+
  A trusted certificate from Get-HPOVApplinaceTrustedCertificate.
+
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Status oject of successfull deletion of trusted certificate.
+
 
 
 ### Examples

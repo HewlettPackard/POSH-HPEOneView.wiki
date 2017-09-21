@@ -56,15 +56,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Facilities.DataCenter**_
+
  Datacenter resource from Get-HPOVDataCenter.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Object with status confirmation the resource was deleted.
+
 
 
 
@@ -156,15 +161,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Facilities.DataCenter**_
+
  Datacenter resource from Get-HPOVDataCenter.
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 Object with status confirmation the resource was deleted.
+
 
 
 

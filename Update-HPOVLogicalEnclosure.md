@@ -74,10 +74,15 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
+
  Single Logical Enclosure resource
+
  _**System.Collections.ArrayList**_
+
  Multiple Logical Enclosure resources
+
  _**HPOneView.Library.CompareObject**_
+
  The Cmdlet will return a compare object with the Parent and Child object and settings that are different.  Otherwise, no object is returned.
 
 	Property Name | Description
@@ -97,11 +102,15 @@ _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
 
 
 
+
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object for monitoring the enclosure import process
+
 
 
 ### Examples
@@ -233,10 +242,15 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
+
  Single Logical Enclosure resource
+
  _**System.Collections.ArrayList**_
+
  Multiple Logical Enclosure resources
+
  _**HPOneView.Library.CompareObject**_
+
  The Cmdlet will return a compare object with the Parent and Child object and settings that are different.  Otherwise, no object is returned.
 
 	Property Name | Description
@@ -256,11 +270,15 @@ _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
 
 
 
+
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object for monitoring the enclosure import process
+
 
 
 ### Examples
@@ -392,25 +410,37 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.Management.Automation.PSCustomObject**_
+
  Single Enclosure resource.
 
+
  _**System.Array**_
+
  Multiple Enclosure resources.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async task Resource object for monitoring the enclosure import process.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
+
  
+
 Multiple async task Resource object for monitoring the enclosure import process.
 
+
  _**HPOneView.Library.CompareObject**_
+
  
+
 The Cmdlet will return a compare object with the Parent and Child object and settings that are different.  Otherwise, no object is returned.
 
 	Property Name | Description
@@ -427,6 +457,7 @@ The Cmdlet will return a compare object with the Parent and Child object and set
 	----------------------------------------------------------
 	Description   | Description Name of difference
 	----------------------------------------------------------
+
 
 
 

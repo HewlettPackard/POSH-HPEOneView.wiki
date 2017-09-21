@@ -58,24 +58,37 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  Single Server Profile
 
+
  _**System.CollectionsArrayList &lt;HPOneView.ServerProfile&gt;**_
+
  Multiple Server Profiles
+
 
 
 
 ### Return Values
 
 _**HPOneView.ServerProfile.CompliancePreview**_
+
  
+
 Object containing the operations to be performed when the Server Profile object is not compliant.
+
  _**HPOneView.Appliance.Task {System.Management.Automation.PSCustomObject}**_
+
  
+
 Async update task
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.Task&gt;**_
+
  
+
 Multiple Async update tasks
+
 
 
 ### Examples
@@ -159,24 +172,37 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  Single Server Profile
 
+
  _**System.CollectionsArrayList &lt;HPOneView.ServerProfile&gt;**_
+
  Multiple Server Profiles
+
 
 
 
 ### Return Values
 
 _**HPOneView.ServerProfile.CompliancePreview**_
+
  
+
 Object containing the operations to be performed when the Server Profile object is not compliant.
+
  _**HPOneView.Appliance.Task {System.Management.Automation.PSCustomObject}**_
+
  
+
 Async update task
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.Task&gt;**_
+
  
+
 Multiple Async update tasks
+
 
 
 ### Examples
@@ -260,22 +286,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
+
  Single Server Profile
 
+
  _**System.CollectionsArrayList &lt;HPOneView.ServerProfile&gt;**_
+
  Multiple Server Profiles
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.Task {System.Management.Automation.PSCustomObject}**_
+
  
+
 Async update task.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.Task&gt;**_
+
  
+
 Multiple Async update tasks.
+
 
 
 

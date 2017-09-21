@@ -69,19 +69,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]**_
+
  Address Pool resource object.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Address Pool Range object.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPoolRange&gt;**_
+
  
+
 Collection of Address Pool Range(s).
+
 
 
 
@@ -193,19 +201,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]**_
+
  Address Pool resource object.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Address Pool Range object.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPoolRange&gt;**_
+
  
+
 Collection of Address Pool Range(s).
+
 
 
 
@@ -298,19 +314,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]**_
+
  Address Pool object piped from Get-HPOVAddresPool.
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
+
  
+
 Single Address Pool Range object.
 
+
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPoolRange&gt;**_
+
  
+
 Collection of Address Pool Range(s).
+
 
 
 

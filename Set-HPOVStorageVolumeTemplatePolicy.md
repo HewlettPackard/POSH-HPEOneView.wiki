@@ -49,14 +49,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.Boolean**_
+
  
+
 Returned boolean value after changing policy
+
 
 
 ### Examples
@@ -138,14 +142,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.Boolean**_
+
  
+
 Returned boolean value after changing policy
+
 
 
 ### Examples
@@ -228,14 +236,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**System.Boolean**_
+
  
+
 Returned boolean value after changing policy.
+
 
 
 

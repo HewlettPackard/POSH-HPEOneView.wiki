@@ -55,15 +55,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
+
  SAN Manager resource object(s)
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 A PSCustomObject is returned indicating successful removal of the resource
+
 
 
 ### Examples
@@ -143,15 +148,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
+
  SAN Manager resource object(s)
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 A PSCustomObject is returned indicating successful removal of the resource
+
 
 
 ### Examples
@@ -231,15 +241,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOenView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
+
  SAN Manager resource object(s)
+
 
 
 
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
+
  
+
 A PSCustomObject is returned indicating successful removal of the resource.
+
 
 
 

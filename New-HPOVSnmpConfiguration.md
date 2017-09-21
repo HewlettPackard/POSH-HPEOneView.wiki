@@ -48,14 +48,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.SnmpConfiguration [System.Management.Automation.PSCustomObject]**_
+
  
+
 SNMP Configuration object for a Logical Interconnect Group or Logical Interconnect resource
+
 
 
 ### Examples
@@ -123,14 +128,19 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
+
 
 
 ### Return Values
 
 _**HPOneView.Networking.SnmpConfiguration [System.Management.Automation.PSCustomObject]**_
+
  
+
 SNMP Configuration object for a Logical Interconnect Group or Logical Interconnect resource
+
 
 
 ### Examples
@@ -198,14 +208,18 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**None.  You cannot pipe objects to this Cmdlet.**_
+
  
 
 
 ### Return Values
 
 _**HPOneView.Networking.SnmpConfiguration [System.Management.Automation.PSCustomObject]**_
+
  
+
 SNMP Configuration object for a Logical Interconnect Group or Logical Interconnect resource.
+
 
 
 

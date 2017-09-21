@@ -95,15 +95,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+
  Storage Volume resource object
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async create task
+
 
 
 
@@ -205,15 +210,20 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
+
  Storage Volume resource object
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async create task
+
 
 
 
@@ -313,18 +323,25 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**System.String**_
+
  Storage Pool Name or URI
 
+
  _**System.Management.Automation.PSCustomObject**_
+
  Storage Pool resource object
+
 
 
 
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
  
+
 Async create task
+
 
 
 

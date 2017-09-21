@@ -53,7 +53,9 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]
 **_
+
  Address Pool Range from Get-HPOVAddressPoolRange
+
 
 
 
@@ -61,8 +63,11 @@ _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomOb
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]
 **_
+
  
+
 Result of resource removal
+
 
 
 ### Examples
@@ -146,7 +151,9 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]
 **_
+
  Address Pool Range from Get-HPOVAddressPoolRange
+
 
 
 
@@ -154,8 +161,11 @@ _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomOb
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]
 **_
+
  
+
 Result of resource removal
+
 
 
 ### Examples

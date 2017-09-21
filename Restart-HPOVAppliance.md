@@ -50,20 +50,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.Connection**_
+
  Appliance Connection object
+
  _**System.Collections.ArrayList **_
+
  Collection of HPOneView.Appliance.Connection objects
+
 
 
 ### Return Values
 
 _**System.String**_
+
  
+
 Warning message the appliance is stopping
 
+
  _**Management.Automation.ErrorRecord**_
+
  
+
 Generated error message
+
 
 
 
@@ -138,20 +148,30 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.Connection**_
+
  Appliance Connection object
+
  _**System.Collections.ArrayList **_
+
  Collection of HPOneView.Appliance.Connection objects
+
 
 
 ### Return Values
 
 _**System.String**_
+
  
+
 Warning message the appliance is stopping
 
+
  _**Management.Automation.ErrorRecord**_
+
  
+
 Generated error message
+
 
 
 
@@ -226,22 +246,32 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 ### Input Types
 
 _**HPOneView.Appliance.Connection**_
+
  Appliance Connection object.
 
+
  _**System.Array**_
+
  Collection of HPOneView.Appliance.Connection objects.
+
 
 
 
 ### Return Values
 
 _**System.String**_
+
  
+
 Warning message the appliance is stopping
 
+
  _**Management.Automation.ErrorRecord**_
+
  
+
 Generated error message
+
 
 
 
