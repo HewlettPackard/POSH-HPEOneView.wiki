@@ -97,13 +97,12 @@ _**System.Management.Automation.PSCustomObject**_
 
 Single association index entry
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple association index entries 
  The matching index entries
-
 
 
 
@@ -217,13 +216,12 @@ _**System.Management.Automation.PSCustomObject**_
 
 Single association index entry
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple association index entries 
  The matching index entries
-
 
 
 
@@ -325,7 +323,6 @@ _**System.Management.Automation.PSCustomObject**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -334,7 +331,6 @@ _**System.Management.Automation.PSCustomObject**_
 
 Single association index entry.
 
-
  _**System.Collections.ArrayList**_
 
  
@@ -342,7 +338,6 @@ Single association index entry.
 Multiple association index entries.
  
  The matching index entries
-
 
 
 

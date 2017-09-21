@@ -66,9 +66,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**System.Management.Automation.PSCustomObject**_
 
-         
  Provide the Server Resource Object
- 
 
 
 
@@ -195,9 +193,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**System.Management.Automation.PSCustomObject**_
 
-         
  Provide the Server Resource Object
- 
 
 
 
@@ -324,9 +320,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**System.Management.Automation.PSCustomObject**_
 
-         
  Provide the Server Resource Object
- 
 
 
 
@@ -338,13 +332,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async removal task.
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  
 
 When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
-
 
 
 

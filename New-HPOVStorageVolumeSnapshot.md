@@ -75,7 +75,6 @@ Multiple async tasks
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -175,7 +174,6 @@ Multiple async tasks
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -255,9 +253,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
 
- 
  HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]
- 
 
 
 
@@ -269,13 +265,11 @@ _**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject
 
 Async task to create storage volume snapshot.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Applinace.TaskResource&gt;**_
 
  
 
 Multiple async tasks
-
 
 
 

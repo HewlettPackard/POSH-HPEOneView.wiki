@@ -318,9 +318,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**Accepts pipeline input from Get-HPOVLogicalInterconnect only.**_
 
- 
  Accepts pipeline input from Get-HPOVLogicalInterconnect only.
- 
 
 
 
@@ -330,9 +328,7 @@ _**The generated Support Dump File**_
 
  
 
-
- The generated Support Dump File
-
+The generated Support Dump File
 
 
 

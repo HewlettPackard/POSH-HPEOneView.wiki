@@ -63,7 +63,7 @@ _**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automati
 
 Configured Directory Group role mapping
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -175,7 +175,7 @@ _**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automati
 
 Configured Directory Group role mapping
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -286,13 +286,11 @@ _**HPOneView.Appliance.AuthDirectoryGroupRoleMapping [System.Management.Automati
 
 Configured Directory Group role mapping.
 
-
  _**System.Array**_
 
  
 
 Multiple configured Directory Group role mappings.
-
 
 
 

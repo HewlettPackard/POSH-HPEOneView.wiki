@@ -76,7 +76,6 @@ _**HPOneView.Appliance.AuthDirectoryGroup [System.Management.Automation.PSCustom
 
 Authentication Directory Group
 
-
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.AuthDirectoryGroup&gt;**_
 
  
@@ -199,7 +198,6 @@ _**HPOneView.Appliance.AuthDirectoryGroup [System.Management.Automation.PSCustom
  
 
 Authentication Directory Group
-
 
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.AuthDirectoryGroup&gt;**_
 

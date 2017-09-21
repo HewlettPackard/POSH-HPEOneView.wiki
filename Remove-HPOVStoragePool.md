@@ -289,11 +289,9 @@ _**System.String**_
 
  Single Storage Pool resource name.
 
-
  _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
 
  Single Storage Pool resource, typically retrieved with Get-HPOVStoragePool.
-
 
 
 
@@ -305,13 +303,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Removal async task.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple removal async task.
-
 
 
 

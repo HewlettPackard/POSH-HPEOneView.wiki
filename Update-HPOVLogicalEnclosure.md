@@ -102,7 +102,6 @@ _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -270,7 +269,6 @@ _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -413,11 +411,9 @@ _**System.Management.Automation.PSCustomObject**_
 
  Single Enclosure resource.
 
-
  _**System.Array**_
 
  Multiple Enclosure resources.
-
 
 
 
@@ -429,13 +425,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async task Resource object for monitoring the enclosure import process.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple async task Resource object for monitoring the enclosure import process.
-
 
  _**HPOneView.Library.CompareObject**_
 
@@ -457,7 +451,6 @@ The Cmdlet will return a compare object with the Parent and Child object and set
 	----------------------------------------------------------
 	Description   | Description Name of difference
 	----------------------------------------------------------
-
 
 
 

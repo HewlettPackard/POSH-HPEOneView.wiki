@@ -61,7 +61,6 @@ _**HPOneView.Facilities.DataCenter**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -69,7 +68,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Object with status confirmation the resource was deleted.
-
 
 
 
@@ -166,7 +164,6 @@ _**HPOneView.Facilities.DataCenter**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -174,7 +171,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Object with status confirmation the resource was deleted.
-
 
 
 

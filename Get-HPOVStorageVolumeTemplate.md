@@ -62,13 +62,11 @@ _**HPOneView.Storage.VolumeTemplate [System.Management.Automation.PSCustomObject
 
 Single Storage Volume Template
 
-
  _**System.COllections.ArrayList &lt;HPOneView.Storage.VolumeTemplate&gt;**_
 
  
 
 Multiple Storage Volume Template
-
 
  _**The matching Storage Volume Template resource(s).**_
 
@@ -162,13 +160,11 @@ _**HPOneView.Storage.VolumeTemplate [System.Management.Automation.PSCustomObject
 
 Single Storage Volume Template
 
-
  _**System.COllections.ArrayList &lt;HPOneView.Storage.VolumeTemplate&gt;**_
 
  
 
 Multiple Storage Volume Template
-
 
  _**The matching Storage Volume Template resource(s).**_
 
@@ -256,21 +252,17 @@ _**System.Management.Automation.PSCustomObject**_
 
 Single Storage Volume Template
 
-
  _**System.Array**_
 
  
 
 Multiple Storage Volume Template
 
-
  _**The matching Storage Volume Template resource(s).**_
 
  
 
-
- The matching Storage Volume Template resource(s).
-
+The matching Storage Volume Template resource(s).
 
 
 

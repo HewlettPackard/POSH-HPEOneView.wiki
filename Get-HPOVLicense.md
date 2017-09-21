@@ -73,7 +73,6 @@ HPE OneView License
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -214,7 +213,6 @@ HPE OneView License
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -351,7 +349,6 @@ _**HPOneView.Appliance.License**_
  
 
 HPE OneView License
-
 
 
 

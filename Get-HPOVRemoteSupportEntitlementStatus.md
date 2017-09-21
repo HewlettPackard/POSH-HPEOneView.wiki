@@ -59,7 +59,6 @@ The object with the current contract and warranty status.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

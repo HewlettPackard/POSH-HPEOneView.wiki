@@ -83,7 +83,6 @@ Async Task resource to monitor progress.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -182,7 +181,6 @@ Async Task resource to monitor progress.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -277,7 +275,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async Task resource to monitor progress.
-
 
 
 

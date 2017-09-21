@@ -53,7 +53,6 @@ Appliance health report in table format.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -119,7 +118,6 @@ Appliance health report in table format.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -181,7 +179,6 @@ _**HPOneView.Appliance.HealthStatus [System.Management.Automation.PSCustomObject
  
 
 Appliance health report in table format.
-
 
 
 

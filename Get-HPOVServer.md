@@ -95,7 +95,7 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 
 Single Server Hardware resource
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -301,7 +301,7 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 
 Single Server Hardware resource
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -492,13 +492,11 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 
 Single Server Hardware resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.ServerHardware&gt;**_
 
  
 
 Multiple Server Hardware resources.
-
 
 
 

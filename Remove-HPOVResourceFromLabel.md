@@ -69,7 +69,6 @@ _**System.Management.Automation.PSCustomObject**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -77,7 +76,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 The created or modified Label resource.
-
 
 
 
@@ -170,7 +168,6 @@ _**System.Management.Automation.PSCustomObject**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -178,7 +175,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 The created or modified Label resource.
-
 
 
 

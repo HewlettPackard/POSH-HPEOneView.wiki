@@ -61,7 +61,6 @@ A DataCenter resource object.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -153,7 +152,6 @@ _**HPOneView.Facilities.DataCenter**_
  
 
 A DataCenter resource object.
-
 
 
 

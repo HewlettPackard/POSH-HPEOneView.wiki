@@ -66,7 +66,7 @@ _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
 
 Single Unmanaged Device resource object
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -154,7 +154,7 @@ _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
 
 Single Unmanaged Device resource object
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -236,13 +236,11 @@ _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
 
 Single Unmanaged Device resource object.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.UnmanagedResource&gt;**_
 
  
 
 Multiple Unmanaged Device resource objects.
-
 
 
 

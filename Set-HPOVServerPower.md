@@ -63,9 +63,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**None**_
 
- 
  None
- 
 
 
 
@@ -75,9 +73,7 @@ _**None**_
 
  
 
-
- None
-
+None
 
 
 
@@ -153,9 +149,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**None**_
 
- 
  None
- 
 
 
 
@@ -165,9 +159,7 @@ _**None**_
 
  
 
-
- None
-
+None
 
 
 
@@ -271,16 +263,13 @@ _**System.String**_
 
  Server Hardware Name
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Server Hardware Resource
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Server Profile Resource
-
 
 
 
@@ -291,7 +280,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task that tracks the power state change
-
 
 
 

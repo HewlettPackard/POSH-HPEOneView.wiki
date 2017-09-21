@@ -75,13 +75,11 @@ _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]
 
 Single Network Set
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Networking.NetworkSet&gt;**_
 
  
 
 Multiple Network Sets
-
 
 
 
@@ -192,13 +190,11 @@ _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]
 
 Single Network Set
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Networking.NetworkSet&gt;**_
 
  
 
 Multiple Network Sets
-
 
 
 
@@ -297,13 +293,11 @@ _**System.Management.Automation.PSCustomObject**_
 
 Single Network Set
 
-
  _**System.Array**_
 
  
 
 Multiple Network Sets
-
 
 
 

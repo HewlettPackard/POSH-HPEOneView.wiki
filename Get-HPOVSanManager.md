@@ -57,13 +57,11 @@ _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 
 Single SAN Manager resource
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Storage.SanManager&gt;**_
 
  
 
 Multiple SAN Manager resources
-
 
 
 
@@ -148,13 +146,11 @@ _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 
 Single SAN Manager resource
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Storage.SanManager&gt;**_
 
  
 
 Multiple SAN Manager resources
-
 
 
 
@@ -239,13 +235,11 @@ _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 
 Single SAN Manager resource
 
-
  _**System.Array**_
 
  
 
 Multiple SAN Manager resources
-
 
 
 

@@ -58,20 +58,17 @@ _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automatio
 
 A collection object containing the properties and values of the primary network interface of the appliance.
 
-
  _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
 
  
 
 The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
 
-
  _**System.IO.FileSystemInfo**_
 
  
 
 If exporting the appliance network configuration, the file object created will be returned.
-
 
 
 
@@ -192,20 +189,17 @@ _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automatio
 
 A collection object containing the properties and values of the primary network interface of the appliance.
 
-
  _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
 
  
 
 The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
 
-
  _**System.IO.FileSystemInfo**_
 
  
 
 If exporting the appliance network configuration, the file object created will be returned.
-
 
 
 
@@ -315,13 +309,11 @@ _**HPOneView.Appliance.ApplianceServerConfiguration [System.Management.Automatio
 
 A collection object containing the properties and values of the primary network interface of the appliance.
 
-
  _**HPOneView.Appliance.ApplianceServerConfiguration.ApplianceNetworks [System.Management.Automation.PSCustomObject]**_
 
  
 
 The applianceNetworks property will display the appliance Networking in either a Format-Table (default) or Format-List view.
-
 
 
 

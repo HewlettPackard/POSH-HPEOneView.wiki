@@ -60,11 +60,9 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
  Storage System resource object
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Storage.System&gt;**_
 
  Collections of Storage System resource objects
-
 
 
 
@@ -75,7 +73,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async Task
-
 
 
 
@@ -159,11 +156,9 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
  Storage System resource object
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Storage.System&gt;**_
 
  Collections of Storage System resource objects
-
 
 
 
@@ -174,7 +169,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async Task
-
 
 
 
@@ -260,16 +254,13 @@ _**System.String**_
 
  Storage System Name or URI
 
-
  _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
  Storage System resource object
 
-
  _**System.Array &lt;HPOneView.Storage.System&gt;**_
 
  Collections of Storage System resource objects
-
 
 
 
@@ -280,7 +271,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async Task resource.
-
 
 
 

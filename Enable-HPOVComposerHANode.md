@@ -64,13 +64,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 The Async task resource of the role transition request
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple Async task resources.
-
 
 
 
@@ -161,13 +159,11 @@ _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**
 
 The Async task resource of the role transition request
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AsyncTask&gt;**_
 
  
 
 Multiple Async task resources.
-
 
 
 

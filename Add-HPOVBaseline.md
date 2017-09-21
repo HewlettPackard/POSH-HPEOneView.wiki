@@ -67,7 +67,6 @@ The progress of uploading the file to the appliance, and in-progress or completi
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -150,7 +149,6 @@ The progress of uploading the file to the appliance, and in-progress or completi
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -219,11 +217,9 @@ _**System.String**_
 
  The File object FullName.
 
-
  _**System.IO.FileSystemInfo**_
 
  The File object(s) from Get-ChildItem (GCI).
-
 
 
 
@@ -234,7 +230,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 The progress of uploading the file to the appliance, and in-progress or completion result.
-
 
 
 

@@ -408,20 +408,17 @@ _**System.Object**_
 
 Enclosure Report
 
-
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
 
  
 
 The matching enclosure hardware resources.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Enclosure&gt;**_
 
  
 
 Multpiple Enclosure resources.
-
 
 
 

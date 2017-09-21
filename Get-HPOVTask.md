@@ -389,15 +389,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**System.String **_
+_**System.String**_
 
  Resource Name or URI
 
-
- _**System.Management.Automation.PSCustomObject **_
+ _**System.Management.Automation.PSCustomObject**_
 
  Resource Object to retrieve task resources of.
-
 
 
 
@@ -409,21 +407,17 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Single Task resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple Task resources or formatted table list of tasks.
 
-
  _**The matching task resources.**_
 
  
 
-
- The matching task resources.
-
+The matching task resources.
 
 
 

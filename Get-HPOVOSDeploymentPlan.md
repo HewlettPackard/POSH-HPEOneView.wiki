@@ -54,13 +54,11 @@ _**HPOneView.Appliance.OSDeploymentPlan**_
 
 An HPE Synergy Image Streamer OS Deployment plan object.
 
-
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.OSDeploymentPlan&gt;**_
 
  
 
 A collection or HPE Synergy Image Streamer OS Deployment plan objects.
-
 
 
 
@@ -140,13 +138,11 @@ _**HPOneView.Appliance.OSDeploymentPlan**_
 
 An HPE Synergy Image Streamer OS Deployment plan object.
 
-
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.OSDeploymentPlan&gt;**_
 
  
 
 A collection or HPE Synergy Image Streamer OS Deployment plan objects.
-
 
 
 

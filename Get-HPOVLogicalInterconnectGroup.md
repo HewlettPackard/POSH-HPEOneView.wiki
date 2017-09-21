@@ -77,7 +77,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 ### Return Values
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  
 
@@ -208,7 +208,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 ### Return Values
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  
 
@@ -322,7 +322,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 
 
-
 ### Return Values
 
 _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
@@ -331,13 +330,11 @@ _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.P
 
 A Logical Interconnect Group resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalInterconnectGroup&gt;**_
 
  
 
 A collection of Logical Interconnect Group resources.
-
 
 
 

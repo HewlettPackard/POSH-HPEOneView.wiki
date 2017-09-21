@@ -209,7 +209,6 @@ _**System.Management.Automation.PSCustomObject**_
 
 
 
-
 ### Return Values
 
 _**System.Collections.ArrayList**_
@@ -217,7 +216,6 @@ _**System.Collections.ArrayList**_
  
 
 Collection of matching potential power device connection objects.
-
 
 
 

@@ -63,11 +63,9 @@ _**System.String**_
 
  Network Name or URI
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Network Resource Object
-
 
 
 
@@ -175,11 +173,9 @@ _**System.String**_
 
  Network Name or URI
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Network Resource Object
-
 
 
 
@@ -287,11 +283,9 @@ _**System.String**_
 
  Network Name or URI
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Network Resource Object
-
 
 
 
@@ -303,13 +297,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async Removal task.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple Async Removal tasks.
-
 
 
 

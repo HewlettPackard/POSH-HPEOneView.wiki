@@ -225,17 +225,13 @@ _**HPOneView.RemoteSyslog [System.Management.Automation.PSCustomObject]**_
 
  
 
-
- If successful, returns Appliance Syslog settings.
-
+If successful, returns Appliance Syslog settings.
 
  _**System.Collections.ArrayList &lt;HPOneView.RemoteSyslog&gt;**_
 
  
 
-
- Collection of Appliance Syslog settings.
-
+Collection of Appliance Syslog settings.
 
 
 

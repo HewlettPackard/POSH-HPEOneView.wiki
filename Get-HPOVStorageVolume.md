@@ -73,13 +73,11 @@ _**System.Collections.ArrayList &lt;HPOneView.Storage.Volume&gt;**_
 
 Multiple storage volume resources
 
-
  _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
 
  
 
 Formatted table view of storage volume resources
-
 
 
 
@@ -189,13 +187,11 @@ _**System.Collections.ArrayList &lt;HPOneView.Storage.Volume&gt;**_
 
 Multiple storage volume resources
 
-
  _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
 
  
 
 Formatted table view of storage volume resources
-
 
 
 
@@ -293,13 +289,11 @@ _**System.Collections.ArrayList &lt;HPOneView.Storage.Volume&gt;**_
 
 Multiple storage volume resources
 
-
  _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
 
  
 
 Formatted table view of storage volume resources
-
 
 
 

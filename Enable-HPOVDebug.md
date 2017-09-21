@@ -63,7 +63,6 @@ _**HPOneView.Appliance.Connection**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -141,7 +140,6 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 _**HPOneView.Appliance.Connection**_
 
  HPE OneView Appliance Connection object.
-
 
 
 
@@ -230,9 +228,7 @@ _**System.Management.Automation.PSCustomObject**_
 
  
 
-
- System.Management.Automation.PSCustomObject
-
+System.Management.Automation.PSCustomObject
 
 
 

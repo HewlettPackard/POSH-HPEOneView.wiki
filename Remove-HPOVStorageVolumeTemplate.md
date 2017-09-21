@@ -64,11 +64,9 @@ _**System.Management.Automation.PSCustomObject**_
 
  Storage Volume Template resource object
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Multiple Storage Volume Template resources
-
 
 
 
@@ -181,11 +179,9 @@ _**System.Management.Automation.PSCustomObject**_
 
  Storage Volume Template resource object
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Multiple Storage Volume Template resources
-
 
 
 
@@ -298,16 +294,13 @@ _**System.String**_
 
  Storage Volume Name or URI
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Storage Volume Template resource object
 
-
  _**System.Array**_
 
  Multiple Storage Volume Template resources
-
 
 
 
@@ -319,20 +312,17 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Removal async task.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple removal async task.
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  
 
 When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
-
 
 
 

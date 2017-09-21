@@ -70,7 +70,6 @@ _**HPOneView.Storage.System.Volume [System.Management.Automation.PSCustomObject]
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -78,7 +77,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async removal task
-
 
 
 
@@ -183,7 +181,6 @@ _**HPOneView.Storage.System.Volume [System.Management.Automation.PSCustomObject]
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -191,7 +188,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async removal task
-
 
 
 
@@ -287,11 +283,9 @@ _**System.String**_
 
  Storage Volume Name or URI
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Storage Volume resource object
-
 
 
 
@@ -303,13 +297,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async removal task resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple Async removal tasks resource.
-
 
 
 

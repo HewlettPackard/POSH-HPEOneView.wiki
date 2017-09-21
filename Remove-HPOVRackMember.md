@@ -63,7 +63,6 @@ _**HPOneView.Facilities.RackMember**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource**_
@@ -71,7 +70,6 @@ _**HPOneView.Appliance.TaskResource**_
  
 
 Async task object of updating the associated rack.
-
 
 
 
@@ -167,7 +165,6 @@ _**HPOneView.Facilities.RackMember**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.AsyncTask**_
@@ -175,7 +172,6 @@ _**HPOneView.Appliance.AsyncTask**_
  
 
 Async task object of updating the associated rack.
-
 
 
 

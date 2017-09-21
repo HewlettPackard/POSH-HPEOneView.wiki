@@ -285,7 +285,6 @@ _**HPOneView.PowerDeliveryDevice  [System.Management.Automation.PSCustomObject]*
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -294,13 +293,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async remove task.
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  
 
 When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
-
 
 
 

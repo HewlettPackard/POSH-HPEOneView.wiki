@@ -187,13 +187,11 @@ _**HPOneView.Appliance.SmtpConfiguration**_
 
 Returns SMTP Configuration object.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.SmtpConfiguration&gt;**_
 
  
 
 Multiple SMTP Configuration objects, one per appliance connection.
-
 
 
 

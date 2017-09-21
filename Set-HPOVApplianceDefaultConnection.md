@@ -224,7 +224,6 @@ _**HPOneView.Appliance.Connection**_
 
 
 
-
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Appliance.Connection&gt;**_
@@ -232,7 +231,6 @@ _**System.Collections.ArrayList &lt;HPOneView.Appliance.Connection&gt;**_
  
 
 Updated collection of [HPOneView.Appliance.Connection] Objects.
-
 
 
 

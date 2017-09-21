@@ -128,7 +128,6 @@ Newly created datacenter.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -317,7 +316,6 @@ _**HPOneView.Facilities.DataCenter**_
  
 
 Newly created datacenter.
-
 
 
 

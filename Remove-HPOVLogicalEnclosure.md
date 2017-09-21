@@ -61,7 +61,7 @@ _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
 
  Single Logical Enclosure resource
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Multiple Logical Enclosure resources
 
@@ -160,7 +160,7 @@ _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
 
  Single Logical Enclosure resource
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Multiple Logical Enclosure resources
 

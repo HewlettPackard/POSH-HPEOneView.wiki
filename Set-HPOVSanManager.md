@@ -446,7 +446,6 @@ _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -454,7 +453,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Update async task.
-
 
 
 

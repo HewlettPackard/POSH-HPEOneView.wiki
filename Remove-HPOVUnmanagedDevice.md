@@ -271,11 +271,9 @@ _**HPOneView.UnmanagedResource [System.Management.Automation.PSCustomObject]**_
 
  Unmanaged Device resource object.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.UnmanagedResource&gt;**_
 
  Multiple Unmanaged Device resource object.
-
 
 
 
@@ -286,7 +284,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 When using the -Force parameter, a PSCustomObject is returned indicating successful removal of the resource.
-
 
 
 

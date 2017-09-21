@@ -58,7 +58,6 @@ _**HPOneView.Facilities.Rack**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Facilities.RackMember**_
@@ -66,7 +65,6 @@ _**HPOneView.Facilities.RackMember**_
  
 
 The individual rack member resource object.
-
 
 
 
@@ -157,7 +155,6 @@ _**HPOneView.Facilities.Rack**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Facilities.RackMember**_
@@ -165,7 +162,6 @@ _**HPOneView.Facilities.RackMember**_
  
 
 The individual rack member resource object.
-
 
 
 

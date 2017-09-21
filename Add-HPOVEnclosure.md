@@ -125,7 +125,6 @@ _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -133,7 +132,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task Resource object for monitoring the enclosure import process.
-
 
 
 
@@ -297,7 +295,6 @@ _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -305,7 +302,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task Resource object for monitoring the enclosure import process.
-
 
 
 
@@ -470,7 +466,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task Resource object for monitoring the enclosure import process.
-
 
 
 

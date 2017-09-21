@@ -64,13 +64,11 @@ _**HPoneView.Storage.SasLogicalInterconnect [System.Management.Automation.PSCust
 
 Single Logical Interconnect
 
-
- _**System.Collections.ArrayList &lt;HPoneView.Storage.SasLogicalInterconnect&gt;	**_
+ _**System.Collections.ArrayList &lt;HPoneView.Storage.SasLogicalInterconnect&gt;**_
 
  
 
 Multiple Logical Interconnects
-
 
  _**A SAS Logical Interconnect or collection of SAS Logical Interconnects**_
 

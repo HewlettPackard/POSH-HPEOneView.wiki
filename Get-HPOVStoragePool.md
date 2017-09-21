@@ -78,13 +78,11 @@ _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
 
 Single Storage Pool resource
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple Storage Pool resources
-
 
  _**The matching storage pool resources.**_
 
@@ -236,13 +234,11 @@ _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
 
 Single Storage Pool resource
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple Storage Pool resources
-
 
  _**The matching storage pool resources.**_
 
@@ -388,21 +384,17 @@ _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
 
 Single Storage Pool resource
 
-
  _**System.Array**_
 
  
 
 Multiple Storage Pool resources
 
-
  _**The matching storage pool resources.**_
 
  
 
-
- The matching storage pool resources.
-
+The matching storage pool resources.
 
 
 

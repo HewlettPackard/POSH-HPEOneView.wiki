@@ -256,7 +256,6 @@ _**HPOneView.Appliance.License [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -265,13 +264,11 @@ _**System.Management.Automation.PSCustomObject**_
 
 Success message.
 
-
  _**System.Management.Automation.ErrorRecord**_
 
  
 
 Error message of in-use license key.
-
 
 
 

@@ -57,8 +57,7 @@ _**HPOneView.Appliance.LoginMessage**_
 
  
 
-
- If successful, returns a resource
+If successful, returns a resource
 
 
 
@@ -152,8 +151,7 @@ _**HPOneView.Appliance.LoginMessage**_
 
  
 
-
- If successful, returns a resource
+If successful, returns a resource
 
 
 
@@ -247,9 +245,7 @@ _**HPOneView.Appliance.LoginMessage**_
 
  
 
-
- If successful, returns a resource.
-
+If successful, returns a resource.
 
 
 

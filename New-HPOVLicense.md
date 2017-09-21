@@ -234,7 +234,6 @@ _**System.String**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -242,7 +241,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 The License resource just added to the appliance.
-
 
 
 

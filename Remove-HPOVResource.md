@@ -56,7 +56,6 @@ _**System.Management.Automation.PSCustomObject**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -149,7 +148,6 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 _**System.Management.Automation.PSCustomObject**_
 
  A valid resource object first retrieved by a call to a Get-HPOV*** cmdlet
-
 
 
 
@@ -249,7 +247,6 @@ _**System.Management.Automation.PSCustomObject**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -257,7 +254,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Removal async task.
-
 
 
 

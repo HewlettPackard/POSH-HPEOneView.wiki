@@ -68,7 +68,7 @@ Ethernet Uplink Port statistics
 
 Ethernet Uplink Port statistics
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -242,7 +242,7 @@ Ethernet Uplink Port statistics
 
 Ethernet Uplink Port statistics
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -402,7 +402,6 @@ _**System.Management.Automation.PSCustomObject**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PSCustomObject]**_
@@ -411,20 +410,17 @@ _**HPOneView.Networking.PortStatistics.Ethernet [System.Management.Automation.PS
 
 Ethernet Uplink Port statistics.
 
-
  _**HPOneView.Networking.PortStatistics.FibreChannel [System.Management.Automation.PSCustomObject]**_
 
  
 
 Ethernet Uplink Port statistics.
 
-
  _**System.Collections.ArrayList**_
 
  
 
 Collection of multiple Interconnect Port statistics.
-
 
 
 

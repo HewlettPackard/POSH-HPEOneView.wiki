@@ -348,13 +348,11 @@ _**System.Management.Automation.PSCustomObject**_
 
 Logical Disk configuration object.
 
-
  _**System.Collections.ArrayList [System.Management.Automation.PSCustomObject]**_
 
  
 
 Collection of Logical Disk configuration objects.
-
 
 
 

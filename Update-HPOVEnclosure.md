@@ -90,7 +90,7 @@ _**System.Management.Automation.PSCustomObject**_
 
  Single Enclosure resource
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Multiple Enclosure resources
 
@@ -227,7 +227,7 @@ _**System.Management.Automation.PSCustomObject**_
 
  Single Enclosure resource
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Multiple Enclosure resources
 
@@ -348,11 +348,9 @@ _**System.Management.Automation.PSCustomObject**_
 
  Single Enclosure resource.
 
-
  _**System.Array**_
 
  Multiple Enclosure resources.
-
 
 
 
@@ -363,7 +361,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task Resource object for monitoring the enclosure import process.
-
 
 
 

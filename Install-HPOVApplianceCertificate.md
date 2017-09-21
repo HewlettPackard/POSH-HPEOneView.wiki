@@ -144,7 +144,7 @@ _**System.String**_
 
  Certificate file read by Get-Content -Raw
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Certificate file read by Get-Content
 
@@ -226,11 +226,9 @@ _**System.String**_
 
  Certificate file read by Get-Content -Raw.
 
-
  _**System.Array**_
 
  Certificate file read by Get-Content.
-
 
 
 
@@ -252,7 +250,6 @@ Async task resource object to monitor committing certificate, and deploying HP S
  PS C:\> Install-HPOVApplianceCertificate $Cert | Wait-HPOVTaskComplete
  
  Read the signed SSL certificate private key and install it on the appliance, and wait for the task to complete.
-
 
 
 

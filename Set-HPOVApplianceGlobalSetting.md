@@ -228,9 +228,7 @@ _**The setting object with updated parameters.**_
 
  
 
-
- The setting object with updated parameters.
-
+The setting object with updated parameters.
 
 
 

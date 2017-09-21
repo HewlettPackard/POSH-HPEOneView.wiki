@@ -62,7 +62,7 @@ _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
 
 Single Enclosure Group
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -153,7 +153,7 @@ _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
 
 Single Enclosure Group
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -243,7 +243,6 @@ _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
 
 Single Enclosure Group
 
-
  _**System.Collections.ArrayList &lt;HPOneView.EnclosureGroup&gt;**_
 
  
@@ -251,7 +250,6 @@ Single Enclosure Group
 Multiple Enclosure Groups
                          
  The matching enclosure group resources.
-
 
 
 

@@ -87,7 +87,6 @@ _**System.SecureString**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -209,7 +208,6 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 _**System.SecureString**_
 
  Directory User Account password
-
 
 
 
@@ -337,7 +335,6 @@ _**System.SecureString**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -345,7 +342,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Updated LDAP Group object with new role assignment(s).
-
 
 
 

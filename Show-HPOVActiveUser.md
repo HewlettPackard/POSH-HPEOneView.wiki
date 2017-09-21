@@ -41,7 +41,6 @@ _**HPOneView.Appliance.OSDeploymentPlan [System.Management.Automation.PSCustomOb
 
 
 
-
 ### Return Values
 
 _**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
@@ -49,7 +48,6 @@ _**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
  
 
 The object containined the Name of the parameter, and its default Value.
-
 
 
 
@@ -112,7 +110,6 @@ _**HPOneView.Appliance.OSDeploymentPlan [System.Management.Automation.PSCustomOb
 
 
 
-
 ### Return Values
 
 _**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
@@ -120,7 +117,6 @@ _**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
  
 
 The object containined the Name of the parameter, and its default Value.
-
 
 
 

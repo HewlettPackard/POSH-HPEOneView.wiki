@@ -60,13 +60,11 @@ _**HPOneView.Appliance.OSDeploymentServer**_
 
 An HPE Synergy Image Streamer appliance object.
 
-
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.OSDeploymentServer&gt;**_
 
  
 
 A collection of HPE Synergy Image Streamer appliance objects.
-
 
 
 
@@ -149,13 +147,11 @@ _**HPOneView.Appliance.OSDeploymentServer**_
 
 An HPE Synergy Image Streamer appliance object.
 
-
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.OSDeploymentServer&gt;**_
 
  
 
 A collection of HPE Synergy Image Streamer appliance objects.
-
 
 
 

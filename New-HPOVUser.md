@@ -343,7 +343,6 @@ If successful, returns a user resource.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

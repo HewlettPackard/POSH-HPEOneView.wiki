@@ -49,7 +49,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 
 ### Return Values
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  
 
@@ -125,7 +125,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 
 ### Return Values
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  
 
@@ -205,7 +205,6 @@ _**System.Array**_
  
 
 Formatted table of Server Profile Connections.
-
 
 
 

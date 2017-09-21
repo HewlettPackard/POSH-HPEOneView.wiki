@@ -56,7 +56,6 @@ _**HPOneView.Appliance.RemoteSupport.Partner [System.Management.Automation.PSCus
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -64,7 +63,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Object with status confirmation the resource was deleted.
-
 
 
 
@@ -151,7 +149,6 @@ _**HPOneView.Appliance.RemoteSupport.Partner [System.Management.Automation.PSCus
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -159,7 +156,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Object with status confirmation the resource was deleted.
-
 
 
 

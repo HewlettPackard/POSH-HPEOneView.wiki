@@ -60,7 +60,6 @@ The configured Remote Support data collection schedule.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -144,7 +143,6 @@ _**HPOneView.Appliance.RemtoeSupport.Schedule [System.Management.Automation.PSCu
  
 
 The configured Remote Support data collection schedule.
-
 
 
 

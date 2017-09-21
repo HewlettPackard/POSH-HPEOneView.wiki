@@ -53,13 +53,11 @@ _**HPOneView.Appliance.AutomaticBackupConfig [System.Management.Automation.PSCus
 
 Appliance automatic backup configuration object.
 
-
  _**System.Collections.Arraylist &lt;HPOneView.Appliance.AutomaticBackupConfig&gt;**_
 
  
 
 Multiple appliance automatic backup configuration objects.
-
 
 
 
@@ -136,13 +134,11 @@ _**HPOneView.Appliance.AutomaticBackupConfig [System.Management.Automation.PSCus
 
 Appliance automatic backup configuration object.
 
-
  _**System.Collections.Arraylist &lt;HPOneView.Appliance.AutomaticBackupConfig&gt;**_
 
  
 
 Multiple appliance automatic backup configuration objects.
-
 
 
 

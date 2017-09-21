@@ -219,17 +219,13 @@ _**HPOneView.Appliance.TaskResource {System.Management.Automation.PSCustomObject
 
  
 
-
- If successful, returns Appliance Async Task object to monitor.
-
+If successful, returns Appliance Async Task object to monitor.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
-
- Collection of Appliance Async Task objects to monitor.
-
+Collection of Appliance Async Task objects to monitor.
 
 
 

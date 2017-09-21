@@ -68,8 +68,7 @@ _**HPOneView.ServerHardwareType [System.Management.Automation.PSCustomObject]**_
 
 Single Server Hardware type
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -165,8 +164,7 @@ _**HPOneView.ServerHardwareType [System.Management.Automation.PSCustomObject]**_
 
 Single Server Hardware type
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -256,13 +254,11 @@ _**System.Management.Automation.PSCustomObject**_
 
 Single Server Hardware type
 
-
  _**System.Array**_
 
  
 
 Multiple Server Hardware types.
-
 
 
 

@@ -64,7 +64,6 @@ Async task Resource object for monitoring.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

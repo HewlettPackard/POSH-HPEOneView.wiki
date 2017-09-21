@@ -43,13 +43,11 @@ _**System.Management.Automation.PSCustomObject**_
 
  Firmware Baseline Object
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Resource object to generate Firmware Report for.
  
  E.g. Get-HPOVEnclosureGroup 'My EG1' | Show-HPOVFirmwareReport
- 
 
 
 
@@ -61,13 +59,11 @@ _**System.Collection.ArrayList&lt;HPOneView.FirmwareReport&gt;**_
 
 Firmware report.
 
-
  _**CSV File**_
 
  
 
 When using the Export paramter, a CSV file is created.
-
 
 
 

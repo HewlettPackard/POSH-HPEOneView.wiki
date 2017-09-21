@@ -222,7 +222,6 @@ SNMP Configuration object for a Logical Interconnect Group or Logical Interconne
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

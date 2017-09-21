@@ -53,7 +53,6 @@ _**HPOneview.Storage.ManagedSan**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -176,7 +175,6 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 _**HPOneview.Storage.ManagedSan**_
 
  Managed SAN resource from Get-HPOVManagedSan
-
 
 
 
@@ -305,7 +303,6 @@ _**HPOneview.Storage.ManagedSan**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -313,7 +310,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task.
-
 
 
 

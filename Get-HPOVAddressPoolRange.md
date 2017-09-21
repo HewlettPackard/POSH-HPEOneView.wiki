@@ -74,7 +74,6 @@ _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
@@ -83,13 +82,11 @@ _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomOb
 
 Single Address Pool Range object.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPoolRange&gt;**_
 
  
 
 Collection of Address Pool Range(s).
-
 
 
 
@@ -206,7 +203,6 @@ _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
@@ -215,13 +211,11 @@ _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomOb
 
 Single Address Pool Range object.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPoolRange&gt;**_
 
  
 
 Collection of Address Pool Range(s).
-
 
 
 
@@ -319,7 +313,6 @@ _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
@@ -328,13 +321,11 @@ _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomOb
 
 Single Address Pool Range object.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPoolRange&gt;**_
 
  
 
 Collection of Address Pool Range(s).
-
 
 
 

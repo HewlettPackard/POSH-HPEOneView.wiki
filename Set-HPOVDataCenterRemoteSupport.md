@@ -111,7 +111,6 @@ Modified datacenter Remote Support location asyncronous task.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -247,7 +246,6 @@ _**HPOneView.Appliance.AyncTask**_
  
 
 Modified datacenter REmote Support location asyncronous task.
-
 
 
 

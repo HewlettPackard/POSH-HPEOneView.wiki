@@ -376,9 +376,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**None**_
 
- 
  None
- 
 
 
 
@@ -390,13 +388,11 @@ _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]
 
 Single Server Profile Tempalte resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.ServerProfileTemplate&gt;**_
 
  
 
 Multiple Server Profile Tempalte resources.
-
 
 
 

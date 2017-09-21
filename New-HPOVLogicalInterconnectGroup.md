@@ -238,7 +238,6 @@ Logical Interconnect Group creation async task
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -530,7 +529,6 @@ Logical Interconnect Group creation async task
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -763,7 +761,6 @@ _**System.Collections.Hashtable**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -771,7 +768,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Logical Interconnect Group creation async task
-
 
 
 

@@ -467,7 +467,6 @@ Object that contains the 'base64data' property of the certificate.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

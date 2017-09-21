@@ -63,7 +63,6 @@ A Rack resource object.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -152,7 +151,6 @@ _**HPOneView.Facilities.Rack**_
  
 
 A Rack resource object.
-
 
 
 

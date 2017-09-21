@@ -50,12 +50,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 
 ### Return Values
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  
 
 Name, value, description, and uri for the global setting(s)
-
 
 
 
@@ -122,12 +121,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 
 ### Return Values
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  
 
 Name, value, description, and uri for the global setting(s)
-
 
 
 
@@ -198,7 +196,6 @@ _**System.Array**_
  
 
 Name, value, description, and uri for the global setting(s)
-
 
 
 

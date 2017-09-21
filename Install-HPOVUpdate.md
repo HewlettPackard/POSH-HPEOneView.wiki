@@ -371,13 +371,11 @@ _**Write-Progress**_
 
 Will display a progress bar indicating the Appliance Update status.
 
-
  _**System.Array (System.Management.Automation.PSCustomObject)**_
 
  
 
 When performing stage and install (no switch options provided), the return will include the uploaded patch information from the appliance, and the completed upgrade message.
-
 
 
 

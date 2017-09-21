@@ -63,7 +63,7 @@ _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObjec
 
 Authentication Directory settings object
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -171,7 +171,7 @@ _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObjec
 
 Authentication Directory settings object
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -278,13 +278,11 @@ _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObjec
 
 Authentication Directory settings object.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
 
  
 
 Multiple Authentication Directory settings objects.
-
 
 
 

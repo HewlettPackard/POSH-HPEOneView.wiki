@@ -107,7 +107,6 @@ Newly created rack.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -250,7 +249,6 @@ _**HPOneView.Facilities.Rack**_
  
 
 Newly created rack.
-
 
 
 

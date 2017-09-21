@@ -60,7 +60,6 @@ Remote Support Settings object.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -151,7 +150,6 @@ _**HPOneView.Appliance.RemoteSupport.ResourceSetting [System.Management.Automati
  
 
 Remote Support Settings object.
-
 
 
 

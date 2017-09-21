@@ -280,7 +280,6 @@ Asynchronous task resource to monitor.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

@@ -50,8 +50,7 @@ _**System.String**_
 
  Directory Server Name or IP Address
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Mutlple Directory Server Name or IP Address System.String values
 
@@ -148,8 +147,7 @@ _**System.String**_
 
  Directory Server Name or IP Address
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Mutlple Directory Server Name or IP Address System.String values
 
@@ -246,8 +244,7 @@ _**System.String**_
 
  Directory Server Name or IP Address
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Mutlple Directory Server Name or IP Address System.String values
 

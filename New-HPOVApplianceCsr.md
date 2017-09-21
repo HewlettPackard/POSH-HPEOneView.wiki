@@ -482,7 +482,6 @@ Object that contains the base64data property, which can then be written to a fil
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

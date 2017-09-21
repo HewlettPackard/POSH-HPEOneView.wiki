@@ -118,7 +118,6 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -126,7 +125,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task
-
 
 
 
@@ -274,7 +272,6 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -282,7 +279,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task
-
 
 
 
@@ -426,16 +422,13 @@ _**System.String**_
 
  Logical Inteconnect URI or Name
 
-
  _**System.Array**_
 
  An Array of Logical Interconnect resource URI's, Names or Objects.
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Logical Interconnect Resource Object
-
 
 
 
@@ -446,7 +439,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task
-
 
 
 

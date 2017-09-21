@@ -58,7 +58,7 @@ _**System.Management.Automation.PSCustomObject**_
 
  Single Group resource object
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Collection of Group resource objects
 
@@ -155,7 +155,7 @@ _**System.Management.Automation.PSCustomObject**_
 
  Single Group resource object
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Collection of Group resource objects
 
@@ -252,11 +252,9 @@ _**System.Management.Automation.PSCustomObject**_
 
  Single Group resource object.
 
-
  _**System.Array**_
 
  Collection of Group resource objects.
-
 
 
 
@@ -267,7 +265,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 A PSCustomObject is returned indicating successful removal of the resource.
-
 
 
 

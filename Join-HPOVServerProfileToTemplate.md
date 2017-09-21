@@ -53,7 +53,6 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**System.Collections.ArrayList&lt;HPOneView.Appliance.TaskResource&gt;**_
@@ -155,7 +154,6 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 
  A PSCustom object representing a server profile template resource retrieved from the HPE OneView appliance
-
 
 
 
@@ -273,7 +271,6 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -282,13 +279,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 An HPE OneView task resource object.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Collection of task resource objects.
-
 
 
 

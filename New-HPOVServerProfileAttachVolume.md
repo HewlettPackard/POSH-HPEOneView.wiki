@@ -159,11 +159,9 @@ _**System.String**_
 
  Storage Volume Name or URI
 
-
  _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
 
  Storage Volume Resource object
-
 
 
 
@@ -213,7 +211,6 @@ Returns a storage volume attachment object which may be used during profile crea
  permanent                      : False
  volumeShareable                : False
  isBootable                     : False
-
 
 
 
@@ -426,11 +423,9 @@ _**System.String**_
 
  Storage Volume Name or URI
 
-
  _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
 
  Storage Volume Resource object
-
 
 
 
@@ -480,7 +475,6 @@ Returns a storage volume attachment object which may be used during profile crea
  permanent                      : False
  volumeShareable                : False
  isBootable                     : False
-
 
 
 
@@ -684,11 +678,9 @@ _**System.String**_
 
  Storage Volume Name or URI
 
-
  _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
 
  Storage Volume Resource object
-
 
 
 
@@ -699,7 +691,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 When attaching a one or more Storage Volumes to an existing Server Profile, an Appliance Async Task will be created.
-
 
  _**HPOneView.Profile.SanVolume [System.Management.Automation.PSCustomObject]**_
 
@@ -736,7 +727,6 @@ Returns a storage volume attachment object which may be used during profile crea
  volumeProvisionType            : Thin
  permanent                      : False
  volumeShareable                : False
-
 
 
 

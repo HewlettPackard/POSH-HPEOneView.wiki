@@ -71,7 +71,6 @@ Newly created Remote Support Partner.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -174,7 +173,6 @@ _**HPOneView.Appliance.RemoteSupport.Partner [System.Management.Automation.PSCus
  
 
 Newly created Remote Support Partner.
-
 
 
 

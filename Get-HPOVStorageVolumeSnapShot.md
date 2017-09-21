@@ -57,13 +57,11 @@ _**System.Collections.ArrayList &lt;HPOneView.Storage.VolumeSnapshot&gt;**_
 
 Multiple storage volume snapshot resources
 
-
  _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject]**_
 
  
 
 Formatted table view of storage volume snapshot resources
-
 
 
 
@@ -162,13 +160,11 @@ _**System.Collections.ArrayList &lt;HPOneView.Storage.VolumeSnapshot&gt;**_
 
 Multiple storage volume snapshot resources
 
-
  _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject]**_
 
  
 
 Formatted table view of storage volume snapshot resources
-
 
 
 
@@ -260,7 +256,6 @@ _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**System.Collections.ArrayList &lt;HPOneView.Storage.VolumeSnapshot&gt;**_
@@ -269,13 +264,11 @@ _**System.Collections.ArrayList &lt;HPOneView.Storage.VolumeSnapshot&gt;**_
 
 Multiple storage volume snapshot resources
 
-
  _**HPOneView.Storage.VolumeSnapshot [System.Management.Automation.PSCustomObject]**_
 
  
 
 Formatted table view of storage volume snapshot resources
-
 
 
 

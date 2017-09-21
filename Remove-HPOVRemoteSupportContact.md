@@ -67,7 +67,6 @@ Resource deleted response.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -160,7 +159,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Resource deleted response.
-
 
 
 

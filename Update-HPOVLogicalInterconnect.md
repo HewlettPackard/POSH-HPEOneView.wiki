@@ -63,11 +63,9 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 
  Single Logical Interconnect resource object
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalInterconnect&gt;**_
 
  Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject
-
 
 
 
@@ -105,7 +103,6 @@ The Cmdlet will return a compare object with the Parent and Child object and set
 	----------------------------------------------------------
 	Description   | Description Name of difference
 	----------------------------------------------------------
-
 
 
 
@@ -225,11 +222,9 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 
  Single Logical Interconnect resource object
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalInterconnect&gt;**_
 
  Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject
-
 
 
 
@@ -267,7 +262,6 @@ The Cmdlet will return a compare object with the Parent and Child object and set
 	----------------------------------------------------------
 	Description   | Description Name of difference
 	----------------------------------------------------------
-
 
 
 
@@ -386,16 +380,13 @@ _**System.String**_
 
  Logical Interconnect Name or URI
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Single Logical Interconnect resource object
 
-
  _**System.Array**_
 
  Collection of Logical Interconnect Names, URIs or System.Management.Automation.PSCustomObject
-
 
 
 
@@ -407,13 +398,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Single async Update Task.
 
-
  _**System.Array**_
 
  
 
 Multiple async Update Tasks.
-
 
  _**HPOneView.Library.CompareObject**_
 
@@ -435,7 +424,6 @@ The Cmdlet will return a compare object with the Parent and Child object and set
 	----------------------------------------------------------
 	Description   | Description Name of difference
 	----------------------------------------------------------
-
 
 
 

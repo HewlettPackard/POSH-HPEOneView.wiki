@@ -134,11 +134,9 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 
  Logical Interconnect Resource from Get-HPOVLogicalInterconnect
 
-
  _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
 
  Logical Interconnect Group Resource from Get-HPOVLogicalInterconnectGroup
-
 
 
 
@@ -346,11 +344,9 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 
  Logical Interconnect Resource from Get-HPOVLogicalInterconnect
 
-
  _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
 
  Logical Interconnect Group Resource from Get-HPOVLogicalInterconnectGroup
-
 
 
 
@@ -544,11 +540,9 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 
  Logical Interconnect Resource from Get-HPOVLogicalInterconnect
 
-
  _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
 
  Logical Interconnect Group Resource from Get-HPOVLogicalInterconnectGroup
-
 
 
 
@@ -559,7 +553,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async Task Resource object.
-
 
 
 

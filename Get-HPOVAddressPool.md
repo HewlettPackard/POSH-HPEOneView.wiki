@@ -63,13 +63,11 @@ _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]
 
 Single Address Pool and its contents.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPool&gt;**_
 
  
 
 Collection of Address Pools and their contents.
-
 
 
 
@@ -161,13 +159,11 @@ _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]
 
 Single Address Pool and its contents.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPool&gt;**_
 
  
 
 Collection of Address Pools and their contents.
-
 
 
 
@@ -267,13 +263,11 @@ _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]
 
 Single Address Pool and its contents.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPool&gt;**_
 
  
 
 Collection of Address Pools and their contents.
-
 
 
 

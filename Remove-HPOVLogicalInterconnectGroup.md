@@ -62,11 +62,9 @@ _**System.String**_
 
  Logical Interconnect Group Name or URI
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Logical Interconnect Group resource object
-
 
 
 
@@ -165,11 +163,9 @@ _**System.String**_
 
  Logical Interconnect Group Name or URI
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Logical Interconnect Group resource object
-
 
 
 
@@ -274,11 +270,9 @@ _**System.String**_
 
  Logical Interconnect Group Name or URI
 
-
  _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.PSCustomObject]**_
 
  Logical Interconnect Group resource object
-
 
 
 
@@ -290,13 +284,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Removal Task.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple removal tTask resources.
-
 
 
 

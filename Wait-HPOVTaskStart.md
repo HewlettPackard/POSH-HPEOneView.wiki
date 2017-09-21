@@ -225,7 +225,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -233,7 +232,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Task async object.
-
 
 
 

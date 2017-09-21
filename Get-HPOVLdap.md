@@ -267,7 +267,6 @@ Global Authentication Settings object.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

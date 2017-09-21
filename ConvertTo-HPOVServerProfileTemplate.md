@@ -69,11 +69,9 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 
  A Server Profile resource object from Get-HPOVServerProfile.
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Multiple HPOneView.ServerProfile [System.Management.Automation.PSCustomObject] objects.
-
 
 
 
@@ -84,7 +82,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Asyncronous task of the Server Profile Template creation request.
-
 
 
 
@@ -178,11 +175,9 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 
  A Server Profile resource object from Get-HPOVServerProfile.
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Multiple HPOneView.ServerProfile [System.Management.Automation.PSCustomObject] objects.
-
 
 
 
@@ -193,7 +188,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Asyncronous task of the Server Profile Template creation request.
-
 
 
 
@@ -282,11 +276,9 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 
  A Server Profile resource object from Get-HPOVServerProfile.
 
-
  _**System.Array**_
 
  Multiple HPOneView.ServerProfile [System.Management.Automation.PSCustomObject] objects.
-
 
 
 
@@ -297,7 +289,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Asynchronous task of the Server Profile Template creation request.
-
 
 
 

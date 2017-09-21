@@ -244,9 +244,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-
- HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]
-
+HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]
 
 
 

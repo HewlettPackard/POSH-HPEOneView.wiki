@@ -57,7 +57,6 @@ _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomO
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -149,7 +148,6 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomObject]**_
 
  IPv4 Subnet Pool from Get-HPOVAddressPoolSubnet
-
 
 
 

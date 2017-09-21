@@ -48,11 +48,9 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
  Single Storage System
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Storage.System&gt;**_
 
  Multiple Storage Systems
-
 
 
 
@@ -147,11 +145,9 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
  Single Storage System
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Storage.System&gt;**_
 
  Multiple Storage Systems
-
 
 
 
@@ -245,11 +241,9 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
  Single Storage System
 
-
  _**System.Collections.ArrayLists &lt;HPOneView.Storage.System&gt;**_
 
  Multiple Storage Systems
-
 
 
 
@@ -261,13 +255,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async task resource to update Storage System.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple Async task resources to udpate Storage Systems.
-
 
 
 

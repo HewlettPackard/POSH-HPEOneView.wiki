@@ -71,7 +71,6 @@ Async task Resource object for modifying the Remote Support Collection schedules
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -172,7 +171,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task Resource object for modifying the Remote Support Collection schedules.
-
 
 
 

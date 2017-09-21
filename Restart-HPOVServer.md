@@ -66,11 +66,9 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 
  Server Hardware Resource
 
-
  _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 
  Server Profile Resource
-
 
 
 
@@ -81,7 +79,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task that tracks the power state change
-
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
@@ -186,11 +183,9 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 
  Server Hardware Resource
 
-
  _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 
  Server Profile Resource
-
 
 
 
@@ -201,7 +196,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task that tracks the power state change
-
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
@@ -306,11 +300,9 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 
  Server Hardware Resource
 
-
  _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 
  Server Profile Resource
-
 
 
 
@@ -322,13 +314,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async task that tracks the power state change
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple Async tasks.
-
 
 
 

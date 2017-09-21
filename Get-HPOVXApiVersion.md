@@ -198,7 +198,6 @@ The current and minimum supported API versions on the appliance.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

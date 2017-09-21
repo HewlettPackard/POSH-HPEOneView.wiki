@@ -66,18 +66,15 @@ _**SecureString**_
 
 
 
-
 ### Return Values
 
 _**3 files will be created:**_
 
  
 
-
- * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
+* {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
  * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key
  * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate
-
 
  _**Pkcs12/PFX certificate file**_
 
@@ -172,18 +169,15 @@ _**SecureString**_
 
 
 
-
 ### Return Values
 
 _**3 files will be created:**_
 
  
 
-
- * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
+* {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
  * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key
  * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate
-
 
  _**Pkcs12/PFX certificate file**_
 
@@ -273,18 +267,15 @@ _**SecureString**_
 
 
 
-
 ### Return Values
 
 _**3 files will be created:**_
 
  
 
-
-     * {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
+* {ApplianceConnection_Name}_ca.cer - Appliance internal Root Certificate Authority
      * {ApplianceConnection_Name}_cert.cer - Appliance managed rabbitmq_readonly user Public Key
      * {ApplianceConnection_Name}_privateKey.key - Appliance managed rabbitmq_readonly user Client Certificate
-
 
 
 

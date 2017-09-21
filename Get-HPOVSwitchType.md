@@ -65,13 +65,11 @@ _**HPOneView.Networking.SwitchType [System.Management.Automation.PSCustomObject]
 
 Single Switch Type resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Networking.SwitchType&gt;**_
 
  
 
 Multiple Switch Type resources.
-
 
  _**A Switch Type or collection of Switch Types.**_
 
@@ -176,13 +174,11 @@ _**HPOneView.Networking.SwitchType [System.Management.Automation.PSCustomObject]
 
 Single Switch Type resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Networking.SwitchType&gt;**_
 
  
 
 Multiple Switch Type resources.
-
 
  _**A Switch Type or collection of Switch Types.**_
 

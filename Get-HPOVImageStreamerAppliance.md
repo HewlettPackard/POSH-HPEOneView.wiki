@@ -54,13 +54,11 @@ _**System.Management.Automation.PSCustomObject [HPOneView.Appliance.ImageStreame
 
 An HPE Synergy Image Streamer appliance object.
 
-
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.ImageStreamerAppliance&gt;**_
 
  
 
 A collection of HPE Synergy Image Streamer appliance objects.
-
 
 
 
@@ -143,13 +141,11 @@ _**System.Management.Automation.PSCustomObject [HPOneView.Appliance.ImageStreame
 
 An HPE Synergy Image Streamer appliance object.
 
-
  _**System.Collections.ArrayList&lt;HPOneView.Appliance.ImageStreamerAppliance&gt;**_
 
  
 
 A collection of HPE Synergy Image Streamer appliance objects.
-
 
 
 

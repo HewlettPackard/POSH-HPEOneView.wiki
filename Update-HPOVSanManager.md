@@ -59,13 +59,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async Task to update SAN Manager
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Single or Multiple Resources
-
 
 
 
@@ -150,13 +148,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async Task to update SAN Manager
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Single or Multiple Resources
-
 
 
 
@@ -229,11 +225,9 @@ _**HPOneView.Storage.SanManager [System.Management.Automation.PSCustomObject]**_
 
  SAN Manager resource object from Get-HPOVSanManager.
 
-
  _**System.Array**_
 
  Multiple SAN Manager resource objects from Get-HPOVSanManager.
-
 
 
 
@@ -245,13 +239,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async Task to update SAN Manager
 
-
  _**System.Array**_
 
  
 
 Single or Multiple Resources
-
 
 
 

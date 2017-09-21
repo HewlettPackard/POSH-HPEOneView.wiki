@@ -72,7 +72,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 
 ### Return Values
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  
 
@@ -187,7 +187,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 
 ### Return Values
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  
 
@@ -307,13 +307,11 @@ _**System.Array**_
 
 If bandwidth settings are specified, the newly created Network Set resource is returned.
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  
 
 If no bandwidth settings specified, an async task object is returned.
-
 
 
 

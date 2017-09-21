@@ -54,13 +54,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 If successful, returns Appliance Async Task object to monitor.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Collection of Appliance Async Task objects to monitor.
-
 
 
 
@@ -134,13 +132,11 @@ _**HPOneView.Appliance.AsyncTask [System.Management.Automation.PSCustomObject]**
 
 If successful, returns Appliance Async Task object to monitor.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AsyncTask&gt;**_
 
  
 
 Collection of Appliance Async Task objects to monitor.
-
 
 
 

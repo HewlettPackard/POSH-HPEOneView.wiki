@@ -60,10 +60,9 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  Collection of Enclousre Resource Objects
-
 
  _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
 
@@ -169,10 +168,9 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  Collection of Enclousre Resource Objects
-
 
  _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
 
@@ -282,11 +280,9 @@ _**System.Array**_
 
  Collection of Enclousre Resource Objects
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Single Enclosure Resource Object.
-
 
 
 
@@ -297,7 +293,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 A PSCustomObject is returned indicating successful removal of the resource.
-
 
 
 

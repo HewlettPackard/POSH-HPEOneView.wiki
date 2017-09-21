@@ -91,7 +91,6 @@ The created Remote Support Contact.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -208,7 +207,6 @@ _**HPOneView.Appliance.RemoteSupport.Contact [System.Management.Automation.PSCus
  
 
 The created Remote Support Contact.
-
 
 
 

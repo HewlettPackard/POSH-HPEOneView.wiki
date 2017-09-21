@@ -103,13 +103,11 @@ _**System.Management.Automation.PSCustomObject**_
 
 Configured Authentication Directory
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple configured Authentication Directories
-
 
 
 
@@ -244,13 +242,11 @@ _**System.Management.Automation.PSCustomObject**_
 
 Configured Authentication Directory
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple configured Authentication Directories
-
 
 
 
@@ -382,7 +378,6 @@ _**System.Security.SecureString**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
@@ -391,13 +386,11 @@ _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObjec
 
 Configured Authentication Directory
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
 
  
 
 Multiple configured Authentication Directories
-
 
 
 

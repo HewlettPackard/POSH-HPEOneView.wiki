@@ -57,7 +57,6 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -66,13 +65,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async task resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple async task resources.
-
 
  _**Async Task(s) to monitor storage pool import.**_
 
@@ -162,7 +159,6 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -171,13 +167,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async task resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple async task resources.
-
 
  _**Async Task(s) to monitor storage pool import.**_
 
@@ -267,7 +261,6 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -276,13 +269,11 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 Async task resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
 Multiple async task resources.
-
 
  _**Async Task(s) to monitor storage pool import.**_
 

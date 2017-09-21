@@ -143,7 +143,6 @@ QoS Traffic Classifier Object
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -302,7 +301,6 @@ QoS Traffic Classifier Object
  	}
  
  }
-
 
 
 
@@ -473,7 +471,6 @@ QoS Traffic Classifier Object
  	}
  
  }
-
 
 
 

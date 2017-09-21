@@ -58,7 +58,6 @@ _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -147,7 +146,6 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
 
  Source HPE OneView Baseline from Get-HPOVBaseline
-
 
 
 
@@ -242,7 +240,6 @@ _**HPOneView.Appliance.Baseline [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -250,7 +247,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 The progress of uploading the file to the appliance, and in-progress or completion result.
-
 
 
 

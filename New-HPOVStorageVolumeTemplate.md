@@ -414,7 +414,6 @@ _**HPOneView.Storage.Pool [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -422,7 +421,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Created Storage Volume Template resource.
-
 
 
 

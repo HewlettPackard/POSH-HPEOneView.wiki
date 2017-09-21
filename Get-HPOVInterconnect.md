@@ -72,20 +72,17 @@ _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObjec
 
 Single Interconnect object.
 
-
  _**HPOneView.Networking.SasInterconnect [System.Management.Automation.PSCustomObject]**_
 
  
 
 Single SAS Interconnect object.
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple Interconnect objects.
-
 
  _**An Interconnect or collection of Interconnects**_
 
@@ -201,20 +198,17 @@ _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObjec
 
 Single Interconnect object.
 
-
  _**HPOneView.Networking.SasInterconnect [System.Management.Automation.PSCustomObject]**_
 
  
 
 Single SAS Interconnect object.
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple Interconnect objects.
-
 
  _**An Interconnect or collection of Interconnects**_
 
@@ -319,21 +313,17 @@ _**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObjec
 
 Single Interconnect object.
 
-
  _**System.Array**_
 
  
 
 Multiple Interconnect objects.
 
-
  _**An Interconnect or collection of Interconnects**_
 
  
 
-
- An Interconnect or collection of Interconnects
-
+An Interconnect or collection of Interconnects
 
 
 

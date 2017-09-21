@@ -53,7 +53,7 @@ _**HPOneView.Appliance.Connection**_
 
  Appliance Connection object
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Collection of HPOneView.Appliance.Connection objects
 
@@ -67,13 +67,11 @@ _**System.String**_
 
 Warning message the appliance is stopping
 
-
  _**Management.Automation.ErrorRecord**_
 
  
 
 Generated error message
-
 
 
 
@@ -151,7 +149,7 @@ _**HPOneView.Appliance.Connection**_
 
  Appliance Connection object
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  Collection of HPOneView.Appliance.Connection objects
 
@@ -165,13 +163,11 @@ _**System.String**_
 
 Warning message the appliance is stopping
 
-
  _**Management.Automation.ErrorRecord**_
 
  
 
 Generated error message
-
 
 
 
@@ -249,11 +245,9 @@ _**HPOneView.Appliance.Connection**_
 
  Appliance Connection object.
 
-
  _**System.Array**_
 
  Collection of HPOneView.Appliance.Connection objects.
-
 
 
 
@@ -265,13 +259,11 @@ _**System.String**_
 
 Warning message the appliance is stopping
 
-
  _**Management.Automation.ErrorRecord**_
 
  
 
 Generated error message
-
 
 
 

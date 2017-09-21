@@ -83,7 +83,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 
 ### Return Values
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  
 
@@ -193,7 +193,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 
 ### Return Values
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  
 
@@ -309,13 +309,11 @@ _**HPOneView.Appliance.IndexResource [System.Management.Automation.PSCustomObjec
 
 The matching index entry.
 
-
  _**System.Array**_
 
  
 
 The matching index entries.
-
 
 
 

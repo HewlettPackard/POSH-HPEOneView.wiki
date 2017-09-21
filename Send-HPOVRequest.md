@@ -88,12 +88,11 @@ _**None. You cannot pipe objects to this cmdlet.**_
 
 ### Return Values
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  
 
 If collection of resources (.i.e. GET /rest/ethernet-networks)
-
 
  _**System.Management.Automation.PSCustomObject**_
 
@@ -111,7 +110,6 @@ Single object returned from appliance
              resource = @{};
          }
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  
@@ -123,7 +121,6 @@ If no resources are found, a PsCustomObject is returned that contains:
              statusMessage = [string]HTTP Status Message;
              lastCall = [string]URI;
          }
-
 
 
 
@@ -237,12 +234,11 @@ _**None. You cannot pipe objects to this cmdlet.**_
 
 ### Return Values
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  
 
 If collection of resources (.i.e. GET /rest/ethernet-networks)
-
 
  _**System.Management.Automation.PSCustomObject**_
 
@@ -260,7 +256,6 @@ Single object returned from appliance
              resource = @{};
          }
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  
@@ -272,7 +267,6 @@ If no resources are found, a PsCustomObject is returned that contains:
              statusMessage = [string]HTTP Status Message;
              lastCall = [string]URI;
          }
-
 
 
 
@@ -394,13 +388,11 @@ Single object returned from appliance. If Async task, a Hashtable is returned wi
          resource = @{};
      }
 
-
  _**System.Array**_
 
  
 
 If collection of resources (.i.e. GET /rest/ethernet-networks)
-
 
  _**System.Management.Automation.PSCustomObject**_
 
@@ -413,7 +405,6 @@ If no resources are found, a PsCustomObject is returned that contains:
  		statusMessage = [string]HTTP Status Message;
  		lastCall = [string]URI;
  	}
-
 
 
 

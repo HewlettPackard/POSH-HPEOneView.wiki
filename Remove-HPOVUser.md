@@ -235,7 +235,6 @@ _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**System.String**_
@@ -243,7 +242,6 @@ _**System.String**_
  
 
 Success message if user was deleted.
-
 
 
 

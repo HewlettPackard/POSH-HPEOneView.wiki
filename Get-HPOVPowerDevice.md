@@ -223,13 +223,11 @@ _**HPOneView.PowerDeliveryDevice [System.Management.Automation.PSCustomObject]**
 
 The matching power device resources.
 
-
  _**System.Array**_
 
  
 
 The matching power device resources.
-
 
 
 

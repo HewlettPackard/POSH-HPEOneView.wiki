@@ -75,7 +75,6 @@ _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -183,7 +182,6 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]**_
 
  Single Network Set resource
-
 
 
 
@@ -297,7 +295,6 @@ _**HPOneView.Networking.NetworkSet [System.Management.Automation.PSCustomObject]
 
 
 
-
 ### Return Values
 
 _**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -305,7 +302,6 @@ _**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Update Network Set resource task.
-
 
 
 

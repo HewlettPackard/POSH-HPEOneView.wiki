@@ -114,11 +114,9 @@ _**System.String**_
 
  Resource URI.
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Resource object (i.e. Get-HPOVServer).
-
 
 
 
@@ -130,13 +128,11 @@ _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
 
 Singel HPE OneView Alert.
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Collection of HPE OneView Alerts.
-
 
 
 
@@ -315,11 +311,9 @@ _**System.String**_
 
  Resource URI.
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Resource object (i.e. Get-HPOVServer).
-
 
 
 
@@ -331,13 +325,11 @@ _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
 
 Singel HPE OneView Alert.
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Collection of HPE OneView Alerts.
-
 
 
 
@@ -497,11 +489,9 @@ _**System.String**_
 
  Resource URI.
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Resource object (i.e. Get-HPOVServer).
-
 
 
 
@@ -513,13 +503,11 @@ _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
 
 Singel HPE OneView Alert.
 
-
  _**System.Array**_
 
  
 
 Collection of HPE OneView Alerts.
-
 
 
 

@@ -331,7 +331,6 @@ SNMP Trap desitnation object for an SNMP Configuration Object.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

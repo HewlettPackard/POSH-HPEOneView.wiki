@@ -204,7 +204,6 @@ True if the appliance requires the EULA to be accepted, otherwise False.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

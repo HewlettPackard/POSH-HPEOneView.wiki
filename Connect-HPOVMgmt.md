@@ -103,13 +103,11 @@ When a valid connection is established with an appliance, this object is then ad
  	| UserName        | String      | Username value                 |
  	------------------------------------------------------------------
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  
 
 On error, appliance response is returned.
-
 
 
 
@@ -244,13 +242,11 @@ When a valid connection is established with an appliance, this object is then ad
  	| UserName        | String      | Username value                 |
  	------------------------------------------------------------------
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  
 
 On error, appliance response is returned.  Connection or API errors can be found in the global $ErrorResponseObject PSCustom object.  It will contain an entry per connected appliance if an error was generated.
-
 
 
 
@@ -377,13 +373,11 @@ When a valid connection is established with an appliance, this object is then ad
  	| UserName		  | String		| Username value				 |
  	------------------------------------------------------------------
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  
 
 On error, appliance response is returned.
-
 
 
 

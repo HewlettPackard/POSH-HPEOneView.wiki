@@ -373,7 +373,6 @@ _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -381,7 +380,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 If successful, returns a user resource.
-
 
 
 

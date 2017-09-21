@@ -206,7 +206,6 @@ Object resource with the global setting value.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

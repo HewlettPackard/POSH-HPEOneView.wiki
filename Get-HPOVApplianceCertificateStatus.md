@@ -53,7 +53,6 @@ Formatted table display of the SSL Certificate object.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -123,7 +122,6 @@ Formatted table display of the SSL Certificate object.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -189,7 +187,6 @@ _**HPOneView.Appliance.ApplianceSslCertificateStatus [System.Management.Automati
  
 
 Formatted table display of the SSL Certificate object.
-
 
 
 

@@ -96,7 +96,6 @@ Newly created and assigned Address Pool Range resource object.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

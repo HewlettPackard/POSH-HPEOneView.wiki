@@ -186,7 +186,6 @@ The newly created enclosure group resource
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -447,7 +446,6 @@ The newly created enclosure group resource
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -636,7 +634,6 @@ _**HPOneView.Networking.LogicalInterconnectGroup [System.Management.Automation.P
 
 
 
-
 ### Return Values
 
 _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
@@ -644,7 +641,6 @@ _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
  
 
 The newly created enclosure group resource
-
 
 
 

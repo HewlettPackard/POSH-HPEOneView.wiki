@@ -81,7 +81,7 @@ _**System.Management.Automation.PSCustomObject**_
 
 Single Uplink Set
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -207,7 +207,7 @@ _**System.Management.Automation.PSCustomObject**_
 
 Single Uplink Set
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -321,9 +321,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
 
- 
  HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]
- 
 
 
 
@@ -335,21 +333,17 @@ _**HPOneView.Networking.UplinkSet [System.Management.Automation.PSCustomObject]*
 
 Single Uplink Set
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Networking.UplinkSet&gt;**_
 
  
 
 Multiple Uplink Sets
 
-
  _**Collection of Uplink Sets**_
 
  
 
-
- Collection of Uplink Sets
-
+Collection of Uplink Sets
 
 
 

@@ -76,7 +76,6 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -84,7 +83,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async create task
-
 
 
 
@@ -199,7 +197,6 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -207,7 +204,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async create task
-
 
 
 
@@ -320,11 +316,9 @@ _**System.String**_
 
  Storage Pool Name or URI
 
-
  _**System.Management.Automation.PSCustomObject**_
 
  Storage Pool resource object
-
 
 
 
@@ -335,7 +329,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async create task
-
 
 
 

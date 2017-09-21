@@ -56,7 +56,7 @@ _**System.Management.Automation.PSCustomObject**_
 
 Single User resource
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -149,7 +149,7 @@ _**System.Management.Automation.PSCustomObject**_
 
 Single User resource
 
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
@@ -241,21 +241,17 @@ _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
 
 Single User resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.User&gt;**_
 
  
 
 Multiple User resourses, or formatted table displaying a report of user accounts.
 
-
  _**User Account Information**_
 
  
 
-
- User Account Information
-
+User Account Information
 
 
 

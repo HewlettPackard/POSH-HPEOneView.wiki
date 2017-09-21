@@ -61,11 +61,9 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 
  Single Server Profile
 
-
  _**System.CollectionsArrayList &lt;HPOneView.ServerProfile&gt;**_
 
  Multiple Server Profiles
-
 
 
 
@@ -175,11 +173,9 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 
  Single Server Profile
 
-
  _**System.CollectionsArrayList &lt;HPOneView.ServerProfile&gt;**_
 
  Multiple Server Profiles
-
 
 
 
@@ -289,11 +285,9 @@ _**HPOneView.ServerProfile [System.Management.Automation.PSCustomObject]**_
 
  Single Server Profile
 
-
  _**System.CollectionsArrayList &lt;HPOneView.ServerProfile&gt;**_
 
  Multiple Server Profiles
-
 
 
 
@@ -305,13 +299,11 @@ _**HPOneView.Appliance.Task {System.Management.Automation.PSCustomObject}**_
 
 Async update task.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.Task&gt;**_
 
  
 
 Multiple Async update tasks.
-
 
 
 

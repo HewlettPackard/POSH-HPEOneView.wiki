@@ -68,7 +68,6 @@ Modified rack member object with the updated Rack Unit location.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -161,7 +160,6 @@ _**HPOneView.Facilities.RackMember**_
  
 
 Modified rack member object with the updated Rack Unit location.
-
 
 
 

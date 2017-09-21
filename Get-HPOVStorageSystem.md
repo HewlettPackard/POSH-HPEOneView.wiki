@@ -82,13 +82,11 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
 Single Storage System
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Storage.System&gt;**_
 
  
 
 Multiple Storage Systems
-
 
 
 
@@ -229,13 +227,11 @@ _**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
 
 Single Storage System
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Storage.System&gt;**_
 
  
 
 Multiple Storage Systems
-
 
 
 
@@ -376,13 +372,11 @@ _**HPOneView.StorageSystem [System.Management.Automation.PSCustomObject]**_
 
 Single Storage System
 
-
  _**System.Collections.ArrayList &lt;HPOneView.StorageSystem&gt;**_
 
  
 
 Multiple Storage Systems
-
 
 
 

@@ -62,13 +62,11 @@ _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
 
 Single Resource
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple Resources
-
 
 
 
@@ -162,13 +160,11 @@ _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
 
 Single Resource
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple Resources
-
 
 
 
@@ -255,13 +251,11 @@ _**HPOneView.Storage.ManagedSan [System.Management.Automation.PSCustomObject]**_
 
 Single Resource
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Storage.ManagedSan&gt;**_
 
  
 
 Multiple Resources
-
 
 
 

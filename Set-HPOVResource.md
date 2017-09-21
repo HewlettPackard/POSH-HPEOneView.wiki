@@ -215,7 +215,6 @@ _**System.Management.Automation.PSCustomObject**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -223,7 +222,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 The modified resource or async task depending on the resource being modified.
-
 
 
 

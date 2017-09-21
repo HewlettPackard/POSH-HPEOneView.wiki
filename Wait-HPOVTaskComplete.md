@@ -56,7 +56,6 @@ _**System.String**_
 
  Task URI
 
-
  _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
 
  Task resource object
@@ -160,7 +159,6 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 _**System.String**_
 
  Task URI
-
 
  _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
 
@@ -266,11 +264,9 @@ _**System.String**_
 
  Task URI
 
-
  _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
 
  Task resource object.
-
 
 
 
@@ -281,7 +277,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 The finished Task object that includes the task result.
-
 
 
 

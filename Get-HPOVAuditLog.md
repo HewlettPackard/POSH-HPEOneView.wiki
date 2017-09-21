@@ -80,13 +80,11 @@ _**HPOneView.Appliance.AuditLogEntry [System.Management.Automation.PSCustomObjec
 
 Single Appliance Audit Log Entry
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple  Appliance Audit Log Entries
-
 
  _**HPOneView.Appliance.AuditLogEntry [System.Management.Automation.PSCustomObject]**_
 
@@ -94,13 +92,11 @@ Multiple  Appliance Audit Log Entries
 
 Single Appliance Audit Log Entry
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple  Appliance Audit Log Entries
-
 
 
 
@@ -251,13 +247,11 @@ _**HPOneView.Appliance.AuditLogEntry [System.Management.Automation.PSCustomObjec
 
 Single Appliance Audit Log Entry
 
-
- _**System.Collections.ArrayList **_
+ _**System.Collections.ArrayList**_
 
  
 
 Multiple  Appliance Audit Log Entries
-
 
 
 
@@ -354,13 +348,11 @@ _**HPOneView.Appliance.AuditLogEntry [System.Management.Automation.PSCustomObjec
 
 Single Appliance Audit Log Entry
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuditLogEntry&gt;**_
 
  
 
 Multiple  Appliance Audit Log Entries
-
 
 
 

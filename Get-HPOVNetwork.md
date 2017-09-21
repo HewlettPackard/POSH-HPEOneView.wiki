@@ -113,7 +113,6 @@ Multiple Network Object resources
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -336,7 +335,6 @@ Multiple Network Object resources
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -505,7 +503,6 @@ _**System.String**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Networking.EthernetNetwork [System.Management.Automation.PSCustomObject]**_
@@ -514,13 +511,11 @@ _**HPOneView.Networking.EthernetNetwork [System.Management.Automation.PSCustomOb
 
 Single Ethernet Network resource.
 
-
  _**HPOneView.Networking.FibreChannelNetwork [System.Management.Automation.PSCustomObject]**_
 
  
 
 Single Fibre Channel Network resource.
-
 
  _**HPOneView.Networking.FCoENetwork [System.Management.Automation.PSCustomObject]**_
 
@@ -528,13 +523,11 @@ Single Fibre Channel Network resource.
 
 Single FCoE Network resource.
 
-
  _**System.Collections.ArrayList**_
 
  
 
 Multiple Network Object resources
-
 
 
 

@@ -250,7 +250,6 @@ Returned boolean value after changing policy.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

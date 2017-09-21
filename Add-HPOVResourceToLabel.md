@@ -53,7 +53,6 @@ _**System.Array**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -61,7 +60,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 The created or modified Label resource.
-
 
 
 
@@ -135,7 +133,6 @@ _**System.Array**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -143,7 +140,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 The created or modified Label resource.
-
 
 
 

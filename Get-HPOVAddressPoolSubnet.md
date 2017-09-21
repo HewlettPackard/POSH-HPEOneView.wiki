@@ -54,13 +54,11 @@ _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomO
 
 Single IPv4 Subnet Address Pool Range.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.IPv4AddressSubnet&gt;**_
 
  
 
 Collection of IPv4 Subnet Address Pool Range(s).
-
 
 
 
@@ -157,13 +155,11 @@ _**HPOneView.Appliance.IPv4AddressSubnet [System.Management.Automation.PSCustomO
 
 Single IPv4 Subnet Address Pool Range.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.IPv4AddressSubnet&gt;**_
 
  
 
 Collection of IPv4 Subnet Address Pool Range(s).
-
 
 
 

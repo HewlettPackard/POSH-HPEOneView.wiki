@@ -77,7 +77,6 @@ Async task Resource object for monitoring.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -174,7 +173,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Async task Resource object for monitoring the enclosure import process.
-
 
 
 

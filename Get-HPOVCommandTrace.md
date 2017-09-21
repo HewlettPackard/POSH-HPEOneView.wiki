@@ -41,7 +41,6 @@ _**System.Management.Automation.ScriptBlock**_
 
 
 
-
 ### Return Values
 
 _**System.IO.FileInfo**_
@@ -49,7 +48,6 @@ _**System.IO.FileInfo**_
  
 
 The file object of the captured output.
-
 
 
 

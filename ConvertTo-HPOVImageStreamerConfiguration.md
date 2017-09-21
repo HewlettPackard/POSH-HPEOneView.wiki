@@ -75,7 +75,6 @@ _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -188,7 +187,6 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 _**HPOneView.LogicalEnclosure [System.Management.Automation.PSCustomObject]**_
 
  HPE Synergy Logical Enclosure to convert.
-
 
 
 

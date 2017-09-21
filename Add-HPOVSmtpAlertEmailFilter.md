@@ -87,7 +87,6 @@ Returns an async task resource to monitor.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -192,7 +191,6 @@ _**HPOneView.Appliance.TaskResource {System.Management.Automation.PSCustomObject
  
 
 Returns an async task resource to monitor.
-
 
 
 

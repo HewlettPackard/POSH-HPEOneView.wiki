@@ -44,11 +44,9 @@ _**HPOneView.Appliance.OSDeploymentPlan [System.Management.Automation.PSCustomOb
 
  The OS Deployment Plan from Get-HPOVOSDeploymentPlan.
 
-
  _**HPOneView.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
 
  A Server Profile Template resource object from Get-HPOVServerProfileTemplate.
-
 
 
 
@@ -59,7 +57,6 @@ _**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
  
 
 The object containing the Name of the parameter, and its default Value.
-
 
 
 
@@ -134,7 +131,6 @@ _**HPOneView.Appliance.OSDeploymentPlan [System.Management.Automation.PSCustomOb
 
 
 
-
 ### Return Values
 
 _**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
@@ -142,7 +138,6 @@ _**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
  
 
 The object containined the Name of the parameter, and its default Value.
-
 
 
 

@@ -642,7 +642,6 @@ _**System.Management.Automation.PSCustomObject**_
 
 
 
-
 ### Return Values
 
 _**System.Collections.ArrayList &lt;System.Management.Automation.PSCustomObject&gt;**_
@@ -655,7 +654,6 @@ A custom status object or array of objects containing the following PsCustomObje
  * Status - status of the creation attempt (Failed for http error return; Complete if a task object is returned)
  * Description - Task object or Error object.
  * Exception -  System.Management.Automation.ErrorRecord object of the error generated.
-
 
 
 

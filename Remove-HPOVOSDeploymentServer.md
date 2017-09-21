@@ -68,7 +68,6 @@ _**HPOneView.Appliance.OSDeploymentServer**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -76,7 +75,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Resource removal async task.
-
 
 
 
@@ -166,7 +164,6 @@ _**HPOneView.Appliance.OSDeploymentServer**_
 
 
 
-
 ### Return Values
 
 _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
@@ -174,7 +171,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 Resource removal async task.
-
 
 
 

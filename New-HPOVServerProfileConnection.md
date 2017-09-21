@@ -816,7 +816,6 @@ Returns a connection object which may be used during profile creation with the N
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>

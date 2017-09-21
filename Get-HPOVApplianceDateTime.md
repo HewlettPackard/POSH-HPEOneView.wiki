@@ -56,7 +56,6 @@ Date/Time object.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -133,7 +132,6 @@ Date/Time object.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -206,7 +204,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Date/Time object.
-
 
 
 

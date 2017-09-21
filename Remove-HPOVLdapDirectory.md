@@ -58,15 +58,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  Collection of Directories
-
 
  _**System.Management.Automation.PSCustomObject**_
 
  Single Directory object
-
 
 
 
@@ -77,7 +75,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Resource Removed Status
-
 
 
 
@@ -169,15 +166,13 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**System.Collections.ArrayList **_
+_**System.Collections.ArrayList**_
 
  Collection of Directories
-
 
  _**System.Management.Automation.PSCustomObject**_
 
  Single Directory object
-
 
 
 
@@ -188,7 +183,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Resource Removed Status
-
 
 
 
@@ -284,11 +278,9 @@ _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObjec
 
  Single Directory object
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
 
  Collection of Directories
-
 
 
 
@@ -299,7 +291,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Resource Removed Status
-
 
 
 

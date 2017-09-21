@@ -72,13 +72,11 @@ _**HPoneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 
 Single Logical Interconnect
 
-
- _**System.Collections.ArrayList &lt;HPoneView.Networking.LogicalInterconnect&gt;	**_
+ _**System.Collections.ArrayList &lt;HPoneView.Networking.LogicalInterconnect&gt;**_
 
  
 
 Multiple Logical Interconnects
-
 
  _**A Logical Interconnect or collection of Logical Interconnects**_
 
@@ -195,13 +193,11 @@ _**HPoneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 
 Single Logical Interconnect
 
-
- _**System.Collections.ArrayList &lt;HPoneView.Networking.LogicalInterconnect&gt;	**_
+ _**System.Collections.ArrayList &lt;HPoneView.Networking.LogicalInterconnect&gt;**_
 
  
 
 Multiple Logical Interconnects
-
 
  _**A Logical Interconnect or collection of Logical Interconnects**_
 
@@ -306,21 +302,17 @@ _**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 
 Single Logical Interconnect
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Networking.LogicalInterconnect&gt;**_
 
  
 
 Multiple Logical Interconnects
 
-
  _**A Logical Interconnect or collection of Logical Interconnects**_
 
  
 
-
- A Logical Interconnect or collection of Logical Interconnects
-
+A Logical Interconnect or collection of Logical Interconnects
 
 
 

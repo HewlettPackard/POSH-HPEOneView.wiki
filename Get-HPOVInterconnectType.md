@@ -62,13 +62,11 @@ _**HPOneView.Networking.InterconnectType [System.Management.Automation.PSCustomO
 
 Single Interconnect Type resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Networking.InterconnectType&gt;**_
 
  
 
 Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
-
 
  _**An Interconnect Type or collection of Interconnect Types.**_
 
@@ -166,13 +164,11 @@ _**HPOneView.Networking.InterconnectType [System.Management.Automation.PSCustomO
 
 Single Interconnect Type resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Networking.InterconnectType&gt;**_
 
  
 
 Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
-
 
  _**An Interconnect Type or collection of Interconnect Types.**_
 
@@ -274,21 +270,17 @@ _**HPOneView.Networking.InterconnectType [System.Management.Automation.PSCustomO
 
 Single Interconnect Type resource.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Networking.InterconnectType&gt;**_
 
  
 
 Multiple Interconnect Type resources or formatted table dispalying basic Interconnect Type information.
 
-
  _**An Interconnect Type or collection of Interconnect Types.**_
 
  
 
-
- An Interconnect Type or collection of Interconnect Types.
-
+An Interconnect Type or collection of Interconnect Types.
 
 
 

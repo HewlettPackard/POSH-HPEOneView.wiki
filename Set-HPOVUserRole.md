@@ -241,9 +241,7 @@ _**Updated user account with new role(s).**_
 
  
 
-
- Updated user account with new role(s).
-
+Updated user account with new role(s).
 
 
 

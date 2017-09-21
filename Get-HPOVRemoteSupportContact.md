@@ -56,7 +56,6 @@ The configured Remote Support Contact.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -144,7 +143,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 The configured Remote Support Contact.
-
 
 
 

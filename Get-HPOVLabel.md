@@ -58,7 +58,6 @@ Label resource.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -129,7 +128,6 @@ _**HPOneView.Appliance.Label**_
  
 
 Label resource.
-
 
 
 

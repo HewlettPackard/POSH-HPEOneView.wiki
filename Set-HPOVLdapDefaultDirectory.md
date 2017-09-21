@@ -263,7 +263,6 @@ _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObjec
 
 
 
-
 ### Return Values
 
 _**System.Management.Automation.PSCustomObject**_
@@ -271,7 +270,6 @@ _**System.Management.Automation.PSCustomObject**_
  
 
 Appliance Authentication Directory setting.
-
 
 
 

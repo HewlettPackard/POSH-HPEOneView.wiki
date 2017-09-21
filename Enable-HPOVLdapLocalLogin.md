@@ -63,7 +63,6 @@ Appliance Authentication Directory setting.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -150,7 +149,6 @@ Appliance Authentication Directory setting.
 
 
 
-
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
@@ -234,13 +232,11 @@ _**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObjec
 
 Authentication Directory settings object.
 
-
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AuthDirectory&gt;**_
 
  
 
 Multiple Authentication Directory settings objects.
-
 
 
 
