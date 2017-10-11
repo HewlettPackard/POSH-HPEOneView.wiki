@@ -487,6 +487,167 @@ New-HPOVServerProfileTemplate @params | Wait-HPOVTaskComplete
 Create a BL Gen9 UEFI Server Profile template with Ethernet and FC connections, local storage, SAN Storage and BIOS Settings, then pipe to Wait-HPOVTaskComplete.
 
 
+ <pre> -------------------------- EXAMPLE 5 --------------------------<p>
+$ServerProfileTemplateName = 'My Server Profile Template'
+$OSDeploymentPlanName = 'My OS Deployment Plan'
+$OSDeploymentServerName = 'OSDS1'
+$SynergyDCSDefaultEGName = 'DCS Synergy Default EG'
+$EnclosureGroup = Get-HPOVEnclosureGroup -Name $SynergyDCSDefaultEGName -ErrorAction Stop
+$SY480cGen9SHT = Get-HPOVServerHardwareType -Name 'SY 480 Gen9 1' -ErrorAction Stop
+$ISCSINetwork = Get-HPOVNetwork -Purpose ISCSI -ErrorAction Stop | Select-Object -First 1
+
+# Connection 1
+$IscsiParams = @{
+    ConnectionID           = 1;
+    Name                   = 'ImageStreamer Connection 1';
+    ConnectionType         = 'Ethernet';
+    Network                = $ISCSINetwork;
+    Bootable               = $true;
+    Priority               = 'IscsiPrimary';
+    IscsiIPv4AddressSource = 'SubnetPool'
+}
+
+$I3SCon1 = New-HPOVServerProfileConnection @IscsiParams
+
+# Connection 2
+$IscsiParams.ConnectionID = 2
+$IscsiParams.Name = 'ImageStreamer Connection 2'
+$IscsiParams.Priority = 'Secondary'
+
+$I3SCon2 = New-HPOVServerProfileConnection @IscsiParams
+
+# Connection 3
+$I3SCon3 = Get-HPOVNetwork -Name "MLAG VLAN 10" -ErrorAction Stop | New-HPOVServerProfileConnection -Name 'Connection 3' `
+    -ConnectionID 3 `
+    -ConnectionType Ethernet
+
+# Connection 4
+$I3SCon4 = Get-HPOVNetwork -Name "MLAG VLAN 10" -ErrorAction Stop | New-HPOVServerProfileConnection -Name 'Connection 4' `
+    -ConnectionID 4 `
+    -ConnectionType Ethernet
+
+$OSDeploymentAttributes = Get-HPOVOSDeploymentPlanAttribute -InputObject $OSDeploymentPlan
+
+# NIC1
+($OSDeploymentAttributes | ? name -eq "NIC1.connectionid").value = 3
+($OSDeploymentAttributes | ? name -eq "NIC1.networkuri").value = $I3SCon3.networkUri
+($OSDeploymentAttributes | ? name -eq "NIC1.constraint").value = 'userspecified'
+($OSDeploymentAttributes | ? name -eq "NIC1.netmask").value = '255.255.255.0'
+($OSDeploymentAttributes | ? name -eq "NIC1.gateway").value = '10.92.208.1'
+($OSDeploymentAttributes | ? name -eq "NIC1.dns1").value = '10.12.247.248'
+($OSDeploymentAttributes | ? name -eq "NIC1.dns2").value = '10.12.247.249'
+($OSDeploymentAttributes | ? name -eq "NIC1.dhcp").value = $false
+
+# NIC2
+($OSDeploymentAttributes | ? name -eq "NIC2.connectionid").value = 4
+($OSDeploymentAttributes | ? name -eq "NIC2.networkuri").value = $I3SCon4.networkUri
+($OSDeploymentAttributes | ? name -eq "NIC2.constraint").value = 'userspecified'
+($OSDeploymentAttributes | ? name -eq "NIC2.netmask").value = '255.255.255.0'
+($OSDeploymentAttributes | ? name -eq "NIC2.gateway").value = '10.92.208.1'
+($OSDeploymentAttributes | ? name -eq "NIC2.dns1").value = '10.12.247.248'
+($OSDeploymentAttributes | ? name -eq "NIC2.dns2").value = '10.12.247.249'
+($OSDeploymentAttributes | ? name -eq "NIC2.dhcp").value = $false
+
+$ParamHash = @{
+
+    Name                       = $ServerProfileTemplateName;
+    ServerHardwareType         = $SY480cGen9SHT;
+    EnclosureGroup             = $EnclosureGroup;
+    Connections                = $I3SCon1, $I3SCon2, $I3SCon3, $I3SCon4;
+    ManageBoot                 = $true;
+    BootMode                   = 'UEFI';
+    OSDeploymentPlan           = $OSDeploymentPlan;
+    OSDeploymentPlanAttributes = $OSDeploymentAttributes
+
+}
+
+$I3SSPTResults = New-HPOVServerProfileTemplate @ParamHash | Wait-HPOVTaskComple
+
+</pre>
+Create an Image Streamer enabled Server Profile Template, customizing plan attributes for IPv4 Static Address assignment.
+
+
+ <pre> -------------------------- EXAMPLE 6 --------------------------<p>
+$ServerProfileTemplateName   = 'My Server Profile Template'
+$OSDeploymentPlanName        = 'My OS Deployment Plan'
+$OSDeploymentServerName      = 'OSDS1'
+$SynergyDCSDefaultEGName     = 'DCS Synergy Default EG'
+$ExistingSynergyBaselineName = 'bp-Synergy20170701Baseline-1-0.iso'
+$EnclosureGroup              = Get-HPOVEnclosureGroup -Name $SynergyDCSDefaultEGName -ErrorAction Stop
+$SY480cGen9SHT               = Get-HPOVServerHardwareType -Name 'SY 480 Gen9 1' -ErrorAction Stop
+$BaselineObject              = Get-HPOVBaseline -File $ExistingSynergyBaselineName -ErrorAction Stop
+$ISCSINetwork                = Get-HPOVNetwork -Purpose ISCSI -ErrorAction Stop | Select-Object -First 1
+
+# Connection 1
+$IscsiParams = @{
+    ConnectionID           = 1;
+    Name                   = 'ImageStreamer Connection 1';
+    ConnectionType         = 'Ethernet';
+    Network                = $ISCSINetwork;
+    Bootable               = $true;
+    Priority               = 'IscsiPrimary';
+    IscsiIPv4AddressSource = 'SubnetPool'
+}
+
+$I3SCon1 = New-HPOVServerProfileConnection @IscsiParams
+
+# Connection 2
+$IscsiParams.ConnectionID = 2
+$IscsiParams.Name         = 'ImageStreamer Connection 2'
+$IscsiParams.Priority     = 'Secondary'
+
+$I3SCon2 = New-HPOVServerProfileConnection @IscsiParams
+
+# Connection 3
+$I3SCon3 = Get-HPOVNetwork -Name "MLAG VLAN 10" -ErrorAction Stop | New-HPOVServerProfileConnection -Name 'Connection 3' `
+    -ConnectionID 3 `
+    -ConnectionType Ethernet
+
+# Connection 4
+$I3SCon4 = Get-HPOVNetwork -Name "MLAG VLAN 10" -ErrorAction Stop | New-HPOVServerProfileConnection -Name 'Connection 4' `
+    -ConnectionID 4 `
+    -ConnectionType Ethernet
+
+$OSDeploymentAttributes = Get-HPOVOSDeploymentPlanAttribute -InputObject $OSDeploymentPlan
+
+# Filter out attributes that are not applicable to DHCP settings
+$OSDeploymentAttributes = $OSDeploymentAttributes | ? name -NotMatch 'dns|gateway|ipaddress|netmask'
+
+# NIC1
+($OSDeploymentAttributes | ? name -eq "NIC1.connectionid").value = 3
+($OSDeploymentAttributes | ? name -eq "NIC1.networkuri").value = $I3SCon3.networkUri
+($OSDeploymentAttributes | ? name -eq "NIC1.constraint").value = 'dhcp'
+($OSDeploymentAttributes | ? name -eq "NIC1.dhcp").value = $true
+
+# NIC2
+($OSDeploymentAttributes | ? name -eq "NIC2.connectionid").value = 4
+($OSDeploymentAttributes | ? name -eq "NIC2.networkuri").value = $I3SCon4.networkUri
+($OSDeploymentAttributes | ? name -eq "NIC2.constraint").value = 'dhcp'
+($OSDeploymentAttributes | ? name -eq "NIC2.dhcp").value = $true
+
+$ParamHash = @{
+    
+    Name                       = $ServerProfileTemplateName;
+    ServerHardwareType         = $SY480cGen9SHT;
+    EnclosureGroup             = $EnclosureGroup;
+    Connections                = $I3SCon1, $I3SCon2, $I3SCon3, $I3SCon4;
+    ManageBoot                 = $true;
+    Firmware                   = $true;
+    BootMode                   = 'UEFI';
+    Baseline                   = $BaselineObject;
+    FirmwareMode               = 'FirmwareAndSoftware';
+    FirmwareActivationMode     = 'Scheduled';
+    OSDeploymentPlan           = $OSDeploymentPlan;
+    OSDeploymentPlanAttributes = $OSDeploymentAttributes
+    
+}            
+
+$I3SSPTResults = New-HPOVServerProfileTemplate @ParamHash | Wait-HPOVTaskComple
+
+</pre>
+Create an Image Streamer enabled Server Profile Template, customizing plan attributes for IPv4 DHCP Address assignment, and online scheduled Firmware Baseline management.
+
+
 
 ### Related Links
 
