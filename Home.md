@@ -14,16 +14,18 @@ Library | Components | Version
 --------|---------------------|-----
 HPE OneView 1.20*|Windows Management Framework (WMF) |     3.0
 HPE OneView 1.20*|.Net Client Framework |     4.0
-HPE OneView 2.00|Windows Management Framework (WMF) |     4.0
-HPE OneView 2.00|.Net Client Framework |     4.6**
+HPE OneView 2.00*|Windows Management Framework (WMF) |     4.0
+HPE OneView 2.00*|.Net Client Framework |     4.6**
 HPE OneView 3.00|Windows Management Framework (WMF) |     4.0
 HPE OneView 3.00|.Net Client Framework |     4.6**
 HPE OneView 3.10|Windows Management Framework (WMF) |     4.0
 HPE OneView 3.10|.Net Client Framework |     4.6**
+HPE OneView 4.00|Windows Management Framework (WMF) |     4.0
+HPE OneView 4.00|.Net Client Framework |     4.6**
 All|[FormatPX](https://github.com/KirkMunro/FormatPx/releases) |v1.1.2.12 or greater***
 All|[SnippetPX](https://github.com/KirkMunro/SnippetPX/releases) |v1.0.2.13 or greater***
 
-__*NOTE:__ The HPOneView 1.20 library is now in maintenance mode, and only critical fixes will be released.
+__*NOTE:__ The HPOneView 1.20 and 3.00 libraries are now in maintenance mode, and only critical fixes will be released.
 
 __**NOTE:__ Windows Server 2008 R2 SP1 will be required to install the 4.6 .Net Client Framework.
 
@@ -41,6 +43,7 @@ HPE OneView POSH Library | Command
 2.00 Library | import-module HPOneView.200
 3.00 Library | import-module HPOneView.300
 3.10 Library | import-module HPOneView.310
+4.00 Library | import-module HPOneView.400
 
 There are 5 primary CMDLETs to interact with the HPE OneView appliance:
 
@@ -54,7 +57,7 @@ There are 5 primary CMDLETs to interact with the HPE OneView appliance:
 The library can be installed in one of two ways:
 
 * Any release, go to the Code then <a href="https://github.com/HewlettPackard/POSH-HPOneView/releases" target="_blank">Releases</a> tab in this repository, and download the current release for the version you wish to download.
-* Starting with the HPE OneView 3.10 library release, it is now published on the PowerShellGallery.  `Install-Module HPOneView.310` or `Save-Module HPOneView.310` can be used for those using PowerShell 4.0 (with the <a href="https://github.com/powerShell/powershellget" target="_blank">PowerShellGet module</a>) or newer
+* Starting with the HPE OneView 3.10 library release, it is now published on the PowerShellGallery.  `Install-Module HPOneView.[310|400]` or `Save-Module HPOneView.[310|4.00]` can be used for those using PowerShell 4.0 (with the <a href="https://github.com/powerShell/powershellget" target="_blank">PowerShellGet module</a>) or newer
 
 ### Silent installation of library (for 2.00 only)
 The installer technology used is provided from InnoSetup.  Included within the `2.00.604.0` release (older installers do not support full silent installation, as the installer will default to `JustMe`), a new directory called Unattended with sample INF files are provided.  The only custom key option supported within the Unattended INF answer file is `Users`.

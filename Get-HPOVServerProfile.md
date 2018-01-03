@@ -1,7 +1,185 @@
 ﻿<a name="top"></a>
+ <h4><a href="#4.00">Library Version 4.00</a></h4>
  <h4><a href="#3.10">Library Version 3.10</a></h4>
  <h4><a href="#3.00">Library Version 3.00</a></h4>
- <h4><a href="#2.00">Library Version 2.00</a></h4>
+ <a name="4.00"></a>
+
+### <u>HPE OneView 4.00 Library</u>
+
+## Get-HPOVServerProfile
+<p>
+Retrieve Server Profile resource(s).
+
+### SYNTAX
+<p>
+<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt;[ [-NonCompliant] &lt;SwitchParameter&gt;][ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.Scope&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfile[ [-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.Scope&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfile[ [-Detailed] &lt;SwitchParameter&gt;] [-Name] &lt;String&gt;[ [-Label] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.Scope&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
+### Detailed Description
+<p>
+This cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
+    
+This will also provide the ability to export Server Profile objects to their own JSON encoded file.  All appliance unique properties (minus the Server Hardware Type, Enclosure Group, and Connection Network assignment) are removed.  Connection layout, assigned addresses, networks, bandwidth, BIOS, Boot Order, Firmware settings will all be retained.  Assigned Address types will change from Virtual to UserDefined in order to retain their assignment.
+
+
+### Parameters
+
+-ApplianceConnection &lt;&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Detailed &lt;&gt;<p>
+Display detailed report list of Server Profiles
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -InputObject &lt;&gt;<p>
+Profile a Server Hardware or Server Profile Template resource, and the associated Server Hardware will be returned.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Label &lt;&gt;<p>
+Specify the label associated with resources.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Name &lt;&gt;<p>
+Aliases [-profile]
+The name of the server profile resource to be returned.  All server profile resources will be returned if omitted.  Supports * wildcard character.
+
+<table><tbody><tr><td>Aliases</td><td>profile</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -NonCompliant &lt;&gt;<p>
+Return collection of Server Profiles that are not compliant with their template.  Will not return Server Profiles that have no Template association.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Scope &lt;&gt;<p>
+Specify the Scope associated with resources.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Unassigned &lt;&gt;<p>
+Optional parameter that can be included with the List switch parameter to only display unassigned Server Profiles.  Can also be combined with the name parameter for Server Profile wildcard name search.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -export &lt;&gt;<p>
+Aliases [-x]
+Switch used to export Server Profile object to JSON encoded file.
+
+<table><tbody><tr><td>Aliases</td><td>x</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -location &lt;&gt;<p>
+Aliases [-save]
+Location where to save the Server Profile
+
+<table><tbody><tr><td>Aliases</td><td>save</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
+
+### Input Types
+
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
+
+### Return Values
+
+_**System.Management.Automation.PSCustomObject**_
+
+ 
+
+
+
+
+
+### Examples
+
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVServerProfile 
+Profile Name   Managing BIOS Managing Firmware Assigned      State
+------------   ------------- ----------------- --------      -----
+Copy of test 2         False             False Unassigned    Normal
+Profile 11              True              True Encl1, bay 11 Normal
+Profile 12             False             False Encl1, bay 12 Normal
+Profile 13             False             False Encl1, bay 13 Normal
+Profile 14             False             False Encl1, bay 14 Normal
+Profile 15             False             False Encl1, bay 15 Normal
+Profile 16             False             False Encl1, bay 16 Normal
+Test 1                 False             False Unassigned    Normal
+test 2                 False             False Encl1, bay 3  Normal
+test 3                 False             False Unassigned    Normal
+</pre>
+Generate a list of all server profiles.
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+$profile = Get-HPOVServerProfile -Name "SA"
+</pre>
+Return the server profile resource with name "SA".
+
+
+ <pre> -------------------------- EXAMPLE 3 --------------------------<p>
+$profiles = Get-HPOVServerProfile -Name profile*
+</pre>
+Return server profile resources that match 'profile*'.
+
+
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
+Get-HPOVServerProfile -name 'test 1' -list
+Profile Name   Managing BIOS Managing Firmware Assigned      State
+------------   ------------- ----------------- --------      -----
+Test 1                 False             False Unassigned    Normal
+</pre>
+Generate a report of a specific server profile.
+
+
+ <pre> -------------------------- EXAMPLE 5 --------------------------<p>
+Get-HPOVServerProfile -unassigned
+Profile Name   Managing BIOS Managing Firmware Assigned      State
+------------   ------------- ----------------- --------      -----
+Copy of test 2         False             False Unassigned    Normal
+Test 1                 False             False Unassigned    Normal
+test 3                 False             False Unassigned    Normal
+</pre>
+Generate a list of all Unassigned server profiles.
+
+
+ <pre> -------------------------- EXAMPLE 6 --------------------------<p>
+Get-HPOVServerProfile -export -location c:\profiles
+</pre>
+Save all Server Profile objects to their own backup file to C:\profiles.
+
+
+ <pre> -------------------------- EXAMPLE 7 --------------------------<p>
+Get-HPOVServerProfile -name Profile1 -export -location c:\profiles
+</pre>
+Save Profile1 Server Profile object to its own backup file in C:\profiles.
+
+
+
+### Related Links
+
+* [New-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
+* [Copy-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVServerProfile)
+* [Update-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
+* [Remove-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
+* [Get-HPOVIloSso](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVIloSso)
+
+
+***
+<div align=right><a href="#Top">Top</a></div>
  <a name="3.10"></a>
 
 ### <u>HPE OneView 3.10 Library</u>
@@ -344,170 +522,6 @@ Save Profile1 Server Profile object to its own backup file in C:\profiles.
 * [Update-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
 * [Remove-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
 * [Get-HPOVIloSso](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVIloSso)
-
-
-***
-<div align=right><a href="#Top">Top</a></div>
- <a name="2.00"></a>
-
-### <u>HPE OneView 2.00 Library</u>
-
-## Get-HPOVServerProfile
-<p>
-Retrieve Server Profile resource(s).
-
-### SYNTAX
-<p>
-<pre><code>Get-HPOVServerProfile [-name] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfile [-name] &lt;String&gt;[ [-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfile [-name] &lt;String&gt;[ [-detailed] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
-
-### Detailed Description
-<p>
-This Cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
-    
-This will also provide the ability to export Server Profile objects to their own JSON encoded file.  All appliance unique properties (minus the Server Hardware Type, Enclosure Group, and Connection Network assignment) are removed.  Connection layout, assigned addresses, networks, bandwidth, BIOS, Boot Order, Firmware settings will all be retained.  Assigned Address types will change from Virtual to UserDefined in order to retain their assignment.
-
-
-### Parameters
-
--ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
-
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>${Global:ConnectedSessions}</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Unassigned &lt;SwitchParameter&gt;<p>
-Optional parameter that can be included with the List switch parameter to only display unassigned Server Profiles.  Can also be combined with the name parameter for Server Profile wildcard name search.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -detailed &lt;SwitchParameter&gt;<p>
-Display detailed report list of Server Profiles
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -export &lt;SwitchParameter&gt;<p>
-Aliases [-x]
-Switch used to export Server Profile object to JSON encoded file.
-
-<table><tbody><tr><td>Aliases</td><td>x</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -location &lt;String&gt;<p>
-Aliases [-save]
-Location where to save the Server Profile
-
-<table><tbody><tr><td>Aliases</td><td>save</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -name &lt;String&gt;<p>
-The name of the server profile resource to be returned.  All server profile resources will be returned if omitted.  Supports * wildcard character.
-
-<table><tbody><tr><td>Aliases</td><td>profile</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- &lt;CommonParameters&gt;
-
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
-
-### Input Types
-
-_**None.  You cannot pipe objects to this Cmdlet.**_
-
- 
-
-
-### Return Values
-
-_**System.Management.Automation.PSCustomObject**_
-
- 
-
-System.Management.Automation.PSCustomObject
-
-
-
-### Examples
-
-<pre> -------------------------- EXAMPLE 1 --------------------------<p>
-PS C:\> $profiles = Get-HPOVServerProfile
-</pre>
-Return all the server profiles managed by the appliance.
-
-
- <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-PS C:\> $profile = Get-HPOVServerProfile "SA"
-</pre>
-Return the server profile resource with name "SA".
-
-
- <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-PS C:\> $profiles = Get-HPOVServerProfile profile*
-</pre>
-Return server profile resources that match 'profile*'.
-
-
- <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -list
-Profile Name   Managing BIOS Managing Firmware Assigned      State
-------------   ------------- ----------------- --------      -----
-Copy of test 2         False             False Unassigned    Normal
-Profile 11              True              True Encl1, bay 11 Normal
-Profile 12             False             False Encl1, bay 12 Normal
-Profile 13             False             False Encl1, bay 13 Normal
-Profile 14             False             False Encl1, bay 14 Normal
-Profile 15             False             False Encl1, bay 15 Normal
-Profile 16             False             False Encl1, bay 16 Normal
-Test 1                 False             False Unassigned    Normal
-test 2                 False             False Encl1, bay 3  Normal
-test 3                 False             False Unassigned    Normal
-    
-</pre>
-Generate a list of all server profiles.
-
-
- <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -name 'test 1' -list
-Profile Name   Managing BIOS Managing Firmware Assigned      State
-------------   ------------- ----------------- --------      -----
-Test 1                 False             False Unassigned    Normal
-    
-</pre>
-Generate a report of a specific server profile.
-
-
- <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -list -unassigned
-Profile Name   Managing BIOS Managing Firmware Assigned      State
-------------   ------------- ----------------- --------      -----
-Copy of test 2         False             False Unassigned    Normal
-Test 1                 False             False Unassigned    Normal
-test 3                 False             False Unassigned    Normal
-    
-</pre>
-Generate a list of all Unassigned server profiles.
-
-
- <pre> -------------------------- EXAMPLE 7 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -export -location c:\profiles
-</pre>
-Save all Server Profile objects to their own backup file to C:\profiles.
-
-
- <pre> -------------------------- EXAMPLE 8 --------------------------<p>
-PS C:\> Get-HPOVServerProfile -name Profile1 -export -location c:\profiles
-</pre>
-Save Profile1 Server Profile object to its own backup file in C:\profiles.
-
-
-
-### Related Links
-
-* [New-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
-* [Update-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
-* [Copy-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVServerProfile)
-* [Remove-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
 
 
 ***

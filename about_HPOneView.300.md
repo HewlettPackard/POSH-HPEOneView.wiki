@@ -4,7 +4,7 @@ TOPIC
 
 COPYRIGHT
 
-    (C) Copyright 2013-2017 Hewlett Packard Enterprise Development LP 
+    (C) Copyright 2013-2018 Hewlett Packard Enterprise Development LP 
 
 LICENSE
 
@@ -70,7 +70,7 @@ SEE ALSO
 
     https://github.com/HewlettPackard/POSH-HPOneView
     http://hpe.com/info/oneviewcommunity
-    Update-Help HPOneview.200
+    Update-Help HPOneview.300
     Help about_Appliance_Connections
     Connect-HPOVmgmt
     Send-HPOVRequest
