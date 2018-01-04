@@ -23,7 +23,7 @@ The source baseline and associated hotfixes must be present within the Baseline 
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.

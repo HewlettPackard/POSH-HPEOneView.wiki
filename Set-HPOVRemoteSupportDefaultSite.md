@@ -21,19 +21,19 @@ Use this Cmdlet to set the default data center site used for Remote Support.  Al
 
 ### Parameters
 
--AddressLine1 &lt;&gt;<p>
+-AddressLine1 &lt;String&gt;<p>
 Aliases [-a1]
 Primary Address line 1.
 
 <table><tbody><tr><td>Aliases</td><td>a1</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -AddressLine2 &lt;&gt;<p>
+ -AddressLine2 &lt;String&gt;<p>
 Aliases [-a2]
 Primary Address line 2.
 
 <table><tbody><tr><td>Aliases</td><td>a2</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -ApplianceConnection &lt;&gt;<p>
+ -ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
@@ -42,28 +42,28 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -City &lt;&gt;<p>
+ -City &lt;String&gt;<p>
 City.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Country &lt;&gt;<p>
+ -Country &lt;String&gt;<p>
 2-letter country code.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -PostalCode &lt;&gt;<p>
+ -PostalCode &lt;String&gt;<p>
 Postal or zip code.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -State &lt;&gt;<p>
+ -State &lt;String&gt;<p>
 Aliases [-Provence]
 State or Provence.
 
 <table><tbody><tr><td>Aliases</td><td>Province</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -TimeZone &lt;&gt;<p>
+ -TimeZone &lt;String&gt;<p>
 Timezone of the data center, in ISO-3166 location format (e.g. US/Central).
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

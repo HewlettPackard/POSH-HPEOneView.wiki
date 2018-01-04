@@ -21,7 +21,7 @@ Retrieves the configuration parameters of the primary network interface on the a
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
@@ -30,7 +30,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Location &lt;&gt;<p>
+ -Location &lt;String&gt;<p>
 Aliases [-ExportFile]
 Directory to where the applinace network configuration will be exported to.
 Exported file name will be "{$ApplianceConnection.Name}_ApplianceNetConf.json".
@@ -124,11 +124,6 @@ Outputs the configuration of the primary network interface of the appliance to t
 * [Remove-HPOVApplianceTrustedCertificate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVApplianceTrustedCertificate)
 * [New-HPOVApplianceCsr](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVApplianceCsr)
 * [Install-HPOVApplianceCertificate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Install-HPOVApplianceCertificate)
-* [Set-HPOVApplianceDateTime
-
-https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceNetworkConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceDateTime
-
-https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceNetworkConfig)
 
 
 ***

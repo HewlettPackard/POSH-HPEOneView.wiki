@@ -26,7 +26,7 @@ Privileges: Infrastructure administrator
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Array&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
@@ -35,27 +35,27 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -CommunityString &lt;&gt;<p>
+ -CommunityString &lt;String&gt;<p>
 SNMPv1 trap community string.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Destination &lt;&gt;<p>
+ -Destination &lt;String&gt;<p>
 IP Address or Hostname of the target SNMP trap reciever.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Port &lt;&gt;<p>
+ -Port &lt;int&gt;<p>
 Specify the alternate SNMP destination port.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>161</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -SnmpV3User &lt;&gt;<p>
+ -SnmpV3User &lt;HPOneView.Appliance.SnmpV3User&gt;<p>
 The defined SNMPv3 user created on the appliance with Get-HPOVSnmpV3User.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Type &lt;&gt;<p>
+ -Type &lt;String&gt;<p>
 SNMP version type.  Allowed values:
 
 	* SNMPv1

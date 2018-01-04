@@ -22,7 +22,7 @@ This cmdlet supports creating Storage Volume Templates, which are then used to p
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
@@ -31,13 +31,13 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Capacity &lt;&gt;<p>
+ -Capacity &lt;Int64&gt;<p>
 Aliases [-size]
 Max volume capacity in GB.  e.g. 20 to specify 20GB.
 
 <table><tbody><tr><td>Aliases</td><td>size</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -DataProtectionLevel &lt;&gt;<p>
+ -DataProtectionLevel &lt;String&gt;<p>
 Specify the StoreVirtual protection level (aka Network RAID) for the volume.  Allowed values are:
 
 	* NetworkRaid0None
@@ -50,17 +50,17 @@ Specify the StoreVirtual protection level (aka Network RAID) for the volume.  Al
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Description &lt;&gt;<p>
+ -Description &lt;String&gt;<p>
 Provide the description for the Storage Volume Template
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -EnableAdaptiveOptimization &lt;&gt;<p>
+ -EnableAdaptiveOptimization &lt;SwitchParameter&gt;<p>
 Whether or not Adaptive Optimization is enabled on the storage volume.  Only supported with StoreVirtual
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Full &lt;&gt;<p>
+ -Full &lt;SwitchParameter&gt;<p>
 NOTE: This parameter is being deprecated for the -ProvisionType parameter. Please update your scripts.
 
 Include this switch to enable Thick volume provisioning.  Omit to specify Thin storage provisioning.
@@ -68,49 +68,49 @@ Default: Thin
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -LockAdaptiveOptimization &lt;&gt;<p>
+ -LockAdaptiveOptimization &lt;SwitchParameter&gt;<p>
 Specify to lock the EnableAdaptiveOptimization value in the template.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -LockCapacity &lt;&gt;<p>
+ -LockCapacity &lt;SwitchParameter&gt;<p>
 Specify to lock the Capacity value in the template.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -LockProtectionLevel &lt;&gt;<p>
+ -LockProtectionLevel &lt;SwitchParameter&gt;<p>
 Specify to lock the DataProtectionLevel value in the template.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -LockProvisionMode &lt;&gt;<p>
+ -LockProvisionMode &lt;SwitchParameter&gt;<p>
 Specify to lock the Provision Mode (Shared or Private) value in the template.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -LockProvisionType &lt;&gt;<p>
+ -LockProvisionType &lt;SwitchParameter&gt;<p>
 Specify to lock the ProvisionType value in the template.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -LockSnapShotStoragePool &lt;&gt;<p>
+ -LockSnapShotStoragePool &lt;SwitchParameter&gt;<p>
 Specify to lock the SnapshotStoragePool value in the template.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -LockStoragePool &lt;&gt;<p>
+ -LockStoragePool &lt;SwitchParameter&gt;<p>
 Specify to lock the StoragePool value in the template.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Name &lt;&gt;<p>
+ -Name &lt;String&gt;<p>
 Aliases [-TemplateName]
 
 Storage Volume Template name
 
 <table><tbody><tr><td>Aliases</td><td>TemplateName</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -ProvisioningType &lt;&gt;<p>
+ -ProvisioningType &lt;String&gt;<p>
 Specify the type of volume to provision.  Allowed values are:
 
 	* Thin
@@ -119,27 +119,27 @@ Specify the type of volume to provision.  Allowed values are:
 
 <table><tbody><tr><td>Aliases</td><td>ProvisionType</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Scope &lt;&gt;<p>
+ -Scope &lt;HPOneView.Appliance.ScopeCollection&gt;<p>
 Filter resources based on provided Scope membership.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Shared &lt;&gt;<p>
+ -Shared &lt;SwitchParameter&gt;<p>
 Include this switch to mark the Storage Volume Template as a Shareable resource for shared volume access.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -SnapshotStoragePool &lt;&gt;<p>
+ -SnapshotStoragePool &lt;Object&gt;<p>
 Specify the Storage Pool (aka CPG) the Storage Volume Template will use for volume snapshot use.  The provided Storage Pool must already be managed by OneView.  If you omit this value, then the StoragePool parameter value will be used.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -StoragePool &lt;&gt;<p>
+ -StoragePool &lt;Object&gt;<p>
 Specify the Storage Pool (aka CPG) the Storage Volume Template will be associated with.  Storage Pool must already be managed by OneView.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -StorageSystem &lt;&gt;<p>
+ -StorageSystem &lt;Object&gt;<p>
 If there are multiple Storage Pool resources with the same name, use this parameter to filter for the correct pool object.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

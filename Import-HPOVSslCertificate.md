@@ -23,7 +23,7 @@ Please note that the Subject Alternate Name (SAN) must match that of the Applian
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Array&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).

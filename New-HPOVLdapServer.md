@@ -21,25 +21,25 @@ A helper cmdlet that will define an LDAP Directory Server object to be used with
 
 ### Parameters
 
--Certificate &lt;&gt;<p>
+-Certificate &lt;Object&gt;<p>
 Aliases [-cert]
 Directory Server SSL Certificate, either location to Base64 Cert or multi-line string value.  If omitted, the CMDLET will attempt to retrieve the Directory Servers Secure LDAP Certiciate.
 
 <table><tbody><tr><td>Aliases</td><td>cert</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Hostname &lt;&gt;<p>
+ -Hostname &lt;String&gt;<p>
 Aliases [-Name]
 Directory server name or IP Address to add.
 
 <table><tbody><tr><td>Aliases</td><td>Name</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -SSLPort &lt;&gt;<p>
+ -SSLPort &lt;Int32&gt;<p>
 Aliases [-port]
 Directory Server's LDAP SSL Port.
 
 <table><tbody><tr><td>Aliases</td><td>port</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>636</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -TrustLeafCertificate &lt;&gt;<p>
+ -TrustLeafCertificate &lt;SwitchParameter&gt;<p>
 Use to specify if the certificate should be explicitly trusted, like a self-signed certificate or where the root or issuing certificate authority has not been added to the appliance trust store.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

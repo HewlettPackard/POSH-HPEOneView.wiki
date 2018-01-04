@@ -23,7 +23,7 @@ This Cmdlet supports an unauthenticated request.  If attempting to get the EULA 
 
 ### Parameters
 
--Appliance &lt;&gt;<p>
+-Appliance &lt;Object&gt;<p>
 The FQDN, IP Address or HPOneView.Appliance.Connection of an HPE OneView appliance must be provided.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

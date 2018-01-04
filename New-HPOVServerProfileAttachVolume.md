@@ -29,7 +29,7 @@ This Cmdlet will assist with creating a Storage Volume object to then attach to 
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
@@ -38,7 +38,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -BootVolume &lt;&gt;<p>
+ -BootVolume &lt;SwitchParameter&gt;<p>
 Aliases [-Bootable]
 
 Use to indicate this volume is a bootable device.  When using this parameter, the Server Profile's FC Connection(s) BootVolumeSource parameter set to 'ManagedVolume'.  
@@ -47,12 +47,12 @@ This parameter is only applicable with Private volumes.
 
 <table><tbody><tr><td>Aliases</td><td>Bootable</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Capacity &lt;&gt;<p>
+ -Capacity &lt;Int64&gt;<p>
 The requested Ephemeral Volume storage capacity in GB.  e.g. 20 to specify 20GB.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -DataProtectionLevel &lt;&gt;<p>
+ -DataProtectionLevel &lt;String&gt;<p>
 Specify the StoreVirtual protection level (aka Network RAID) for the volume.  Allowed values are:
 
 	* NetworkRaid0None
@@ -65,19 +65,19 @@ Specify the StoreVirtual protection level (aka Network RAID) for the volume.  Al
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -EnableAdaptiveOptimization &lt;&gt;<p>
+ -EnableAdaptiveOptimization &lt;Bool&gt;<p>
 Specify if HPE StoreVirtual volume Adaptive Optimization is enabled.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Full &lt;&gt;<p>
+ -Full &lt;SwitchParameter&gt;<p>
 DEPRECATED.  This parameter is replaced by ProvisioningType.
 
 Specify if the Ephemeral Volume provisioning type should be Thick. Default is Thin Volume.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -HostOStype &lt;&gt;<p>
+ -HostOStype &lt;String&gt;<p>
 Aliases [-OS]
 
 Specify the Host OS type, which will set the Host OS value when HP OneView creates the Host object on the Storage System.  This parameter is only necessary if the Server Profile object does not have SAN Management enabled.
@@ -112,28 +112,28 @@ Accepted values:
 
 <table><tbody><tr><td>Aliases</td><td>OS</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -LunID &lt;&gt;<p>
+ -LunID &lt;Int32&gt;<p>
 The Host LUN ID numerical value that will be configured in the Volume export on the Storage System.  Accepted range: 0-254
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -LunIdType &lt;&gt;<p>
+ -LunIdType &lt;String&gt;<p>
 Aliases [-type]
  Specify Auto or Manual for the LUN ID assignment type.  If Manual, use the -LunID parameter and provide a numerical value.
 
 <table><tbody><tr><td>Aliases</td><td>type</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Auto</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Name &lt;&gt;<p>
+ -Name &lt;Object&gt;<p>
 Ephemeral Storage Volume resource name.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Permanent &lt;&gt;<p>
+ -Permanent &lt;SwitchParameter&gt;<p>
 Specify if the Ephemeral Volume should be permanent.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -ProvisioningType &lt;&gt;<p>
+ -ProvisioningType &lt;String&gt;<p>
 Specify the volume provisioning type. Supported values:
 
 	* Thin
@@ -142,43 +142,43 @@ Specify the volume provisioning type. Supported values:
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Thin</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -ServerProfile &lt;&gt;<p>
+ -ServerProfile &lt;Object&gt;<p>
 An existing Server Profile resource object from Get-HPOVServerProfile Cmdlet.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -StoragePool &lt;&gt;<p>
+ -StoragePool &lt;Object&gt;<p>
 The Storage Resource Pool object to provision the Ephemeral Volume from.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -StorageSystem &lt;&gt;<p>
+ -StorageSystem &lt;Object&gt;<p>
 If provided a StoragePool Resource Name, you must provide the StorageSystem name value if there are multiple Storage Pool resources with the same name.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -TargetAddresses &lt;&gt;<p>
+ -TargetAddresses &lt;Array&gt;<p>
 An array of target Port ID(s) or WWN(s).  Example:  @('1:0:1', '1:2:1', '3:1:1', '4:0:0')
 
 <table><tbody><tr><td>Aliases</td><td>wwpns</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -TargetPortAssignment &lt;&gt;<p>
+ -TargetPortAssignment &lt;SwitchParameter&gt;<p>
 Define whether host initiator port(s) should be mapped to target storage ports automatically or manually.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Volume &lt;&gt;<p>
+ -Volume &lt;Array&gt;<p>
 The Volume Name, URI or Object to attach.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -VolumeID &lt;&gt;<p>
+ -VolumeID &lt;Int32&gt;<p>
 Aliases [-id]
 The numeric identifier for this volume.  Does not pertain to exported LUN ID value on array.
 
 <table><tbody><tr><td>Aliases</td><td>id</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>1</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -VolumeTemplate &lt;&gt;<p>
+ -VolumeTemplate &lt;Object&gt;<p>
 For Ephemeral (private) volumes that should be provisioned from Storage Volume Templates.  Provide a valid resource from Get-HPOVStorageVolumeTemplate.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

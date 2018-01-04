@@ -43,7 +43,7 @@ IPv4 Address Subnets do not support Auto Generated, as the RangeType parameter i
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
@@ -54,22 +54,22 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -End &lt;&gt;<p>
+ -End &lt;String&gt;<p>
 The ending address in the range.  Cannot overlap with other address ranges, and should be unique within the datacenter/infrastructure.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -IPv4Subnet &lt;&gt;<p>
+ -IPv4Subnet &lt;Object&gt;<p>
 The IPv4 Subnet that the new IPv4 Range will be assigned to.  Start and End values must be within the Network ID and Subnet value of the IPv4 Address Subnet Pool.
 
 <table><tbody><tr><td>Aliases</td><td>Subnet</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Name &lt;&gt;<p>
+ -Name &lt;String&gt;<p>
 Provide the IPv4Address Pool Range Name.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -PoolType &lt;&gt;<p>
+ -PoolType &lt;String&gt;<p>
 Specify the Pool Type the new Range will be assinged to.  Accepted values are:
 
 	* VMAC
@@ -78,7 +78,7 @@ Specify the Pool Type the new Range will be assinged to.  Accepted values are:
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -RangeType &lt;&gt;<p>
+ -RangeType &lt;String&gt;<p>
 The type of Address Range to create (not applicable for IPv4 Address Pools/Subnets).  Accepted values are:
 
 	* Generated
@@ -86,7 +86,7 @@ The type of Address Range to create (not applicable for IPv4 Address Pools/Subne
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Generated</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Start &lt;&gt;<p>
+ -Start &lt;String&gt;<p>
 The starting address in the range.  Cannot overlap with other address ranges, and should be unique within the datacenter/infrastructure.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

@@ -21,7 +21,7 @@ When establishing multiple Appliance Connections, this Cmdlet will help set one 
 
 ### Parameters
 
--Connection &lt;&gt;<p>
+-Connection &lt;Object&gt;<p>
 Either the HPOneView.Appliance.Connection object, full or partial value of the connection objects Name property.
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

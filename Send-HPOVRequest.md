@@ -23,35 +23,35 @@ The message body can contain valid JSON data, with the correct URI and accepted 
 
 ### Parameters
 
--AddHeader &lt;&gt;<p>
+-AddHeader &lt;Hashtable&gt;<p>
 If additional headers are needed/required than the defaults, include header names and values within a Hashtable.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>5</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Hostname &lt;&gt;<p>
+ -Hostname &lt;Object&gt;<p>
 The destination appliance to process the request.  When specifying a Value, it must match the HostName attribute of a valid HPOneView.Appliance.Connection object within the Global $ConnectedSessions variable.  If no match is found, or no HPOneView.Appliance.Connection objects exist, an error will be thrown.
 
 Default Value: All valid Appliance Connections within $Global:ConnectedSessions
 
 <table><tbody><tr><td>Aliases</td><td>Appliance, ApplianceConnection</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -OverrideContentType &lt;&gt;<p>
+ -OverrideContentType &lt;String&gt;<p>
 Workaround to override ContentType where needed (e.g. PATCH /rest/scopes/{GUID}.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>6</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -body &lt;&gt;<p>
+ -body &lt;Object&gt;<p>
 Body for the request.  Required if the method is POST or PUT.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -count &lt;&gt;<p>
+ -count &lt;Int32&gt;<p>
 For GETs on resource collections, this specifies the number of collection members to return.
 If not specified, all members of the collection are returned from this function.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>4</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -method &lt;&gt;<p>
+ -method &lt;String&gt;<p>
 The request HTTP Method.
 
 	* "GET" (default) to get a resource from the appliance (read)
@@ -62,13 +62,13 @@ The request HTTP Method.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>GET</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -start &lt;&gt;<p>
+ -start &lt;Int32&gt;<p>
 For GETs on resource collections, this specifies the starting index in the collection.
 If not specified, collection members starting from the beginning are returned.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -uri &lt;&gt;<p>
+ -uri &lt;String&gt;<p>
 The uri that identifies the required resource on the appliance.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

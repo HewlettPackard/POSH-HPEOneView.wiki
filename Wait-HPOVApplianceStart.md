@@ -28,7 +28,7 @@ When the appliance successfully starts, this function will return.
 
 ### Parameters
 
--Hostname &lt;&gt;<p>
+-Hostname &lt;String&gt;<p>
 Aliases [-Appliance]
 
 Specify the appliance FQDN or IP Address without a valid connection created by using Connect-HPOVMgmt.

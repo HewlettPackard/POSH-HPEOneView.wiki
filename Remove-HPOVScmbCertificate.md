@@ -22,7 +22,7 @@ Remove the State Change Message Bus (SCMB) and Metric Streaming Message Bug (MSM
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Array&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).

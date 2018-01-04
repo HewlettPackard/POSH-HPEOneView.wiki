@@ -24,7 +24,7 @@ Please know that the UplinkPorts parameter syntax is different between HPE Blade
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
@@ -33,12 +33,12 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Async &lt;&gt;<p>
+ -Async &lt;SwitchParameter&gt;<p>
 Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>false</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -EthMode &lt;&gt;<p>
+ -EthMode &lt;String&gt;<p>
 Aliases [-usEthMode]
 Sets the LACP mode on the uplink ports. Valid for ETHERNET Uplinks only. Accepted Values:
 
@@ -47,13 +47,13 @@ Sets the LACP mode on the uplink ports. Valid for ETHERNET Uplinks only. Accepte
 
 <table><tbody><tr><td>Aliases</td><td>usEthMode</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Auto</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -InputObject &lt;&gt;<p>
+ -InputObject &lt;Object&gt;<p>
 Aliases [-li, -lig]
 Either a Logical Interconnect Group (Get-HPOVLogicalInterconnectGroup) or Logical Interconnect (Get-HPOVLogicalInterconnect) resource object.
 
 <table><tbody><tr><td>Aliases</td><td>li, lig, ligName, Resource</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -LacpTimer &lt;&gt;<p>
+ -LacpTimer &lt;String&gt;<p>
 Set the LACP Timer value, which sets the lacpdu frequecy to the LACP peer.  Accepted values:
 
 	* Long 
@@ -61,32 +61,32 @@ Set the LACP Timer value, which sets the lacpdu frequecy to the LACP peer.  Acce
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Short</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Name &lt;&gt;<p>
+ -Name &lt;String&gt;<p>
 Aliases [-usName]
 Logical Uplink set Name
 
 <table><tbody><tr><td>Aliases</td><td>usName</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -NativeEthNetwork &lt;&gt;<p>
+ -NativeEthNetwork &lt;Object&gt;<p>
 Aliases [-usNativeEthNetwork, -Native, -PVID]
 The valid name of the Native Ethernet Network that is a member of the usNetworks parameter.
 
 <table><tbody><tr><td>Aliases</td><td>usNativeEthNetwork, Native, PVID</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Networks &lt;&gt;<p>
+ -Networks &lt;Array&gt;<p>
 Aliases [-usNetworks]
 Array of Ethernet Network Names
 
 <table><tbody><tr><td>Aliases</td><td>usNetworks</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -PrimaryPort &lt;&gt;<p>
+ -PrimaryPort &lt;String&gt;<p>
 Specify the Primary Uplink Port when EthMode is set to Failover.  Parameter is not valid when EthMode parameter is set to Auto.
 
 Example: 'Bay1:X1'
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Type &lt;&gt;<p>
+ -Type &lt;String&gt;<p>
 Aliases [-usType]
 Uplink set Type.  Accepted values are 
 
@@ -100,7 +100,7 @@ ImageStreamer is only supported with Synergy infrastructure.  When assigning an 
 
 <table><tbody><tr><td>Aliases</td><td>usType</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -UplinkPorts &lt;&gt;<p>
+ -UplinkPorts &lt;Array&gt;<p>
 Aliases [-usUplinkPorts]
 Array of uplink ports with "BAYID:FacePlatePortID".  When configuring a Synergy infrastructure, the Uplink Port format needs to be "EnclosureID:BayID:FacePlatePortID".
 
@@ -113,7 +113,7 @@ Synergy VC FC Sub-Interface e.g. "Bay2:Q1.1","Bay2:Q2.1" or "Bay5:Q1.2","Bay5:Q2
 
 <table><tbody><tr><td>Aliases</td><td>usUplinkPorts</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -fcUplinkSpeed &lt;&gt;<p>
+ -fcUplinkSpeed &lt;String&gt;<p>
 Specify the Fibre Channel Uplink Port speed.  Accepted values:
 
 	* Auto (Default)

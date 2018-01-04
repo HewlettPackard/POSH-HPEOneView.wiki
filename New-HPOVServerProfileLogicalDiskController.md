@@ -22,7 +22,7 @@ This helper CMDLET will create a Logical Disk controller object to then be assig
 
 ### Parameters
 
--ControllerID &lt;&gt;<p>
+-ControllerID &lt;Object&gt;<p>
 Specify the Controller ID location.  Supported options for this parameter are
 	 * Embedded
 	 * Mezz 1
@@ -32,22 +32,22 @@ Please note that Mezz 1, Mezz 2 and Mezz 3 are only supported with HPE Synergy C
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Embedded</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -ImportExistingConfiguration &lt;&gt;<p>
+ -ImportExistingConfiguration &lt;SwitchParameter&gt;<p>
 Specify to import any found Logical Disk configuration and add to the Server Profile as the Logical Disk policy.  This option is not available for Server Profile Templates.  Not supported when ControllerID is 'Mezz 1', 'Mezz 2', or 'Mezz 3'.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Initialize &lt;&gt;<p>
+ -Initialize &lt;SwitchParameter&gt;<p>
 Use this parameter to re-initialize the controller.  This will wipe any existing logical disk configured for the controller and deploy the new policy defined.  Not supported when ControllerID is 'Mezz 1', 'Mezz 2', or 'Mezz 3'.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -LogicalDisk &lt;&gt;<p>
+ -LogicalDisk &lt;Object&gt;<p>
 A collection of Logical Disk objects from the New-HPOVServerProfileLogicalDisk Cmdlet.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Mode &lt;&gt;<p>
+ -Mode &lt;String&gt;<p>
 The mode to configure the Smart Array Controller as.  Accepted values are:
 
 	* HBA

@@ -22,17 +22,17 @@ This helper Cmdlet provides the capability to create a new SNMP Trap Destination
 
 ### Parameters
 
--Community &lt;&gt;<p>
+-Community &lt;String&gt;<p>
 The SNMP Trap Community String to set.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>public</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Destination &lt;&gt;<p>
+ -Destination &lt;String&gt;<p>
 The SNMP destination IP Address or FQDN.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -EnetTrapCategories &lt;&gt;<p>
+ -EnetTrapCategories &lt;Array&gt;<p>
 A collection [System.Collections.ArrayList ] of SNMP Trap Severities to generate Traps for.  Allowed values:
 
 	* Other
@@ -41,12 +41,12 @@ A collection [System.Collections.ArrayList ] of SNMP Trap Severities to generate
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -EngineID &lt;&gt;<p>
+ -EngineID &lt;String&gt;<p>
 The EngineId of remote SNMPv3 user.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -FCTrapCategories &lt;&gt;<p>
+ -FCTrapCategories &lt;Array&gt;<p>
 A collection [System.Collections.ArrayList ] of SNMP Trap Severities to generate Traps for.  Allowed values:
 
 	* Other
@@ -54,7 +54,7 @@ A collection [System.Collections.ArrayList ] of SNMP Trap Severities to generate
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -NotificationType &lt;&gt;<p>
+ -NotificationType &lt;String&gt;<p>
 Indicates whether the trap should be inform message or not.  Allowed values:
 
 	* Inform
@@ -62,12 +62,12 @@ Indicates whether the trap should be inform message or not.  Allowed values:
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Trap</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Port &lt;&gt;<p>
+ -Port &lt;Int&gt;<p>
 Provide the alternate SNMP trap reciever port.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -SnmpFormat &lt;&gt;<p>
+ -SnmpFormat &lt;String&gt;<p>
 SNMP Format type.  Allowed values:
 
 	* SNMPv1
@@ -75,12 +75,12 @@ SNMP Format type.  Allowed values:
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>SNMPv1</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -SnmpV3User &lt;&gt;<p>
+ -SnmpV3User &lt;HPOneView.Appliance.SnmpV3User&gt;<p>
 A valid SNMPv3 user from New-HPOVSnmpV3User.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -TrapSeverities &lt;&gt;<p>
+ -TrapSeverities &lt;Array&gt;<p>
 A collection [System.Collections.ArrayList ] of SNMP Trap Severities to generate Traps for.  Allowed values:
 
 	* Critical
@@ -93,7 +93,7 @@ A collection [System.Collections.ArrayList ] of SNMP Trap Severities to generate
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -VCMTrapCategories &lt;&gt;<p>
+ -VCMTrapCategories &lt;Array&gt;<p>
 A collection [System.Collections.ArrayList ] of VCM Trap Categories.  Allowed values:
 
 	* Legacy

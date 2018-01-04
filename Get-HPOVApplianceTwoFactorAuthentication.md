@@ -23,7 +23,7 @@ Use this Cmdlet to get two factor authentication state of the connected applianc
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Array&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
@@ -46,11 +46,11 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 
 ### Return Values
 
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Appliance.Security.TwoFactorAuthConfiguration**_
 
  
 
-Appliance global security settings.
+Appliance two-factor security settings.
 
 
 

@@ -21,7 +21,7 @@ Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
@@ -30,7 +30,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Pool &lt;&gt;<p>
+ -Pool &lt;Array&gt;<p>
 Aliases: [PoolName, spName, CPG]
 An array containing the name(s) of the specific storage pool resource(s) to be added during storage system import.
 
@@ -38,7 +38,7 @@ Example: $pools = "cpg1","cpg2"
 
 <table><tbody><tr><td>Aliases</td><td>PoolName, spName, cpg</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -StorageSystem &lt;&gt;<p>
+ -StorageSystem &lt;Object&gt;<p>
 Aliases: [Hostname, Name]
 The Storage System object, or Name.
 

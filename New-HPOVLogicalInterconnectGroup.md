@@ -23,7 +23,7 @@ This cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
@@ -32,12 +32,12 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Async &lt;&gt;<p>
+ -Async &lt;SwitchParameter&gt;<p>
 Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Bays &lt;&gt;<p>
+ -Bays &lt;Hashtable&gt;<p>
 HPE BladeSystem C7000 Support - A [System.Collections.Hashtable] object of each Interconnect Bay.  Accepted values are:
 
 	* FlexFabric - HP VC FlexFabric 10Gb/24-Port Module
@@ -64,35 +64,35 @@ Note: When configuring Synergy SAS Connection Module, no other device bays can b
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -EnableEnhancedLLDPTLV &lt;&gt;<p>
+ -EnableEnhancedLLDPTLV &lt;Boolean&gt;<p>
 When enabled, the enclosure name and serial number are encapsulated in the Chassis ID TLV LLDPDU transmitted by interconnect uplink ports.
 
 This parameter is only available for 2.00.07 or newer appliances.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -EnableFastMacCacheFailover &lt;&gt;<p>
+ -EnableFastMacCacheFailover &lt;Boolean&gt;<p>
 When an uplink that was in standby mode becomes active, it can take several minutes for external Ethernet interconnects to recognize that the server blades can now be reached on this newly active connection.  Enabling Fast MAC Cache Failover causes Ethernet packets to be transmitted on the newly active connection, which enables the external Ethernet interconnects to identify the new connection (and update their MAC caches).  The transmission sequence is repeated a few times at the MAC refresh interval and completes in about 1 minute.
 
 Default value:  Enabled
 
 <table><tbody><tr><td>Aliases</td><td>FastMAC</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>True</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -EnableIgmpSnooping &lt;&gt;<p>
+ -EnableIgmpSnooping &lt;Boolean&gt;<p>
 The IGMP snooping feature allows interconnects to monitor the IGMP IP multicast membership activities and configure hardware Layer 2 switching behavior of multicast traffic to optimize network resource usage. Currently, only IGMP v1 and v2 (RFC 2236) are supported.
 		
 Default value: Disabled
 
 <table><tbody><tr><td>Aliases</td><td>IGMPSnoop</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -EnableLLDPTagging &lt;&gt;<p>
+ -EnableLLDPTagging &lt;Boolean&gt;<p>
 When enabled, tagged LLDP frames are transmitted over downlink ports to server hardware. The management IP address of the interconnect in the lowest numbered bay location in the logical interconnect will be advertised as the LLDP management address TLV.
 
 This parameter is only available for 2.00.07 or newer appliances.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -EnableNetworkLoopProtection &lt;&gt;<p>
+ -EnableNetworkLoopProtection &lt;Boolean&gt;<p>
 Aliases [-LoopProtect]
 Enables or disables network loop protection.
 
@@ -114,7 +114,7 @@ Default value: Enabled
 
 <table><tbody><tr><td>Aliases</td><td>LoopProtect</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>True</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -EnablePauseFloodProtection &lt;&gt;<p>
+ -EnablePauseFloodProtection &lt;Boolean&gt;<p>
 Aliases [-PauseProtect]
 Enables or disables pause flood protection.
 
@@ -136,7 +136,7 @@ Default value: Enabled
 
 <table><tbody><tr><td>Aliases</td><td>PauseProtect</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>True</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -FabricModuleType &lt;&gt;<p>
+ -FabricModuleType &lt;String&gt;<p>
 Specify the Synergy Fabric Module type the Logical Interconnect Group will be modeled for.  Allowed value:
 
 	*  SEVC40F8 - Virtual Connect SE 40Gb F8 Module for Synergy
@@ -145,7 +145,7 @@ Specify the Synergy Fabric Module type the Logical Interconnect Group will be mo
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -FabricRedundancy &lt;&gt;<p>
+ -FabricRedundancy &lt;String&gt;<p>
 Define the expected Synergy Fabric Interconnect Redundancy type.  Allowed value:
 
 	* HighlyAvailable
@@ -155,12 +155,12 @@ Define the expected Synergy Fabric Interconnect Redundancy type.  Allowed value:
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Redundant</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -FrameCount &lt;&gt;<p>
+ -FrameCount &lt;Int32&gt;<p>
 The number of Synergy Frames to participate in the Logical Stack.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -IgmpIdleTimeoutInterval &lt;&gt;<p>
+ -IgmpIdleTimeoutInterval &lt;Int32&gt;<p>
 The Group Membership Interval value, as specified by the IGMP v2 specification (RFC 2236).
 For optimum network resource usage, set the timeout interval to match your network's multicast router settings.
 		
@@ -170,12 +170,12 @@ Required: Yes, if IGMP snooping is enabled
 
 <table><tbody><tr><td>Aliases</td><td>IGMPIdle</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>260</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Import &lt;&gt;<p>
+ -Import &lt;Object&gt;<p>
 Specify JSON source file to create Logical Interconnect Group.
 
 <table><tbody><tr><td>Aliases</td><td>i</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -InterconnectBaySet &lt;&gt;<p>
+ -InterconnectBaySet &lt;Int32&gt;<p>
 Which Synergy Interconnect Bay Set ID will the interconnects be populated in.  Allowed value:
 
 	* 1 - Interconnect Bay set 1 & 4
@@ -184,12 +184,12 @@ Which Synergy Interconnect Bay Set ID will the interconnects be populated in.  A
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -InternalNetworks &lt;&gt;<p>
+ -InternalNetworks &lt;Array&gt;<p>
 An Array collection of Networks that will be marked as Internal only.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -MacRefreshInterval &lt;&gt;<p>
+ -MacRefreshInterval &lt;Int32&gt;<p>
 The time interval at which MAC caches are refreshed
 		
 Data type:  Numeric; unit of measure is seconds
@@ -197,40 +197,40 @@ Default value: 5
 
 <table><tbody><tr><td>Aliases</td><td>FastMACRefresh</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>5</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Name &lt;&gt;<p>
+ -Name &lt;String&gt;<p>
 Aliases [-LIGName]
 
 The Logical Interconnect Group Name
 
 <table><tbody><tr><td>Aliases</td><td>ligname</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -QosConfiguration &lt;&gt;<p>
+ -QosConfiguration &lt;Object&gt;<p>
 Aliases [-qos, -QosConfig]
 A collection of QOS configurations that are created using the New-HPOVQosConfig helper CMDLET.
 
 <table><tbody><tr><td>Aliases</td><td>qos, QosConfig</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -SNMP &lt;&gt;<p>
+ -SNMP &lt;Object&gt;<p>
 SNMP Settings to define SNMP configruation.  Use New-HPOVSnmpConfiguration and New-HPOVSnmpTrapDestination Cmdlets to create the necessary SNMP Configuration object.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Scope &lt;&gt;<p>
+ -Scope &lt;HPOneView.Appliance.ScopeCollection&gt;<p>
 Filter resources based on provided Scope membership.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -SnmpV1 &lt;&gt;<p>
+ -SnmpV1 &lt;SwitchParameter&gt;<p>
 Specify the SNMP version type is SNMPv1.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -SnmpV3 &lt;&gt;<p>
+ -SnmpV3 &lt;SwitchParameter&gt;<p>
 Specify the SNMP version type is SNMPv3.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -SnmpV3User &lt;&gt;<p>
+ -SnmpV3User &lt;HPOneView.Appliance.SnmpV3User&gt;<p>
 Provide the SNMPv3 user object from New-HPOVSnmpV3User.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

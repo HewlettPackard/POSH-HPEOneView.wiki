@@ -21,7 +21,7 @@ HPE Synergy Image Streamer allows administrators to rapidly provision stateless 
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).

@@ -22,7 +22,7 @@ This helper CMDLET provides the capability to create a new Logical Interconnect 
 
 ### Parameters
 
--ConfigType &lt;&gt;<p>
+-ConfigType &lt;String&gt;<p>
 The QOS Configuration Type.  Allowed values are:
 
 	* Passthrough (Default) - All ingress packets are not classified at egress. FCoE packets having a separate PG (Priority Group) are processed at ingress. There are no traffic classes, maps, or rules applied. Passthrough mode is equivalent to no QoS (QoS disabled).
@@ -31,7 +31,7 @@ The QOS Configuration Type.  Allowed values are:
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Passthrough</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -DownlinkClassificationType &lt;&gt;<p>
+ -DownlinkClassificationType &lt;String&gt;<p>
 Configure the Downlink QOS Marking classification type.
 
 	* DOT1P
@@ -40,12 +40,12 @@ Configure the Downlink QOS Marking classification type.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>DOT1P_AND_DSCP</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -TrafficClassifiers &lt;&gt;<p>
+ -TrafficClassifiers &lt;ArrayList&gt;<p>
 A collection of traffic classes created using the New-HPOVQosTrafficClass.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -UplinkClassificationType &lt;&gt;<p>
+ -UplinkClassificationType &lt;String&gt;<p>
 Configure the Uplink QOS Marking classification type.
 
 	* DOT1P (Default)

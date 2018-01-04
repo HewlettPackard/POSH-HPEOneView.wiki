@@ -21,7 +21,7 @@ This cmdlet provides the ability to update the current user account password.  O
 
 ### Parameters
 
--ApplianceConnection &lt;&gt;<p>
+-ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 	
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
@@ -30,14 +30,14 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Current &lt;&gt;<p>
+ -Current &lt;String&gt;<p>
 Aliases [-CurrentPassword]
 
 The current password of the user account. If omitted, the cmdlet will prompt for the users password as a secure string.
 
 <table><tbody><tr><td>Aliases</td><td>CurrentPassword</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -New &lt;&gt;<p>
+ -New &lt;String&gt;<p>
 Aliases [-NewPassword]
 
 The new password to be set for the user account. If omitted, the cmdlet will prompt for the users password as a secure string.

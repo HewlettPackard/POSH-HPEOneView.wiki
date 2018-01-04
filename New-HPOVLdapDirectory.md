@@ -22,12 +22,12 @@ This cmdlet will create a new Directory for appliance authentication.  HPE OneVi
 
 ### Parameters
 
--AD &lt;&gt;<p>
+-AD &lt;SwitchParameter&gt;<p>
 Using Active Directory, which sets the authProtocol to AD and userNameField to CN
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -ApplianceConnection &lt;&gt;<p>
+ -ApplianceConnection &lt;Object&gt;<p>
 Aliases [-Appliance]
 
 Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
@@ -36,43 +36,43 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -BaseDN &lt;&gt;<p>
+ -BaseDN &lt;String&gt;<p>
 Aliases [-Root, -RootDN]
 
 Directory Base DN (E.g. dc=domian,dc=local)
 
 <table><tbody><tr><td>Aliases</td><td>root, rootdn</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Credential &lt;&gt;<p>
+ -Credential &lt;PSCredential&gt;<p>
 Use this parameter if you want to provide a PSCredential object instead.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Name &lt;&gt;<p>
+ -Name &lt;String&gt;<p>
 Directory name to add.  Does not need to match LDAP/AD Directory Name, but should.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -OpenLDAP &lt;&gt;<p>
+ -OpenLDAP &lt;SwitchParameter&gt;<p>
 Aliases [-LDAP]
 
 Using LDAP (i.e. OpenLDAP), which sets the authProtocol to LDAP and userNameField to UID
 
 <table><tbody><tr><td>Aliases</td><td>LDAP</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -OrganizationalUnits &lt;&gt;<p>
+ -OrganizationalUnits &lt;Array&gt;<p>
 OpenLDAP OU's to begin search for Directory Group and User Account authentication.
 E.g. ou=admins,ou=contoso
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Password &lt;&gt;<p>
+ -Password &lt;SecureString&gt;<p>
 Aliases [-p, -pass]
 Directory Username password.
 
 <table><tbody><tr><td>Aliases</td><td>p, pass</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Servers &lt;&gt;<p>
+ -Servers &lt;Array&gt;<p>
 Array of Directory Servers and their settings.  Must include the following:
 
 	* Server Name (FQDN or IP)
@@ -81,12 +81,12 @@ Array of Directory Servers and their settings.  Must include the following:
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -ServiceAccount &lt;&gt;<p>
+ -ServiceAccount &lt;SwitchParameter&gt;<p>
 Use to indicate the provided credential is a Service Account.  Required for when configuring an Active Directory auth directory for two-factor authentication.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Username &lt;&gt;<p>
+ -Username &lt;String&gt;<p>
 Aliases [-u, -user]
 Directory Username to authenticate with.
 

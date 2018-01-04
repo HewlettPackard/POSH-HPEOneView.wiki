@@ -21,7 +21,7 @@ This Cmdlet is deprecated.  Please use Get-HPOVCommandTrace.
 
 ### Parameters
 
--Location &lt;&gt;<p>
+-Location &lt;String&gt;<p>
 Location where to store the log file.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

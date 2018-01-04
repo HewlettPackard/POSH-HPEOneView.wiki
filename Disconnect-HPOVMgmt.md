@@ -21,7 +21,7 @@ This cmdlet disconnects the specified or all HPE OneView appliance session(s).
 
 ### Parameters
 
--Hostname &lt;&gt;<p>
+-Hostname &lt;Object&gt;<p>
 The destination appliance to process the request.  When specifying a Value, either the Name or ConnectionID attribute of a valid HPOneView.Appliance.Connection object, or a valid HPOneView.Appliance.Connection object within the Global $ConnectedSessions variable.  If no match is found, or no HPOneView.Appliance.Connection objects exist, an error will be thrown.
 
 Default Value: All valid Appliance Connections within $Global:ConnectedSessions

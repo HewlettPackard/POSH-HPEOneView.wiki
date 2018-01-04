@@ -21,22 +21,22 @@ This helper Cmdlet provides the capability to create a new SNMP Configuration ob
 
 ### Parameters
 
--AccessList &lt;&gt;<p>
+-AccessList &lt;Array&gt;<p>
 A collection [System.Collections.ArrayList ] of IP Addresses or Subnets.  You must include the Subnet Mask Bit value.  E.g. 10.44.120.9/32 or 172.20.148.0/22
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Contact &lt;&gt;<p>
+ -Contact &lt;String&gt;<p>
 SNMP Contact Name.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -ReadCommunity &lt;&gt;<p>
+ -ReadCommunity &lt;String&gt;<p>
 The SNMP Read Community String to set.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -TrapDestinations &lt;&gt;<p>
+ -TrapDestinations &lt;Array&gt;<p>
 A collection [System.Collections.ArrayList ] of SNMMP Trap Destinations.  Use New-HPOVTrapDestination Cmdlet to create the object.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

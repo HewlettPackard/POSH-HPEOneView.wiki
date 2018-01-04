@@ -23,24 +23,24 @@ Only non-FCoE Traffic Classifiers are allowed to be created.  When creating the 
 
 ### Parameters
 
--BandwidthShare &lt;&gt;<p>
+-BandwidthShare &lt;String&gt;<p>
 Minimum guaranteed bandwidth for the traffic class.  The % share and the max share for a real time class must be equal and not exceed 50%.
 	 
 Value between 1 and 100
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -EgressDot1pValue &lt;&gt;<p>
+ -EgressDot1pValue &lt;Int32&gt;<p>
 Specifies the dot1p priority value to remark for the egressing packets. This provides flexibility to control priority treatment for packets at the next hops based on the remarked dot1p value.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Enabled &lt;&gt;<p>
+ -Enabled &lt;SwitchParameter&gt;<p>
 Specify to Enable the traffic class. By default, the class is disabled, even though it is defined.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -IngressDot1pClassMapping &lt;&gt;<p>
+ -IngressDot1pClassMapping &lt;Array&gt;<p>
 Specify an array of ingress Dot1p values, and to which traffic class it is currently mapped.  Allowed values:
 
 	* 0
@@ -55,7 +55,7 @@ Specify an array of ingress Dot1p values, and to which traffic class it is curre
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -IngressDscpClassMapping &lt;&gt;<p>
+ -IngressDscpClassMapping &lt;Array&gt;<p>
 Specify an array of DSCP class mappings, per RFC 2475.  Allowed values:
 
 	* DSCP 0, CS0
@@ -82,20 +82,20 @@ Specify an array of DSCP class mappings, per RFC 2475.  Allowed values:
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -MaxBandwidth &lt;&gt;<p>
+ -MaxBandwidth &lt;Int32&gt;<p>
 Maximum share the traffic class can use when other traffic classes are not using their guaranteed share.  The max share and the % share for a real time class must be equal and not exceed 50%. For other classes, the max share is greater than or equal to the % share.
  
 Value between 1 and 100
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Name &lt;&gt;<p>
+ -Name &lt;String&gt;<p>
 Aliases [-ClassName]
 Name of the QoS Classifier.  Value cannot be 'FCoE lossless'.  If value is 'Best effort', only the MaxBandwidth Parameter is allowed to be modified.
 
 <table><tbody><tr><td>Aliases</td><td>ClassName</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -RealTime &lt;&gt;<p>
+ -RealTime &lt;SwitchParameter&gt;<p>
 Specifies whether the traffic class is real time. Only 1 traffic class can be real time. Enabling real time for this class removes the real time flag for other classes.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
