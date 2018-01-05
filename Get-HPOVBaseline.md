@@ -12,9 +12,9 @@ Retrieve available SPP Baseline information.
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVBaseline[ [-File] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVBaseline[ [-SppName] &lt;String&gt;][ [-Version] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVBaseline[ [-HotfixesOnly] &lt;SwitchParameter&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVBaseline[ [-File] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVBaseline[ [-SppName] &lt;String&gt;][ [-Version] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVBaseline[ [-HotfixesOnly] &lt;SwitchParameter&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -48,10 +48,15 @@ Display only the available Hotfixes present with in the repository.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Scope &lt;HPOneView.Appliance.ScopeCollection&gt;<p>
-Filter resources based on provided Scope membership.
+ -Scope &lt;Object&gt;<p>
+Filter resources based on provided Scope membership.  By default, all resources for the accounts Active Permissions will be displayed.  Allowed values:
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+	* AllResources
+	* AllResourcesInScope
+	* HPOneView.Appliance.ScopeCollection
+	* HPOneView.Appliance.ConnectionPermission
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>AllResourcesInScope</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SppName &lt;String&gt;<p>
 The SPP/Baseline Name.

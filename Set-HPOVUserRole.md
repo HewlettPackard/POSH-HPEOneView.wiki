@@ -8,7 +8,7 @@
 
 ## Set-HPOVUserRole
 <p>
-Assign or change roles for an existing user.
+(Deprecated) Assign or change roles for an existing user.
 
 ### SYNTAX
 <p>
@@ -16,7 +16,7 @@ Assign or change roles for an existing user.
 
 ### Detailed Description
 <p>
-Changes current roles of a user with a given set of roles. It is not possible to modify roles of the built-in administrator, or your own user account.
+This CMDLET is now deprecated. Please use the Set-HPOVUser CMDLET to modify user accounts and associated roles/permissions
 
 
 ### Parameters

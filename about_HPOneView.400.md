@@ -78,9 +78,10 @@ SEE ALSO
     http://hpe.com/info/oneviewcommunity
     Update-Help HPOneview.400
     Get-Help about_Appliance_Connections
+    Get-Help about_Appliance_Connection_Permissions
     Get-Help about_Two_Factor_Authentication
-    Connect-HPOVmgmt
-    Send-HPOVRequest
+    Get-Help Connect-HPOVmgmt
+    Get-Help Send-HPOVRequest
     [install_dir]\Samples
 
 ```

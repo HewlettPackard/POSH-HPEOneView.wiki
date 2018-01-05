@@ -12,9 +12,9 @@ Retrieve Server Profile resource(s).
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt;[ [-NonCompliant] &lt;SwitchParameter&gt;][ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.Scope&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfile[ [-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.Scope&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfile[ [-Detailed] &lt;SwitchParameter&gt;] [-Name] &lt;String&gt;[ [-Label] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.Scope&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt;[ [-NonCompliant] &lt;SwitchParameter&gt;][ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfile[ [-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfile[ [-Detailed] &lt;SwitchParameter&gt;] [-Name] &lt;String&gt;[ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -60,10 +60,15 @@ Return collection of Server Profiles that are not compliant with their template.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Scope &lt;HPOneView.Appliance.Scope&gt;<p>
-Specify the Scope associated with resources.
+ -Scope &lt;Object&gt;<p>
+Filter resources based on provided Scope membership.  By default, all resources for the accounts Active Permissions will be displayed.  Allowed values:
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+	* AllResources
+	* AllResourcesInScope
+	* HPOneView.Appliance.ScopeCollection
+	* HPOneView.Appliance.ConnectionPermission
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>AllResourcesInScope</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Unassigned &lt;SwitchParameter&gt;<p>
 Optional parameter that can be included with the List switch parameter to only display unassigned Server Profiles.  Can also be combined with the name parameter for Server Profile wildcard name search.

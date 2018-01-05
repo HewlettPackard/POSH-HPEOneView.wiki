@@ -9,6 +9,7 @@
   * [about_HPOneView.310](https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_HPOneView.310)
   * [about_HPOneView.400](https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_HPOneView.400)
   * [about_Appliance_Connections](https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_Appliance_Connections)
+  * [about_Appliance_Connection_Permissions](https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_Appliance_Connection_Permissions)
   * [about_Two_Factor_Authentication](https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_Two_Factor_Authentication)
   * [Add-HPOVApplianceTrustedCertificate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVApplianceTrustedCertificate)
   * [Add-HPOVBaseline](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVBaseline)

@@ -12,7 +12,7 @@ Retrieve Storage Pool resource(s).
 
 ### SYNTAX
 <p>
-<pre><code>Get-HPOVStoragePool[ [-Name] &lt;String&gt;][ [-StorageSystem] &lt;Object&gt;][ [-Label] &lt;Object&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-Managed] &lt;SwitchParameter&gt;][ [-Unmanaged] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStoragePool[ [-Name] &lt;String&gt;][ [-StorageSystem] &lt;Object&gt;][ [-Label] &lt;Object&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-Managed] &lt;SwitchParameter&gt;][ [-Unmanaged] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -47,10 +47,15 @@ The name of the specific storage pool resource to be returned.  All storage pool
 
 <table><tbody><tr><td>Aliases</td><td>pool, PoolName</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Scope &lt;HPOneView.Appliance.ScopeCollection&gt;<p>
-Filter resources based on provided Scope membership.
+ -Scope &lt;Object&gt;<p>
+Filter resources based on provided Scope membership.  By default, all resources for the accounts Active Permissions will be displayed.  Allowed values:
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+	* AllResources
+	* AllResourcesInScope
+	* HPOneView.Appliance.ScopeCollection
+	* HPOneView.Appliance.ConnectionPermission
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>AllResourcesInScope</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -StorageSystem &lt;Object&gt;<p>
 The name or Storage System object of the specific storage system to return storage pool resource from.  Can be combined with the PoolName parameter to single out a specific storage pool in a specific storage system.
@@ -70,7 +75,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**HPOneView.Storage.System**_
 
- Managed Storage System
+ Managed Storage System from Get-HPOVStorageSystem.
 
 
 
