@@ -5,8 +5,7 @@ TOPIC
 
 SHORT DESCRIPTION
 
-    Explains how HPE OneView 4.00 and newer session permissions
-    can be changed.
+    Explains how HPE OneView 4.00 and newer session permissions can be changed.
 	
 LONG DESCRIPTION
 
@@ -27,8 +26,8 @@ LONG DESCRIPTION
     successful login, the session grants the user all permissions assigned by the 
     Infrastructure Administrator or Scope Administrator. These permissions are called
     [HPOneView.Appliance.ConnectionPermission].  Each permission provided by the appliance are
-    stored within the [HPOneView.Appliance.Connection] AcivePermissions property.  The State 
-    property indicates if the permission is Active.
+    stored within the [HPOneView.Appliance.Connection] AcivePermissions property.  The Active 
+    property indicates if the permission is active.
     
     A user granted multiple permissions can disable certain permissions. When operating with
     reduced permissions, the user is only allowed to perform actions authorized for the selected
@@ -43,13 +42,14 @@ CHANGING ACTIVE PERMISSIONS
     a less priviledge mode at anytime.  The Push-HPOVAppliancePermission Cmdlet will accept a 
     single or collection of [HPOneView.Appliance.ConnectionPermission] objects.  A new SessionID
     token will be stored within the ApplianceConnection, and the ConnectionPermissions within 
-    the ActivePermissions property that were not provided will have their State set to "false".
+    the ActivePermissions property that were not provided will have the Active property set to 
+    "false".
 
     For example, to change the active permissions to the assigned "Network administrator" role:
 
     PS C:\> # Show current SessionID
     PS C:\> $ConnectedSessions[0].SessionID
-    MzA3MzkzNDY4Mjc3tG-DBtvzHwq51sBgYkzk-7Uw1eT17BbJ
+    MzA3MzkzNDY4Mjc3tG-DBtvzHwq51sBGY1zk-7Uw1eT17BbJ
     PS C:\> Connect-HPOVMgmt hpov1.domain.com administrator MyPassw0rd
     PS C:\> $ConnectedSessions[0].ActivePermissions
     
@@ -68,14 +68,14 @@ CHANGING ACTIVE PERMISSIONS
 
     PS C:\> # Show updated SessionID
     PS C:\> $ConnectedSessions[0].SessionID
-    OTAyMjg2Nzc5Nzk1FVcdSRbKJ5wqDXScZKYOHsJk8WqWDRYX
+    OTA0Mjg2Nzc5Nzk1FVcdSabKJ5wqD-ScZKYOHsJk8WqWDRYX
     ...
 
     For example, to change the active permissions to the assigned "Site A Admins" scope:
 
     PS C:\> # Show current SessionID
     PS C:\> $ConnectedSessions[0].SessionID
-    NzI2MTMxNzEzMjQztb-Rj0hqWwiLa3qFWgKvoQ3Qn5vs4k1r
+    NzI2MTMxNzEzMjQztb0Rj0hqWwiLa3qFWgKvo13Qn5vs4k1r
     PS C:\> $ConnectedSessions[0].ActivePermissions
     
     RoleName              ScopeName     Active
@@ -95,7 +95,7 @@ CHANGING ACTIVE PERMISSIONS
 
     PS C:\> # Show updated SessionID
     PS C:\> $ConnectedSessions[0].SessionID
-    OTA0MjQ5MjM1ODE0fFqfxUPWWoG4YBQsPWRpZDsYxmy8Xejb
+    ATh0MjQ5MjM1ODE0fFqfxUPWWGo4Y-QsPWRpZDsYxmy8Xejb
     ...
 
     If the caller would like to reset their active permissions back to the original state, use
@@ -106,7 +106,7 @@ SEE ALSO
 
     https://github.com/HewlettPackard/POSH-HPOneView
     http://hp.com/go/oneviewcommunity
-	Get-Help about_HPOneView.400
+    Get-Help about_HPOneView.400
     Get-Help about_Appliance_Connections
     Get-Help Push-HPOVAppliancePermission
     Get-Help Pop-HPOVAppliancePermission
