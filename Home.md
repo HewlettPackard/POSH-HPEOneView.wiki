@@ -14,18 +14,23 @@ Library | Components | Version
 --------|---------------------|-----
 HPE OneView 1.20*|Windows Management Framework (WMF) |     3.0
 HPE OneView 1.20*|.Net Client Framework |     4.0
+HPE OneView 1.20*| HPE OneView |     1.20 or newer
 HPE OneView 2.00*|Windows Management Framework (WMF) |     4.0
 HPE OneView 2.00*|.Net Client Framework |     4.6**
+HPE OneView 2.00*| HPE OneView |     2.00 or newer
 HPE OneView 3.00|Windows Management Framework (WMF) |     4.0
 HPE OneView 3.00|.Net Client Framework |     4.6**
+HPE OneView 3.00|HPE OneView/HPE Synergy | 3.00 or newer
 HPE OneView 3.10|Windows Management Framework (WMF) |     4.0
 HPE OneView 3.10|.Net Client Framework |     4.6**
+HPE OneView 3.10|HPE OneView/HPE Synergy | 3.10 or newer
 HPE OneView 4.00|Windows Management Framework (WMF) |     4.0
 HPE OneView 4.00|.Net Client Framework |     4.6**
+HPE OneView 4.00|HPE OneView/HPE Synergy | 4.00 or newer
 All|[FormatPX](https://github.com/KirkMunro/FormatPx/releases) |v1.1.2.12 or greater***
 All|[SnippetPX](https://github.com/KirkMunro/SnippetPX/releases) |v1.0.2.13 or greater***
 
-__*NOTE:__ The HPOneView 1.20 and 3.00 libraries are now in maintenance mode, and only critical fixes will be released.
+__*NOTE:__ The HPOneView 1.20 and 2.00 libraries are now in maintenance mode, and only critical fixes will be released.
 
 __**NOTE:__ Windows Server 2008 R2 SP1 will be required to install the 4.6 .Net Client Framework.
 
