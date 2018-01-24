@@ -103,12 +103,12 @@ Once completed, you can either close out of your PowerShell console, or issue th
 To ease the use of the HPE OneView PowerShell library, we have included a number of sample scripts administrators can use to quickly get familiar with the capabilities of the library.  The sample scripts are part of the Source Code and installer.  Depending on which installation selection you chose (Just You, or For Everyone), there is a Samples directory that contain all of the sample scripts.  By no means are they exhaustive, but will help you get more familiar with the library.
 
 Sample Scripts location for **All Users** installation (Click on image for larger view):
-<a href="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/HPOneView_POSH_All_Users_Samples.png" target="_blank">
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/HPOneView_POSH_All_Users_Samples.png" alt="" width="615" height="470" /></a>
+<a href="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/images/HPOneView_POSH_All_Users_Samples.png" target="_blank">
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/images/HPOneView_POSH_All_Users_Samples.png" alt="" width="615" height="470" /></a>
 
 Sample Scripts location for **Just Me** installation (Click on image for larger view):
-<a href="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/HPOneView_POSH_Just_Me_Samples.png" target="_blank">
-<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/HPOneView_POSH_Just_Me_Samples.png" alt="" width="615" height="470" /></a>
+<a href="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/images/HPOneView_POSH_Just_Me_Samples.png" target="_blank">
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/images/HPOneView_POSH_Just_Me_Samples.png" alt="" width="615" height="470" /></a>
 
 Others have contributed example scripts to further automate management within the infrastructure.  Please use the following links to see other examples not included within the library Samples directory.
 
