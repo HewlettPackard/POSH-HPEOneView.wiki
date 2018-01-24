@@ -58,6 +58,11 @@ There are 5 primary CMDLETs to interact with the HPE OneView appliance:
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Set-HPOVResource</a>
 * <a href="https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt" target="_blank">Remove-HPOVResource</a>
 
+The `New-HPOVResource`, `Set-HPOVRequest` and `Remove-HPOVResource` Cmdlets are mainly for callers to perform Create, Update and Delete operations where a native Cmdlet hasn't been developed.  The following diagram is an example of flow, where `Send-HPOVRequest` is the main Cmdlet that directly communicates with the HPE OneView REST API.
+
+<a href="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/images/library_interaction_diagram.png" target="_blank">
+<img src="https://raw.githubusercontent.com/wiki/HewlettPackard/POSH-HPOneView/images/library_interaction_diagram.png" alt="" width="615" height="470" /></a>
+
 ### How to install the library
 The library can be installed in one of two ways:
 
