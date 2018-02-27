@@ -12,8 +12,8 @@ Create new Logical Interconnect Group.
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [-EnableIgmpSnooping] &lt;Boolean&gt; [-IgmpIdleTimeoutInterval] &lt;Int32&gt; [-EnableFastMacCacheFailover] &lt;Boolean&gt; [-MacRefreshInterval] &lt;Int32&gt; [-EnableNetworkLoopProtection] &lt;Boolean&gt; [-EnablePauseFloodProtection] &lt;Boolean&gt; [-EnableLLDPTagging] &lt;Boolean&gt; [-EnableEnhancedLLDPTLV] &lt;Boolean&gt; [-SNMP] &lt;Object&gt;[ [-SnmpV1] &lt;SwitchParameter&gt;][ [-SnmpV3] &lt;SwitchParameter&gt;] [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [-InternalNetworks] &lt;Array&gt; [-QosConfiguration] &lt;Object&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-FrameCount] &lt;Int32&gt; [-InterconnectBaySet] &lt;Int32&gt; [-FabricModuleType] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [-FabricRedundancy] &lt;String&gt; [-EnableIgmpSnooping] &lt;Boolean&gt; [-IgmpIdleTimeoutInterval] &lt;Int32&gt; [-EnableNetworkLoopProtection] &lt;Boolean&gt; [-EnableLLDPTagging] &lt;Boolean&gt; [-EnableEnhancedLLDPTLV] &lt;Boolean&gt; [-SNMP] &lt;Object&gt;[ [-SnmpV1] &lt;SwitchParameter&gt;][ [-SnmpV3] &lt;SwitchParameter&gt;] [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [-InternalNetworks] &lt;Array&gt; [-QosConfiguration] &lt;Object&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [-EnableIgmpSnooping] &lt;Boolean&gt; [-IgmpIdleTimeoutInterval] &lt;Int32&gt; [-EnableFastMacCacheFailover] &lt;Boolean&gt; [-MacRefreshInterval] &lt;Int32&gt; [-EnableNetworkLoopProtection] &lt;Boolean&gt; [-EnablePauseFloodProtection] &lt;Boolean&gt; [-EnableLLDPTagging] &lt;Boolean&gt; [-EnableEnhancedLLDPTLV] &lt;Boolean&gt; [-LldpAddressingMode] &lt;Boolean&gt; [-SNMP] &lt;Object&gt;[ [-SnmpV1] &lt;SwitchParameter&gt;][ [-SnmpV3] &lt;SwitchParameter&gt;] [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [-InternalNetworks] &lt;Array&gt; [-QosConfiguration] &lt;Object&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-FrameCount] &lt;Int32&gt; [-InterconnectBaySet] &lt;Int32&gt; [-FabricModuleType] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [-FabricRedundancy] &lt;String&gt; [-EnableIgmpSnooping] &lt;Boolean&gt; [-IgmpIdleTimeoutInterval] &lt;Int32&gt; [-EnableNetworkLoopProtection] &lt;Boolean&gt; [-EnableLLDPTagging] &lt;Boolean&gt; [-EnableEnhancedLLDPTLV] &lt;Boolean&gt; [-LldpAddressingMode] &lt;Boolean&gt; [-SNMP] &lt;Object&gt;[ [-SnmpV1] &lt;SwitchParameter&gt;][ [-SnmpV3] &lt;SwitchParameter&gt;] [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [-InternalNetworks] &lt;Array&gt; [-QosConfiguration] &lt;Object&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLogicalInterconnectGroup [-Import] &lt;Object&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
@@ -188,6 +188,15 @@ Which Synergy Interconnect Bay Set ID will the interconnects be populated in.  A
 An Array collection of Networks that will be marked as Internal only.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -LldpAddressingMode &lt;Boolean&gt;<p>
+Specify the IP address format type to support.  Allowed values:
+
+	* IPv4
+	* IPv6
+	* IPv4AndIPv6
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -MacRefreshInterval &lt;Int32&gt;<p>
 The time interval at which MAC caches are refreshed

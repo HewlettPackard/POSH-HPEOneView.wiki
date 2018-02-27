@@ -13,6 +13,8 @@ Import an enclosure.
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [-LicensingIntent] &lt;String&gt; [-Baseline] &lt;Object&gt;[ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-Scope] &lt;Array&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt;[ [-Credential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt; [-Baseline] &lt;Object&gt;[ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-Scope] &lt;Array&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt;[ [-Credential] &lt;PSCredential&gt;][ [-Monitored] &lt;SwitchParameter&gt;][ [-Scope] &lt;Array&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt;[ [-Monitored] &lt;SwitchParameter&gt;][ [-Scope] &lt;Array&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
@@ -31,7 +33,7 @@ Specify one HPOneView.Appliance.Connection object or Name property value. If Res
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Async &lt;SwitchParameter&gt;<p>
 Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
@@ -54,6 +56,11 @@ $Name = "HP Service Pack For ProLiant  OneView 2014 11 13"
 When attempting to add a Server to the appliance, the appliance will validate the target Server is not already claimed.  If it is, this parameter is used when the server has been claimed by another appliance to bypass the confirmation prompt, and force add the server resource.
 
 <table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Credential &lt;PSCredential&gt;<p>
+Use this parameter if you want to provide a PSCredential object instead.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -EnclosureGroup &lt;Object&gt;<p>
 Aliases [-eg, -enclGroupName]

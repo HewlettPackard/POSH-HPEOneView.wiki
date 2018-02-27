@@ -31,6 +31,8 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Report &lt;SwitchParameter&gt;<p>
+PARAMETER IS BEING DEPRECATED.
+
 Generate a report of installed or required licenses, their type and assigned Nodes.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -76,61 +78,16 @@ HPE OneView License
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-HPOVLicense
-Product           : HP OneView Advanced
-AvailableCapacity : 1
-ConsumedCapacity  : 0
-TotalCapacity     : 1
-UnlicensedCount   : 0
 
-Product           : HP OneView Advanced
-AvailableCapacity : 1
-ConsumedCapacity  : 0
-TotalCapacity     : 1
-UnlicensedCount   : 0
-
-Product           : HP OneView Advanced
-AvailableCapacity : 16
-ConsumedCapacity  : 16
-TotalCapacity     : 32
-UnlicensedCount   : 0
-
-Product           : HP OneView Advanced w/o iLO
-AvailableCapacity : 9
-ConsumedCapacity  : 7
-TotalCapacity     : 16
-UnlicensedCount   : 0
+Product   : HPE OneView Advanced
+Type      : Permanent
+Capacity  : 64
+Allocated : 30
+Available : 34
+Nodes     : {Encl2, bay 7, Encl2, bay 4, Encl2, bay 13, Encl1, bay 8...}
 
 </pre>
 Retrieve all installed license objects on the connected appliance(s).
-
-
- <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVLicense -report
-License Name        Available Total Associated Nodes
-------------        --------- ----- ----------------
-HPE OneView Advanced       242   256               14
-
-
-
-Device        License Type Applied Date
-------        ------------ ------------
-Encl1, bay 1  Permanent    12/8/2014 
-Encl1, bay 11 Permanent    12/8/2014 
-Encl1, bay 12 Permanent    12/8/2014
-Encl1, bay 13 Permanent    12/8/2014
-Encl1, bay 14 Permanent    12/8/2014 
-Encl1, bay 15 Permanent    12/8/2014 
-Encl1, bay 16 Permanent    12/8/2014 
-Encl1, bay 2  Permanent    12/8/2014 
-Encl1, bay 3  Permanent    12/8/2014 
-Encl1, bay 4  Permanent    12/8/2014
-Encl1, bay 5  Permanent    12/8/2014 
-Encl1, bay 6  Permanent    12/8/2014 
-Encl1, bay 7  Permanent    12/8/2014 
-Encl1, bay 8  Permanent    12/8/2014 
-
-</pre>
-Generate a report of licensed resources.
 
 
 

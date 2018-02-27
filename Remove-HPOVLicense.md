@@ -12,7 +12,7 @@ REmove installed licenses on the appliance.
 
 ### SYNTAX
 <p>
-<pre><code>Remove-HPOVLicense [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVLicense [-InputObject] &lt;HPOneView.Appliance.License&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -35,7 +35,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -InputObject &lt;Object&gt;<p>
+ -InputObject &lt;HPOneView.Appliance.License&gt;<p>
 Aliases [-uri, -name, -License]
 
 Provide the License URI or object to remove.
@@ -53,7 +53,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**System.Management.Automation.PSCustomObject**_
+_**HPOneView.Appliance.License**_
 
  HPE OneView License object
 
@@ -79,7 +79,7 @@ Error message of in-use license key
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $LicenseKeys = Get-HPOVlicense
-Remove-HPOVLicense $LicenseKeys[0]
+Remove-HPOVLicense -InputObject $LicenseKeys[0]
 
 </pre>
 Get all installed licenses saving them to $LicenseKeys, then calling Remove-HPOVLicense to remove the first key in the variable.

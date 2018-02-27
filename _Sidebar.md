@@ -132,6 +132,7 @@
   * [Get-HPOVServerProfileConnectionList](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnectionList)
   * [Get-HPOVServerProfileMessage](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileMessage)
   * [Get-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileTemplate)
+  * [Get-HPOVServiceAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServiceAlert)
   * [Get-HPOVSMTPConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig)
   * [Get-HPOVSnmpReadCommunity](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSnmpReadCommunity)
   * [Get-HPOVSnmpV3User](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSnmpV3User)

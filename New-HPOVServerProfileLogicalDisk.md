@@ -13,7 +13,7 @@ Create Server Profile Logical Disk object.
 ### SYNTAX
 <p>
 <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt;[ [-RAID] &lt;String&gt;][ [-NumberofDrives] &lt;Int32&gt;][ [-DriveType] &lt;String&gt;][ [-Bootable] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt;[ [-RAID] &lt;String&gt;][ [-NumberofDrives] &lt;Int32&gt;][ [-DriveType] &lt;String&gt;][ [-DriveSelectionBy] &lt;String&gt;][ [-AvailableDriveType] &lt;HPOneView.Storage.AvailableDriveType&gt;][ [-StorageLocation] &lt;String&gt;] [-MinDriveSize] &lt;Int32&gt;[ [-MaxDriveSize] &lt;Int32&gt;][ [-Bootable] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt;[ [-RAID] &lt;String&gt;][ [-NumberofDrives] &lt;Int32&gt;][ [-DriveType] &lt;String&gt;][ [-DriveSelectionBy] &lt;String&gt;][ [-AvailableDriveType] &lt;HPOneView.Storage.AvailableDriveType&gt;][ [-StorageLocation] &lt;String&gt;] [-MinDriveSize] &lt;Int32&gt;[ [-MaxDriveSize] &lt;Int32&gt;][ [-EraseDataOnDelete] &lt;SwitchParameter&gt;][ [-Bootable] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -62,6 +62,11 @@ NOTE: Auto is not supported when attempting to create an HPE Synergy D3940 Logic
 
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Auto</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -EraseDataOnDelete &lt;SwitchParameter&gt;<p>
+Indicates if the logical drive should be erased when it is deleted from or with the Server Profile.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -MaxDriveSize &lt;Int32&gt;<p>
 Only for HPE Synergy D3940.  If the parameter is not specified, the MinDriveSize parameter value will be used.
