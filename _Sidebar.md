@@ -258,6 +258,7 @@
   * [Restart-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVServer)
   * [Restore-HPOVCustomBaseline](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restore-HPOVCustomBaseline)
   * [Save-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVBackup)
+  * [Save-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfile)
   * [Search-HPOVAssociations](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVAssociations)
   * [Search-HPOVIndex](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVIndex)
   * [Send-HPOVRequest](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Send-HPOVRequest)

@@ -325,6 +325,7 @@ Create an HPE Synergy Image Streamer compliant connection.
 ### Related Links
 
 * [New-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
+* [Save-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfile)
 * [Get-HPOVServerProfileConnetionList](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnetionList)
 
 

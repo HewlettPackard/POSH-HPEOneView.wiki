@@ -106,14 +106,13 @@ Asyncronous task resource to monitor
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $Enclosure = Get-HPOVEnclosure -Name Enclosure1 -ErrorAction Stop
-Reset-HPOVEnclosureDevice -Component FLM -DeviceID 1 -EFuse
+Reset-HPOVEnclosureDevice -Enclosure $Enclosure -Component FLM -DeviceID 1 -EFuse
 </pre>
 Reset the FLM in slot 1 by performing an EFuse.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$Enclosure = Get-HPOVEnclosure -Name Enclosure1 -ErrorAction Stop
-Reset-HPOVEnclosureDevice -Component Device -DeviceID 4 -Reset
+$Task = Get-HPOVEnclosure -Name Enclosure1 -ErrorAction Stop | Reset-HPOVEnclosureDevice -Component Device -DeviceID 4 -Reset
 </pre>
 Reset the device in bay 4 by requesting it to reset itself.
 
@@ -238,14 +237,13 @@ Asyncronous task resource to monitor
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $Enclosure = Get-HPOVEnclosure -Name Enclosure1 -ErrorAction Stop
-Reset-HPOVEnclosureDevice -Component FLM -DeviceID 1 -EFuse
+Reset-HPOVEnclosureDevice -Enclosure $Enclosure -Component FLM -DeviceID 1 -EFuse
 </pre>
 Reset the FLM in slot 1 by performing an EFuse.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$Enclosure = Get-HPOVEnclosure -Name Enclosure1 -ErrorAction Stop
-Reset-HPOVEnclosureDevice -Component Device -DeviceID 4 -Reset
+$Task = Get-HPOVEnclosure -Name Enclosure1 -ErrorAction Stop | Reset-HPOVEnclosureDevice -Component Device -DeviceID 4 -Reset
 </pre>
 Reset the device in bay 4 by requesting it to reset itself.
 

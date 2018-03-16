@@ -92,13 +92,13 @@ Asyncronous task resource to monitor.
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-ChildItem C:\Path\srv1-pub.cer | Add-HPOVApplianceTrustedCertificate
 </pre>
-Add the resources collected to the MyScope scope.
+Add the provided offline certificate to the appliance trust store.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 Add-HPOVApplianceTrustedCertificate -ComputerName $RemoteBackupHostname -Port 443 -AliasName backupserver -Async -Outvariable Task
 </pre>
-Use the Cmdlet to add the remote backup server to the appliance, and not waiting until completion.
+Use the Cmdlet to add the remote certificate to the appliance trust store without waiting for the task to complete.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
