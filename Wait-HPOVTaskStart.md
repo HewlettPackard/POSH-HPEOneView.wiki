@@ -12,7 +12,7 @@ Wait for a task to start.
 
 ### SYNTAX
 <p>
-<pre><code>Wait-HPOVTaskStart [-InputObject] &lt;Object&gt; [-resourceName] &lt;String&gt; [-timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Wait-HPOVTaskStart [-InputObject] &lt;Object&gt; [-resourceName] &lt;String&gt; [-Timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -36,15 +36,15 @@ The uri or object of the task resource to wait for.
 
 <table><tbody><tr><td>Aliases</td><td>taskuri, task</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
+ -Timeout &lt;TimeSpan&gt;<p>
+The time or object to wait for the task to start.  Default is to wait for 20 minutes.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>$script:defaultTimeout</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
  -resourceName &lt;String&gt;<p>
 Specify the associated ResourceName to the task to display in the Write-Progress -activity parameter.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -timeout &lt;TimeSpan&gt;<p>
-The time or object to wait for the task to start.  Default is to wait for 20 minutes.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>$script:defaultTimeout</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -80,6 +80,8 @@ Add a new Server Device to the appliance, wait for the asyncronous task to enter
 ### Related Links
 
 * [Wait-HPOVTaskComplete](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+* [Get-HPOVTask](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
+* [Get-HPOVTask](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
 * [Get-HPOVTask](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
 
 

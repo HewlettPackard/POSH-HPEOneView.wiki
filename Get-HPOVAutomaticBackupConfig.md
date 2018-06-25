@@ -78,7 +78,11 @@ Get the configured automatic backup setting of the appliance.
 ### Related Links
 
 * [Set-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAutomaticBackupConfig)
+* [Get-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBackup)
 * [New-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
+* [Save-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVBackup)
+* [Set-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAutomaticBackupConfig)
+* [Set-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAutomaticBackupConfig)
 
 
 ***

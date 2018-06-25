@@ -66,6 +66,8 @@ _**System.Management.Automation.PSCustomObject**_
 ### Related Links
 
 * [Enable-HPOVDebug](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVDebug)
+* [Enable-HPOVDebug](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVDebug)
+* [Enable-HPOVDebug](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVDebug)
 
 
 ***

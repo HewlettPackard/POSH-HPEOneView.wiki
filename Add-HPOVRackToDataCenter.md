@@ -106,6 +106,12 @@ Add 'MyRack' to 'Houston_DC1' datacenter object, located at 10',12'.
 * [Set-HPOVDataCenter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVDataCenter)
 * [Set-HPOVDataCenterRemoteSupport](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVDataCenterRemoteSupport)
 * [Remove-HPOVDataCenter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVDataCenter)
+* [Get-HPOVRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRack)
+* [New-HPOVRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRack)
+* [Remove-HPOVRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVRack)
+* [Get-HPOVRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRack)
+* [New-HPOVRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRack)
+* [Remove-HPOVRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVRack)
 
 
 ***

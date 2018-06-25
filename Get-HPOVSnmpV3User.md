@@ -78,6 +78,10 @@ Get the defined SNMPv3 users on the appliance.
 * [Remove-HPOVSnmpV3User](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVSnmpV3User)
 * [Get-HPOVApplianceSnmpV3EngineId](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceSnmpV3EngineId)
 * [Get-HPOVApplianceTrapDestination](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceTrapDestination)
+* [New-HPOVSnmpV3User](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVSnmpV3User)
+* [Remove-HPOVSnmpV3User](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVSnmpV3User)
+* [New-HPOVSnmpV3User](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVSnmpV3User)
+* [Remove-HPOVSnmpV3User](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVSnmpV3User)
 
 
 ***

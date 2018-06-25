@@ -99,9 +99,14 @@ This command will save the Appliance backup file to C:\Temp
 ### Related Links
 
 * [Get-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBackup)
+* [Save-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVBackup)
 * [Get-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAutomaticBackupConfig)
 * [Set-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAutomaticBackupConfig)
 * [New-HPOVRestore](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRestore)
+* [Get-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBackup)
+* [Save-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVBackup)
+* [Get-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBackup)
+* [Save-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVBackup)
 
 
 ***

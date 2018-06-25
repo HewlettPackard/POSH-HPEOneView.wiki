@@ -85,6 +85,10 @@ List all HPE Synergy OS Deployment servers.
 * [Remove-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVOSDeploymentServer)
 * [Get-HPOVDeploymentPlan](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDeploymentPlan)
 * [Get-HPOVDeploymentPlanAttributes](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDeploymentPlanAttributes)
+* [New-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVOSDeploymentServer)
+* [Remove-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVOSDeploymentServer)
+* [New-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVOSDeploymentServer)
+* [Remove-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVOSDeploymentServer)
 
 
 ***

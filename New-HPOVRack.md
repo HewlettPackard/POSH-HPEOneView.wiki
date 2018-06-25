@@ -12,7 +12,7 @@ Create a new facilities Rack.
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVRack [-Name] &lt;String&gt;[ [-ThermalLimit] &lt;Int&gt;][ [-SerialNumber] &lt;String&gt;][ [-PartNumber] &lt;String&gt;][ [-Depth] &lt;Int&gt;][ [-Height] &lt;Int&gt;][ [-UHeight] &lt;Int&gt;][ [-Width] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRack [-Name] &lt;String&gt;[ [-ThermalLimit] &lt;Int&gt;][ [-SerialNumber] &lt;String&gt;][ [-PartNumber] &lt;String&gt;][ [-Model] &lt;&gt;][ [-Depth] &lt;Int&gt;][ [-Height] &lt;Int&gt;][ [-UHeight] &lt;Int&gt;][ [-Width] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -51,6 +51,11 @@ Height of rack, in millimeters.
 Default: 2004
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>2004</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Model &lt;&gt;<p>
+Provide the model of the rack to add.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
 Name of resource.
@@ -143,6 +148,10 @@ Create new 'Rack-230' rack resource.
 * [Get-HPOVRemoteSupportContact](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupportContact)
 * [Get-HPOVRemoteSupport](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRemoteSupport)
 * [Set-HPOVRemoteSupportDefaultSite](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVRemoteSupportDefaultSite)
+* [Get-HPOVRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRack)
+* [Remove-HPOVRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVRack)
+* [Get-HPOVRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRack)
+* [Remove-HPOVRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVRack)
 
 
 ***

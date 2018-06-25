@@ -101,6 +101,10 @@ Get all Unmanaged Devices on the appliance and remove them.
 
 * [Get-HPOVUnmanagedDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUnmanagedDevice)
 * [New-HPOVUnmanagedDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUnmanagedDevice)
+* [Get-HPOVUnmanagedDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUnmanagedDevice)
+* [New-HPOVUnmanagedDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUnmanagedDevice)
+* [Get-HPOVUnmanagedDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUnmanagedDevice)
+* [New-HPOVUnmanagedDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUnmanagedDevice)
 
 
 ***

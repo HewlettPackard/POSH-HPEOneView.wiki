@@ -12,7 +12,7 @@ Wait for a task to complete.
 
 ### SYNTAX
 <p>
-<pre><code>Wait-HPOVTaskComplete [-InputObject] &lt;Object&gt; [-timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Wait-HPOVTaskComplete [-InputObject] &lt;Object&gt; [-Timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -40,7 +40,7 @@ The uri of the task resource to wait for.
 
 <table><tbody><tr><td>Aliases</td><td>TaskUri, Task</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -timeout &lt;TimeSpan&gt;<p>
+ -Timeout &lt;TimeSpan&gt;<p>
 The timespan to wait for the task to complete.  Default is to wait for 20 minutes.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>$DefaultTimeout</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -101,6 +101,8 @@ Retreive the server details for ServerA, create a Server Profile and pass via pi
 ### Related Links
 
 * [Wait-HPOVTaskStart](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
+* [Get-HPOVTask](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
+* [Get-HPOVTask](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
 * [Get-HPOVTask](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
 
 

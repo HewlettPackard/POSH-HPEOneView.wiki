@@ -12,7 +12,7 @@ Sends a request to the management appliance
 
 ### SYNTAX
 <p>
-<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-AddHeader] &lt;Hashtable&gt;[ [-OverrideContentType] &lt;String&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-AddHeader] &lt;Hashtable&gt;[ [-OverrideContentType] &lt;String&gt;][ [-OverrideTimeout] &lt;Int&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -39,6 +39,11 @@ Default Value: All valid Appliance Connections within $Global:ConnectedSessions
 Workaround to override ContentType where needed (e.g. PATCH /rest/scopes/{GUID}.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>6</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -OverrideTimeout &lt;Int&gt;<p>
+Specify to override the HttpWebRequest syncronous timeout being made.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>7</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -body &lt;Object&gt;<p>
 Body for the request.  Required if the method is POST or PUT.

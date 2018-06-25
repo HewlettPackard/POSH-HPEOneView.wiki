@@ -63,7 +63,7 @@ _**HPoneView.Storage.SasLogicalInterconnect [System.Management.Automation.PSCust
 
  
 
-Single Logical Interconnect
+Logical Interconnect resource object from Get-HPOVLogicalInterconnect
 
  _**System.Collections.ArrayList &lt;HPoneView.Storage.SasLogicalInterconnect&gt;**_
 

@@ -96,6 +96,10 @@ Get the Ethernet network resource object, then pass via the pipeline the first H
 * [Remove-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVOSDeploymentServer)
 * [Get-HPOVDeploymentPlan](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDeploymentPlan)
 * [Get-HPOVDeploymentPlanAttributes](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDeploymentPlanAttributes)
+* [Get-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVOSDeploymentServer)
+* [Remove-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVOSDeploymentServer)
+* [Get-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVOSDeploymentServer)
+* [Remove-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVOSDeploymentServer)
 
 
 ***

@@ -74,7 +74,7 @@ _**HPoneView.Networking.LogicalInterconnect [System.Management.Automation.PSCust
 
  
 
-Single Logical Interconnect
+Logical Interconnect resource object from Get-HPOVLogicalInterconnect
 
  _**System.Collections.ArrayList &lt;HPoneView.Networking.LogicalInterconnect&gt;**_
 
@@ -124,6 +124,8 @@ Returns the Get-HPOVLogicalInterconnect query results to the file c:\myAppliance
 * [Get-HPOVInterconnect](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVInterconnect)
 * [Get-HPOVSasLogicalInterconnect](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSasLogicalInterconnect)
 * [Show-HPOVPortStatistics](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVPortStatistics)
+* [Update-HPOVLogicalInterconnect](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalInterconnect)
+* [Update-HPOVLogicalInterconnect](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalInterconnect)
 
 
 ***

@@ -12,7 +12,7 @@ Create network connection for a server profile.
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt;[ [-ConnectionType] &lt;String&gt;] [-PortId] &lt;String&gt;[ [-Name] &lt;String&gt;][ [-RequestedBW] &lt;Int32&gt;][ [-Bootable] &lt;SwitchParameter&gt;][ [-LagName] &lt;String&gt;] [-BootVolumeSource] &lt;String&gt;[ [-Priority] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt;[ [-ConnectionType] &lt;String&gt;] [-PortId] &lt;String&gt;[ [-Name] &lt;String&gt;][ [-RequestedBW] &lt;Int32&gt;][ [-UserDefined] &lt;SwitchParameter&gt;][ [-MAC] &lt;String&gt;][ [-Bootable] &lt;SwitchParameter&gt;][ [-LagName] &lt;String&gt;] [-BootVolumeSource] &lt;String&gt;[ [-Priority] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt;[ [-ConnectionType] &lt;String&gt;] [-PortId] &lt;String&gt;[ [-Name] &lt;String&gt;][ [-RequestedBW] &lt;Int32&gt;][ [-UserDefined] &lt;SwitchParameter&gt;][ [-MAC] &lt;String&gt;][ [-Bootable] &lt;SwitchParameter&gt;][ [-LagName] &lt;String&gt;] [-BootVolumeSource] &lt;String&gt;[ [-Priority] &lt;String&gt;][ [-LUN] &lt;Int32&gt;][ [-IscsiIPv4AddressSource] &lt;String&gt;][ [-ISCSIInitatorName] &lt;String&gt;][ [-IscsiIPv4Address] &lt;IPAddress&gt;][ [-IscsiIPv4SubnetMask] &lt;String&gt;][ [-IscsiIPv4Gateway] &lt;IPAddress&gt;][ [-IscsiBootTargetIqn] &lt;String&gt;] [-IscsiPrimaryBootTargetAddress] &lt;IPAddress&gt;[ [-IscsiPrimaryBootTargetPort] &lt;Int32&gt;][ [-IscsiSecondaryBootTargetAddress] &lt;IPAddress&gt;][ [-IscsiSecondaryBootTargetPort] &lt;Int32&gt;][ [-IscsiAuthenticationProtocol] &lt;String&gt;][ [-ChapName] &lt;String&gt;][ [-ChapSecret] &lt;SecureString&gt;][ [-MutualChapName] &lt;String&gt;][ [-MutualChapSecret] &lt;SecureString&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt;[ [-ConnectionType] &lt;String&gt;] [-PortId] &lt;String&gt;[ [-Name] &lt;String&gt;][ [-RequestedBW] &lt;Int32&gt;][ [-UserDefined] &lt;SwitchParameter&gt;][ [-MAC] &lt;String&gt;][ [-WWNN] &lt;String&gt;][ [-WWPN] &lt;String&gt;][ [-Bootable] &lt;SwitchParameter&gt;][ [-LagName] &lt;String&gt;] [-BootVolumeSource] &lt;String&gt;[ [-Priority] &lt;String&gt;][ [-TargetWwpn] &lt;String&gt;][ [-LUN] &lt;Int32&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt;[ [-ConnectionType] &lt;String&gt;] [-PortId] &lt;String&gt;[ [-Name] &lt;String&gt;][ [-RequestedBW] &lt;Int32&gt;][ [-UserDefined] &lt;SwitchParameter&gt;][ [-MAC] &lt;String&gt;][ [-Virtualfunctions] &lt;Int32&gt;][ [-Bootable] &lt;SwitchParameter&gt;][ [-LagName] &lt;String&gt;][ [-Priority] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -327,6 +327,37 @@ Create an HPE Synergy Image Streamer compliant connection.
 * [New-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
 * [Save-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfile)
 * [Get-HPOVServerProfileConnetionList](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnetionList)
+* [Convert-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convert-HPOVServerProfile)
+* [Add-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVServer)
+* [Convert-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convert-HPOVServerProfile)
+* [Copy-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVServerProfile)
+* [Get-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
+* [Get-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
+* [New-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
+* [Remove-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServer)
+* [Remove-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
+* [Restart-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVServer)
+* [Save-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfile)
+* [Set-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfile)
+* [Start-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Start-HPOVServer)
+* [Stop-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVServer)
+* [Update-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServer)
+* [Update-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
+* [Add-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVServer)
+* [Convert-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convert-HPOVServerProfile)
+* [Copy-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVServerProfile)
+* [Get-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
+* [Get-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
+* [New-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
+* [Remove-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServer)
+* [Remove-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
+* [Restart-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVServer)
+* [Save-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfile)
+* [Set-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfile)
+* [Start-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Start-HPOVServer)
+* [Stop-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVServer)
+* [Update-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServer)
+* [Update-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
 
 
 ***
