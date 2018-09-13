@@ -32,12 +32,12 @@ __***NOTE:__ Already included within the Signed Installer.
 
 Library | Components | Version
 --------|---------------------|-----
-HPE OneView 1.20*|Windows Management Framework (WMF) |     3.0
-HPE OneView 1.20*|.Net Client Framework |     4.0
-HPE OneView 1.20*| HPE OneView |     1.20 or newer
-HPE OneView 2.00*|Windows Management Framework (WMF) |     4.0
-HPE OneView 2.00*|.Net Client Framework |     4.6**
-HPE OneView 2.00*| HPE OneView |     2.00 or newer
+HPE OneView 1.20|Windows Management Framework (WMF) |     3.0
+HPE OneView 1.20|.Net Client Framework |     4.0
+HPE OneView 1.20| HPE OneView |     1.20 or newer
+HPE OneView 2.00|Windows Management Framework (WMF) |     4.0
+HPE OneView 2.00|.Net Client Framework |     4.6**
+HPE OneView 2.00| HPE OneView |     2.00 or newer
 HPE OneView 3.00*|Windows Management Framework (WMF) |     4.0
 HPE OneView 3.00*|.Net Client Framework |     4.6**
 HPE OneView 3.00*|HPE OneView/HPE Synergy | 3.00 or newer
