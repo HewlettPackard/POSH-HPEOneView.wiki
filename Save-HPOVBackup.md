@@ -11,7 +11,7 @@ Save existing backups on an appliance.
 
 ### SYNTAX
 <p>
-<pre><code>Save-HPOVBackup[ [-Location] &lt;string&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Save-HPOVBackup[ [-Location] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
@@ -34,7 +34,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Location &lt;string&gt;<p>
+ -Location &lt;String&gt;<p>
 Specify the directory or UNC path where to save the backup file(s) to.
 
 <table><tbody><tr><td>Aliases</td><td>save</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -89,11 +89,8 @@ Save the found backup file to the specified location.
 
 ### Related Links
 
-* [Get-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAutomaticBackupConfig)
-* [New-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
 * [Get-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBackup)
-* [New-HPOVRestore](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRestore)
-* [Set-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAutomaticBackupConfig)
+* [New-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
 
 
 ***

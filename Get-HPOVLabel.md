@@ -69,10 +69,6 @@ Return all labels from the appliance.
 
 ### Related Links
 
-* [Search-HPOVAssociations](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVAssociations)
-* [Search-HPOVIndex](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVIndex)
-* [Add-HPOVResourceToLabel](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVResourceToLabel)
-* [Remove-HPOVResourceFromLabel](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceFromLabel)
 
 
 ***

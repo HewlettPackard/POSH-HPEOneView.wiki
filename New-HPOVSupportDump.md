@@ -17,7 +17,7 @@ Generate and download Support Dumps.
 
 ### Detailed Description
 <p>
-Support Dumps are required when an issue is encountered and HPE Support requests one to be generated.  There are two different Support Dumps:
+Support Dumps are required when an issue is encountered and HP Support requests one to be generated.  There are two different Support Dumps:
 
 1.  Appliance
 2.  Logical Interconnect
@@ -88,31 +88,31 @@ _**The generated Support Dump File**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-New-HPOVSupportDump c:\temp appliance
+New-HPOVSupportDump c:	emp appliance
 </pre>
-This command will save the Appliance support dump to C:\Temp, for Myappliance.domain.com Appliance Connection.
+This command will save the Appliance support dump to C:	emp, for Myappliance.domain.com Appliance Connection.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-New-HPOVSupportDump c:\temp appliance
+New-HPOVSupportDump c:	emp appliance
 </pre>
-This command will save the Appliance support dump to C:\Temp, for all Appliance Connections.
+This command will save the Appliance support dump to C:	emp, for all Appliance Connections.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-New-HPOVSupportDump c:\temp li ENC1-LI
+New-HPOVSupportDump c:	emp li ENC1-LI
 </pre>
-This command will save the Logical Interconnect ENC1-LI to C:\Temp.
+This command will save the Logical Interconnect ENC1-LI to C:	emp.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-Get-HPOVlogicalinterconnect ENC1-LI | New-HPOVSupportDump c:\temp
+Get-HPOVlogicalinterconnect ENC1-LI | New-HPOVSupportDump c:	emp
 </pre>
 Accepting the response from Get-HPOVLogicalInterconnect CMDLET.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-Get-HPOVlogicalinterconnect | New-HPOVSupportDump c:\temp
+Get-HPOVlogicalinterconnect | New-HPOVSupportDump c:	emp
 </pre>
 Accepting the response from Get-HPOVLogicalInterconnect CMDLET for all Logical Interconnects and creating support dumps for all.
 
@@ -120,42 +120,6 @@ Accepting the response from Get-HPOVLogicalInterconnect CMDLET for all Logical I
 
 ### Related Links
 
-* [Add-HPOVSmtpAlertEmailFilter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
-* [Clear-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Clear-HPOVAlert)
-* [Enable-HPOVComposerHANode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVComposerHANode)
-* [Get-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert)
-* [Get-HPOVApplianceDateTime](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceDateTime)
-* [Get-HPOVApplianceNetworkConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceNetworkConfig)
-* [Get-HPOVAuditLog](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAuditLog)
-* [Get-HPOVAuditLogArchive](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAuditLogArchive)
-* [Get-HPOVComposerNode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVComposerNode)
-* [Get-HPOVEulaStatus](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEulaStatus)
-* [Get-HPOVHealthStatus](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVHealthStatus)
-* [Get-HPOVLicense](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLicense)
-* [Get-HPOVPendingUpdate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVPendingUpdate)
-* [Get-HPOVScmbCertificates](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVScmbCertificates)
-* [Get-HPOVSnmpReadCommunity](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSnmpReadCommunity)
-* [Get-HPOVTask](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
-* [Get-HPOVVersion](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVVersion)
-* [Get-HPOVXApiVersion](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVXApiVersion)
-* [Import-HPOVSslCertificate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Import-HPOVSslCertificate)
-* [Install-HPOVApplianceCertificate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Install-HPOVApplianceCertificate)
-* [Install-HPOVUpdate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Install-HPOVUpdate)
-* [New-HPOVApplianceCsr](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVApplianceCsr)
-* [New-HPOVApplianceSelfSignedCertificate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVApplianceSelfSignedCertificate)
-* [New-HPOVLicense](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLicense)
-* [Ping-HPOVAddress](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Ping-HPOVAddress)
-* [Remove-HPOVLicense](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLicense)
-* [Remove-HPOVPendingUpdate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPendingUpdate)
-* [Remove-HPOVStandbyComposerNode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStandbyComposerNode)
-* [Restart-HPOVAppliance](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVAppliance)
-* [Set-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAlert)
-* [Set-HPOVApplianceDateTime](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceDateTime)
-* [Set-HPOVApplianceNetworkConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
-* [Set-HPOVSMTPConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSMTPConfig)
-* [Set-HPOVSnmpReadCommunity](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSnmpReadCommunity)
-* [Stop-HPOVAppliance](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVAppliance)
-* [Remove-HPOVScmbCertificate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVScmbCertificate)
 
 
 ***

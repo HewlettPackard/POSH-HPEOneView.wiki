@@ -90,18 +90,15 @@ This command will generate a new backup, and if a remote location is configured,
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-New-HPOVBackup "c:\temp" -Force
+New-HPOVBackup "c:	emp" -Force
 </pre>
-This command will save the Appliance backup file to C:\Temp
+This command will save the Appliance backup file to C:	emp
 
 
 
 ### Related Links
 
-* [Get-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAutomaticBackupConfig)
 * [Get-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBackup)
-* [New-HPOVRestore](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRestore)
-* [Set-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAutomaticBackupConfig)
 * [Save-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVBackup)
 
 

@@ -12,15 +12,6 @@ This PowerShell module requires the following minimum versions:
 
 Library | Components | Version
 --------|---------------------|-----
-HPE OneView 1.20*|Windows Management Framework (WMF) |     3.0
-HPE OneView 1.20*|.Net Client Framework |     4.0
-HPE OneView 1.20*| HPE OneView |     1.20 or newer
-HPE OneView 2.00*|Windows Management Framework (WMF) |     4.0
-HPE OneView 2.00*|.Net Client Framework |     4.6**
-HPE OneView 2.00*| HPE OneView |     2.00 or newer
-HPE OneView 3.00*|Windows Management Framework (WMF) |     4.0
-HPE OneView 3.00*|.Net Client Framework |     4.6**
-HPE OneView 3.00*|HPE OneView/HPE Synergy | 3.00 or newer
 HPE OneView 3.10|Windows Management Framework (WMF) |     4.0
 HPE OneView 3.10|.Net Client Framework |     4.6**
 HPE OneView 3.10|HPE OneView/HPE Synergy | 3.10 or newer
@@ -33,17 +24,31 @@ HPE OneView 4.10|HPE OneView/HPE Synergy | 4.00 or newer
 All|[FormatPX](https://github.com/KirkMunro/FormatPx/releases) |v1.1.2.12 or greater***
 All|[SnippetPX](https://github.com/KirkMunro/SnippetPX/releases) |v1.0.2.13 or greater***
 
-__*NOTE:__ These libraries are now in maintenance mode, and only critical fixes will be released.
-
 __**NOTE:__ Windows Server 2008 R2 SP1 will be required to install the 4.6 .Net Client Framework.
 
 __***NOTE:__ Already included within the Signed Installer.
+
+**Table 2. Deprecated releases**
+
+Library | Components | Version
+--------|---------------------|-----
+HPE OneView 1.20*|Windows Management Framework (WMF) |     3.0
+HPE OneView 1.20*|.Net Client Framework |     4.0
+HPE OneView 1.20*| HPE OneView |     1.20 or newer
+HPE OneView 2.00*|Windows Management Framework (WMF) |     4.0
+HPE OneView 2.00*|.Net Client Framework |     4.6**
+HPE OneView 2.00*| HPE OneView |     2.00 or newer
+HPE OneView 3.00*|Windows Management Framework (WMF) |     4.0
+HPE OneView 3.00*|.Net Client Framework |     4.6**
+HPE OneView 3.00*|HPE OneView/HPE Synergy | 3.00 or newer
+
+__*NOTE:__ These libraries are now in maintenance mode, and only critical fixes will be released.
 
 The installer will verify if your system does not meet the minimum requirements, and provides method to obtain them.
 
 Once the package has been installed, you can launch the HPE OneView CLI shortcut from your Start Menu. Or you can choose to import the module dynamically in your PowerShell runtime by simply calling
 
-**Table 2. Import Library Command**
+**Table 3. Import Library Command**
 
 HPE OneView POSH Library | Command
 ---------------------|-----
@@ -76,7 +81,7 @@ The library can be installed in one of two ways:
 ### Silent installation of library (for 2.00 only)
 The installer technology used is provided from InnoSetup.  Included within the `2.00.604.0` release (older installers do not support full silent installation, as the installer will default to `JustMe`), a new directory called Unattended with sample INF files are provided.  The only custom key option supported within the Unattended INF answer file is `Users`.
 
-**Table 3. Supported `Users` Key value in Unattended INF Answer File**
+**Table 4. Supported `Users` Key value in Unattended INF Answer File**
 
 Value | Definition | Installation Directory
 ---------------------|-----|----

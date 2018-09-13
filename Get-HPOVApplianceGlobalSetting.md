@@ -68,8 +68,6 @@ Return appliance Global Settings and their values.
 
 ### Related Links
 
-* [Disable-HPOVDebug](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVDebug)
-* [Enable-HPOVDebug](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVDebug)
 * [Set-HPOVApplianceGlobalSetting](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceGlobalSetting)
 
 

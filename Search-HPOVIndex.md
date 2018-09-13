@@ -107,10 +107,6 @@ Search for all Uplink Set resources.
 
 ### Related Links
 
-* [Search-HPOVAssociations](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVAssociations)
-* [Add-HPOVResourceToLabel](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVResourceToLabel)
-* [Get-HPOVLabel](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLabel)
-* [Remove-HPOVResourceFromLabel](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceFromLabel)
 
 
 ***

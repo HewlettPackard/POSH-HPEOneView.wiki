@@ -16,7 +16,7 @@ Enable specific appliance-level component debug logging.
 
 ### Detailed Description
 <p>
-FOR HPE SUPPORT USE ONLY.  This cmdlet will enable appliance level component debug logging for during issue triage.  Do not use this cmdlet unless otherwise instructed by HPE Support.
+FOR HP SUPPORT USE ONLY.  This cmdlet will enable appliance level component debug logging for during issue triage.  Do not use this cmdlet unless otherwise instructed by HP Support.
 
 
 ### Parameters
@@ -78,8 +78,6 @@ _**System.Management.Automation.PSCustomObject**_
 ### Related Links
 
 * [Disable-HPOVDebug](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVDebug)
-* [Get-HPOVApplianceGlobalSetting](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceGlobalSetting)
-* [Set-HPOVApplianceGlobalSetting](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceGlobalSetting)
 
 
 ***

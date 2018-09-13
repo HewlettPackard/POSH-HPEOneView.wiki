@@ -10,15 +10,15 @@ Modify an existing hypervisor manager.
 
 ### SYNTAX
 <p>
-<pre><code>Set-HPOVHypervisorManager [-InputObject] &lt;HPOneView.Cluster.HypervisorManager&gt;[ [-Hostname] &lt;string&gt;][ [-DisplayName] &lt;string&gt;][ [-Port] &lt;int&gt;][ [-Credential] &lt;PSCredential&gt;][ [-VirtualSwitchType] &lt;string&gt;][ [-DistributedSwitchUsage] &lt;string&gt;][ [-DistributedSwitchVersion] &lt;string&gt;][ [-HAEnabled] &lt;bool&gt;][ [-DRSEnabled] &lt;bool&gt;][ [-MultiNicVMotionEnabled] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVHypervisorManager [-InputObject] &lt;HPOneView.Cluster.HypervisorManager&gt;[ [-Hostname] &lt;String&gt;][ [-DisplayName] &lt;String&gt;][ [-Port] &lt;int&gt;][ [-Credential] &lt;PSCredential&gt;][ [-VirtualSwitchType] &lt;String&gt;][ [-DistributedSwitchUsage] &lt;String&gt;][ [-DistributedSwitchVersion] &lt;String&gt;][ [-HAEnabled] &lt;bool&gt;][ [-DRSEnabled] &lt;bool&gt;][ [-MultiNicVMotionEnabled] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
-You can register a new hypervisor manager with HPE OneView by providing the hostname and credentials. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile. 
+You can register a new hypervisor manager with HPE OneView by providing the hostname and credentials. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile.
 
 A valid hypervisor manager certificate must be added to HPE OneView trust store to be able to successfully communicate with a hypervisor manager.
 
-The user must have an infrastructure administrator privilege to register or update the hypervisor manager resource in HPE OneView. You can assign scopes to the hypervisor manager resource in HPE OneView. 
+The user must have an infrastructure administrator privilege to register or update the hypervisor manager resource in HPE OneView.
 
 
 ### Parameters
@@ -43,34 +43,34 @@ Use this parameter if you want to provide a PSCredential object instead.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -DRSEnabled &lt;bool&gt;<p>
-Choose to enable or disable VMware DRS.  Additional DRS policy settings must be made within the vSphere client.
+Choose to enable or disable VMware DRS. Additional DRS policy settings must be made within the vSphere client.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -DisplayName &lt;string&gt;<p>
-Change the hypervisor managers display name.  Used for resource lookup.
+ -DisplayName &lt;String&gt;<p>
+Change the hypervisor managers display name. Used for resource lookup.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -DistributedSwitchUsage &lt;string&gt;<p>
-Applicable only when vSwitch type is Distributed. This specifies which networks should be configured for distributed switches.  Allowed values:
+ -DistributedSwitchUsage &lt;String&gt;<p>
+Applicable only when vSwitch type is Distributed. This specifies which networks should be configured for distributed switches. Allowed values:
 
 	* AllNetworks - Configures all the networks in the hypervisor cluster profile with distributed virtual switches. All networks include Management, special purpose and general purpose networks. The special purpose networks comprise VM Migration, iSCSI and Fault Tolerance.
-	*  GeneralNetworks - Configures the general purpose networks in the hypervisor cluster profile with distributed virtual switches.
+	* GeneralNetworks - Configures the general purpose networks in the hypervisor cluster profile with distributed virtual switches.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -DistributedSwitchVersion &lt;string&gt;<p>
+ -DistributedSwitchVersion &lt;String&gt;<p>
 Applicable only when vSwitch type is of type distributed. Configures distributed virtual switch with the specified version, and must be supported by the Hypervisor Manager.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -HAEnabled &lt;bool&gt;<p>
-Enable VMware High Availability on a hypervisor cluster to ensure decreased downtime in a virtual environment.  Additional VMware HA settings much be made within the vSphere client.
+Enable VMware High Availability on a hypervisor cluster to ensure decreased downtime in a virtual environment. Additional VMware HA settings much be made within the vSphere client.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Hostname &lt;string&gt;<p>
+ -Hostname &lt;String&gt;<p>
 Update the vCenter hostname or IP Address.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -90,7 +90,7 @@ Modify the vCenter API SSL port.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -VirtualSwitchType &lt;string&gt;<p>
+ -VirtualSwitchType &lt;String&gt;<p>
 Configures virtual switch on a hypervisor with a specified type. Allowed values:
 
 	* Standard - A virtual switch configured and managed at the hypervisor level; provides networking to virtual machines and VM kernels.
@@ -124,14 +124,12 @@ Async task Resource object for configuring port monitoring on the requested logi
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $Manager = Get-HPOVHypervisorManager -Name vCenter1 -ErrorAction Stop
-Set-HPOVHypervisorManager -InputObject $Manager -Credential (Get-Credential NewUser@domain.com -Message Password) -DRSEnabled $true
-</pre>
+Set-HPOVHypervisorManager -InputObject $Manager -Credential (Get-Credential NewUser@domain.com -Message Password) -DRSEnabled $true</pre>
 Update the vCenter credentials to use for the conencted hypervisor manager, and enable DRS preference to true.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVHypervisorManager -Name vCenter1 -ErrorAction Stop | Set-HPOVHypervisorManager -VirtualSwitchType Distributed -DistributedSwitchUsage AllNetworks -DistributedSwitchVersion 6.0 
-</pre>
+Get-HPOVHypervisorManager -Name vCenter1 -ErrorAction Stop | Set-HPOVHypervisorManager -VirtualSwitchType Distributed -DistributedSwitchUsage AllNetworks -DistributedSwitchVersion 6.0 </pre>
 Change the vCenter preferences to enable Distributed virtual switch for all networking, and set the distributed switch version to 6.0.
 
 
@@ -144,23 +142,13 @@ $Manager.AvailableDvsVersions
 5.0.0
 5.1.0
 5.5.0
-Set-HPOVHypervisorManager -DistributedSwitchVersion 5.5.0 
-</pre>
+Set-HPOVHypervisorManager -DistributedSwitchVersion 5.5.0 </pre>
 Get the hypervisor manager, display the supported and available distribute switch versions, and set the manager to the maximum supported version 5.5.0.
 
 
 
 ### Related Links
 
-* [New-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
-* [New-HPOVServerProfileAssign](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileAssign)
-* [New-HPOVServerProfileAttachVolume](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileAttachVolume)
-* [New-HPOVServerProfileConnection](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileConnection)
-* [New-HPOVServerProfileLogicalDisk](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileLogicalDisk)
-* [New-HPOVServerProfileLogicalDiskController](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileLogicalDiskController)
-* [New-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileTemplate)
-* [Remove-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
-* [Remove-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfileTemplate)
 * [Add-HPOVHypervisorManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVHypervisorManager)
 * [Get-HPOVHypervisorManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVHypervisorManager)
 * [Remove-HPOVHypervisorManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVHypervisorManager)

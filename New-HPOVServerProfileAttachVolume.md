@@ -103,9 +103,9 @@ Accepted values:
 	* Solaris11 = "Solaris 11"
 	* ONTAP     = "NetApp/ONTAP"
 	* OEL       = "OE Linux UEK (5.x, 6.x)"
-	* HPUX11iv1 = "HPE-UX (11i v1, 11i v2)"
-	* HPUX11iv2 = "HPE-UX (11i v1, 11i v2)"
-	* HPUX11iv3 = "HPE-UX (11i v3)"
+	* HPUX11iv1 = "HP-UX (11i v1, 11i v2)"
+	* HPUX11iv2 = "HP-UX (11i v1, 11i v2)"
+	* HPUX11iv3 = "HP-UX (11i v3)"
 	* SUSE      = "SuSE (10.x, 11.x)"
 	* SUSE9     = "SuSE Linux (Pre SLES 10)"
 	* Inform    = "InForm"
@@ -285,18 +285,6 @@ Create a new ephemeral storage volume attachment, using a storage volume templat
 
 ### Related Links
 
-* [New-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
-* [New-HPOVServerProfileAssign](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileAssign)
-* [New-HPOVServerProfileConnection](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileConnection)
-* [New-HPOVServerProfileLogicalDisk](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileLogicalDisk)
-* [New-HPOVServerProfileLogicalDiskController](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileLogicalDiskController)
-* [New-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileTemplate)
-* [Remove-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
-* [Remove-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfileTemplate)
-* [Add-HPOVHypervisorManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVHypervisorManager)
-* [Get-HPOVHypervisorManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVHypervisorManager)
-* [Remove-HPOVHypervisorManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVHypervisorManager)
-* [Set-HPOVHypervisorManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVHypervisorManager)
 
 
 ***

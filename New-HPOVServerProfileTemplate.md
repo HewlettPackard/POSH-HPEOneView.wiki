@@ -12,8 +12,8 @@ Create a Server Profile Template
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-ManageConnections] &lt;Boolean&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentPlanAttributes] &lt;Array&gt;][ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-SecureBoot] &lt;string&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-SANStorage] &lt;SwitchParameter&gt;][ [-HostOStype] &lt;String&gt;][ [-StorageVolume] &lt;Object&gt;][ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-ManageConnections] &lt;Boolean&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentPlanAttributes] &lt;Array&gt;][ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-SecureBoot] &lt;string&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-EvenPathDisabled] &lt;SwitchParameter&gt;][ [-OddPathDisabled] &lt;SwitchParameter&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-ManageConnections] &lt;Boolean&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentPlanAttributes] &lt;Array&gt;][ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-SecureBoot] &lt;String&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-SANStorage] &lt;SwitchParameter&gt;][ [-HostOStype] &lt;String&gt;][ [-StorageVolume] &lt;Object&gt;][ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-ManageConnections] &lt;Boolean&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentPlanAttributes] &lt;Array&gt;][ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-SecureBoot] &lt;String&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-EvenPathDisabled] &lt;SwitchParameter&gt;][ [-OddPathDisabled] &lt;SwitchParameter&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -91,7 +91,7 @@ Sets the boot mode as one of the following:
 	* BIOS
 	* Unmanaged
 
-If you select UEFI or UEFI optimized for an HPE ProLiant DL Gen9 rack mount server, the remaining boot setting available is the PXE boot policy.
+If you select UEFI or UEFI optimized for an HP ProLiant DL Gen9 rack mount server, the remaining boot setting available is the PXE boot policy.
 
 For the UEFI or UEFI optimized boot mode options, the boot mode choice should be based on the expected OS and required boot features for the server hardware. UEFI optimized boot mode reduces the time the system spends in POST (Video driver initialization). In order to select the appropriate boot mode, consider the following:
 	
@@ -169,7 +169,7 @@ Optional description for this server profile template.
 
  -EnclosureGroup &lt;Object&gt;<p>
 Aliases [-eg]
-The Enclosure Group resource the Server Profile Template will be bound to.  When assigning to an Enclosure Group, OneView will then determine what farbic connectivity and storage devices are available. 
+The Enclosure Group resource the Server Profile Template will be bound to.  When assigning to an Enclosure Group, OneView will then determine what farbic connectivity and storage devices are available.
 
 <table><tbody><tr><td>Aliases</td><td>eg</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -199,8 +199,8 @@ Aliases [-FirmwareMode]
 
 Specify the Firmware Baseline Policy mode.  Avialable options are:
 
-	* FirmwareOnly - Updates the system firmware without powering down the server hardware using using HPE Smart Update Tools. 
-	* FirmwareAndSoftware - Updates the firmware and OS drivers without powering down the server hardware using HPE Smart Update Tools.
+	* FirmwareOnly - Updates the system firmware without powering down the server hardware using using HP Smart Update Tools. 
+	* FirmwareAndSoftware - Updates the firmware and OS drivers without powering down the server hardware using HP Smart Update Tools.
 	* FirmwareOffline - Manages the firmware through HPE OneView. Selecting this option requires the server hardware to be powered down.
 
 <table><tbody><tr><td>Aliases</td><td>FirmwareMode</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>FirmwareAndSoftware</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -249,9 +249,9 @@ Optional. Specify the Host OS type, which will set the Host OS value when HPE On
 	* Solaris11 = "Solaris 11"
 	* ONTAP     = "NetApp/ONTAP"
 	* OEL       = "OE Linux UEK (5.x, 6.x)"
-	* HPUX11iv1 = "HPE-UX (11i v1, 11i v2)"
-	* HPUX11iv2 = "HPE-UX (11i v1, 11i v2)"
-	* HPUX11iv3 = "HPE-UX (11i v3)"
+	* HPUX11iv1 = "HP-UX (11i v1, 11i v2)"
+	* HPUX11iv2 = "HP-UX (11i v1, 11i v2)"
+	* HPUX11iv3 = "HP-UX (11i v3)"
 	* SUSE      = "SuSE (10.x, 11.x)"
 	* SUSE9     = "SuSE Linux (Pre SLES 10)"
 	* Inform    = "InForm"
@@ -326,8 +326,8 @@ Optional.  Enable SAN Storage Management within the Server Profile.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -SecureBoot &lt;string&gt;<p>
-Specify if secure boot should be Unmanaged, Enabled or Disabled for Gen10 and newer servers.  Boot Mode must be set to 'UEFI Optimized'.
+ -SecureBoot &lt;String&gt;<p>
+Specify if secure boot should be Unmanaged, Enabled or Disabled for Gen10 and newer servers. Boot Mode must be set to 'UEFI Optimized'.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -409,7 +409,7 @@ If successful returns a task resource which may be polled to follow the progress
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-$Name = "HPE ProLiant BL460 Gen9 Profile Template"
+$Name = "HP ProLiant BL460 Gen9 Profile Template"
 $con1 = Get-HPOVNetwork "Net 41-A"  | New-HPOVServerProfileConnection -connectionId 1
 $con2 = Get-HPOVNetwork "Net 41-B"  | New-HPOVServerProfileConnection -connectionId 2
 $bl460SHT = Get-HPOVServerHardwareTypes -name "BL460c Gen9 1"
@@ -461,7 +461,7 @@ $profileName = "SQL DB Cluster Node Template v1.0"
 $bl660SHT = Get-HPOVServerHardwareTypes -name "BL660c Gen9 1"
 #display the BL660 Gen9 BIOS Settings
 $bl660SHT.biosSettings
-#Set HPE Power Profile (ID 210) to Maximum Performance and HPE Power Regulator (ID 140) to HPE Static High Performance Mode.
+#Set HP Power Profile (ID 210) to Maximum Performance and HP Power Regulator (ID 140) to HP Static High Performance Mode.
 $bl660bios = @(@{id=210;value=3},@{id=140;value=3})
 $enclosuregroup = Get-HPOVEnclosureGroup "Production EG1"
 $con1 = Get-HPOVNetwork "Net 41-A" | New-HPOVServerProfileConnection -connectionId 1
@@ -495,18 +495,12 @@ Create a BL Gen9 UEFI Server Profile template with Ethernet and FC connections, 
 
 ### Related Links
 
-* [New-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfile)
-* [New-HPOVServerProfileAssign](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileAssign)
-* [New-HPOVServerProfileAttachVolume](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileAttachVolume)
-* [New-HPOVServerProfileConnection](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileConnection)
-* [New-HPOVServerProfileLogicalDisk](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileLogicalDisk)
-* [New-HPOVServerProfileLogicalDiskController](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileLogicalDiskController)
-* [Remove-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
+* [Convert-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convert-HPOVServerProfileTemplate)
+* [ConvertTo-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/ConvertTo-HPOVServerProfileTemplate)
+* [Get-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileTemplate)
 * [Remove-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfileTemplate)
-* [Add-HPOVHypervisorManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVHypervisorManager)
-* [Get-HPOVHypervisorManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVHypervisorManager)
-* [Remove-HPOVHypervisorManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVHypervisorManager)
-* [Set-HPOVHypervisorManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVHypervisorManager)
+* [Save-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfileTemplate)
+* [Set-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfileTemplate)
 
 
 ***
