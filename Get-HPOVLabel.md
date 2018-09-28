@@ -140,8 +140,6 @@ Return all labels from the appliance.
 
 ### Related Links
 
-* [Add-HPOVResourceToLabel](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVResourceToLabel)
-* [Remove-HPOVResourceFromLabel](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceFromLabel)
 
 
 ***

@@ -290,9 +290,8 @@ Display the 10 most recent tasks from the specified appliance connection.
 
 ### Related Links
 
-* [Wait-HPOVTaskAccepted](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskAccepted)
-* [Wait-HPOVTaskStart](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
 * [Wait-HPOVTaskComplete](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
+* [Wait-HPOVTaskStart](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskStart)
 
 
 ***

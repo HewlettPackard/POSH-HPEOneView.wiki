@@ -214,8 +214,6 @@ Convert the MyLE1 Logical Enclosure to support Image Streamer, specifying uplink
 
 ### Related Links
 
-* [Get-HPOVLogicalEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalEnclosure)
-* [Get-HPOVNetwork](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVNetwork)
 
 
 ***

@@ -216,7 +216,6 @@ Search for all Uplink Set resources.
 
 ### Related Links
 
-* [Search-HPOVAssociations](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVAssociations)
 
 
 ***

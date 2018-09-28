@@ -138,7 +138,6 @@ Change the Administrator password, and prompted for both the original and new pa
 
 ### Related Links
 
-* [Set-HPOVApplianceNetworkConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceNetworkConfig)
 
 
 ***

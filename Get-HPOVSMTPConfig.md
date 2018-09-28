@@ -128,11 +128,6 @@ Get SMTP Email Alert configuration from the default appliance connection.
 ### Related Links
 
 * [Set-HPOVSMTPConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSMTPConfig)
-* [Test-HPOVEmailAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Test-HPOVEmailAlert)
-* [Add-HPOVSmtpAlertEmailFilter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
-* [Get-HPOVSmtpAlertEmailFilter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSmtpAlertEmailFilter)
-* [Set-HPOVSmtpConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSmtpConfig)
-* [Set-HPOVSmtpConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSmtpConfig)
 
 
 ***

@@ -273,10 +273,6 @@ Create a new SNMPv3 user for the appliance.
 
 * [Get-HPOVSnmpV3User](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSnmpV3User)
 * [Remove-HPOVSnmpV3User](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVSnmpV3User)
-* [Get-HPOVSnmpV3User](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSnmpV3User)
-* [Remove-HPOVSnmpV3User](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVSnmpV3User)
-* [Get-HPOVSnmpV3User](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSnmpV3User)
-* [Remove-HPOVSnmpV3User](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVSnmpV3User)
 
 
 ***

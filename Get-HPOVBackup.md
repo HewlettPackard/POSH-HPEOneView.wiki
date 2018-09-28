@@ -170,13 +170,6 @@ This command will return applinace backups that were created before 2017/01/01.
 
 * [New-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
 * [Save-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVBackup)
-* [Get-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAutomaticBackupConfig)
-* [Set-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAutomaticBackupConfig)
-* [New-HPOVRestore](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRestore)
-* [New-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
-* [Save-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVBackup)
-* [New-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
-* [Save-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVBackup)
 
 
 ***

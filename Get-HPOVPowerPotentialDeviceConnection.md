@@ -152,9 +152,6 @@ Return the potential power device connections for the "iPDU_A" power delivery de
 
 ### Related Links
 
-* [Get-HPOVPowerDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVPowerDevice)
-* [Add-HPOVPowerDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVPowerDevice)
-* [Remove-HPOVPowerDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPowerDevice)
 
 
 ***

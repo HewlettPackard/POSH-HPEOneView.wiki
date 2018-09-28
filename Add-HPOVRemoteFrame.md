@@ -146,8 +146,6 @@ Add the specified remote HPE Synergy Frame.
 
 ### Related Links
 
-* [Get-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
-* [Get-HPOVEnclosureGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
 
 
 ***

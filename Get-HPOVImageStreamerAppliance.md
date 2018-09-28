@@ -162,11 +162,6 @@ Retrieve the Image Streamer Appliance "0000A66102, appliance 2".
 
 ### Related Links
 
-* [Get-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVOSDeploymentServer)
-* [New-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVOSDeploymentServer)
-* [Remove-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVOSDeploymentServer)
-* [Get-HPOVDeploymentPlan](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDeploymentPlan)
-* [Get-HPOVDeploymentPlanAttributes](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDeploymentPlanAttributes)
 
 
 ***

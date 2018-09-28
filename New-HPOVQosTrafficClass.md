@@ -316,8 +316,6 @@ Create new traffic class objects 'Class1' and 'Class2', creating a new collectio
 
 ### Related Links
 
-* [New-HPOVQosConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVQosConfig)
-* [New-HPOVLogicalInterconnectGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup)
 
 
 ***

@@ -12,9 +12,9 @@ Migrate Virtual Connect Manager to HPE OneView.
 
 ### SYNTAX
 <p>
-<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt;[ [-OACredential] &lt;PSCredential&gt;] [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt;[ [-VCMCredential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt;[ [-OACredential] &lt;PSCredential&gt;] [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt;[ [-VCMCredential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt;[ [-VCEMUser] &lt;String&gt;][ [-VCEMPassword] &lt;String&gt;][ [-VCEMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-OAUserName] &lt;String&gt; [-OAPassword] &lt;String&gt;[ [-OACredential] &lt;PSCredential&gt;] [-VCMUserName] &lt;String&gt; [-VCMPassword] &lt;String&gt;[ [-VCMCredential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt;[ [-Report] &lt;SwitchParameter&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-Path] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt;[ [-OAUserName] &lt;String&gt;][ [-OAPassword] &lt;String&gt;][ [-OACredential] &lt;PSCredential&gt;][ [-VCMUserName] &lt;String&gt;][ [-VCMPassword] &lt;String&gt;][ [-VCMCredential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt;[ [-OAUserName] &lt;String&gt;][ [-OAPassword] &lt;String&gt;][ [-OACredential] &lt;PSCredential&gt;][ [-VCMUserName] &lt;String&gt;][ [-VCMPassword] &lt;String&gt;][ [-VCMCredential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt;[ [-VCEMUser] &lt;String&gt;][ [-VCEMPassword] &lt;String&gt;][ [-VCEMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt;[ [-OAUserName] &lt;String&gt;][ [-OAPassword] &lt;String&gt;][ [-OACredential] &lt;PSCredential&gt;][ [-VCMUserName] &lt;String&gt;][ [-VCMPassword] &lt;String&gt;][ [-VCMCredential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt;[ [-Report] &lt;SwitchParameter&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-Path] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -90,13 +90,13 @@ REQUIRED. IP address or FQDN of the Primary Onboard Administrator in the target 
 Aliases [-op]
 Parameter is being deprecated. Please transition to using -OACredential. Password for the Administrator account of the target OA.
 
-<table><tbody><tr><td>Aliases</td><td>op</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>op</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -OAUserName &lt;String&gt;<p>
 Aliases [-ou]
 Parameter is being deprecated. Please transition to using -OACredential. Administrator account of the target OA.
 
-<table><tbody><tr><td>Aliases</td><td>ou</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>ou</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Path &lt;String&gt;<p>
 The directory path in which to save the report output to a file.
@@ -143,14 +143,14 @@ PSCredential object containing the username and password details for the c-Class
 Aliases [-vp]
 Parameter is being deprecated. Please transition to using -VCMCredential. Password for the Administrator account of Virtual Connect Manager.
 
-<table><tbody><tr><td>Aliases</td><td>vp</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>vp</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -VCMUserName &lt;String&gt;<p>
 Aliases [-vu]
 Parameter is being deprecated. Please transition to using -VCMCredential.
 Username for the administrator account for Virtual Connect Manager.
 
-<table><tbody><tr><td>Aliases</td><td>vu</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>vu</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -WhatIf &lt;&gt;<p>
 
@@ -418,10 +418,6 @@ Perform a migration of a VCEM managed enclosure to HP OneView.
 
 ### Related Links
 
-* [Get-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
-* [Add-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVEnclosure)
-* [Update-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVEnclosure)
-* [Remove-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVEnclosure)
 
 
 ***

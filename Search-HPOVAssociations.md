@@ -234,7 +234,6 @@ Return any BLADE_TO_PROFILE associations that have an end object with the specif
 
 ### Related Links
 
-* [Search-HPOVIndex](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Search-HPOVIndex)
 
 
 ***

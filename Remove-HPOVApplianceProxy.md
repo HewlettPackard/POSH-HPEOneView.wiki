@@ -155,14 +155,6 @@ Remove the configured HTTP/HTTP proxy settings on the appliance.
 
 * [Get-HPOVApplianceProxy](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceProxy)
 * [Set-HPOVApplianceProxy](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceProxy)
-* [Get-HPOVApplianceProxy](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceProxy)
-* [Restart-HPOVAppliance](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVAppliance)
-* [Set-HPOVApplianceProxy](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceProxy)
-* [Stop-HPOVAppliance](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVAppliance)
-* [Get-HPOVApplianceProxy](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceProxy)
-* [Restart-HPOVAppliance](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVAppliance)
-* [Set-HPOVApplianceProxy](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceProxy)
-* [Stop-HPOVAppliance](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVAppliance)
 
 
 ***

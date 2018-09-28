@@ -267,8 +267,6 @@ Get the Service Alerts within the specified date range for the specified server 
 
 ### Related Links
 
-* [Get-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert)
-* [Set-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAlert)
 
 
 ***

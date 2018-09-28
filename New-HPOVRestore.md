@@ -190,7 +190,6 @@ Upload a backup file to restore in the appliance.
 
 ### Related Links
 
-* [New-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
 
 
 ***

@@ -250,8 +250,6 @@ Get the 'Production Networks' Uplink Set that is associated with 'Encl1-LI' Logi
 ### Related Links
 
 * [New-HPOVUplinkSet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUplinkSet)
-* [New-HPOVUplinkSet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUplinkSet)
-* [New-HPOVUplinkSet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVUplinkSet)
 
 
 ***

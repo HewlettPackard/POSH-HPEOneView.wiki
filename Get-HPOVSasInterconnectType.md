@@ -186,8 +186,6 @@ Returns just the 'Synergy 12Gb SAS Connection Module' SAS Interconnect Type obje
 
 ### Related Links
 
-* [New-HPOVLogicalInterconnectGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup)
-* [Get-HPOVLogicalInterconnectGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectGroup)
 
 
 ***

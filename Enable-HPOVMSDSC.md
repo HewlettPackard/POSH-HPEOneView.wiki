@@ -116,8 +116,6 @@ Configures Registry value to overload Write-Host, which then uses Write-Verbose.
 ### Related Links
 
 * [Disable-HPOVMSDSC](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVMSDSC)
-* [Disable-HPOVMSDSC](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVMSDSC)
-* [Disable-HPOVMSDSC](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVMSDSC)
 
 
 ***

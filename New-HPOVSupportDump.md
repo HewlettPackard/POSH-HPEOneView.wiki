@@ -242,7 +242,6 @@ Accepting the response from Get-HPOVLogicalInterconnect CMDLET for all Logical I
 
 ### Related Links
 
-* [Get-HPOVlogicalinterconnect](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVlogicalinterconnect)
 
 
 ***

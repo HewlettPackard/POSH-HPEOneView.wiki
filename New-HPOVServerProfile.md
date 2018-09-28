@@ -706,9 +706,9 @@ Create or Import a Server Profile
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt;[ [-Enclosure] &lt;Object&gt;][ [-EnclosureBay] &lt;Int32&gt;][ [-Server] &lt;Object&gt;][ [-Description] &lt;String&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;] [-ServerHardwareType] &lt;Object&gt;[ [-Firmware] &lt;SwitchParameter&gt;][ [-Baseline] &lt;Object&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-FirmwareActivateDateTime] &lt;DateTime&gt;] [-ForceInstallFirmware] &lt;SwitchParameter SwitchParameter&gt;[ [-Bios] &lt;SwitchParameter&gt;] [-BiosSettings] &lt;Array&gt; [-BootMode] &lt;String&gt; [-PxeBootPolicy] &lt;String&gt;[ [-ManageBoot] &lt;SwitchParameter&gt;] [-BootOrder] &lt;Array&gt;[ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;] [-Affinity] &lt;String&gt; [-MacAssignment] &lt;String&gt; [-WwnAssignment] &lt;String&gt; [-SnAssignment] &lt;String&gt; [-SerialNumber] &lt;String&gt; [-Uuid] &lt;String&gt; [-HideUnusedFlexNics] &lt;Boolean&gt;[ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentAttributes] &lt;Array&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt;[ [-Enclosure] &lt;Object&gt;][ [-EnclosureBay] &lt;Int32&gt;][ [-Server] &lt;Object&gt;][ [-Description] &lt;String&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;] [-ServerHardwareType] &lt;Object&gt;[ [-Firmware] &lt;SwitchParameter&gt;][ [-Baseline] &lt;Object&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-FirmwareActivateDateTime] &lt;DateTime&gt;] [-ForceInstallFirmware] &lt;SwitchParameter SwitchParameter&gt;[ [-Bios] &lt;SwitchParameter&gt;] [-BiosSettings] &lt;Array&gt; [-BootMode] &lt;String&gt; [-PxeBootPolicy] &lt;String&gt;[ [-ManageBoot] &lt;SwitchParameter&gt;] [-BootOrder] &lt;Array&gt;[ [-SecureBoot] &lt;String&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;] [-Affinity] &lt;String&gt; [-MacAssignment] &lt;String&gt; [-WwnAssignment] &lt;String&gt; [-SnAssignment] &lt;String&gt; [-SerialNumber] &lt;String&gt; [-Uuid] &lt;String&gt; [-HideUnusedFlexNics] &lt;Boolean&gt;[ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentAttributes] &lt;Array&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt;[ [-ServerProfileTemplate] &lt;Object&gt;][ [-Enclosure] &lt;Object&gt;][ [-EnclosureBay] &lt;Int32&gt;][ [-Server] &lt;Object&gt;][ [-Description] &lt;String&gt;][ [-Connections] &lt;Array&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-FirmwareActivateDateTime] &lt;DateTime&gt;] [-ForceInstallFirmware] &lt;SwitchParameter SwitchParameter&gt;[ [-ManageBoot] &lt;SwitchParameter&gt;] [-IscsiIPv4Address] &lt;Array&gt; [-ISCSIInitatorName] &lt;String&gt; [-ChapSecret] &lt;SecureString&gt; [-MutualChapSecret] &lt;SecureString&gt;[ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentAttributes] &lt;Array&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt;[ [-SANStorage] &lt;SwitchParameter&gt;] [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt;[ [-Enclosure] &lt;Object&gt;][ [-EnclosureBay] &lt;Int32&gt;][ [-Server] &lt;Object&gt;][ [-Description] &lt;String&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;] [-ServerHardwareType] &lt;Object&gt;[ [-Firmware] &lt;SwitchParameter&gt;][ [-Baseline] &lt;Object&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-FirmwareActivateDateTime] &lt;DateTime&gt;] [-ForceInstallFirmware] &lt;SwitchParameter SwitchParameter&gt;[ [-Bios] &lt;SwitchParameter&gt;] [-BiosSettings] &lt;Array&gt; [-BootMode] &lt;String&gt; [-PxeBootPolicy] &lt;String&gt;[ [-ManageBoot] &lt;SwitchParameter&gt;] [-BootOrder] &lt;Array&gt;[ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-EvenPathDisabled] &lt;SwitchParameter&gt;][ [-OddPathDisabled] &lt;SwitchParameter&gt;] [-Affinity] &lt;String&gt; [-MacAssignment] &lt;String&gt; [-WwnAssignment] &lt;String&gt; [-SnAssignment] &lt;String&gt; [-SerialNumber] &lt;String&gt; [-Uuid] &lt;String&gt; [-HideUnusedFlexNics] &lt;Boolean&gt;[ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentAttributes] &lt;Array&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt;[ [-SANStorage] &lt;SwitchParameter&gt;] [-HostOStype] &lt;String&gt; [-StorageVolume] &lt;Object&gt;[ [-Enclosure] &lt;Object&gt;][ [-EnclosureBay] &lt;Int32&gt;][ [-Server] &lt;Object&gt;][ [-Description] &lt;String&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;] [-ServerHardwareType] &lt;Object&gt;[ [-Firmware] &lt;SwitchParameter&gt;][ [-Baseline] &lt;Object&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-FirmwareActivateDateTime] &lt;DateTime&gt;] [-ForceInstallFirmware] &lt;SwitchParameter SwitchParameter&gt;[ [-Bios] &lt;SwitchParameter&gt;] [-BiosSettings] &lt;Array&gt; [-BootMode] &lt;String&gt; [-PxeBootPolicy] &lt;String&gt;[ [-ManageBoot] &lt;SwitchParameter&gt;] [-BootOrder] &lt;Array&gt;[ [-SecureBoot] &lt;String&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-EvenPathDisabled] &lt;SwitchParameter&gt;][ [-OddPathDisabled] &lt;SwitchParameter&gt;] [-Affinity] &lt;String&gt; [-MacAssignment] &lt;String&gt; [-WwnAssignment] &lt;String&gt; [-SnAssignment] &lt;String&gt; [-SerialNumber] &lt;String&gt; [-Uuid] &lt;String&gt; [-HideUnusedFlexNics] &lt;Boolean&gt;[ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentAttributes] &lt;Array&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfile [-IscsiIPv4Address] &lt;Array&gt; [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfile[ [-Import] &lt;SwitchParameter&gt;] [-ProfileObj] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -1090,6 +1090,11 @@ Optional.  Enable SAN Storage Management within the Server Profile.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
+ -SecureBoot &lt;String&gt;<p>
+Specify if secure boot should be Unmanaged, Enabled or Disabled for Gen10 and newer servers. Boot Mode must be set to 'UEFI Optimized'.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
  -SerialNumber &lt;String&gt;<p>
 When specifying snAssignment parameter to UserDefined, you can provide a user defined Serial Number value.  You must also specify the UUID by using the uuid parameter.
 
@@ -1361,53 +1366,27 @@ Retrieve list of all JSON files in C:\profiles, then pass each file and its full
 
 ### Related Links
 
-* [Get-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
-* [Get-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
-* [Copy-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVServerProfile)
-* [Save-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfile)
-* [Update-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
-* [New-HPOVServerProfileAssign](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileAssign)
-* [Remove-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
-* [Get-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileTemplate)
-* [New-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileTemplate)
-* [Join-HPOVServerProfileToTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Join-HPOVServerProfileToTemplate)
+* [Convert-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convert-HPOVServerProfile)
+* [Convert-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convert-HPOVServerProfileTemplate)
 * [ConvertTo-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/ConvertTo-HPOVServerProfileTemplate)
-* [Get-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
-* [Get-HPOVServerHardwareType](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerHardwareType)
+* [Copy-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVServerProfile)
+* [Get-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
+* [Get-HPOVServerProfileConnectionList](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnectionList)
+* [Get-HPOVServerProfileMessage](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileMessage)
+* [Get-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileTemplate)
+* [Join-HPOVServerProfileToTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Join-HPOVServerProfileToTemplate)
+* [New-HPOVServerProfileAssign](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileAssign)
+* [New-HPOVServerProfileAttachVolume](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileAttachVolume)
 * [New-HPOVServerProfileConnection](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileConnection)
 * [New-HPOVServerProfileLogicalDisk](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileLogicalDisk)
-* [Get-HPOVServerProfileConnectionList](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnectionList)
-* [New-HPOVServerProfileAttachVolume](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileAttachVolume)
-* [Get-HPOVAvailableDriveType](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAvailableDriveType)
-* [Wait-HPOVTaskComplete](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
-* [Convert-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convert-HPOVServerProfile)
-* [Add-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVServer)
-* [Convert-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convert-HPOVServerProfile)
-* [Copy-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVServerProfile)
-* [Get-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
-* [Get-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
-* [Remove-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServer)
+* [New-HPOVServerProfileLogicalDiskController](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileLogicalDiskController)
+* [New-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVServerProfileTemplate)
 * [Remove-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
-* [Restart-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVServer)
+* [Remove-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfileTemplate)
 * [Save-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfile)
+* [Save-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfileTemplate)
 * [Set-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfile)
-* [Start-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Start-HPOVServer)
-* [Stop-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVServer)
-* [Update-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServer)
-* [Update-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
-* [Add-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVServer)
-* [Convert-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convert-HPOVServerProfile)
-* [Copy-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVServerProfile)
-* [Get-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
-* [Get-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
-* [Remove-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServer)
-* [Remove-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVServerProfile)
-* [Restart-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Restart-HPOVServer)
-* [Save-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfile)
-* [Set-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfile)
-* [Start-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Start-HPOVServer)
-* [Stop-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVServer)
-* [Update-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServer)
+* [Set-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfileTemplate)
 * [Update-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
 
 

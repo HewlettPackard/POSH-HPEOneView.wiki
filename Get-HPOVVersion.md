@@ -208,7 +208,6 @@ Display the installed library version, and check for availability of an updated 
 
 ### Related Links
 
-* [Get-HPOVCommandTrace](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVCommandTrace)
 
 
 ***

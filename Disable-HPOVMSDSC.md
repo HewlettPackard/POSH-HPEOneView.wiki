@@ -116,8 +116,6 @@ Configures Registry value to no longer overload Write-Host.
 ### Related Links
 
 * [Enable-HPOVMSDSC](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVMSDSC)
-* [Enable-HPOVMSDSC](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVMSDSC)
-* [Enable-HPOVMSDSC](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVMSDSC)
 
 
 ***

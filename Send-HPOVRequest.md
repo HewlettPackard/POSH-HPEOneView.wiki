@@ -298,7 +298,6 @@ Updates the name of the enclosure object specified by the uri and Appliance Conn
 
 ### Related Links
 
-* [Connect-HPOVmgmt](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVmgmt)
 
 
 ***

@@ -150,7 +150,6 @@ Connect to the appliance, then launch default web browser to the appliance dashb
 
 ### Related Links
 
-* [Connect-HPOVMgmt](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Connect-HPOVMgmt)
 
 
 ***

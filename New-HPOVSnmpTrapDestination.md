@@ -276,8 +276,6 @@ Create a new SNMP Configuration object, with the specified Trap Destinations, an
 
 ### Related Links
 
-* [New-HPOVSnmpConfiguration](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVSnmpConfiguration)
-* [New-HPOVLogicalInterconnectGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalInterconnectGroup)
 
 
 ***

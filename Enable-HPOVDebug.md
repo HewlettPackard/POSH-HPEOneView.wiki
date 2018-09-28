@@ -158,8 +158,6 @@ _**System.Management.Automation.PSCustomObject**_
 ### Related Links
 
 * [Disable-HPOVDebug](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVDebug)
-* [Disable-HPOVDebug](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVDebug)
-* [Disable-HPOVDebug](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVDebug)
 
 
 ***

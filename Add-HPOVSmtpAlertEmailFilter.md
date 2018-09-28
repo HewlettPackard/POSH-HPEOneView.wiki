@@ -208,8 +208,6 @@ Create a new email critical alert for the two scope names, and return the Async 
 
 ### Related Links
 
-* [Set-HPOVSMTPConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSMTPConfig)
-* [Get-HPOVSMTPConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig)
 
 
 ***

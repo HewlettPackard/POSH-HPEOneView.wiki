@@ -162,7 +162,6 @@ Get all available Synergy Drive Enclosures.
 
 ### Related Links
 
-* [Get-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
 
 
 ***
