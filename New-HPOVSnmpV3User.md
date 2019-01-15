@@ -11,7 +11,7 @@ Create a new SNMPv3 user from appliance or Logical Interconnect/Switch resoure.
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt;[ [-SecurityLevel] &lt;String&gt;][ [-AuthProtocol] &lt;String&gt;][ [-AuthPassword] &lt;SecureString&gt;][ [-PrivProtocol] &lt;String&gt;][ [-PrivPassword] &lt;SecureString&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt;[ [-SecurityLevel] &lt;String&gt;][ [-AuthProtocol] &lt;String&gt;][ [-AuthPassword] &lt;SecureString&gt;][ [-PrivProtocol] &lt;String&gt;][ [-PrivPassword] &lt;SecureString&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [-ApplianceSnmpUser] &lt;SwitchParameter&gt;[ [-SecurityLevel] &lt;String&gt;][ [-AuthProtocol] &lt;String&gt;][ [-AuthPassword] &lt;SecureString&gt;][ [-PrivProtocol] &lt;String&gt;][ [-PrivPassword] &lt;SecureString&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description

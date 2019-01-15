@@ -13,6 +13,7 @@ Add SMPT Email Alert Filter
 ### SYNTAX
 <p>
 <pre><code>Add-HPOVSmtpAlertEmailFilter [-Name] &lt;String&gt; [-Emails] &lt;Array&gt;[ [-Filter] &lt;String&gt;][ [-Scope] &lt;Array&gt;][ [-ScopeMatchPreference] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVSmtpAlertEmailFilter [-RemoteSupportFilter] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -53,6 +54,11 @@ Example:  CPU status:"warning" or status:"critical"
 Name of the Filter you are creating.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -RemoteSupportFilter &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Scope &lt;Array&gt;<p>
 Scope(s) the Filter should apply to.  Omitting parameter will apply filter to all defined scopes.  Value is an Array of <HPOneView.Appliance.ScopeResource> or <System.String> of 1 or more names of Scopes.

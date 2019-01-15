@@ -69,13 +69,15 @@ If the resource is already assigned a valid upgraded license, a null response is
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-$Server = Get-HPOVServer -Name iLO123.domain.com -ErrorActio Stop Update-HPOVServerHardwareLicenseIntent -InputObject $Server
+$Server = Get-HPOVServer -Name iLO123.domain.com -ErrorAction Stop
+Update-HPOVServerHardwareLicenseIntent -InputObject $Server
 </pre>
 Get the specific server resource, and attempt upgrading the license to "OneView".
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$Servers = Get-HPOVServer | ? licenseIntent -ew "OneViewNoIlo" $Tasks = $Servers | Update-HPOVServerHardwareLicenseIntent -async
+$Servers = Get-HPOVServer | ? licensingIntent -eq "OneViewNoIlo"
+$Tasks = $Servers | Update-HPOVServerHardwareLicenseIntent -async
 </pre>
 Get server resources with "OneViewNoIlo" license, and attempt upgrading the license to "OneView".
 

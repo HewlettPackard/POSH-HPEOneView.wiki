@@ -8,7 +8,7 @@
 
 ## Show-HPOVActiveUser
 <p>
-Get HPE Synergy Image Streamer deployment plan parameters.
+Display active and connected users.
 
 ### SYNTAX
 <p>
@@ -16,7 +16,7 @@ Get HPE Synergy Image Streamer deployment plan parameters.
 
 ### Detailed Description
 <p>
-HPE Synergy Image Streamer allows administrators to rapidly provision stateless operating systems along with bare metal provisioning.  An OS Deployment Plan dicates the characteristics of the OS, including vendor, version, boot disk size, and OS personalization parameters.  This Cmdlet will return OS Deployment Plan available and editable parameters.
+Use this Cmdlet to display active and connected users to an HPE OneView or Synergy management appliance.  Infrastructure administrator or Security administrator role is required in order to view all connected users.
 
 
 ### Parameters
@@ -36,27 +36,27 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**HPOneView.Appliance.OSDeploymentPlan [System.Management.Automation.PSCustomObject]**_
+_**None.  You cannot pipe objects to this cmdlet.**_
 
- The OS Deployment Plan from Get-HPOVOSDeploymentPlan.
+ 
 
 
 
 ### Return Values
 
-_**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
+_**HPOneView.Appliance.ActiveUserSession**_
 
  
 
-The object containined the Name of the parameter, and its default Value.
+Connected user session and its details.
 
 
 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVOSDeploymentPlan -Name "RHEL 7.2 OS" -ErrorAction Stop | Get-HPOVOSDeploymentPlanAttribute</pre>
-Return OS Deployment Plan parameters from the "RHEL 7.2 OS" deployment plan.
+Get-HPOVActiveUser  UserName              LoginDomain       ClientHost    LoginTime --------              -----------       ----------    --------- BobSmith@domain.local doctors-lab.local 192.168.19.3  11/1/2018 9: 39: 34 PM administrator         Local             192.168.19.20 11/7/2018 1: 58: 48 PM Administrator         Local             192.168.19.3  11/10/2018 5: 36: 39 AM</pre>
+Display connected active users to the appliance.
 
 
 

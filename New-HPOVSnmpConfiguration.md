@@ -12,7 +12,8 @@ Create SNMP LIG Configuration Object
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVSnmpConfiguration [-ReadCommunity] &lt;String&gt; [-Contact] &lt;String&gt; [-AccessList] &lt;Array&gt; [-TrapDestinations] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVSnmpConfiguration [-ReadCommunity] &lt;String&gt; [-SnmpV1] &lt;bool&gt; [-SnmpV3] &lt;bool&gt; [-Contact] &lt;String&gt; [-AccessList] &lt;Array&gt; [-TrapDestinations] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVSnmpConfiguration [-ReadCommunity] &lt;String&gt; [-SnmpV3] &lt;bool&gt; [-SnmpV3Users] &lt;SnmpV3User[]&gt; [-SnmpV1] &lt;bool&gt; [-Contact] &lt;String&gt; [-AccessList] &lt;Array&gt; [-TrapDestinations] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -33,6 +34,21 @@ SNMP Contact Name.
 
  -ReadCommunity &lt;String&gt;<p>
 The SNMP Read Community String to set.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SnmpV1 &lt;bool&gt;<p>
+Specify if SNMPv1 should be enabled.  Can be disabled when SNMPv3 is enabled.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SnmpV3 &lt;bool&gt;<p>
+Specify if SNMPv3 should be enabled.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SnmpV3Users &lt;SnmpV3User[]&gt;<p>
+Collection of SNMPv3 users to configure within the SNMP configuration object.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -66,9 +82,7 @@ SNMP Configuration object for a Logical Interconnect Group or Logical Interconne
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-$SnmpConfig = New-HPOVSnmpConfiguration -ReadCommunity MyR3adC0mmun1ty -AccessList "10.44.120.9/32","172.20.148.0/22
-New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -enableIgmpSnooping $True -igmpIdleTimeoutInterval 300 -LoopProtect $True -QosConfig $QosConfig
-
+$SnmpConfig = New-HPOVSnmpConfiguration -ReadCommunity MyR3adC0mmun1ty -AccessList "10.44.120.9/32","172.20.148.0/22 New-HPOVLogicalInterconnectGroup -LIGName "Flex10/10D and FlexFabric Production 1" -bays @{1 = "Flex1010D";2 = "Flex1010D";3 = "FlexFabric";4 = "FlexFabric"} -enableIgmpSnooping $True -igmpIdleTimeoutInterval 300 -LoopProtect $True -QosConfig $QosConfig
 </pre>
 Create a new QOS Configuration object,and use the created object to add to a new Logical Interconnect Group.
 

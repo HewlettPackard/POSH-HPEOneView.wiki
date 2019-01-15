@@ -13,7 +13,7 @@ Add a new Directory for Authentication
 ### SYNTAX
 <p>
 <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt;[ [-AD] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-Credential] &lt;PSCredential&gt;][ [-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt;[ [-OpenLDAP] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-Credential] &lt;PSCredential&gt;][ [-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt;[ [-OpenLDAP] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt;[ [-UserNamingAttribute] &lt;string&gt;] [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-Credential] &lt;PSCredential&gt;][ [-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -85,6 +85,12 @@ Array of Directory Servers and their settings.  Must include the following:
 Use to indicate the provided credential is a Service Account.  Required for when configuring an Active Directory auth directory for two-factor authentication.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -UserNamingAttribute &lt;string&gt;<p>
+Specify the naming attribute for OpenLDAP directories.  Allowed values: 	* CN 	* UID 
+Default Value: CN
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>CN</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Username &lt;String&gt;<p>
 Aliases [-u, -user]

@@ -12,8 +12,8 @@ Create a Server Profile Template
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-ManageConnections] &lt;Boolean&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentPlanAttributes] &lt;Array&gt;][ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-SecureBoot] &lt;String&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-SANStorage] &lt;SwitchParameter&gt;][ [-HostOStype] &lt;String&gt;][ [-StorageVolume] &lt;Object&gt;][ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-ManageConnections] &lt;Boolean&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentPlanAttributes] &lt;Array&gt;][ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-SecureBoot] &lt;String&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-EvenPathDisabled] &lt;SwitchParameter&gt;][ [-OddPathDisabled] &lt;SwitchParameter&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-ManageConnections] &lt;Boolean&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentPlanAttributes] &lt;Array&gt;][ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-SecureBoot] &lt;String&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-IscsiInitiatorNameAssignmet] &lt;string&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-PassThru] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfileTemplate [-Name] &lt;String&gt; [-ServerHardwareType] &lt;Object&gt;[ [-SANStorage] &lt;SwitchParameter&gt;][ [-HostOStype] &lt;String&gt;][ [-StorageVolume] &lt;Object&gt;][ [-Description] &lt;String&gt;][ [-ServerProfileDescription] &lt;String&gt;][ [-ManageConnections] &lt;Boolean&gt;][ [-Connections] &lt;Array&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Firmware] &lt;SwitchParameter&gt;][ [-FirmwareInstallMode] &lt;String&gt;][ [-FirmwareActivationMode] &lt;String&gt;][ [-Baseline] &lt;Object&gt;][ [-ForceInstallFirmware] &lt;SwitchParameter&gt;][ [-OSDeploymentPlan] &lt;Object&gt;][ [-OSDeploymentPlanAttributes] &lt;Array&gt;][ [-Bios] &lt;SwitchParameter&gt;][ [-BiosSettings] &lt;Array&gt;][ [-BootMode] &lt;String&gt;][ [-PxeBootPolicy] &lt;String&gt;][ [-ManageBoot] &lt;SwitchParameter&gt;][ [-BootOrder] &lt;Array&gt;][ [-SecureBoot] &lt;String&gt;][ [-LocalStorage] &lt;SwitchParameter&gt;][ [-StorageController] &lt;Object&gt;][ [-EvenPathDisabled] &lt;SwitchParameter&gt;][ [-OddPathDisabled] &lt;SwitchParameter&gt;][ [-Affinity] &lt;String&gt;][ [-MacAssignment] &lt;String&gt;][ [-WwnAssignment] &lt;String&gt;][ [-SnAssignment] &lt;String&gt;][ [-IscsiInitiatorNameAssignmet] &lt;string&gt;][ [-HideUnusedFlexNics] &lt;Boolean&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-PassThru] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -258,6 +258,12 @@ Optional. Specify the Host OS type, which will set the Host OS value when HPE On
 
 <table><tbody><tr><td>Aliases</td><td>OS</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
+ -IscsiInitiatorNameAssignmet &lt;string&gt;<p>
+Specify if the iSCSI initiator name should be automatically managed and assigned, or a custom value  should be used.  Allowed values: 	* Virtual 	* UserDefined 
+Default Value: Virtual
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Virtual</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
  -LocalStorage &lt;SwitchParameter&gt;<p>
 Enable local storage settings to be managed on the server.
 
@@ -303,6 +309,11 @@ Aliases [-odd]
 Enable to disable odd paths in the attached storage volume(s).
 
 <table><tbody><tr><td>Aliases</td><td>Odd</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -PassThru &lt;SwitchParameter&gt;<p>
+Use this parameter to return the modified Server Profile Template object.  In order to save the changes, please use the Save-HPOVServerProfileTemplate Cmdlet.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -PxeBootPolicy &lt;String&gt;<p>
 Controls the ordering of the network modes available to the Flexible LOM (FLB); for example, IPv4 and IPv6.
@@ -403,6 +414,12 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
  
 
 If successful returns a task resource which may be polled to follow the progress of the profile creation.  Otherwise, a request validation error will be returned
+
+ _**HPOneVIew.ServerProfileTemplate [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+When using the -PassThru parameter, the created server profile template object is returned.
 
 
 

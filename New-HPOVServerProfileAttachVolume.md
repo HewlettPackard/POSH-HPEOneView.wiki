@@ -13,14 +13,8 @@ Create volume attachment for a server profile.
 ### SYNTAX
 <p>
 <pre><code>New-HPOVServerProfileAttachVolume [-Volume] &lt;Array&gt; [-VolumeID] &lt;Int32&gt; [-LunIdType] &lt;String&gt;[ [-BootVolume] &lt;SwitchParameter&gt;][ [-TargetPortAssignment] &lt;SwitchParameter&gt;][ [-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileAttachVolume [-Name] &lt;Object&gt;[ [-VolumeTemplate] &lt;Object&gt;] [-ServerProfile] &lt;Object&gt;[ [-PassThru] &lt;SwitchParameter&gt;] [-VolumeID] &lt;Int32&gt; [-Capacity] &lt;Int64&gt;[ [-ProvisioningType] &lt;String&gt;][ [-Full] &lt;SwitchParameter&gt;][ [-Permanent] &lt;SwitchParameter&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-EnableAdaptiveOptimization] &lt;Bool&gt;] [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [-HostOStype] &lt;String&gt;[ [-BootVolume] &lt;SwitchParameter&gt;][ [-TargetPortAssignment] &lt;SwitchParameter&gt;][ [-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileAttachVolume [-ServerProfile] &lt;Object&gt; [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt;[ [-PassThru] &lt;SwitchParameter&gt;] [-VolumeID] &lt;Int32&gt; [-StorageSystem] &lt;Object&gt; [-Capacity] &lt;Int64&gt;[ [-ProvisioningType] &lt;String&gt;][ [-Full] &lt;SwitchParameter&gt;][ [-Permanent] &lt;SwitchParameter&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-EnableAdaptiveOptimization] &lt;Bool&gt;] [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [-HostOStype] &lt;String&gt;[ [-BootVolume] &lt;SwitchParameter&gt;][ [-TargetPortAssignment] &lt;SwitchParameter&gt;][ [-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVServerProfileAttachVolume [-Name] &lt;Object&gt; [-ServerProfile] &lt;Object&gt;[ [-PassThru] &lt;SwitchParameter&gt;] [-VolumeID] &lt;Int32&gt;[ [-VolumeTemplate] &lt;Object&gt;] [-StoragePool] &lt;Object&gt; [-SnapshotStoragePool] &lt;Object&gt; [-StorageSystem] &lt;Object&gt; [-Capacity] &lt;Int64&gt;[ [-ProvisioningType] &lt;String&gt;][ [-Full] &lt;SwitchParameter&gt;][ [-Permanent] &lt;SwitchParameter&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-EnableAdaptiveOptimization] &lt;Bool&gt;] [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [-HostOStype] &lt;String&gt;[ [-BootVolume] &lt;SwitchParameter&gt;][ [-TargetPortAssignment] &lt;SwitchParameter&gt;][ [-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileAttachVolume [-ServerProfile] &lt;Object&gt; [-Volume] &lt;Array&gt;[ [-PassThru] &lt;SwitchParameter&gt;] [-VolumeID] &lt;Int32&gt; [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [-HostOStype] &lt;String&gt;[ [-BootVolume] &lt;SwitchParameter&gt;][ [-TargetPortAssignment] &lt;SwitchParameter&gt;][ [-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileAttachVolume [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [-VolumeID] &lt;Int32&gt; [-StorageSystem] &lt;Object&gt; [-Capacity] &lt;Int64&gt;[ [-ProvisioningType] &lt;String&gt;][ [-Full] &lt;SwitchParameter&gt;][ [-Permanent] &lt;SwitchParameter&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-EnableAdaptiveOptimization] &lt;Bool&gt;][ [-BootVolume] &lt;SwitchParameter&gt;][ [-TargetPortAssignment] &lt;SwitchParameter&gt;][ [-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileAttachVolume [-Name] &lt;Object&gt; [-StoragePool] &lt;Object&gt; [-VolumeID] &lt;Int32&gt; [-StorageSystem] &lt;Object&gt; [-Capacity] &lt;Int64&gt;[ [-ProvisioningType] &lt;String&gt;][ [-Full] &lt;SwitchParameter&gt;][ [-Permanent] &lt;SwitchParameter&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-EnableAdaptiveOptimization] &lt;Bool&gt;] [-LunIdType] &lt;String&gt;[ [-BootVolume] &lt;SwitchParameter&gt;][ [-TargetPortAssignment] &lt;SwitchParameter&gt;][ [-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileAttachVolume [-Volume] &lt;Array&gt; [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [-VolumeID] &lt;Int32&gt;[ [-BootVolume] &lt;SwitchParameter&gt;][ [-TargetPortAssignment] &lt;SwitchParameter&gt;][ [-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileAttachVolume[ [-Permanent] &lt;SwitchParameter&gt;][ [-EnableAdaptiveOptimization] &lt;Bool&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVServerProfileAttachVolume[ [-Permanent] &lt;SwitchParameter&gt;][ [-EnableAdaptiveOptimization] &lt;Bool&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -36,7 +30,7 @@ Specify one or more HPOneView.Appliance.Connection object(s) or Name property va
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -BootVolume &lt;SwitchParameter&gt;<p>
 Aliases [-Bootable]
@@ -151,6 +145,11 @@ Specify the volume provisioning type. Supported values:
 An existing Server Profile resource object from Get-HPOVServerProfile Cmdlet.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SnapshotStoragePool &lt;Object&gt;<p>
+The supported Snapshot storage pool for a StoreServ storage system.  Snapshot storage pool must originate from the same storage system as the assigned storage pool.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -StoragePool &lt;Object&gt;<p>
 The Storage Resource Pool object to provision the Ephemeral Volume from.

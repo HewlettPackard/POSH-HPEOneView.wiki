@@ -64,13 +64,16 @@ Remote Support Settings object.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVEnclosure -Name Encl1 | Get-HPOVRemoteSupportSetting
-
-Appliance              ResourceName SalesChannelPartner        SupportChannelPartner      PrimaryContact SecondaryContact
----------              ------------ -------------------        ---------------------      -------------- ----------------
-MyAppliance.domain.com Encl1        Hewlett Packard Enterprise Hewlett Packard Enterprise Mark Jones
+Get-HPOVEnclosure -Name Encl1 | Get-HPOVRemoteSupportSetting Appliance              ResourceName SalesChannelPartner        SupportChannelPartner      PrimaryContact SecondaryContact ---------              ------------ -------------------        ---------------------      -------------- ---------------- MyAppliance.domain.com Encl1        Hewlett Packard Enterprise Hewlett Packard Enterprise Mark Jones
 </pre>
 Get the configured Remote Support collection settings for "Encl1" Enclosure resource.
+
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+Get-HPOVServer -Name PROD* | Get-HPOVRemoteSupportSetting | ? supportEnabled -eq $false
+</pre>
+Return all PROD servers, and return only those where remote support is not enabled.
 
 
 
