@@ -12,7 +12,7 @@ Generate appliance CSR
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVApplianceCsr [-Country] &lt;String&gt; [-State] &lt;String&gt; [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [-City] &lt;String&gt; [-OrganizationalUnit] &lt;String&gt; [-AlternativeName] &lt;String&gt; [-ContactName] &lt;String&gt; [-Email] &lt;String&gt; [-Surname] &lt;String&gt; [-GivenName] &lt;String&gt; [-Initials] &lt;String&gt; [-DNQualifier] &lt;String&gt; [-ChallengePassword] &lt;String&gt; [-UnstructuredName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVApplianceCsr [-Country] &lt;String&gt; [-State] &lt;String&gt; [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [-City] &lt;String&gt; [-OrganizationalUnit] &lt;String&gt; [-AlternativeName] &lt;String&gt; [-ContactName] &lt;String&gt; [-Email] &lt;String&gt; [-Surname] &lt;String&gt; [-GivenName] &lt;String&gt; [-Initials] &lt;String&gt; [-DNQualifier] &lt;String&gt; [-ChallengePassword] &lt;String&gt; [-UnstructuredName] &lt;String&gt;[ [-CnsaCompliantRequest] &lt;bool&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>
@@ -48,6 +48,11 @@ Aliases [-L, -Locality]
 The city or locality is a required entry, can contain up to 128 characters.
 
 <table><tbody><tr><td>Aliases</td><td>L, Locality</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -CnsaCompliantRequest &lt;bool&gt;<p>
+Specify to create a CNSA compliant certificate request.  By default the certificate request will create a 2048bit key length, while CNSA compliant will create a 3072bit key length.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -CommonName &lt;String&gt;<p>
 Aliases [-CN]
