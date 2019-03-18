@@ -12,15 +12,15 @@ This PowerShell module requires the following minimum versions:
 
 Library | Components | Version
 --------|---------------------|-----
-HPE OneView 3.10|Windows Management Framework (WMF) |     4.0
-HPE OneView 3.10|.Net Client Framework |     4.6**
-HPE OneView 3.10|HPE OneView/HPE Synergy | 3.10 or newer
-HPE OneView 4.00|Windows Management Framework (WMF) |     4.0
-HPE OneView 4.00|.Net Client Framework |     4.6**
-HPE OneView 4.00|HPE OneView/HPE Synergy | 4.00 or newer
-HPE OneView 4.10|Windows Management Framework (WMF) |     4.0
-HPE OneView 4.10|.Net Client Framework |     4.6**
-HPE OneView 4.10|HPE OneView/HPE Synergy | 4.00 or newer
+HPE OneView 4.00 |Windows Management Framework (WMF) |     4.0
+HPE OneView 4.00 |.Net Client Framework |     4.6**
+HPE OneView 4.00 |HPE OneView/HPE Synergy | 4.00 or newer
+HPE OneView 4.10 |Windows Management Framework (WMF) |     4.0
+HPE OneView 4.10 |.Net Client Framework |     4.6**
+HPE OneView 4.10 |HPE OneView/HPE Synergy | 4.10 or newer
+HPE OneView 4.20 |Windows Management Framework (WMF) |     4.0
+HPE OneView 4.20 |.Net Client Framework |     4.6**
+HPE OneView 4.20 |HPE OneView/HPE Synergy | 4.20 or newer
 All|[FormatPX](https://github.com/KirkMunro/FormatPx/releases) |v1.1.2.12 or greater***
 All|[SnippetPX](https://github.com/KirkMunro/SnippetPX/releases) |v1.0.2.13 or greater***
 
@@ -38,9 +38,12 @@ HPE OneView 1.20| HPE OneView |     1.20 or newer
 HPE OneView 2.00|Windows Management Framework (WMF) |     4.0
 HPE OneView 2.00|.Net Client Framework |     4.6**
 HPE OneView 2.00| HPE OneView |     2.00 or newer
-HPE OneView 3.00*|Windows Management Framework (WMF) |     4.0
-HPE OneView 3.00*|.Net Client Framework |     4.6**
-HPE OneView 3.00*|HPE OneView/HPE Synergy | 3.00 or newer
+HPE OneView 3.00|Windows Management Framework (WMF) |     4.0
+HPE OneView 3.00|.Net Client Framework |     4.6**
+HPE OneView 3.00|HPE OneView/HPE Synergy | 3.00 or newer
+HPE OneView 4.00*|Windows Management Framework (WMF) |     4.0
+HPE OneView 4.00*|.Net Client Framework |     4.6**
+HPE OneView 4.00*|HPE OneView/HPE Synergy | 3.00 or newer
 
 __*NOTE:__ These libraries are now in maintenance mode, and only critical fixes will be released.
 
@@ -58,6 +61,7 @@ HPE OneView POSH Library | Command
 3.10 Library | Import-Module HPOneView.310
 4.00 Library | Import-Module HPOneView.400
 4.10 Library | Import-Module HPOneView.410
+4.20 Library | Import-Module HPOneView.420
 
 There are 5 primary CMDLETs to interact with the HPE OneView appliance:
 
