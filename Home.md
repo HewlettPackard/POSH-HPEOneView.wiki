@@ -1,10 +1,8 @@
 <a name="top"></a>
 # Introduction 
-HPE OneView is a fresh approach to converged infrastructure management, inspired by the way you expect to work, with a single integrated view of your IT infrastructure. While HPE OneView provides an easy and intuitive web user interface, not all administrators like to manage their infrastructure with a GUI.
+HPE OneView makes it simple to deploy and manage today’s complex hybrid cloud infrastructure. HPE OneView can help you transform your data center to software-defined, and it supports HPE’s broad portfolio of servers, storage, and networking solutions, ensuring the simple and automated management of your hybrid infrastructure.  Software-defined intelligence enables a template-driven approach for deploying, provisioning, updating, and integrating compute, storage, and networking infrastructure. 
 
-This library provides HPE OneView management capabilities for Windows PowerShell. The library can be used as either a CLI or using the core cmdlets to call from wrapper scripts. The core cmdlets are:
-
-This PowerShell module provides access into the HPE OneView REST API with CMDLETs that can be used like a CLI, or scripting interface to automate certain functions. To begin, make sure you have the [latest version](https://github.com/HewlettPackard/POSH-HPOneView/releases).
+This library enables PowerShell developers, IT automation engineers, or devops teams the ability to utilize HPE OneView's open REST API to automate infrastructure policies and operations.  Starting with the HPE OneView 5.00 PowerShell library, PowerShell Core is now supported.
 
 This PowerShell module requires the following minimum versions:
 
@@ -54,7 +52,7 @@ HPE OneView 4.10*|HPE OneView/HPE Synergy | 3.00 or newer
 # Installer changes starting with HPE OneView 5.00 PowerShell library and newer
 Starting with the HPE OneView 5.00 PowerShell library, the provided EXE installer is no longer available.  The library has been published to the Microsoft PowerShell Gallery since the release of the 3.10 library.  To install the library on another system that might not have Internet access, please review the [`Save-Module`](https://go.microsoft.com/fwlink/?LinkId=531351) PowerShellGet Cmdlet.
 
-## How to install the 4.20 or older library
+## How to obtain and install the 4.20 or older library
 The library can be installed in one of two ways:
 
 * Go to the Code then <a href="https://github.com/HewlettPackard/POSH-HPOneView/releases" target="_blank">Releases</a> tab in this repository, and download the current release for the version you wish to download.
