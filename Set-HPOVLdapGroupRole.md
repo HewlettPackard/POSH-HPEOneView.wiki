@@ -60,7 +60,7 @@ Example: $roles = "Server administrator","Network administrator"
 <table><tbody><tr><td>Aliases</td><td>r, role</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ScopePermissions &lt;Array&gt;<p>
-Array collection of Hashtable<Role; Scope>.  Will overwrite existing scope to role mappings.
+Array collection of Hashtable<Role; Scope>.  Will overwrite existing scope to role mappings.  To indiate all resouroures, use 'All' as the value.
 
 Example: -ScopePermissions @{Role = "Network administrator"; Scope = (Get-HPOVScope -Name CorpNetAdmins -ErrorAction Stop) }
 
@@ -117,6 +117,15 @@ $MyAdCreds = Get-Credential
 Get-HPOVLdapGroup -Group $CorpNetworkAdmins -ErrorAction Stop | ? loginDomain -eq $LdapDirectoryName | Set-HPOVLdapGroupRole -ScopePermissions @{Role = "Network administrator"; Scope = $NewSBACScope } -Credential $MyAdCreds
 </pre>
 Change the Scope permissions for the specified authentication directory group.
+
+
+ <pre> -------------------------- EXAMPLE 4 --------------------------<p>
+$scope = Get-HPOVScope -Name $scopename
+$ScopePermissions = @{ Role = "Server administrator"; Scope = $scope
+}
+Get-HPOVLdapGroup -Name $scopename | Set-HPOVLdapGroupRole -ScopePermissions $ScopePermissions -Roles "Software administrator" -Credential $MyAdCreds
+</pre>
+Change the Scope permissions for the specified authentication directory group by using both ScopePermissions and Roles parameters.
 
 
 

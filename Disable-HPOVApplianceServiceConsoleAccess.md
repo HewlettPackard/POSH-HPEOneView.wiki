@@ -78,6 +78,7 @@ Disable service console access on the appliance.
 ### Related Links
 
 * [Enable-HPOVApplianceServiceConsoleAccess](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVApplianceServiceConsoleAccess)
+* [Get-HPOVApplianceServiceConsoleAccess](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceServiceConsoleAccess)
 
 
 ***

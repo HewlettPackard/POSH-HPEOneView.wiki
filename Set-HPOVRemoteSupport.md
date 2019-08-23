@@ -13,7 +13,7 @@ Configure Remote Support and authorize appliance.
 ### SYNTAX
 <p>
 <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt;[ [-OptimizeOptIn] &lt;SwitchParameter&gt;][ [-AutoEnableDevices] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [-InsighOnlineUsername] &lt;String&gt; [-InsightOnlinePassword] &lt;SecureString&gt;[ [-OptimizeOptIn] &lt;SwitchParameter&gt;][ [-AutoEnableDevices] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [-InsightOnlineUsername] &lt;String&gt; [-InsightOnlinePassword] &lt;SecureString&gt;[ [-OptimizeOptIn] &lt;SwitchParameter&gt;][ [-AutoEnableDevices] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVRemoteSupport [-Enable] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVRemoteSupport [-Disable] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -69,13 +69,13 @@ Use this parameter to enable remote support on an appliance, only if the applian
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -InsighOnlineUsername &lt;String&gt;<p>
-The user name of your Insight Online account.
+ -InsightOnlinePassword &lt;SecureString&gt;<p>
+The Insight Online account password.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -InsightOnlinePassword &lt;SecureString&gt;<p>
-The Insight Online account password.
+ -InsightOnlineUsername &lt;String&gt;<p>
+The user name of your Insight Online account.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 

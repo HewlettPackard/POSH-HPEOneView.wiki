@@ -73,6 +73,7 @@ Enable appliance SSH access.
 ### Related Links
 
 * [Disable-HPOVApplianceSshAccess](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVApplianceSshAccess)
+* [Get-HPOVApplianceSshAccess](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceSshAccess)
 
 
 ***

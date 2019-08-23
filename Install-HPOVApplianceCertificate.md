@@ -72,14 +72,14 @@ Async task resource object to monitor committing certificate, and deploying HPE 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-$Task = gc C:\dir\hpov.cer | Install-HPOVApplianceCertificate
+$Task = Get-Content C:\dir\hpov.cer -Raw | Install-HPOVApplianceCertificate
 
 </pre>
 Read the signed SSL certificate private key and install it on the appliance, and wait for the task to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$cert = GC C:\dir\hpov.cer
+$cert = Get-Content C:\dir\hpov.cer -Raw 
 $TaskToMonitor = Install-HPOVApplianceCertificate -Path $Cert -Async
 C:\> $TaskToMonitor | Wait-HPOVTaskComplete
 </pre>

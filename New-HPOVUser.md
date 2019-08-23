@@ -12,7 +12,7 @@ Create a new user account.
 
 ### SYNTAX
 <p>
-<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-Roles] &lt;Array&gt; [-FullName] &lt;String&gt;[ [-ScopePermissions] &lt;Array&gt;][ [-EmailAddress] &lt;String&gt;][ [-OfficePhone] &lt;String&gt;][ [-MobilePhone] &lt;String&gt;][ [-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt;[ [-ScopePermissions] &lt;Array&gt;][ [-EmailAddress] &lt;String&gt;][ [-OfficePhone] &lt;String&gt;][ [-MobilePhone] &lt;String&gt;][ [-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
 <p>

@@ -69,7 +69,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Async task Resource object for configuring port monitoring on the requested logical intercinnect.
+Asyncronous task resource to monitor.
 
 
 

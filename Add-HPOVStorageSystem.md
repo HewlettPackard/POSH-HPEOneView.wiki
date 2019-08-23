@@ -12,7 +12,7 @@ Import a supported Storage System
 
 ### SYNTAX
 <p>
-<pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential PSCredential&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;Object&gt;][ [-Family] &lt;String&gt;][ [-Domain] &lt;String&gt;][ [-Ports] &lt;PSObject&gt;][ [-PortGroups] &lt;Hashtable&gt;][ [-ShowSystemDetails] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential PSCredential&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;Object&gt;][ [-Family] &lt;String&gt;][ [-Domain] &lt;String&gt;][ [-Ports] &lt;Object&gt;][ [-PortGroups] &lt;Hashtable&gt;][ [-ShowSystemDetails] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-VIPS] &lt;Hashtable&gt; [-Credential] &lt;PSCredential PSCredential&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;Object&gt;][ [-Family] &lt;String&gt;][ [-ShowSystemDetails] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Detailed Description
@@ -67,7 +67,7 @@ Example: @{"1:1:1" = "PG1"; "2:2:2" = "PG2"}
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Ports &lt;PSObject&gt;<p>
+ -Ports &lt;Object&gt;<p>
 Specify the Host Ports and Expected Network in an Array of PSCustomObject entries. 
 	
 Example: @{"1:1:1"="Fabric A";"2:2:2"="Fabric B"}

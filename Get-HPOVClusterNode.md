@@ -67,7 +67,11 @@ Default example
 
 ### Related Links
 
+* [Add-HPOVClusterNode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVClusterNode)
 * [Add-HPOVClusterNodeToCluster](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVClusterNodeToCluster)
+* [Enter-HPOVClusterNodeMaintenanceMode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enter-HPOVClusterNodeMaintenanceMode)
+* [Exit-HPOVClusterNodeMaintenanceMode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Exit-HPOVClusterNodeMaintenanceMode)
+* [Update-HPOVClusterNode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVClusterNode)
 
 
 ***
