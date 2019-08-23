@@ -95,31 +95,33 @@ Once completed, you can either close out of your PowerShell console, or issue th
 
 To ease the use of the HPE OneView PowerShell library, we have included a number of sample scripts administrators can use to quickly get familiar with the capabilities of the library.  The sample scripts are part of the Source Code and installer.  Depending on which installation selection you chose (Just You, or For Everyone), there is a Samples directory that contain all of the sample scripts.  By no means are they exhaustive, but will help you get more familiar with the library.
 
-> [PS] ...\Samples> dir               
->     Directory: \POSH-HPOneView.500\Samples
-> 
-> 
-> Mode                 LastWriteTime         Length Name
-> ----                 -------------         ------ ----
-> -a---l         1/24/2019   1:12 PM           3911 AddServers_Monitored_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           5103 AddStorageSystem_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           3787 Alerts_Sample.ps1
-> -a---l         1/24/2019   1:12 PM          18727 ApplianceConfig_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           3005 Appliance_Backup_Sample.ps1
-> -a---l         1/24/2019   1:12 PM          13593 ComposerApplianceConfig_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           8827 ConfigureRemoteSupport_Sample.ps1
-> -a---l         1/24/2019   1:12 PM          10146 Configure_IIS_WebDav_ExternalRepo_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           3674 CreateEnclosureGroup_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           3565 DefineLogicalInterconnectGroup_AA_VC_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           3456 DefineLogicalInterconnectGroup_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           4037 DefineNetworks_AA_VC_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           3701 DefineNetworks_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           2531 ImportEnclosure_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           7303 Server_Multiconnection_AA_VC_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           7437 Server_Multiconnection_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           7873 Server_Multiconnection_SAN_Storage_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           5714 Server_Profile_Template_Multiconnection_Sample.ps1
-> -a---l         1/24/2019   1:12 PM           8299 Wipe_Appliance.ps1
+```PowerShell
+[PS] ...\Samples> dir               
+    Directory: \POSH-HPOneView.500\Samples
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---l         1/24/2019   1:12 PM           3911 AddServers_Monitored_Sample.ps1
+-a---l         1/24/2019   1:12 PM           5103 AddStorageSystem_Sample.ps1
+-a---l         1/24/2019   1:12 PM           3787 Alerts_Sample.ps1
+-a---l         1/24/2019   1:12 PM          18727 ApplianceConfig_Sample.ps1
+-a---l         1/24/2019   1:12 PM           3005 Appliance_Backup_Sample.ps1
+-a---l         1/24/2019   1:12 PM          13593 ComposerApplianceConfig_Sample.ps1
+-a---l         1/24/2019   1:12 PM           8827 ConfigureRemoteSupport_Sample.ps1
+-a---l         1/24/2019   1:12 PM          10146 Configure_IIS_WebDav_ExternalRepo_Sample.ps1
+-a---l         1/24/2019   1:12 PM           3674 CreateEnclosureGroup_Sample.ps1
+-a---l         1/24/2019   1:12 PM           3565 DefineLogicalInterconnectGroup_AA_VC_Sample.ps1
+-a---l         1/24/2019   1:12 PM           3456 DefineLogicalInterconnectGroup_Sample.ps1
+-a---l         1/24/2019   1:12 PM           4037 DefineNetworks_AA_VC_Sample.ps1
+-a---l         1/24/2019   1:12 PM           3701 DefineNetworks_Sample.ps1
+-a---l         1/24/2019   1:12 PM           2531 ImportEnclosure_Sample.ps1
+-a---l         1/24/2019   1:12 PM           7303 Server_Multiconnection_AA_VC_Sample.ps1
+-a---l         1/24/2019   1:12 PM           7437 Server_Multiconnection_Sample.ps1
+-a---l         1/24/2019   1:12 PM           7873 Server_Multiconnection_SAN_Storage_Sample.ps1
+-a---l         1/24/2019   1:12 PM           5714 Server_Profile_Template_Multiconnection_Sample.ps1
+-a---l         1/24/2019   1:12 PM           8299 Wipe_Appliance.ps1
+```
 
 ## Generating sample code
 Introduced in the HPE OneView 4.10 library, the [`ConvertTo-HPOVPowerShellScript`](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convertto-HPOVPowerShellScript) Cmdlet will take supported resources that were created either with the UI or other REST API client or HPE OneView SDK's, and generate PowrShell script code.
