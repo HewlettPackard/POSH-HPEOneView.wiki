@@ -16,7 +16,7 @@ HPE OneView 4.10 |HPE OneView/HPE Synergy | 4.10 or newer
 HPE OneView 4.20 |Windows Management Framework (WMF) |     4.0
 HPE OneView 4.20 |.Net Client Framework |     4.6**
 HPE OneView 4.20 |HPE OneView/HPE Synergy | 4.20 or newer
-HPE OneView 5.00 |.NetStandard | 2.0
+HPE OneView 5.00 |.NetStandard | 2.0****
 HPE OneView 5.00 |PowerShell | 5.1 or 6.0
 HPE OneView 5.00 |PowerShellCore | 6.2 or newer
 HPE OneView 5.00| HPE OneView/HPE Synergy | 5.00 or newer
@@ -26,6 +26,11 @@ All|[SnippetPX](https://github.com/KirkMunro/SnippetPX/releases) |v1.0.2.13 or g
 > __**NOTE:__ Windows Server 2008 R2 SP1 will be required to install the 4.6 .Net Client Framework.
 
 > __***NOTE:__ Already included within the Signed Installer.
+
+> __****NOTE:__ .NetStandard 2.0 supports both the [.NetFramework 4.7.2 Windows][DotNetFW472] and [DotNetCore 2.0][DotNetCore2] clients.
+
+[DotNetFW472]: https://devblogs.microsoft.com/dotnet/announcing-the-net-framework-4-7-2/
+[DotNetCore2]: https://devblogs.microsoft.com/dotnet/announcing-net-core-2-0/
 
 **Table 2. Deprecated releases**
 
