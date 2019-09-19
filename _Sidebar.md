@@ -1,11 +1,10 @@
-
 ### Wiki Table of Contents
 * [Home](https://github.com/HewlettPackard/POSH-HPOneView/wiki)
 * [Introduction](https://github.com/HewlettPackard/POSH-HPOneView/wiki#introduction)
 * [Sample Scripts](https://github.com/HewlettPackard/POSH-HPOneView/wiki#sample-scripts)
 * [Additional Resources](https://github.com/HewlettPackard/POSH-HPOneView/wiki#additional-resources)
 * Command Reference
-  * [about_HPOneView.500](https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_HPOneView.500)
+  * [about_HPOneView.System.Object[]00](https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_HPOneView.System.Object[]00)
   * [about_HPOneView.420](https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_HPOneView.420)
   * [about_HPOneView.410](https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_HPOneView.410)
   * [about_Appliance_Connections](https://github.com/HewlettPackard/POSH-HPOneView/wiki/about_Appliance_Connections)
@@ -100,6 +99,7 @@
   * [Get-HPOVComposerNode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVComposerNode)
   * [Get-HPOVDataCenter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDataCenter)
   * [Get-HPOVDriveEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDriveEnclosure)
+  * [Get-HPOVDriveEnclosureInventory](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDriveEnclosureInventory)
   * [Get-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
   * [Get-HPOVEnclosureGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosureGroup)
   * [Get-HPOVEulaStatus](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEulaStatus)
@@ -152,7 +152,6 @@
   * [Get-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVScope)
   * [Get-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
   * [Get-HPOVServerHardwareType](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerHardwareType)
-  * [Get-HPOVServerOneTimeBoot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerOneTimeBoot)
   * [Get-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
   * [Get-HPOVServerProfileConnectionList](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnectionList)
   * [Get-HPOVServerProfileMessage](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileMessage)
@@ -335,7 +334,6 @@
   * [Set-HPOVResource](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVResource)
   * [Set-HPOVSanManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSanManager)
   * [Set-HPOVServerHardwareType](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerHardwareType)
-  * [Set-HPOVServerOneTimeBoot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerOneTimeBoot)
   * [Set-HPOVServerPower](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerPower)
   * [Set-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfile)
   * [Set-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfileTemplate)
