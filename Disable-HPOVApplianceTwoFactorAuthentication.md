@@ -12,7 +12,8 @@ Disable appliance two-factor authentication settings.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Disable-HPOVApplianceTwoFactorAuthentication[ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to disable two-factor authentication on the appliance.
@@ -28,19 +29,56 @@ Required: Infrastructure administrator
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Array&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Confirm &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -WhatIf &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**System.Management.Automation.PSCustomObject**_
+
+ 
+
+Appliance global security settings.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Disable-HPOVApplianceTwoFactorAuthentication
+</pre>
+Disable two-factor authentication on the connected appliance.
+
+
+
 ### Related Links
 
 * [Get-HPOVApplianceTwoFactorAuthentication](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceTwoFactorAuthentication)
@@ -59,7 +97,8 @@ Disable appliance two-factor authentication settings.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Disable-HPOVApplianceTwoFactorAuthentication[ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to disable two-factor authentication on the appliance.
@@ -75,19 +114,56 @@ Required: Infrastructure administrator
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Array&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Confirm &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -WhatIf &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**System.Management.Automation.PSCustomObject**_
+
+ 
+
+Appliance global security settings.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Disable-HPOVApplianceTwoFactorAuthentication
+</pre>
+Disable two-factor authentication on the connected appliance.
+
+
+
 ### Related Links
 
 * [Get-HPOVApplianceTwoFactorAuthentication](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceTwoFactorAuthentication)
@@ -106,7 +182,8 @@ Disable appliance two-factor authentication settings.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Disable-HPOVApplianceTwoFactorAuthentication[ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to disable two-factor authentication on the appliance.
@@ -122,19 +199,56 @@ Required: Infrastructure administrator
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Array&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Confirm &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -WhatIf &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**System.Management.Automation.PSCustomObject**_
+
+ 
+
+Appliance global security settings.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Disable-HPOVApplianceTwoFactorAuthentication
+</pre>
+Disable two-factor authentication on the connected appliance.
+
+
+
 ### Related Links
 
 * [Get-HPOVApplianceTwoFactorAuthentication](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceTwoFactorAuthentication)

@@ -12,7 +12,9 @@ Save existing backups on an appliance.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Save-HPOVBackup[ [-Location] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
@@ -24,19 +26,68 @@ Use this cmdlet to save the created appliance backup files.  Use the -SaveRemote
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Array&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Location &lt;String&gt;<p>
+Specify the directory or UNC path where to save the backup file(s) to.
+
+<table><tbody><tr><td>Aliases</td><td>save</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SaveRemoteOnly &lt;SwitchParameter&gt;<p>
+When appliance automatic backup is configured, use this parameter to specify the backup file(s) should be saved in the remote location, instead of the local PC.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+Async Task resource to monitor progress of the backup file saved to the remote location.
+
+ _**System.IO.FileInfo**_
+
+ 
+
+The saved backup file located on the PC.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Save-HPOVBackup
+</pre>
+Save the found backup file
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+Save-HPOVBackup -Location \\Server\BackupShare\HPOneView
+</pre>
+Save the found backup file to the specified location.
+
+
+
 ### Related Links
 
 * [Get-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBackup)
@@ -55,7 +106,9 @@ Save existing backups on an appliance.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Save-HPOVBackup[ [-Location] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
@@ -67,19 +120,68 @@ Use this cmdlet to save the created appliance backup files.  Use the -SaveRemote
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Array&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Location &lt;String&gt;<p>
+Specify the directory or UNC path where to save the backup file(s) to.
+
+<table><tbody><tr><td>Aliases</td><td>save</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SaveRemoteOnly &lt;SwitchParameter&gt;<p>
+When appliance automatic backup is configured, use this parameter to specify the backup file(s) should be saved in the remote location, instead of the local PC.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+Async Task resource to monitor progress of the backup file saved to the remote location.
+
+ _**System.IO.FileInfo**_
+
+ 
+
+The saved backup file located on the PC.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Save-HPOVBackup
+</pre>
+Save the found backup file
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+Save-HPOVBackup -Location \\Server\BackupShare\HPOneView
+</pre>
+Save the found backup file to the specified location.
+
+
+
 ### Related Links
 
 * [Get-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBackup)
@@ -98,7 +200,9 @@ Save existing backups on an appliance.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Save-HPOVBackup[ [-Location] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
@@ -110,19 +214,68 @@ Use this cmdlet to save the created appliance backup files.  Use the -SaveRemote
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Array&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Location &lt;String&gt;<p>
+Specify the directory or UNC path where to save the backup file(s) to.
+
+<table><tbody><tr><td>Aliases</td><td>save</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -SaveRemoteOnly &lt;SwitchParameter&gt;<p>
+When appliance automatic backup is configured, use this parameter to specify the backup file(s) should be saved in the remote location, instead of the local PC.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+Async Task resource to monitor progress of the backup file saved to the remote location.
+
+ _**System.IO.FileInfo**_
+
+ 
+
+The saved backup file located on the PC.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Save-HPOVBackup
+</pre>
+Save the found backup file
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+Save-HPOVBackup -Location \\Server\BackupShare\HPOneView
+</pre>
+Save the found backup file to the specified location.
+
+
+
 ### Related Links
 
 * [Get-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBackup)

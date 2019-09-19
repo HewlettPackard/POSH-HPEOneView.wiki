@@ -11,7 +11,8 @@ Show available Nimble Performance Policies.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Show-HPOVStorageSystemPerformancePolicy [-InputObject] &lt;Object&gt;[ [-Name] &lt;string&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to show available Nimble Performance Policies in order to set a desired perforamnce policy value when provisioning a new volume or creating a new volume template.
@@ -19,19 +20,47 @@ Use this Cmdlet to show available Nimble Performance Policies in order to set a 
 
 ### Parameters
 
-System.Collections.ArrayList
+-InputObject &lt;Object&gt;<p>
+One or more storage systems from Get-HPOVStorageSystem.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Name &lt;string&gt;<p>
+Provide a name of the performance policy to return.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Storage.PerformancePolicy**_
+
+ 
+
+One or more available storage system performance policy objects.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Show-HPOVStorageSystemPerformancePolicy
+</pre>
+Default example
+
+
+
 ### Related Links
 
 
@@ -48,7 +77,8 @@ Show available Nimble Performance Policies.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Show-HPOVStorageSystemPerformancePolicy [-InputObject] &lt;Object&gt;[ [-Name] &lt;string&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this Cmdlet to show available Nimble Performance Policies in order to set a desired perforamnce policy value when provisioning a new volume or creating a new volume template.
@@ -56,19 +86,47 @@ Use this Cmdlet to show available Nimble Performance Policies in order to set a 
 
 ### Parameters
 
-System.Collections.ArrayList
+-InputObject &lt;Object&gt;<p>
+One or more storage systems from Get-HPOVStorageSystem.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Name &lt;string&gt;<p>
+Provide a name of the performance policy to return.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**HPOneView.Storage.System [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Storage.PerformancePolicy**_
+
+ 
+
+One or more available storage system performance policy objects.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Show-HPOVStorageSystemPerformancePolicy
+</pre>
+Default example
+
+
+
 ### Related Links
 
 

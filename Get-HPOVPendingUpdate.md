@@ -12,7 +12,8 @@ Verify pending appliance update has been staged.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Get-HPOVPendingUpdate [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this cmdlet to validate a pending update has been staged on an appliance.  If one is present, the update details will be returned to the caller.
@@ -20,19 +21,46 @@ Use this cmdlet to validate a pending update has been staged on an appliance.  I
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Appliance.Update.Pending [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+Pending appliance update
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVPendingUpdate
+</pre>
+Retrieve pending update from all connected appliance sessions.
+
+
+
 ### Related Links
 
 * [Remove-HPOVPendingUpdate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPendingUpdate)
@@ -50,7 +78,8 @@ Verify pending appliance update has been staged.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Get-HPOVPendingUpdate [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this cmdlet to validate a pending update has been staged on an appliance.  If one is present, the update details will be returned to the caller.
@@ -58,19 +87,46 @@ Use this cmdlet to validate a pending update has been staged on an appliance.  I
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Appliance.Update.Pending [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+Pending appliance update
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVPendingUpdate
+</pre>
+Retrieve pending update from all connected appliance sessions.
+
+
+
 ### Related Links
 
 * [Remove-HPOVPendingUpdate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPendingUpdate)
@@ -88,7 +144,8 @@ Verify pending appliance update has been staged.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Get-HPOVPendingUpdate [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Use this cmdlet to validate a pending update has been staged on an appliance.  If one is present, the update details will be returned to the caller.
@@ -96,19 +153,46 @@ Use this cmdlet to validate a pending update has been staged on an appliance.  I
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Appliance.Update.Pending [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+Pending appliance update
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVPendingUpdate
+</pre>
+Retrieve pending update from all connected appliance sessions.
+
+
+
 ### Related Links
 
 * [Remove-HPOVPendingUpdate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVPendingUpdate)

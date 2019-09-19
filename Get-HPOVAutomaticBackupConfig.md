@@ -12,7 +12,8 @@ Retrieve automatic appliance backup configuration.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Get-HPOVAutomaticBackupConfig [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
@@ -24,19 +25,56 @@ This Cmdlet will get the automatic backup configuration from the connected appli
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Array&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Appliance.AutomaticBackupConfig [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+Appliance automatic backup configuration object.
+
+ _**System.Collections.Arraylist &lt;HPOneView.Appliance.AutomaticBackupConfig&gt;**_
+
+ 
+
+Multiple appliance automatic backup configuration objects.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVAutomaticBackupConfig
+Appliance Enabled Server             Protocol Directory Interval Days         Time
+--------- ------- ------             -------- --------- -------- ----         ----
+Appliance True    scphost.domain.com SCP                WEEKLY   {MO, WE, FR} 18:00
+
+</pre>
+Get the configured automatic backup setting of the appliance.
+
+
+
 ### Related Links
 
 * [Set-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAutomaticBackupConfig)
@@ -54,7 +92,8 @@ Retrieve automatic appliance backup configuration.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Get-HPOVAutomaticBackupConfig [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
@@ -66,19 +105,56 @@ This Cmdlet will get the automatic backup configuration from the connected appli
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Array&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Appliance.AutomaticBackupConfig [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+Appliance automatic backup configuration object.
+
+ _**System.Collections.Arraylist &lt;HPOneView.Appliance.AutomaticBackupConfig&gt;**_
+
+ 
+
+Multiple appliance automatic backup configuration objects.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVAutomaticBackupConfig
+Appliance Enabled Server             Protocol Directory Interval Days         Time
+--------- ------- ------             -------- --------- -------- ----         ----
+Appliance True    scphost.domain.com SCP                WEEKLY   {MO, WE, FR} 18:00
+
+</pre>
+Get the configured automatic backup setting of the appliance.
+
+
+
 ### Related Links
 
 * [Set-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAutomaticBackupConfig)
@@ -96,7 +172,8 @@ Retrieve automatic appliance backup configuration.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Get-HPOVAutomaticBackupConfig [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
@@ -108,19 +185,56 @@ This Cmdlet will get the automatic backup configuration from the connected appli
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Array&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Appliance.AutomaticBackupConfig [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+Appliance automatic backup configuration object.
+
+ _**System.Collections.Arraylist &lt;HPOneView.Appliance.AutomaticBackupConfig&gt;**_
+
+ 
+
+Multiple appliance automatic backup configuration objects.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVAutomaticBackupConfig
+Appliance Enabled Server             Protocol Directory Interval Days         Time
+--------- ------- ------             -------- --------- -------- ----         ----
+Appliance True    scphost.domain.com SCP                WEEKLY   {MO, WE, FR} 18:00
+
+</pre>
+Get the configured automatic backup setting of the appliance.
+
+
+
 ### Related Links
 
 * [Set-HPOVAutomaticBackupConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAutomaticBackupConfig)

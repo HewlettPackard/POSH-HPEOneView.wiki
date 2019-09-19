@@ -12,7 +12,8 @@ Remove a cluster profile resource.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Remove-HPOVClusterProfile [-InputObject] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 A cluster profile enables you to deploy and manage a cluster of servers (nodes) managed by HPE OneView and orchestrates consistent configuration on cluster of server nodes to share the same workload.  A cluster profile and the associated server profile template are used to define a consistent configuration from server nodes to members in the cluster. The associated server profiles define physical server configurations for server nodes in the cluster, which are derived from parent cluster profile and its associated server profile template.
@@ -30,19 +31,68 @@ Privileges: Infrastructure administrator, Server administrator, Server profile a
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Confirm &lt;SwitchParameter&gt;<p>
+Use to override the prompt.
+
+**** WARNING **** - Use this with caution, as removing a cluster from OneView will also destroy the cluster within the cluster manager.
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Force &lt;SwitchParameter&gt;<p>
+Force delete the resource.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -InputObject &lt;Object&gt;<p>
+The cluster profile from Get-HPOVClusterProfile.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -WhatIf &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**HPOneView.Cluster.ClusterProfile [System.Management.Automation.PSCustomObject]**_
+
+ Cluster profile resource from Get-HPOVClusterProfile.
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+Asyncronous task resource to monitor.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVClusterProfile -Name ProdCluster1 | Remove-HPOVClusterProfile
+</pre>
+Remove the specified cluster profile.
+
+
+
 ### Related Links
 
 * [Get-HPOVClusterProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVClusterProfile)
@@ -63,7 +113,8 @@ Remove a cluster profile resource.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Remove-HPOVClusterProfile [-InputObject] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 A cluster profile enables you to deploy and manage a cluster of servers (nodes) managed by HPE OneView and orchestrates consistent configuration on cluster of server nodes to share the same workload.  A cluster profile and the associated server profile template are used to define a consistent configuration from server nodes to members in the cluster. The associated server profiles define physical server configurations for server nodes in the cluster, which are derived from parent cluster profile and its associated server profile template.
@@ -81,19 +132,68 @@ Privileges: Infrastructure administrator, Server administrator, Server profile a
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Confirm &lt;SwitchParameter&gt;<p>
+Use to override the prompt.
+
+**** WARNING **** - Use this with caution, as removing a cluster from OneView will also destroy the cluster within the cluster manager.
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Force &lt;SwitchParameter&gt;<p>
+Force delete the resource.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -InputObject &lt;Object&gt;<p>
+The cluster profile from Get-HPOVClusterProfile.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -WhatIf &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**HPOneView.Cluster.ClusterProfile [System.Management.Automation.PSCustomObject]**_
+
+ Cluster profile resource from Get-HPOVClusterProfile.
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+Asyncronous task resource to monitor.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVClusterProfile -Name ProdCluster1 | Remove-HPOVClusterProfile
+</pre>
+Remove the specified cluster profile.
+
+
+
 ### Related Links
 
 * [Get-HPOVClusterProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVClusterProfile)
@@ -114,7 +214,8 @@ Remove a cluster profile resource.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Remove-HPOVClusterProfile [-InputObject] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 A cluster profile enables you to deploy and manage a cluster of servers (nodes) managed by HPE OneView and orchestrates consistent configuration on cluster of server nodes to share the same workload.  A cluster profile and the associated server profile template are used to define a consistent configuration from server nodes to members in the cluster. The associated server profiles define physical server configurations for server nodes in the cluster, which are derived from parent cluster profile and its associated server profile template.
@@ -132,19 +233,68 @@ Privileges: Infrastructure administrator, Server administrator, Server profile a
 
 ### Parameters
 
-System.Collections.ArrayList
+-ApplianceConnection &lt;Object&gt;<p>
+Aliases [-Appliance]
+
+Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+
+Default Value: ${Global:ConnectedSessions} | ? Default
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Confirm &lt;SwitchParameter&gt;<p>
+Use to override the prompt.
+
+**** WARNING **** - Use this with caution, as removing a cluster from OneView will also destroy the cluster within the cluster manager.
+
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Force &lt;SwitchParameter&gt;<p>
+Force delete the resource.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -InputObject &lt;Object&gt;<p>
+The cluster profile from Get-HPOVClusterProfile.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -WhatIf &lt;SwitchParameter&gt;<p>
+
+
+<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**HPOneView.Cluster.ClusterProfile [System.Management.Automation.PSCustomObject]**_
+
+ Cluster profile resource from Get-HPOVClusterProfile.
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
+
+ 
+
+Asyncronous task resource to monitor.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVClusterProfile -Name ProdCluster1 | Remove-HPOVClusterProfile
+</pre>
+Remove the specified cluster profile.
+
+
+
 ### Related Links
 
 * [Get-HPOVClusterProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVClusterProfile)

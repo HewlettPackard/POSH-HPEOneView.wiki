@@ -12,7 +12,8 @@ Start HPOV Library Verbose Trace.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Start-HPOVLibraryTrace[ [-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet is deprecated.  Please use Get-HPOVCommandTrace.
@@ -20,19 +21,42 @@ This Cmdlet is deprecated.  Please use Get-HPOVCommandTrace.
 
 ### Parameters
 
-System.Collections.ArrayList
+-Location &lt;String&gt;<p>
+Location where to store the log file.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this Cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**None**_
+
+ 
+
+
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Stop-HPOVLibraryTrace
+</pre>
+Transcript stopped, output file is C:\Users\Administrator\1604251128_HPOV_transcript.trace
+
+
+
 ### Related Links
 
 * [Stop-HPOVLibraryTrace](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVLibraryTrace)
@@ -50,7 +74,8 @@ Start HPOV Library Verbose Trace.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Start-HPOVLibraryTrace[ [-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet is deprecated.  Please use Get-HPOVCommandTrace.
@@ -58,19 +83,42 @@ This Cmdlet is deprecated.  Please use Get-HPOVCommandTrace.
 
 ### Parameters
 
-System.Collections.ArrayList
+-Location &lt;String&gt;<p>
+Location where to store the log file.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this Cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**None**_
+
+ 
+
+
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Stop-HPOVLibraryTrace
+</pre>
+Transcript stopped, output file is C:\Users\Administrator\1604251128_HPOV_transcript.trace
+
+
+
 ### Related Links
 
 * [Stop-HPOVLibraryTrace](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVLibraryTrace)
@@ -88,7 +136,8 @@ Start HPOV Library Verbose Trace.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Start-HPOVLibraryTrace[ [-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet is deprecated.  Please use Get-HPOVCommandTrace.
@@ -96,19 +145,42 @@ This Cmdlet is deprecated.  Please use Get-HPOVCommandTrace.
 
 ### Parameters
 
-System.Collections.ArrayList
+-Location &lt;String&gt;<p>
+Location where to store the log file.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this Cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**None**_
+
+ 
+
+
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Stop-HPOVLibraryTrace
+</pre>
+Transcript stopped, output file is C:\Users\Administrator\1604251128_HPOV_transcript.trace
+
+
+
 ### Related Links
 
 * [Stop-HPOVLibraryTrace](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Stop-HPOVLibraryTrace)

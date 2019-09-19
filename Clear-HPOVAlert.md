@@ -12,7 +12,8 @@
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Clear-HPOVAlert [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 DEPRECATED as of 2.0.  Please use Set-HPOVAlert
@@ -20,19 +21,31 @@ DEPRECATED as of 2.0.  Please use Set-HPOVAlert
 
 ### Parameters
 
-System.Collections.ArrayList
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**None**_
+
+ 
+
+
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+
 ### Related Links
 
 * [Get-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert)
@@ -52,7 +65,8 @@ System.Collections.ArrayList
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Clear-HPOVAlert [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 DEPRECATED as of 2.0.  Please use Set-HPOVAlert
@@ -60,19 +74,31 @@ DEPRECATED as of 2.0.  Please use Set-HPOVAlert
 
 ### Parameters
 
-System.Collections.ArrayList
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**None**_
+
+ 
+
+
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+
 ### Related Links
 
 * [Get-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert)
@@ -92,7 +118,8 @@ System.Collections.ArrayList
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Clear-HPOVAlert [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 DEPRECATED as of 2.0.  Please use Set-HPOVAlert
@@ -100,19 +127,31 @@ DEPRECATED as of 2.0.  Please use Set-HPOVAlert
 
 ### Parameters
 
-System.Collections.ArrayList
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**None**_
+
+ 
+
+
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+
 ### Related Links
 
 * [Get-HPOVAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAlert)

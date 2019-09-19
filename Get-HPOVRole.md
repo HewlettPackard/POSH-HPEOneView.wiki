@@ -12,7 +12,8 @@ Get role of user.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Get-HPOVRole [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Deprecated cmdlet as of v2.0.  Please use the Get-HPOVUser CMDLET to retrieve User Roles.
@@ -20,19 +21,31 @@ Deprecated cmdlet as of v2.0.  Please use the Get-HPOVUser CMDLET to retrieve Us
 
 ### Parameters
 
-System.Collections.ArrayList
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**None.**_
+
+ 
+
+
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+
 ### Related Links
 
 
@@ -49,7 +62,8 @@ Get role of user.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Get-HPOVRole [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Deprecated cmdlet as of v2.0.  Please use the Get-HPOVUser CMDLET to retrieve User Roles.
@@ -57,19 +71,31 @@ Deprecated cmdlet as of v2.0.  Please use the Get-HPOVUser CMDLET to retrieve Us
 
 ### Parameters
 
-System.Collections.ArrayList
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**None.**_
+
+ 
+
+
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+
 ### Related Links
 
 
@@ -86,7 +112,8 @@ Get role of user.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Get-HPOVRole [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Deprecated cmdlet as of v2.0.  Please use the Get-HPOVUser CMDLET to retrieve User Roles.
@@ -94,19 +121,31 @@ Deprecated cmdlet as of v2.0.  Please use the Get-HPOVUser CMDLET to retrieve Us
 
 ### Parameters
 
-System.Collections.ArrayList
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**None.**_
+
+ 
+
+
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+
 ### Related Links
 
 

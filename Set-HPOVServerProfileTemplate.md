@@ -12,7 +12,8 @@ Not implemented.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Set-HPOVServerProfileTemplate [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Not implemented.
@@ -20,19 +21,27 @@ Not implemented.
 
 ### Parameters
 
-System.Collections.ArrayList
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+
 
 ### Return Values
 
-System.Collections.ArrayList
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Set-HPOVServerProfileTemplate
+</pre>
+Default example
+
+
+
 ### Related Links
 
 * [Convert-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convert-HPOVServerProfileTemplate)
@@ -55,7 +64,8 @@ Not implemented.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Set-HPOVServerProfileTemplate [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Not implemented.
@@ -63,19 +73,27 @@ Not implemented.
 
 ### Parameters
 
-System.Collections.ArrayList
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+
 
 ### Return Values
 
-System.Collections.ArrayList
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Set-HPOVServerProfileTemplate
+</pre>
+Default example
+
+
+
 ### Related Links
 
 * [Convert-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convert-HPOVServerProfileTemplate)
@@ -98,7 +116,8 @@ Not implemented.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Set-HPOVServerProfileTemplate [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Not implemented.
@@ -106,19 +125,27 @@ Not implemented.
 
 ### Parameters
 
-System.Collections.ArrayList
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+
 
 ### Return Values
 
-System.Collections.ArrayList
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Set-HPOVServerProfileTemplate
+</pre>
+Default example
+
+
+
 ### Related Links
 
 * [Convert-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Convert-HPOVServerProfileTemplate)

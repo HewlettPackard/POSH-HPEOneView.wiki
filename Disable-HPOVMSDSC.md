@@ -12,7 +12,8 @@ Disable Microsoft DSC Support
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Disable-HPOVMSDSC [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Using this cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
@@ -22,19 +23,37 @@ Use Enable-HPOVMsDSC to enable support.
 
 ### Parameters
 
-System.Collections.ArrayList
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None. You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**None.**_
+
+ 
+
+
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Disable-HPOVMSDSC
+</pre>
+Configures Registry value to no longer overload Write-Host.
+
+
+
 ### Related Links
 
 * [Enable-HPOVMSDSC](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVMSDSC)
@@ -52,7 +71,8 @@ Disable Microsoft DSC Support
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Disable-HPOVMSDSC [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Using this cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
@@ -62,19 +82,37 @@ Use Enable-HPOVMsDSC to enable support.
 
 ### Parameters
 
-System.Collections.ArrayList
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None. You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**None.**_
+
+ 
+
+
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Disable-HPOVMSDSC
+</pre>
+Configures Registry value to no longer overload Write-Host.
+
+
+
 ### Related Links
 
 * [Enable-HPOVMSDSC](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVMSDSC)
@@ -92,7 +130,8 @@ Disable Microsoft DSC Support
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Disable-HPOVMSDSC [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Using this cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
@@ -102,19 +141,37 @@ Use Enable-HPOVMsDSC to enable support.
 
 ### Parameters
 
-System.Collections.ArrayList
+&lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None. You cannot pipe objects to this cmdlet.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**None.**_
+
+ 
+
+
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Disable-HPOVMSDSC
+</pre>
+Configures Registry value to no longer overload Write-Host.
+
+
+
 ### Related Links
 
 * [Enable-HPOVMSDSC](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVMSDSC)

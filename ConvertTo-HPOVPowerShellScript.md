@@ -12,7 +12,8 @@ Create PowerShell script from resource.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>ConvertTo-HPOVPowerShellScript [-InputObject] &lt;Object&gt;[ [-Export] &lt;System.IO.FileInfo&gt;][ [-Append] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will assist administrators or scripters to help generate script code from specific resources.  The code generated is a starting point to be used for repeating similar tasks performed by the UI, or to incorporate into scripts or workflows.
@@ -48,19 +49,52 @@ The following resources are supported by this Cmdlet:
 
 ### Parameters
 
-System.Collections.ArrayList
+-Append &lt;SwitchParameter&gt;<p>
+Indicte if the export file should be appended.  By default, a new file will be created with new content.
+
+<table><tbody><tr><td>Aliases</td><td>NoClobber</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Export &lt;System.IO.FileInfo&gt;<p>
+Location where to write UTF-8 file.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -InputObject &lt;Object&gt;<p>
+Resource object from supported Cmdlets.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**Various objects are supported.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**System.String**_
+
+ 
+
+String output of generated code.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVServerProfile | ConvertTo-HPOVPowerShellScript
+</pre>
+Generate PowerShell script code for the returned server profile objects.
+
+
+
 ### Related Links
 
 
@@ -77,7 +111,8 @@ Create PowerShell script from resource.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>ConvertTo-HPOVPowerShellScript [-InputObject] &lt;Object&gt;[ [-Export] &lt;System.IO.FileInfo&gt;][ [-Append] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will assist administrators or scripters to help generate script code from specific resources.  The code generated is a starting point to be used for repeating similar tasks performed by the UI, or to incorporate into scripts or workflows.
@@ -113,19 +148,52 @@ The following resources are supported by this Cmdlet:
 
 ### Parameters
 
-System.Collections.ArrayList
+-Append &lt;SwitchParameter&gt;<p>
+Indicte if the export file should be appended.  By default, a new file will be created with new content.
+
+<table><tbody><tr><td>Aliases</td><td>NoClobber</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Export &lt;System.IO.FileInfo&gt;<p>
+Location where to write UTF-8 file.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -InputObject &lt;Object&gt;<p>
+Resource object from supported Cmdlets.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**Various objects are supported.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**System.String**_
+
+ 
+
+String output of generated code.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVServerProfile | ConvertTo-HPOVPowerShellScript
+</pre>
+Generate PowerShell script code for the returned server profile objects.
+
+
+
 ### Related Links
 
 
@@ -142,7 +210,8 @@ Create PowerShell script from resource.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>ConvertTo-HPOVPowerShellScript [-InputObject] &lt;Object&gt;[ [-Export] &lt;System.IO.FileInfo&gt;][ [-Append] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 This Cmdlet will assist administrators or scripters to help generate script code from specific resources.  The code generated is a starting point to be used for repeating similar tasks performed by the UI, or to incorporate into scripts or workflows.
@@ -177,19 +246,52 @@ The following resources are supported by this Cmdlet:
 
 ### Parameters
 
-System.Collections.ArrayList
+-Append &lt;SwitchParameter&gt;<p>
+Indicte if the export file should be appended.  By default, a new file will be created with new content.
+
+<table><tbody><tr><td>Aliases</td><td>NoClobber</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Export &lt;System.IO.FileInfo&gt;<p>
+Location where to write UTF-8 file.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -InputObject &lt;Object&gt;<p>
+Resource object from supported Cmdlets.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**Various objects are supported.**_
+
+ 
+
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**System.String**_
+
+ 
+
+String output of generated code.
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Get-HPOVServerProfile | ConvertTo-HPOVPowerShellScript
+</pre>
+Generate PowerShell script code for the returned server profile objects.
+
+
+
 ### Related Links
 
 

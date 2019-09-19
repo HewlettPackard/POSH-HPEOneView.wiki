@@ -12,7 +12,8 @@ Wait for Appliance services to start.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Wait-HPOVApplianceStart [-Hostname] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Internal module helper function to wait for the appliance services to start.  This helper function will be called by Send-HPOVRequest when the [System.Net.WebRequest] GetResponse() client generates an [Net.WebException] exception.  Then, this function will be called to provide the caller with an indication that the appliance is starting its services.  This will display two prompts:
@@ -27,19 +28,43 @@ When the appliance successfully starts, this function will return.
 
 ### Parameters
 
-System.Collections.ArrayList
+-Hostname &lt;String&gt;<p>
+Aliases [-Appliance]
+
+Specify the appliance FQDN or IP Address without a valid connection created by using Connect-HPOVMgmt.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**Write-Progress**_
+
+ 
+
+The Write-Progress cmdlet is used to display the startup progress
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Wait-HPOVApplianceStart -Appliance appliance.contoso.com
+</pre>
+Wait for the appliance to start, and specify the appliance name.
+
+
+
 ### Related Links
 
 
@@ -56,7 +81,8 @@ Wait for Appliance services to start.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Wait-HPOVApplianceStart [-Hostname] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Internal module helper function to wait for the appliance services to start.  This helper function will be called by Send-HPOVRequest when the [System.Net.WebRequest] GetResponse() client generates an [Net.WebException] exception.  Then, this function will be called to provide the caller with an indication that the appliance is starting its services.  This will display two prompts:
@@ -71,19 +97,43 @@ When the appliance successfully starts, this function will return.
 
 ### Parameters
 
-System.Collections.ArrayList
+-Hostname &lt;String&gt;<p>
+Aliases [-Appliance]
+
+Specify the appliance FQDN or IP Address without a valid connection created by using Connect-HPOVMgmt.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**Write-Progress**_
+
+ 
+
+The Write-Progress cmdlet is used to display the startup progress
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Wait-HPOVApplianceStart -Appliance appliance.contoso.com
+</pre>
+Wait for the appliance to start, and specify the appliance name.
+
+
+
 ### Related Links
 
 
@@ -100,7 +150,8 @@ Wait for Appliance services to start.
 
 ### SYNTAX
 <p>
-System.Collections.ArrayList
+<pre><code>Wait-HPOVApplianceStart [-Hostname] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+
 ### Detailed Description
 <p>
 Internal module helper function to wait for the appliance services to start.  This helper function will be called by Send-HPOVRequest when the [System.Net.WebRequest] GetResponse() client generates an [Net.WebException] exception.  Then, this function will be called to provide the caller with an indication that the appliance is starting its services.  This will display two prompts:
@@ -115,19 +166,43 @@ When the appliance successfully starts, this function will return.
 
 ### Parameters
 
-System.Collections.ArrayList
+-Hostname &lt;String&gt;<p>
+Aliases [-Appliance]
+
+Specify the appliance FQDN or IP Address without a valid connection created by using Connect-HPOVMgmt.
+
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ &lt;CommonParameters&gt;
+
+This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
 
 ### Input Types
 
-System.Collections.ArrayList
+_**None.  You cannot pipe objects to this cmdlet.**_
+
+ 
+
 
 ### Return Values
 
-System.Collections.ArrayList
+_**Write-Progress**_
+
+ 
+
+The Write-Progress cmdlet is used to display the startup progress
+
+
 
 ### Examples
 
-System.Collections.ArrayList
+<pre> -------------------------- EXAMPLE 1 --------------------------<p>
+Wait-HPOVApplianceStart -Appliance appliance.contoso.com
+</pre>
+Wait for the appliance to start, and specify the appliance name.
+
+
+
 ### Related Links
 
 
