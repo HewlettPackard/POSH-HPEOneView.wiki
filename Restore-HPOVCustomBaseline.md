@@ -10,11 +10,11 @@
 <p>
 Restore a Custom Baseline after Restore of a Backup File.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Restore-HPOVCustomBaseline [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet provides the ability to restore custom SPP Baselines that were created with component hotfixes on the appliance after a backup file restore procedure has completed.  It will search for any custom Baseline resources that are in the "Removed" state, and rebuild the baseline with the associated hotfixes.
 
@@ -24,9 +24,7 @@ The source baseline and associated hotfixes must be present within the Baseline 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -75,11 +73,11 @@ Restore all Custom Baselines that were previously created on all connected appli
 <p>
 Restore a Custom Baseline after Restore of a Backup File.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Restore-HPOVCustomBaseline [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet provides the ability to restore custom SPP Baselines that were created with component hotfixes on the appliance after a backup file restore procedure has completed.  It will search for any custom Baseline resources that are in the "Removed" state, and rebuild the baseline with the associated hotfixes.
 
@@ -140,11 +138,11 @@ Restore all Custom Baselines that were previously created on all connected appli
 <p>
 Restore a Custom Baseline after Restore of a Backup File.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Restore-HPOVCustomBaseline [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet provides the ability to restore custom SPP Baselines that were created with component hotfixes on the appliance after a backup file restore procedure has completed.  It will search for any custom Baseline resources that are in the "Removed" state, and rebuild the baseline with the associated hotfixes.
 

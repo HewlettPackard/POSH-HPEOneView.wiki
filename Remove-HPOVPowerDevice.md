@@ -10,11 +10,11 @@
 <p>
 Remove power device (iPDU)
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVPowerDevice [-InputObject] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVPowerDevice [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Removes a power device (iPDU) from appliance management.
 
@@ -22,8 +22,6 @@ Removes a power device (iPDU) from appliance management.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -126,11 +124,11 @@ Search for all power devices and remove them from appliance.
 <p>
 Remove power device (iPDU)
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVPowerDevice [-InputObject] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVPowerDevice [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Removes a power device (iPDU) from appliance management.
 
@@ -242,11 +240,11 @@ Search for all power devices and remove them from appliance.
 <p>
 Remove power device (iPDU)
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVPowerDevice [-InputObject] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVPowerDevice [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Removes a power device (iPDU) from appliance management.
 

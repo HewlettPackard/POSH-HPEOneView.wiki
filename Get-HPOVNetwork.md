@@ -10,11 +10,11 @@
 <p>
 Retrieve Network resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt;[ [-Purpose] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-Purpose] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of network resources which have the specified type and/or name.  The default connection information is included in the returned network resources.
 
@@ -22,9 +22,7 @@ Obtain a collection of network resources which have the specified type and/or na
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -240,11 +238,11 @@ Get all available networks.
 <p>
 Retrieve Network resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt;[ [-Purpose] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-Purpose] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of network resources which have the specified type and/or name.  The default connection information is included in the returned network resources.
 
@@ -470,11 +468,11 @@ Get all available networks.
 <p>
 Retrieve Network resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt;[ [-Purpose] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-Purpose] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of network resources which have the specified type and/or name.  The default connection information is included in the returned network resources.
 

@@ -10,12 +10,12 @@
 <p>
 Retrieve Interconnect Type resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVInterconnectType[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVInterconnectType[ [-PartNumber] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVInterconnectType [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVInterconnectType [[-PartNumber] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieves a list of all Interconnect Types or just specific ones via a query if the name or partnumber parameters are provided.
 
@@ -23,9 +23,7 @@ Retrieves a list of all Interconnect Types or just specific ones via a query if 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -110,12 +108,12 @@ Returns just the partnumber "571956-B21" Interconnect Type object to standard ou
 <p>
 Retrieve Interconnect Type resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVInterconnectType[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVInterconnectType[ [-PartNumber] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVInterconnectType [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVInterconnectType [[-PartNumber] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieves a list of all Interconnect Types or just specific ones via a query if the name or partnumber parameters are provided.
 
@@ -210,12 +208,12 @@ Returns just the partnumber "571956-B21" Interconnect Type object to standard ou
 <p>
 Retrieve Interconnect Type resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVInterconnectType[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVInterconnectType[ [-PartNumber] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVInterconnectType [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVInterconnectType [[-PartNumber] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieves a list of all Interconnect Types or just specific ones via a query if the name or partnumber parameters are provided.
 

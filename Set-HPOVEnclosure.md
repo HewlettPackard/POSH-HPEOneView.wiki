@@ -10,11 +10,11 @@
 <p>
 Rename Synergy Frame Name or Rack Name.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVEnclosure [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-RackName] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-RackName] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet provides the ability to set a Synergy Frame/Enclosure Name and/or the Synergy Rack Name to provided values.  Each requires a seperate async task to complete.
 
@@ -22,8 +22,6 @@ This Cmdlet provides the ability to set a Synergy Frame/Enclosure Name and/or th
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -31,8 +29,6 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Aliases [-Encl, -Enclosure]
-
 A Syngery Frame/Enclosure Object.
 
 <table><tbody><tr><td>Aliases</td><td>Enclosure, Encl</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -114,11 +110,11 @@ Set the provided Synergy Frame resource Name and RackName to a new value.
 <p>
 Rename Synergy Frame Name or Rack Name.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVEnclosure [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-RackName] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-RackName] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet provides the ability to set a Synergy Frame/Enclosure Name and/or the Synergy Rack Name to provided values.  Each requires a seperate async task to complete.
 
@@ -218,11 +214,11 @@ Set the provided Synergy Frame resource Name and RackName to a new value.
 <p>
 Rename Synergy Frame Name or Rack Name.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVEnclosure [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-RackName] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-RackName] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet provides the ability to set a Synergy Frame/Enclosure Name and/or the Synergy Rack Name to provided values.  Each requires a seperate async task to complete.
 

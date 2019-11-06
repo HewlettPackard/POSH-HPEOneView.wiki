@@ -10,11 +10,11 @@
 <p>
 Remove storage volume snapshot resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVStorageVolumeSnapshot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVStorageVolumeSnapshot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove a storage volume snapshot from a storage volume resource object.  Removal of a snapshot is a destructive operation of the snapshot only.
 
@@ -22,8 +22,6 @@ This Cmdlet will remove a storage volume snapshot from a storage volume resource
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectSessions} | ? Default
@@ -41,8 +39,6 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
 <table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Aliases [-Snapshot]
-
 Provide the snapshot resource object to remove from the appliance.
 
 <table><tbody><tr><td>Aliases</td><td>Snapshot</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -113,11 +109,11 @@ Remove all Storage Volume Snapshots managed by HPE OneView.
 <p>
 Remove storage volume snapshot resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVStorageVolumeSnapshot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVStorageVolumeSnapshot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove a storage volume snapshot from a storage volume resource object.  Removal of a snapshot is a destructive operation of the snapshot only.
 
@@ -216,11 +212,11 @@ Remove all Storage Volume Snapshots managed by HPE OneView.
 <p>
 Remove storage volume snapshot resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVStorageVolumeSnapshot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVStorageVolumeSnapshot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove a storage volume snapshot from a storage volume resource object.  Removal of a snapshot is a destructive operation of the snapshot only.
 

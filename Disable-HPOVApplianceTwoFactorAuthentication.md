@@ -10,11 +10,11 @@
 <p>
 Disable appliance two-factor authentication settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Disable-HPOVApplianceTwoFactorAuthentication[ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disable-HPOVApplianceTwoFactorAuthentication [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to disable two-factor authentication on the appliance.
 
@@ -30,9 +30,7 @@ Required: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -95,11 +93,11 @@ Disable two-factor authentication on the connected appliance.
 <p>
 Disable appliance two-factor authentication settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Disable-HPOVApplianceTwoFactorAuthentication[ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disable-HPOVApplianceTwoFactorAuthentication [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to disable two-factor authentication on the appliance.
 
@@ -180,11 +178,11 @@ Disable two-factor authentication on the connected appliance.
 <p>
 Disable appliance two-factor authentication settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Disable-HPOVApplianceTwoFactorAuthentication[ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disable-HPOVApplianceTwoFactorAuthentication [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to disable two-factor authentication on the appliance.
 

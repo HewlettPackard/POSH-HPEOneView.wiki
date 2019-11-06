@@ -10,12 +10,12 @@
 <p>
 Restart Server Resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Restart-HPOVServer [-Server] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt;[ [-ColdBoot] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Restart-HPOVServer [-Server] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt; [[-ColdBoot] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Restart the power state of the server using the virtual power button.  By default, the Cmdlet will request a "Reset" request to initiate a server to restart.  Using the ColdBoot will take away and present power back to the server resource.
 
@@ -23,8 +23,6 @@ Restart the power state of the server using the virtual power button.  By defaul
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -118,7 +116,6 @@ Restart the specific server device by passing the Server Object via pipeline, an
 * [Copy-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVServerProfile)
 * [Get-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
 * [Get-HPOVServerHardwareType](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerHardwareType)
-* [Get-HPOVServerOneTimeBoot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerOneTimeBoot)
 * [Get-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
 * [Get-HPOVServerProfileConnectionList](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnectionList)
 * [Get-HPOVServerProfileMessage](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileMessage)
@@ -137,7 +134,6 @@ Restart the specific server device by passing the Server Object via pipeline, an
 * [Save-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfile)
 * [Save-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfileTemplate)
 * [Set-HPOVServerHardwareType](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerHardwareType)
-* [Set-HPOVServerOneTimeBoot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerOneTimeBoot)
 * [Set-HPOVServerPower](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerPower)
 * [Set-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfile)
 * [Set-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfileTemplate)
@@ -146,6 +142,7 @@ Restart the specific server device by passing the Server Object via pipeline, an
 * [Update-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServer)
 * [Update-HPOVServerHardwareLicenseIntent](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerHardwareLicenseIntent)
 * [Update-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
+* [Get-HPOVServerOneTimeBoot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerOneTimeBoot)
 
 
 ***
@@ -158,12 +155,12 @@ Restart the specific server device by passing the Server Object via pipeline, an
 <p>
 Restart Server Resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Restart-HPOVServer [-Server] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt;[ [-ColdBoot] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Restart-HPOVServer [-Server] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt; [[-ColdBoot] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Restart the power state of the server using the virtual power button.  By default, the Cmdlet will request a "Reset" request to initiate a server to restart.  Using the ColdBoot will take away and present power back to the server resource.
 
@@ -304,12 +301,12 @@ Restart the specific server device by passing the Server Object via pipeline, an
 <p>
 Restart Server Resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Restart-HPOVServer [-Server] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt;[ [-ColdBoot] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Restart-HPOVServer [-Server] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt; [[-ColdBoot] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Restart the power state of the server using the virtual power button.  By default, the Cmdlet will request a "Reset" request to initiate a server to restart.  Using the ColdBoot will take away and present power back to the server resource.
 

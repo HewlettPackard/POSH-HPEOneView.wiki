@@ -10,11 +10,11 @@
 <p>
 Delete storage volume template(s) from appliance configuration.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array Array&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Delete one or more storage volume templates from the appliance configuration.
 
@@ -22,13 +22,9 @@ Delete one or more storage volume templates from the appliance configuration.
 ### Parameters
 
 -ApplianceConnection &lt;Array Array&gt;<p>
-Aliases [-Appliance]
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
-
-Default Value: ${Global:ConnectSessions} Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Default Value: ${Global:ConnectSessions} Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -131,11 +127,11 @@ Search for all storage volume templates and remove them from appliance.
 <p>
 Delete storage volume template(s) from appliance configuration.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array Array&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Delete one or more storage volume templates from the appliance configuration.
 
@@ -252,11 +248,11 @@ Search for all storage volume templates and remove them from appliance.
 <p>
 Delete storage volume template(s) from appliance configuration.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array Array&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Delete one or more storage volume templates from the appliance configuration.
 

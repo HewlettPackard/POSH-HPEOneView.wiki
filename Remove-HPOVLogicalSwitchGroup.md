@@ -10,11 +10,11 @@
 <p>
 Remove a new Logical Switch Group resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;][ [-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove the configured Logical Switch Group from the requested appliance(s).  You cannot delete a logical switch group while it is being used by one or more logical switches. To delete the logical switch group, first delete the logical switches using the logical switch group.
  Required privileges: Infrastructure administrator or Network administrator
@@ -23,9 +23,7 @@ This Cmdlet will remove the configured Logical Switch Group from the requested a
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -108,11 +106,11 @@ Remove the "My Logical SwitchGroup Policy 1" resource.
 <p>
 Remove a new Logical Switch Group resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;][ [-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove the configured Logical Switch Group from the requested appliance(s).  You cannot delete a logical switch group while it is being used by one or more logical switches. To delete the logical switch group, first delete the logical switches using the logical switch group.
  Required privileges: Infrastructure administrator or Network administrator
@@ -206,11 +204,11 @@ Remove the "My Logical SwitchGroup Policy 1" resource.
 <p>
 Remove a new Logical Switch Group resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;][ [-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove the configured Logical Switch Group from the requested appliance(s).  You cannot delete a logical switch group while it is being used by one or more logical switches. To delete the logical switch group, first delete the logical switches using the logical switch group.
  Required privileges: Infrastructure administrator or Network administrator

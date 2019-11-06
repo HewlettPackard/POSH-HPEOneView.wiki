@@ -10,11 +10,11 @@
 <p>
 Retrieve Storage Pool resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStoragePool[ [-Name] &lt;String&gt;][ [-StorageSystem] &lt;Object&gt;][ [-Label] &lt;Object&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-Managed] &lt;SwitchParameter&gt;][ [-Unmanaged] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStoragePool [[-Name] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-Label] &lt;Object&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Managed] &lt;SwitchParameter&gt;] [[-Unmanaged] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of storage pools (i.e. CPG"s) from discovered and managed storage systems.
 
@@ -22,9 +22,7 @@ Obtain a collection of storage pools (i.e. CPG"s) from discovered and managed st
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -41,8 +39,6 @@ Only returned storage pools that are managed.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
-Aliases [-PoolName, -Pool]
-
 The name of the specific storage pool resource to be returned.  All storage pool resources will be returned if omitted.
 
 <table><tbody><tr><td>Aliases</td><td>pool, PoolName</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -188,11 +184,11 @@ Returns the storage pool resource "HP_CPG1" on the storage system "HP_3PAR_1"
 <p>
 Retrieve Storage Pool resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStoragePool[ [-Name] &lt;String&gt;][ [-StorageSystem] &lt;Object&gt;][ [-Label] &lt;Object&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-Managed] &lt;SwitchParameter&gt;][ [-Unmanaged] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStoragePool [[-Name] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-Label] &lt;Object&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Managed] &lt;SwitchParameter&gt;] [[-Unmanaged] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of storage pools (i.e. CPG"s) from discovered and managed storage systems.
 
@@ -366,11 +362,11 @@ Returns the storage pool resource "HP_CPG1" on the storage system "HP_3PAR_1"
 <p>
 Retrieve Storage Pool resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStoragePool[ [-Name] &lt;String&gt;][ [-StorageSystem] &lt;Object&gt;][ [-Label] &lt;Object&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-Managed] &lt;SwitchParameter&gt;][ [-Unmanaged] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStoragePool [[-Name] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-Label] &lt;Object&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Managed] &lt;SwitchParameter&gt;] [[-Unmanaged] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of storage pools (i.e. CPG"s) from discovered and managed storage systems.
 

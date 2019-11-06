@@ -10,11 +10,11 @@
 <p>
 Configure appliance two-factor authentication settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceTwoFactorAuthentication[ [-SmartCardLoginOnly] &lt;Bool&gt;][ [-EnableEmergencyLocalLogin] &lt;Bool&gt;][ [-EmergencyLoginAllowType] &lt;String&gt;][ [-SubjectAlternativeNamePatterns] &lt;Array&gt;][ [-SubjectPatterns] &lt;String&gt;][ [-ValidationOids] &lt;Array&gt;][ [-DirectoryDomainType] &lt;String&gt;][ [-DirectoryDomain] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceTwoFactorAuthentication [[-SmartCardLoginOnly] &lt;Bool&gt;] [[-EnableEmergencyLocalLogin] &lt;Bool&gt;] [[-EmergencyLoginAllowType] &lt;String&gt;] [[-SubjectAlternativeNamePatterns] &lt;Array&gt;] [[-SubjectPatterns] &lt;String&gt;] [[-ValidationOids] &lt;Array&gt;] [[-DirectoryDomainType] &lt;String&gt;] [[-DirectoryDomain] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Enabling two-factor authentication allows you to use smart cards ï¿½ for example, Common Access Cards (CAC), or Personal Identity Verification (PIV) cards ï¿½ to authenticate within HPE OneView. The client certificate embedded in the smart card is presented to HPE OneView by the library. The client certificate must be signed by a root or intermediate Certificate Authority (CA) that has been previously imported into the HPE OneView appliance. The appliance authenticates the client certificate to validate that the user name specified in the certificate is that of a valid user recognized by the directory server configuration in HPE OneView.
 
@@ -28,9 +28,7 @@ Required: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -213,11 +211,11 @@ Configured two-factory authentication using default validation OIDs.
 <p>
 Configure appliance two-factor authentication settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceTwoFactorAuthentication[ [-SmartCardLoginOnly] &lt;Bool&gt;][ [-EnableEmergencyLocalLogin] &lt;Bool&gt;][ [-EmergencyLoginAllowType] &lt;String&gt;][ [-SubjectAlternativeNamePatterns] &lt;Array&gt;][ [-SubjectPatterns] &lt;String&gt;][ [-ValidationOids] &lt;Array&gt;][ [-DirectoryDomainType] &lt;String&gt;][ [-DirectoryDomain] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceTwoFactorAuthentication [[-SmartCardLoginOnly] &lt;Bool&gt;] [[-EnableEmergencyLocalLogin] &lt;Bool&gt;] [[-EmergencyLoginAllowType] &lt;String&gt;] [[-SubjectAlternativeNamePatterns] &lt;Array&gt;] [[-SubjectPatterns] &lt;String&gt;] [[-ValidationOids] &lt;Array&gt;] [[-DirectoryDomainType] &lt;String&gt;] [[-DirectoryDomain] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Enabling two-factor authentication allows you to use smart cards ï¿½ for example, Common Access Cards (CAC), or Personal Identity Verification (PIV) cards ï¿½ to authenticate within HPE OneView. The client certificate embedded in the smart card is presented to HPE OneView by the library. The client certificate must be signed by a root or intermediate Certificate Authority (CA) that has been previously imported into the HPE OneView appliance. The appliance authenticates the client certificate to validate that the user name specified in the certificate is that of a valid user recognized by the directory server configuration in HPE OneView.
 
@@ -416,11 +414,11 @@ Configured two-factory authentication using default validation OIDs.
 <p>
 Configure appliance two-factor authentication settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceTwoFactorAuthentication[ [-SmartCardLoginOnly] &lt;Bool&gt;][ [-EnableEmergencyLocalLogin] &lt;Bool&gt;][ [-EmergencyLoginAllowType] &lt;String&gt;][ [-SubjectAlternativeNamePatterns] &lt;Array&gt;][ [-SubjectPatterns] &lt;String&gt;][ [-ValidationOids] &lt;Array&gt;][ [-DirectoryDomainType] &lt;String&gt;][ [-DirectoryDomain] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceTwoFactorAuthentication [[-SmartCardLoginOnly] &lt;Bool&gt;] [[-EnableEmergencyLocalLogin] &lt;Bool&gt;] [[-EmergencyLoginAllowType] &lt;String&gt;] [[-SubjectAlternativeNamePatterns] &lt;Array&gt;] [[-SubjectPatterns] &lt;String&gt;] [[-ValidationOids] &lt;Array&gt;] [[-DirectoryDomainType] &lt;String&gt;] [[-DirectoryDomain] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Enabling two-factor authentication allows you to use smart cards ï¿½ for example, Common Access Cards (CAC), or Personal Identity Verification (PIV) cards ï¿½ to authenticate within HPE OneView. The client certificate embedded in the smart card is presented to HPE OneView by the library. The client certificate must be signed by a root or intermediate Certificate Authority (CA) that has been previously imported into the HPE OneView appliance. The appliance authenticates the client certificate to validate that the user name specified in the certificate is that of a valid user recognized by the directory server configuration in HPE OneView.
 

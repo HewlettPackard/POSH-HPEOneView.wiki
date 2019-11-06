@@ -10,11 +10,11 @@
 <p>
 Convert an existing Storage Volume Snapshot to a Storage Volume.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>ConvertTo-HPOVStorageVolume [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-SharingMode] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>ConvertTo-HPOVStorageVolume [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-SharingMode] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Storage Volume Snapshots can be converted to assignable and managed Storage Volume resources.  When converting a Snapshot to a Storag Volume, it will lose its parent/child relationship.
 
@@ -22,8 +22,6 @@ Storage Volume Snapshots can be converted to assignable and managed Storage Volu
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectSessions} | ? Default
@@ -131,11 +129,11 @@ Get all of the available storage volume snapshots for "Volume 1", then convert t
 <p>
 Convert an existing Storage Volume Snapshot to a Storage Volume.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>ConvertTo-HPOVStorageVolume [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-SharingMode] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>ConvertTo-HPOVStorageVolume [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-SharingMode] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Storage Volume Snapshots can be converted to assignable and managed Storage Volume resources.  When converting a Snapshot to a Storag Volume, it will lose its parent/child relationship.
 
@@ -252,11 +250,11 @@ Get all of the available storage volume snapshots for "Volume 1", then convert t
 <p>
 Convert an existing Storage Volume Snapshot to a Storage Volume.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>ConvertTo-HPOVStorageVolume [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-SharingMode] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>ConvertTo-HPOVStorageVolume [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-SharingMode] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Storage Volume Snapshots can be converted to assignable and managed Storage Volume resources.  When converting a Snapshot to a Storag Volume, it will lose its parent/child relationship.
 

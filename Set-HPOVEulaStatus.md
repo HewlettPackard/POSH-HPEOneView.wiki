@@ -10,11 +10,11 @@
 <p>
 Accept the EULA and set support access for the specified appliance.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVEulaStatus [-Appliance] &lt;Object&gt; [-SupportAccess] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Accept the EULA and set support access for the specified appliance.
 
@@ -77,11 +77,11 @@ Connects to a specific appliance, accepting the EULA and enable Support Access.
 <p>
 Accept the EULA and set support access for the specified appliance.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVEulaStatus [-Appliance] &lt;Object&gt; [-SupportAccess] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Accept the EULA and set support access for the specified appliance.
 
@@ -144,11 +144,11 @@ Connects to a specific appliance, accepting the EULA and enable Support Access.
 <p>
 Accept the EULA and set support access for the specified appliance.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVEulaStatus [-Appliance] &lt;Object&gt; [-SupportAccess] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Accept the EULA and set support access for the specified appliance.
 

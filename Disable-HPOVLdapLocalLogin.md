@@ -10,11 +10,11 @@
 <p>
 Disable local authentication logins.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Disable-HPOVLdapLocalLogin [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disable-HPOVLdapLocalLogin [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this cmdlet to set disable appliance local logins.  An existing authentication directory must be configured in order to use this CMDLET.
 
@@ -22,9 +22,7 @@ Use this cmdlet to set disable appliance local logins.  An existing authenticati
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -86,11 +84,11 @@ Disable local logins on the appliance.
 <p>
 Disable local authentication logins.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Disable-HPOVLdapLocalLogin [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disable-HPOVLdapLocalLogin [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this cmdlet to set disable appliance local logins.  An existing authentication directory must be configured in order to use this CMDLET.
 
@@ -162,11 +160,11 @@ Disable local logins on the appliance.
 <p>
 Disable local authentication logins.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Disable-HPOVLdapLocalLogin [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disable-HPOVLdapLocalLogin [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this cmdlet to set disable appliance local logins.  An existing authentication directory must be configured in order to use this CMDLET.
 

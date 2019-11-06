@@ -10,11 +10,11 @@
 <p>
 Display active and connected users.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVActiveUser[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVActiveUser [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to display active and connected users to an HPE OneView or Synergy management appliance.  Infrastructure administrator or Security administrator role is required in order to view all connected users.
 
@@ -22,9 +22,7 @@ Use this Cmdlet to display active and connected users to an HPE OneView or Syner
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -74,11 +72,11 @@ Display connected active users to the appliance.
 <p>
 Display active and connected users.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVActiveUser[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVActiveUser [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to display active and connected users to an HPE OneView or Synergy management appliance.  Infrastructure administrator or Security administrator role is required in order to view all connected users.
 
@@ -138,11 +136,11 @@ Display connected active users to the appliance.
 <p>
 Display active and connected users.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVActiveUser[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVActiveUser [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to display active and connected users to an HPE OneView or Synergy management appliance.  Infrastructure administrator or Security administrator role is required in order to view all connected users.
 

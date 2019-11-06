@@ -10,11 +10,11 @@
 <p>
 Removes an enclosure and associated devices.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVEnclosure [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVEnclosure [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Removes an enclosure, its servers, and interconnects from appliance management
 
@@ -22,9 +22,7 @@ Removes an enclosure, its servers, and interconnects from appliance management
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -43,7 +41,6 @@ When the request is accepted by the appliance, it does not return an Async Task 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Aliases [-name, -enclosure]
 The Enclosure object(s) or name(s) to be removed from management.
 
 <table><tbody><tr><td>Aliases</td><td>uri, name, Enclosure, Resource</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -134,11 +131,11 @@ Search for all enclosures and remove them from appliance.
 <p>
 Removes an enclosure and associated devices.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVEnclosure [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVEnclosure [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Removes an enclosure, its servers, and interconnects from appliance management
 
@@ -258,11 +255,11 @@ Search for all enclosures and remove them from appliance.
 <p>
 Removes an enclosure and associated devices.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVEnclosure [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVEnclosure [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Removes an enclosure, its servers, and interconnects from appliance management
 

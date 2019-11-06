@@ -10,13 +10,13 @@
 <p>
 Initiate a connection to an HPE OneView appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-UserName] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Password] &lt;Object&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt;[ [-Certificate] &lt;Object&gt;][ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential&gt; [-AuthLoginDomain] &lt;String&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-UserName] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Password] &lt;Object&gt; [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [[-Certificate] &lt;Object&gt;] [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential&gt; [-AuthLoginDomain] &lt;String&gt; [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Establish a connection with the specified HPE OneView appliance.  Logs the user into the appliance and establishes a session for use with subsequent requests.  Prompts will be displayed for any omitted values.
 
@@ -26,11 +26,9 @@ Appliance hostname or IP can include an alternate TCP port number.  While the ap
 ### Parameters
 
 -AuthLoginDomain &lt;String&gt;<p>
-Aliases [-AuthProvider]
-
 The Directory Name for LDAP/Active Directory authentication, or LOCAL for appliance internal user accounts.  
 	
-Default is determined by connecting to the requested appliance and retrieving the default login directory.  If not LOCAL, and you attempt to use an embedded user account, you must use -AuthLoginDomain parameter with the Local value..
+Default is determined by connecting to the requested appliance and retrieving the default login directory.  If not LOCAL, and you attempt to use an embedded user account, you must use -AuthLoginDomain parameter with the Local value.
 
 <table><tbody><tr><td>Aliases</td><td>authProvider</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>LOCAL</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -45,8 +43,6 @@ Use this parameter if you want to provide a PSCredential object instead.
 <table><tbody><tr><td>Aliases</td><td>PSCredential</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Hostname &lt;String&gt;<p>
-Aliases [-Appliance, -Computername]
-
 The hostname or IP address of the appliance.
 
 <table><tbody><tr><td>Aliases</td><td>Appliance, Computername</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -57,15 +53,11 @@ When a Login Message has been configured and acknowledgement is Required, use th
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Password &lt;Object&gt;<p>
-Aliases [-p]
-
-Password to log into the appliance.  Can be either System.String or SecureString value..
+Password to log into the appliance.  Can be either System.String or SecureString value.
 
 <table><tbody><tr><td>Aliases</td><td>p</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -UserName &lt;String&gt;<p>
-Aliases [-u, -user]
-
 User name to authenticate.
 
 <table><tbody><tr><td>Aliases</td><td>u, user</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -165,13 +157,13 @@ Connect to a specific appliance using a digital badge.
 <p>
 Initiate a connection to an HPE OneView appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-UserName] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Password] &lt;Object&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt;[ [-Certificate] &lt;Object&gt;][ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential&gt; [-AuthLoginDomain] &lt;String&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-UserName] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Password] &lt;Object&gt; [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [[-Certificate] &lt;Object&gt;] [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential&gt; [-AuthLoginDomain] &lt;String&gt; [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Establish a connection with the specified HPE OneView appliance.  Logs the user into the appliance and establishes a session for use with subsequent requests.  Prompts will be displayed for any omitted values.
 
@@ -320,13 +312,13 @@ Connect to a specific appliance using a digital badge.
 <p>
 Initiate a connection to an HPE OneView appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-UserName] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Password] &lt;Object&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt;[ [-Certificate] &lt;Object&gt;][ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential&gt; [-AuthLoginDomain] &lt;String&gt;[ [-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-UserName] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Password] &lt;Object&gt; [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [[-Certificate] &lt;Object&gt;] [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential&gt; [-AuthLoginDomain] &lt;String&gt; [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Establish a connection with the specified HPE OneView appliance.  Logs the user into the appliance and establishes a session for use with subsequent requests.  Prompts will be displayed for any omitted values.
 

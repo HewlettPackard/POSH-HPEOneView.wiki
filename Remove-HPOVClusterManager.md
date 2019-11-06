@@ -10,11 +10,11 @@
 <p>
 Remove configured hypervisor managers. 
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVClusterManager [-InputObject] &lt;HPOneView.ClusterProfile.HypervisorManager&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVClusterManager [-InputObject] &lt;HPOneView.ClusterProfile.HypervisorManager&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 You can register a hypervisor manager with HPE OneView by providing hostname and credentials in the Hypervisor Managers user interface. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile.
 
@@ -26,9 +26,7 @@ The user must have an infrastructure administrator privilege to register or upda
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -101,11 +99,11 @@ Remove the specified hypervisor manager.
 <p>
 Remove configured hypervisor managers. 
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVClusterManager [-InputObject] &lt;HPOneView.ClusterProfile.HypervisorManager&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVClusterManager [-InputObject] &lt;HPOneView.ClusterProfile.HypervisorManager&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 You can register a hypervisor manager with HPE OneView by providing hostname and credentials in the Hypervisor Managers user interface. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile.
 
@@ -192,11 +190,11 @@ Remove the specified hypervisor manager.
 <p>
 Remove configured hypervisor managers. 
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVClusterManager [-InputObject] &lt;HPOneView.ClusterProfile.HypervisorManager&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVClusterManager [-InputObject] &lt;HPOneView.ClusterProfile.HypervisorManager&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 You can register a hypervisor manager with HPE OneView by providing hostname and credentials in the Hypervisor Managers user interface. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile.
 

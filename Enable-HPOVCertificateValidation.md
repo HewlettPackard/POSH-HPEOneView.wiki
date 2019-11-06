@@ -10,11 +10,11 @@
 <p>
 Enable appliance TLS/SSL certificate validation.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Enable-HPOVCertificateValidation[ [-CheckForSelfSignedExpiry] &lt;Bool&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVCertificateValidation [[-CheckForSelfSignedExpiry] &lt;Bool&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView performs certificate validation for all Transport Layer Security (TLS) communications between the appliance and external servers or devices. These checks guarantee confidentiality, integrity, and authentication with the remote end-point.
 
@@ -45,9 +45,7 @@ Required: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -114,11 +112,11 @@ Enable certificate validation setting on the appliance.
 <p>
 Enable appliance TLS/SSL certificate validation.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Enable-HPOVCertificateValidation[ [-CheckForSelfSignedExpiry] &lt;Bool&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVCertificateValidation [[-CheckForSelfSignedExpiry] &lt;Bool&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView performs certificate validation for all Transport Layer Security (TLS) communications between the appliance and external servers or devices. These checks guarantee confidentiality, integrity, and authentication with the remote end-point.
 
@@ -218,11 +216,11 @@ Enable certificate validation setting on the appliance.
 <p>
 Enable appliance TLS/SSL certificate validation.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Enable-HPOVCertificateValidation[ [-CheckForSelfSignedExpiry] &lt;Bool&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVCertificateValidation [[-CheckForSelfSignedExpiry] &lt;Bool&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView performs certificate validation for all Transport Layer Security (TLS) communications between the appliance and external servers or devices. These checks guarantee confidentiality, integrity, and authentication with the remote end-point.
 

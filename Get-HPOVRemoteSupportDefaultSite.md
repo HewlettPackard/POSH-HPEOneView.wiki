@@ -10,11 +10,11 @@
 <p>
 Retrieve Remote Support Default Site.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVRemoteSupportDefaultSite[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVRemoteSupportDefaultSite [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to retrieve the configured default site.
 
@@ -22,9 +22,7 @@ Use this Cmdlet to retrieve the configured default site.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -76,11 +74,11 @@ Get the configured Remote Support default site.
 <p>
 Retrieve Remote Support Default Site.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVRemoteSupportDefaultSite[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVRemoteSupportDefaultSite [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to retrieve the configured default site.
 
@@ -142,11 +140,11 @@ Get the configured Remote Support default site.
 <p>
 Retrieve Remote Support Default Site.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVRemoteSupportDefaultSite[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVRemoteSupportDefaultSite [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to retrieve the configured default site.
 

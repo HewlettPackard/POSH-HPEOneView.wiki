@@ -10,11 +10,11 @@
 <p>
 Remove a new Logical Switch resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVLogicalSwitch [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVLogicalSwitch [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove the configured Logical Switch from the requested appliance(s).  When you delete a logical switch, HPE OneView no longer manages the physical switches associated with it.
  Required privileges: Infrastructure administrator or Network administrator
@@ -23,9 +23,7 @@ This Cmdlet will remove the configured Logical Switch from the requested applian
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -117,11 +115,11 @@ Remove the "My Logical Switch 1" resource.
 <p>
 Remove a new Logical Switch resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVLogicalSwitch [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVLogicalSwitch [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove the configured Logical Switch from the requested appliance(s).  When you delete a logical switch, HPE OneView no longer manages the physical switches associated with it.
  Required privileges: Infrastructure administrator or Network administrator
@@ -224,11 +222,11 @@ Remove the "My Logical Switch 1" resource.
 <p>
 Remove a new Logical Switch resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVLogicalSwitch [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVLogicalSwitch [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove the configured Logical Switch from the requested appliance(s).  When you delete a logical switch, HPE OneView no longer manages the physical switches associated with it.
  Required privileges: Infrastructure administrator or Network administrator

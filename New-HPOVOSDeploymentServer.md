@@ -10,11 +10,11 @@
 <p>
 Create a new HPE Synergy OS Deployment Server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVOSDeploymentServer [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [-ManagementNetwork] &lt;Object&gt;[ [-Description] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVOSDeploymentServer [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [-ManagementNetwork] &lt;Object&gt; [[-Description] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 An OS deployment server is a resource that enables you to deploy (install and configure) operating systems for use by servers. HPE OneView connects to an OS deployment server and configures it for deploying operating systems.
 HPE OneView manages the OS deployment server after it is configured and displays the list of attributes, management settings, the OS deployment plans, and the server profiles that reference the available OS deployment plans.
@@ -25,9 +25,7 @@ To create an OS Deployment Server, HPE Synergy Image Streamer appliances must be
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -105,11 +103,11 @@ Get the Ethernet network resource object, then pass via the pipeline the first H
 <p>
 Create a new HPE Synergy OS Deployment Server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVOSDeploymentServer [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [-ManagementNetwork] &lt;Object&gt;[ [-Description] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVOSDeploymentServer [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [-ManagementNetwork] &lt;Object&gt; [[-Description] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 An OS deployment server is a resource that enables you to deploy (install and configure) operating systems for use by servers. HPE OneView connects to an OS deployment server and configures it for deploying operating systems.
 HPE OneView manages the OS deployment server after it is configured and displays the list of attributes, management settings, the OS deployment plans, and the server profiles that reference the available OS deployment plans.
@@ -200,11 +198,11 @@ Get the Ethernet network resource object, then pass via the pipeline the first H
 <p>
 Create a new HPE Synergy OS Deployment Server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVOSDeploymentServer [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [-ManagementNetwork] &lt;Object&gt;[ [-Description] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVOSDeploymentServer [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [-ManagementNetwork] &lt;Object&gt; [[-Description] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 An OS deployment server is a resource that enables you to deploy (install and configure) operating systems for use by servers. HPE OneView connects to an OS deployment server and configures it for deploying operating systems.
 HPE OneView manages the OS deployment server after it is configured and displays the list of attributes, management settings, the OS deployment plans, and the server profiles that reference the available OS deployment plans.

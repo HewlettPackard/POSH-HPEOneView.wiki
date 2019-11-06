@@ -10,11 +10,11 @@
 <p>
 Disable Microsoft DSC Support
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Disable-HPOVMSDSC [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Using this cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
 
@@ -69,11 +69,11 @@ Configures Registry value to no longer overload Write-Host.
 <p>
 Disable Microsoft DSC Support
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Disable-HPOVMSDSC [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Using this cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
 
@@ -128,11 +128,11 @@ Configures Registry value to no longer overload Write-Host.
 <p>
 Disable Microsoft DSC Support
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Disable-HPOVMSDSC [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Using this cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
 

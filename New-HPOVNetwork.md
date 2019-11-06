@@ -10,15 +10,15 @@
 <p>
 Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt;[ [-NetworkSet] &lt;Object[]&gt;] [-Subnet] &lt;Object&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-VlanRange] &lt;String&gt; [-Type] &lt;String&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ManagedSan] &lt;Object&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-LinkStabilityTime] &lt;Int32&gt; [-AutoLoginRedistribution] &lt;Boolean&gt; [-FabricType] &lt;String&gt; [-ManagedSan] &lt;Object&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVNetwork [-ImportFile] &lt;String&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [[-NetworkSet] &lt;Object[]&gt;] [-Subnet] &lt;Object&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-VlanRange] &lt;String&gt; [-Type] &lt;String&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ManagedSan] &lt;Object&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-LinkStabilityTime] &lt;Int32&gt; [-AutoLoginRedistribution] &lt;Boolean&gt; [-FabricType] &lt;String&gt; [-ManagedSan] &lt;Object&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVNetwork [-ImportFile] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Create a new network resource, including its default connection type.  Network definitions can be supplied as direct CmdLet parameters or as input from a file containing the network definition in JSON format.
 
@@ -33,9 +33,7 @@ To create an Ethernet Network for Image Streamer, use the following paramters:
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -273,15 +271,15 @@ Creates the network(s) defined in the input file myNewNets.json
 <p>
 Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt;[ [-NetworkSet] &lt;Object[]&gt;] [-Subnet] &lt;Object&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-VlanRange] &lt;String&gt; [-Type] &lt;String&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ManagedSan] &lt;Object&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-LinkStabilityTime] &lt;Int32&gt; [-AutoLoginRedistribution] &lt;Boolean&gt; [-FabricType] &lt;String&gt; [-ManagedSan] &lt;Object&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVNetwork [-ImportFile] &lt;String&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [[-NetworkSet] &lt;Object[]&gt;] [-Subnet] &lt;Object&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-VlanRange] &lt;String&gt; [-Type] &lt;String&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ManagedSan] &lt;Object&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-LinkStabilityTime] &lt;Int32&gt; [-AutoLoginRedistribution] &lt;Boolean&gt; [-FabricType] &lt;String&gt; [-ManagedSan] &lt;Object&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVNetwork [-ImportFile] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Create a new network resource, including its default connection type.  Network definitions can be supplied as direct CmdLet parameters or as input from a file containing the network definition in JSON format.
 
@@ -536,15 +534,15 @@ Creates the network(s) defined in the input file myNewNets.json
 <p>
 Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt;[ [-NetworkSet] &lt;Object[]&gt;] [-Subnet] &lt;Object&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-VlanRange] &lt;String&gt; [-Type] &lt;String&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ManagedSan] &lt;Object&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-LinkStabilityTime] &lt;Int32&gt; [-AutoLoginRedistribution] &lt;Boolean&gt; [-FabricType] &lt;String&gt; [-ManagedSan] &lt;Object&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVNetwork [-ImportFile] &lt;String&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [[-NetworkSet] &lt;Object[]&gt;] [-Subnet] &lt;Object&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-VlanRange] &lt;String&gt; [-Type] &lt;String&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ManagedSan] &lt;Object&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-LinkStabilityTime] &lt;Int32&gt; [-AutoLoginRedistribution] &lt;Boolean&gt; [-FabricType] &lt;String&gt; [-ManagedSan] &lt;Object&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVNetwork [-ImportFile] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Create a new network resource, including its default connection type.  Network definitions can be supplied as direct CmdLet parameters or as input from a file containing the network definition in JSON format.
 

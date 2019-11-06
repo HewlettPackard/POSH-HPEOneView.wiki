@@ -10,11 +10,11 @@
 <p>
 Associate resource with new or existing Label.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVResourceToLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVResourceToLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Labels identify resources so you can organize them into groups. For example, you might want to identify the servers that are used primarily by the Finance team, or identify the storage systems assigned to the Asia/Pacific division.
 
@@ -24,9 +24,7 @@ This Cmdlet will allow you to add resources to a new label.  If the Label does n
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -88,11 +86,11 @@ Collect various resources for Finance, creating a new label called "Finance".
 <p>
 Associate resource with new or existing Label.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVResourceToLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVResourceToLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Labels identify resources so you can organize them into groups. For example, you might want to identify the servers that are used primarily by the Finance team, or identify the storage systems assigned to the Asia/Pacific division.
 
@@ -166,11 +164,11 @@ Collect various resources for Finance, creating a new label called "Finance".
 <p>
 Associate resource with new or existing Label.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVResourceToLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVResourceToLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Labels identify resources so you can organize them into groups. For example, you might want to identify the servers that are used primarily by the Finance team, or identify the storage systems assigned to the Asia/Pacific division.
 

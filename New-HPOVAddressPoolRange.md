@@ -10,13 +10,13 @@
 <p>
 Create an Address Range.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>New-HPOVAddressPoolRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVAddressPoolRange [-IPSubnet] &lt;Object Object&gt; [-Name] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVAddressPoolRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will assist with creating a new Address Pool Range.  The support Address Pool Types are MAC Addresses (VMAC), Fibre Channel/FCoE World Wide Name (VWWN), Server Serial Number (VSN), and IPv4 Address Pools (IPv4).
 
@@ -44,9 +44,7 @@ IPv4 Address Subnets do not support Auto Generated, as the RangeType parameter i
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). 
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). 
 
 When attempting to create a new IPv4 Address Pool/Subnet, only a single HPOneView.Appliance.Connection object or Name property value is allowed.  If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
@@ -152,13 +150,13 @@ Create a new IPv4 Address Pool Range, for the MyAppliance1.domain.com appliance 
 <p>
 Create an Address Range.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>New-HPOVAddressPoolRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVAddressPoolRange [-IPv4Subnet] &lt;Object&gt; [-Name] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVAddressPoolRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will assist with creating a new Address Pool Range.  The support Address Pool Types are MAC Addresses (VMAC), Fibre Channel/FCoE World Wide Name (VWWN), Server Serial Number (VSN), and IPv4 Address Pools (IPv4).
 
@@ -292,13 +290,13 @@ Create a new IPv4 Address Pool Range, for the MyAppliance1.domain.com appliance 
 <p>
 Create an Address Range.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>New-HPOVAddressPoolRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVAddressPoolRange [-IPv4Subnet] &lt;Object&gt; [-Name] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVAddressPoolRange [-PoolType] &lt;String&gt; [-RangeType] &lt;String&gt; [-Start] &lt;String&gt; [-End] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will assist with creating a new Address Pool Range.  The support Address Pool Types are MAC Addresses (VMAC), Fibre Channel/FCoE World Wide Name (VWWN), Server Serial Number (VSN), and IPv4 Address Pools (IPv4).
 

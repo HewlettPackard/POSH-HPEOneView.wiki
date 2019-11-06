@@ -10,11 +10,11 @@
 <p>
 Retrieve Logical Enclosure resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVLogicalEnclosure [-Name] &lt;String&gt;[ [-EnclosureGroup] &lt;Object&gt;][ [-NonCompliant] &lt;SwitchParameter&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVLogicalEnclosure [-Name] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of Logical Enclosure resources, or a single Logical Enclosure with the specified name.
 
@@ -22,9 +22,7 @@ Obtain a collection of Logical Enclosure resources, or a single Logical Enclosur
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -117,11 +115,11 @@ Return all found Logical Enclosure resources on MyAppliance.domain.com appliance
 <p>
 Retrieve Logical Enclosure resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVLogicalEnclosure [-Name] &lt;String&gt;[ [-EnclosureGroup] &lt;Object&gt;][ [-NonCompliant] &lt;SwitchParameter&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVLogicalEnclosure [-Name] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of Logical Enclosure resources, or a single Logical Enclosure with the specified name.
 
@@ -224,11 +222,11 @@ Return all found Logical Enclosure resources on MyAppliance.domain.com appliance
 <p>
 Retrieve Logical Enclosure resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVLogicalEnclosure [-Name] &lt;String&gt;[ [-EnclosureGroup] &lt;Object&gt;][ [-NonCompliant] &lt;SwitchParameter&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVLogicalEnclosure [-Name] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of Logical Enclosure resources, or a single Logical Enclosure with the specified name.
 

@@ -10,12 +10,12 @@
 <p>
 Delete storage pool resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [-StorageSystem] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [-StorageSystem] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Delete one or more storage pools from the appliance configuration.
 
@@ -23,9 +23,7 @@ Delete one or more storage pools from the appliance configuration.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -42,13 +40,11 @@ If specified, the Storage Pool resource will forceablly removed despite any prob
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Aliases [-name, -StoragePool]
 The network object(s) or name(s) to be removed on the appliance.
 
 <table><tbody><tr><td>Aliases</td><td>uri, name, StoragePool</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -StorageSystem &lt;Object&gt;<p>
-Aliases [-storage]
 Provide the Storage System Name, URI or Object when the StoragePool name is not unique.
 
 <table><tbody><tr><td>Aliases</td><td>storage</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -121,12 +117,12 @@ Search for all storage pools and remove them from appliance.
 <p>
 Delete storage pool resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [-StorageSystem] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [-StorageSystem] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Delete one or more storage pools from the appliance configuration.
 
@@ -232,12 +228,12 @@ Search for all storage pools and remove them from appliance.
 <p>
 Delete storage pool resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [-StorageSystem] &lt;Object&gt;[ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [-StorageSystem] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Delete one or more storage pools from the appliance configuration.
 

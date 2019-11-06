@@ -10,12 +10,12 @@
 <p>
 Remove State Change Message Bus certificate from appliance.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Remove-HPOVScmbCertificate [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Remove-HPOVScmbCertificate[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Remove-HPOVScmbCertificate [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Remove the State Change Message Bus (SCMB) and Metric Streaming Message Bug (MSMB) read only account (rabbitmq_readonly) certificate key pair from an appliance.
 
@@ -23,9 +23,7 @@ Remove the State Change Message Bus (SCMB) and Metric Streaming Message Bug (MSM
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -87,12 +85,12 @@ Remove the SCMB (rabbitmq_readonly) certificate key pair from an appliance.
 <p>
 Remove State Change Message Bus certificate from appliance.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Remove-HPOVScmbCertificate [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Remove-HPOVScmbCertificate[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Remove-HPOVScmbCertificate [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Remove the State Change Message Bus (SCMB) and Metric Streaming Message Bug (MSMB) read only account (rabbitmq_readonly) certificate key pair from an appliance.
 
@@ -164,12 +162,12 @@ Remove the SCMB (rabbitmq_readonly) certificate key pair from an appliance.
 <p>
 Remove State Change Message Bus certificate from appliance.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Remove-HPOVScmbCertificate [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Remove-HPOVScmbCertificate[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Remove-HPOVScmbCertificate [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Remove the State Change Message Bus (SCMB) and Metric Streaming Message Bug (MSMB) read only account (rabbitmq_readonly) certificate key pair from an appliance.
 

@@ -10,11 +10,11 @@
 <p>
 Retrieve Address Subnet Pool information.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVAddressPoolSubnet [-NetworkId] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAddressPoolSubnet [-NetworkId] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Using this Cmdlet will display the configured IPv4 Subnet Address Pool(s) configured on an HPE OneView appliance.
 
@@ -22,9 +22,7 @@ Using this Cmdlet will display the configured IPv4 Subnet Address Pool(s) config
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -105,11 +103,11 @@ Get the specified IPv4 Address Pool from all appliances.
 <p>
 Retrieve Address Subnet Pool information.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVAddressPoolSubnet [-NetworkId] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAddressPoolSubnet [-NetworkId] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Using this Cmdlet will display the configured IPv4 Subnet Address Pool(s) configured on an HPE OneView appliance.
 
@@ -200,11 +198,11 @@ Get the specified IPv4 Address Pool from all appliances.
 <p>
 Retrieve Address Subnet Pool information.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVAddressPoolSubnet [-NetworkId] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAddressPoolSubnet [-NetworkId] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Using this Cmdlet will display the configured IPv4 Subnet Address Pool(s) configured on an HPE OneView appliance.
 

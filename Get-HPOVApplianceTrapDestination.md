@@ -10,11 +10,11 @@
 <p>
 Get configured appliance SNMP trap destinations.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceTrapDestination[ [-Destination] &lt;String&gt;][ [-Type] &lt;Array&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceTrapDestination [[-Destination] &lt;String&gt;] [[-Type] &lt;Array&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to retrieve configured SNMPv1 and/or SNMPv3 trap destinations.
 
@@ -24,9 +24,7 @@ Required permissions: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -99,11 +97,11 @@ Default example
 <p>
 Get configured appliance SNMP trap destinations.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceTrapDestination[ [-Destination] &lt;String&gt;][ [-Type] &lt;Array&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceTrapDestination [[-Destination] &lt;String&gt;] [[-Type] &lt;Array&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to retrieve configured SNMPv1 and/or SNMPv3 trap destinations.
 
@@ -188,11 +186,11 @@ Default example
 <p>
 Get configured appliance SNMP trap destinations.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceTrapDestination[ [-Destination] &lt;String&gt;][ [-Type] &lt;Array&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceTrapDestination [[-Destination] &lt;String&gt;] [[-Type] &lt;Array&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to retrieve configured SNMPv1 and/or SNMPv3 trap destinations.
 

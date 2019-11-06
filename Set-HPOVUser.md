@@ -10,12 +10,12 @@
 <p>
 Modify an existing user account.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt;[ [-ScopePermissions] &lt;Array&gt;] [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt;[ [-Enabled] &lt;SwitchParameter&gt;][ [-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVUser [-UserObject] &lt;Object&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt;[ [-ScopePermissions] &lt;Array&gt;] [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt;[ [-Enabled] &lt;SwitchParameter&gt;][ [-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt; [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVUser [-UserObject] &lt;Object&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt; [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Modify or update an existing local user account on the management appliance.  This cmdlet will not update the password or roles of the currently logged in user account.  To update your HPE OneView appliance local account"s password, please use the Set-HPOVUserPassword cmdlet.
 
@@ -23,9 +23,7 @@ Modify or update an existing local user account on the management appliance.  Th
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -67,7 +65,6 @@ New password for the user account.  Passwords must be at least 8 characters.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Roles &lt;Array&gt;<p>
-Aliases [-r, -role]
 The role(s) to assign to the Directroy Group, in System.Collections.ArrayList format.  Accepted values are noted within the ApplianceRoles property of the HPOneView.Appliance.Connection object stored in the $Global:ConnectedSessions variable.
 
 Example: $roles = "Server administrator","Network administrator"
@@ -155,12 +152,12 @@ Modify the user account with the new role and scope permissions.
 <p>
 Modify an existing user account.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt;[ [-ScopePermissions] &lt;Array&gt;] [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt;[ [-Enabled] &lt;SwitchParameter&gt;][ [-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVUser [-UserObject] &lt;Object&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt;[ [-ScopePermissions] &lt;Array&gt;] [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt;[ [-Enabled] &lt;SwitchParameter&gt;][ [-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt; [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVUser [-UserObject] &lt;Object&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt; [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Modify or update an existing local user account on the management appliance.  This cmdlet will not update the password or roles of the currently logged in user account.  To update your HPE OneView appliance local account"s password, please use the Set-HPOVUserPassword cmdlet.
 
@@ -300,12 +297,12 @@ Modify the user account with the new role and scope permissions.
 <p>
 Modify an existing user account.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt;[ [-ScopePermissions] &lt;Array&gt;] [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt;[ [-Enabled] &lt;SwitchParameter&gt;][ [-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVUser [-UserObject] &lt;Object&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt;[ [-ScopePermissions] &lt;Array&gt;] [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt;[ [-Enabled] &lt;SwitchParameter&gt;][ [-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt; [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVUser [-UserObject] &lt;Object&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [-EmailAddress] &lt;String&gt; [-OfficePhone] &lt;String&gt; [-MobilePhone] &lt;String&gt; [[-Enabled] &lt;SwitchParameter&gt;] [[-Disabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Modify or update an existing local user account on the management appliance.  This cmdlet will not update the password or roles of the currently logged in user account.  To update your HPE OneView appliance local account"s password, please use the Set-HPOVUserPassword cmdlet.
 

@@ -10,12 +10,12 @@
 <p>
 Import a supported Storage System
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential PSCredential&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;Object&gt;][ [-Family] &lt;String&gt;][ [-Domain] &lt;String&gt;][ [-Ports] &lt;Object&gt;][ [-PortGroups] &lt;Hashtable&gt;][ [-ShowSystemDetails] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-VIPS] &lt;Hashtable&gt; [-Credential] &lt;PSCredential PSCredential&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;Object&gt;][ [-Family] &lt;String&gt;][ [-ShowSystemDetails] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-Domain] &lt;String&gt;] [[-Ports] &lt;Object&gt;] [[-PortGroups] &lt;Hashtable&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-VIPS] &lt;Hashtable&gt; [-Credential] &lt;PSCredential PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will assist with importing a supported Storage System. In order for the Storage Ports to be mapped to Expected Networks, either a Supported SAN Manager will need to be configured, or 3PAR Direct Attach networks will have to exist.
 
@@ -25,9 +25,7 @@ When adding supported HP 3PAR storage systems, please make sure "startwsapi" has
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -44,8 +42,6 @@ Specify the HP 3PAR Virtual Domain name.  Default is "NO DOMAIN". The value prov
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>NO DOMAIN</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Family &lt;String&gt;<p>
-Aliases [-Type]
-
 Specify the type of Storage System to add: StorageVirtual or StoreServ.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>StoreServ</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -164,12 +160,12 @@ Add a StoreVirtual storage system with PSCredential object.
 <p>
 Import a supported Storage System
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential PSCredential&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;Object&gt;][ [-Family] &lt;String&gt;][ [-Domain] &lt;String&gt;][ [-Ports] &lt;Object&gt;][ [-PortGroups] &lt;Hashtable&gt;][ [-ShowSystemDetails] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-VIPS] &lt;Hashtable&gt; [-Credential] &lt;PSCredential PSCredential&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;Object&gt;][ [-Family] &lt;String&gt;][ [-ShowSystemDetails] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-Domain] &lt;String&gt;] [[-Ports] &lt;Object&gt;] [[-PortGroups] &lt;Hashtable&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-VIPS] &lt;Hashtable&gt; [-Credential] &lt;PSCredential PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will assist with importing a supported Storage System. In order for the Storage Ports to be mapped to Expected Networks, either a Supported SAN Manager will need to be configured, or 3PAR Direct Attach networks will have to exist.
 
@@ -318,12 +314,12 @@ Add a StoreVirtual storage system with PSCredential object.
 <p>
 Import a supported Storage System
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential PSCredential&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;Object&gt;][ [-Family] &lt;String&gt;][ [-Domain] &lt;String&gt;][ [-Ports] &lt;Object&gt;][ [-PortGroups] &lt;Hashtable&gt;][ [-ShowSystemDetails] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-VIPS] &lt;Hashtable&gt; [-Credential] &lt;PSCredential PSCredential&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;Object&gt;][ [-Family] &lt;String&gt;][ [-ShowSystemDetails] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-Domain] &lt;String&gt;] [[-Ports] &lt;Object&gt;] [[-PortGroups] &lt;Hashtable&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-VIPS] &lt;Hashtable&gt; [-Credential] &lt;PSCredential PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will assist with importing a supported Storage System. In order for the Storage Ports to be mapped to Expected Networks, either a Supported SAN Manager will need to be configured, or 3PAR Direct Attach networks will have to exist.
 

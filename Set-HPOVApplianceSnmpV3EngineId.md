@@ -9,11 +9,11 @@
 <p>
 Change the appliance SNMPv3 Engine ID
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceSnmpV3EngineId [-EngineID] &lt;string&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceSnmpV3EngineId [-EngineID] &lt;string&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Change or update the appliance SNMPv3 engine ID.
 
@@ -23,9 +23,7 @@ Required permissions: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -82,11 +80,11 @@ Default example
 <p>
 Change the appliance SNMPv3 Engine ID
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceSnmpV3EngineId [-EngineID] &lt;string&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceSnmpV3EngineId [-EngineID] &lt;string&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Change or update the appliance SNMPv3 engine ID.
 

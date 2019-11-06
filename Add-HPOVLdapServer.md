@@ -10,13 +10,12 @@
 <p>
 Add a new LDAP Directory Server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt;[ [-SSLPort] &lt;Int32&gt;][ [-Certificate] &lt;Object&gt;][ [-Password] &lt;Object&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-SSLPort] &lt;Int32&gt;][ [-Certificate] &lt;Object&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVLdapServer[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [[-Password] &lt;Object&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will add a new LDAP Directory Server to an existing authentication directory.
 
@@ -24,8 +23,6 @@ This Cmdlet will add a new LDAP Directory Server to an existing authentication d
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -33,7 +30,6 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Certificate &lt;Object&gt;<p>
-Aliases [-cert]
 Directory Server SSL Certificate, either location to Base64 Cert or multi-line string value.  If omitted, the CMDLET will attempt to retrieve the Directory Servers Secure LDAP Certiciate.
 
 <table><tbody><tr><td>Aliases</td><td>cert</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -44,7 +40,6 @@ Use this parameter if you want to provide a PSCredential object instead.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Hostname &lt;String&gt;<p>
-Aliases [-Name]
 Directory server name or IP Address to add.
 
 <table><tbody><tr><td>Aliases</td><td>Name</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -55,14 +50,12 @@ The LDAP Directory Object from Get-HPOVLdapDirectory.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Password &lt;Object&gt;<p>
-Aliases [-p]
 Directory User account password in order to validate LDAP configuration.  Can be System.String or SecureString object.
 
 <table><tbody><tr><td>Aliases</td><td>p, pass</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SSLPort &lt;Int32&gt;<p>
-Aliases [-port]
-Directory Server"s LDAP SSL Port.
+Directory Servers LDAP SSL Port.
 
 <table><tbody><tr><td>Aliases</td><td>port</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>636</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -72,7 +65,6 @@ When adding a new LDAP directory server, the certificate may not be trusted.  Us
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Username &lt;String&gt;<p>
-Aliases [-u]
 Directory Username to authenticate with in order to validate LDAP configuration.
 
 <table><tbody><tr><td>Aliases</td><td>u, user</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -124,13 +116,13 @@ Add a new LDAP Directory server.
 <p>
 Add a new LDAP Directory Server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt;[ [-SSLPort] &lt;Int32&gt;][ [-Certificate] &lt;Object&gt;][ [-Password] &lt;Object&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-SSLPort] &lt;Int32&gt;][ [-Certificate] &lt;Object&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVLdapServer[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [[-Password] &lt;Object&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVLdapServer [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will add a new LDAP Directory Server to an existing authentication directory.
 
@@ -238,13 +230,13 @@ Add a new LDAP Directory server.
 <p>
 Add a new LDAP Directory Server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt;[ [-SSLPort] &lt;Int32&gt;][ [-Certificate] &lt;Object&gt;][ [-Password] &lt;Object&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-SSLPort] &lt;Int32&gt;][ [-Certificate] &lt;Object&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVLdapServer[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [[-Password] &lt;Object&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVLdapServer [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will add a new LDAP Directory Server to an existing authentication directory.
 

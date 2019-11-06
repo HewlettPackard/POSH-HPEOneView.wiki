@@ -8,13 +8,13 @@
 
 ## Get-HPOVOSDeploymentPlan
 <p>
-Retreive an HPE Synergy Image Streamer OS Deployment Plan.
+Retrieve an HPE Synergy Image Streamer OS Deployment Plan.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVOSDeploymentPlan[ [-Name] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVOSDeploymentPlan [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to return defined OS Deployment Plans on an HPE Synergy Image Streamer appliance.  The OS Deployment Plan will define the delivery of the stateless OS.  The resource object will also provide the custom attributes allowed.  Use the Get-HPOVOSDeploymentAttribute to return the collection object of attributes.
 
@@ -22,9 +22,7 @@ Use this Cmdlet to return defined OS Deployment Plans on an HPE Synergy Image St
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -101,11 +99,11 @@ Retrieve the specified OS Deployment Plan on the appliance.
 <p>
 Retreive an HPE Synergy Image Streamer OS Deployment Plan.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVOSDeploymentPlan[ [-Name] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVOSDeploymentPlan [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to return defined OS Deployment Plans on an HPE Synergy Image Streamer appliance.  The OS Deployment Plan will define the delivery of the stateless OS.  The resource object will also provide the custom attributes allowed.  Use the Get-HPOVOSDeploymentAttribute to return the collection object of attributes.
 
@@ -192,11 +190,11 @@ Retrieve the specified OS Deployment Plan on the appliance.
 <p>
 Retreive an HPE Synergy Image Streamer OS Deployment Plan.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVOSDeploymentPlan[ [-Name] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVOSDeploymentPlan [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to return defined OS Deployment Plans on an HPE Synergy Image Streamer appliance.  The OS Deployment Plan will define the delivery of the stateless OS.  The resource object will also provide the custom attributes allowed.  Use the Get-HPOVOSDeploymentAttribute to return the collection object of attributes.
 

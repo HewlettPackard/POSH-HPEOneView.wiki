@@ -10,11 +10,11 @@
 <p>
 Enable specific appliance-level component debug logging.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 FOR HP SUPPORT USE ONLY.  This cmdlet will enable appliance level component debug logging for during issue triage.  Do not use this cmdlet unless otherwise instructed by HP Support.
 
@@ -22,8 +22,6 @@ FOR HP SUPPORT USE ONLY.  This cmdlet will enable appliance level component debu
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -90,11 +88,11 @@ _**System.Management.Automation.PSCustomObject**_
 <p>
 Enable specific appliance-level component debug logging.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 FOR HP SUPPORT USE ONLY.  This cmdlet will enable appliance level component debug logging for during issue triage.  Do not use this cmdlet unless otherwise instructed by HP Support.
 
@@ -170,11 +168,11 @@ _**System.Management.Automation.PSCustomObject**_
 <p>
 Enable specific appliance-level component debug logging.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 FOR HP SUPPORT USE ONLY.  This cmdlet will enable appliance level component debug logging for during issue triage.  Do not use this cmdlet unless otherwise instructed by HP Support.
 

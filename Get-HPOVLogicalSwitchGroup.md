@@ -10,12 +10,12 @@
 <p>
 Retrieve Logical Switch Group resources.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVLogicalSwitchGroup[ [-Name] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-exportFile] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVLogicalSwitchGroup [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-exportFile] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The logical switch group is a template for creating logical switches. Logical switches are an aggregation of up to two physical top-of-rack switches.
  Once constructed from a logical switch group, a logical switch continues to be associated with its logical switch group. Any change in consistency between the logical switch group and its associated logical switches is monitored and made visible on the associated logical switch screen in HPE OneView.
@@ -25,9 +25,7 @@ The logical switch group is a template for creating logical switches. Logical sw
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -120,12 +118,12 @@ Get the "My Logical Switch Group Policy 1" resource.
 <p>
 Retrieve Logical Switch Group resources.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVLogicalSwitchGroup[ [-Name] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-exportFile] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVLogicalSwitchGroup [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-exportFile] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The logical switch group is a template for creating logical switches. Logical switches are an aggregation of up to two physical top-of-rack switches.
  Once constructed from a logical switch group, a logical switch continues to be associated with its logical switch group. Any change in consistency between the logical switch group and its associated logical switches is monitored and made visible on the associated logical switch screen in HPE OneView.
@@ -230,12 +228,12 @@ Get the "My Logical Switch Group Policy 1" resource.
 <p>
 Retrieve Logical Switch Group resources.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVLogicalSwitchGroup[ [-Name] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-exportFile] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVLogicalSwitchGroup [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-exportFile] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The logical switch group is a template for creating logical switches. Logical switches are an aggregation of up to two physical top-of-rack switches.
  Once constructed from a logical switch group, a logical switch continues to be associated with its logical switch group. Any change in consistency between the logical switch group and its associated logical switches is monitored and made visible on the associated logical switch screen in HPE OneView.

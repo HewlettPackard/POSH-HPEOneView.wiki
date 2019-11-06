@@ -10,11 +10,11 @@
 <p>
 Add supported resource to rack.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVResourceToRack [-InputObject] &lt;Object&gt; [-Rack] &lt;Object&gt; [-ULocation] &lt;Int32&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVResourceToRack [-InputObject] &lt;Object&gt; [-Rack] &lt;Object&gt; [-ULocation] &lt;Int32&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Add a supported resource to a rack resource object.
 
@@ -22,9 +22,7 @@ Add a supported resource to a rack resource object.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -110,11 +108,11 @@ Add Enclosures which the Onboard Administrators report are in "MyRack222", and a
 <p>
 Add supported resource to rack.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVResourceToRack [-InputObject] &lt;Object&gt; [-Rack] &lt;Object&gt; [-ULocation] &lt;Int32&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVResourceToRack [-InputObject] &lt;Object&gt; [-Rack] &lt;Object&gt; [-ULocation] &lt;Int32&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Add a supported resource to a rack resource object.
 
@@ -210,11 +208,11 @@ Add Enclosures which the Onboard Administrators report are in "MyRack222", and a
 <p>
 Add supported resource to rack.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVResourceToRack [-InputObject] &lt;Object&gt; [-Rack] &lt;Object&gt; [-ULocation] &lt;Int32&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVResourceToRack [-InputObject] &lt;Object&gt; [-Rack] &lt;Object&gt; [-ULocation] &lt;Int32&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Add a supported resource to a rack resource object.
 

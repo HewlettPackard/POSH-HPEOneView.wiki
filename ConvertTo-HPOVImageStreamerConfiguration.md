@@ -10,11 +10,11 @@
 <p>
 Convert Logical Enclosure to support HPE Image Streamer.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>ConvertTo-HPOVImageStreamerConfiguration [-InputObject] &lt;Object&gt; [-UplinkSetName] &lt;Name&gt; [-DeploymentNetwork] &lt;Object&gt;[ [-UplinkPorts] &lt;Array&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>ConvertTo-HPOVImageStreamerConfiguration [-InputObject] &lt;Object&gt; [-UplinkSetName] &lt;Name&gt; [-DeploymentNetwork] &lt;Object&gt; [[-UplinkPorts] &lt;Array&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Convert Logical Enclosure and associated Enclosure Group and Logical Interconnect Group to support Internal Image Streamer configuration.  HPE Synergy Virtual Connect Logical Interconnect Group must reside in Bays 3 and 6 in order to be reconfigured.
 
@@ -26,9 +26,7 @@ Any associated Enclosure Groups with the Virtual Connect Ethernet Logical Interc
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -118,11 +116,11 @@ Convert the MyLE1 Logical Enclosure to support Image Streamer, specifying uplink
 <p>
 Convert Logical Enclosure to support HPE Image Streamer.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>ConvertTo-HPOVImageStreamerConfiguration [-InputObject] &lt;Object&gt; [-UplinkSetName] &lt;Name&gt; [-DeploymentNetwork] &lt;Object&gt;[ [-UplinkPorts] &lt;Array&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>ConvertTo-HPOVImageStreamerConfiguration [-InputObject] &lt;Object&gt; [-UplinkSetName] &lt;Name&gt; [-DeploymentNetwork] &lt;Object&gt; [[-UplinkPorts] &lt;Array&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Convert Logical Enclosure and associated Enclosure Group and Logical Interconnect Group to support Internal Image Streamer configuration.  HPE Synergy Virtual Connect Logical Interconnect Group must reside in Bays 3 and 6 in order to be reconfigured.
 
@@ -226,11 +224,11 @@ Convert the MyLE1 Logical Enclosure to support Image Streamer, specifying uplink
 <p>
 Convert Logical Enclosure to support HPE Image Streamer.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>ConvertTo-HPOVImageStreamerConfiguration [-InputObject] &lt;Object&gt; [-UplinkSetName] &lt;Name&gt; [-DeploymentNetwork] &lt;Object&gt;[ [-UplinkPorts] &lt;Array&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>ConvertTo-HPOVImageStreamerConfiguration [-InputObject] &lt;Object&gt; [-UplinkSetName] &lt;Name&gt; [-DeploymentNetwork] &lt;Object&gt; [[-UplinkPorts] &lt;Array&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Convert Logical Enclosure and associated Enclosure Group and Logical Interconnect Group to support Internal Image Streamer configuration.  HPE Synergy Virtual Connect Logical Interconnect Group must reside in Bays 3 and 6 in order to be reconfigured.
 

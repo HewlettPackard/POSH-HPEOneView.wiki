@@ -10,11 +10,11 @@
 <p>
 Power reset Enclosure component.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVEnclosureActiveFLM [-Enclosure] &lt;Object&gt; [-BayID] &lt;Int32&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVEnclosureActiveFLM [-Enclosure] &lt;Object&gt; [-BayID] &lt;Int32&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of enclosure hardware resources which have the specified name.
 
@@ -109,11 +109,11 @@ Display a brief list of the enclosures managed or monitored by the appliance.
 <p>
 Power reset Enclosure component.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVEnclosureActiveFLM [-Enclosure] &lt;Object&gt; [-BayID] &lt;Int32&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVEnclosureActiveFLM [-Enclosure] &lt;Object&gt; [-BayID] &lt;Int32&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of enclosure hardware resources which have the specified name.
 
@@ -208,11 +208,11 @@ Display a brief list of the enclosures managed or monitored by the appliance.
 <p>
 Power reset Enclosure component.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVEnclosureActiveFLM [-Enclosure] &lt;Object&gt; [-BayID] &lt;Int32&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVEnclosureActiveFLM [-Enclosure] &lt;Object&gt; [-BayID] &lt;Int32&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of enclosure hardware resources which have the specified name.
 

@@ -10,12 +10,12 @@
 <p>
 Power reset or EFuse HPS Synergy Frame component.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt;[ [-Efuse] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt;[ [-Reset] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt; [[-Efuse] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt; [[-Reset] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will assist Server Administrators in performing various power operations with enclosure resources.  The following resources are supported with their supported operation:
 
@@ -27,9 +27,7 @@ This Cmdlet will assist Server Administrators in performing various power operat
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectSessions}
 
@@ -132,12 +130,12 @@ Reset the device in bay 4 by requesting it to reset itself.
 <p>
 Power reset or EFuse HPS Synergy Frame component.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt;[ [-Efuse] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt;[ [-Reset] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt; [[-Efuse] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt; [[-Reset] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will assist Server Administrators in performing various power operations with enclosure resources.  The following resources are supported with their supported operation:
 
@@ -254,12 +252,12 @@ Reset the device in bay 4 by requesting it to reset itself.
 <p>
 Power reset or EFuse HPS Synergy Frame component.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt;[ [-Efuse] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt;[ [-Reset] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt; [[-Efuse] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt; [[-Reset] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will assist Server Administrators in performing various power operations with enclosure resources.  The following resources are supported with their supported operation:
 

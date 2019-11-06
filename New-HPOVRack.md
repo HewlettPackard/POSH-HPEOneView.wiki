@@ -10,11 +10,11 @@
 <p>
 Create a new facilities Rack.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVRack [-Name] &lt;String&gt;[ [-ThermalLimit] &lt;Int&gt;][ [-SerialNumber] &lt;String&gt;][ [-PartNumber] &lt;String&gt;][ [-Model] &lt;&gt;][ [-Depth] &lt;Int&gt;][ [-Height] &lt;Int&gt;][ [-UHeight] &lt;Int&gt;][ [-Width] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRack [-Name] &lt;String&gt; [[-ThermalLimit] &lt;Int&gt;] [[-SerialNumber] &lt;String&gt;] [[-PartNumber] &lt;String&gt;] [[-Model] &lt;&gt;] [[-Depth] &lt;Int&gt;] [[-Height] &lt;Int&gt;] [[-UHeight] &lt;Int&gt;] [[-Width] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A rack is a physical structure that contains IT equipment such as enclosures, servers, power delivery devices, and unmanaged devices (an unmanaged device uses slots in the rack and consumes power or exhausts heat, but it is not managed by the appliance). You can manage your racks and the equipment in them by adding them to the appliance. Having your racks managed by the appliance enables you to use the appliance for space and power planning. The appliance also gathers statistical data and monitors the power and temperature of the racks it manages.
 
@@ -30,9 +30,7 @@ This Cmdlet will create a new Rack resource.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -157,11 +155,11 @@ Create new "Rack-230" rack resource.
 <p>
 Create a new facilities Rack.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVRack [-Name] &lt;String&gt;[ [-ThermalLimit] &lt;Int&gt;][ [-SerialNumber] &lt;String&gt;][ [-PartNumber] &lt;String&gt;][ [-Model] &lt;&gt;][ [-Depth] &lt;Int&gt;][ [-Height] &lt;Int&gt;][ [-UHeight] &lt;Int&gt;][ [-Width] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRack [-Name] &lt;String&gt; [[-ThermalLimit] &lt;Int&gt;] [[-SerialNumber] &lt;String&gt;] [[-PartNumber] &lt;String&gt;] [[-Model] &lt;&gt;] [[-Depth] &lt;Int&gt;] [[-Height] &lt;Int&gt;] [[-UHeight] &lt;Int&gt;] [[-Width] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A rack is a physical structure that contains IT equipment such as enclosures, servers, power delivery devices, and unmanaged devices (an unmanaged device uses slots in the rack and consumes power or exhausts heat, but it is not managed by the appliance). You can manage your racks and the equipment in them by adding them to the appliance. Having your racks managed by the appliance enables you to use the appliance for space and power planning. The appliance also gathers statistical data and monitors the power and temperature of the racks it manages.
 
@@ -304,11 +302,11 @@ Create new "Rack-230" rack resource.
 <p>
 Create a new facilities Rack.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVRack [-Name] &lt;String&gt;[ [-ThermalLimit] &lt;Int&gt;][ [-SerialNumber] &lt;String&gt;][ [-PartNumber] &lt;String&gt;][ [-Model] &lt;&gt;][ [-Depth] &lt;Int&gt;][ [-Height] &lt;Int&gt;][ [-UHeight] &lt;Int&gt;][ [-Width] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRack [-Name] &lt;String&gt; [[-ThermalLimit] &lt;Int&gt;] [[-SerialNumber] &lt;String&gt;] [[-PartNumber] &lt;String&gt;] [[-Model] &lt;&gt;] [[-Depth] &lt;Int&gt;] [[-Height] &lt;Int&gt;] [[-UHeight] &lt;Int&gt;] [[-Width] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A rack is a physical structure that contains IT equipment such as enclosures, servers, power delivery devices, and unmanaged devices (an unmanaged device uses slots in the rack and consumes power or exhausts heat, but it is not managed by the appliance). You can manage your racks and the equipment in them by adding them to the appliance. Having your racks managed by the appliance enables you to use the appliance for space and power planning. The appliance also gathers statistical data and monitors the power and temperature of the racks it manages.
 

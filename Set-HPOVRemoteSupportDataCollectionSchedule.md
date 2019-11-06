@@ -10,11 +10,11 @@
 <p>
 Modify Remote Support Schedule settings on an appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSupportDataCollectionSchedule [-DateTime] &lt;DateTime&gt;[ [-Type] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupportDataCollectionSchedule [-DateTime] &lt;DateTime&gt; [[-Type] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to set a new schedule to collect Remote Support logs.  There are two defined schedules: Active Health scheduled on a weekly basis, and Server Basic Configuration scheduled on a monthly basis.  Either scheduled collection task can be modified, to set the Day of Week, Day of Month, Hour and Minute.
 When supplying a DateTime value, the Day will be converted to the Day of Month, and Day of the Week respectively.  For instance, if "Oct 30, 2016 13:00" is provided, Day of Month will be every "30th" day, and Day of Week will be every "Sunday" (which Oct 30th 2016 is a Sunday).
@@ -24,9 +24,7 @@ To schedule different Day of the Month and Day of the Week, use the -Type paramt
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -102,11 +100,11 @@ Set a new schedule to collect AHS logs every Monday of every week, at 20:00 (8:0
 <p>
 Modify Remote Support Schedule settings on an appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSupportDataCollectionSchedule [-DateTime] &lt;DateTime&gt;[ [-Type] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupportDataCollectionSchedule [-DateTime] &lt;DateTime&gt; [[-Type] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to set a new schedule to collect Remote Support logs.  There are two defined schedules: Active Health scheduled on a weekly basis, and Server Basic Configuration scheduled on a monthly basis.  Either scheduled collection task can be modified, to set the Day of Week, Day of Month, Hour and Minute.
 When supplying a DateTime value, the Day will be converted to the Day of Month, and Day of the Week respectively.  For instance, if "Oct 30, 2016 13:00" is provided, Day of Month will be every "30th" day, and Day of Week will be every "Sunday" (which Oct 30th 2016 is a Sunday).
@@ -194,11 +192,11 @@ Set a new schedule to collect AHS logs every Monday of every week, at 20:00 (8:0
 <p>
 Modify Remote Support Schedule settings on an appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSupportDataCollectionSchedule [-DateTime] &lt;DateTime&gt;[ [-Type] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupportDataCollectionSchedule [-DateTime] &lt;DateTime&gt; [[-Type] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to set a new schedule to collect Remote Support logs.  There are two defined schedules: Active Health scheduled on a weekly basis, and Server Basic Configuration scheduled on a monthly basis.  Either scheduled collection task can be modified, to set the Day of Week, Day of Month, Hour and Minute.
 When supplying a DateTime value, the Day will be converted to the Day of Month, and Day of the Week respectively.  For instance, if "Oct 30, 2016 13:00" is provided, Day of Month will be every "30th" day, and Day of Week will be every "Sunday" (which Oct 30th 2016 is a Sunday).

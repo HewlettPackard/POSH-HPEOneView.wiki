@@ -10,12 +10,12 @@
 <p>
 Display library component versions.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVVersion[ [-ApplianceVer] &lt;SwitchParameter&gt;][ [-CheckOnline] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVVersion[ [-CheckOnline] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;] [[-CheckOnline] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVVersion [[-CheckOnline] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Display either the HPE OneView PowerShell library or appliance version.  Displaying the Appliance version will provide the Major, Minor, full version, and X-API Version information.
 
@@ -23,9 +23,7 @@ Display either the HPE OneView PowerShell library or appliance version.  Display
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -115,12 +113,12 @@ Display the installed library version, and check for availability of an updated 
 <p>
 Display library component versions.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVVersion[ [-ApplianceVer] &lt;SwitchParameter&gt;][ [-CheckOnline] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVVersion[ [-CheckOnline] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;] [[-CheckOnline] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVVersion [[-CheckOnline] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Display either the HPE OneView PowerShell library or appliance version.  Displaying the Appliance version will provide the Major, Minor, full version, and X-API Version information.
 
@@ -220,12 +218,12 @@ Display the installed library version, and check for availability of an updated 
 <p>
 Display library component versions.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVVersion[ [-ApplianceVer] &lt;SwitchParameter&gt;][ [-CheckOnline] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVVersion[ [-CheckOnline] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;] [[-CheckOnline] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVVersion [[-CheckOnline] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Display either the HPE OneView PowerShell library or appliance version.  Displaying the Appliance version will provide the Major, Minor, full version, and X-API Version information.
 

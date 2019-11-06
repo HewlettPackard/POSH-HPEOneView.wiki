@@ -10,11 +10,11 @@
 <p>
 Retrieves the configuration of the primary NIC of the appliance
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceNetworkConfig[ [-Location] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceNetworkConfig [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieves the configuration parameters of the primary network interface on the appliance, which can be captured into a customer object for further operation, or captured to a text file in json format.
 
@@ -22,9 +22,7 @@ Retrieves the configuration parameters of the primary network interface on the a
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -130,11 +128,11 @@ Outputs the configuration of the primary network interface of the appliance to t
 <p>
 Retrieves the configuration of the primary NIC of the appliance
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceNetworkConfig[ [-Location] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceNetworkConfig [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieves the configuration parameters of the primary network interface on the appliance, which can be captured into a customer object for further operation, or captured to a text file in json format.
 
@@ -250,11 +248,11 @@ Outputs the configuration of the primary network interface of the appliance to t
 <p>
 Retrieves the configuration of the primary NIC of the appliance
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceNetworkConfig[ [-Location] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceNetworkConfig [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieves the configuration parameters of the primary network interface on the appliance, which can be captured into a customer object for further operation, or captured to a text file in json format.
 

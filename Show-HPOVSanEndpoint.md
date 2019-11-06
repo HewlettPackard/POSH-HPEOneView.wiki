@@ -10,12 +10,12 @@
 <p>
 View Managed SAN FC Endpoints.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Show-HPOVSanEndpoint [-SAN] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVSanEndpoint [-WWN] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will dispay the Managed SAN endpoints, or FC addresses, their node information, and Zone Name.  By default, all SAN endpoints will be returned.  You can filter the results based on Managed SAN resource or WWN address.
 
@@ -23,9 +23,7 @@ This Cmdlet will dispay the Managed SAN endpoints, or FC addresses, their node i
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -130,12 +128,12 @@ Return the specific SAN Endpoint from the appliance.
 <p>
 View Managed SAN FC Endpoints.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Show-HPOVSanEndpoint [-SAN] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVSanEndpoint [-WWN] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will dispay the Managed SAN endpoints, or FC addresses, their node information, and Zone Name.  By default, all SAN endpoints will be returned.  You can filter the results based on Managed SAN resource or WWN address.
 
@@ -250,12 +248,12 @@ Return the specific SAN Endpoint from the appliance.
 <p>
 View Managed SAN FC Endpoints.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Show-HPOVSanEndpoint [-SAN] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVSanEndpoint [-WWN] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will dispay the Managed SAN endpoints, or FC addresses, their node information, and Zone Name.  By default, all SAN endpoints will be returned.  You can filter the results based on Managed SAN resource or WWN address.
 

@@ -10,12 +10,12 @@
 <p>
 Remove association of resource with existing Label.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVResourceFromLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Remove-HPOVResourceFromLabel [-InputObject] &lt;Object&gt; [-RemoveAllLabelsFromResource] &lt;SwitchParameter&gt;[ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVResourceFromLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Remove-HPOVResourceFromLabel [-InputObject] &lt;Object&gt; [-RemoveAllLabelsFromResource] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Labels identify resources so you can organize them into groups. For example, you might want to identify the servers that are used primarily by the Finance team, or identify the storage systems assigned to the Asia/Pacific division.
 
@@ -25,9 +25,7 @@ This Cmdlet will remove the specified resource from the requested label.  To rem
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -107,12 +105,12 @@ Remove all label associations from network resources.
 <p>
 Remove association of resource with existing Label.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVResourceFromLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Remove-HPOVResourceFromLabel [-InputObject] &lt;Object&gt; [-RemoveAllLabelsFromResource] &lt;SwitchParameter&gt;[ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVResourceFromLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Remove-HPOVResourceFromLabel [-InputObject] &lt;Object&gt; [-RemoveAllLabelsFromResource] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Labels identify resources so you can organize them into groups. For example, you might want to identify the servers that are used primarily by the Finance team, or identify the storage systems assigned to the Asia/Pacific division.
 
@@ -204,12 +202,12 @@ Remove all label associations from network resources.
 <p>
 Remove association of resource with existing Label.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVResourceFromLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Remove-HPOVResourceFromLabel [-InputObject] &lt;Object&gt; [-RemoveAllLabelsFromResource] &lt;SwitchParameter&gt;[ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVResourceFromLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Remove-HPOVResourceFromLabel [-InputObject] &lt;Object&gt; [-RemoveAllLabelsFromResource] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Labels identify resources so you can organize them into groups. For example, you might want to identify the servers that are used primarily by the Finance team, or identify the storage systems assigned to the Asia/Pacific division.
 

@@ -10,12 +10,12 @@
 <p>
 Configure appliance SMTP Reporting settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVSmtpConfig[ [-SenderEmailAddress] &lt;String&gt;][ [-Server] &lt;String&gt;] [-Port] &lt;Int32&gt;[ [-ConnectionSecurity] &lt;&gt;] [-Password] &lt;String&gt;[ [-AlertEmailEnabled] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVSmtpConfig [-AlertEmailDisabled] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVSmtpConfig [[-SenderEmailAddress] &lt;String&gt;] [[-Server] &lt;String&gt;] [-Port] &lt;Int32&gt; [[-ConnectionSecurity] &lt;&gt;] [-Password] &lt;String&gt; [[-AlertEmailEnabled] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVSmtpConfig [-AlertEmailDisabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet configures the SMTP settings for the appliance.  SMTP settings include deining the Sender EMAIL Address, SMTP relay server address, SMTP relay server TCP port, optional password, and if SMTP alerting is enabled or disabled.
 
@@ -35,9 +35,7 @@ Enable SMTP Email Alerting
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -63,7 +61,6 @@ Provide an SMTP Password to authenticate to the SMTP Server.  This password will
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>fasle</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Port &lt;Int32&gt;<p>
-Aliases [-SmtpPort]
 Provide an alternate TCP port number than the default SMTP port value 25/TCP.
 
 <table><tbody><tr><td>Aliases</td><td>SmtpPort</td></tr><tr><td>Required?</td><td>fasle</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>25</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -74,7 +71,6 @@ Specify the Sender Email Address for the appliance.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Server &lt;String&gt;<p>
-Aliases [-SmtpServer]
 Specify the SMTP Relay Server if DNS does not contain a valid DNS MX record for the sender email address domain name.
 
 <table><tbody><tr><td>Aliases</td><td>SmtpServer</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -137,12 +133,12 @@ Set the appliance"s SMTP Sender Email Address to "hpov-alerts@contoso.com", enab
 <p>
 Configure appliance SMTP Reporting settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVSmtpConfig[ [-SenderEmailAddress] &lt;String&gt;][ [-Server] &lt;String&gt;] [-Port] &lt;Int32&gt;[ [-ConnectionSecurity] &lt;&gt;] [-Password] &lt;String&gt;[ [-AlertEmailEnabled] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVSmtpConfig [-AlertEmailDisabled] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVSmtpConfig [[-SenderEmailAddress] &lt;String&gt;] [[-Server] &lt;String&gt;] [-Port] &lt;Int32&gt; [[-ConnectionSecurity] &lt;&gt;] [-Password] &lt;String&gt; [[-AlertEmailEnabled] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVSmtpConfig [-AlertEmailDisabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet configures the SMTP settings for the appliance.  SMTP settings include deining the Sender EMAIL Address, SMTP relay server address, SMTP relay server TCP port, optional password, and if SMTP alerting is enabled or disabled.
 
@@ -264,12 +260,12 @@ Set the appliance"s SMTP Sender Email Address to "hpov-alerts@contoso.com", enab
 <p>
 Configure appliance SMTP Reporting settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVSmtpConfig[ [-SenderEmailAddress] &lt;String&gt;][ [-Server] &lt;String&gt;] [-Port] &lt;Int32&gt;[ [-ConnectionSecurity] &lt;&gt;] [-Password] &lt;String&gt;[ [-AlertEmailEnabled] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVSmtpConfig [-AlertEmailDisabled] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVSmtpConfig [[-SenderEmailAddress] &lt;String&gt;] [[-Server] &lt;String&gt;] [-Port] &lt;Int32&gt; [[-ConnectionSecurity] &lt;&gt;] [-Password] &lt;String&gt; [[-AlertEmailEnabled] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVSmtpConfig [-AlertEmailDisabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet configures the SMTP settings for the appliance.  SMTP settings include deining the Sender EMAIL Address, SMTP relay server address, SMTP relay server TCP port, optional password, and if SMTP alerting is enabled or disabled.
 

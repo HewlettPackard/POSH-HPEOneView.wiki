@@ -10,12 +10,12 @@
 <p>
 Update Appliance Date/Time Configuration.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceDateTime[ [-SyncWithHost] &lt;SwitchParameter&gt;] [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceDateTime [[-SyncWithHost] &lt;SwitchParameter&gt;] [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceDateTime [-NTPServers] &lt;Array&gt; [-PollingInterval] &lt;Int32&gt; [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Update the appliance Date and Time configuration, including Locale, NTP Servers, and NTP Polling.
 
@@ -25,9 +25,7 @@ Using the -SyncWithHost parameter will set the NTPServers property to null.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectSessions} | ? Default
 
@@ -109,12 +107,12 @@ This example passes in updated values to set for the appliance networking config
 <p>
 Update Appliance Date/Time Configuration.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceDateTime[ [-SyncWithHost] &lt;SwitchParameter&gt;] [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceDateTime [[-SyncWithHost] &lt;SwitchParameter&gt;] [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceDateTime [-NTPServers] &lt;Array&gt; [-PollingInterval] &lt;Int32&gt; [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Update the appliance Date and Time configuration, including Locale, NTP Servers, and NTP Polling.
 
@@ -208,12 +206,12 @@ This example passes in updated values to set for the appliance networking config
 <p>
 Update Appliance Date/Time Configuration.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceDateTime[ [-SyncWithHost] &lt;SwitchParameter&gt;] [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceDateTime [[-SyncWithHost] &lt;SwitchParameter&gt;] [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceDateTime [-NTPServers] &lt;Array&gt; [-PollingInterval] &lt;Int32&gt; [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Update the appliance Date and Time configuration, including Locale, NTP Servers, and NTP Polling.
 

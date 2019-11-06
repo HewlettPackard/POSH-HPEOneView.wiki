@@ -10,11 +10,11 @@
 <p>
 Initiate Logical Enclosure Firmware update.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVLogicalEnclosureFirmware [-InputObject] &lt;Object&gt; [-Baseline] &lt;HPOneView.Appliance.Baseline&gt; [-FirmwareUpdateProcess] &lt;String&gt;[ [-InterconnectActivationMode] &lt;String&gt;][ [-ForceInstallation] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVLogicalEnclosureFirmware [-InputObject] &lt;Object&gt; [-Baseline] &lt;HPOneView.Appliance.Baseline&gt; [-FirmwareUpdateProcess] &lt;String&gt; [[-InterconnectActivationMode] &lt;String&gt;] [[-ForceInstallation] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 You can update firmware from a logical enclosure for shared infrastructure, shared infrastructure and profiles, and OA (Onboard Administrators) only, if any.  When you update the firmware for an enclosure associated with a logical enclosure, the firmware baseline configured for the logical enclosure sets the baseline on the enclosure and each of the logical interconnects in the enclosure, as well as the OA.
  Firmware is updated in the following order: 
@@ -33,9 +33,7 @@ You can update firmware from a logical enclosure for shared infrastructure, shar
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -133,11 +131,11 @@ Get the specified baseline, and update the specified logical enclosure's shared 
 <p>
 Initiate Logical Enclosure Firmware update.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVLogicalEnclosureFirmware [-InputObject] &lt;Object&gt; [-Baseline] &lt;HPOneView.Appliance.Baseline&gt; [-FirmwareUpdateProcess] &lt;String&gt;[ [-InterconnectActivationMode] &lt;String&gt;][ [-ForceInstallation] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVLogicalEnclosureFirmware [-InputObject] &lt;Object&gt; [-Baseline] &lt;HPOneView.Appliance.Baseline&gt; [-FirmwareUpdateProcess] &lt;String&gt; [[-InterconnectActivationMode] &lt;String&gt;] [[-ForceInstallation] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 You can update firmware from a logical enclosure for shared infrastructure, shared infrastructure and profiles, and OA (Onboard Administrators) only, if any.  When you update the firmware for an enclosure associated with a logical enclosure, the firmware baseline configured for the logical enclosure sets the baseline on the enclosure and each of the logical interconnects in the enclosure, as well as the OA.
  Firmware is updated in the following order: 
@@ -256,11 +254,11 @@ Get the specified baseline, and update the specified logical enclosure's shared 
 <p>
 Initiate Logical Enclosure Firmware update.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVLogicalEnclosureFirmware [-InputObject] &lt;Object&gt; [-Baseline] &lt;HPOneView.Appliance.Baseline&gt; [-FirmwareUpdateProcess] &lt;String&gt;[ [-InterconnectActivationMode] &lt;String&gt;][ [-ForceInstallation] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVLogicalEnclosureFirmware [-InputObject] &lt;Object&gt; [-Baseline] &lt;HPOneView.Appliance.Baseline&gt; [-FirmwareUpdateProcess] &lt;String&gt; [[-InterconnectActivationMode] &lt;String&gt;] [[-ForceInstallation] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 You can update firmware from a logical enclosure for shared infrastructure, shared infrastructure and profiles, and OA (Onboard Administrators) only, if any.  When you update the firmware for an enclosure associated with a logical enclosure, the firmware baseline configured for the logical enclosure sets the baseline on the enclosure and each of the logical interconnects in the enclosure, as well as the OA.
  Firmware is updated in the following order: 

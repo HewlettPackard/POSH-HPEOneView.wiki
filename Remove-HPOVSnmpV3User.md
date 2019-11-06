@@ -10,11 +10,11 @@
 <p>
 Remove SNMPv3 user from appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVSnmpV3User [-InputObject] &lt;HPOneView.Appliance.SnmpV3User&gt;[ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVSnmpV3User [-InputObject] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView can be used as a proxy to forward device traps from servers and enclosures (OA) to other SNMP-enabled applications on the network. HPE OneView can forward traps, as SNMPv3 or SNMPv1 traps, to configured destinations.
 
@@ -30,9 +30,7 @@ Privileges: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -100,11 +98,11 @@ Remove the specific SNMPv3 user account on the appliance.
 <p>
 Remove SNMPv3 user from appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVSnmpV3User [-InputObject] &lt;HPOneView.Appliance.SnmpV3User&gt;[ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVSnmpV3User [-InputObject] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView can be used as a proxy to forward device traps from servers and enclosures (OA) to other SNMP-enabled applications on the network. HPE OneView can forward traps, as SNMPv3 or SNMPv1 traps, to configured destinations.
 
@@ -190,11 +188,11 @@ Remove the specific SNMPv3 user account on the appliance.
 <p>
 Remove SNMPv3 user from appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVSnmpV3User [-InputObject] &lt;HPOneView.Appliance.SnmpV3User&gt;[ [-ApplianceConnection] &lt;Array&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVSnmpV3User [-InputObject] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView can be used as a proxy to forward device traps from servers and enclosures (OA) to other SNMP-enabled applications on the network. HPE OneView can forward traps, as SNMPv3 or SNMPv1 traps, to configured destinations.
 

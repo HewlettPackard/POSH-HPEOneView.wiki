@@ -10,11 +10,11 @@
 <p>
 Disconnect from the appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Disconnect-HPOVMgmt[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disconnect-HPOVMgmt [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet disconnects the specified or all HPE OneView appliance session(s).
 
@@ -22,9 +22,7 @@ This cmdlet disconnects the specified or all HPE OneView appliance session(s).
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -90,11 +88,11 @@ Disconnect all appliance sessions.
 <p>
 Disconnect from the appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Disconnect-HPOVMgmt[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disconnect-HPOVMgmt [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet disconnects the specified or all HPE OneView appliance session(s).
 
@@ -170,11 +168,11 @@ Disconnect all appliance sessions.
 <p>
 Disconnect from the appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Disconnect-HPOVMgmt[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disconnect-HPOVMgmt [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet disconnects the specified or all HPE OneView appliance session(s).
 

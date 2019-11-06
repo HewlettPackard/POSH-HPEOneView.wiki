@@ -10,11 +10,11 @@
 <p>
 Retrieve user account resource(s).
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVUser [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Get a local user account on the management appliance, and display it"s properties.  The account password will not be displayed.
 
@@ -22,9 +22,7 @@ Get a local user account on the management appliance, and display it"s propertie
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -104,11 +102,11 @@ List Sally"s user account from MyAppliance.domain.com.
 <p>
 Retrieve user account resource(s).
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVUser [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Get a local user account on the management appliance, and display it"s properties.  The account password will not be displayed.
 
@@ -198,11 +196,11 @@ List Sally"s user account from MyAppliance.domain.com.
 <p>
 Retrieve user account resource(s).
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVUser [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Get a local user account on the management appliance, and display it"s properties.  The account password will not be displayed.
 

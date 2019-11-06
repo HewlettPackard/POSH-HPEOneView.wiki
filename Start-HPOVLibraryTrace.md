@@ -10,11 +10,11 @@
 <p>
 Start HPOV Library Verbose Trace.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Start-HPOVLibraryTrace[ [-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Start-HPOVLibraryTrace [[-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet is deprecated.  Please use Get-HPOVCommandTrace.
 
@@ -72,11 +72,11 @@ Transcript stopped, output file is C:\Users\Administrator\1604251128_HPOV_transc
 <p>
 Start HPOV Library Verbose Trace.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Start-HPOVLibraryTrace[ [-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Start-HPOVLibraryTrace [[-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet is deprecated.  Please use Get-HPOVCommandTrace.
 
@@ -134,11 +134,11 @@ Transcript stopped, output file is C:\Users\Administrator\1604251128_HPOV_transc
 <p>
 Start HPOV Library Verbose Trace.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Start-HPOVLibraryTrace[ [-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Start-HPOVLibraryTrace [[-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet is deprecated.  Please use Get-HPOVCommandTrace.
 

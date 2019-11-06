@@ -10,11 +10,11 @@
 <p>
 Add an external fabric manager.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVFabricManager [-ManagementAddress] &lt;String&gt; [-Name] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-SecondaryManagementAddress] &lt;String&gt;][ [-TertiearyManagementAddress] &lt;String&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVFabricManager [-ManagementAddress] &lt;String&gt; [-Name] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-SecondaryManagementAddress] &lt;String&gt;] [[-TertiearyManagementAddress] &lt;String&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Fabric Managers is a resource manager in HPE OneView that enables integration of a Cisco ACI fabric (an external entity) with HPE Synergy. A fabric manager aligns HPE OneView resources as defined by Cisco Application Policy Infrastructure Controller (APIC) policies. It represents a remote Cisco APIC or an APIC cluster that manages a Cisco ACI fabric.
 
@@ -33,9 +33,7 @@ When a fabric manager is non compliant with APIC network policies, a software re
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -123,11 +121,11 @@ Add the specified farbic manager with a redundant address.
 <p>
 Add an external fabric manager.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVFabricManager [-ManagementAddress] &lt;String&gt; [-Name] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-SecondaryManagementAddress] &lt;String&gt;][ [-TertiearyManagementAddress] &lt;String&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVFabricManager [-ManagementAddress] &lt;String&gt; [-Name] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-SecondaryManagementAddress] &lt;String&gt;] [[-TertiearyManagementAddress] &lt;String&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Fabric Managers is a resource manager in HPE OneView that enables integration of a Cisco ACI fabric (an external entity) with HPE Synergy. A fabric manager aligns HPE OneView resources as defined by Cisco Application Policy Infrastructure Controller (APIC) policies. It represents a remote Cisco APIC or an APIC cluster that manages a Cisco ACI fabric.
 
@@ -236,11 +234,11 @@ Add the specified farbic manager with a redundant address.
 <p>
 Add an external fabric manager.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVFabricManager [-ManagementAddress] &lt;String&gt; [-Name] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-SecondaryManagementAddress] &lt;String&gt;][ [-TertiearyManagementAddress] &lt;String&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVFabricManager [-ManagementAddress] &lt;String&gt; [-Name] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-SecondaryManagementAddress] &lt;String&gt;] [[-TertiearyManagementAddress] &lt;String&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Fabric Managers is a resource manager in HPE OneView that enables integration of a Cisco ACI fabric (an external entity) with HPE Synergy. A fabric manager aligns HPE OneView resources as defined by Cisco Application Policy Infrastructure Controller (APIC) policies. It represents a remote Cisco APIC or an APIC cluster that manages a Cisco ACI fabric.
 

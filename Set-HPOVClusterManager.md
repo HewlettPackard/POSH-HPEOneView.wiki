@@ -10,11 +10,11 @@
 <p>
 Modify an existing hypervisor manager.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVClusterManager [-InputObject] &lt;HypervisorManager&gt;[ [-Hostname] &lt;string&gt;][ [-DisplayName] &lt;string&gt;][ [-Port] &lt;int&gt;][ [-Credential] &lt;PSCredential&gt;][ [-VirtualSwitchType] &lt;string&gt;][ [-DistributedSwitchUsage] &lt;string&gt;] [-DistributedSwitchVersion] &lt;string&gt;[ [-HAEnabled] &lt;bool&gt;][ [-DRSEnabled] &lt;bool&gt;][ [-MultiNicVMotionEnabled] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVClusterManager [-InputObject] &lt;HypervisorManager&gt; [[-Hostname] &lt;string&gt;] [[-DisplayName] &lt;string&gt;] [[-Port] &lt;int&gt;] [[-Credential] &lt;PSCredential&gt;] [[-VirtualSwitchType] &lt;string&gt;] [[-DistributedSwitchUsage] &lt;string&gt;] [-DistributedSwitchVersion] &lt;string&gt; [[-HAEnabled] &lt;bool&gt;] [[-DRSEnabled] &lt;bool&gt;] [[-MultiNicVMotionEnabled] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 You can register a new hypervisor manager with HPE OneView by providing the hostname and credentials. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile. 
 
@@ -26,9 +26,7 @@ The user must have an infrastructure administrator privilege to register or upda
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -148,11 +146,11 @@ Default example
 <p>
 Modify an existing hypervisor manager.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVClusterManager [-InputObject] &lt;HypervisorManager&gt;[ [-Hostname] &lt;string&gt;][ [-DisplayName] &lt;string&gt;][ [-Port] &lt;int&gt;][ [-Credential] &lt;PSCredential&gt;][ [-VirtualSwitchType] &lt;string&gt;][ [-DistributedSwitchUsage] &lt;string&gt;] [-DistributedSwitchVersion] &lt;string&gt;[ [-HAEnabled] &lt;bool&gt;][ [-DRSEnabled] &lt;bool&gt;][ [-MultiNicVMotionEnabled] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVClusterManager [-InputObject] &lt;HypervisorManager&gt; [[-Hostname] &lt;string&gt;] [[-DisplayName] &lt;string&gt;] [[-Port] &lt;int&gt;] [[-Credential] &lt;PSCredential&gt;] [[-VirtualSwitchType] &lt;string&gt;] [[-DistributedSwitchUsage] &lt;string&gt;] [-DistributedSwitchVersion] &lt;string&gt; [[-HAEnabled] &lt;bool&gt;] [[-DRSEnabled] &lt;bool&gt;] [[-MultiNicVMotionEnabled] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 You can register a new hypervisor manager with HPE OneView by providing the hostname and credentials. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile. 
 
@@ -286,11 +284,11 @@ Default example
 <p>
 Modify an existing hypervisor manager.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVClusterManager [-InputObject] &lt;HPOneView.Cluster.HypervisorManager&gt;[ [-Hostname] &lt;String&gt;][ [-DisplayName] &lt;String&gt;][ [-Port] &lt;int&gt;][ [-Credential] &lt;PSCredential&gt;][ [-VirtualSwitchType] &lt;String&gt;][ [-DistributedSwitchUsage] &lt;String&gt;][ [-DistributedSwitchVersion] &lt;String&gt;][ [-HAEnabled] &lt;bool&gt;][ [-DRSEnabled] &lt;bool&gt;][ [-MultiNicVMotionEnabled] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVClusterManager [-InputObject] &lt;HPOneView.Cluster.HypervisorManager&gt; [[-Hostname] &lt;String&gt;] [[-DisplayName] &lt;String&gt;] [[-Port] &lt;int&gt;] [[-Credential] &lt;PSCredential&gt;] [[-VirtualSwitchType] &lt;String&gt;] [[-DistributedSwitchUsage] &lt;String&gt;] [[-DistributedSwitchVersion] &lt;String&gt;] [[-HAEnabled] &lt;bool&gt;] [[-DRSEnabled] &lt;bool&gt;] [[-MultiNicVMotionEnabled] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 You can register a new hypervisor manager with HPE OneView by providing the hostname and credentials. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile.
 

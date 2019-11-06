@@ -10,11 +10,11 @@
 <p>
 Modify an existing enclosure group policy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVEnclosureGroup [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-ConfigurationScript] &lt;String&gt; [-PowerRedundantMode] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVEnclosureGroup [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-ConfigurationScript] &lt;String&gt; [-PowerRedundantMode] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 An enclosure group is a logical resource that defines a standard configuration for member logical enclosures. Use this Cmdlet to update the configuration policy for a specific enclosure group resource.
 
@@ -24,9 +24,7 @@ Required permissions: Server administrator or Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -135,11 +133,11 @@ Update the configuration script of the provided enclosure group.
 <p>
 Modify an existing enclosure group policy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVEnclosureGroup [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-ConfigurationScript] &lt;String&gt; [-PowerRedundantMode] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVEnclosureGroup [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-ConfigurationScript] &lt;String&gt; [-PowerRedundantMode] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 An enclosure group is a logical resource that defines a standard configuration for member logical enclosures. Use this Cmdlet to update the configuration policy for a specific enclosure group resource.
 
@@ -260,11 +258,11 @@ Update the configuration script of the provided enclosure group.
 <p>
 Modify an existing enclosure group policy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVEnclosureGroup [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-ConfigurationScript] &lt;String&gt; [-PowerRedundantMode] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVEnclosureGroup [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-ConfigurationScript] &lt;String&gt; [-PowerRedundantMode] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 An enclosure group is a logical resource that defines a standard configuration for member logical enclosures. Use this Cmdlet to update the configuration policy for a specific enclosure group resource.
 

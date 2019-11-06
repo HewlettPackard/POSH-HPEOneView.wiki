@@ -10,11 +10,11 @@
 <p>
 Create QoS Traffic Classifier Object
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVQosTrafficClass [-Name] &lt;String&gt; [-MaxBandwidth] &lt;Int32&gt; [-BandwidthShare] &lt;String&gt; [-EgressDot1pValue] &lt;Int32&gt; [-IngressDot1pClassMapping] &lt;Array&gt; [-IngressDscpClassMapping] &lt;Array&gt;[ [-RealTime] &lt;SwitchParameter&gt;][ [-Enabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVQosTrafficClass [-Name] &lt;String&gt; [-MaxBandwidth] &lt;Int32&gt; [-BandwidthShare] &lt;String&gt; [-EgressDot1pValue] &lt;Int32&gt; [-IngressDot1pClassMapping] &lt;Array&gt; [-IngressDscpClassMapping] &lt;Array&gt; [[-RealTime] &lt;SwitchParameter&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This helper CMDLET provides the capability to create a new QoS Traffic Classifier Object, which can then be added to either a Logical Interconnect Group, or Logica Interconnect resource.
 
@@ -90,7 +90,6 @@ Value between 1 and 100
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
-Aliases [-ClassName]
 Name of the QoS Classifier.  Value cannot be "FCoE lossless".  If value is "Best effort", only the MaxBandwidth Parameter is allowed to be modified.
 
 <table><tbody><tr><td>Aliases</td><td>ClassName</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -169,11 +168,11 @@ Create new traffic class objects "Class1" and "Class2", creating a new collectio
 <p>
 Create QoS Traffic Classifier Object
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVQosTrafficClass [-Name] &lt;String&gt; [-MaxBandwidth] &lt;Int32&gt; [-BandwidthShare] &lt;String&gt; [-EgressDot1pValue] &lt;Int32&gt; [-IngressDot1pClassMapping] &lt;Array&gt; [-IngressDscpClassMapping] &lt;Array&gt;[ [-RealTime] &lt;SwitchParameter&gt;][ [-Enabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVQosTrafficClass [-Name] &lt;String&gt; [-MaxBandwidth] &lt;Int32&gt; [-BandwidthShare] &lt;String&gt; [-EgressDot1pValue] &lt;Int32&gt; [-IngressDot1pClassMapping] &lt;Array&gt; [-IngressDscpClassMapping] &lt;Array&gt; [[-RealTime] &lt;SwitchParameter&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This helper CMDLET provides the capability to create a new QoS Traffic Classifier Object, which can then be added to either a Logical Interconnect Group, or Logica Interconnect resource.
 
@@ -328,11 +327,11 @@ Create new traffic class objects "Class1" and "Class2", creating a new collectio
 <p>
 Create QoS Traffic Classifier Object
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVQosTrafficClass [-Name] &lt;String&gt; [-MaxBandwidth] &lt;Int32&gt; [-BandwidthShare] &lt;String&gt; [-EgressDot1pValue] &lt;Int32&gt; [-IngressDot1pClassMapping] &lt;Array&gt; [-IngressDscpClassMapping] &lt;Array&gt;[ [-RealTime] &lt;SwitchParameter&gt;][ [-Enabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVQosTrafficClass [-Name] &lt;String&gt; [-MaxBandwidth] &lt;Int32&gt; [-BandwidthShare] &lt;String&gt; [-EgressDot1pValue] &lt;Int32&gt; [-IngressDot1pClassMapping] &lt;Array&gt; [-IngressDscpClassMapping] &lt;Array&gt; [[-RealTime] &lt;SwitchParameter&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This helper CMDLET provides the capability to create a new QoS Traffic Classifier Object, which can then be added to either a Logical Interconnect Group, or Logica Interconnect resource.
 

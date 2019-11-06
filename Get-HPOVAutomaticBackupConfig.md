@@ -10,11 +10,11 @@
 <p>
 Retrieve automatic appliance backup configuration.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVAutomaticBackupConfig [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
 
@@ -26,9 +26,7 @@ This Cmdlet will get the automatic backup configuration from the connected appli
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -90,11 +88,11 @@ Get the configured automatic backup setting of the appliance.
 <p>
 Retrieve automatic appliance backup configuration.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVAutomaticBackupConfig [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
 
@@ -170,11 +168,11 @@ Get the configured automatic backup setting of the appliance.
 <p>
 Retrieve automatic appliance backup configuration.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVAutomaticBackupConfig [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
 

@@ -10,11 +10,11 @@
 <p>
 Search the association index.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Search-HPOVAssociations [-AssociationName] &lt;String&gt; [-Parent] &lt;Object&gt; [-Child] &lt;Object&gt; [-Count] &lt;Int32&gt; [-Start] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Search the association index for any associations that match the specified name or uri.
 
@@ -22,9 +22,7 @@ Search the association index for any associations that match the specified name 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -53,8 +51,6 @@ The association name to be matched, if specified.  Valid association names are
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Child &lt;Object&gt;<p>
-Aliases [-EndObjUri]
-
 The uri of an object which is the end of an association
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -65,8 +61,6 @@ The maximum number of association index entries to be returned.  Defaults to 50.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>50</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Parent &lt;Object&gt;<p>
-Aliases [-StartObjUri]
-
 The uri of an object which is the start of an association
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -128,11 +122,11 @@ Return any BLADE_TO_PROFILE associations that have an end object with the specif
 <p>
 Search the association index.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Search-HPOVAssociations [-AssociationName] &lt;String&gt; [-Parent] &lt;Object&gt; [-Child] &lt;Object&gt; [-Count] &lt;Int32&gt; [-Start] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Search the association index for any associations that match the specified name or uri.
 
@@ -246,11 +240,11 @@ Return any BLADE_TO_PROFILE associations that have an end object with the specif
 <p>
 Search the association index.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Search-HPOVAssociations [-AssociationName] &lt;String&gt; [-Parent] &lt;Object&gt; [-Child] &lt;Object&gt; [-Count] &lt;Int32&gt; [-Start] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Search the association index for any associations that match the specified name or uri.
 

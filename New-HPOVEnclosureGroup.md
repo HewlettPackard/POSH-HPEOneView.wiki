@@ -10,14 +10,14 @@
 <p>
 Create an Enclosure Group.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-ConfigurationScript] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt;[ [-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-ConfigurationScript] &lt;String&gt;] [-LigPrefix] &lt;String&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [-EnclosureCount] &lt;Int32&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-IPv4AddressType] &lt;String&gt;][ [-IPv4AddressRange] &lt;Object&gt;][ [-IPv6AddressType] &lt;string&gt;][ [-IPv6AddressRange] &lt;Object&gt;][ [-DeploymentNetworkType] &lt;String&gt;][ [-DeploymentNetwork] &lt;Object&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-ImportFile] &lt;String&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [[-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [-LigPrefix] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [-EnclosureCount] &lt;Int32&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-IPv4AddressType] &lt;String&gt;] [[-IPv4AddressRange] &lt;Object&gt;] [[-IPv6AddressType] &lt;string&gt;] [[-IPv6AddressRange] &lt;Object&gt;] [[-DeploymentNetworkType] &lt;String&gt;] [[-DeploymentNetwork] &lt;Object&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-ImportFile] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 An enclosure group is a logical resource that defines a standard configuration for member logical enclosures. The network connectivity for an enclosure group is defined by the logical interconnect groups associated with the enclosure group. When configuring an HPE Synergy enclosure group, it may contain up to five enclosures.  When configuring an HPE BladeSystem C-Class enclosure group, it will only contain a single enclosure.
 
@@ -33,8 +33,6 @@ Enclosure groups and logical interconnect groups
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectSessions} | ? Default
@@ -119,8 +117,6 @@ If specified, the Logical Interconnect Group that is created will be used in the
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -LogicalInterconnectGroupMapping &lt;Object&gt;<p>
-Aliases [-logicalInterconnectGroupUri, -logicalInterConnectGroup]
-
 An Enclosure Group can reference multiple Logical Interconnect Groups, once per Interconnect Bay.  If a Single Logical Interconnect Group object is provided (either via parameter variable or via Pipeline), the Logical Interconnect Group objects Logical Interconnect Bay configuration will be used.
 
 To specify a specific C-Class Logical Interconnect Group(s) for one or more Interconnect Bays, use a Hashtable, with the Bay ID as the Key, and Logical Interconnect Group Name, URI or Object as the Value.  Example:
@@ -260,7 +256,7 @@ $AddressPool = Get-HPOVAddressPoolSubnet -NetworkId "10.140.51.0" -ErrorAction S
 $MySynergyLig1 = Get-HPOVLogicalInterconnectGroup -Name MySynergyLig1
 New-HPOVEnclosureGroup -name "My Synergy Enclosure Group 1" -LogicalInterconnectGroupMapping @{Frame1 = $3FrameVCLIG,$SasLIG; Frame2 = $3FrameVCLIG,$SasLIG; Frame3 = $3FrameVCLIG } -EnclosureCount 3 -IPv4AddressType AddressPool -AddressPool $AddressPool -DeploymentNetworkType Internal
 </pre>
-Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Groups specific to each Frame, with ImageStreamer support using a LIG with an ImageStreamer Uplink Set (aka Internal)..
+Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Groups specific to each Frame, with ImageStreamer support using a LIG with an ImageStreamer Uplink Set (aka Internal).
 
 
  <pre> -------------------------- EXAMPLE 8 --------------------------<p>
@@ -290,14 +286,14 @@ Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Gro
 <p>
 Create an Enclosure Group.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-ConfigurationScript] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt;[ [-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-ConfigurationScript] &lt;String&gt;] [-LigPrefix] &lt;String&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [-EnclosureCount] &lt;Int32&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-IPv4AddressType] &lt;String&gt;] [-AddressPool] &lt;Object&gt;[ [-DeploymentNetworkType] &lt;String&gt;][ [-DeploymentNetwork] &lt;Object&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-ImportFile] &lt;String&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [[-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [-LigPrefix] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [-EnclosureCount] &lt;Int32&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-IPv4AddressType] &lt;String&gt;] [-AddressPool] &lt;Object&gt; [[-DeploymentNetworkType] &lt;String&gt;] [[-DeploymentNetwork] &lt;Object&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-ImportFile] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 An enclosure group is a logical resource that defines a standard configuration for member logical enclosures. The network connectivity for an enclosure group is defined by the logical interconnect groups associated with the enclosure group. When configuring an HPE Synergy enclosure group, it may contain up to five enclosures.  When configuring an HPE BladeSystem C-Class enclosure group, it will only contain a single enclosure.
 
@@ -552,14 +548,14 @@ Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Gro
 <p>
 Create an Enclosure Group.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-ConfigurationScript] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt;[ [-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-ConfigurationScript] &lt;String&gt;] [-LigPrefix] &lt;String&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [-EnclosureCount] &lt;Int32&gt;[ [-PowerRedundantMode] &lt;String&gt;][ [-IPv4AddressType] &lt;String&gt;] [-AddressPool] &lt;Object&gt;[ [-DeploymentNetworkType] &lt;String&gt;][ [-DeploymentNetwork] &lt;Object&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVEnclosureGroup [-ImportFile] &lt;String&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [[-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [-LigPrefix] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [-EnclosureCount] &lt;Int32&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-IPv4AddressType] &lt;String&gt;] [-AddressPool] &lt;Object&gt; [[-DeploymentNetworkType] &lt;String&gt;] [[-DeploymentNetwork] &lt;Object&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVEnclosureGroup [-ImportFile] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 An enclosure group is a logical resource that defines a standard configuration for member logical enclosures. The network connectivity for an enclosure group is defined by the logical interconnect groups associated with the enclosure group. When configuring an HPE Synergy enclosure group, it may contain up to five enclosures.  When configuring an HPE BladeSystem C-Class enclosure group, it will only contain a single enclosure.
 

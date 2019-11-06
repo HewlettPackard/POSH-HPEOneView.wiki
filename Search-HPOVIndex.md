@@ -10,11 +10,11 @@
 <p>
 Search the resource index.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Search-HPOVIndex [-Search] &lt;String&gt; [-Category] &lt;String&gt; [-Count] &lt;Int32&gt; [-Start] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Search the resource index for any objects that match the specified search string or category
 
@@ -22,9 +22,7 @@ Search the resource index for any objects that match the specified search string
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -119,11 +117,11 @@ Search for all Uplink Set resources.
 <p>
 Search the resource index.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Search-HPOVIndex [-Search] &lt;String&gt; [-Category] &lt;String&gt; [-Count] &lt;Int32&gt; [-Start] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Search the resource index for any objects that match the specified search string or category
 
@@ -228,11 +226,11 @@ Search for all Uplink Set resources.
 <p>
 Search the resource index.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Search-HPOVIndex [-Search] &lt;String&gt; [-Category] &lt;String&gt; [-Count] &lt;Int32&gt; [-Start] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Search the resource index for any objects that match the specified search string or category
 

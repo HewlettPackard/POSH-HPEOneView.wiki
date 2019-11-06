@@ -10,11 +10,11 @@
 <p>
 Display Server Profile alert messages.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVServerProfileMessage [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to display alert or other activity messages that are not tracked as Alerts or Tasks.  For instance, failed Connection will be reported as a Server Profile Message.  Firmware update status (using HPSUT) wil be displayed as messages.
 
@@ -22,9 +22,7 @@ Use this Cmdlet to display alert or other activity messages that are not tracked
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -86,11 +84,11 @@ Display the Server Profile messages for the provided resource.
 <p>
 Display Server Profile alert messages.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVServerProfileMessage [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to display alert or other activity messages that are not tracked as Alerts or Tasks.  For instance, failed Connection will be reported as a Server Profile Message.  Firmware update status (using HPSUT) wil be displayed as messages.
 
@@ -162,11 +160,11 @@ Display the Server Profile messages for the provided resource.
 <p>
 Display Server Profile alert messages.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVServerProfileMessage [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to display alert or other activity messages that are not tracked as Alerts or Tasks.  For instance, failed Connection will be reported as a Server Profile Message.  Firmware update status (using HPSUT) wil be displayed as messages.
 

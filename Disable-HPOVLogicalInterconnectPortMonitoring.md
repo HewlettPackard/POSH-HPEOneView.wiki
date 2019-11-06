@@ -10,11 +10,11 @@
 <p>
 Disable port monitoring for a logical interconnect.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Disable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Port monitoring enables you to send a copy of every Ethernet or Fibre Channel frame coming in and going out of a downlink (server-facing) port to another port. To evaluate network traffic between ports, you can connect debugging equipment, such as a network analyzer. This capability is important in a server environment where there is limited physical access to the network interfaces on the servers. 
 
@@ -31,9 +31,7 @@ Required Privileges: Network administrator
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -91,11 +89,11 @@ Disable port monitoring for the specified logical interconnect resource.
 <p>
 Disable port monitoring for a logical interconnect.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Disable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Port monitoring enables you to send a copy of every Ethernet or Fibre Channel frame coming in and going out of a downlink (server-facing) port to another port. To evaluate network traffic between ports, you can connect debugging equipment, such as a network analyzer. This capability is important in a server environment where there is limited physical access to the network interfaces on the servers. 
 
@@ -172,11 +170,11 @@ Disable port monitoring for the specified logical interconnect resource.
 <p>
 Disable port monitoring for a logical interconnect.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Disable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Port monitoring enables you to send a copy of every Ethernet or Fibre Channel frame coming in and going out of a downlink (server-facing) port to another port. To evaluate network traffic between ports, you can connect debugging equipment, such as a network analyzer. This capability is important in a server environment where there is limited physical access to the network interfaces on the servers. 
 

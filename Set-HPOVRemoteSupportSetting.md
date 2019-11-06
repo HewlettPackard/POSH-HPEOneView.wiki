@@ -10,12 +10,12 @@
 <p>
 Configure supported resource Remote Support settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-PrimaryContact] &lt;Object&gt;[ [-SecondaryContact] &lt;Object&gt;][ [-ServicePartner] &lt;Object&gt;][ [-Reseller] &lt;Object&gt;][ [-ContractType] &lt;String&gt;][ [-SupportID] &lt;String&gt;][ [-NewSerialNumber] &lt;String&gt;][ [-NewProductNumber] &lt;String&gt;] [-Enabled] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-Disabled] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-PrimaryContact] &lt;Object&gt; [[-SecondaryContact] &lt;Object&gt;] [[-ServicePartner] &lt;Object&gt;] [[-Reseller] &lt;Object&gt;] [[-ContractType] &lt;String&gt;] [[-SupportID] &lt;String&gt;] [[-NewSerialNumber] &lt;String&gt;] [[-NewProductNumber] &lt;String&gt;] [-Enabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-Disabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to configure a supported resources Remote Support collection settings.
 
@@ -23,9 +23,7 @@ Use this Cmdlet to configure a supported resources Remote Support collection set
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -159,12 +157,12 @@ Update the Enclosures with new primary and secondary contacts, returning async t
 <p>
 Configure supported resource Remote Support settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-PrimaryContact] &lt;Object&gt;[ [-SecondaryContact] &lt;Object&gt;][ [-ServicePartner] &lt;Object&gt;][ [-Reseller] &lt;Object&gt;][ [-ContractType] &lt;String&gt;][ [-SupportID] &lt;String&gt;][ [-NewSerialNumber] &lt;String&gt;][ [-NewProductNumber] &lt;String&gt;] [-Enabled] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-Disabled] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-PrimaryContact] &lt;Object&gt; [[-SecondaryContact] &lt;Object&gt;] [[-ServicePartner] &lt;Object&gt;] [[-Reseller] &lt;Object&gt;] [[-ContractType] &lt;String&gt;] [[-SupportID] &lt;String&gt;] [[-NewSerialNumber] &lt;String&gt;] [[-NewProductNumber] &lt;String&gt;] [-Enabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-Disabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to configure a supported resources Remote Support collection settings.
 
@@ -308,11 +306,11 @@ Update the Enclosures with new primary and secondary contacts, returning async t
 <p>
 Configure supported resource Remote Support settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-PrimaryContact] &lt;Object&gt;[ [-SecondaryContact] &lt;Object&gt;][ [-ServicePartner] &lt;Object&gt;][ [-Reseller] &lt;Object&gt;][ [-ContractType] &lt;String&gt;][ [-SupportID] &lt;String&gt;][ [-NewSerialNumber] &lt;String&gt;][ [-NewProductNumber] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-PrimaryContact] &lt;Object&gt; [[-SecondaryContact] &lt;Object&gt;] [[-ServicePartner] &lt;Object&gt;] [[-Reseller] &lt;Object&gt;] [[-ContractType] &lt;String&gt;] [[-SupportID] &lt;String&gt;] [[-NewSerialNumber] &lt;String&gt;] [[-NewProductNumber] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to configure a supported resources Remote Support collection settings.
 

@@ -10,12 +10,12 @@
 <p>
 Modify an existing network.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-Prefix] &lt;String&gt;][ [-Suffix] &lt;String&gt;][ [-Purpose] &lt;String&gt;][ [-Smartlink] &lt;Boolean&gt;][ [-PrivateNetwork] &lt;Boolean&gt;][ [-TypicalBandwidth] &lt;Int32&gt;][ [-MaximumBandwidth] &lt;Int32&gt;][ [-IPv4Subnet] &lt;Object&gt;][ [-IPv6Subnet] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-Prefix] &lt;String&gt;][ [-Suffix] &lt;String&gt;][ [-TypicalBandwidth] &lt;Int32&gt;][ [-MaximumBandwidth] &lt;Int32&gt;][ [-LinkStabilityTime] &lt;Int32&gt;][ [-AutoLoginRedistribution] &lt;Boolean&gt;][ [-ManagedSan] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-Smartlink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-IPv4Subnet] &lt;Object&gt;] [[-IPv6Subnet] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Modify a network and it"s attributes information.  Use this cmdlet to change the Network Name, Purpose, Enable or Disable Smartlink, Enable or Disable Private Network, and adjust the allocated bandwidth.
 
@@ -23,8 +23,6 @@ Modify a network and it"s attributes information.  Use this cmdlet to change the
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -32,7 +30,6 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -AutoLoginRedistribution &lt;Boolean&gt;<p>
-Aliases [-ald]
 Used for login balancing when logins are not distributed evenly over the Fibre Channel links (for example, when an uplink that was down becomes available).  Parameter is only supported with FibreChannel network resources.
 
 True: Login redistribution is initiated automatically when the link stability time expires.
@@ -51,13 +48,11 @@ Use to specify the one IPv6 subnet the network should be associated with from Ge
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Aliases [-net, -Network]
 The Name or Resource object of the network to be modified.
 
 <table><tbody><tr><td>Aliases</td><td>net, Network</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -LinkStabilityTime &lt;Int32&gt;<p>
-Aliases [-lst]
 The time in seconds the appliance waits before reconnecting to a link that was previously offline (Login redistribution). This interval prevents connection loss due to reconnecting to a link that is unstable (going online and offline repeatedly).  Parameter is only supported with FibreChannel network resources.
 
 Minimum Value: 1
@@ -189,12 +184,12 @@ Get all Ethernet networks, and add a Suffix to their names.
 <p>
 Modify an existing network.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-Prefix] &lt;String&gt;][ [-Suffix] &lt;String&gt;][ [-Purpose] &lt;String&gt;][ [-Smartlink] &lt;Boolean&gt;][ [-PrivateNetwork] &lt;Boolean&gt;][ [-TypicalBandwidth] &lt;Int32&gt;][ [-MaximumBandwidth] &lt;Int32&gt;][ [-IPv4Subnet] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-Prefix] &lt;String&gt;][ [-Suffix] &lt;String&gt;][ [-TypicalBandwidth] &lt;Int32&gt;][ [-MaximumBandwidth] &lt;Int32&gt;][ [-LinkStabilityTime] &lt;Int32&gt;][ [-AutoLoginRedistribution] &lt;Boolean&gt;][ [-ManagedSan] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-Smartlink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-IPv4Subnet] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Modify a network and it"s attributes information.  Use this cmdlet to change the Network Name, Purpose, Enable or Disable Smartlink, Enable or Disable Private Network, and adjust the allocated bandwidth.
 
@@ -363,12 +358,12 @@ Get all Ethernet networks, and add a Suffix to their names.
 <p>
 Modify an existing network.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-Prefix] &lt;String&gt;][ [-Suffix] &lt;String&gt;][ [-Purpose] &lt;String&gt;][ [-Smartlink] &lt;Boolean&gt;][ [-PrivateNetwork] &lt;Boolean&gt;][ [-TypicalBandwidth] &lt;Int32&gt;][ [-MaximumBandwidth] &lt;Int32&gt;][ [-IPv4Subnet] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-Prefix] &lt;String&gt;][ [-Suffix] &lt;String&gt;][ [-TypicalBandwidth] &lt;Int32&gt;][ [-MaximumBandwidth] &lt;Int32&gt;][ [-LinkStabilityTime] &lt;Int32&gt;][ [-AutoLoginRedistribution] &lt;Boolean&gt;][ [-ManagedSan] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-Smartlink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-IPv4Subnet] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Modify a network and it"s attributes information.  Use this cmdlet to change the Network Name, Purpose, Enable or Disable Smartlink, Enable or Disable Private Network, and adjust the allocated bandwidth.
 

@@ -10,11 +10,11 @@
 <p>
 Delete an IPv4 Subnet Pool from an appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVAddressPoolSubnet [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVAddressPoolSubnet [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet provides the ability to remove one or more IPv4 Subnet Pools and associated Address Pool Ranges from one or more appliances.
 
@@ -22,8 +22,6 @@ This Cmdlet provides the ability to remove one or more IPv4 Subnet Pools and ass
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -100,11 +98,11 @@ Remove "192.168.20.0" IPv4 Subnet Address Pool from MyAppliance.domain.com.
 <p>
 Delete an IPv4 Subnet Pool from an appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVAddressPoolSubnet [-IPv4Subnet] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVAddressPoolSubnet [-IPv4Subnet] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet provides the ability to remove one or more IPv4 Subnet Pools and associated Address Pool Ranges from one or more appliances.
 
@@ -190,11 +188,11 @@ Remove "192.168.20.0" IPv4 Subnet Address Pool from MyAppliance.domain.com.
 <p>
 Delete an IPv4 Subnet Pool from an appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVAddressPoolSubnet [-IPv4Subnet] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVAddressPoolSubnet [-IPv4Subnet] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet provides the ability to remove one or more IPv4 Subnet Pools and associated Address Pool Ranges from one or more appliances.
 

@@ -10,11 +10,11 @@
 <p>
 Create an IPv4 Subnet Pool.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>New-HPOVAddressPoolSubnet [-NetworkId] &lt;IPAddress&gt; [-SubnetMask] &lt;String&gt; [-Gateway] &lt;IPAddress&gt; [-Domain] &lt;String&gt; [-DNSServers] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will assist with creating a new IPv4 Address Pool.  When creating a new IPv4 Address Subnet, you must provide the Network ID, Subnet Mask (CIDR [e.g. 24] or IPv4 Address Value [e.g. 255.255.255.0]), Gateway and Domain Name.  DNS Servers are optional.
 	
@@ -24,9 +24,7 @@ To add IPv4 Address Ranges to a Subnet after creating it, please use the New-HPO
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -105,11 +103,11 @@ Create a new IPv4 Address Pool with the specified values.
 <p>
 Create an IPv4 Subnet Pool.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>New-HPOVAddressPoolSubnet [-NetworkId] &lt;IPAddress&gt; [-SubnetMask] &lt;String&gt; [-Gateway] &lt;IPAddress&gt; [-Domain] &lt;String&gt; [-DNSServers] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will assist with creating a new IPv4 Address Pool.  When creating a new IPv4 Address Subnet, you must provide the Network ID, Subnet Mask (CIDR [e.g. 24] or IPv4 Address Value [e.g. 255.255.255.0]), Gateway and Domain Name.  DNS Servers are optional.
 	
@@ -200,11 +198,11 @@ Create a new IPv4 Address Pool with the specified values.
 <p>
 Create an IPv4 Subnet Pool.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>New-HPOVAddressPoolSubnet [-NetworkId] &lt;IPAddress&gt; [-SubnetMask] &lt;String&gt; [-Gateway] &lt;IPAddress&gt; [-Domain] &lt;String&gt; [-DNSServers] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will assist with creating a new IPv4 Address Pool.  When creating a new IPv4 Address Subnet, you must provide the Network ID, Subnet Mask (CIDR [e.g. 24] or IPv4 Address Value [e.g. 255.255.255.0]), Gateway and Domain Name.  DNS Servers are optional.
 	

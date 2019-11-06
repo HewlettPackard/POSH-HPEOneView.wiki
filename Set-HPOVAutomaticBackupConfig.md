@@ -10,12 +10,12 @@
 <p>
 Configure automatic appliance backup.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVAutomaticBackupConfig [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [-HostSSHKey] &lt;String&gt; [-Directory] &lt;String&gt; [-Protocol] &lt;String&gt; [-Interval] &lt;String&gt; [-Days] &lt;Array&gt; [-Time] &lt;String&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVAutomaticBackupConfig[ [-Disabled] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVAutomaticBackupConfig [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [-HostSSHKey] &lt;String&gt; [-Directory] &lt;String&gt; [-Protocol] &lt;String&gt; [-Interval] &lt;String&gt; [-Days] &lt;Array&gt; [-Time] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVAutomaticBackupConfig [[-Disabled] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Introduced in HPE OneView 3.0, an automatic appliance backup schedule can be configured.  The automatic backup process will generate the backup file, then transfer it to a host that supports SCP or SFTP.  The hosts public SSH key will be needed in order to successfuly configure.
 
@@ -25,9 +25,7 @@ During the configuration process, a test file will be created and stored on the 
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -179,12 +177,12 @@ This command will configure automatic appliance backup, based on a weekly Monday
 <p>
 Configure automatic appliance backup.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVAutomaticBackupConfig [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [-HostSSHKey] &lt;String&gt; [-Directory] &lt;String&gt; [-Protocol] &lt;String&gt; [-Interval] &lt;String&gt; [-Days] &lt;Array&gt; [-Time] &lt;String&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVAutomaticBackupConfig[ [-Disabled] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVAutomaticBackupConfig [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [-HostSSHKey] &lt;String&gt; [-Directory] &lt;String&gt; [-Protocol] &lt;String&gt; [-Interval] &lt;String&gt; [-Days] &lt;Array&gt; [-Time] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVAutomaticBackupConfig [[-Disabled] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Introduced in HPE OneView 3.0, an automatic appliance backup schedule can be configured.  The automatic backup process will generate the backup file, then transfer it to a host that supports SCP or SFTP.  The hosts public SSH key will be needed in order to successfuly configure.
 
@@ -348,12 +346,12 @@ This command will configure automatic appliance backup, based on a weekly Monday
 <p>
 Configure automatic appliance backup.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVAutomaticBackupConfig [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [-HostSSHKey] &lt;String&gt; [-Directory] &lt;String&gt; [-Protocol] &lt;String&gt; [-Interval] &lt;String&gt; [-Days] &lt;Array&gt; [-Time] &lt;String&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVAutomaticBackupConfig[ [-Disabled] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVAutomaticBackupConfig [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [-HostSSHKey] &lt;String&gt; [-Directory] &lt;String&gt; [-Protocol] &lt;String&gt; [-Interval] &lt;String&gt; [-Days] &lt;Array&gt; [-Time] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVAutomaticBackupConfig [[-Disabled] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Introduced in HPE OneView 3.0, an automatic appliance backup schedule can be configured.  The automatic backup process will generate the backup file, then transfer it to a host that supports SCP or SFTP.  The hosts public SSH key will be needed in order to successfuly configure.
 

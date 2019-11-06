@@ -10,11 +10,11 @@
 <p>
 Import a power device.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVPowerDevice [-Hostname] &lt;String&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;String&gt;][ [-Credential] &lt;PSCredential&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVPowerDevice [-Hostname] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;] [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Import a power device (iPDU) to be managed by an HPE OneView appliance.
 
@@ -22,8 +22,6 @@ Import a power device (iPDU) to be managed by an HPE OneView appliance.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -128,11 +126,11 @@ Add the iPDU to the appliance.
 <p>
 Import a power device.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVPowerDevice [-Hostname] &lt;String&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;String&gt;][ [-Credential] &lt;PSCredential&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVPowerDevice [-Hostname] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;] [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Import a power device (iPDU) to be managed by an HPE OneView appliance.
 
@@ -246,11 +244,11 @@ Add the iPDU to the appliance.
 <p>
 Import a power device.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVPowerDevice [-Hostname] &lt;String&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;String&gt;][ [-Credential] &lt;PSCredential&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVPowerDevice [-Hostname] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;] [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Import a power device (iPDU) to be managed by an HPE OneView appliance.
 

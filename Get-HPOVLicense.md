@@ -10,11 +10,11 @@
 <p>
 Gets the installed licenses on the appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVLicense [-Type] &lt;String&gt; [-State] &lt;String&gt;[ [-Summary] &lt;SwitchParameter&gt;][ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVLicense [-Type] &lt;String&gt; [-State] &lt;String&gt; [[-Summary] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will retrieve licenses installed on the appliance.  You can use this to get an inventory of what"s installed and what licenses are consumed.
 
@@ -22,9 +22,7 @@ This Cmdlet will retrieve licenses installed on the appliance.  You can use this
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -84,7 +82,7 @@ Type      : Permanent
 Capacity  : 64
 Allocated : 30
 Available : 34
-Nodes     : {Encl2, bay 7, Encl2, bay 4, Encl2, bay 13, Encl1, bay 8...}
+Nodes     : {Encl2, bay 7, Encl2, bay 4, Encl2, bay 13, Encl1, bay 8..}
 
 </pre>
 Retrieve all installed license objects on the connected appliance(s).
@@ -107,11 +105,11 @@ Retrieve all installed license objects on the connected appliance(s).
 <p>
 Gets the installed licenses on the appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVLicense [-Type] &lt;String&gt; [-State] &lt;String&gt;[ [-Summary] &lt;SwitchParameter&gt;][ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVLicense [-Type] &lt;String&gt; [-State] &lt;String&gt; [[-Summary] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will retrieve licenses installed on the appliance.  You can use this to get an inventory of what"s installed and what licenses are consumed.
 
@@ -204,11 +202,11 @@ Retrieve all installed license objects on the connected appliance(s).
 <p>
 Gets the installed licenses on the appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVLicense [-Type] &lt;String&gt; [-State] &lt;String&gt;[ [-Summary] &lt;SwitchParameter&gt;][ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVLicense [-Type] &lt;String&gt; [-State] &lt;String&gt; [[-Summary] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will retrieve licenses installed on the appliance.  You can use this to get an inventory of what"s installed and what licenses are consumed.
 

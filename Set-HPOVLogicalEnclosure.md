@@ -10,12 +10,12 @@
 <p>
 Modify a configured Logical Enclosure resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt;[ [-EnclosureGroup] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-ConfigurationScript] &lt;String[]&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-PowerMode] &lt;String&gt;][ [-AmbientTemperatureSetting] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-ConfigurationScript] &lt;String[]&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-PowerMode] &lt;String&gt;] [[-AmbientTemperatureSetting] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A logical enclosure represents a logical view of a single enclosure with an enclosure group serving as a template. If the intended configuration in the logical enclosure does not match the actual configuration on the enclosures, the logical enclosure becomes inconsistent. Use the Logical Enclosures screen to manage firmware, configuration scripts, create a support dump, and to apply updates made from the Enclosure Groups screen to the enclosures in the logical enclosure.
 
@@ -40,9 +40,7 @@ Allowed values:
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -140,12 +138,12 @@ Change the Logical Enclosure ambient temperature setting.
 <p>
 Modify a configured Logical Enclosure resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt;[ [-EnclosureGroup] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-ConfigurationScript] &lt;String[]&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-PowerMode] &lt;String&gt;][ [-AmbientTemperatureSetting] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-ConfigurationScript] &lt;String[]&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-PowerMode] &lt;String&gt;] [[-AmbientTemperatureSetting] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A logical enclosure represents a logical view of a single enclosure with an enclosure group serving as a template. If the intended configuration in the logical enclosure does not match the actual configuration on the enclosures, the logical enclosure becomes inconsistent. Use the Logical Enclosures screen to manage firmware, configuration scripts, create a support dump, and to apply updates made from the Enclosure Groups screen to the enclosures in the logical enclosure.
 
@@ -270,12 +268,12 @@ Change the Logical Enclosure ambient temperature setting.
 <p>
 Modify a configured Logical Enclosure resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt;[ [-EnclosureGroup] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-ConfigurationScript] &lt;String[]&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-PowerMode] &lt;String&gt;][ [-AmbientTemperatureSetting] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-ConfigurationScript] &lt;String[]&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-PowerMode] &lt;String&gt;] [[-AmbientTemperatureSetting] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A logical enclosure represents a logical view of a single enclosure with an enclosure group serving as a template. If the intended configuration in the logical enclosure does not match the actual configuration on the enclosures, the logical enclosure becomes inconsistent. Use the Logical Enclosures screen to manage firmware, configuration scripts, create a support dump, and to apply updates made from the Enclosure Groups screen to the enclosures in the logical enclosure.
 

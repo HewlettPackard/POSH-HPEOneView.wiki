@@ -10,11 +10,11 @@
 <p>
 Configure remote syslog.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSyslog [-Destination] &lt;IPAddress&gt; [-Port] &lt;Int32&gt;[ [-SendTestMessage] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSyslog [-Destination] &lt;IPAddress&gt; [-Port] &lt;Int32&gt; [[-SendTestMessage] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The remoteSyslog API provides the ability to configure remote logging on devices managed by OneView.  This Cmdlet handles setting or updating the remote syslog configuration.  Only a single destination can be set.  When configured, the HPE OneView appliance will deploy the SysLog settings to managed resources automatically.
 
@@ -22,9 +22,7 @@ The remoteSyslog API provides the ability to configure remote logging on devices
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -105,11 +103,11 @@ Set the remote syslog to the provided destination, using the default destination
 <p>
 Configure remote syslog.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSyslog [-Destination] &lt;IPAddress&gt; [-Port] &lt;Int32&gt;[ [-SendTestMessage] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSyslog [-Destination] &lt;IPAddress&gt; [-Port] &lt;Int32&gt; [[-SendTestMessage] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The remoteSyslog API provides the ability to configure remote logging on devices managed by OneView.  This Cmdlet handles setting or updating the remote syslog configuration.  Only a single destination can be set.  When configured, the HPE OneView appliance will deploy the SysLog settings to managed resources automatically.
 
@@ -200,11 +198,11 @@ Set the remote syslog to the provided destination, using the default destination
 <p>
 Configure remote syslog.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSyslog [-Destination] &lt;IPAddress&gt; [-Port] &lt;Int32&gt;[ [-SendTestMessage] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSyslog [-Destination] &lt;IPAddress&gt; [-Port] &lt;Int32&gt; [[-SendTestMessage] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The remoteSyslog API provides the ability to configure remote logging on devices managed by OneView.  This Cmdlet handles setting or updating the remote syslog configuration.  Only a single destination can be set.  When configured, the HPE OneView appliance will deploy the SysLog settings to managed resources automatically.
 

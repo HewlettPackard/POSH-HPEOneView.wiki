@@ -10,12 +10,12 @@
 <p>
 Update appliance certificate authority revocation list.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [-Path] &lt;FileInfo&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [-Path] &lt;FileInfo&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView enables users to import a CA CRL file and to perform the appropriate revocation checking on existing certificates in the trust store and for certificates received during communication with a managed device or external server.  Certificate revocation checks are enabled by default. However, if a matching CRL has not been imported for a CA-issued certificate, or if a CRL has expired, the appliance bypasses the revocation check for the associated certificate when performing an HTTPS connection. If you want to restrict (or relax) revocation checking, use the options below on the edit screen.
 
@@ -25,9 +25,7 @@ The Cmdlet will attempt to download the CRL from the HTTP location specified wit
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -102,12 +100,12 @@ Update the built-in certificate authority resource.
 <p>
 Update appliance certificate authority revocation list.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [-Path] &lt;FileInfo&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [-Path] &lt;FileInfo&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView enables users to import a CA CRL file and to perform the appropriate revocation checking on existing certificates in the trust store and for certificates received during communication with a managed device or external server.  Certificate revocation checks are enabled by default. However, if a matching CRL has not been imported for a CA-issued certificate, or if a CRL has expired, the appliance bypasses the revocation check for the associated certificate when performing an HTTPS connection. If you want to restrict (or relax) revocation checking, use the options below on the edit screen.
 
@@ -194,12 +192,12 @@ Update the built-in certificate authority resource.
 <p>
 Update appliance certificate authority revocation list.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [-Path] &lt;FileInfo&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [-Path] &lt;FileInfo&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView enables users to import a CA CRL file and to perform the appropriate revocation checking on existing certificates in the trust store and for certificates received during communication with a managed device or external server.  Certificate revocation checks are enabled by default. However, if a matching CRL has not been imported for a CA-issued certificate, or if a CRL has expired, the appliance bypasses the revocation check for the associated certificate when performing an HTTPS connection. If you want to restrict (or relax) revocation checking, use the options below on the edit screen.
 

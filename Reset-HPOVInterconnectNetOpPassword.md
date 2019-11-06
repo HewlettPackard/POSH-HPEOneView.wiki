@@ -9,11 +9,11 @@
 <p>
 Reset HPE Synergy Virtual Connect NetOp account password.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Reset-HPOVInterconnectNetOpPassword [-InputObject] &lt;Object&gt; [-Password] &lt;System.Security.SecureString&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Reset-HPOVInterconnectNetOpPassword [-InputObject] &lt;Object&gt; [-Password] &lt;System.Security.SecureString&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 *** THIS CMDLET SHOULD NOT BE EXECUTED WITHOUT GUIDANCE FROM HPE CUSTOMER SUPPORT CENTER ***
 
@@ -25,9 +25,7 @@ Required permissions: Infrastructure administrator, Network administrator
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -95,11 +93,11 @@ Set the NetOp password to the new value, for the specific Logical Interconnect.
 <p>
 Reset HPE Synergy Virtual Connect NetOp account password.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Reset-HPOVInterconnectNetOpPassword [-InputObject] &lt;Object&gt; [-Password] &lt;System.Security.SecureString&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Reset-HPOVInterconnectNetOpPassword [-InputObject] &lt;Object&gt; [-Password] &lt;System.Security.SecureString&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 *** THIS CMDLET SHOULD NOT BE EXECUTED WITHOUT GUIDANCE FROM HPE CUSTOMER SUPPORT CENTER ***
 

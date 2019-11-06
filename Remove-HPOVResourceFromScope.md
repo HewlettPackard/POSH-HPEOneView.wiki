@@ -10,13 +10,13 @@
 <p>
 Remove supported resource(s) from Scope.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVResourceFromScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVResourceFromScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
-This Cmdlet will add supported resources to a specified Scope..  All the resources in these categories can be added to or removed from a scope:
+This Cmdlet will add supported resources to a specified Scope.  All the resources in these categories can be added to or removed from a scope:
 
 	* Enclosures
 	* Server Hardware
@@ -37,8 +37,6 @@ Minimum required privileges: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -107,11 +105,11 @@ Add the resources collected to the MyScope scope.
 <p>
 Remove supported resource(s) from Scope.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVResourceFromScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVResourceFromScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will add supported resources to a specified Scope..  All the resources in these categories can be added to or removed from a scope:
 
@@ -204,11 +202,11 @@ Add the resources collected to the MyScope scope.
 <p>
 Remove supported resource(s) from Scope.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVResourceFromScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVResourceFromScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will add supported resources to a specified Scope..  All the resources in these categories can be added to or removed from a scope:
 

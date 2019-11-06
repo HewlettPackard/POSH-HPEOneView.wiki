@@ -10,11 +10,11 @@
 <p>
 Create PowerShell script from resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>ConvertTo-HPOVPowerShellScript [-InputObject] &lt;Object&gt;[ [-Export] &lt;System.IO.FileInfo&gt;][ [-Append] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>ConvertTo-HPOVPowerShellScript [-InputObject] &lt;Object&gt; [[-Export] &lt;System.IO.FileInfo&gt;] [[-Append] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will assist administrators or scripters to help generate script code from specific resources.  The code generated is a starting point to be used for repeating similar tasks performed by the UI, or to incorporate into scripts or workflows.
 
@@ -109,11 +109,11 @@ Generate PowerShell script code for the returned server profile objects.
 <p>
 Create PowerShell script from resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>ConvertTo-HPOVPowerShellScript [-InputObject] &lt;Object&gt;[ [-Export] &lt;System.IO.FileInfo&gt;][ [-Append] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>ConvertTo-HPOVPowerShellScript [-InputObject] &lt;Object&gt; [[-Export] &lt;System.IO.FileInfo&gt;] [[-Append] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will assist administrators or scripters to help generate script code from specific resources.  The code generated is a starting point to be used for repeating similar tasks performed by the UI, or to incorporate into scripts or workflows.
 
@@ -208,11 +208,11 @@ Generate PowerShell script code for the returned server profile objects.
 <p>
 Create PowerShell script from resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>ConvertTo-HPOVPowerShellScript [-InputObject] &lt;Object&gt;[ [-Export] &lt;System.IO.FileInfo&gt;][ [-Append] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>ConvertTo-HPOVPowerShellScript [-InputObject] &lt;Object&gt; [[-Export] &lt;System.IO.FileInfo&gt;] [[-Append] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will assist administrators or scripters to help generate script code from specific resources.  The code generated is a starting point to be used for repeating similar tasks performed by the UI, or to incorporate into scripts or workflows.
 

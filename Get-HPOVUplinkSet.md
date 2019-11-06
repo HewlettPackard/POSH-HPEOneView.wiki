@@ -8,14 +8,14 @@
 
 ## Get-HPOVUplinkSet
 <p>
-Retreive Uplink Set resource(s).
+Retrieve Uplink Set resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVUplinkSet [-Name] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt;[ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVUplinkSet [-LogicalInterconnect] &lt;Object&gt; [-Type] &lt;String&gt;[ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVUplinkSet [-Name] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt; [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVUplinkSet [-LogicalInterconnect] &lt;Object&gt; [-Type] &lt;String&gt; [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  The cmdlet will only display provisioned Uplink Sets that are members of a Logical Interconnect resource.  To view Uplink Sets of a Logical Interconnect Group, use the Get-HPOVLogicalInterconnectGroup CMDLET.
 
@@ -23,9 +23,7 @@ This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -37,7 +35,6 @@ Export the found Uplink Set resource objects to JSON files in the specified dire
 <table><tbody><tr><td>Aliases</td><td>x, export</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -LogicalInterconnect &lt;Object&gt;<p>
-Aliases [-LiName]
 Name of the Logical Interconnect to show associated Uplink Set.
 
 <table><tbody><tr><td>Aliases</td><td>liname</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -136,12 +133,12 @@ Get the "Production Networks" Uplink Set that is associated with "Encl1-LI" Logi
 <p>
 Retreive Uplink Set resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVUplinkSet [-Name] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt;[ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVUplinkSet [-LogicalInterconnect] &lt;Object&gt; [-Type] &lt;String&gt;[ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVUplinkSet [-Name] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt; [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVUplinkSet [-LogicalInterconnect] &lt;Object&gt; [-Type] &lt;String&gt; [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  The cmdlet will only display provisioned Uplink Sets that are members of a Logical Interconnect resource.  To view Uplink Sets of a Logical Interconnect Group, use the Get-HPOVLogicalInterconnectGroup CMDLET.
 
@@ -262,12 +259,12 @@ Get the "Production Networks" Uplink Set that is associated with "Encl1-LI" Logi
 <p>
 Retreive Uplink Set resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVUplinkSet [-Name] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt;[ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVUplinkSet [-LogicalInterconnect] &lt;Object&gt; [-Type] &lt;String&gt;[ [-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVUplinkSet [-Name] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt; [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVUplinkSet [-LogicalInterconnect] &lt;Object&gt; [-Type] &lt;String&gt; [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  The cmdlet will only display provisioned Uplink Sets that are members of a Logical Interconnect resource.  To view Uplink Sets of a Logical Interconnect Group, use the Get-HPOVLogicalInterconnectGroup CMDLET.
 

@@ -9,11 +9,11 @@
 <p>
 Get available storage volume sets.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageVolumeSet[ [-Name] &lt;string&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolumeSet [[-Name] &lt;string&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A collection of volumes is referred to as volume set in HPE OneView. Volume sets are used to govern data-protection policies, such as snapshot and replication schedules. For HPE Nimble storage, the corresponding terminology for "volume sets" is "data protection volume collections".  Volumes that hold multiple components of an application, such as databases and transaction logs, can be grouped into a volume set.
 
@@ -23,9 +23,7 @@ This Cmdlet will return the available volume sets from the available storage sys
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -97,11 +95,11 @@ Get the specified "VolumeSets" storage sets.
 <p>
 Get available storage volume sets.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageVolumeSet[ [-Name] &lt;string&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolumeSet [[-Name] &lt;string&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A collection of volumes is referred to as volume set in HPE OneView. Volume sets are used to govern data-protection policies, such as snapshot and replication schedules. For HPE Nimble storage, the corresponding terminology for "volume sets" is "data protection volume collections".  Volumes that hold multiple components of an application, such as databases and transaction logs, can be grouped into a volume set.
 

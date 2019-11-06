@@ -10,11 +10,11 @@
 <p>
 Retrieve HPE Synergy Image Streamer appliances.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVImageStreamerAppliance[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVImageStreamerAppliance [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieve populated and discovered HPE Synergy Image Streamer appliances within the Synergy Management fabric.  Image Streamer appliances can be in either a Claimed or Unclaimed state.  Appliances will only belong in a single redundant H/A Pair, and all H/A pairs will participate within the same HPE Synergy OS Deployment Server.  Redundant H/A pairs will automatically be created during the Create Logical Enclosure task.
 
@@ -22,9 +22,7 @@ Retrieve populated and discovered HPE Synergy Image Streamer appliances within t
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -92,11 +90,11 @@ Retrieve the Image Streamer Appliance "0000A66102, appliance 2".
 <p>
 Retrieve HPE Synergy Image Streamer appliances.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVImageStreamerAppliance[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVImageStreamerAppliance [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieve populated and discovered HPE Synergy Image Streamer appliances within the Synergy Management fabric.  Image Streamer appliances can be in either a Claimed or Unclaimed state.  Appliances will only belong in a single redundant H/A Pair, and all H/A pairs will participate within the same HPE Synergy OS Deployment Server.  Redundant H/A pairs will automatically be created during the Create Logical Enclosure task.
 
@@ -174,11 +172,11 @@ Retrieve the Image Streamer Appliance "0000A66102, appliance 2".
 <p>
 Retrieve HPE Synergy Image Streamer appliances.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVImageStreamerAppliance[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVImageStreamerAppliance [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieve populated and discovered HPE Synergy Image Streamer appliances within the Synergy Management fabric.  Image Streamer appliances can be in either a Claimed or Unclaimed state.  Appliances will only belong in a single redundant H/A Pair, and all H/A pairs will participate within the same HPE Synergy OS Deployment Server.  Redundant H/A pairs will automatically be created during the Create Logical Enclosure task.
 

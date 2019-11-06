@@ -10,12 +10,12 @@
 <p>
 Retrieve Storage Volume resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageVolume[ [-Name] &lt;String&gt;][ [-StorageVolumeTemplate] &lt;Object&gt;][ [-Available] &lt;SwitchParameter&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVStorageVolume[ [-InputObject] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolume [[-Name] &lt;String&gt;] [[-StorageVolumeTemplate] &lt;Object&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVStorageVolume [[-InputObject] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will display all or a specific storage volume(s) created on the HPE OneView appliance.  A specific storage volume can be searched for by using the Name.  Use the List switch to display a report of the requested volume(s), including any assignments to Server Profiles.
 
@@ -23,9 +23,7 @@ This cmdlet will display all or a specific storage volume(s) created on the HPE 
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -47,7 +45,6 @@ Specify the label associated with resources.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
-Aliases [-VolumeName]
  Specify the name of the Storage Volume to display.
 
 <table><tbody><tr><td>Aliases</td><td>VolumeName</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -133,12 +130,12 @@ Return all storage volume resource objects.
 <p>
 Retrieve Storage Volume resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageVolume[ [-Name] &lt;String&gt;][ [-StorageVolumeTemplate] &lt;Object&gt;][ [-Available] &lt;SwitchParameter&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVStorageVolume[ [-InputObject] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolume [[-Name] &lt;String&gt;] [[-StorageVolumeTemplate] &lt;Object&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVStorageVolume [[-InputObject] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will display all or a specific storage volume(s) created on the HPE OneView appliance.  A specific storage volume can be searched for by using the Name.  Use the List switch to display a report of the requested volume(s), including any assignments to Server Profiles.
 
@@ -256,12 +253,12 @@ Return all storage volume resource objects.
 <p>
 Retrieve Storage Volume resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageVolume[ [-Name] &lt;String&gt;][ [-StorageVolumeTemplate] &lt;Object&gt;][ [-Available] &lt;SwitchParameter&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVStorageVolume[ [-InputObject] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolume [[-Name] &lt;String&gt;] [[-StorageVolumeTemplate] &lt;Object&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVStorageVolume [[-InputObject] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will display all or a specific storage volume(s) created on the HPE OneView appliance.  A specific storage volume can be searched for by using the Name.  Use the List switch to display a report of the requested volume(s), including any assignments to Server Profiles.
 

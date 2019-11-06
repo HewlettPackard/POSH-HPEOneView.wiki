@@ -10,11 +10,11 @@
 <p>
 Generate report of HPE OneView Remote Support service events.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServiceAlert[ [-InputObject] &lt;Object&gt;][ [-State] &lt;String&gt;][ [-Count] &lt;int&gt;][ [-TimeSpan] &lt;TimeSpan&gt;][ [-Start] &lt;DateTime&gt;][ [-End] &lt;DateTime&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServiceAlert [[-InputObject] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;int&gt;] [[-TimeSpan] &lt;TimeSpan&gt;] [[-Start] &lt;DateTime&gt;] [[-End] &lt;DateTime&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView automatically checks if your hardware has a valid entitlement to Hewlett Packard Enterprise support. A valid entitlement is a Hewlett Packard Enterprise warranty or an active contract. If a valid entitlement to support is found, HPE OneView Remote Support opens a support case for a hardware failure. This Cmdlet allows administrators to display and/or export service events logged by the HPE OneView appliance.
 
@@ -22,9 +22,7 @@ HPE OneView automatically checks if your hardware has a valid entitlement to Hew
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -145,11 +143,11 @@ Get the Service Alerts within the specified date range for the specified server 
 <p>
 Generate report of HPE OneView Remote Support service events.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServiceAlert[ [-InputObject] &lt;Object&gt;][ [-State] &lt;String&gt;][ [-Count] &lt;int&gt;][ [-TimeSpan] &lt;TimeSpan&gt;][ [-Start] &lt;DateTime&gt;][ [-End] &lt;DateTime&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServiceAlert [[-InputObject] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;int&gt;] [[-TimeSpan] &lt;TimeSpan&gt;] [[-Start] &lt;DateTime&gt;] [[-End] &lt;DateTime&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView automatically checks if your hardware has a valid entitlement to Hewlett Packard Enterprise support. A valid entitlement is a Hewlett Packard Enterprise warranty or an active contract. If a valid entitlement to support is found, HPE OneView Remote Support opens a support case for a hardware failure. This Cmdlet allows administrators to display and/or export service events logged by the HPE OneView appliance.
 
@@ -280,11 +278,11 @@ Get the Service Alerts within the specified date range for the specified server 
 <p>
 Generate report of HPE OneView Remote Support service events.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServiceAlert[ [-InputObject] &lt;Object&gt;][ [-State] &lt;String&gt;][ [-Count] &lt;int&gt;][ [-TimeSpan] &lt;TimeSpan&gt;][ [-Start] &lt;DateTime&gt;][ [-End] &lt;DateTime&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServiceAlert [[-InputObject] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;int&gt;] [[-TimeSpan] &lt;TimeSpan&gt;] [[-Start] &lt;DateTime&gt;] [[-End] &lt;DateTime&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView automatically checks if your hardware has a valid entitlement to Hewlett Packard Enterprise support. A valid entitlement is a Hewlett Packard Enterprise warranty or an active contract. If a valid entitlement to support is found, HPE OneView Remote Support opens a support case for a hardware failure. This Cmdlet allows administrators to display and/or export service events logged by the HPE OneView appliance.
 

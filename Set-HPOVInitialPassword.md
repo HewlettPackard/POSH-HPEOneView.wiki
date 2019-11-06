@@ -10,11 +10,11 @@
 <p>
 Change the initial password of the Administrator user account.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVInitialPassword [-OldPassword] &lt;String&gt; [-NewPassword] &lt;String&gt; [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Changes the initial default password of the Administrator local appliance account to the supplied new password during first time setup (FTS.)
 
@@ -80,11 +80,11 @@ Change the Administrator password, and prompted for both the original and new pa
 <p>
 Change the initial password of the Administrator user account.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVInitialPassword [-OldPassword] &lt;String&gt; [-NewPassword] &lt;String&gt; [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Changes the initial default password of the Administrator local appliance account to the supplied new password during first time setup (FTS.)
 
@@ -150,11 +150,11 @@ Change the Administrator password, and prompted for both the original and new pa
 <p>
 Change the initial password of the Administrator user account.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVInitialPassword [-OldPassword] &lt;String&gt; [-NewPassword] &lt;String&gt; [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Changes the initial default password of the Administrator local appliance account to the supplied new password during first time setup (FTS.)
 

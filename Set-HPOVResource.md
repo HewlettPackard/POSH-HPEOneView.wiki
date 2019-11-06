@@ -10,11 +10,11 @@
 <p>
 Update existing resource(s).
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVResource [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [-Force] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This CMDLET will assist the user to update an existing resource.  The resource should first be retrieved with a "Get-HPOV[resourcename]" CMDLET.  The PowerShell resource may then be modified, followed by this "Set-HPOVResource" cmdlet.
 
@@ -22,8 +22,6 @@ This CMDLET will assist the user to update an existing resource.  The resource s
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -95,11 +93,11 @@ Updates the name of the Server Profile resource.
 <p>
 Update existing resource(s).
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVResource [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [-Force] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This CMDLET will assist the user to update an existing resource.  The resource should first be retrieved with a "Get-HPOV[resourcename]" CMDLET.  The PowerShell resource may then be modified, followed by this "Set-HPOVResource" cmdlet.
 
@@ -180,11 +178,11 @@ Updates the name of the Server Profile resource.
 <p>
 Update existing resource(s).
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVResource [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [-Force] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This CMDLET will assist the user to update an existing resource.  The resource should first be retrieved with a "Get-HPOV[resourcename]" CMDLET.  The PowerShell resource may then be modified, followed by this "Set-HPOVResource" cmdlet.
 

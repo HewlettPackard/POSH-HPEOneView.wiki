@@ -10,11 +10,11 @@
 <p>
 Get the configured remote syslog settings.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVRemoteSyslog [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The remoteSyslog API provides the ability to configure remote logging on devices managed by OneView.  This Cmdlet handles retrieving the remote syslog configuration.
 
@@ -22,9 +22,7 @@ The remoteSyslog API provides the ability to configure remote logging on devices
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -99,11 +97,11 @@ Get the current configuration from specified connected appliance.
 <p>
 Get the configured remote syslog settings.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVRemoteSyslog [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The remoteSyslog API provides the ability to configure remote logging on devices managed by OneView.  This Cmdlet handles retrieving the remote syslog configuration.
 
@@ -188,11 +186,11 @@ Get the current configuration from specified connected appliance.
 <p>
 Get the configured remote syslog settings.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVRemoteSyslog [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The remoteSyslog API provides the ability to configure remote logging on devices managed by OneView.  This Cmdlet handles retrieving the remote syslog configuration.
 

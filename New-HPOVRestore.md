@@ -10,11 +10,11 @@
 <p>
 Upload appliance backup file to restore its configuration.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVRestore [-FileName] &lt;String&gt; [-ApplianceConnection] &lt;Array&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRestore [-FileName] &lt;String&gt; [[-EncryptionKey] &lt;Object&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Using this cmdlet will initiate a restore of the appliance to the backup file specified.  Starts a restore operation from the backup file already uploaded to the appliance. Only one restore operation can run at a time. There is no way to cancel a restore once it has been started. The restore operation is destructive. Any configuration changes not included in the backup file will be lost. The appliance will raise alerts for any inconsistencies detected after the restore. If an unrecoverable error is detected during the restore, then the appliance will be set to the factory reset mode.
 
@@ -36,9 +36,7 @@ Restoring from a backup is a disruptive action:
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -49,9 +47,12 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -FileName &lt;String&gt;<p>
-Aliases [-File]
+ -EncryptionKey &lt;Object&gt;<p>
+Provide the encryption key file path or file object.  When restoring an appliance backup, and after the appliance has been factory reset, the prior encryption key is needed to decrypt the backup file.  This is only supported with HPE Synergy Composer 2 appliances.
 
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -FileName &lt;String&gt;<p>
 The full path and file name of the appliance configuration backup file.
 
 <table><tbody><tr><td>Aliases</td><td>File</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -91,9 +92,17 @@ New-HPOVRestore "C:\Users\me\Documents\appliance_backup_2013-11-01_110203.bkp"
 Upload a backup file to restore in the appliance.
 
 
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+New-HPOVRestore "C:\Users\me\Documents\appliance_backup_2013-11-01_110203.bkp -EncryptionKey "C:\Path\to\encryptionkey.aek""
+</pre>
+Upload a backup file to restore in the appliance, supplying the path to the encryption key file.
+
+
 
 ### Related Links
 
+* [New-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
+* [Save-HPOVApplianceDataAtRestEncryptionKey](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVApplianceDataAtRestEncryptionKey)
 
 
 ***
@@ -106,11 +115,11 @@ Upload a backup file to restore in the appliance.
 <p>
 Upload appliance backup file to restore its configuration.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVRestore [-FileName] &lt;String&gt; [-ApplianceConnection] &lt;Array&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRestore [-FileName] &lt;String&gt; [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Using this cmdlet will initiate a restore of the appliance to the backup file specified.  Starts a restore operation from the backup file already uploaded to the appliance. Only one restore operation can run at a time. There is no way to cancel a restore once it has been started. The restore operation is destructive. Any configuration changes not included in the backup file will be lost. The appliance will raise alerts for any inconsistencies detected after the restore. If an unrecoverable error is detected during the restore, then the appliance will be set to the factory reset mode.
 
@@ -202,11 +211,11 @@ Upload a backup file to restore in the appliance.
 <p>
 Upload appliance backup file to restore its configuration.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVRestore [-FileName] &lt;String&gt; [-ApplianceConnection] &lt;Array&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRestore [-FileName] &lt;String&gt; [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Using this cmdlet will initiate a restore of the appliance to the backup file specified.  Starts a restore operation from the backup file already uploaded to the appliance. Only one restore operation can run at a time. There is no way to cancel a restore once it has been started. The restore operation is destructive. Any configuration changes not included in the backup file will be lost. The appliance will raise alerts for any inconsistencies detected after the restore. If an unrecoverable error is detected during the restore, then the appliance will be set to the factory reset mode.
 

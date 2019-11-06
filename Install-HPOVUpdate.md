@@ -10,14 +10,14 @@
 <p>
 Install or stage an appliance update.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [-Eula] &lt;String&gt;[ [-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Install-HPOVUpdate [-File] &lt;String&gt;[ [-Stage] &lt;SwitchParameter&gt;][ [-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Install-HPOVUpdate[ [-InstallNow] &lt;SwitchParameter&gt;] [-Eula] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Install-HPOVUpdate[ [-ListPending] &lt;SwitchParameter&gt;][ [-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [-Eula] &lt;String&gt; [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [[-Stage] &lt;SwitchParameter&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Install-HPOVUpdate [[-InstallNow] &lt;SwitchParameter&gt;] [-Eula] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Install-HPOVUpdate [[-ListPending] &lt;SwitchParameter&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The Install-HPOVUpdate installs an appliance update package to upgrade the platform to the specified version.  Use the -Stage switch to stage an update on the appliance.
 
@@ -25,9 +25,7 @@ The Install-HPOVUpdate installs an appliance update package to upgrade the platf
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -49,7 +47,6 @@ Will display EULA if no value is provided.  Pass "accept" to accept and not disp
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -File &lt;String&gt;<p>
-Aliases [-f]
 Appliance Update file to install.
 
 <table><tbody><tr><td>Aliases</td><td>f</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -60,7 +57,6 @@ Install pending update that was previously staged.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ListPending &lt;SwitchParameter&gt;<p>
-Aliases [-list]
 List any pending updates on the appliance that might have been staged.
 
 <table><tbody><tr><td>Aliases</td><td>list</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -146,14 +142,14 @@ List a pending, staged updates on the appliance, then display the Release Notes 
 <p>
 Install or stage an appliance update.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [-Eula] &lt;String&gt;[ [-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Install-HPOVUpdate [-File] &lt;String&gt;[ [-Stage] &lt;SwitchParameter&gt;][ [-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Install-HPOVUpdate[ [-InstallNow] &lt;SwitchParameter&gt;] [-Eula] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Install-HPOVUpdate[ [-ListPending] &lt;SwitchParameter&gt;][ [-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [-Eula] &lt;String&gt; [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [[-Stage] &lt;SwitchParameter&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Install-HPOVUpdate [[-InstallNow] &lt;SwitchParameter&gt;] [-Eula] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Install-HPOVUpdate [[-ListPending] &lt;SwitchParameter&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The Install-HPOVUpdate installs an appliance update package to upgrade the platform to the specified version.  Use the -Stage switch to stage an update on the appliance.
 
@@ -282,14 +278,14 @@ List a pending, staged updates on the appliance, then display the Release Notes 
 <p>
 Install or stage an appliance update.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [-Eula] &lt;String&gt;[ [-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Install-HPOVUpdate [-File] &lt;String&gt;[ [-Stage] &lt;SwitchParameter&gt;][ [-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Install-HPOVUpdate[ [-InstallNow] &lt;SwitchParameter&gt;] [-Eula] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Install-HPOVUpdate[ [-ListPending] &lt;SwitchParameter&gt;][ [-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [-Eula] &lt;String&gt; [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Install-HPOVUpdate [-File] &lt;String&gt; [[-Stage] &lt;SwitchParameter&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Install-HPOVUpdate [[-InstallNow] &lt;SwitchParameter&gt;] [-Eula] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Install-HPOVUpdate [[-ListPending] &lt;SwitchParameter&gt;] [[-DisplayReleaseNotes] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The Install-HPOVUpdate installs an appliance update package to upgrade the platform to the specified version.  Use the -Stage switch to stage an update on the appliance.
 

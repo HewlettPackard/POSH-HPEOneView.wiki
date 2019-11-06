@@ -10,11 +10,11 @@
 <p>
 Retrieve SAN Manager resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVSanManager[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVSanManager [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will return the configured SAN Manager(s).
 
@@ -22,16 +22,13 @@ This cmdlet will return the configured SAN Manager(s).
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
-Aliases [-SanManager]
 Provide the name of the SAN Manager to display.
 
 <table><tbody><tr><td>Aliases</td><td>SanManager</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -95,11 +92,11 @@ Display all SAN Managers.
 <p>
 Retrieve SAN Manager resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVSanManager[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVSanManager [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will return the configured SAN Manager(s).
 
@@ -180,11 +177,11 @@ Display all SAN Managers.
 <p>
 Retrieve SAN Manager resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVSanManager[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVSanManager [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will return the configured SAN Manager(s).
 

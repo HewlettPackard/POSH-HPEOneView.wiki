@@ -10,11 +10,11 @@
 <p>
 Enable port monitoring for a logical interconnect.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Enable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [-AnalyzerPort] &lt;Object&gt; [-MonitoredPorts] &lt;Hashtable&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [-AnalyzerPort] &lt;Object&gt; [-MonitoredPorts] &lt;Hashtable&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Port monitoring enables you to send a copy of every Ethernet or Fibre Channel frame coming in and going out of a downlink (server-facing) port to another port. To evaluate network traffic between ports, you can connect debugging equipment, such as a network analyzer. This capability is important in a server environment where there is limited physical access to the network interfaces on the servers. 
 
@@ -38,9 +38,7 @@ Allowed string value:  "Bay1:X6" or "Enclosure1:Bay6:Q1.1"
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -119,11 +117,11 @@ Enable port monitoring for the specific logical interconnect.
 <p>
 Enable port monitoring for a logical interconnect.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Enable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [-AnalyzerPort] &lt;Object&gt; [-MonitoredPorts] &lt;Hashtable&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [-AnalyzerPort] &lt;Object&gt; [-MonitoredPorts] &lt;Hashtable&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Port monitoring enables you to send a copy of every Ethernet or Fibre Channel frame coming in and going out of a downlink (server-facing) port to another port. To evaluate network traffic between ports, you can connect debugging equipment, such as a network analyzer. This capability is important in a server environment where there is limited physical access to the network interfaces on the servers. 
 
@@ -228,11 +226,11 @@ Enable port monitoring for the specific logical interconnect.
 <p>
 Enable port monitoring for a logical interconnect.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Enable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [-AnalyzerPort] &lt;Object&gt; [-MonitoredPorts] &lt;Hashtable&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [-AnalyzerPort] &lt;Object&gt; [-MonitoredPorts] &lt;Hashtable&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Port monitoring enables you to send a copy of every Ethernet or Fibre Channel frame coming in and going out of a downlink (server-facing) port to another port. To evaluate network traffic between ports, you can connect debugging equipment, such as a network analyzer. This capability is important in a server environment where there is limited physical access to the network interfaces on the servers. 
 

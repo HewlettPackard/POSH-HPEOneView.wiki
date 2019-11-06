@@ -10,12 +10,12 @@
 <p>
 Create a Storage Volume resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt; [-StoragePool] &lt;Object&gt; [-Description] &lt;String&gt;[ [-SnapshotStoragePool] &lt;Object&gt;][ [-StorageSystem] &lt;Object&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [-Capacity] &lt;Int64&gt;[ [-ProvisioningType] &lt;String&gt;][ [-EnableCompression] &lt;Boolean&gt;][ [-EnableDeduplication] &lt;Boolean&gt;][ [-Full] &lt;SwitchParameter&gt;][ [-Shared] &lt;SwitchParameter&gt;][ [-PerformancePolicy] &lt;HPOneView.Storage.PerformancePolicy&gt;][ [-EnableEncryption] &lt;bool&gt;][ [-CachePinning] &lt;bool&gt;][ [-VolumeSet] &lt;HPOneView.Storage.VolumeSet&gt;][ [-EnableIOPSLimit] &lt;bool&gt;][ [-IOPSLimit] &lt;int&gt;][ [-EnableDataTransferLimit] &lt;bool&gt;][ [-DataTransferLimit] &lt;int&gt;][ [-Folder] &lt;HPOneView.Storage.NimbleFolder&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt;[ [-VolumeTemplate] &lt;Object&gt;] [-Description] &lt;String&gt;[ [-SnapshotStoragePool] &lt;Object&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [-Capacity] &lt;Int64&gt;[ [-ProvisioningType] &lt;String&gt;][ [-EnableCompression] &lt;Boolean&gt;][ [-EnableDeduplication] &lt;Boolean&gt;][ [-Full] &lt;SwitchParameter&gt;][ [-Shared] &lt;SwitchParameter&gt;][ [-PerformancePolicy] &lt;HPOneView.Storage.PerformancePolicy&gt;][ [-EnableEncryption] &lt;bool&gt;][ [-CachePinning] &lt;bool&gt;][ [-VolumeSet] &lt;HPOneView.Storage.VolumeSet&gt;][ [-EnableIOPSLimit] &lt;bool&gt;][ [-IOPSLimit] &lt;int&gt;][ [-EnableDataTransferLimit] &lt;bool&gt;][ [-DataTransferLimit] &lt;int&gt;][ [-Folder] &lt;HPOneView.Storage.NimbleFolder&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt; [-StoragePool] &lt;Object&gt; [-Description] &lt;String&gt; [[-SnapshotStoragePool] &lt;Object&gt;] [[-StorageSystem] &lt;Object&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [-Capacity] &lt;Int64&gt; [[-ProvisioningType] &lt;String&gt;] [[-EnableCompression] &lt;Boolean&gt;] [[-EnableDeduplication] &lt;Boolean&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Shared] &lt;SwitchParameter&gt;] [[-PerformancePolicy] &lt;HPOneView.Storage.PerformancePolicy&gt;] [[-EnableEncryption] &lt;bool&gt;] [[-CachePinning] &lt;bool&gt;] [[-VolumeSet] &lt;HPOneView.Storage.VolumeSet&gt;] [[-EnableIOPSLimit] &lt;bool&gt;] [[-IOPSLimit] &lt;int&gt;] [[-EnableDataTransferLimit] &lt;bool&gt;] [[-DataTransferLimit] &lt;int&gt;] [[-Folder] &lt;HPOneView.Storage.NimbleFolder&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt; [[-VolumeTemplate] &lt;Object&gt;] [-Description] &lt;String&gt; [[-SnapshotStoragePool] &lt;Object&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [-Capacity] &lt;Int64&gt; [[-ProvisioningType] &lt;String&gt;] [[-EnableCompression] &lt;Boolean&gt;] [[-EnableDeduplication] &lt;Boolean&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Shared] &lt;SwitchParameter&gt;] [[-PerformancePolicy] &lt;HPOneView.Storage.PerformancePolicy&gt;] [[-EnableEncryption] &lt;bool&gt;] [[-CachePinning] &lt;bool&gt;] [[-VolumeSet] &lt;HPOneView.Storage.VolumeSet&gt;] [[-EnableIOPSLimit] &lt;bool&gt;] [[-IOPSLimit] &lt;int&gt;] [[-EnableDataTransferLimit] &lt;bool&gt;] [[-DataTransferLimit] &lt;int&gt;] [[-Folder] &lt;HPOneView.Storage.NimbleFolder&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will help create a Storage Volume resource on a managed Storage System.  The volume can be created by specifying the Storage Pool or an existing Storage Volume Template.  When the Storage Pool name is not unique, you can either use the -StorageSystem parameter, or pass via the pipeline the Storage Pool from Get-HPOVStoragePool.
 
@@ -25,8 +25,6 @@ If the Storage Volume Template Global Policy is enabled, a valid Storage Volume 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -46,7 +44,6 @@ When defined in the Performance Profile, select to enable Cache Pinnning for the
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Capacity &lt;Int64&gt;<p>
-Aliases [-size]
 Max volume capacity in GB.  e.g. 20 to specify 20GB.
 
 <table><tbody><tr><td>Aliases</td><td>size</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -131,7 +128,6 @@ When enabling IOPS limit, provide a value that is greater than or equal to 256.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
-Aliases [-VolumeName]
 Storage Volume Name. Device Volume created on the storage system will be this name without spaces.
 
 <table><tbody><tr><td>Aliases</td><td>VolumeName</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -166,13 +162,11 @@ Default: Private
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SnapshotStoragePool &lt;Object&gt;<p>
-Aliases [-pool, -PoolName]
 Storage Pool URI, name or resource object.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -StoragePool &lt;Object&gt;<p>
-Aliases [-pool, -PoolName]
 Storage Pool URI, name or resource object.
 
 <table><tbody><tr><td>Aliases</td><td>pool, poolName</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -188,7 +182,6 @@ Use to specify a Volume Set the volume will be associated with, from Get-HPOVSto
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -VolumeTemplate &lt;Object&gt;<p>
-Aliases [-template, -svt]
 Specify the Storage Volume Template Name, URI or Resource.
 
 <table><tbody><tr><td>Aliases</td><td>template, svt</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -279,12 +272,12 @@ Create a 90GB volume named "TestVol1", using the "SVT_120GB_R5" Storage Volume T
 <p>
 Create a Storage Volume resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt; [-StoragePool] &lt;Object&gt; [-Description] &lt;String&gt;[ [-SnapshotStoragePool] &lt;Object&gt;][ [-StorageSystem] &lt;Object&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [-Capacity] &lt;Int64&gt;[ [-ProvisioningType] &lt;String&gt;][ [-EnableCompression] &lt;Boolean&gt;][ [-EnableDeduplication] &lt;Boolean&gt;][ [-Full] &lt;SwitchParameter&gt;][ [-Shared] &lt;SwitchParameter&gt;][ [-PerformancePolicy] &lt;HPOneView.Storage.PerformancePolicy&gt;][ [-EnableEncryption] &lt;bool&gt;][ [-CachePinning] &lt;bool&gt;][ [-VolumeSet] &lt;HPOneView.Storage.VolumeSet&gt;][ [-EnableIOPSLimit] &lt;bool&gt;][ [-IOPSLimit] &lt;int&gt;][ [-EnableDataTransferLimit] &lt;bool&gt;][ [-DataTransferLimit] &lt;int&gt;][ [-Folder] &lt;HPOneView.Storage.NimbleFolder&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt;[ [-VolumeTemplate] &lt;Object&gt;] [-Description] &lt;String&gt;[ [-SnapshotStoragePool] &lt;Object&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [-Capacity] &lt;Int64&gt;[ [-ProvisioningType] &lt;String&gt;][ [-EnableCompression] &lt;Boolean&gt;][ [-EnableDeduplication] &lt;Boolean&gt;][ [-Full] &lt;SwitchParameter&gt;][ [-Shared] &lt;SwitchParameter&gt;][ [-PerformancePolicy] &lt;HPOneView.Storage.PerformancePolicy&gt;][ [-EnableEncryption] &lt;bool&gt;][ [-CachePinning] &lt;bool&gt;][ [-VolumeSet] &lt;HPOneView.Storage.VolumeSet&gt;][ [-EnableIOPSLimit] &lt;bool&gt;][ [-IOPSLimit] &lt;int&gt;][ [-EnableDataTransferLimit] &lt;bool&gt;][ [-DataTransferLimit] &lt;int&gt;][ [-Folder] &lt;HPOneView.Storage.NimbleFolder&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt; [-StoragePool] &lt;Object&gt; [-Description] &lt;String&gt; [[-SnapshotStoragePool] &lt;Object&gt;] [[-StorageSystem] &lt;Object&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [-Capacity] &lt;Int64&gt; [[-ProvisioningType] &lt;String&gt;] [[-EnableCompression] &lt;Boolean&gt;] [[-EnableDeduplication] &lt;Boolean&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Shared] &lt;SwitchParameter&gt;] [[-PerformancePolicy] &lt;HPOneView.Storage.PerformancePolicy&gt;] [[-EnableEncryption] &lt;bool&gt;] [[-CachePinning] &lt;bool&gt;] [[-VolumeSet] &lt;HPOneView.Storage.VolumeSet&gt;] [[-EnableIOPSLimit] &lt;bool&gt;] [[-IOPSLimit] &lt;int&gt;] [[-EnableDataTransferLimit] &lt;bool&gt;] [[-DataTransferLimit] &lt;int&gt;] [[-Folder] &lt;HPOneView.Storage.NimbleFolder&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt; [[-VolumeTemplate] &lt;Object&gt;] [-Description] &lt;String&gt; [[-SnapshotStoragePool] &lt;Object&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [-Capacity] &lt;Int64&gt; [[-ProvisioningType] &lt;String&gt;] [[-EnableCompression] &lt;Boolean&gt;] [[-EnableDeduplication] &lt;Boolean&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Shared] &lt;SwitchParameter&gt;] [[-PerformancePolicy] &lt;HPOneView.Storage.PerformancePolicy&gt;] [[-EnableEncryption] &lt;bool&gt;] [[-CachePinning] &lt;bool&gt;] [[-VolumeSet] &lt;HPOneView.Storage.VolumeSet&gt;] [[-EnableIOPSLimit] &lt;bool&gt;] [[-IOPSLimit] &lt;int&gt;] [[-EnableDataTransferLimit] &lt;bool&gt;] [[-DataTransferLimit] &lt;int&gt;] [[-Folder] &lt;HPOneView.Storage.NimbleFolder&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will help create a Storage Volume resource on a managed Storage System.  The volume can be created by specifying the Storage Pool or an existing Storage Volume Template.  When the Storage Pool name is not unique, you can either use the -StorageSystem parameter, or pass via the pipeline the Storage Pool from Get-HPOVStoragePool.
 
@@ -548,12 +541,12 @@ Create a 90GB volume named "TestVol1", using the "SVT_120GB_R5" Storage Volume T
 <p>
 Create a Storage Volume resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt; [-StoragePool] &lt;Object&gt; [-Description] &lt;String&gt;[ [-SnapshotStoragePool] &lt;Object&gt;][ [-StorageSystem] &lt;Object&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [-Capacity] &lt;Int64&gt;[ [-ProvisioningType] &lt;String&gt;][ [-EnableCompression] &lt;Boolean&gt;][ [-EnableDeduplication] &lt;Boolean&gt;][ [-Full] &lt;SwitchParameter&gt;][ [-Shared] &lt;SwitchParameter&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt;[ [-VolumeTemplate] &lt;Object&gt;] [-Description] &lt;String&gt;[ [-SnapshotStoragePool] &lt;Object&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [-Capacity] &lt;Int64&gt;[ [-ProvisioningType] &lt;String&gt;][ [-EnableCompression] &lt;Boolean&gt;][ [-EnableDeduplication] &lt;Boolean&gt;][ [-Full] &lt;SwitchParameter&gt;][ [-Shared] &lt;SwitchParameter&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt; [-StoragePool] &lt;Object&gt; [-Description] &lt;String&gt; [[-SnapshotStoragePool] &lt;Object&gt;] [[-StorageSystem] &lt;Object&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [-Capacity] &lt;Int64&gt; [[-ProvisioningType] &lt;String&gt;] [[-EnableCompression] &lt;Boolean&gt;] [[-EnableDeduplication] &lt;Boolean&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Shared] &lt;SwitchParameter&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVStorageVolume [-Name] &lt;String&gt; [[-VolumeTemplate] &lt;Object&gt;] [-Description] &lt;String&gt; [[-SnapshotStoragePool] &lt;Object&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [-Capacity] &lt;Int64&gt; [[-ProvisioningType] &lt;String&gt;] [[-EnableCompression] &lt;Boolean&gt;] [[-EnableDeduplication] &lt;Boolean&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Shared] &lt;SwitchParameter&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will help create a Storage Volume resource on a managed Storage System.  The volume can be created by specifying the Storage Pool or an existing Storage Volume Template.  When the Storage Pool name is not unique, you can either use the -StorageSystem parameter, or pass via the pipeline the Storage Pool from Get-HPOVStoragePool.
 

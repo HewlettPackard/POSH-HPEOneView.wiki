@@ -10,11 +10,11 @@
 <p>
 Change the appliance current security protocols. 
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceSecurityProtocol [-EnableTlsVersion] &lt;String[]&gt;[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceSecurityProtocol [-EnableTlsVersion] &lt;String[]&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to change the enabled security protocol(s) on the appliance. Before modifying the security protocols, a compatibility report should be run using the Show-HPOVApplianceSecurityModeCompatibilityReport.
 
@@ -30,9 +30,7 @@ Not all devices that HPE OneView manages or monitors support these stronger cryp
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -102,11 +100,11 @@ Set the appliance to only enable TLSv1.2. After confirmation prompt, appliance w
 <p>
 Change the appliance current security protocols. 
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceSecurityProtocol [-EnableTlsVersion] &lt;String[]&gt;[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceSecurityProtocol [-EnableTlsVersion] &lt;String[]&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to change the enabled security protocol(s) on the appliance. Before modifying the security protocols, a compatibility report should be run using the Show-HPOVApplianceSecurityModeCompatibilityReport.
 
@@ -194,11 +192,11 @@ Set the appliance to only enable TLSv1.2. After confirmation prompt, appliance w
 <p>
 Change the appliance current security protocols. 
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceSecurityProtocol [-EnableTlsVersion] &lt;String[]&gt;[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceSecurityProtocol [-EnableTlsVersion] &lt;String[]&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to change the enabled security protocol(s) on the appliance. Before modifying the security protocols, a compatibility report should be run using the Show-HPOVApplianceSecurityModeCompatibilityReport.
 

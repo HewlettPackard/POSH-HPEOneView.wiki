@@ -10,11 +10,11 @@
 <p>
 Define the Remote Support Default Site.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSupportDefaultSite [-AddressLine1] &lt;String&gt; [-City] &lt;String&gt; [-State] &lt;String&gt; [-Country] &lt;String&gt; [-TimeZone] &lt;String&gt; [-AddressLine2] &lt;String&gt;[ [-PostalCode] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupportDefaultSite [-AddressLine1] &lt;String&gt; [-City] &lt;String&gt; [-State] &lt;String&gt; [-Country] &lt;String&gt; [-TimeZone] &lt;String&gt; [-AddressLine2] &lt;String&gt; [[-PostalCode] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to set the default data center site used for Remote Support.  All resources defined will use this data center site.
 
@@ -34,9 +34,7 @@ Primary Address line 2.
 <table><tbody><tr><td>Aliases</td><td>a2</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -114,11 +112,11 @@ Get the configured Remote Support default site.
 <p>
 Define the Remote Support Default Site.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSupportDefaultSite [-AddressLine1] &lt;String&gt; [-City] &lt;String&gt; [-State] &lt;String&gt; [-Country] &lt;String&gt; [-TimeZone] &lt;String&gt; [-AddressLine2] &lt;String&gt;[ [-PostalCode] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupportDefaultSite [-AddressLine1] &lt;String&gt; [-City] &lt;String&gt; [-State] &lt;String&gt; [-Country] &lt;String&gt; [-TimeZone] &lt;String&gt; [-AddressLine2] &lt;String&gt; [[-PostalCode] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to set the default data center site used for Remote Support.  All resources defined will use this data center site.
 
@@ -218,11 +216,11 @@ Get the configured Remote Support default site.
 <p>
 Define the Remote Support Default Site.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSupportDefaultSite [-AddressLine1] &lt;String&gt; [-City] &lt;String&gt; [-State] &lt;String&gt; [-Country] &lt;String&gt; [-TimeZone] &lt;String&gt; [-AddressLine2] &lt;String&gt;[ [-PostalCode] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupportDefaultSite [-AddressLine1] &lt;String&gt; [-City] &lt;String&gt; [-State] &lt;String&gt; [-Country] &lt;String&gt; [-TimeZone] &lt;String&gt; [-AddressLine2] &lt;String&gt; [[-PostalCode] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to set the default data center site used for Remote Support.  All resources defined will use this data center site.
 

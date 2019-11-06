@@ -10,11 +10,11 @@
 <p>
 Get appliance available security modes.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceAvailableSecurityMode[ [-ModeName] &lt;String[]&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceAvailableSecurityMode [[-ModeName] &lt;String[]&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to get the appliances available security modes and the current mode. Security Modes adjust the allowed security protocols (TLS) and their associated cyphers.
 
@@ -22,9 +22,7 @@ Use this Cmdlet to get the appliances available security modes and the current m
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -92,11 +90,11 @@ Return the CNSA available security mode on the appliance.
 <p>
 Get appliance available security modes.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceAvailableSecurityMode[ [-ModeName] &lt;String[]&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceAvailableSecurityMode [[-ModeName] &lt;String[]&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to get the appliances available security modes and the current mode. Security Modes adjust the allowed security protocols (TLS) and their associated cyphers.
 
@@ -174,11 +172,11 @@ Return the CNSA available security mode on the appliance.
 <p>
 Get appliance available security modes.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceAvailableSecurityMode[ [-ModeName] &lt;String[]&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceAvailableSecurityMode [[-ModeName] &lt;String[]&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to get the appliances available security modes and the current mode. Security Modes adjust the allowed security protocols (TLS) and their associated cyphers.
 

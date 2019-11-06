@@ -10,11 +10,11 @@
 <p>
 Change appliance connection active permissions.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Push-HPOVAppliancePermission [-SetActivePermissions] &lt;Object&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Push-HPOVAppliancePermission [-SetActivePermissions] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Upon successful login, the caller can change their active permissions, and operate in a less priviledge mode at anytime.  The Push-HPOVAppliancePermission Cmdlet will accept a single or collection of [HPOneView.Appliance.ConnectionPermission] objects.  A new SessionID token will be stored within the ApplianceConnection, and the ConnectionPermissions within the ActivePermissions property that were not provided will have their State set to "false".
 
@@ -22,9 +22,7 @@ Upon successful login, the caller can change their active permissions, and opera
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -102,11 +100,11 @@ Change active permissions by filtering for a specific Scope.
 <p>
 Change appliance connection active permissions.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Push-HPOVAppliancePermission [-SetActivePermissions] &lt;Object&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Push-HPOVAppliancePermission [-SetActivePermissions] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Upon successful login, the caller can change their active permissions, and operate in a less priviledge mode at anytime.  The Push-HPOVAppliancePermission Cmdlet will accept a single or collection of [HPOneView.Appliance.ConnectionPermission] objects.  A new SessionID token will be stored within the ApplianceConnection, and the ConnectionPermissions within the ActivePermissions property that were not provided will have their State set to "false".
 
@@ -194,11 +192,11 @@ Change active permissions by filtering for a specific Scope.
 <p>
 Change appliance connection active permissions.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Push-HPOVAppliancePermission [-SetActivePermissions] &lt;Object&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Push-HPOVAppliancePermission [-SetActivePermissions] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Upon successful login, the caller can change their active permissions, and operate in a less priviledge mode at anytime.  The Push-HPOVAppliancePermission Cmdlet will accept a single or collection of [HPOneView.Appliance.ConnectionPermission] objects.  A new SessionID token will be stored within the ApplianceConnection, and the ConnectionPermissions within the ActivePermissions property that were not provided will have their State set to "false".
 

@@ -10,11 +10,11 @@
 <p>
 Create a Logical Enclosure.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVLogicalEnclosure [-Name] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureGroup] &lt;Object&gt; [-FirmwareBaseline] &lt;String&gt; [-ForceFirmwareBaseline] &lt;Boolean&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLogicalEnclosure [-Name] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureGroup] &lt;Object&gt; [-FirmwareBaseline] &lt;String&gt; [-ForceFirmwareBaseline] &lt;Boolean&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A logical enclosure represents a logical view of a single enclosure with an enclosure group serving as a template. If the intended configuration in the logical enclosure does not match the actual configuration on the enclosures, the logical enclosure becomes inconsistent. Use the Logical Enclosures screen to manage firmware, configuration scripts, create a support dump, and to apply updates made from the Enclosure Groups screen to the enclosures in the logical enclosure.
 
@@ -26,8 +26,6 @@ Use this Cmdlet to define a new Logical Enclosure that will include multiple Syn
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -121,11 +119,11 @@ Create a new Logical Enclosure, "My Synergy LE 1", using the specified Enclosure
 <p>
 Create a Logical Enclosure.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVLogicalEnclosure [-Name] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureGroup] &lt;Object&gt; [-FirmwareBaseline] &lt;String&gt; [-ForceFirmwareBaseline] &lt;Boolean&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLogicalEnclosure [-Name] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureGroup] &lt;Object&gt; [-FirmwareBaseline] &lt;String&gt; [-ForceFirmwareBaseline] &lt;Boolean&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A logical enclosure represents a logical view of a single enclosure with an enclosure group serving as a template. If the intended configuration in the logical enclosure does not match the actual configuration on the enclosures, the logical enclosure becomes inconsistent. Use the Logical Enclosures screen to manage firmware, configuration scripts, create a support dump, and to apply updates made from the Enclosure Groups screen to the enclosures in the logical enclosure.
 
@@ -232,11 +230,11 @@ Create a new Logical Enclosure, "My Synergy LE 1", using the specified Enclosure
 <p>
 Create a Logical Enclosure.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVLogicalEnclosure [-Name] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureGroup] &lt;Object&gt; [-FirmwareBaseline] &lt;String&gt; [-ForceFirmwareBaseline] &lt;Boolean&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLogicalEnclosure [-Name] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureGroup] &lt;Object&gt; [-FirmwareBaseline] &lt;String&gt; [-ForceFirmwareBaseline] &lt;Boolean&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A logical enclosure represents a logical view of a single enclosure with an enclosure group serving as a template. If the intended configuration in the logical enclosure does not match the actual configuration on the enclosures, the logical enclosure becomes inconsistent. Use the Logical Enclosures screen to manage firmware, configuration scripts, create a support dump, and to apply updates made from the Enclosure Groups screen to the enclosures in the logical enclosure.
 

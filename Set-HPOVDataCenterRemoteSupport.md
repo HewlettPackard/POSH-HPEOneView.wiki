@@ -10,11 +10,11 @@
 <p>
 Modify an existing Datacenter Remote Support setting.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVDataCenterRemoteSupport [-InputObject] &lt;Object&gt;[ [-PrimaryContact] &lt;Object&gt;][ [-SecondaryContact] &lt;Object&gt;][ [-Address1] &lt;String&gt;][ [-Address2] &lt;String&gt;][ [-City] &lt;String&gt;][ [-State] &lt;String&gt;] [-PostCode] &lt;String&gt;[ [-Country] &lt;String&gt;][ [-TimeZone] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVDataCenterRemoteSupport [-InputObject] &lt;Object&gt; [[-PrimaryContact] &lt;Object&gt;] [[-SecondaryContact] &lt;Object&gt;] [[-Address1] &lt;String&gt;] [[-Address2] &lt;String&gt;] [[-City] &lt;String&gt;] [[-State] &lt;String&gt;] [-PostCode] &lt;String&gt; [[-Country] &lt;String&gt;] [[-TimeZone] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A data center represents a physically contiguous area in which racks containing IT equipment are located.
 For example, you have IT equipment in two rooms or on separate floors. You could create a data center for each of these areas.
@@ -37,9 +37,7 @@ Optional address line.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -135,11 +133,11 @@ Modify "LA DC 12" datacenter with new Primary Contact.
 <p>
 Modify an existing Datacenter Remote Support setting.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVDataCenterRemoteSupport [-InputObject] &lt;Object&gt;[ [-PrimaryContact] &lt;Object&gt;][ [-SecondaryContact] &lt;Object&gt;][ [-Address1] &lt;String&gt;][ [-Address2] &lt;String&gt;][ [-City] &lt;String&gt;][ [-State] &lt;String&gt;] [-PostCode] &lt;String&gt;[ [-Country] &lt;String&gt;][ [-TimeZone] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVDataCenterRemoteSupport [-InputObject] &lt;Object&gt; [[-PrimaryContact] &lt;Object&gt;] [[-SecondaryContact] &lt;Object&gt;] [[-Address1] &lt;String&gt;] [[-Address2] &lt;String&gt;] [[-City] &lt;String&gt;] [[-State] &lt;String&gt;] [-PostCode] &lt;String&gt; [[-Country] &lt;String&gt;] [[-TimeZone] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A data center represents a physically contiguous area in which racks containing IT equipment are located.
 For example, you have IT equipment in two rooms or on separate floors. You could create a data center for each of these areas.
@@ -260,11 +258,11 @@ Modify "LA DC 12" datacenter with new Primary Contact.
 <p>
 Modify an existing Datacenter Remote Support setting.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVDataCenterRemoteSupport [-InputObject] &lt;Object&gt;[ [-PrimaryContact] &lt;Object&gt;][ [-SecondaryContact] &lt;Object&gt;][ [-Address1] &lt;String&gt;][ [-Address2] &lt;String&gt;][ [-City] &lt;String&gt;][ [-State] &lt;String&gt;] [-PostCode] &lt;String&gt;[ [-Country] &lt;String&gt;][ [-TimeZone] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVDataCenterRemoteSupport [-InputObject] &lt;Object&gt; [[-PrimaryContact] &lt;Object&gt;] [[-SecondaryContact] &lt;Object&gt;] [[-Address1] &lt;String&gt;] [[-Address2] &lt;String&gt;] [[-City] &lt;String&gt;] [[-State] &lt;String&gt;] [-PostCode] &lt;String&gt; [[-Country] &lt;String&gt;] [[-TimeZone] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A data center represents a physically contiguous area in which racks containing IT equipment are located.
 For example, you have IT equipment in two rooms or on separate floors. You could create a data center for each of these areas.

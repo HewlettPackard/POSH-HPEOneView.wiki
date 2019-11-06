@@ -10,11 +10,11 @@
 <p>
 Generate or show security mode compatability report. 
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVApplianceSecurityModeCompatibilityReport [-TargetSecurityMode] &lt;HPOneView.Appliance.SecurityMode&gt;[ [-UpdateReport] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVApplianceSecurityModeCompatibilityReport [-TargetSecurityMode] &lt;HPOneView.Appliance.SecurityMode&gt; [[-UpdateReport] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 When you are considering switching the cryptography mode for your appliance, Hewlett Packard Enterprise recommends that you run the compatibility report to check for compatibility issues for a chosen cryptography mode. Compatibility reports contain information about the behavior of devices and external servers managed or configured by HPE OneView. The report lists the various resources (storage devices, network devices, servers, enclosures) managed by HPE OneView that are not compatible with the chosen cryptography mode. You can use the compatibility reports to:
 
@@ -30,9 +30,7 @@ When you are considering switching the cryptography mode for your appliance, Hew
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -93,11 +91,11 @@ Generate a compatibility report for changing the appliance mode to CNSA.
 <p>
 Generate or show security mode compatability report. 
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVApplianceSecurityModeCompatibilityReport [-TargetSecurityMode] &lt;HPOneView.Appliance.SecurityMode&gt;[ [-UpdateReport] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVApplianceSecurityModeCompatibilityReport [-TargetSecurityMode] &lt;HPOneView.Appliance.SecurityMode&gt; [[-UpdateReport] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 When you are considering switching the cryptography mode for your appliance, Hewlett Packard Enterprise recommends that you run the compatibility report to check for compatibility issues for a chosen cryptography mode. Compatibility reports contain information about the behavior of devices and external servers managed or configured by HPE OneView. The report lists the various resources (storage devices, network devices, servers, enclosures) managed by HPE OneView that are not compatible with the chosen cryptography mode. You can use the compatibility reports to:
 
@@ -176,11 +174,11 @@ Generate a compatibility report for changing the appliance mode to CNSA.
 <p>
 Generate or show security mode compatability report. 
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVApplianceSecurityModeCompatibilityReport [-TargetSecurityMode] &lt;HPOneView.Appliance.SecurityMode&gt;[ [-UpdateReport] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVApplianceSecurityModeCompatibilityReport [-TargetSecurityMode] &lt;HPOneView.Appliance.SecurityMode&gt; [[-UpdateReport] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 When you are considering switching the cryptography mode for your appliance, Hewlett Packard Enterprise recommends that you run the compatibility report to check for compatibility issues for a chosen cryptography mode. Compatibility reports contain information about the behavior of devices and external servers managed or configured by HPE OneView. The report lists the various resources (storage devices, network devices, servers, enclosures) managed by HPE OneView that are not compatible with the chosen cryptography mode. You can use the compatibility reports to:
 

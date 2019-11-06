@@ -10,11 +10,11 @@
 <p>
 Display appliance health.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVHealthStatus[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVHealthStatus [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Display the HPE OneView appliance health status.  This includes CPU, Memory and Disk Space.
 
@@ -22,9 +22,7 @@ Display the HPE OneView appliance health status.  This includes CPU, Memory and 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -75,11 +73,11 @@ Get the HPE OneView appliance health.
 <p>
 Display appliance health.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVHealthStatus[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVHealthStatus [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Display the HPE OneView appliance health status.  This includes CPU, Memory and Disk Space.
 
@@ -140,11 +138,11 @@ Get the HPE OneView appliance health.
 <p>
 Display appliance health.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVHealthStatus[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVHealthStatus [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Display the HPE OneView appliance health status.  This includes CPU, Memory and Disk Space.
 

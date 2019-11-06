@@ -10,11 +10,11 @@
 <p>
 Validate IP Connectivity to resources.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Ping-HPOVAddress [-Address] &lt;String&gt; [-Packets] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Ping-HPOVAddress [-Address] &lt;String&gt; [-Packets] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This CMDLET provides the administrator the capability to PING (ICMP "echo request") to a resource the appliance is or is not managing, to help validate L2 and/or L3 connectivity from the appliance.
 
@@ -27,9 +27,7 @@ The IP or FQDN Address of the target device.  If using FQDN, please make sure va
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -106,11 +104,11 @@ PING host.domain.com (192.168.1.100) 56(84) bytes of data.
 <p>
 Validate IP Connectivity to resources.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Ping-HPOVAddress [-Address] &lt;String&gt; [-Packets] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Ping-HPOVAddress [-Address] &lt;String&gt; [-Packets] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This CMDLET provides the administrator the capability to PING (ICMP "echo request") to a resource the appliance is or is not managing, to help validate L2 and/or L3 connectivity from the appliance.
 
@@ -202,11 +200,11 @@ PING host.domain.com (192.168.1.100) 56(84) bytes of data.
 <p>
 Validate IP Connectivity to resources.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Ping-HPOVAddress [-Address] &lt;String&gt; [-Packets] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Ping-HPOVAddress [-Address] &lt;String&gt; [-Packets] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This CMDLET provides the administrator the capability to PING (ICMP "echo request") to a resource the appliance is or is not managing, to help validate L2 and/or L3 connectivity from the appliance.
 

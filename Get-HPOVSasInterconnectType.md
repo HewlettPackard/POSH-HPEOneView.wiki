@@ -10,12 +10,12 @@
 <p>
 Retrieve SAS Interconnect Type resource(s).
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVSasInterconnectType [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVSasInterconnectType [-PartNumber] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieves a list of all Interconnect Types or just specific ones via a query if the name or partnumber parameters are provided.
 
@@ -23,9 +23,7 @@ Retrieves a list of all Interconnect Types or just specific ones via a query if 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -104,12 +102,12 @@ Returns just the "Synergy 12Gb SAS Connection Module" SAS Interconnect Type obje
 <p>
 Retrieve SAS Interconnect Type resource(s).
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVSasInterconnectType [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVSasInterconnectType [-PartNumber] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieves a list of all Interconnect Types or just specific ones via a query if the name or partnumber parameters are provided.
 
@@ -198,12 +196,12 @@ Returns just the "Synergy 12Gb SAS Connection Module" SAS Interconnect Type obje
 <p>
 Retrieve SAS Interconnect Type resource(s).
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVSasInterconnectType [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVSasInterconnectType [-PartNumber] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieves a list of all Interconnect Types or just specific ones via a query if the name or partnumber parameters are provided.
 

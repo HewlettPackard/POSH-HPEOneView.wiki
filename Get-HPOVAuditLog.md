@@ -10,12 +10,12 @@
 <p>
 Get appliance audit log entries.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVAuditLog [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVAuditLog[ [-Count] &lt;Int&gt;][ [-TimeSpan] &lt;Timespan&gt;][ [-Start] &lt;DateTime&gt;][ [-End] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVAuditLog [[-Count] &lt;Int&gt;] [[-TimeSpan] &lt;Timespan&gt;] [[-Start] &lt;DateTime&gt;] [[-End] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Using this CMDLET will retrive the appliance Audit Log enteries and display them to the console.
 
@@ -23,9 +23,7 @@ Using this CMDLET will retrive the appliance Audit Log enteries and display them
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -134,12 +132,12 @@ Return the audit logs from the appliance from 5 days ago from today.
 <p>
 Get appliance audit log entries.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVAuditLog [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVAuditLog[ [-Count] &lt;Int&gt;][ [-TimeSpan] &lt;Timespan&gt;][ [-Start] &lt;DateTime&gt;][ [-End] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVAuditLog [[-Count] &lt;Int&gt;] [[-TimeSpan] &lt;Timespan&gt;] [[-Start] &lt;DateTime&gt;] [[-End] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Using this CMDLET will retrive the appliance Audit Log enteries and display them to the console.
 
@@ -258,12 +256,12 @@ Return the audit logs from the appliance from 5 days ago from today.
 <p>
 Get appliance audit log entries.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVAuditLog [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVAuditLog[ [-Count] &lt;Int&gt;][ [-TimeSpan] &lt;Timespan&gt;][ [-Start] &lt;DateTime&gt;][ [-End] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVAuditLog [[-Count] &lt;Int&gt;] [[-TimeSpan] &lt;Timespan&gt;] [[-Start] &lt;DateTime&gt;] [[-End] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Using this CMDLET will retrive the appliance Audit Log enteries and display them to the console.
 

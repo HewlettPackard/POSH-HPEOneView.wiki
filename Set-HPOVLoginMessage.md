@@ -10,12 +10,12 @@
 <p>
 Set appliancce Login Message.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVLoginMessage [-Message] &lt;String&gt; [-Acknowledgment] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVLoginMessage [-Acknowledgment] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Configure the Login Message for the connected appliance(s).  You can also set the Acknowledgement to be required.
 
@@ -28,9 +28,7 @@ Set to True if the login message should be acknowledged before authentication co
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -105,12 +103,12 @@ Set the Login Message from the specified appliance connection.
 <p>
 Set appliancce Login Message.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVLoginMessage [-Message] &lt;String&gt; [-Acknowledgment] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVLoginMessage [-Acknowledgment] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Configure the Login Message for the connected appliance(s).  You can also set the Acknowledgement to be required.
 
@@ -200,11 +198,11 @@ Set the Login Message from the specified appliance connection.
 <p>
 Set appliancce Login Message.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVLoginMessage [-Message] &lt;String&gt; [-Acknowledgment] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Configure the Login Message for the connected appliance(s).  You can also set the Acknowledgement to be required.
 

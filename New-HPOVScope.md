@@ -10,11 +10,11 @@
 <p>
 Create new Scope.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVScope [-Name] &lt;String&gt;[ [-Description] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVScope [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A scope is a grouping of resources that can be used to restrict the range of an operation or action. For example, you can create scopes based on:
 
@@ -48,9 +48,7 @@ Minimum required privileges: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -125,11 +123,11 @@ Create a "MyFinanceScope" with a descrition for all appliance connections.
 <p>
 Create new Scope.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVScope [-Name] &lt;String&gt;[ [-Description] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVScope [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A scope is a grouping of resources that can be used to restrict the range of an operation or action. For example, you can create scopes based on:
 
@@ -240,11 +238,11 @@ Create a "MyFinanceScope" with a descrition for all appliance connections.
 <p>
 Create new Scope.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVScope [-Name] &lt;String&gt;[ [-Description] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVScope [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A scope is a grouping of resources that can be used to restrict the range of an operation or action. For example, you can create scopes based on:
 

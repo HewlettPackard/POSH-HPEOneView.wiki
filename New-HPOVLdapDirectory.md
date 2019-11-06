@@ -10,12 +10,12 @@
 <p>
 Add a new Directory for Authentication
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt;[ [-AD] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-Credential] &lt;PSCredential&gt;][ [-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt;[ [-OpenLDAP] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt;[ [-UserNamingAttribute] &lt;string&gt;] [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-Credential] &lt;PSCredential&gt;][ [-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [[-AD] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [[-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [[-OpenLDAP] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt; [[-UserNamingAttribute] &lt;string&gt;] [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [[-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will create a new Directory for appliance authentication.  HPE OneView currently supports either Active Directory or LDAP (e.g. OpenLDAP) for user authentication.  The New-HPOVLdapServer cmdlet is used to assist defining directory servers address, public SSL certificate and LDAP over SSL TCP port.
 
@@ -28,17 +28,13 @@ Using Active Directory, which sets the authProtocol to AD and userNameField to C
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -BaseDN &lt;String&gt;<p>
-Aliases [-Root, -RootDN]
-
 Directory Base DN (E.g. dc=domian,dc=local)
 
 <table><tbody><tr><td>Aliases</td><td>root, rootdn</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -54,8 +50,6 @@ Directory name to add.  Does not need to match LDAP/AD Directory Name, but shoul
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -OpenLDAP &lt;SwitchParameter&gt;<p>
-Aliases [-LDAP]
-
 Using LDAP (i.e. OpenLDAP), which sets the authProtocol to LDAP and userNameField to UID
 
 <table><tbody><tr><td>Aliases</td><td>LDAP</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -67,7 +61,6 @@ E.g. ou=admins,ou=contoso
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Password &lt;SecureString&gt;<p>
-Aliases [-p, -pass]
 Directory Username password.
 
 <table><tbody><tr><td>Aliases</td><td>p, pass</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -93,7 +86,6 @@ Default Value: CN
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>CN</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Username &lt;String&gt;<p>
-Aliases [-u, -user]
 Directory Username to authenticate with.
 
 <table><tbody><tr><td>Aliases</td><td>u, user</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -161,12 +153,12 @@ Add a new Active Directory authentication directory, using SRV domain name, and 
 <p>
 Add a new Directory for Authentication
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt;[ [-AD] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-Credential] &lt;PSCredential&gt;][ [-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt;[ [-OpenLDAP] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt;[ [-UserNamingAttribute] &lt;string&gt;] [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-Credential] &lt;PSCredential&gt;][ [-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [[-AD] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [[-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [[-OpenLDAP] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt; [[-UserNamingAttribute] &lt;string&gt;] [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [[-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will create a new Directory for appliance authentication.  HPE OneView currently supports either Active Directory or LDAP (e.g. OpenLDAP) for user authentication.  The New-HPOVLdapServer cmdlet is used to assist defining directory servers address, public SSL certificate and LDAP over SSL TCP port.
 
@@ -312,12 +304,12 @@ Add a new Active Directory authentication directory, using SRV domain name, and 
 <p>
 Add a new Directory for Authentication
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt;[ [-AD] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-Credential] &lt;PSCredential&gt;][ [-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt;[ [-OpenLDAP] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt;[ [-UserNamingAttribute] &lt;string&gt;] [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-Credential] &lt;PSCredential&gt;][ [-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [[-AD] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [[-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [[-OpenLDAP] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt; [[-UserNamingAttribute] &lt;string&gt;] [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [[-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will create a new Directory for appliance authentication.  HPE OneView currently supports either Active Directory or LDAP (e.g. OpenLDAP) for user authentication.  The New-HPOVLdapServer cmdlet is used to assist defining directory servers address, public SSL certificate and LDAP over SSL TCP port.
 

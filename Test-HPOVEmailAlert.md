@@ -10,11 +10,11 @@
 <p>
 Test appliance Email Alerting configuration.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt;[ [-Subject] &lt;String&gt;] [-Body] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt; [[-Subject] &lt;String&gt;] [-Body] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will generate a test email message. 
 
@@ -22,9 +22,7 @@ This cmdlet will generate a test email message.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -95,11 +93,11 @@ Generate a test email message to multiple recipients with a custom subject.
 <p>
 Test appliance Email Alerting configuration.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt;[ [-Subject] &lt;String&gt;] [-Body] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt; [[-Subject] &lt;String&gt;] [-Body] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will generate a test email message. 
 
@@ -180,11 +178,11 @@ Generate a test email message to multiple recipients with a custom subject.
 <p>
 Test appliance Email Alerting configuration.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt;[ [-Subject] &lt;String&gt;] [-Body] &lt;String&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt; [[-Subject] &lt;String&gt;] [-Body] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will generate a test email message. 
 

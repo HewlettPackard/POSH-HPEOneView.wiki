@@ -10,11 +10,11 @@
 <p>
 Retrieve Address Pool information.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVAddressPool [-Type] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will get the avilable and configured Address Pools, and their associated Ranges from the appliance.  Currently, the appliance supports the following Address Pools:
     
@@ -29,9 +29,7 @@ You can specify one, some or all of the Pool types.  A Range switch is provided 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -106,11 +104,11 @@ Get the vmac address pool.
 <p>
 Retrieve Address Pool information.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVAddressPool [-Type] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will get the avilable and configured Address Pools, and their associated Ranges from the appliance.  Currently, the appliance supports the following Address Pools:
     
@@ -202,11 +200,11 @@ Get the vmac address pool.
 <p>
 Retrieve Address Pool information.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVAddressPool [-Type] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will get the avilable and configured Address Pools, and their associated Ranges from the appliance.  Currently, the appliance supports the following Address Pools:
     

@@ -10,11 +10,11 @@
 <p>
 Get HPE Synergy Image Streamer deployment plan parameters.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVOSDeploymentPlanAttribute [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVOSDeploymentPlanAttribute [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE Synergy Image Streamer allows administrators to rapidly provision stateless operating systems along with bare metal provisioning.  An OS Deployment Plan dicates the characteristics of the OS, including vendor, version, boot disk size, and OS personalization parameters.  This Cmdlet will return OS Deployment Plan available and editable parameters.
 
@@ -22,9 +22,7 @@ HPE Synergy Image Streamer allows administrators to rapidly provision stateless 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -93,11 +91,11 @@ Get OS deployment plan attributes, and set DHCP for the two network connections.
 <p>
 Get HPE Synergy Image Streamer deployment plan parameters.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVOSDeploymentPlanAttribute [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVOSDeploymentPlanAttribute [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE Synergy Image Streamer allows administrators to rapidly provision stateless operating systems along with bare metal provisioning.  An OS Deployment Plan dicates the characteristics of the OS, including vendor, version, boot disk size, and OS personalization parameters.  This Cmdlet will return OS Deployment Plan available and editable parameters.
 
@@ -176,11 +174,11 @@ Get OS deployment plan attributes, and set DHCP for the two network connections.
 <p>
 Get HPE Synergy Image Streamer deployment plan parameters.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVOSDeploymentPlanAttribute [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVOSDeploymentPlanAttribute [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE Synergy Image Streamer allows administrators to rapidly provision stateless operating systems along with bare metal provisioning.  An OS Deployment Plan dicates the characteristics of the OS, including vendor, version, boot disk size, and OS personalization parameters.  This Cmdlet will return OS Deployment Plan available and editable parameters.
 

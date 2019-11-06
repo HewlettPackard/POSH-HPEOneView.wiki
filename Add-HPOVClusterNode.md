@@ -10,11 +10,11 @@
 <p>
 Add a new cluster member to an existing cluster.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVClusterNode [-ComputerName] &lt;string&gt;[ [-Credential] &lt;PSCredential&gt;][ [-Scope] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVClusterNode [-ComputerName] &lt;string&gt; [-Credential] &lt;PSCredential&gt; [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to add a new cluster member to an existing cluster.
 
@@ -22,9 +22,7 @@ Use this Cmdlet to add a new cluster member to an existing cluster.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -41,9 +39,9 @@ The computer name of the hypervisor host to add.
 <table><tbody><tr><td>Aliases</td><td>Name</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Credential &lt;PSCredential&gt;<p>
-Use this parameter if you want to provide a PSCredential object.
+Use this parameter to provide the hypervisor manager credentials.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Scope &lt;Object&gt;<p>
 Provide an HPOneView.Appliance.ScopeCollection resource object to initially associate with.  Resource can also be added to scope using the Add-HPOVResourceToScope Cmdlet.
@@ -90,11 +88,11 @@ Default example
 <p>
 Add a new cluster member to an existing cluster.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVClusterNode [-ComputerName] &lt;string&gt;[ [-Credential] &lt;PSCredential&gt;][ [-Scope] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVClusterNode [-ComputerName] &lt;string&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to add a new cluster member to an existing cluster.
 
@@ -170,11 +168,11 @@ Default example
 <p>
 Add a new cluster member to an existing cluster.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVClusterNode [-ComputerName] &lt;string&gt;[ [-Credential] &lt;PSCredential&gt;][ [-Scope] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVClusterNode [-ComputerName] &lt;string&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to add a new cluster member to an existing cluster.
 

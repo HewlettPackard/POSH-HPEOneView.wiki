@@ -10,13 +10,13 @@
 <p>
 Migrate Virtual Connect Manager to HPE OneView.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt;[ [-OAUserName] &lt;String&gt;][ [-OAPassword] &lt;String&gt;][ [-OACredential] &lt;PSCredential&gt;][ [-VCMUserName] &lt;String&gt;][ [-VCMPassword] &lt;String&gt;][ [-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt;[ [-OAUserName] &lt;String&gt;][ [-OAPassword] &lt;String&gt;][ [-OACredential] &lt;PSCredential&gt;][ [-VCMUserName] &lt;String&gt;][ [-VCMPassword] &lt;String&gt;][ [-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-VCEMUser] &lt;String&gt;][ [-VCEMPassword] &lt;String&gt;][ [-VCEMCredential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt;[ [-Report] &lt;SwitchParameter&gt;][ [-OAUserName] &lt;String&gt;][ [-OAPassword] &lt;String&gt;][ [-OACredential] &lt;PSCredential&gt;][ [-VCMUserName] &lt;String&gt;][ [-VCMPassword] &lt;String&gt;][ [-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-Path] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-VCEMUser] &lt;String&gt;] [[-VCEMPassword] &lt;String&gt;] [[-VCEMCredential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [[-Report] &lt;SwitchParameter&gt;] [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-Path] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This function is used to migrate an existing Virtual Connect Manager configuration to HPE OneView.  If an enclosure was added to an HPE OneView appliance as Monitor-Only, then you must first remove the enclosure from the appliance, and then use this cmdlet to migrate the enclosure.
     
@@ -34,8 +34,6 @@ Please read "Chapter 9 Planning for enclosure migration from VCM into HPE OneVie
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -53,13 +51,11 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
 <table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td></td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -EnclosureGroup &lt;Object&gt;<p>
-Aliases [-eg]
 OPTIONAL. The Name, URI or Object of an existing Enclosure Group.  If the Enclosure Group Name does not exist, a new resource with the String value provided will be created.  If omitted, a new Enclosure Group will be created based on the Serial Number of the Enclosure (Example: "EG_USE1234567A").
 
 <table><tbody><tr><td>Aliases</td><td>eg</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -LicensingIntent &lt;String&gt;<p>
-Aliases [-license, -l]
 REQUIRED. Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses to the servers in the enclosure being imported.
 
 Accepted values are
@@ -70,7 +66,6 @@ Accepted values are
 <table><tbody><tr><td>Aliases</td><td>license, l</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -LogicalInterconnectGroup &lt;Object&gt;<p>
-Aliases [-lig]
 OPTIONAL. The Name, URI or Object of an existing Logical Interconnect Group.  If the Logical Interconnect Group Name does not exist, a new resource with the String value provided will be created.  If omitted, a new Logical Interconnect Group will be created based on the Serial Number of the Enclosure (Example: "LIG_USE1234567A").
 
 <table><tbody><tr><td>Aliases</td><td>lig</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -81,19 +76,16 @@ PSCredential object containing the username and password details for the c-Class
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -OAIPAddress &lt;String&gt;<p>
-Aliases [-oaip]
 REQUIRED. IP address or FQDN of the Primary Onboard Administrator in the target enclosure.
 
 <table><tbody><tr><td>Aliases</td><td>oip</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -OAPassword &lt;String&gt;<p>
-Aliases [-op]
 Parameter is being deprecated. Please transition to using -OACredential. Password for the Administrator account of the target OA.
 
 <table><tbody><tr><td>Aliases</td><td>op</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -OAUserName &lt;String&gt;<p>
-Aliases [-ou]
 Parameter is being deprecated. Please transition to using -OACredential. Administrator account of the target OA.
 
 <table><tbody><tr><td>Aliases</td><td>ou</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -140,13 +132,11 @@ PSCredential object containing the username and password details for the c-Class
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -VCMPassword &lt;String&gt;<p>
-Aliases [-vp]
 Parameter is being deprecated. Please transition to using -VCMCredential. Password for the Administrator account of Virtual Connect Manager.
 
 <table><tbody><tr><td>Aliases</td><td>vp</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -VCMUserName &lt;String&gt;<p>
-Aliases [-vu]
 Parameter is being deprecated. Please transition to using -VCMCredential.
 Username for the administrator account for Virtual Connect Manager.
 
@@ -224,13 +214,13 @@ Perform a migration of a VCEM managed enclosure to HPE OneView.
 <p>
 Migrate Virtual Connect Manager to HPE OneView.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt;[ [-OAUserName] &lt;String&gt;][ [-OAPassword] &lt;String&gt;][ [-OACredential] &lt;PSCredential&gt;][ [-VCMUserName] &lt;String&gt;][ [-VCMPassword] &lt;String&gt;][ [-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt;[ [-OAUserName] &lt;String&gt;][ [-OAPassword] &lt;String&gt;][ [-OACredential] &lt;PSCredential&gt;][ [-VCMUserName] &lt;String&gt;][ [-VCMPassword] &lt;String&gt;][ [-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-VCEMUser] &lt;String&gt;][ [-VCEMPassword] &lt;String&gt;][ [-VCEMCredential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt;[ [-Report] &lt;SwitchParameter&gt;][ [-OAUserName] &lt;String&gt;][ [-OAPassword] &lt;String&gt;][ [-OACredential] &lt;PSCredential&gt;][ [-VCMUserName] &lt;String&gt;][ [-VCMPassword] &lt;String&gt;][ [-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-Path] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-VCEMUser] &lt;String&gt;] [[-VCEMPassword] &lt;String&gt;] [[-VCEMCredential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [[-Report] &lt;SwitchParameter&gt;] [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-Path] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This function is used to migrate an existing Virtual Connect Manager configuration to HPE OneView.  If an enclosure was added to an HPE OneView appliance as Monitor-Only, then you must first remove the enclosure from the appliance, and then use this cmdlet to migrate the enclosure.
     
@@ -438,13 +428,13 @@ Perform a migration of a VCEM managed enclosure to HPE OneView.
 <p>
 Migrate Virtual Connect Manager to HPE OneView.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt;[ [-OAUserName] &lt;String&gt;][ [-OAPassword] &lt;String&gt;][ [-OACredential] &lt;PSCredential&gt;][ [-VCMUserName] &lt;String&gt;][ [-VCMPassword] &lt;String&gt;][ [-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt;[ [-OAUserName] &lt;String&gt;][ [-OAPassword] &lt;String&gt;][ [-OACredential] &lt;PSCredential&gt;][ [-VCMUserName] &lt;String&gt;][ [-VCMPassword] &lt;String&gt;][ [-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-VCEMUser] &lt;String&gt;][ [-VCEMPassword] &lt;String&gt;][ [-VCEMCredential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt;[ [-Report] &lt;SwitchParameter&gt;][ [-OAUserName] &lt;String&gt;][ [-OAPassword] &lt;String&gt;][ [-OACredential] &lt;PSCredential&gt;][ [-VCMUserName] &lt;String&gt;][ [-VCMPassword] &lt;String&gt;][ [-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt;[ [-Path] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-VCEMUser] &lt;String&gt;] [[-VCEMPassword] &lt;String&gt;] [[-VCEMCredential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [[-Report] &lt;SwitchParameter&gt;] [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-Path] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This function is used to migrate an existing Virtual Connect Manager configuration to HPE OneView.  If an enclosure was added to an HPE OneView appliance as Monitor-Only, then you must first remove the enclosure from the appliance, and then use this cmdlet to migrate the enclosure.
     

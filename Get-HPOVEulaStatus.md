@@ -10,11 +10,11 @@
 <p>
 Retrieve EULA status.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVEulaStatus [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Determine if the EULA for the specified appliance needs to be accepted.  This is typically called during First Time Setup of the appliance.
 
@@ -87,11 +87,11 @@ COnnecto to an appliance, then get the EULA status from myappliance.domain.com
 <p>
 Retrieve EULA status.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVEulaStatus [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Determine if the EULA for the specified appliance needs to be accepted.  This is typically called during First Time Setup of the appliance.
 
@@ -164,11 +164,11 @@ COnnecto to an appliance, then get the EULA status from myappliance.domain.com
 <p>
 Retrieve EULA status.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVEulaStatus [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Determine if the EULA for the specified appliance needs to be accepted.  This is typically called during First Time Setup of the appliance.
 

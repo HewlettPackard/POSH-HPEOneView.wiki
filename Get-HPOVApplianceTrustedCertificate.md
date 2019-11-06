@@ -10,12 +10,12 @@
 <p>
 Get X.509 SSL certificates from the appliace trusted store.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceTrustedCertificate[ [-Name] &lt;String&gt;][ [-CertificateAuthoritiesOnly] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVApplianceTrustedCertificate[ [-InputObject] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceTrustedCertificate [[-Name] &lt;String&gt;] [[-CertificateAuthoritiesOnly] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVApplianceTrustedCertificate [[-InputObject] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will allow the Infrastructure Administrator to retrieve X.509 compliant SSL certificates on the appliance within its trusted store.
 
@@ -23,9 +23,7 @@ This Cmdlet will allow the Infrastructure Administrator to retrieve X.509 compli
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection objects or Name property values.
+Specify one or more [HPOneView.Appliance.Connection] objects or Name property values.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -109,12 +107,12 @@ Return the trusted certificate of the provided server hardware resource in the a
 <p>
 Get X.509 SSL certificates from the appliace trusted store.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceTrustedCertificate[ [-Name] &lt;String&gt;][ [-CertificateAuthoritiesOnly] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVApplianceTrustedCertificate[ [-InputObject] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceTrustedCertificate [[-Name] &lt;String&gt;] [[-CertificateAuthoritiesOnly] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVApplianceTrustedCertificate [[-InputObject] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will allow the Infrastructure Administrator to retrieve X.509 compliant SSL certificates on the appliance within its trusted store.
 
@@ -208,12 +206,12 @@ Return the trusted certificate of the provided server hardware resource in the a
 <p>
 Get X.509 SSL certificates from the appliace trusted store.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceTrustedCertificate[ [-Name] &lt;String&gt;][ [-CertificateAuthoritiesOnly] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVApplianceTrustedCertificate[ [-InputObject] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceTrustedCertificate [[-Name] &lt;String&gt;] [[-CertificateAuthoritiesOnly] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVApplianceTrustedCertificate [[-InputObject] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will allow the Infrastructure Administrator to retrieve X.509 compliant SSL certificates on the appliance within its trusted store.
 

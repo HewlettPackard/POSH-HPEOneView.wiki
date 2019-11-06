@@ -9,12 +9,12 @@
 <p>
 Modify remote Syslog audit log forwarding.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceAuditLogForwarding[ [-Enable] &lt;SwitchParameter&gt;] [-ComputerName] &lt;string[]&gt;[ [-Port] &lt;int&gt;][ [-RemoveComputerName] &lt;string[]&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVApplianceAuditLogForwarding [-Disable] &lt;SwitchParameter&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceAuditLogForwarding [[-Enable] &lt;SwitchParameter&gt;] [-ComputerName] &lt;string[]&gt; [[-Port] &lt;int&gt;] [[-RemoveComputerName] &lt;string[]&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVApplianceAuditLogForwarding [-Disable] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView can forward the internal audit log entries to a remote syslog server, in standard Syslog format.  This cmdlet will chnage the current status, remote Syslog destination and port to be configured on the appliance.
 
@@ -24,9 +24,7 @@ Required permissions: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -122,12 +120,12 @@ Disable remote Syslog audit log forwarding configuration.
 <p>
 Modify remote Syslog audit log forwarding.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceAuditLogForwarding[ [-Enable] &lt;SwitchParameter&gt;] [-ComputerName] &lt;string[]&gt;[ [-Port] &lt;int&gt;][ [-RemoveComputerName] &lt;string[]&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVApplianceAuditLogForwarding [-Disable] &lt;SwitchParameter&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceAuditLogForwarding [[-Enable] &lt;SwitchParameter&gt;] [-ComputerName] &lt;string[]&gt; [[-Port] &lt;int&gt;] [[-RemoveComputerName] &lt;string[]&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVApplianceAuditLogForwarding [-Disable] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView can forward the internal audit log entries to a remote syslog server, in standard Syslog format.  This cmdlet will chnage the current status, remote Syslog destination and port to be configured on the appliance.
 

@@ -10,11 +10,11 @@
 <p>
 (Reserved for future use) Retrieve appliance global settings.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVApplianceGlobalSetting [-name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 (Reserved for future use) Retrives the list of global settings or a specific global setting by name.
 
@@ -22,9 +22,7 @@
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectSessions}
 
@@ -81,11 +79,11 @@ Return appliance Global Settings and their values.
 <p>
 (Reserved for future use) Retrieve appliance global settings.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVApplianceGlobalSetting [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 (Reserved for future use) Retrives the list of global settings or a specific global setting by name.
 
@@ -152,11 +150,11 @@ Return appliance Global Settings and their values.
 <p>
 (Reserved for future use) Retrieve appliance global settings.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVApplianceGlobalSetting [-name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 (Reserved for future use) Retrives the list of global settings or a specific global setting by name.
 

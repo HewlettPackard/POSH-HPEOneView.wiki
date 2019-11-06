@@ -10,11 +10,11 @@
 <p>
 Generate firmware report
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVFirmwareReport [-InputObject] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Export] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVFirmwareReport [-InputObject] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-Export] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Generate firmware report
 
@@ -22,8 +22,6 @@ Generate firmware report
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -109,11 +107,11 @@ Display a firmware report of the "Production EG" resource, and components (serve
 <p>
 Generate firmware report
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVFirmwareReport [-InputObject] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Export] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVFirmwareReport [-InputObject] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-Export] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Generate firmware report
 
@@ -208,11 +206,11 @@ Display a firmware report of the "Production EG" resource, and components (serve
 <p>
 Generate firmware report
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVFirmwareReport [-InputObject] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt;[ [-Export] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVFirmwareReport [-InputObject] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-Export] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Generate firmware report
 

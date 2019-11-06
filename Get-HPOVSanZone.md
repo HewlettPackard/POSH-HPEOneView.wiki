@@ -10,11 +10,11 @@
 <p>
 View Managed SAN Zones.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVSanZone[ [-ManagedSan] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVSanZone [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will dispay the Managed SAN Zone details, which include Zone Name, state, status, Managed SAN and Alias members with their WWN(s).  By default, all SAN Zones will be returned.  You can filter the results based on Managed SAN resource.
 
@@ -22,9 +22,7 @@ This Cmdlet will dispay the Managed SAN Zone details, which include Zone Name, s
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -119,11 +117,11 @@ Get the Zone information from the specific Managed SAN, then display the associa
 <p>
 View Managed SAN Zones.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVSanZone[ [-ManagedSan] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVSanZone [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will dispay the Managed SAN Zone details, which include Zone Name, state, status, Managed SAN and Alias members with their WWN(s).  By default, all SAN Zones will be returned.  You can filter the results based on Managed SAN resource.
 
@@ -228,11 +226,11 @@ Get the Zone information from the specific Managed SAN, then display the associa
 <p>
 View Managed SAN Zones.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVSanZone[ [-ManagedSan] &lt;Object&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVSanZone [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will dispay the Managed SAN Zone details, which include Zone Name, state, status, Managed SAN and Alias members with their WWN(s).  By default, all SAN Zones will be returned.  You can filter the results based on Managed SAN resource.
 

@@ -10,11 +10,11 @@
 <p>
 Get the appliance current security mode.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceCurrentSecurityMode[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceCurrentSecurityMode [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Return the current security mode of the appliance.
 
@@ -22,9 +22,7 @@ Return the current security mode of the appliance.
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -76,11 +74,11 @@ Get the appliances current security mode.
 <p>
 Get the appliance current security mode.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceCurrentSecurityMode[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceCurrentSecurityMode [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Return the current security mode of the appliance.
 
@@ -142,11 +140,11 @@ Get the appliances current security mode.
 <p>
 Get the appliance current security mode.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceCurrentSecurityMode[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceCurrentSecurityMode [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Return the current security mode of the appliance.
 

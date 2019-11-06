@@ -10,11 +10,11 @@
 <p>
 List appliance backups.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVBackup[ [-Before] &lt;DateTime&gt;][ [-After] &lt;DateTime&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVBackup [[-Before] &lt;DateTime&gt;] [[-After] &lt;DateTime&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
 
@@ -31,9 +31,7 @@ Specify the DateTime object of when to locate backups created after.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -96,11 +94,11 @@ This command will return applinace backups that were created before 2017/01/01.
 <p>
 List appliance backups.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVBackup[ [-Before] &lt;DateTime&gt;][ [-After] &lt;DateTime&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVBackup [[-Before] &lt;DateTime&gt;] [[-After] &lt;DateTime&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
 
@@ -182,11 +180,11 @@ This command will return applinace backups that were created before 2017/01/01.
 <p>
 List appliance backups.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVBackup[ [-Before] &lt;DateTime&gt;][ [-After] &lt;DateTime&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVBackup [[-Before] &lt;DateTime&gt;] [[-After] &lt;DateTime&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
 

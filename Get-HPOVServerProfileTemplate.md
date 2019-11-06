@@ -10,13 +10,13 @@
 <p>
 Retrieve Server Profile Template resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServerProfileTemplate[ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfileTemplate[ [-Export] &lt;SwitchParameter&gt;][ [-Location] &lt;String&gt;][ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfileTemplate[ [-Detailed] &lt;SwitchParameter&gt;][ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerProfileTemplate [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfileTemplate [[-Export] &lt;SwitchParameter&gt;] [[-Location] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfileTemplate [[-Detailed] &lt;SwitchParameter&gt;] [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will obtain a collection of Server Profile Template resources, or a specific Server Profile Template with the specified name. It 
 returns all aspects of the Server Profile Template.
@@ -27,9 +27,7 @@ This will also provide the ability to export Server Profile Template objects to 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -41,7 +39,6 @@ Displays detailed information about the Server Profile Template in tabular forma
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Export &lt;SwitchParameter&gt;<p>
-Aliases [-x]
 Switch used to export Server Profile Template object to JSON encoded file.
 
 <table><tbody><tr><td>Aliases</td><td>x</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -52,7 +49,6 @@ Specify the label associated with resources.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Location &lt;String&gt;<p>
-Aliases [-save]
 Location where to save the Server Profile Template file.
 
 <table><tbody><tr><td>Aliases</td><td>save</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -172,13 +168,13 @@ Save Profile1 Server Profile  template object to its own backup file in C:\pro
 <p>
 Retrieve Server Profile Template resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServerProfileTemplate[ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfileTemplate[ [-Export] &lt;SwitchParameter&gt;][ [-Location] &lt;String&gt;][ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfileTemplate[ [-Detailed] &lt;SwitchParameter&gt;][ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerProfileTemplate [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfileTemplate [[-Export] &lt;SwitchParameter&gt;] [[-Location] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfileTemplate [[-Detailed] &lt;SwitchParameter&gt;] [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will obtain a collection of Server Profile Template resources, or a specific Server Profile Template with the specified name. It 
 returns all aspects of the Server Profile Template.
@@ -334,13 +330,13 @@ Save Profile1 Server Profile  template object to its own backup file in C:\pro
 <p>
 Retrieve Server Profile Template resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServerProfileTemplate[ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfileTemplate[ [-Export] &lt;SwitchParameter&gt;][ [-Location] &lt;String&gt;][ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfileTemplate[ [-Detailed] &lt;SwitchParameter&gt;][ [-Name] &lt;String&gt;][ [-ServerHardwareType] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerProfileTemplate [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfileTemplate [[-Export] &lt;SwitchParameter&gt;] [[-Location] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfileTemplate [[-Detailed] &lt;SwitchParameter&gt;] [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will obtain a collection of Server Profile Template resources, or a specific Server Profile Template with the specified name. It 
 returns all aspects of the Server Profile Template.

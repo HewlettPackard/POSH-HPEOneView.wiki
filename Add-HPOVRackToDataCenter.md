@@ -10,11 +10,11 @@
 <p>
 Add rack resource to DataCenter.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVRackToDataCenter [-InputObject] &lt;Object&gt; [-DataCenter] &lt;Object&gt;[ [-X] &lt;Int32&gt;][ [-Y] &lt;Int32&gt;][ [-Millimeters] &lt;SwitchParameter&gt;][ [-Rotate] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVRackToDataCenter [-InputObject] &lt;Object&gt; [-DataCenter] &lt;Object&gt; [[-X] &lt;Int32&gt;] [[-Y] &lt;Int32&gt;] [[-Millimeters] &lt;SwitchParameter&gt;] [[-Rotate] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Add a rack resource to a defined DataCenter object.
 
@@ -22,9 +22,7 @@ Add a rack resource to a defined DataCenter object.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -108,11 +106,11 @@ Add "MyRack" to "Houston_DC1" datacenter object, located at 10",12".
 <p>
 Add rack resource to DataCenter.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVRackToDataCenter [-InputObject] &lt;Object&gt; [-DataCenter] &lt;Object&gt;[ [-X] &lt;Int32&gt;][ [-Y] &lt;Int32&gt;][ [-Millimeters] &lt;SwitchParameter&gt;][ [-Rotate] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVRackToDataCenter [-InputObject] &lt;Object&gt; [-DataCenter] &lt;Object&gt; [[-X] &lt;Int32&gt;] [[-Y] &lt;Int32&gt;] [[-Millimeters] &lt;SwitchParameter&gt;] [[-Rotate] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Add a rack resource to a defined DataCenter object.
 
@@ -206,11 +204,11 @@ Add "MyRack" to "Houston_DC1" datacenter object, located at 10",12".
 <p>
 Add rack resource to DataCenter.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVRackToDataCenter [-InputObject] &lt;Object&gt; [-DataCenter] &lt;Object&gt;[ [-X] &lt;Int32&gt;][ [-Y] &lt;Int32&gt;][ [-Millimeters] &lt;SwitchParameter&gt;][ [-Rotate] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVRackToDataCenter [-InputObject] &lt;Object&gt; [-DataCenter] &lt;Object&gt; [[-X] &lt;Int32&gt;] [[-Y] &lt;Int32&gt;] [[-Millimeters] &lt;SwitchParameter&gt;] [[-Rotate] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Add a rack resource to a defined DataCenter object.
 

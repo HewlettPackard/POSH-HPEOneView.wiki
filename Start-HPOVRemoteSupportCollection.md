@@ -10,11 +10,11 @@
 <p>
 Begin Remote Support collection from endpoints.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Start-HPOVRemoteSupportCollection [-InputObject] &lt;Object&gt; [-Type] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Start-HPOVRemoteSupportCollection [-InputObject] &lt;Object&gt; [-Type] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to initiate colleciton of remote support data.  This will help send collection reports back to HPE that are in between the default scheduled task.
 
@@ -22,9 +22,7 @@ Use this Cmdlet to initiate colleciton of remote support data.  This will help s
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -102,11 +100,11 @@ Start the collection of basic server configuration immediately.
 <p>
 Begin Remote Support collection from endpoints.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Start-HPOVRemoteSupportCollection [-InputObject] &lt;Object&gt; [-Type] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Start-HPOVRemoteSupportCollection [-InputObject] &lt;Object&gt; [-Type] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to initiate colleciton of remote support data.  This will help send collection reports back to HPE that are in between the default scheduled task.
 
@@ -194,11 +192,11 @@ Start the collection of basic server configuration immediately.
 <p>
 Begin Remote Support collection from endpoints.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Start-HPOVRemoteSupportCollection [-InputObject] &lt;Object&gt; [-Type] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Start-HPOVRemoteSupportCollection [-InputObject] &lt;Object&gt; [-Type] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to initiate colleciton of remote support data.  This will help send collection reports back to HPE that are in between the default scheduled task.
 

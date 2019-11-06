@@ -10,11 +10,11 @@
 <p>
 Configure Authentication Directory default directory.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVLdapDefaultDirectory [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-DisableLocalLogin] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVLdapDefaultDirectory [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-DisableLocalLogin] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this cmdlet to set the default Authentication Directory on the appliance.  Use Get-HPOVLdapDirectory to pass in the directory to configure as the default.  Once the Default Directory is set, the CMDLET will configure a Registry Key (HKCU:\Software\Hewlett-Packard\HPOneView) called "AuthProvider#{ApplianceConnectionName}".  The Library will read this value upon load and use it as the default value for the -AuthDirectory parameter in Connect-HPOVMgmt.
 
@@ -22,9 +22,7 @@ Use this cmdlet to set the default Authentication Directory on the appliance.  U
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -99,11 +97,11 @@ Set "Domain1" as the default authentication directory for the appliance.  Then, 
 <p>
 Configure Authentication Directory default directory.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVLdapDefaultDirectory [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-DisableLocalLogin] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVLdapDefaultDirectory [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-DisableLocalLogin] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this cmdlet to set the default Authentication Directory on the appliance.  Use Get-HPOVLdapDirectory to pass in the directory to configure as the default.  Once the Default Directory is set, the CMDLET will configure a Registry Key (HKCU:\Software\Hewlett-Packard\HPOneView) called "AuthProvider#{ApplianceConnectionName}".  The Library will read this value upon load and use it as the default value for the -AuthDirectory parameter in Connect-HPOVMgmt.
 
@@ -188,11 +186,11 @@ Set "Domain1" as the default authentication directory for the appliance.  Then, 
 <p>
 Configure Authentication Directory default directory.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVLdapDefaultDirectory [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt;[ [-DisableLocalLogin] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVLdapDefaultDirectory [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-DisableLocalLogin] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this cmdlet to set the default Authentication Directory on the appliance.  Use Get-HPOVLdapDirectory to pass in the directory to configure as the default.  Once the Default Directory is set, the CMDLET will configure a Registry Key (HKCU:\Software\Hewlett-Packard\HPOneView) called "AuthProvider#{ApplianceConnectionName}".  The Library will read this value upon load and use it as the default value for the -AuthDirectory parameter in Connect-HPOVMgmt.
 

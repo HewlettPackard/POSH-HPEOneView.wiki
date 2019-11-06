@@ -10,11 +10,11 @@
 <p>
 Retrieve HPE Synergy OS Deployment Server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVOSDeploymentServer[ [-Name] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVOSDeploymentServer [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieve the created HPE Synergy OS Deployment Server.  An OS deployment server is a resource that enables you to deploy (install and configure) operating systems for use by servers. HPE OneView connects to an OS deployment server and configures it for deploying operating systems.
 HPE OneView manages the OS deployment server after it is configured and displays the list of attributes, management settings, the OS deployment plans, and the server profiles that reference the available OS deployment plans.
@@ -23,9 +23,7 @@ HPE OneView manages the OS deployment server after it is configured and displays
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -94,11 +92,11 @@ List all HPE Synergy OS Deployment servers.
 <p>
 Retrieve HPE Synergy OS Deployment Server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVOSDeploymentServer[ [-Name] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVOSDeploymentServer [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieve the created HPE Synergy OS Deployment Server.  An OS deployment server is a resource that enables you to deploy (install and configure) operating systems for use by servers. HPE OneView connects to an OS deployment server and configures it for deploying operating systems.
 HPE OneView manages the OS deployment server after it is configured and displays the list of attributes, management settings, the OS deployment plans, and the server profiles that reference the available OS deployment plans.
@@ -178,11 +176,11 @@ List all HPE Synergy OS Deployment servers.
 <p>
 Retrieve HPE Synergy OS Deployment Server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVOSDeploymentServer[ [-Name] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVOSDeploymentServer [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieve the created HPE Synergy OS Deployment Server.  An OS deployment server is a resource that enables you to deploy (install and configure) operating systems for use by servers. HPE OneView connects to an OS deployment server and configures it for deploying operating systems.
 HPE OneView manages the OS deployment server after it is configured and displays the list of attributes, management settings, the OS deployment plans, and the server profiles that reference the available OS deployment plans.

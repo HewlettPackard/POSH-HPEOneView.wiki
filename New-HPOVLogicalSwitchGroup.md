@@ -10,11 +10,11 @@
 <p>
 Create a new Logical Switch Group resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVLogicalSwitchGroup [-Name] &lt;String&gt;[ [-SwitchType] &lt;HPOneView.Networking.SwitchType&gt;][ [-NumberOfSwitches] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLogicalSwitchGroup [-Name] &lt;String&gt; [[-SwitchType] &lt;HPOneView.Networking.SwitchType&gt;] [[-NumberOfSwitches] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The logical switch group is a template for creating logical switches. Logical switches are an aggregation of up to two physical top-of-rack switches.
  Once constructed from a logical switch group, a logical switch continues to be associated with its logical switch group. Any change in consistency between the logical switch group and its associated logical switches is monitored and made visible on the associated logical switch screen in HPE OneView.
@@ -25,9 +25,7 @@ The logical switch group is a template for creating logical switches. Logical sw
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -105,11 +103,11 @@ Create a Logical Switch Group fro the "Cisco Nexus 5600" series, specifying 2 ex
 <p>
 Create a new Logical Switch Group resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVLogicalSwitchGroup [-Name] &lt;String&gt;[ [-SwitchType] &lt;HPOneView.Networking.SwitchType&gt;][ [-NumberOfSwitches] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLogicalSwitchGroup [-Name] &lt;String&gt; [[-SwitchType] &lt;HPOneView.Networking.SwitchType&gt;] [[-NumberOfSwitches] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The logical switch group is a template for creating logical switches. Logical switches are an aggregation of up to two physical top-of-rack switches.
  Once constructed from a logical switch group, a logical switch continues to be associated with its logical switch group. Any change in consistency between the logical switch group and its associated logical switches is monitored and made visible on the associated logical switch screen in HPE OneView.
@@ -200,11 +198,11 @@ Create a Logical Switch Group fro the "Cisco Nexus 5600" series, specifying 2 ex
 <p>
 Create a new Logical Switch Group resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVLogicalSwitchGroup [-Name] &lt;String&gt;[ [-SwitchType] &lt;SwitchParameter&gt;][ [-NumberOfSwitches] &lt;Int&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVLogicalSwitchGroup [-Name] &lt;String&gt; [[-SwitchType] &lt;SwitchParameter&gt;] [[-NumberOfSwitches] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The logical switch group is a template for creating logical switches. Logical switches are an aggregation of up to two physical top-of-rack switches.
  Once constructed from a logical switch group, a logical switch continues to be associated with its logical switch group. Any change in consistency between the logical switch group and its associated logical switches is monitored and made visible on the associated logical switch screen in HPE OneView.

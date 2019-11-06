@@ -10,11 +10,11 @@
 <p>
 Start default web browser opened to appliance dashboard.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Invoke-HPOVWebBrowser[ [-Resource] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Invoke-HPOVWebBrowser [[-Resource] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will open the default web browser to the specified appliance, logged in with the same credentials as the PowerShell library connection is authenticated with.  To open multiple browser windows to each appliance connection, use the global $ConnectedSessions variable to override the -ApplianceConnection parameter.
 
@@ -22,9 +22,7 @@ This Cmdlet will open the default web browser to the specified appliance, logged
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -97,11 +95,11 @@ Connect to the appliance, then launch default web browser to the appliance dashb
 <p>
 Start default web browser opened to appliance dashboard.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Invoke-HPOVWebBrowser[ [-Resource] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Invoke-HPOVWebBrowser [[-Resource] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will open the default web browser to the specified appliance, logged in with the same credentials as the PowerShell library connection is authenticated with.  To open multiple browser windows to each appliance connection, use the global $ConnectedSessions variable to override the -ApplianceConnection parameter.
 
@@ -184,11 +182,11 @@ Connect to the appliance, then launch default web browser to the appliance dashb
 <p>
 Start default web browser opened to appliance dashboard.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Invoke-HPOVWebBrowser[ [-Resource] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Invoke-HPOVWebBrowser [[-Resource] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will open the default web browser to the specified appliance, logged in with the same credentials as the PowerShell library connection is authenticated with.  To open multiple browser windows to each appliance connection, use the global $ConnectedSessions variable to override the -ApplianceConnection parameter.
 

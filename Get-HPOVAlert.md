@@ -10,11 +10,11 @@
 <p>
 List alerts logged.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVAlert[ [-InputObject] &lt;Object&gt;][ [-Severity] &lt;String&gt;][ [-HealthCategory] &lt;String&gt;][ [-AssignedToUser] &lt;String&gt;][ [-AlertState] &lt;String&gt;][ [-Count] &lt;String&gt;][ [-TimeSpan] &lt;Timespan&gt;][ [-Start] &lt;DateTime&gt;][ [-End] &lt;DateTime&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAlert [[-InputObject] &lt;Object&gt;] [[-Severity] &lt;String&gt;] [[-HealthCategory] &lt;String&gt;] [[-AssignedToUser] &lt;String&gt;] [[-AlertState] &lt;String&gt;] [[-Count] &lt;String&gt;] [[-TimeSpan] &lt;Timespan&gt;] [[-Start] &lt;DateTime&gt;] [[-End] &lt;DateTime&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain all the alerts for the specified resource and/or with the specified severity.
 
@@ -27,9 +27,7 @@ Alerts with given alert state will be returned.  State values include Active and
 <table><tbody><tr><td>Aliases</td><td>State</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -77,7 +75,6 @@ Alerts with given health category will be returned.  Allowed health category val
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Aliases [-resourceUri]
 Alerts for the specified resource will be returned.
 
 <table><tbody><tr><td>Aliases</td><td>resourceUri, Resource</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -209,11 +206,11 @@ Return all alerts Starting at 2016-12-01 to 2016-12-09.
 <p>
 List alerts logged.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVAlert[ [-InputObject] &lt;Object&gt;][ [-Severity] &lt;String&gt;][ [-HealthCategory] &lt;String&gt;][ [-AssignedToUser] &lt;String&gt;][ [-AlertState] &lt;String&gt;][ [-Count] &lt;String&gt;][ [-TimeSpan] &lt;Timespan&gt;][ [-Start] &lt;DateTime&gt;][ [-End] &lt;DateTime&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAlert [[-InputObject] &lt;Object&gt;] [[-Severity] &lt;String&gt;] [[-HealthCategory] &lt;String&gt;] [[-AssignedToUser] &lt;String&gt;] [[-AlertState] &lt;String&gt;] [[-Count] &lt;String&gt;] [[-TimeSpan] &lt;Timespan&gt;] [[-Start] &lt;DateTime&gt;] [[-End] &lt;DateTime&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain all the alerts for the specified resource and/or with the specified severity.
 
@@ -408,11 +405,11 @@ Return all alerts Starting at 2016-12-01 to 2016-12-09.
 <p>
 List alerts logged.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVAlert[ [-InputObject] &lt;Object&gt;][ [-Severity] &lt;String&gt;][ [-HealthCategory] &lt;String&gt;][ [-AssignedToUser] &lt;String&gt;][ [-AlertState] &lt;String&gt;][ [-Count] &lt;String&gt;][ [-TimeSpan] &lt;Timespan&gt;][ [-Start] &lt;DateTime&gt;][ [-End] &lt;DateTime&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAlert [[-InputObject] &lt;Object&gt;] [[-Severity] &lt;String&gt;] [[-HealthCategory] &lt;String&gt;] [[-AssignedToUser] &lt;String&gt;] [[-AlertState] &lt;String&gt;] [[-Count] &lt;String&gt;] [[-TimeSpan] &lt;Timespan&gt;] [[-Start] &lt;DateTime&gt;] [[-End] &lt;DateTime&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain all the alerts for the specified resource and/or with the specified severity.
 

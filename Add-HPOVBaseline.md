@@ -10,11 +10,11 @@
 <p>
 Upload new SPP Baseline or hotfix to appliance firmware repository.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVBaseline [-File] &lt;String&gt;[ [-CompSigFile] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVBaseline [-File] &lt;String&gt; [[-CompSigFile] &lt;String&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet provides the ability to upload a new SPP Baseline into the appliance.  It will return after the upload has completed but before the SPP file has been imported into the firmware repository.
 
@@ -24,9 +24,7 @@ After upload the baseline ISO, any . (period character) within the filename will
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -43,8 +41,6 @@ When adding a Gen10 hotfix component, the associated compsig file is required to
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -File &lt;String&gt;<p>
-Aliases [-sppFile]
-
 The full path and file name of the SPP file.  The function returns an error if the file path cannot be validated.
 
 <table><tbody><tr><td>Aliases</td><td>sppFile</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -117,11 +113,11 @@ Upload the specified Gen10 hotfix and its associated compsig file to all connect
 <p>
 Upload new SPP Baseline or hotfix to appliance firmware repository.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVBaseline [-File] &lt;String&gt;[ [-CompSigFile] &lt;String&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVBaseline [-File] &lt;String&gt; [[-CompSigFile] &lt;String&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet provides the ability to upload a new SPP Baseline into the appliance.  It will return after the upload has completed but before the SPP file has been imported into the firmware repository.
 
@@ -224,11 +220,11 @@ Upload the specified Gen10 hotfix and its associated compsig file to all connect
 <p>
 Upload new SPP Baseline to appliance firmware repository.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVBaseline [-File] &lt;String&gt;[ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVBaseline [-File] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet provides the ability to upload a new SPP Baseline into the appliance.  It will return after the upload has completed but before the SPP file has been imported into the firmware repository.
 

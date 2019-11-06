@@ -10,12 +10,12 @@
 <p>
 Create a new appliance SNMP trap destiation.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-CommunityString] &lt;String&gt;[ [-Port] &lt;int&gt;][ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt;[ [-Port] &lt;int&gt;][ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-CommunityString] &lt;String&gt; [[-Port] &lt;int&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-Port] &lt;int&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView can be used as a proxy to forward device traps from servers and enclosures (OA) to other SNMP-enabled applications on the network. HPE OneView can forward traps, as SNMPv3 or SNMPv1 traps, to configured destinations.
 
@@ -29,9 +29,7 @@ Privileges: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -125,12 +123,12 @@ Define a new SNMPv3 user, and associate it with the new SNMPv3 trap destination 
 <p>
 Create a new appliance SNMP trap destiation.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-CommunityString] &lt;String&gt;[ [-Port] &lt;int&gt;][ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt;[ [-Port] &lt;int&gt;][ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-CommunityString] &lt;String&gt; [[-Port] &lt;int&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-Port] &lt;int&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView can be used as a proxy to forward device traps from servers and enclosures (OA) to other SNMP-enabled applications on the network. HPE OneView can forward traps, as SNMPv3 or SNMPv1 traps, to configured destinations.
 
@@ -240,12 +238,12 @@ Define a new SNMPv3 user, and associate it with the new SNMPv3 trap destination 
 <p>
 Create a new appliance SNMP trap destiation.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-CommunityString] &lt;String&gt;[ [-Port] &lt;int&gt;][ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt;[ [-Port] &lt;int&gt;][ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-CommunityString] &lt;String&gt; [[-Port] &lt;int&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-Port] &lt;int&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView can be used as a proxy to forward device traps from servers and enclosures (OA) to other SNMP-enabled applications on the network. HPE OneView can forward traps, as SNMPv3 or SNMPv1 traps, to configured destinations.
 

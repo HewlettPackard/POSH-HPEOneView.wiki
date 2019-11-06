@@ -10,11 +10,11 @@
 <p>
 Modify an existing Storage Volume resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVStorageVolume [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-Description] &lt;String&gt;] [-Capacity] &lt;Int64&gt;[ [-SnapShotStoragePool] &lt;Object&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-PermitAdaptiveOptimization] &lt;Boolean&gt;][ [-Shared] &lt;Boolean&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVStorageVolume [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Description] &lt;String&gt;] [-Capacity] &lt;Int64&gt; [[-SnapShotStoragePool] &lt;Object&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-PermitAdaptiveOptimization] &lt;Boolean&gt;] [[-Shared] &lt;Boolean&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will help modify an existing Storage Volume resource.  Only the Volume Name, Description, Capcity, volume shared state and permenance can be modified.
 
@@ -22,8 +22,6 @@ This cmdlet will help modify an existing Storage Volume resource.  Only the Volu
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -31,7 +29,6 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Capacity &lt;Int64&gt;<p>
-Aliases [-size]
 New Max volume capacity in GB.  Volume capacity can be increased to maximum of 16 TiB. Decreasing the capacity of volume is not supported. 
 
 Before increasing the capacity of fully provisioned volumes, ensure that the storage pool has enough capacity to support the operation. The update operation might fail if there is not enough space available in the storage pool.
@@ -58,14 +55,11 @@ Updated description for the volume.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Aliases [-SourceVolume]
 Source Storage Volume resource object.
 
 <table><tbody><tr><td>Aliases</td><td>SourceVolume</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
-Aliases [-VolumeName]
-
 Updated Storage Volume Name.
 
 <table><tbody><tr><td>Aliases</td><td>VolumeName</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -147,11 +141,11 @@ Update "ProdVol1" volume size to 160GB.
 <p>
 Modify an existing Storage Volume resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVStorageVolume [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-Description] &lt;String&gt;] [-Capacity] &lt;Int64&gt;[ [-SnapShotStoragePool] &lt;Object&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-PermitAdaptiveOptimization] &lt;Boolean&gt;][ [-Shared] &lt;Boolean&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVStorageVolume [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Description] &lt;String&gt;] [-Capacity] &lt;Int64&gt; [[-SnapShotStoragePool] &lt;Object&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-PermitAdaptiveOptimization] &lt;Boolean&gt;] [[-Shared] &lt;Boolean&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will help modify an existing Storage Volume resource.  Only the Volume Name, Description, Capcity, volume shared state and permenance can be modified.
 
@@ -284,11 +278,11 @@ Update "ProdVol1" volume size to 160GB.
 <p>
 Modify an existing Storage Volume resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVStorageVolume [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-Description] &lt;String&gt;] [-Capacity] &lt;Int64&gt;[ [-SnapShotStoragePool] &lt;Object&gt;][ [-DataProtectionLevel] &lt;String&gt;][ [-PermitAdaptiveOptimization] &lt;Boolean&gt;][ [-Shared] &lt;Boolean&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVStorageVolume [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Description] &lt;String&gt;] [-Capacity] &lt;Int64&gt; [[-SnapShotStoragePool] &lt;Object&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-PermitAdaptiveOptimization] &lt;Boolean&gt;] [[-Shared] &lt;Boolean&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will help modify an existing Storage Volume resource.  Only the Volume Name, Description, Capcity, volume shared state and permenance can be modified.
 

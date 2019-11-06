@@ -10,11 +10,11 @@
 <p>
 Refresh Remote Support entitlement for a supported resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVRemoteSupportEntitlement [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVRemoteSupportEntitlement [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will initiate a refresh of the Remote Support entitlement for a compute or enclosure resource.  If remote support has not been globally enabled and configured on the appliance, this Cmdlet will fail.
 
@@ -22,9 +22,7 @@ This Cmdlet will initiate a refresh of the Remote Support entitlement for a comp
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -97,11 +95,11 @@ Get the specific enclosure reousrce and refresh Remote Support entitlement.
 <p>
 Refresh Remote Support entitlement for a supported resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVRemoteSupportEntitlement [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVRemoteSupportEntitlement [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will initiate a refresh of the Remote Support entitlement for a compute or enclosure resource.  If remote support has not been globally enabled and configured on the appliance, this Cmdlet will fail.
 
@@ -184,11 +182,11 @@ Get the specific enclosure reousrce and refresh Remote Support entitlement.
 <p>
 Refresh Remote Support entitlement for a supported resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVRemoteSupportEntitlement [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVRemoteSupportEntitlement [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will initiate a refresh of the Remote Support entitlement for a compute or enclosure resource.  If remote support has not been globally enabled and configured on the appliance, this Cmdlet will fail.
 

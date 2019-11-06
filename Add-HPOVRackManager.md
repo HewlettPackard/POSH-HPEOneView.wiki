@@ -10,11 +10,11 @@
 <p>
 Add support Rack Manager (HPE Superdome Flex) resource
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVRackManager [-ComputerName] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-Scope] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVRackManager [-ComputerName] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A rack manager platform is a multinode system. The nodes are housed within a rack or across racks, and are centrally managed by a management controller. The Rack Managers screen enables you to manage and visualize the physical location of rack manager platforms within a rack.
  A rack manager platform consists of the following:
@@ -31,9 +31,7 @@ A rack manager platform is a multinode system. The nodes are housed within a rac
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -111,11 +109,11 @@ Add the specified rack manager.
 <p>
 Add support Rack Manager (HPE Superdome Flex) resource
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVRackManager [-ComputerName] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-Scope] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVRackManager [-ComputerName] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A rack manager platform is a multinode system. The nodes are housed within a rack or across racks, and are centrally managed by a management controller. The Rack Managers screen enables you to manage and visualize the physical location of rack manager platforms within a rack.
  A rack manager platform consists of the following:
@@ -212,11 +210,11 @@ Add the specified rack manager.
 <p>
 Add support Rack Manager (HPE Superdome Flex) resource
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVRackManager [-ComputerName] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-Scope] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVRackManager [-ComputerName] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A rack manager platform is a multinode system. The nodes are housed within a rack or across racks, and are centrally managed by a management controller. The Rack Managers screen enables you to manage and visualize the physical location of rack manager platforms within a rack.
  A rack manager platform consists of the following:

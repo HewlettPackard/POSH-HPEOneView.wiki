@@ -10,11 +10,11 @@
 <p>
 Get appliance configured HTTP proxy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceProxy[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceProxy [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The setting an appliance proxy allows you to set the HTTP/HTTPS proxy, port number for client connections, and whether authentication requires a username and a password.
 
@@ -24,9 +24,7 @@ Required permissions: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -79,11 +77,11 @@ Get the appliance configured HTTP/HTTPS proxy configuration.
 <p>
 Get appliance configured HTTP proxy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceProxy[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceProxy [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The setting an appliance proxy allows you to set the HTTP/HTTPS proxy, port number for client connections, and whether authentication requires a username and a password.
 
@@ -148,11 +146,11 @@ Get the appliance configured HTTP/HTTPS proxy configuration.
 <p>
 Get appliance configured HTTP proxy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceProxy[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceProxy [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 The setting an appliance proxy allows you to set the HTTP/HTTPS proxy, port number for client connections, and whether authentication requires a username and a password.
 

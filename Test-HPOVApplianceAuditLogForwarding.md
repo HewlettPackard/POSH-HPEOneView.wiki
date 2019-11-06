@@ -9,11 +9,11 @@
 <p>
 Generate test audit log forward message.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Test-HPOVApplianceAuditLogForwarding[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Test-HPOVApplianceAuditLogForwarding [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will generate a syslog message to test connectivity to the appliance configured remote Syslog server.
 
@@ -23,9 +23,7 @@ Required permissions: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -71,11 +69,11 @@ Generate audit log test message.
 <p>
 Generate test audit log forward message.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Test-HPOVApplianceAuditLogForwarding[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Test-HPOVApplianceAuditLogForwarding [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will generate a syslog message to test connectivity to the appliance configured remote Syslog server.
 

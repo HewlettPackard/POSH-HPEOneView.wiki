@@ -10,11 +10,11 @@
 <p>
 Get Scope resource(s)
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVScope[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVScope [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A scope is a grouping of resources that can be used to restrict the range of an operation or action. For example, you can create scopes based on:
 
@@ -48,9 +48,7 @@ Returned Scope object(s) will contain a collection of associated resources.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -120,11 +118,11 @@ Use wildcard search for a specific scope on all connected appliances.
 <p>
 Get Scope resource(s)
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVScope[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVScope [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A scope is a grouping of resources that can be used to restrict the range of an operation or action. For example, you can create scopes based on:
 
@@ -230,11 +228,11 @@ Use wildcard search for a specific scope on all connected appliances.
 <p>
 Get Scope resource(s)
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVScope[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVScope [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A scope is a grouping of resources that can be used to restrict the range of an operation or action. For example, you can create scopes based on:
 

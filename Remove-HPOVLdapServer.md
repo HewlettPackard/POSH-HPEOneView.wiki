@@ -10,12 +10,12 @@
 <p>
 Remove an existing LDAP Directory Server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [-Username] &lt;String&gt;[ [-Password] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove an existing LDAP Directory Server resource from an existing LDAP Directory.
 
@@ -23,8 +23,6 @@ This Cmdlet will remove an existing LDAP Directory Server resource from an exist
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -42,7 +40,6 @@ Use this parameter if you want to provide a PSCredential object instead.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -DirectoryServerName &lt;String&gt;<p>
-Aliases [-Name]
 Directory server name.
 
 <table><tbody><tr><td>Aliases</td><td>Name</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -53,13 +50,11 @@ The LDAP Directory Object from Get-HPOVLdapDirectory.
 <table><tbody><tr><td>Aliases</td><td>Directory</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Password &lt;Object&gt;<p>
-Aliases [-p]
 Directory User account password in order to validate LDAP configuration.  Can be System.String or SecureString object.
 
 <table><tbody><tr><td>Aliases</td><td>p, pass</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Username &lt;String&gt;<p>
-Aliases [-u]
 Directory Username to authenticate with in order to validate LDAP configuration.
 
 <table><tbody><tr><td>Aliases</td><td>u, user</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -116,12 +111,12 @@ Remove the specified LDAP Directory server from "MyDirectory".  Will be prompted
 <p>
 Remove an existing LDAP Directory Server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [-Username] &lt;String&gt;[ [-Password] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove an existing LDAP Directory Server resource from an existing LDAP Directory.
 
@@ -222,12 +217,12 @@ Remove the specified LDAP Directory server from "MyDirectory".  Will be prompted
 <p>
 Remove an existing LDAP Directory Server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [-Username] &lt;String&gt;[ [-Password] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove an existing LDAP Directory Server resource from an existing LDAP Directory.
 

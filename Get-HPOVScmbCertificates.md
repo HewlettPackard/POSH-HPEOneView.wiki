@@ -10,12 +10,12 @@
 <p>
 Get State Change Message Bus certificates.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt;[ [-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVScmbCertificates [-Password] &lt;SecureString&gt; [-Location] &lt;String&gt;[ [-ConvertToPFx] &lt;SwitchParameter&gt;][ [-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt; [[-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVScmbCertificates [-Password] &lt;SecureString&gt; [-Location] &lt;String&gt; [[-ConvertToPFx] &lt;SwitchParameter&gt;] [[-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieve and store the certificates necessary to register with the State Change Message Bus.  The SCMB only supports a single read-only "account".
 
@@ -23,9 +23,7 @@ Retrieve and store the certificates necessary to register with the State Change 
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -43,7 +41,6 @@ hoose to install the appliance root certificate to the current users Trusted Roo
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Location &lt;String&gt;<p>
-Aliases [-Save]
 Directory to store the SSL certificates.  If the directory doesn"t exist, it will be created.
 
 <table><tbody><tr><td>Aliases</td><td>save</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>($pwd).path</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -112,12 +109,12 @@ Prompt for secure password input and pipe the value to Get-HPOVScmbCertificates 
 <p>
 Get State Change Message Bus certificates.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt;[ [-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVScmbCertificates [-Password] &lt;SecureString&gt; [-Location] &lt;String&gt;[ [-ConvertToPFx] &lt;SwitchParameter&gt;][ [-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt; [[-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVScmbCertificates [-Password] &lt;SecureString&gt; [-Location] &lt;String&gt; [[-ConvertToPFx] &lt;SwitchParameter&gt;] [[-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieve and store the certificates necessary to register with the State Change Message Bus.  The SCMB only supports a single read-only "account".
 
@@ -214,12 +211,12 @@ Prompt for secure password input and pipe the value to Get-HPOVScmbCertificates 
 <p>
 Get State Change Message Bus certificates.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt;[ [-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVScmbCertificates [-Password] &lt;SecureString&gt; [-Location] &lt;String&gt;[ [-ConvertToPFx] &lt;SwitchParameter&gt;][ [-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt; [[-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVScmbCertificates [-Password] &lt;SecureString&gt; [-Location] &lt;String&gt; [[-ConvertToPFx] &lt;SwitchParameter&gt;] [[-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieve and store the certificates necessary to register with the State Change Message Bus.  The SCMB only supports a single read-only "account".
 

@@ -10,11 +10,11 @@
 <p>
 Helper Cmdlet to create proper add host request for New-HPOVClusterProfile.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVClusterProfileMember [-InputObject] &lt;Object&gt;[ [-IPv4Address] &lt;IPAaddress&gt;][ [-OSDeploymentAttributes] &lt;OSDeploymentParameter[]&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVClusterProfileMember [-InputObject] &lt;Object&gt; [[-IPv4Address] &lt;IPAaddress&gt;] [[-OSDeploymentAttributes] &lt;OSDeploymentParameter[]&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This is a helper Cmdlet to create a valid resourc object New-HPOVClusterProfile will then use for the -Servers parameter.
 
@@ -101,11 +101,11 @@ Create a basic add host object for New-HPOVClusterProfile.
 <p>
 Helper Cmdlet to create proper add host request for New-HPOVClusterProfile.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVClusterProfileMember [-InputObject] &lt;Object&gt;[ [-IPv4Address] &lt;IPAaddress&gt;][ [-OSDeploymentAttributes] &lt;OSDeploymentParameter[]&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVClusterProfileMember [-InputObject] &lt;Object&gt; [[-IPv4Address] &lt;IPAaddress&gt;] [[-OSDeploymentAttributes] &lt;OSDeploymentParameter[]&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This is a helper Cmdlet to create a valid resourc object New-HPOVClusterProfile will then use for the -Servers parameter.
 
@@ -192,11 +192,11 @@ Create a basic add host object for New-HPOVClusterProfile.
 <p>
 Helper Cmdlet to create proper add host request for New-HPOVClusterProfile.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVClusterProfileMember [-InputObject] &lt;Object&gt;[ [-IPv4Address] &lt;IPAaddress&gt;][ [-OSDeploymentAttributes] &lt;OSDeploymentParameter[]&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVClusterProfileMember [-InputObject] &lt;Object&gt; [[-IPv4Address] &lt;IPAaddress&gt;] [[-OSDeploymentAttributes] &lt;OSDeploymentParameter[]&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This is a helper Cmdlet to create a valid resourc object New-HPOVClusterProfile will then use for the -Servers parameter.
 

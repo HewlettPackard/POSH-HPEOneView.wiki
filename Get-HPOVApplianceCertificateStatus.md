@@ -10,11 +10,11 @@
 <p>
 Get the appliance SSL certificate status.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVApplianceCertificateStatus [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This CMDLET will retrieve the SSL Certificate details installed on the appliance.  This does not check the validity of the SSL certificate.  Use the Get-HPOVApplianceCertificateStatus CMDLET to validate the certificate chain.
 
@@ -22,9 +22,7 @@ This CMDLET will retrieve the SSL Certificate details installed on the appliance
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -75,11 +73,11 @@ Get-HPOVApplianceCertificateStatus
 <p>
 Get the appliance SSL certificate status.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVApplianceCertificateStatus [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This CMDLET will retrieve the SSL Certificate details installed on the appliance.  This does not check the validity of the SSL certificate.  Use the Get-HPOVApplianceCertificateStatus CMDLET to validate the certificate chain.
 
@@ -140,11 +138,11 @@ Get-HPOVApplianceCertificateStatus
 <p>
 Get the appliance SSL certificate status.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVApplianceCertificateStatus [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This CMDLET will retrieve the SSL Certificate details installed on the appliance.  This does not check the validity of the SSL certificate.  Use the Get-HPOVApplianceCertificateStatus CMDLET to validate the certificate chain.
 

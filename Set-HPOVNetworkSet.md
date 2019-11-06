@@ -10,11 +10,11 @@
 <p>
 Modify an existing network set.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVNetworkSet [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-Networks] &lt;Object[]&gt;][ [-AddNetwork] &lt;Object[]&gt;][ [-RemoveNetwork] &lt;Object&gt;][ [-UntaggedNetwork] &lt;Object&gt;][ [-TypicalBandwidth] &lt;Int32&gt;][ [-MaximumBandwidth] &lt;Int32&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVNetworkSet [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Networks] &lt;Object[]&gt;] [[-AddNetwork] &lt;Object[]&gt;] [[-RemoveNetwork] &lt;Object&gt;] [[-UntaggedNetwork] &lt;Object&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Modify a network set and/or its connection information.
 
@@ -27,8 +27,6 @@ Specify 1 or more network resources to add to the specified network set.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -36,7 +34,6 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>8</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Aliases [-NetworkSet, -netSet]
 The Network Set resource object or name to be modified.
 
 <table><tbody><tr><td>Aliases</td><td>NetSet, NetworkSet</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -67,7 +64,6 @@ The updated Typical or Preferred bandwidth, in Mbps.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>6</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -UntaggedNetwork &lt;Object&gt;<p>
-Aliases [-untagged, -native, -untaggedNetworkUri]
 The Name or URI of the Untaggged, or Native Network for the Network Set.
 
 <table><tbody><tr><td>Aliases</td><td>untagged, native, untaggedNetworkUri</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>5</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -144,11 +140,11 @@ Remove the specified networks from the existing network set.
 <p>
 Modify an existing network set.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVNetworkSet [-InputObject] &lt;Object&gt;[ [-Name] &lt;String&gt;][ [-Networks] &lt;Object[]&gt;][ [-AddNetwork] &lt;Object[]&gt;][ [-RemoveNetwork] &lt;Object&gt;][ [-UntaggedNetwork] &lt;Object&gt;][ [-TypicalBandwidth] &lt;Int32&gt;][ [-MaximumBandwidth] &lt;Int32&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVNetworkSet [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Networks] &lt;Object[]&gt;] [[-AddNetwork] &lt;Object[]&gt;] [[-RemoveNetwork] &lt;Object&gt;] [[-UntaggedNetwork] &lt;Object&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Modify a network set and/or its connection information.
 
@@ -278,11 +274,11 @@ Remove the specified networks from the existing network set.
 <p>
 Modify an existing network set.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVNetworkSet [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Networks] &lt;Object&gt;[ [-AddNetwork] &lt;Object[]&gt;][ [-RemoveNetwork] &lt;Object&gt;] [-UntaggedNetwork] &lt;Object&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVNetworkSet [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Networks] &lt;Object&gt; [[-AddNetwork] &lt;Object[]&gt;] [[-RemoveNetwork] &lt;Object&gt;] [-UntaggedNetwork] &lt;Object&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Modify a network set and/or its connection information.
 

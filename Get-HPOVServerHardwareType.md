@@ -10,11 +10,11 @@
 <p>
 Retrieve Server Hardware Type resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServerHardwareType[ [-Name] &lt;String&gt;][ [-Model] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerHardwareType [[-Name] &lt;String&gt;] [[-Model] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of server hardware types.  This includes information about the type of server, adapter layout and features, and possible server BIOS settings.  This cmdlet is also used with the New-HPOVServerProfile cmdlet to retrieve the list of BIOS settings and adapters to configure.
 
@@ -22,9 +22,7 @@ Obtain a collection of server hardware types.  This includes information about t
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectSessions}
 
@@ -41,8 +39,6 @@ The name of the server hardware type resource to be returned.  All server hardwa
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -exportFile &lt;String&gt;<p>
-Aliases [-x, -export]
-
 The path where the resource will be exported to, in JSON text format.
 
 <table><tbody><tr><td>Aliases</td><td>x, export</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -105,11 +101,11 @@ Return the "BL460 Gen8 1" server hardware type on the appliance.
 <p>
 Retrieve Server Hardware Type resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServerHardwareType[ [-Name] &lt;String&gt;][ [-Model] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerHardwareType [[-Name] &lt;String&gt;] [[-Model] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of server hardware types.  This includes information about the type of server, adapter layout and features, and possible server BIOS settings.  This cmdlet is also used with the New-HPOVServerProfile cmdlet to retrieve the list of BIOS settings and adapters to configure.
 
@@ -200,11 +196,11 @@ Return the "BL460 Gen8 1" server hardware type on the appliance.
 <p>
 Retrieve Server Hardware Type resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServerHardwareType[ [-Name] &lt;String&gt;][ [-Model] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerHardwareType [[-Name] &lt;String&gt;] [[-Model] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of server hardware types.  This includes information about the type of server, adapter layout and features, and possible server BIOS settings.  This cmdlet is also used with the New-HPOVServerProfile cmdlet to retrieve the list of BIOS settings and adapters to configure.
 

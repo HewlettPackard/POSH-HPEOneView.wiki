@@ -10,11 +10,11 @@
 <p>
 Retrieve Power Device (iPDU) resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVPowerDevice[ [-Name] &lt;String&gt;][ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVPowerDevice [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of power device resources which have the specified name, and display the information about the power device.
 
@@ -22,9 +22,7 @@ Obtain a collection of power device resources which have the specified name, and
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -107,11 +105,11 @@ Return the power device resource with name "iPDU_A".
 <p>
 Retrieve Power Device (iPDU) resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVPowerDevice[ [-Name] &lt;String&gt;][ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVPowerDevice [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of power device resources which have the specified name, and display the information about the power device.
 
@@ -204,11 +202,11 @@ Return the power device resource with name "iPDU_A".
 <p>
 Retrieve Power Device (iPDU) resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVPowerDevice[ [-Name] &lt;String&gt;][ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVPowerDevice [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of power device resources which have the specified name, and display the information about the power device.
 

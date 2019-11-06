@@ -10,11 +10,11 @@
 <p>
 Retrieve appliance Remote Support configuration.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVRemoteSupport [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Register with Hewlett Packard Enterprise to allow automatic case creation for hardware failures on servers and enclosures and to enable Proactive Care. Once enabled, all eligible devices added in the future will be automatically enabled for remote support.
 
@@ -34,9 +34,7 @@ Remote support is secure. No business data is collected, only device-specific co
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -108,11 +106,11 @@ Returns the existing Remote Support configuration of the appliance.
 <p>
 Retrieve appliance Remote Support configuration.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVRemoteSupport [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Register with Hewlett Packard Enterprise to allow automatic case creation for hardware failures on servers and enclosures and to enable Proactive Care. Once enabled, all eligible devices added in the future will be automatically enabled for remote support.
 
@@ -206,11 +204,11 @@ Returns the existing Remote Support configuration of the appliance.
 <p>
 Retrieve appliance Remote Support configuration.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVRemoteSupport [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Register with Hewlett Packard Enterprise to allow automatic case creation for hardware failures on servers and enclosures and to enable Proactive Care. Once enabled, all eligible devices added in the future will be automatically enabled for remote support.
 

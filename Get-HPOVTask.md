@@ -10,22 +10,20 @@
 <p>
 Retrieve Task resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVTask[ [-Name] &lt;String&gt;][ [-InputObject] &lt;Object&gt;][ [-State] &lt;String&gt;][ [-Count] &lt;Int32&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVTask[ [-Name] &lt;String&gt;][ [-ResourceCategory] &lt;String&gt;][ [-State] &lt;String&gt;][ [-Count] &lt;Int32&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVTask [[-Name] &lt;String&gt;] [[-InputObject] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVTask [[-Name] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
-Obtain a collection of task resources which have the specified name and/or state.  The returned data will include the task name, owner, state and status.
+Obtain a collection of task resources which have the specified name and/or state. The returned data will include the task name, owner, state and status.  If the task resource is in either Waiting or Running state, you can pass it to Wait-HPOVTaskComplete to monitor the progression and eventual final state.
 
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -42,13 +40,11 @@ Related resource Name or Object to the task. To be used for filtering tasks spec
 <table><tbody><tr><td>Aliases</td><td>Resource</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
-Aliases [-TaskName]
 The name of the task resource to be returned.  All names will match if omitted.
 
 <table><tbody><tr><td>Aliases</td><td>TaskName</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ResourceCategory &lt;String&gt;<p>
-Aliases [-Category]
 Specify the Resource Category to filter task results to.  Cannot be combined with Resource parameter.
 
 Some examples are:
@@ -157,12 +153,12 @@ Display the 10 most recent tasks from the specified appliance connection.
 <p>
 Retrieve Task resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVTask[ [-Name] &lt;String&gt;][ [-InputObject] &lt;Object&gt;][ [-State] &lt;String&gt;][ [-Count] &lt;Int32&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVTask[ [-Name] &lt;String&gt;][ [-ResourceCategory] &lt;String&gt;][ [-State] &lt;String&gt;][ [-Count] &lt;Int32&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVTask [[-Name] &lt;String&gt;] [[-InputObject] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVTask [[-Name] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of task resources which have the specified name and/or state.  The returned data will include the task name, owner, state and status.
 
@@ -304,12 +300,12 @@ Display the 10 most recent tasks from the specified appliance connection.
 <p>
 Retrieve Task resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVTask[ [-Name] &lt;String&gt;][ [-InputObject] &lt;Object&gt;][ [-State] &lt;String&gt;][ [-Count] &lt;Int32&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVTask[ [-Name] &lt;String&gt;][ [-ResourceCategory] &lt;String&gt;][ [-State] &lt;String&gt;][ [-Count] &lt;Int32&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVTask [[-Name] &lt;String&gt;] [[-InputObject] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVTask [[-Name] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of task resources which have the specified name and/or state.  The returned data will include the task name, owner, state and status.
 

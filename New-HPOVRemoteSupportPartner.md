@@ -10,11 +10,11 @@
 <p>
 Retrieve Remote Support Default Site.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVRemoteSupportPartner [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-PartnerId] &lt;Int&gt;[ [-Default] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRemoteSupportPartner [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-PartnerId] &lt;Int&gt; [[-Default] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to retrieve the configured default site.
 
@@ -22,9 +22,7 @@ Use this Cmdlet to retrieve the configured default site.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -103,11 +101,11 @@ Define a new authorized HPE Support partner, and make it the default appliance S
 <p>
 Retrieve Remote Support Default Site.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVRemoteSupportPartner [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-PartnerId] &lt;Int&gt;[ [-Default] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRemoteSupportPartner [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-PartnerId] &lt;Int&gt; [[-Default] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to retrieve the configured default site.
 
@@ -196,11 +194,11 @@ Define a new authorized HPE Support partner, and make it the default appliance S
 <p>
 Retrieve Remote Support Default Site.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVRemoteSupportPartner [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-PartnerId] &lt;Int&gt;[ [-Default] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRemoteSupportPartner [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-PartnerId] &lt;Int&gt; [[-Default] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to retrieve the configured default site.
 

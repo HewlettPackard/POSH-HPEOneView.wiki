@@ -10,11 +10,11 @@
 <p>
 Install Logical Interconnect Firmware.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Install-HPOVLogicalInterconnectFirmware [-LogicalInterconnect] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Method] &lt;String&gt; [-EthernetActivateOrder] &lt;String&gt; [-EthernetActivateDelay] &lt;Int32&gt; [-FCActivateOrder] &lt;String&gt; [-FCActivateDelay] &lt;Int32&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Install-HPOVLogicalInterconnectFirmware [-LogicalInterconnect] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Method] &lt;String&gt; [-EthernetActivateOrder] &lt;String&gt; [-EthernetActivateDelay] &lt;Int32&gt; [-FCActivateOrder] &lt;String&gt; [-FCActivateDelay] &lt;Int32&gt; [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this cmdlet to install/update the Logical Interconnect (i.e. Virtual Connect) firmware.  You can provide the Logical Interconnect Name, URI or Object and must specify a valid SPP Baseline present on the appliance.
 
@@ -24,8 +24,6 @@ This cmdlet will default to performing an Update (Stage + Activate), which will 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -55,7 +53,6 @@ Default is 5 seconds.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>5</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -EthernetActivateOrder &lt;String&gt;<p>
-Aliases [-order, -ActivateOrder]
 Specify the Ethernet module firmware activation order.  Accepted values are:
 
 	* OddEven (Default)
@@ -86,7 +83,6 @@ Force the firmware update if the update version matches what is already installe
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -LogicalInterconnect &lt;Object&gt;<p>
-Aliases [-li, -uri, -name]
 The Logical Interconnect object(s), name(s) or uris(s) to be updated.
 
 <table><tbody><tr><td>Aliases</td><td>name, uri, li</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -162,11 +158,11 @@ Perform a firmware update of the Encl1-LI Logical Interconnect, do not prompt fo
 <p>
 Install Logical Interconnect Firmware.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Install-HPOVLogicalInterconnectFirmware [-LogicalInterconnect] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Method] &lt;String&gt; [-EthernetActivateOrder] &lt;String&gt; [-EthernetActivateDelay] &lt;Int32&gt; [-FCActivateOrder] &lt;String&gt; [-FCActivateDelay] &lt;Int32&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Install-HPOVLogicalInterconnectFirmware [-LogicalInterconnect] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Method] &lt;String&gt; [-EthernetActivateOrder] &lt;String&gt; [-EthernetActivateDelay] &lt;Int32&gt; [-FCActivateOrder] &lt;String&gt; [-FCActivateDelay] &lt;Int32&gt; [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this cmdlet to install/update the Logical Interconnect (i.e. Virtual Connect) firmware.  You can provide the Logical Interconnect Name, URI or Object and must specify a valid SPP Baseline present on the appliance.
 
@@ -314,11 +310,11 @@ Perform a firmware update of the Encl1-LI Logical Interconnect, do not prompt fo
 <p>
 Install Logical Interconnect Firmware.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Install-HPOVLogicalInterconnectFirmware [-LogicalInterconnect] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Method] &lt;String&gt; [-EthernetActivateOrder] &lt;String&gt; [-EthernetActivateDelay] &lt;Int32&gt; [-FCActivateOrder] &lt;String&gt; [-FCActivateDelay] &lt;Int32&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt;[ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Install-HPOVLogicalInterconnectFirmware [-LogicalInterconnect] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Method] &lt;String&gt; [-EthernetActivateOrder] &lt;String&gt; [-EthernetActivateDelay] &lt;Int32&gt; [-FCActivateOrder] &lt;String&gt; [-FCActivateDelay] &lt;Int32&gt; [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this cmdlet to install/update the Logical Interconnect (i.e. Virtual Connect) firmware.  You can provide the Logical Interconnect Name, URI or Object and must specify a valid SPP Baseline present on the appliance.
 

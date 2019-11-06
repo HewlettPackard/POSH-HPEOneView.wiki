@@ -10,11 +10,11 @@
 <p>
 Disable Remote Support for a supported resource.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVRemoteSupportEntitlementStatus [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will return the Remote Support entitlement status for a compute or enclosure resource.  If remote support has not been globally enabled and configured on the appliance, this Cmdlet will fail.
 
@@ -22,9 +22,7 @@ This Cmdlet will return the Remote Support entitlement status for a compute or e
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -91,11 +89,11 @@ Get the specific enclosure reousrce and get Remote Support entitlement status.
 <p>
 Disable Remote Support for a supported resource.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVRemoteSupportEntitlementStatus [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will return the Remote Support entitlement status for a compute or enclosure resource.  If remote support has not been globally enabled and configured on the appliance, this Cmdlet will fail.
 
@@ -172,11 +170,11 @@ Get the specific enclosure reousrce and get Remote Support entitlement status.
 <p>
 Disable Remote Support for a supported resource.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVRemoteSupportEntitlementStatus [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will return the Remote Support entitlement status for a compute or enclosure resource.  If remote support has not been globally enabled and configured on the appliance, this Cmdlet will fail.
 

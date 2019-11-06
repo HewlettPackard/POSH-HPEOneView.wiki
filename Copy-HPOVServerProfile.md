@@ -10,11 +10,11 @@
 <p>
 Copy Server Profile
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Copy-HPOVServerProfile [-InputObject] &lt;Object&gt;[ [-DestinationName] &lt;String&gt;][ [-Assign] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Copy-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-DestinationName] &lt;String&gt;] [[-Assign] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will copy a source Server Profile to a new instance  You can assign the copy to an existing Server Device, or 
 specify "unassigned".
@@ -23,8 +23,6 @@ specify "unassigned".
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -42,14 +40,12 @@ The name, URI, or object of the target server to assign the new profile to.  If 
 <table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td></td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -DestinationName &lt;String&gt;<p>
-Aliases [-dname]
 The name of the destination server profile that will be created.  If omitted, the new name will have "Copy of " 
 prefixed to the source name.
 
 <table><tbody><tr><td>Aliases</td><td>dname, dst</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Aliases [-sname, -src, -SourceName]
 The Name or Resource Object of the source server profile to be copied.
 
 <table><tbody><tr><td>Aliases</td><td>sname, src, SourceName</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -108,7 +104,7 @@ Use the Get-HPOVServerProfile CMDLET and pipe to Copy-HPOVServerProfile, where t
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-11..16 | % { Copy-HPOVServerProfile -SourceName "Profile Template" -DestinationName "Profile $_" -Assign "Encl1, bay $_" }
+11.16 | % { Copy-HPOVServerProfile -SourceName "Profile Template" -DestinationName "Profile $_" -Assign "Encl1, bay $_" }
 </pre>
 Copy 5 Server Profiles from "Profile Template" that will be assigned to bays 11 - 16 of Encl1.
 
@@ -150,11 +146,11 @@ Copy 5 Server Profiles from "Profile Template" that will be assigned to bays 11 
 <p>
 Copy Server Profile
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Copy-HPOVServerProfile [-InputObject] &lt;Object&gt;[ [-DestinationName] &lt;String&gt;][ [-Assign] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Copy-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-DestinationName] &lt;String&gt;] [[-Assign] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will copy a source Server Profile to a new instance  You can assign the copy to an existing Server Device, or 
 specify "unassigned".
@@ -290,11 +286,11 @@ Copy 5 Server Profiles from "Profile Template" that will be assigned to bays 11 
 <p>
 Copy Server Profile
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Copy-HPOVServerProfile [-InputObject] &lt;Object&gt;[ [-DestinationName] &lt;String&gt;][ [-Assign] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Copy-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-DestinationName] &lt;String&gt;] [[-Assign] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will copy a source Server Profile to a new instance  You can assign the copy to an existing Server Device, or 
 specify "unassigned".

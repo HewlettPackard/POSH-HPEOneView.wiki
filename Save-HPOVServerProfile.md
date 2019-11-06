@@ -10,11 +10,11 @@
 <p>
 Save the contents of a Server Profile to the appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Save-HPOVServerProfile [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Save-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet allows administrators to save the modified Server Profile object within the current PowerShell session to the target appliance.
 
@@ -22,9 +22,7 @@ This Cmdlet allows administrators to save the modified Server Profile object wit
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -109,11 +107,11 @@ Get a Server Profile, update its name, then save.
 <p>
 Save the contents of a Server Profile to the appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Save-HPOVServerProfile [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Save-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet allows administrators to save the modified Server Profile object within the current PowerShell session to the target appliance.
 
@@ -208,11 +206,11 @@ Get a Server Profile, update its name, then save.
 <p>
 Save the contents of a Server Profile to the appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Save-HPOVServerProfile [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Save-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet allows administrators to save the modified Server Profile object within the current PowerShell session to the target appliance.
 

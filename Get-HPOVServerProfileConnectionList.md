@@ -10,11 +10,11 @@
 <p>
 Retrieve Server Profile Connections
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVServerProfileConnectionList [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a formatted list of server profile connection IDs, include hardware address, device mapping, and boot settings.
 
@@ -22,8 +22,6 @@ Obtain a formatted list of server profile connection IDs, include hardware addre
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -84,11 +82,11 @@ List Server Profile connections for Test.
 <p>
 Retrieve Server Profile Connections
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVServerProfileConnectionList [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a formatted list of server profile connection IDs, include hardware address, device mapping, and boot settings.
 
@@ -158,11 +156,11 @@ List Server Profile connections for Test.
 <p>
 Retrieve Server Profile Connections
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVServerProfileConnectionList [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a formatted list of server profile connection IDs, include hardware address, device mapping, and boot settings.
 

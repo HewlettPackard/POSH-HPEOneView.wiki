@@ -9,11 +9,11 @@
 <p>
 Refresh a storage pool.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVStoragePool [-InputObject] &lt;HPOneView.Storage.StoragePool[]&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVStoragePool [-InputObject] &lt;HPOneView.Storage.StoragePool[]&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to refresh a storage pool when it's associated policies have been updated within the storage system external management console.  Can be used to collect new Nimble Volume Sets.
 
@@ -21,9 +21,7 @@ Use this Cmdlet to refresh a storage pool when it's associated policies have bee
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -83,11 +81,11 @@ Update the Nimble storage pool 'default' to refresh available policies.
 <p>
 Refresh a storage pool.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVStoragePool [-InputObject] &lt;HPOneView.Storage.StoragePool[]&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVStoragePool [-InputObject] &lt;HPOneView.Storage.StoragePool[]&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to refresh a storage pool when it's associated policies have been updated within the storage system external management console.  Can be used to collect new Nimble Volume Sets.
 

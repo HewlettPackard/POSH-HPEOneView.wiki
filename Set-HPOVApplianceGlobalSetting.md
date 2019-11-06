@@ -10,12 +10,12 @@
 <p>
 (Reserved for future use) Update appliance global settings.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVApplianceGlobalSetting [-Name] &lt;String&gt; [-Value] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceGlobalSetting [-InputObject] &lt;HPOneView.Appliance.GlobalSetting&gt; [-Value] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 (Reserved for future use) Updates the value for an existing global parameter.
 
@@ -23,9 +23,7 @@
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -94,12 +92,12 @@ Returns the "alertMax" setting object with the updated value of 75000
 <p>
 (Reserved for future use) Update appliance global settings.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVApplianceGlobalSetting [-Name] &lt;String&gt; [-Value] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceGlobalSetting [-InputObject] &lt;HPOneView.Appliance.GlobalSetting&gt; [-Value] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 (Reserved for future use) Updates the value for an existing global parameter.
 
@@ -178,12 +176,12 @@ Returns the "alertMax" setting object with the updated value of 75000
 <p>
 (Reserved for future use) Update appliance global settings.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVApplianceGlobalSetting [-Name] &lt;String&gt; [-Value] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceGlobalSetting [-InputObject] &lt;HPOneView.Appliance.GlobalSetting&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 (Reserved for future use) Updates the value for an existing global parameter.
 

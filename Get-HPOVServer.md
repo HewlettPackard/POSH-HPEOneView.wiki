@@ -10,11 +10,11 @@
 <p>
 Retrieve Server Hardware resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServer[ [-Name] &lt;String&gt;][ [-ServerName] &lt;String&gt;][ [-Status] &lt;String[]&gt;][ [-NoProfile] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Count] &lt;int&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServer [[-Name] &lt;String&gt;] [[-ServerName] &lt;String&gt;] [[-Status] &lt;String[]&gt;] [[-NoProfile] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Count] &lt;int&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of server hardware resources, a specific server with the specified name, or server hardware resources without an assigned Server Profile.  Returned resources will display:
 
@@ -31,9 +31,7 @@ Obtain a collection of server hardware resources, a specific server with the spe
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -235,7 +233,6 @@ Return only servers that are currently reporting Warning or Critical status.
 * [ConvertTo-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/ConvertTo-HPOVServerProfileTemplate)
 * [Copy-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Copy-HPOVServerProfile)
 * [Get-HPOVServerHardwareType](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerHardwareType)
-* [Get-HPOVServerOneTimeBoot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerOneTimeBoot)
 * [Get-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
 * [Get-HPOVServerProfileConnectionList](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileConnectionList)
 * [Get-HPOVServerProfileMessage](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfileMessage)
@@ -255,7 +252,6 @@ Return only servers that are currently reporting Warning or Critical status.
 * [Save-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfile)
 * [Save-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVServerProfileTemplate)
 * [Set-HPOVServerHardwareType](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerHardwareType)
-* [Set-HPOVServerOneTimeBoot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerOneTimeBoot)
 * [Set-HPOVServerPower](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerPower)
 * [Set-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfile)
 * [Set-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfileTemplate)
@@ -264,6 +260,8 @@ Return only servers that are currently reporting Warning or Critical status.
 * [Update-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServer)
 * [Update-HPOVServerHardwareLicenseIntent](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerHardwareLicenseIntent)
 * [Update-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
+* [Get-HPOVServerOneTimeBoot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerOneTimeBoot)
+* [Set-HPOVServerOneTimeBoot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerOneTimeBoot)
 
 
 ***
@@ -276,11 +274,11 @@ Return only servers that are currently reporting Warning or Critical status.
 <p>
 Retrieve Server Hardware resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServer[ [-Name] &lt;String&gt;][ [-ServerName] &lt;String&gt;][ [-Status] &lt;String[]&gt;][ [-NoProfile] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Count] &lt;int&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServer [[-Name] &lt;String&gt;] [[-ServerName] &lt;String&gt;] [[-Status] &lt;String[]&gt;] [[-NoProfile] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Count] &lt;int&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of server hardware resources, a specific server with the specified name, or server hardware resources without an assigned Server Profile.  Returned resources will display:
 
@@ -540,11 +538,11 @@ Return only servers that are currently reporting Warning or Critical status.
 <p>
 Retrieve Server Hardware resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServer[ [-Name] &lt;String&gt;][ [-ServerName] &lt;String&gt;][ [-NoProfile] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Count] &lt;int&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServer [[-Name] &lt;String&gt;] [[-ServerName] &lt;String&gt;] [[-NoProfile] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Count] &lt;int&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of server hardware resources, a specific server with the specified name, or server hardware resources without an assigned Server Profile.  Returned resources will display:
 

@@ -10,11 +10,11 @@
 <p>
 Attach an existing server profile to a server profile template
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Join-HPOVServerProfileToTemplate [-Template] &lt;Object&gt; [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Binds a server profile resource to the provided server profile template
 
@@ -22,8 +22,6 @@ Binds a server profile resource to the provided server profile template
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -31,7 +29,6 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>$Global:ConnectedSessions</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ServerProfile &lt;Object&gt;<p>
-Aliases [-Profile, -p]
 A server profile name, URI, or resource object
 
 <table><tbody><tr><td>Aliases</td><td>p, Profile</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -100,11 +97,11 @@ Attaches the server profile template named MyTemplate to the server profile name
 <p>
 Attach an existing server profile to a server profile template
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Join-HPOVServerProfileToTemplate [-Template] &lt;Object&gt; [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Binds a server profile resource to the provided server profile template
 
@@ -190,11 +187,11 @@ Attaches the server profile template named MyTemplate to the server profile name
 <p>
 Attach an existing server profile to a server profile template
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Join-HPOVServerProfileToTemplate [-Template] &lt;Object&gt; [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Binds a server profile resource to the provided server profile template
 

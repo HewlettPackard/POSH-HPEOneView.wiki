@@ -10,12 +10,12 @@
 <p>
 Save existing backups on an appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Save-HPOVBackup[ [-Location] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Save-HPOVBackup [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
 
@@ -27,9 +27,7 @@ Use this cmdlet to save the created appliance backup files.  Use the -SaveRemote
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -104,12 +102,12 @@ Save the found backup file to the specified location.
 <p>
 Save existing backups on an appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Save-HPOVBackup[ [-Location] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Save-HPOVBackup [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
 
@@ -198,12 +196,12 @@ Save the found backup file to the specified location.
 <p>
 Save existing backups on an appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Save-HPOVBackup[ [-Location] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt;[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Save-HPOVBackup [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides the ability to save your configuration settings and management data to a backup file and enables you to use that backup to restore a corrupted appliance in the event of a catastrophic failure.
 

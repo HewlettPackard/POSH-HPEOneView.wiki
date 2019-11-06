@@ -10,11 +10,11 @@
 <p>
 Retrieve Synergy Composer node information.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVComposerNode[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVComposerNode [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of Synergy Composer node resources.  This includes status, state, model, firmware version, and role.
 
@@ -22,9 +22,7 @@ Obtain a collection of Synergy Composer node resources.  This includes status, s
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -86,11 +84,11 @@ Return all Synergy Composer nodes
 <p>
 Retrieve Synergy Composer node information.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVComposerNode[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVComposerNode [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of Synergy Composer node resources.  This includes status, state, model, firmware version, and role.
 
@@ -162,11 +160,11 @@ Return all Synergy Composer nodes
 <p>
 Retrieve Synergy Composer node information.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVComposerNode[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVComposerNode [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of Synergy Composer node resources.  This includes status, state, model, firmware version, and role.
 

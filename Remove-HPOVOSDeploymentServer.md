@@ -10,11 +10,11 @@
 <p>
 Remove an HPE Synergy Image Streamer OS Deployment server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVOSDeploymentServer [-InputObject] &lt;HPOneView.Appliance.OSDeploymentServer&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVOSDeploymentServer [-InputObject] &lt;HPOneView.Appliance.OSDeploymentServer&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Deleting an Image Streamer OS deployment server removes the management and storage networking configurations of all the Image Streamer appliances configured in HPE OneView. In addition, the Image Streamer appliances are reset to factory defaults, removing all OS deployment artifacts and all OS volumes.
 
@@ -24,9 +24,7 @@ In order to successfully remove an OS Deployment Server, all associated Logical 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -103,11 +101,11 @@ Remove OS Deployment Servers from the appliance.
 <p>
 Remove an HPE Synergy Image Streamer OS Deployment server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVOSDeploymentServer [-InputObject] &lt;HPOneView.Appliance.OSDeploymentServer&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVOSDeploymentServer [-InputObject] &lt;HPOneView.Appliance.OSDeploymentServer&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Deleting an Image Streamer OS deployment server removes the management and storage networking configurations of all the Image Streamer appliances configured in HPE OneView. In addition, the Image Streamer appliances are reset to factory defaults, removing all OS deployment artifacts and all OS volumes.
 
@@ -196,11 +194,11 @@ Remove OS Deployment Servers from the appliance.
 <p>
 Remove an HPE Synergy Image Streamer OS Deployment server.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVOSDeploymentServer [-InputObject] &lt;HPOneView.Appliance.OSDeploymentServer&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVOSDeploymentServer [-InputObject] &lt;HPOneView.Appliance.OSDeploymentServer&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Deleting an Image Streamer OS deployment server removes the management and storage networking configurations of all the Image Streamer appliances configured in HPE OneView. In addition, the Image Streamer appliances are reset to factory defaults, removing all OS deployment artifacts and all OS volumes.
 

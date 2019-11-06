@@ -10,13 +10,13 @@
 <p>
 Retrieve Server Profile resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt;[ [-NonCompliant] &lt;SwitchParameter&gt;][ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfile[ [-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfile[ [-Detailed] &lt;SwitchParameter&gt;] [-Name] &lt;String&gt;[ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt; [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfile [[-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfile [[-Detailed] &lt;SwitchParameter&gt;] [-Name] &lt;String&gt; [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
     
@@ -26,9 +26,7 @@ This will also provide the ability to export Server Profile objects to their own
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -50,7 +48,6 @@ Specify the label associated with resources.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
-Aliases [-profile]
 The name of the server profile resource to be returned.  All server profile resources will be returned if omitted.  Supports * wildcard character.
 
 <table><tbody><tr><td>Aliases</td><td>profile</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -76,13 +73,11 @@ Optional parameter that can be included with the List switch parameter to only d
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -export &lt;SwitchParameter&gt;<p>
-Aliases [-x]
 Switch used to export Server Profile object to JSON encoded file.
 
 <table><tbody><tr><td>Aliases</td><td>x</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -location &lt;String&gt;<p>
-Aliases [-save]
 Location where to save the Server Profile
 
 <table><tbody><tr><td>Aliases</td><td>save</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -198,6 +193,8 @@ Save Profile1 Server Profile object to its own backup file in C:\profiles.
 * [Set-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfile)
 * [Set-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfileTemplate)
 * [Update-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
+* [Get-HPOVServerOneTimeBoot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerOneTimeBoot)
+* [Set-HPOVServerOneTimeBoot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerOneTimeBoot)
 
 
 ***
@@ -210,13 +207,13 @@ Save Profile1 Server Profile object to its own backup file in C:\profiles.
 <p>
 Retrieve Server Profile resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt;[ [-NonCompliant] &lt;SwitchParameter&gt;][ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfile[ [-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfile[ [-Detailed] &lt;SwitchParameter&gt;] [-Name] &lt;String&gt;[ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt; [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfile [[-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfile [[-Detailed] &lt;SwitchParameter&gt;] [-Name] &lt;String&gt; [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
     
@@ -410,13 +407,13 @@ Save Profile1 Server Profile object to its own backup file in C:\profiles.
 <p>
 Retrieve Server Profile resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt;[ [-NonCompliant] &lt;SwitchParameter&gt;][ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfile[ [-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt;[ [-Unassigned] &lt;SwitchParameter&gt;][ [-InputObject] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVServerProfile[ [-Detailed] &lt;SwitchParameter&gt;] [-Name] &lt;String&gt;[ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt; [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfile [[-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVServerProfile [[-Detailed] &lt;SwitchParameter&gt;] [-Name] &lt;String&gt; [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
     

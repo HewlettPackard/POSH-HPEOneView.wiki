@@ -10,11 +10,11 @@
 <p>
 GRetrieve Appliance SNMP Read Community.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVSnmpReadCommunity [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Get the configured appliance SNMP Read Community string.
 
@@ -22,9 +22,7 @@ Get the configured appliance SNMP Read Community string.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -76,11 +74,11 @@ Retrieve the SNMP Read Community string the appliance is configured to use from 
 <p>
 GRetrieve Appliance SNMP Read Community.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVSnmpReadCommunity [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Get the configured appliance SNMP Read Community string.
 
@@ -142,11 +140,11 @@ Retrieve the SNMP Read Community string the appliance is configured to use from 
 <p>
 GRetrieve Appliance SNMP Read Community.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVSnmpReadCommunity [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Get the configured appliance SNMP Read Community string.
 

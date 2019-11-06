@@ -10,14 +10,14 @@
 <p>
 Configure Remote Support and authorize appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt;[ [-OptimizeOptIn] &lt;SwitchParameter&gt;][ [-AutoEnableDevices] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt;[ [-InsightOnlineUsername] &lt;String&gt;][ [-InsightOnlinePassword] &lt;SecureString&gt;][ [-OptimizeOptIn] &lt;SwitchParameter&gt;][ [-AutoEnableDevices] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVRemoteSupport [-Enable] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVRemoteSupport [-Disable] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [[-OptimizeOptIn] &lt;SwitchParameter&gt;] [[-AutoEnableDevices] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [[-InsightOnlineUsername] &lt;String&gt;] [[-InsightOnlinePassword] &lt;SecureString&gt;] [[-OptimizeOptIn] &lt;SwitchParameter&gt;] [[-AutoEnableDevices] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupport [-Enable] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupport [-Disable] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Register with Hewlett Packard Enterprise to allow automatic case creation for hardware failures on servers and enclosures and to enable Proactive Care. Once enabled, all eligible devices added in the future will be automatically enabled for remote support.
 
@@ -36,9 +36,7 @@ Remote support is secure. No business data is collected, only device-specific co
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -166,14 +164,14 @@ Enable Remote Support after it was previously disabled for the specific applianc
 <p>
 Configure Remote Support and authorize appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt;[ [-OptimizeOptIn] &lt;SwitchParameter&gt;][ [-AutoEnableDevices] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt;[ [-InsightOnlineUsername] &lt;String&gt;][ [-InsightOnlinePassword] &lt;SecureString&gt;][ [-OptimizeOptIn] &lt;SwitchParameter&gt;][ [-AutoEnableDevices] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVRemoteSupport [-Enable] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVRemoteSupport [-Disable] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [[-OptimizeOptIn] &lt;SwitchParameter&gt;] [[-AutoEnableDevices] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [[-InsightOnlineUsername] &lt;String&gt;] [[-InsightOnlinePassword] &lt;SecureString&gt;] [[-OptimizeOptIn] &lt;SwitchParameter&gt;] [[-AutoEnableDevices] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupport [-Enable] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupport [-Disable] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Register with Hewlett Packard Enterprise to allow automatic case creation for hardware failures on servers and enclosures and to enable Proactive Care. Once enabled, all eligible devices added in the future will be automatically enabled for remote support.
 
@@ -322,14 +320,14 @@ Enable Remote Support after it was previously disabled for the specific applianc
 <p>
 Configure Remote Support and authorize appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt;[ [-OptimizeOptIn] &lt;SwitchParameter&gt;][ [-AutoEnableDevices] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [-InsightOnlineUsername] &lt;String&gt; [-InsightOnlinePassword] &lt;SecureString&gt;[ [-OptimizeOptIn] &lt;SwitchParameter&gt;][ [-AutoEnableDevices] &lt;bool&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVRemoteSupport [-Enable] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVRemoteSupport [-Disable] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [[-OptimizeOptIn] &lt;SwitchParameter&gt;] [[-AutoEnableDevices] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [-InsightOnlineUsername] &lt;String&gt; [-InsightOnlinePassword] &lt;SecureString&gt; [[-OptimizeOptIn] &lt;SwitchParameter&gt;] [[-AutoEnableDevices] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupport [-Enable] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVRemoteSupport [-Disable] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Register with Hewlett Packard Enterprise to allow automatic case creation for hardware failures on servers and enclosures and to enable Proactive Care. Once enabled, all eligible devices added in the future will be automatically enabled for remote support.
 

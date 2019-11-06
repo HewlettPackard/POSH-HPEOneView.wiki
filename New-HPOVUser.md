@@ -10,11 +10,11 @@
 <p>
 Create a new user account.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt;[ [-ScopePermissions] &lt;Array&gt;][ [-EmailAddress] &lt;String&gt;][ [-OfficePhone] &lt;String&gt;][ [-MobilePhone] &lt;String&gt;][ [-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Create a new local user account on the management appliance
 
@@ -22,9 +22,7 @@ Create a new local user account on the management appliance
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectSessions}
 
@@ -62,7 +60,6 @@ Passwords must be at least 8 characters.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Roles &lt;Array&gt;<p>
-Aliases [-r, -role]
 The role(s) to assign to the Directroy Group, in System.Collections.ArrayList format.  Accepted values are noted within the ApplianceRoles property of the HPOneView.Appliance.Connection object stored in the $Global:ConnectedSessions variable.
 
 Example: $roles = "Server administrator","Network administrator"
@@ -132,11 +129,11 @@ Create the Sally user account, and assigning to the Server Administrator and Net
 <p>
 Create a new user account.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt;[ [-ScopePermissions] &lt;Array&gt;][ [-EmailAddress] &lt;String&gt;][ [-OfficePhone] &lt;String&gt;][ [-MobilePhone] &lt;String&gt;][ [-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Create a new local user account on the management appliance
 
@@ -254,11 +251,11 @@ Create the Sally user account, and assigning to the Server Administrator and Net
 <p>
 Create a new user account.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt;[ [-ScopePermissions] &lt;Array&gt;][ [-EmailAddress] &lt;String&gt;][ [-OfficePhone] &lt;String&gt;][ [-MobilePhone] &lt;String&gt;][ [-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Create a new local user account on the management appliance
 

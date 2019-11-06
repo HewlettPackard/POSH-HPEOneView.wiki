@@ -10,11 +10,11 @@
 <p>
 Remove Remote Support support and reseller partners.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVRemoteSupportPartner [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVRemoteSupportPartner [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to remove defined Remote Support partner from a specified or all appliances.
 
@@ -22,9 +22,7 @@ Use this Cmdlet to remove defined Remote Support partner from a specified or all
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -91,11 +89,11 @@ Remove the specified remote support partner from the appliance.
 <p>
 Remove Remote Support support and reseller partners.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVRemoteSupportPartner [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVRemoteSupportPartner [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to remove defined Remote Support partner from a specified or all appliances.
 
@@ -172,11 +170,11 @@ Remove the specified remote support partner from the appliance.
 <p>
 Remove Remote Support support and reseller partners.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVRemoteSupportPartner [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVRemoteSupportPartner [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to remove defined Remote Support partner from a specified or all appliances.
 

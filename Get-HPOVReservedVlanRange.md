@@ -10,11 +10,11 @@
 <p>
 Get the reserved VLAN range for HPE Synergy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVReservedVlanRange[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVReservedVlanRange [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 By default, HPE Synergy reserves a sepcific VLAN range for Tunnel, untagged and FC networks for HPE Synergy Virtual Connect.  This default range is 3967-4095.  The range can be modified using Set-HPOVReservedVlanRange if none of the specified network resources have been created.
 
@@ -22,9 +22,7 @@ By default, HPE Synergy reserves a sepcific VLAN range for Tunnel, untagged and 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -76,11 +74,11 @@ Get the defined reserved VLAN range on the connected HPE Synergy appliance.
 <p>
 Get the reserved VLAN range for HPE Synergy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVReservedVlanRange[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVReservedVlanRange [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 By default, HPE Synergy reserves a sepcific VLAN range for Tunnel, untagged and FC networks for HPE Synergy Virtual Connect.  This default range is 3967-4095.  The range can be modified using Set-HPOVReservedVlanRange if none of the specified network resources have been created.
 
@@ -142,11 +140,11 @@ Get the defined reserved VLAN range on the connected HPE Synergy appliance.
 <p>
 Get the reserved VLAN range for HPE Synergy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVReservedVlanRange[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVReservedVlanRange [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 By default, HPE Synergy reserves a sepcific VLAN range for Tunnel, untagged and FC networks for HPE Synergy Virtual Connect.  This default range is 3967-4095.  The range can be modified using Set-HPOVReservedVlanRange if none of the specified network resources have been created.
 

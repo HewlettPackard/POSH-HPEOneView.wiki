@@ -10,11 +10,11 @@
 <p>
 Start an HPOV Library Verbose Trace.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVCommandTrace [-ScriptBlock] &lt;ScriptBlock&gt; [-Location] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will assist the user in setting up the PowerShell environment to generate and capture Verbose output from HPOV Library Cmdlets.  Once this Cmdlet has been executed, the prior HPOV Cmdlets can be executed, without the need of using the `-Cerbose` switch.
 
@@ -84,11 +84,11 @@ Start a new library trace, which will create a file in the `C:	emp` directory.
 <p>
 Start an HPOV Library Verbose Trace.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVCommandTrace [-ScriptBlock] &lt;ScriptBlock&gt; [-Location] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will assist the user in setting up the PowerShell environment to generate and capture Verbose output from HPOV Library Cmdlets.  Once this Cmdlet has been executed, the prior HPOV Cmdlets can be executed, without the need of using the `-Cerbose` switch.
 
@@ -158,11 +158,11 @@ Start a new library trace, which will create a file in the `C:	emp` directory.
 <p>
 Start an HPOV Library Verbose Trace.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVCommandTrace [-ScriptBlock] &lt;ScriptBlock&gt; [-Location] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will assist the user in setting up the PowerShell environment to generate and capture Verbose output from HPOV Library Cmdlets.  Once this Cmdlet has been executed, the prior HPOV Cmdlets can be executed, without the need of using the `-Cerbose` switch.
 

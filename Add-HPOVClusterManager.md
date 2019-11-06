@@ -10,13 +10,13 @@
 <p>
 Add new hypervisor manager.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVClusterManager [-Hostname] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-DisplayName] &lt;String&gt;][ [-Port] &lt;int&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-Scope] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVClusterManager [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential&gt; [[-DisplayName] &lt;String&gt;] [[-Port] &lt;int&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
-You can register a new hypervisor manager with HPE OneView by providing the hostname and credentials. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile. 
+You can register a new hypervisor cluster manager with HPE OneView by providing the hostname and credentials. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile. 
 
 A valid hypervisor manager certificate must be added to HPE OneView trust store to be able to successfully communicate with a hypervisor manager.
 
@@ -25,10 +25,8 @@ The user must have an infrastructure administrator privilege to register or upda
 
 ### Parameters
 
--ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+-ApplianceConnection &lt;Object&gt;<p>
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -40,9 +38,9 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Credential &lt;PSCredential&gt;<p>
-Use this parameter if you want to provide a PSCredential object.
+Use this parameter to provide the cluster manager credentials.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -DisplayName &lt;String&gt;<p>
 Override display name of the hypervisor manager. By default Hostname will be used.
@@ -60,7 +58,7 @@ HTTPS port of the target hypervisor manager. Default is 443.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>443</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Scope &lt;Object&gt;<p>
-Provide an HPOneView.Appliance.ScopeCollection resource object to initially associate with.  Resource can also be added to scope using the Add-HPOVResourceToScope Cmdlet.
+Provide an [HPOneView.Appliance.ScopeCollection] resource object to initially associate with.  Resource can also be added to scope using the Add-HPOVResourceToScope Cmdlet.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>AllResourcesInScope</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -83,7 +81,7 @@ _**None.  You cannot pipe objects to this cmdlet.**_
 
 ### Return Values
 
-_**HPOneView.Appliance.TaskResource [Other]**_
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
 
  
 
@@ -117,11 +115,11 @@ Add hypervisor manager by providing prompted PSCredential.
 <p>
 Add new hypervisor manager.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVClusterManager [-Hostname] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-DisplayName] &lt;String&gt;][ [-Port] &lt;int&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-Scope] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVClusterManager [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-DisplayName] &lt;String&gt;] [[-Port] &lt;int&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 You can register a new hypervisor manager with HPE OneView by providing the hostname and credentials. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile. 
 
@@ -224,11 +222,11 @@ Add hypervisor manager by providing prompted PSCredential.
 <p>
 Add new hypervisor manager.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVClusterManager [-Hostname] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-DisplayName] &lt;String&gt;][ [-Port] &lt;int&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-Scope] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVClusterManager [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-DisplayName] &lt;String&gt;] [[-Port] &lt;int&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 You can register a new hypervisor manager with HPE OneView by providing the hostname and credentials. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile. 
 

@@ -10,11 +10,11 @@
 <p>
 Get role of user.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVRole [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Deprecated cmdlet as of v2.0.  Please use the Get-HPOVUser CMDLET to retrieve User Roles.
 
@@ -60,11 +60,11 @@ _**None.**_
 <p>
 Get role of user.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVRole [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Deprecated cmdlet as of v2.0.  Please use the Get-HPOVUser CMDLET to retrieve User Roles.
 
@@ -110,11 +110,11 @@ _**None.**_
 <p>
 Get role of user.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVRole [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Deprecated cmdlet as of v2.0.  Please use the Get-HPOVUser CMDLET to retrieve User Roles.
 

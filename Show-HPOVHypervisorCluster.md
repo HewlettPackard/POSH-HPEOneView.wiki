@@ -10,11 +10,11 @@
 <p>
 Default content
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVHypervisorCluster [-Name] &lt;string&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVHypervisorCluster [-Name] &lt;string&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Default content
 
@@ -22,9 +22,7 @@ Default content
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -70,11 +68,11 @@ Default example
 <p>
 Default content
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVHypervisorCluster [-Name] &lt;string&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVHypervisorCluster [-Name] &lt;string&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Default content
 
@@ -130,11 +128,11 @@ Default example
 <p>
 Default content
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVHypervisorCluster [-Name] &lt;string&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVHypervisorCluster [-Name] &lt;string&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Default content
 

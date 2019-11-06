@@ -10,11 +10,11 @@
 <p>
 Reset appliance connection active permissions back to login default.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Pop-HPOVAppliancePermission[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Pop-HPOVAppliancePermission [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Upon successful login, the caller can change their active permissions, and operate in a less priviledge mode at anytime by using the Push-HPOVAppliancePermission.  Use this Cmdlet to reset the appliance connection active permissions.  A new SessionID token will be stored within the ApplianceConnection, and the ConnectionPermissions within the ActivePermissions property that were not provided will have their State set to "true".
 
@@ -22,9 +22,7 @@ Upon successful login, the caller can change their active permissions, and opera
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -76,11 +74,11 @@ Reset appliance connection active permissions to default.
 <p>
 Reset appliance connection active permissions back to login default.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Pop-HPOVAppliancePermission[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Pop-HPOVAppliancePermission [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Upon successful login, the caller can change their active permissions, and operate in a less priviledge mode at anytime by using the Push-HPOVAppliancePermission.  Use this Cmdlet to reset the appliance connection active permissions.  A new SessionID token will be stored within the ApplianceConnection, and the ConnectionPermissions within the ActivePermissions property that were not provided will have their State set to "true".
 
@@ -142,11 +140,11 @@ Reset appliance connection active permissions to default.
 <p>
 Reset appliance connection active permissions back to login default.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Pop-HPOVAppliancePermission[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Pop-HPOVAppliancePermission [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Upon successful login, the caller can change their active permissions, and operate in a less priviledge mode at anytime by using the Push-HPOVAppliancePermission.  Use this Cmdlet to reset the appliance connection active permissions.  A new SessionID token will be stored within the ApplianceConnection, and the ConnectionPermissions within the ActivePermissions property that were not provided will have their State set to "true".
 

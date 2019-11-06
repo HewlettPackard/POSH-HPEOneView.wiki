@@ -9,11 +9,11 @@
 <p>
 Show available Nimble Performance Policies.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVStorageSystemPerformancePolicy [-InputObject] &lt;Object&gt;[ [-Name] &lt;string&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVStorageSystemPerformancePolicy [-InputObject] &lt;Object&gt; [[-Name] &lt;string&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to show available Nimble Performance Policies in order to set a desired perforamnce policy value when provisioning a new volume or creating a new volume template.
 
@@ -75,11 +75,11 @@ Default example
 <p>
 Show available Nimble Performance Policies.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Show-HPOVStorageSystemPerformancePolicy [-InputObject] &lt;Object&gt;[ [-Name] &lt;string&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVStorageSystemPerformancePolicy [-InputObject] &lt;Object&gt; [[-Name] &lt;string&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to show available Nimble Performance Policies in order to set a desired perforamnce policy value when provisioning a new volume or creating a new volume template.
 

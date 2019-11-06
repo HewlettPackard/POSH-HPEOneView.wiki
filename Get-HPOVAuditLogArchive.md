@@ -10,11 +10,11 @@
 <p>
 Download appliance audit log.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVAuditLogArchive [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to download the on appliance audit log.
 
@@ -76,11 +76,11 @@ Save the Appliance audit log archive to C:	emp
 <p>
 Download appliance audit log.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVAuditLogArchive [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to download the on appliance audit log.
 
@@ -142,11 +142,11 @@ Save the Appliance audit log archive to C:	emp
 <p>
 Download appliance audit log.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVAuditLogArchive [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to download the on appliance audit log.
 

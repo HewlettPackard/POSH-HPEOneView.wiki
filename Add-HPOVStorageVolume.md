@@ -10,11 +10,11 @@
 <p>
 Import an existing Storage Volume resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-StorageDeviceName] &lt;String&gt; [-VolumeName] &lt;String&gt; [-VolumeID] &lt;String&gt; [-Description] &lt;String&gt;[ [-Shared] &lt;SwitchParameter&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-StorageDeviceName] &lt;String&gt; [-VolumeName] &lt;String&gt; [-VolumeID] &lt;String&gt; [-Description] &lt;String&gt; [[-Shared] &lt;SwitchParameter&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will help add an existing storage volume that was provisioned on the Storage System.  The volume should not be exported or assigned to a server or groups of servers.  The Storage Volume also must reside in the Managed Domain of the Stroage System that the appliance managed.  The Storage Volume"s WWN will be needed.
 
@@ -22,8 +22,6 @@ This cmdlet will help add an existing storage volume that was provisioned on the
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -47,7 +45,7 @@ Default: Private
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -StorageDeviceName &lt;String&gt;<p>
-The Storage Systems" Device Name of the volume.  This can be found in either the 3PAR IMC, CLI or HPE SSMC by looking at the provisionined volume and copying the "Name" property.
+The Storage Systems Device Name of the volume.  This can be found in either the 3PAR IMC, CLI or HPE SSMC by looking at the provisionined volume and copying the "Name" property.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -57,13 +55,11 @@ The Storage System where the volume will be imported from.  Volume to be importe
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -VolumeID &lt;String&gt;<p>
-Aliases [-volid, -id, -wwn]
 The 128bit WWN FC address of the volume to be imported.  Address must be in the following format: AA:BB:CC:DD:EE:AA:BB:CC:DD:EE:AA:BB:CC:DD:EE:AA
 
 <table><tbody><tr><td>Aliases</td><td>volid, id, wwn</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -VolumeName &lt;String&gt;<p>
-Aliases [-name]
 Specify the Storage Volume Name.
 
 <table><tbody><tr><td>Aliases</td><td>Name</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -140,11 +136,11 @@ Import a volume using the storage device name "MyStorageVolName1" on the "3ParSy
 <p>
 Import an existing Storage Volume resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-StorageDeviceName] &lt;String&gt; [-VolumeName] &lt;String&gt; [-VolumeID] &lt;String&gt; [-Description] &lt;String&gt;[ [-Shared] &lt;SwitchParameter&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-StorageDeviceName] &lt;String&gt; [-VolumeName] &lt;String&gt; [-VolumeID] &lt;String&gt; [-Description] &lt;String&gt; [[-Shared] &lt;SwitchParameter&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will help add an existing storage volume that was provisioned on the Storage System.  The volume should not be exported or assigned to a server or groups of servers.  The Storage Volume also must reside in the Managed Domain of the Stroage System that the appliance managed.  The Storage Volume"s WWN will be needed.
 
@@ -270,11 +266,11 @@ Import a volume using the storage device name "MyStorageVolName1" on the "3ParSy
 <p>
 Import an existing Storage Volume resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-StorageDeviceName] &lt;String&gt; [-VolumeName] &lt;String&gt; [-VolumeID] &lt;String&gt; [-Description] &lt;String&gt;[ [-Shared] &lt;SwitchParameter&gt;][ [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-StorageDeviceName] &lt;String&gt; [-VolumeName] &lt;String&gt; [-VolumeID] &lt;String&gt; [-Description] &lt;String&gt; [[-Shared] &lt;SwitchParameter&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will help add an existing storage volume that was provisioned on the Storage System.  The volume should not be exported or assigned to a server or groups of servers.  The Storage Volume also must reside in the Managed Domain of the Stroage System that the appliance managed.  The Storage Volume"s WWN will be needed.
 

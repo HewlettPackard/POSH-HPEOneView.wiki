@@ -10,12 +10,12 @@
 <p>
 Create a new SNMPv3 user from appliance or Logical Interconnect/Switch resoure.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt;[ [-SecurityLevel] &lt;String&gt;][ [-AuthProtocol] &lt;String&gt;][ [-AuthPassword] &lt;SecureString&gt;][ [-PrivProtocol] &lt;String&gt;][ [-PrivPassword] &lt;SecureString&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [-ApplianceSnmpUser] &lt;SwitchParameter&gt;[ [-SecurityLevel] &lt;String&gt;][ [-AuthProtocol] &lt;String&gt;][ [-AuthPassword] &lt;SecureString&gt;][ [-PrivProtocol] &lt;String&gt;][ [-PrivPassword] &lt;SecureString&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [[-SecurityLevel] &lt;String&gt;] [[-AuthProtocol] &lt;String&gt;] [[-AuthPassword] &lt;SecureString&gt;] [[-PrivProtocol] &lt;String&gt;] [[-PrivPassword] &lt;SecureString&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [-ApplianceSnmpUser] &lt;SwitchParameter&gt; [[-SecurityLevel] &lt;String&gt;] [[-AuthProtocol] &lt;String&gt;] [[-AuthPassword] &lt;SecureString&gt;] [[-PrivProtocol] &lt;String&gt;] [[-PrivPassword] &lt;SecureString&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView can be used as a proxy to forward device traps from servers and enclosures (OA) to other SNMP-enabled applications on the network. HPE OneView can forward traps, as SNMPv3 or SNMPv1 traps, to configured destinations.
 
@@ -31,9 +31,7 @@ Privileges: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -148,12 +146,12 @@ Create a new SNMPv3 user for the appliance.
 <p>
 Create a new SNMPv3 user from appliance or Logical Interconnect/Switch resoure.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt;[ [-SecurityLevel] &lt;String&gt;][ [-AuthProtocol] &lt;String&gt;][ [-AuthPassword] &lt;SecureString&gt;][ [-PrivProtocol] &lt;String&gt;][ [-PrivPassword] &lt;SecureString&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [-ApplianceSnmpUser] &lt;SwitchParameter&gt;[ [-SecurityLevel] &lt;String&gt;][ [-AuthProtocol] &lt;String&gt;][ [-AuthPassword] &lt;SecureString&gt;][ [-PrivProtocol] &lt;String&gt;][ [-PrivPassword] &lt;SecureString&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [[-SecurityLevel] &lt;String&gt;] [[-AuthProtocol] &lt;String&gt;] [[-AuthPassword] &lt;SecureString&gt;] [[-PrivProtocol] &lt;String&gt;] [[-PrivPassword] &lt;SecureString&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [-ApplianceSnmpUser] &lt;SwitchParameter&gt; [[-SecurityLevel] &lt;String&gt;] [[-AuthProtocol] &lt;String&gt;] [[-AuthPassword] &lt;SecureString&gt;] [[-PrivProtocol] &lt;String&gt;] [[-PrivPassword] &lt;SecureString&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView can be used as a proxy to forward device traps from servers and enclosures (OA) to other SNMP-enabled applications on the network. HPE OneView can forward traps, as SNMPv3 or SNMPv1 traps, to configured destinations.
 
@@ -286,12 +284,12 @@ Create a new SNMPv3 user for the appliance.
 <p>
 Create a new SNMPv3 user from appliance or Logical Interconnect/Switch resoure.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt;[ [-SecurityLevel] &lt;String&gt;][ [-AuthProtocol] &lt;String&gt;][ [-AuthPassword] &lt;SecureString&gt;][ [-PrivProtocol] &lt;String&gt;][ [-PrivPassword] &lt;SecureString&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [-ApplianceSnmpUser] &lt;SwitchParameter&gt;[ [-SecurityLevel] &lt;String&gt;][ [-AuthProtocol] &lt;String&gt;][ [-AuthPassword] &lt;SecureString&gt;][ [-PrivProtocol] &lt;String&gt;][ [-PrivPassword] &lt;SecureString&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [[-SecurityLevel] &lt;String&gt;] [[-AuthProtocol] &lt;String&gt;] [[-AuthPassword] &lt;SecureString&gt;] [[-PrivProtocol] &lt;String&gt;] [[-PrivPassword] &lt;SecureString&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [-ApplianceSnmpUser] &lt;SwitchParameter&gt; [[-SecurityLevel] &lt;String&gt;] [[-AuthProtocol] &lt;String&gt;] [[-AuthPassword] &lt;SecureString&gt;] [[-PrivProtocol] &lt;String&gt;] [[-PrivPassword] &lt;SecureString&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView can be used as a proxy to forward device traps from servers and enclosures (OA) to other SNMP-enabled applications on the network. HPE OneView can forward traps, as SNMPv3 or SNMPv1 traps, to configured destinations.
 

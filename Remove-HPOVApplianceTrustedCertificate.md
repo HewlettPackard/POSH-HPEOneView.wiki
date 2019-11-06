@@ -10,11 +10,11 @@
 <p>
 Remove X.509 SSL certificates from the appliace trusted store.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVApplianceTrustedCertificate[ [-InputObject] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVApplianceTrustedCertificate [[-InputObject] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will allow the Infrastructure Administrator to remove X.509 compliant SSL certificates on the appliance within its trusted store.
 
@@ -22,9 +22,7 @@ This Cmdlet will allow the Infrastructure Administrator to remove X.509 complian
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection objects or Name property values.
+Specify one or more [HPOneView.Appliance.Connection] objects or Name property values.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -99,11 +97,11 @@ Remove the specific trusted certificate from the appliances trusted certificate 
 <p>
 Remove X.509 SSL certificates from the appliace trusted store.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVApplianceTrustedCertificate[ [-InputObject] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVApplianceTrustedCertificate [[-InputObject] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will allow the Infrastructure Administrator to remove X.509 compliant SSL certificates on the appliance within its trusted store.
 
@@ -188,11 +186,11 @@ Remove the specific trusted certificate from the appliances trusted certificate 
 <p>
 Remove X.509 SSL certificates from the appliace trusted store.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVApplianceTrustedCertificate[ [-InputObject] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVApplianceTrustedCertificate [[-InputObject] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will allow the Infrastructure Administrator to remove X.509 compliant SSL certificates on the appliance within its trusted store.
 

@@ -10,11 +10,11 @@
 <p>
 Change the appliance current security mode.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceCurrentSecurityMode [-SecurityMode] &lt;HPOVApplianceAvailableSecurityMode&gt;[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceCurrentSecurityMode [-SecurityMode] &lt;HPOVApplianceAvailableSecurityMode&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to change the current security mode (Legacy, FIPS or CNSA) of the appliance. Before modifying the appliance security mode, a compatibility report should be run using the Show-HPOVApplianceSecurityModeCompatibilityReport. When changing active security mode will require an immediate appliance reboot.
 
@@ -22,9 +22,7 @@ Use this Cmdlet to change the current security mode (Legacy, FIPS or CNSA) of th
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -91,11 +89,11 @@ Put the appliance into CNSA mode. After confirmation prompt, appliance will imme
 <p>
 Change the appliance current security mode.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceCurrentSecurityMode [-SecurityMode] &lt;HPOVApplianceAvailableSecurityMode&gt;[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceCurrentSecurityMode [-SecurityMode] &lt;HPOVApplianceAvailableSecurityMode&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to change the current security mode (Legacy, FIPS or CNSA) of the appliance. Before modifying the appliance security mode, a compatibility report should be run using the Show-HPOVApplianceSecurityModeCompatibilityReport. When changing active security mode will require an immediate appliance reboot.
 
@@ -172,11 +170,11 @@ Put the appliance into CNSA mode. After confirmation prompt, appliance will imme
 <p>
 Change the appliance current security mode.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceCurrentSecurityMode [-SecurityMode] &lt;HPOVApplianceAvailableSecurityMode&gt;[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceCurrentSecurityMode [-SecurityMode] &lt;HPOVApplianceAvailableSecurityMode&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to change the current security mode (Legacy, FIPS or CNSA) of the appliance. Before modifying the appliance security mode, a compatibility report should be run using the Show-HPOVApplianceSecurityModeCompatibilityReport. When changing active security mode will require an immediate appliance reboot.
 

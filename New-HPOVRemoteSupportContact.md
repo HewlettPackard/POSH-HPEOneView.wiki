@@ -10,11 +10,11 @@
 <p>
 Configure new Remote Support contact.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVRemoteSupportContact [-Firstname] &lt;String&gt; [-Lastname] &lt;String&gt; [-Email] &lt;String&gt; [-PrimaryPhone] &lt;String&gt;[ [-AlternatePhone] &lt;String&gt;][ [-Language] &lt;String&gt;][ [-Notes] &lt;String&gt;][ [-Default] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRemoteSupportContact [-Firstname] &lt;String&gt; [-Lastname] &lt;String&gt; [-Email] &lt;String&gt; [-PrimaryPhone] &lt;String&gt; [[-AlternatePhone] &lt;String&gt;] [[-Language] &lt;String&gt;] [[-Notes] &lt;String&gt;] [[-Default] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to create a new Remote Support Contact.  The Remote Support Contact is used to identify authorized users HPE Support can contact for service events.  Only a single contact can be defined as the Default.  The Default contact cannot be removed, and at least 1 contact must be configured before attempting to register the appliance with HPE support using the Set-HPOVRemoteSupport Cmdlet.
 
@@ -27,9 +27,7 @@ The contacts alternate phone number.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -117,11 +115,11 @@ Configure a new user who is the default contact.
 <p>
 Configure new Remote Support contact.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVRemoteSupportContact [-Firstname] &lt;String&gt; [-Lastname] &lt;String&gt; [-Email] &lt;String&gt; [-PrimaryPhone] &lt;String&gt;[ [-AlternatePhone] &lt;String&gt;][ [-Language] &lt;String&gt;][ [-Notes] &lt;String&gt;][ [-Default] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRemoteSupportContact [-Firstname] &lt;String&gt; [-Lastname] &lt;String&gt; [-Email] &lt;String&gt; [-PrimaryPhone] &lt;String&gt; [[-AlternatePhone] &lt;String&gt;] [[-Language] &lt;String&gt;] [[-Notes] &lt;String&gt;] [[-Default] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to create a new Remote Support Contact.  The Remote Support Contact is used to identify authorized users HPE Support can contact for service events.  Only a single contact can be defined as the Default.  The Default contact cannot be removed, and at least 1 contact must be configured before attempting to register the appliance with HPE support using the Set-HPOVRemoteSupport Cmdlet.
 
@@ -224,11 +222,11 @@ Configure a new user who is the default contact.
 <p>
 Configure new Remote Support contact.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>New-HPOVRemoteSupportContact [-Firstname] &lt;String&gt; [-Lastname] &lt;String&gt; [-Email] &lt;String&gt; [-PrimaryPhone] &lt;String&gt;[ [-AlternatePhone] &lt;String&gt;][ [-Language] &lt;String&gt;][ [-Notes] &lt;String&gt;][ [-Default] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVRemoteSupportContact [-Firstname] &lt;String&gt; [-Lastname] &lt;String&gt; [-Email] &lt;String&gt; [-PrimaryPhone] &lt;String&gt; [[-AlternatePhone] &lt;String&gt;] [[-Language] &lt;String&gt;] [[-Notes] &lt;String&gt;] [[-Default] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to create a new Remote Support Contact.  The Remote Support Contact is used to identify authorized users HPE Support can contact for service events.  Only a single contact can be defined as the Default.  The Default contact cannot be removed, and at least 1 contact must be configured before attempting to register the appliance with HPE support using the Set-HPOVRemoteSupport Cmdlet.
 

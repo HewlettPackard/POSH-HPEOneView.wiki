@@ -10,11 +10,11 @@
 <p>
 Set the Default Appliance Connection.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVApplianceDefaultConnection [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 When establishing multiple Appliance Connections, this Cmdlet will help set one of the appliance connections stored in the ${Global:ConnectedSessions} variable to the default connection.  All Cmdlets that require a specific Appliance Connection will use the default.
 
@@ -103,11 +103,11 @@ Display the current appliance connections, then set the new default to "Applianc
 <p>
 Set the Default Appliance Connection.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVApplianceDefaultConnection [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 When establishing multiple Appliance Connections, this Cmdlet will help set one of the appliance connections stored in the ${Global:ConnectedSessions} variable to the default connection.  All Cmdlets that require a specific Appliance Connection will use the default.
 
@@ -196,11 +196,11 @@ Display the current appliance connections, then set the new default to "Applianc
 <p>
 Set the Default Appliance Connection.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Set-HPOVApplianceDefaultConnection [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 When establishing multiple Appliance Connections, this Cmdlet will help set one of the appliance connections stored in the ${Global:ConnectedSessions} variable to the default connection.  All Cmdlets that require a specific Appliance Connection will use the default.
 

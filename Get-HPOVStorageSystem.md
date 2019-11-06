@@ -10,12 +10,12 @@
 <p>
 Retrieve Storage System resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageSystem[ [-Name] &lt;String&gt;][ [-Hostname] &lt;String&gt;][ [-Family] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVStorageSystem[ [-SerialNumber] &lt;String&gt;][ [-Family] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageSystem [[-Name] &lt;String&gt;] [[-Hostname] &lt;String&gt;] [[-Family] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-Family] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will display all or a specific storage system configured on the HPE OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.  Use the List switch to display a report of the requested storage system(s).
 
@@ -23,9 +23,7 @@ This cmdlet will display all or a specific storage system configured on the HPE 
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -42,21 +40,16 @@ Display the specific Storage System by its hostname (IP Address or FQDN).
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -List &lt;SwitchParameter&gt;<p>
-Aliases [-Report]
 Generate a report of the specific or all storage systems.
 
 <table><tbody><tr><td>Aliases</td><td>Report</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
-Aliases [-SystemName]
-
 Display the specific Storage System by its system name.
 
 <table><tbody><tr><td>Aliases</td><td>SystemName</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SerialNumber &lt;String&gt;<p>
-Aliases [-SN]
-
 Search for the Storage System based on the resource serial number instead of the name.
 
 <table><tbody><tr><td>Aliases</td><td>SN</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -161,12 +154,12 @@ Show a report of the managed storage system(s).
 <p>
 Retrieve Storage System resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageSystem[ [-Name] &lt;String&gt;][ [-Hostname] &lt;String&gt;][ [-Family] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVStorageSystem[ [-SerialNumber] &lt;String&gt;][ [-Family] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageSystem [[-Name] &lt;String&gt;] [[-Hostname] &lt;String&gt;] [[-Family] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-Family] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will display all or a specific storage system configured on the HPE OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.  Use the List switch to display a report of the requested storage system(s).
 
@@ -312,12 +305,12 @@ Show a report of the managed storage system(s).
 <p>
 Retrieve Storage System resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageSystem[ [-Name] &lt;String&gt;][ [-Hostname] &lt;String&gt;][ [-Family] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVStorageSystem[ [-SerialNumber] &lt;String&gt;][ [-Family] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageSystem [[-Name] &lt;String&gt;] [[-Hostname] &lt;String&gt;] [[-Family] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-Family] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will display all or a specific storage system configured on the HPE OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.  Use the List switch to display a report of the requested storage system(s).
 

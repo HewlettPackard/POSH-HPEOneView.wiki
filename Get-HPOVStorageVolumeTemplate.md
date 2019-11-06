@@ -10,11 +10,11 @@
 <p>
 Retrieve Storage Volume Template (SVT) resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageVolumeTemplate[ [-Name] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolumeTemplate [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieve configured Storage Volume Template(s) from the appliance.
 
@@ -22,9 +22,7 @@ Retrieve configured Storage Volume Template(s) from the appliance.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectSessions}
 
@@ -36,7 +34,6 @@ Specify the label associated with resources.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
-Aliases [-templateName]
 The Storage Volume Template name.
 
 <table><tbody><tr><td>Aliases</td><td>TemplateName</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -119,11 +116,11 @@ Get the "R5SVT-1" template.
 <p>
 Retrieve Storage Volume Template (SVT) resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageVolumeTemplate[ [-Name] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolumeTemplate [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieve configured Storage Volume Template(s) from the appliance.
 
@@ -228,11 +225,11 @@ Get the "R5SVT-1" template.
 <p>
 Retrieve Storage Volume Template (SVT) resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageVolumeTemplate[ [-Name] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolumeTemplate [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieve configured Storage Volume Template(s) from the appliance.
 

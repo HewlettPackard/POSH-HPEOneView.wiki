@@ -10,11 +10,11 @@
 <p>
 Enable Remote Support for a supported resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Enable-HPOVRemoteSupport [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVRemoteSupport [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will enable Remote Support for a compute or enclosure resource.  If remote support has not been globally enabled and configured on the appliance, this Cmdlet will fail.
 
@@ -22,9 +22,7 @@ This Cmdlet will enable Remote Support for a compute or enclosure resource.  If 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -115,11 +113,11 @@ Get the specific enclosure reousrce and enable Remote Support.
 <p>
 Enable Remote Support for a supported resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Enable-HPOVRemoteSupport [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVRemoteSupport [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will enable Remote Support for a compute or enclosure resource.  If remote support has not been globally enabled and configured on the appliance, this Cmdlet will fail.
 
@@ -220,11 +218,11 @@ Get the specific enclosure reousrce and enable Remote Support.
 <p>
 Enable Remote Support for a supported resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Enable-HPOVRemoteSupport [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVRemoteSupport [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will enable Remote Support for a compute or enclosure resource.  If remote support has not been globally enabled and configured on the appliance, this Cmdlet will fail.
 

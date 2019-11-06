@@ -10,11 +10,11 @@
 <p>
 Configure appliance SMTP Reporting settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVSMTPConfig[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVSMTPConfig [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will retrieve the SMTP settings for the appliance.
 
@@ -22,9 +22,7 @@ This cmdlet will retrieve the SMTP settings for the appliance.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -75,11 +73,11 @@ Get SMTP Email Alert configuration from the default appliance connection.
 <p>
 Configure appliance SMTP Reporting settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVSMTPConfig[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVSMTPConfig [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will retrieve the SMTP settings for the appliance.
 
@@ -140,11 +138,11 @@ Get SMTP Email Alert configuration from the default appliance connection.
 <p>
 Configure appliance SMTP Reporting settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVSMTPConfig[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVSMTPConfig [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This cmdlet will retrieve the SMTP settings for the appliance.
 

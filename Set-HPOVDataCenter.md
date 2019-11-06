@@ -10,11 +10,11 @@
 <p>
 Modify an existing Datacenter resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVDataCenter [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Width] &lt;Float&gt; [-Depth] &lt;Float&gt;[ [-Millimeters] &lt;SwitchParameter&gt;][ [-ElectricalDerating] &lt;Int&gt;][ [-ElectricalDeratingType] &lt;String&gt;][ [-DefaultVoltage] &lt;Int&gt;][ [-Currency] &lt;String&gt;][ [-PowerCosts] &lt;Float&gt;][ [-CoolingCapacity] &lt;Int&gt;][ [-CoolingMultiplier] &lt;Float&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVDataCenter [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Width] &lt;Float&gt; [-Depth] &lt;Float&gt; [[-Millimeters] &lt;SwitchParameter&gt;] [[-ElectricalDerating] &lt;Int&gt;] [[-ElectricalDeratingType] &lt;String&gt;] [[-DefaultVoltage] &lt;Int&gt;] [[-Currency] &lt;String&gt;] [[-PowerCosts] &lt;Float&gt;] [[-CoolingCapacity] &lt;Int&gt;] [[-CoolingMultiplier] &lt;Float&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A data center represents a physically contiguous area in which racks containing IT equipment are located.
 For example, you have IT equipment in two rooms or on separate floors. You could create a data center for each of these areas.
@@ -27,9 +27,7 @@ This Cmdlet will create a new datacenter.  You will need to specify the Name and
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -192,11 +190,11 @@ Create a new datacenter with Remote Support settings.
 <p>
 Modify an existing Datacenter resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVDataCenter [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Width] &lt;Float&gt; [-Depth] &lt;Float&gt;[ [-Millimeters] &lt;SwitchParameter&gt;][ [-ElectricalDerating] &lt;Int&gt;][ [-ElectricalDeratingType] &lt;String&gt;][ [-DefaultVoltage] &lt;Int&gt;][ [-Currency] &lt;String&gt;][ [-PowerCosts] &lt;Float&gt;][ [-CoolingCapacity] &lt;Int&gt;][ [-CoolingMultiplier] &lt;Float&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVDataCenter [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Width] &lt;Float&gt; [-Depth] &lt;Float&gt; [[-Millimeters] &lt;SwitchParameter&gt;] [[-ElectricalDerating] &lt;Int&gt;] [[-ElectricalDeratingType] &lt;String&gt;] [[-DefaultVoltage] &lt;Int&gt;] [[-Currency] &lt;String&gt;] [[-PowerCosts] &lt;Float&gt;] [[-CoolingCapacity] &lt;Int&gt;] [[-CoolingMultiplier] &lt;Float&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A data center represents a physically contiguous area in which racks containing IT equipment are located.
 For example, you have IT equipment in two rooms or on separate floors. You could create a data center for each of these areas.
@@ -374,11 +372,11 @@ Create a new datacenter with Remote Support settings.
 <p>
 Modify an existing Datacenter resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVDataCenter [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Width] &lt;Float&gt; [-Depth] &lt;Float&gt;[ [-Millimeters] &lt;SwitchParameter&gt;][ [-ElectricalDerating] &lt;Int&gt;][ [-ElectricalDeratingType] &lt;String&gt;][ [-DefaultVoltage] &lt;Int&gt;][ [-Currency] &lt;String&gt;][ [-PowerCosts] &lt;Float&gt;][ [-CoolingCapacity] &lt;Int&gt;][ [-CoolingMultiplier] &lt;Float&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVDataCenter [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Width] &lt;Float&gt; [-Depth] &lt;Float&gt; [[-Millimeters] &lt;SwitchParameter&gt;] [[-ElectricalDerating] &lt;Int&gt;] [[-ElectricalDeratingType] &lt;String&gt;] [[-DefaultVoltage] &lt;Int&gt;] [[-Currency] &lt;String&gt;] [[-PowerCosts] &lt;Float&gt;] [[-CoolingCapacity] &lt;Int&gt;] [[-CoolingMultiplier] &lt;Float&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A data center represents a physically contiguous area in which racks containing IT equipment are located.
 For example, you have IT equipment in two rooms or on separate floors. You could create a data center for each of these areas.

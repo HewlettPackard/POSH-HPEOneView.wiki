@@ -10,11 +10,11 @@
 <p>
 Get appliance API version.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVXApiVersion [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Returns the API versions supported by the appliance.  You do not need to authenticate, or call Connect-HPOVMgmt, to an appliance in order to retrieve the supported REST API Versions by the appliance.
 
@@ -22,9 +22,7 @@ Returns the API versions supported by the appliance.  You do not need to authent
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -81,11 +79,11 @@ This example retrieves the minimum XApi version supported by the appliance and r
 <p>
 Get appliance API version.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVXApiVersion [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Returns the API versions supported by the appliance.  You do not need to authenticate, or call Connect-HPOVMgmt, to an appliance in order to retrieve the supported REST API Versions by the appliance.
 
@@ -152,11 +150,11 @@ This example retrieves the minimum XApi version supported by the appliance and r
 <p>
 Get appliance API version.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVXApiVersion [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Returns the API versions supported by the appliance.  You do not need to authenticate, or call Connect-HPOVMgmt, to an appliance in order to retrieve the supported REST API Versions by the appliance.
 

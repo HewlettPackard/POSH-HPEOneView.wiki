@@ -10,11 +10,11 @@
 <p>
 Create an Unmanaged Device.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [-MaxPower] &lt;Int32&gt; [-Height] &lt;Int32&gt; [-MacAddress] &lt;String&gt; [-IPv4Address] &lt;String&gt; [-IPv6Address] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  Creating a device does not provide the ability to manage it from HPE OneView.  The administrator will need to specify static characteristics of the device being added.  The unmanaged device can then be assigned into the appropriate rack manually.
 
@@ -22,8 +22,6 @@ HPE OneView provides administrators with the capability to define unmanaged devi
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -117,11 +115,11 @@ Create a new unmanaged switch device.
 <p>
 Create an Unmanaged Device.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [-MaxPower] &lt;Int32&gt; [-Height] &lt;Int32&gt; [-MacAddress] &lt;String&gt; [-IPv4Address] &lt;String&gt; [-IPv6Address] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  Creating a device does not provide the ability to manage it from HPE OneView.  The administrator will need to specify static characteristics of the device being added.  The unmanaged device can then be assigned into the appropriate rack manually.
 
@@ -224,11 +222,11 @@ Create a new unmanaged switch device.
 <p>
 Create an Unmanaged Device.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [-MaxPower] &lt;Int32&gt; [-Height] &lt;Int32&gt; [-MacAddress] &lt;String&gt; [-IPv4Address] &lt;String&gt; [-IPv6Address] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  Creating a device does not provide the ability to manage it from HPE OneView.  The administrator will need to specify static characteristics of the device being added.  The unmanaged device can then be assigned into the appropriate rack manually.
 

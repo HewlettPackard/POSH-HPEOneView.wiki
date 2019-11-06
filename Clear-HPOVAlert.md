@@ -10,11 +10,11 @@
 <p>
 [DEPRECATED] Clear an Alert status.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Clear-HPOVAlert [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 DEPRECATED as of 2.0.  Please use Set-HPOVAlert
 
@@ -63,11 +63,11 @@ _**None**_
 <p>
 [DEPRECATED] Clear an Alert status.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Clear-HPOVAlert [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 DEPRECATED as of 2.0.  Please use Set-HPOVAlert
 
@@ -116,11 +116,11 @@ _**None**_
 <p>
 [DEPRECATED] Clear an Alert status.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Clear-HPOVAlert [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 DEPRECATED as of 2.0.  Please use Set-HPOVAlert
 

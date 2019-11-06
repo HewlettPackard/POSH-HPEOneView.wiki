@@ -10,11 +10,11 @@
 <p>
 Remove a datacenter resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVDataCenter [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVDataCenter [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A data center represents a physically contiguous area in which racks containing IT equipment are located.
 For example, you have IT equipment in two rooms or on separate floors. You could create a data center for each of these areas.
@@ -27,9 +27,7 @@ This Cmdlet will remove 1 or more datacenter resources from an appliance.  Remov
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -103,11 +101,11 @@ Remove Datacenter resources from the appliance.
 <p>
 Remove a datacenter resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVDataCenter [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVDataCenter [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A data center represents a physically contiguous area in which racks containing IT equipment are located.
 For example, you have IT equipment in two rooms or on separate floors. You could create a data center for each of these areas.
@@ -196,11 +194,11 @@ Remove Datacenter resources from the appliance.
 <p>
 Remove a datacenter resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVDataCenter [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVDataCenter [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A data center represents a physically contiguous area in which racks containing IT equipment are located.
 For example, you have IT equipment in two rooms or on separate floors. You could create a data center for each of these areas.

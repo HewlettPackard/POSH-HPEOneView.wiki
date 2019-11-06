@@ -10,11 +10,11 @@
 <p>
 List Synergy DAS Enclosures.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVDriveEnclosure[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVDriveEnclosure [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will help display the avialable Synergy DAS Enclosures, and their associated inventory data.
 
@@ -22,9 +22,7 @@ This Cmdlet will help display the avialable Synergy DAS Enclosures, and their as
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -92,11 +90,11 @@ Get all available Synergy Drive Enclosures.
 <p>
 List Synergy DAS Enclosures.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVDriveEnclosure[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVDriveEnclosure [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will help display the avialable Synergy DAS Enclosures, and their associated inventory data.
 
@@ -174,11 +172,11 @@ Get all available Synergy Drive Enclosures.
 <p>
 List Synergy DAS Enclosures.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVDriveEnclosure[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVDriveEnclosure [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will help display the avialable Synergy DAS Enclosures, and their associated inventory data.
 

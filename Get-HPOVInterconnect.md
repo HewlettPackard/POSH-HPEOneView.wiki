@@ -10,11 +10,11 @@
 <p>
 Retrieve Interconnect resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVInterconnect[ [-Name] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Export] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVInterconnect [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Export] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieves a list of all Interconnects (Ethernet, FC, Converged Network, and/or SAS) or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the Export parameter.
 
@@ -22,16 +22,13 @@ Retrieves a list of all Interconnects (Ethernet, FC, Converged Network, and/or S
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Export &lt;String&gt;<p>
-Aliases [-x, -exportFile]
 The full path and file name to export the contents retrieved from the call to Get-HPOVInterconnect.
 
 <table><tbody><tr><td>Aliases</td><td>x, exportFile</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>4</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -139,11 +136,11 @@ Returns the Get-HPOVInterconnect query results to the file c:\myApplianceConfig\
 <p>
 Retrieve Interconnect resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVInterconnect[ [-Name] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Export] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVInterconnect [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Export] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieves a list of all Interconnects (Ethernet, FC, Converged Network, and/or SAS) or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the Export parameter.
 
@@ -268,11 +265,11 @@ Returns the Get-HPOVInterconnect query results to the file c:\myApplianceConfig\
 <p>
 Retrieve Interconnect resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVInterconnect[ [-Name] &lt;String&gt;][ [-Scope] &lt;Object&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;][ [-Export] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVInterconnect [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Export] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retrieves a list of all Interconnects (Ethernet, FC, Converged Network, and/or SAS) or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the Export parameter.
 

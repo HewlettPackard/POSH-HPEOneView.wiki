@@ -10,11 +10,11 @@
 <p>
 Get Appliance Date/Time Configuration.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVApplianceDateTime [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This CMDLET displays the appliance or connected appliancces Date and Time configuration.  Part of this is the actual Date and Time of the appliance, Time Zone, NTP Servers, NTP polling, and Locale.
 
@@ -26,9 +26,7 @@ When queriying a Synergy Composer appliance and the NTPServers property or field
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectSessions} | ? Default
 
@@ -85,11 +83,11 @@ This example passes in updated values to set for the appliance networking config
 <p>
 Get Appliance Date/Time Configuration.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVApplianceDateTime [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This CMDLET displays the appliance or connected appliancces Date and Time configuration.  Part of this is the actual Date and Time of the appliance, Time Zone, NTP Servers, NTP polling, and Locale.
 
@@ -160,11 +158,11 @@ This example passes in updated values to set for the appliance networking config
 <p>
 Get Appliance Date/Time Configuration.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVApplianceDateTime [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This CMDLET displays the appliance or connected appliancces Date and Time configuration.  Part of this is the actual Date and Time of the appliance, Time Zone, NTP Servers, NTP polling, and Locale.
 

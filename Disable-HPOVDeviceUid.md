@@ -10,11 +10,11 @@
 <p>
 Disable UID of a device.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Disable-HPOVDeviceUid [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will disable the UID of a managed or monitored resource, and only supports objects.  Use Get-HPOVServer or Get-HPOVEnclosure to retrieve the required resource(s), which can be passed via the pipeline.
 
@@ -22,8 +22,6 @@ This Cmdlet will disable the UID of a managed or monitored resource, and only su
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -87,11 +85,11 @@ Disable the UID for "MyEncl, Bay 1" server.
 <p>
 Disable UID of a device.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Disable-HPOVDeviceUid [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will disable the UID of a managed or monitored resource, and only supports objects.  Use Get-HPOVServer or Get-HPOVEnclosure to retrieve the required resource(s), which can be passed via the pipeline.
 
@@ -164,11 +162,11 @@ Disable the UID for "MyEncl, Bay 1" server.
 <p>
 Disable UID of a device.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Disable-HPOVDeviceUid [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will disable the UID of a managed or monitored resource, and only supports objects.  Use Get-HPOVServer or Get-HPOVEnclosure to retrieve the required resource(s), which can be passed via the pipeline.
 

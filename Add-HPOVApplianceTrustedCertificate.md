@@ -10,11 +10,11 @@
 <p>
 Add X.509 SSL certificates to appliance trusted store.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVApplianceTrustedCertificate [-Path] &lt;System.IO.FileInfo&gt; [-CertObject] &lt;Object&gt;[ [-ComputerName] &lt;String&gt;][ [-Port] &lt;Int&gt;][ [-AliasName] &lt;String&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVApplianceTrustedCertificate [-Path] &lt;System.IO.FileInfo&gt; [-CertObject] &lt;Object&gt; [[-ComputerName] &lt;String&gt;] [[-Port] &lt;Int&gt;] [[-AliasName] &lt;String&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will allow the Infrastructure Administrator to add X.509 compliant SSL certificates to the appliance trusted store.
 
@@ -27,9 +27,7 @@ Specify an alias name of the certificate stored on the appliance.  By default, t
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection objects or Name property values.
+Specify one or more [HPOneView.Appliance.Connection] objects or Name property values.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -124,11 +122,11 @@ Use the Cmdlet to add the self-signed iLO certificate to the appliance.
 <p>
 Add X.509 SSL certificates to appliance trusted store.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVApplianceTrustedCertificate [-Path] &lt;System.IO.FileInfo&gt; [-CertObject] &lt;Object&gt;[ [-ComputerName] &lt;String&gt;][ [-Port] &lt;Int&gt;][ [-AliasName] &lt;String&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVApplianceTrustedCertificate [-Path] &lt;System.IO.FileInfo&gt; [-CertObject] &lt;Object&gt; [[-ComputerName] &lt;String&gt;] [[-Port] &lt;Int&gt;] [[-AliasName] &lt;String&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will allow the Infrastructure Administrator to add X.509 compliant SSL certificates to the appliance trusted store.
 
@@ -238,11 +236,11 @@ Use the Cmdlet to add the self-signed iLO certificate to the appliance.
 <p>
 Add X.509 SSL certificates to appliance trusted store.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVApplianceTrustedCertificate [-Path] &lt;System.IO.FileInfo&gt; [-CertObject] &lt;Object&gt;[ [-ComputerName] &lt;String&gt;][ [-Port] &lt;Int&gt;][ [-AliasName] &lt;String&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVApplianceTrustedCertificate [-Path] &lt;System.IO.FileInfo&gt; [-CertObject] &lt;Object&gt; [[-ComputerName] &lt;String&gt;] [[-Port] &lt;Int&gt;] [[-AliasName] &lt;String&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will allow the Infrastructure Administrator to add X.509 compliant SSL certificates to the appliance trusted store.
 

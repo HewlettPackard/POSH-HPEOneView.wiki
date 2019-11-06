@@ -10,12 +10,12 @@
 <p>
 Set Storage Volume Template Global Policy
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVStorageVolumeTemplatePolicy[ [-Enable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVStorageVolumeTemplatePolicy[ [-Disable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-Enable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-Disable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 By default, Storage Volumes can be created without reference to a Storage Volume Template.  This cmdlet will allow the administrator to change the global policy setting.  Use with caution, as this will prevent copying Server Profiles that contain attached Storage Volumes.
 
@@ -23,9 +23,7 @@ By default, Storage Volumes can be created without reference to a Storage Volume
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectSessions} | ? Default
 
@@ -97,12 +95,12 @@ Get the Storage Volume Template Global Policy setting, then disable it for all c
 <p>
 Set Storage Volume Template Global Policy
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVStorageVolumeTemplatePolicy[ [-Enable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVStorageVolumeTemplatePolicy[ [-Disable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-Enable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-Disable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 By default, Storage Volumes can be created without reference to a Storage Volume Template.  This cmdlet will allow the administrator to change the global policy setting.  Use with caution, as this will prevent copying Server Profiles that contain attached Storage Volumes.
 
@@ -184,12 +182,12 @@ Get the Storage Volume Template Global Policy setting, then disable it for all c
 <p>
 Set Storage Volume Template Global Policy
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVStorageVolumeTemplatePolicy[ [-Enable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVStorageVolumeTemplatePolicy[ [-Disable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-Enable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-Disable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 By default, Storage Volumes can be created without reference to a Storage Volume Template.  This cmdlet will allow the administrator to change the global policy setting.  Use with caution, as this will prevent copying Server Profiles that contain attached Storage Volumes.
 

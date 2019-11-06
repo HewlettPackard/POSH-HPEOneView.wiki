@@ -10,11 +10,11 @@
 <p>
 Retrieve available baseline repository information.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVBaselineRepository[ [-Name] &lt;String&gt;][ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVBaselineRepository [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will return all configured baseline repositoryies by default.  Only a single External Repository can be defined per appliance.
 
@@ -22,9 +22,7 @@ This Cmdlet will return all configured baseline repositoryies by default.  Only 
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -104,11 +102,11 @@ Retrieves only the configured external repository on the appliance.
 <p>
 Retrieve available baseline repository information.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVBaselineRepository[ [-Name] &lt;String&gt;][ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVBaselineRepository [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will return all configured baseline repositoryies by default.  Only a single External Repository can be defined per appliance.
 
@@ -198,11 +196,11 @@ Retrieves only the configured external repository on the appliance.
 <p>
 Retrieve available baseline repository information.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVBaselineRepository[ [-Name] &lt;String&gt;][ [-Type] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVBaselineRepository [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will return all configured baseline repositoryies by default.  Only a single External Repository can be defined per appliance.
 

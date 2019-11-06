@@ -10,11 +10,11 @@
 <p>
 Get supported resource Remote Support settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to retrieve a supported resources Remote Support settings, defined Parimary and Secondary contact, and authorized reseller or support partners.
 
@@ -22,9 +22,7 @@ Use this Cmdlet to retrieve a supported resources Remote Support settings, defin
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -93,11 +91,11 @@ Return all PROD servers, and return only those where remote support is not enabl
 <p>
 Get supported resource Remote Support settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to retrieve a supported resources Remote Support settings, defined Parimary and Secondary contact, and authorized reseller or support partners.
 
@@ -176,11 +174,11 @@ Return all PROD servers, and return only those where remote support is not enabl
 <p>
 Get supported resource Remote Support settings.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to retrieve a supported resources Remote Support settings, defined Parimary and Secondary contact, and authorized reseller or support partners.
 

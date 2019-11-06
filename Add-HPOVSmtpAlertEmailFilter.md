@@ -10,12 +10,12 @@
 <p>
 Add SMPT Email Alert Filter
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVSmtpAlertEmailFilter [-Name] &lt;String&gt; [-Emails] &lt;Array&gt;[ [-Filter] &lt;String&gt;][ [-Scope] &lt;Array&gt;][ [-ScopeMatchPreference] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVSmtpAlertEmailFilter [-RemoteSupportFilter] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVSmtpAlertEmailFilter [-Name] &lt;String&gt; [-Emails] &lt;Array&gt; [[-Filter] &lt;String&gt;] [[-Scope] &lt;Array&gt;] [[-ScopeMatchPreference] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVSmtpAlertEmailFilter [-RemoteSupportFilter] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 SMTP Email Filters can be created using this CMDLET.
 
@@ -23,9 +23,7 @@ SMTP Email Filters can be created using this CMDLET.
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -42,8 +40,6 @@ Destination EMail address(es).
 <table><tbody><tr><td>Aliases</td><td>recipients</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Filter &lt;String&gt;<p>
-Aliases [-query]
-
 REST API filter specifying the resource category, URI, name, and severity.  
 	
 Example:  CPU status:"warning" or status:"critical"
@@ -121,12 +117,12 @@ Create a new email critical alert for the two scope names, and return the Async 
 <p>
 Add SMPT Email Alert Filter
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVSmtpAlertEmailFilter [-Name] &lt;String&gt; [-Emails] &lt;Array&gt;[ [-Filter] &lt;String&gt;][ [-Scope] &lt;Array&gt;][ [-ScopeMatchPreference] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVSmtpAlertEmailFilter [-RemoteSupportFilter] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVSmtpAlertEmailFilter [-Name] &lt;String&gt; [-Emails] &lt;Array&gt; [[-Filter] &lt;String&gt;] [[-Scope] &lt;Array&gt;] [[-ScopeMatchPreference] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVSmtpAlertEmailFilter [-RemoteSupportFilter] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 SMTP Email Filters can be created using this CMDLET.
 
@@ -232,12 +228,12 @@ Create a new email critical alert for the two scope names, and return the Async 
 <p>
 Add SMPT Email Alert Filter
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVSmtpAlertEmailFilter [-Name] &lt;String&gt; [-Emails] &lt;Array&gt;[ [-Filter] &lt;String&gt;][ [-Scope] &lt;Array&gt;][ [-ScopeMatchPreference] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVSmtpAlertEmailFilter [-RemoteSupportFilter] &lt;SwitchParameter&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVSmtpAlertEmailFilter [-Name] &lt;String&gt; [-Emails] &lt;Array&gt; [[-Filter] &lt;String&gt;] [[-Scope] &lt;Array&gt;] [[-ScopeMatchPreference] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVSmtpAlertEmailFilter [-RemoteSupportFilter] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 SMTP Email Filters can be created using this CMDLET.
 

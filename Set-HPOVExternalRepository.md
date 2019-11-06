@@ -10,13 +10,13 @@
 <p>
 Modify an existing external baseline repository.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;SecureString&gt;][ [-Certificate] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Credential] &lt;String&gt;[ [-Certificate] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVExternalRepository[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;SecureString&gt;] [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Credential] &lt;String&gt; [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVExternalRepository [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A firmware repository enables you to store firmware bundles and deploy them across your environment.  An externally managed HTTP/HTTPS web server can be added to the appliance as a repository. It is a user-maintained HTTP/HTTPS web server. You can upload firmware bundles in a specific directory and then register the HTTP/HTTPS server with HPE OneView. This functionality is supported for Linux and Windows systems.
 
@@ -33,9 +33,7 @@ This Cmdlet supports modifying an existing external repository.  Use this Cmdlet
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -153,13 +151,13 @@ Modify an existing repository with new Base64 SSL public certificate.
 <p>
 Modify an existing external baseline repository.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;SecureString&gt;][ [-Certificate] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Credential] &lt;String&gt;[ [-Certificate] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVExternalRepository[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;SecureString&gt;] [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Credential] &lt;String&gt; [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVExternalRepository [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A firmware repository enables you to store firmware bundles and deploy them across your environment.  An externally managed HTTP/HTTPS web server can be added to the appliance as a repository. It is a user-maintained HTTP/HTTPS web server. You can upload firmware bundles in a specific directory and then register the HTTP/HTTPS server with HPE OneView. This functionality is supported for Linux and Windows systems.
 
@@ -296,13 +294,13 @@ Modify an existing repository with new Base64 SSL public certificate.
 <p>
 Modify an existing external baseline repository.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt;[ [-Username] &lt;String&gt;][ [-Password] &lt;SecureString&gt;][ [-Certificate] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Credential] &lt;String&gt;[ [-Certificate] &lt;String&gt;][ [-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVExternalRepository[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;SecureString&gt;] [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Credential] &lt;String&gt; [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVExternalRepository [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A firmware repository enables you to store firmware bundles and deploy them across your environment.  An externally managed HTTP/HTTPS web server can be added to the appliance as a repository. It is a user-maintained HTTP/HTTPS web server. You can upload firmware bundles in a specific directory and then register the HTTP/HTTPS server with HPE OneView. This functionality is supported for Linux and Windows systems.
 

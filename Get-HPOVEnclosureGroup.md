@@ -10,11 +10,11 @@
 <p>
 Retrieve Enclosure Group resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVEnclosureGroup[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVEnclosureGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of Enclosure Group resources, or a single Enclosure Group with the specified name.
 
@@ -22,9 +22,7 @@ Obtain a collection of Enclosure Group resources, or a single Enclosure Group wi
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -36,7 +34,6 @@ The name of the Enclosure Group resource to be returned.  All enclosure group re
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -exportFile &lt;String&gt;<p>
-Aliases [-x, -export]
 Full path and file name to save the output of Get-HPOVEnclosureGroup
 
 <table><tbody><tr><td>Aliases</td><td>x, export</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -101,11 +98,11 @@ Return the enclosure group resource with name "A".
 <p>
 Retrieve Enclosure Group resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVEnclosureGroup[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVEnclosureGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of Enclosure Group resources, or a single Enclosure Group with the specified name.
 
@@ -192,11 +189,11 @@ Return the enclosure group resource with name "A".
 <p>
 Retrieve Enclosure Group resource(s).
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVEnclosureGroup[ [-Name] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;][ [-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVEnclosureGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain a collection of Enclosure Group resources, or a single Enclosure Group with the specified name.
 

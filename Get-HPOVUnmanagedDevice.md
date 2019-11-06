@@ -10,11 +10,11 @@
 <p>
 Get Unmanaged Devices.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVUnmanagedDevice [-Name] &lt;String&gt;[ [-List] &lt;SwitchParameter&gt;][ [-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVUnmanagedDevice [-Name] &lt;String&gt; [[-List] &lt;SwitchParameter&gt;] [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  This cmdlet will retrieve all or a specified Unmanaged Device.  A report switch is provided to display the output in an easier to read format.
 
@@ -22,9 +22,7 @@ HPE OneView provides administrators with the capability to define unmanaged devi
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -98,11 +96,11 @@ Get all unmanaged devices.
 <p>
 Get Unmanaged Devices.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVUnmanagedDevice [-Name] &lt;String&gt;[ [-List] &lt;SwitchParameter&gt;][ [-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVUnmanagedDevice [-Name] &lt;String&gt; [[-List] &lt;SwitchParameter&gt;] [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  This cmdlet will retrieve all or a specified Unmanaged Device.  A report switch is provided to display the output in an easier to read format.
 
@@ -186,11 +184,11 @@ Get all unmanaged devices.
 <p>
 Get Unmanaged Devices.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVUnmanagedDevice [-Name] &lt;String&gt;[ [-List] &lt;SwitchParameter&gt;][ [-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVUnmanagedDevice [-Name] &lt;String&gt; [[-List] &lt;SwitchParameter&gt;] [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  This cmdlet will retrieve all or a specified Unmanaged Device.  A report switch is provided to display the output in an easier to read format.
 

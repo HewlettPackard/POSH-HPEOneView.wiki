@@ -10,11 +10,11 @@
 <p>
 Sends a request to the management appliance
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-AddHeader] &lt;Hashtable&gt;[ [-OverrideContentType] &lt;String&gt;][ [-OverrideTimeout] &lt;Int&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-AddHeader] &lt;Hashtable&gt; [[-OverrideContentType] &lt;String&gt;] [[-OverrideTimeout] &lt;Int&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Receives the request input, properly constructs and formats the request header and body and sends the request to the management appliance.  This is the main cmdlet that interacts with the appliance.
 
@@ -160,11 +160,11 @@ Updates the name of the enclosure object specified by the uri and Appliance Conn
 <p>
 Sends a request to the management appliance
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-AddHeader] &lt;Hashtable&gt;[ [-OverrideContentType] &lt;String&gt;][ [-OverrideTimeout] &lt;Int&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-AddHeader] &lt;Hashtable&gt; [[-OverrideContentType] &lt;String&gt;] [[-OverrideTimeout] &lt;Int&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Receives the request input, properly constructs and formats the request header and body and sends the request to the management appliance.  This is the main cmdlet that interacts with the appliance.
 
@@ -310,11 +310,11 @@ Updates the name of the enclosure object specified by the uri and Appliance Conn
 <p>
 Sends a request to the management appliance
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-AddHeader] &lt;Hashtable&gt;[ [-OverrideContentType] &lt;String&gt;][ [-OverrideTimeout] &lt;Int&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-AddHeader] &lt;Hashtable&gt; [[-OverrideContentType] &lt;String&gt;] [[-OverrideTimeout] &lt;Int&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Receives the request input, properly constructs and formats the request header and body and sends the request to the management appliance.  This is the main cmdlet that interacts with the appliance.
 

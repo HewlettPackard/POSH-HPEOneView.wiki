@@ -10,12 +10,12 @@
 <p>
 Generate iLO SSO Token.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt;[ [-RemoteConsoleOnly] &lt;SwitchParameter&gt;][ [-IloRestSession] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt;[ [-IloRestSession] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt; [[-RemoteConsoleOnly] &lt;SwitchParameter&gt;] [[-IloRestSession] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt; [[-IloRestSession] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain an iLO SSO Token URL to authenticate to an iLO.  If the server hardware is unsupported, the resulting URL will not use SSO and the iLO web interface will prompt for credentials. Note, this is not supported on G7 or earlier servers.
 
@@ -23,9 +23,7 @@ Obtain an iLO SSO Token URL to authenticate to an iLO.  If the server hardware i
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -119,12 +117,12 @@ Generate iLO SSO Object that can then be used with the HPRESTCmdlets.
 <p>
 Generate iLO SSO Token.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt;[ [-RemoteConsoleOnly] &lt;SwitchParameter&gt;][ [-IloRestSession] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt;[ [-IloRestSession] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt; [[-RemoteConsoleOnly] &lt;SwitchParameter&gt;] [[-IloRestSession] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt; [[-IloRestSession] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain an iLO SSO Token URL to authenticate to an iLO.  If the server hardware is unsupported, the resulting URL will not use SSO and the iLO web interface will prompt for credentials. Note, this is not supported on G7 or earlier servers.
 
@@ -228,12 +226,12 @@ Generate iLO SSO Object that can then be used with the HPRESTCmdlets.
 <p>
 Generate iLO SSO Token.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt;[ [-RemoteConsoleOnly] &lt;SwitchParameter&gt;][ [-IloRestSession] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt;[ [-IloRestSession] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt; [[-RemoteConsoleOnly] &lt;SwitchParameter&gt;] [[-IloRestSession] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt; [[-IloRestSession] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Obtain an iLO SSO Token URL to authenticate to an iLO.  If the server hardware is unsupported, the resulting URL will not use SSO and the iLO web interface will prompt for credentials. Note, this is not supported on G7 or earlier servers.
 

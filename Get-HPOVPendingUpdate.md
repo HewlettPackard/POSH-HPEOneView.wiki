@@ -10,11 +10,11 @@
 <p>
 Verify pending appliance update has been staged.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVPendingUpdate [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this cmdlet to validate a pending update has been staged on an appliance.  If one is present, the update details will be returned to the caller.
 
@@ -22,9 +22,7 @@ Use this cmdlet to validate a pending update has been staged on an appliance.  I
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -76,11 +74,11 @@ Retrieve pending update from all connected appliance sessions.
 <p>
 Verify pending appliance update has been staged.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVPendingUpdate [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this cmdlet to validate a pending update has been staged on an appliance.  If one is present, the update details will be returned to the caller.
 
@@ -142,11 +140,11 @@ Retrieve pending update from all connected appliance sessions.
 <p>
 Verify pending appliance update has been staged.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVPendingUpdate [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this cmdlet to validate a pending update has been staged on an appliance.  If one is present, the update details will be returned to the caller.
 

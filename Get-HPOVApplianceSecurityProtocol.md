@@ -10,11 +10,11 @@
 <p>
 Get appliance supported security protocols and cyphers.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceSecurityProtocol[ [-TlsVersion] &lt;String[]&gt;][ [-SecurityMode] &lt;String[]&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceSecurityProtocol [[-TlsVersion] &lt;String[]&gt;] [[-SecurityMode] &lt;String[]&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Get the appliance available security protocols, and their active state. By default the appliance current security mode will return the available security protocols and their configuration state. Use the -SecurityMode parameter to specify one or more modes. Use the -TlsVersion to specifify one or more security protocols to return.
 
@@ -22,9 +22,7 @@ Get the appliance available security protocols, and their active state. By defau
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -100,11 +98,11 @@ Get the appliance FIPS security mode and TLSv1.1 and TLSv1.2 security protocols.
 <p>
 Get appliance supported security protocols and cyphers.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceSecurityProtocol[ [-TlsVersion] &lt;String[]&gt;][ [-SecurityMode] &lt;String[]&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceSecurityProtocol [[-TlsVersion] &lt;String[]&gt;] [[-SecurityMode] &lt;String[]&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Get the appliance available security protocols, and their active state. By default the appliance current security mode will return the available security protocols and their configuration state. Use the -SecurityMode parameter to specify one or more modes. Use the -TlsVersion to specifify one or more security protocols to return.
 
@@ -190,11 +188,11 @@ Get the appliance FIPS security mode and TLSv1.1 and TLSv1.2 security protocols.
 <p>
 Get appliance supported security protocols and cyphers.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceSecurityProtocol[ [-TlsVersion] &lt;String[]&gt;][ [-SecurityMode] &lt;String[]&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceSecurityProtocol [[-TlsVersion] &lt;String[]&gt;] [[-SecurityMode] &lt;String[]&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Get the appliance available security protocols, and their active state. By default the appliance current security mode will return the available security protocols and their configuration state. Use the -SecurityMode parameter to specify one or more modes. Use the -TlsVersion to specifify one or more security protocols to return.
 

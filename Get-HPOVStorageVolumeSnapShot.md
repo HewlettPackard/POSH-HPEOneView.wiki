@@ -10,11 +10,11 @@
 <p>
 Retrieve Storage Volume Snapshot resource(s).
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVStorageVolumeSnapShot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will display all of the avialable snapshots for a given Storage Volume or multiple Storage Volumes.
 
@@ -22,8 +22,6 @@ This Cmdlet will display all of the avialable snapshots for a given Storage Volu
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectSessions} | ? Default
@@ -105,11 +103,11 @@ Get available storage volume snapshots from a specific Storage Volume.
 <p>
 Retrieve Storage Volume Snapshot resource(s).
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVStorageVolumeSnapShot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will display all of the avialable snapshots for a given Storage Volume or multiple Storage Volumes.
 
@@ -200,11 +198,11 @@ Get available storage volume snapshots from a specific Storage Volume.
 <p>
 Retrieve Storage Volume Snapshot resource(s).
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVStorageVolumeSnapShot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will display all of the avialable snapshots for a given Storage Volume or multiple Storage Volumes.
 

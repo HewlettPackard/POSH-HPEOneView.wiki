@@ -10,11 +10,11 @@
 <p>
 Add remote HPE Synergy Frame to Composer.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVRemoteFrame [-Hostname] &lt;String&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVRemoteFrame [-Hostname] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE Synergy Frames are automatically discovered after the initital Hardware Setup task has been completed.  Remote frames outside of the HPE Synergy management ring must be added manually.  Use this Cmdlet to specify the IPv6 Link Local address of the remote frame to add.
 
@@ -22,9 +22,7 @@ HPE Synergy Frames are automatically discovered after the initital Hardware Setu
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -84,11 +82,11 @@ Add the specified remote HPE Synergy Frame.
 <p>
 Add remote HPE Synergy Frame to Composer.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVRemoteFrame [-Hostname] &lt;String&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVRemoteFrame [-Hostname] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE Synergy Frames are automatically discovered after the initital Hardware Setup task has been completed.  Remote frames outside of the HPE Synergy management ring must be added manually.  Use this Cmdlet to specify the IPv6 Link Local address of the remote frame to add.
 
@@ -158,11 +156,11 @@ Add the specified remote HPE Synergy Frame.
 <p>
 Add remote HPE Synergy Frame to Composer.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVRemoteFrame [-Hostname] &lt;String&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVRemoteFrame [-Hostname] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 HPE Synergy Frames are automatically discovered after the initital Hardware Setup task has been completed.  Remote frames outside of the HPE Synergy management ring must be added manually.  Use this Cmdlet to specify the IPv6 Link Local address of the remote frame to add.
 

@@ -10,11 +10,11 @@
 <p>
 Migrate Server Profile.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Convert-HPOVServerProfile [-InputObject] &lt;Object&gt;[ [-ServerHardwareType] &lt;Object&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Convert-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-ServerHardwareType] &lt;Object&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to change the Server Hardware Type and/or Enclosure Group set within the Server Profile.  Changing to a different server hardware type may change the capabilities available to the server profile. Changing the enclosure group may change the connections which are available for the profile.
 
@@ -34,9 +34,7 @@ Required Permissions: Infrastructure administrator or Server administrator.
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -158,11 +156,11 @@ Transform the specified server profile object to a different enclosure group and
 <p>
 Migrate Server Profile.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Convert-HPOVServerProfile [-InputObject] &lt;Object&gt;[ [-ServerHardwareType] &lt;Object&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Convert-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-ServerHardwareType] &lt;Object&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to change the Server Hardware Type and/or Enclosure Group set within the Server Profile.  Changing to a different server hardware type may change the capabilities available to the server profile. Changing the enclosure group may change the connections which are available for the profile.
 
@@ -306,11 +304,11 @@ Transform the specified server profile object to a different enclosure group and
 <p>
 Migrate Server Profile.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Convert-HPOVServerProfile [-InputObject] &lt;Object&gt;[ [-ServerHardwareType] &lt;Object&gt;][ [-EnclosureGroup] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt;[ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Convert-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-ServerHardwareType] &lt;Object&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to change the Server Hardware Type and/or Enclosure Group set within the Server Profile.  Changing to a different server hardware type may change the capabilities available to the server profile. Changing the enclosure group may change the connections which are available for the profile.
 

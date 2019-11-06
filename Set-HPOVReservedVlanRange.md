@@ -10,11 +10,11 @@
 <p>
 Modify the reserved VLAN range for HPE Synergy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVReservedVlanRange [-Start] &lt;int&gt; [-Length] &lt;int&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVReservedVlanRange [-Start] &lt;int&gt; [-Length] &lt;int&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 By default, HPE Synergy reserves VLANs 3967-4095.  In order to modify the default range, Tunnel, untagged and FC networks must not exist.  The -Length parameter must not exceed 128.  The reserved VLAN range is concurrent.
 
@@ -24,9 +24,7 @@ Required permissions:  Network administrator, Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -88,11 +86,11 @@ Change the reserved VLAN range to start at 2700, and end at 2828.
 <p>
 Modify the reserved VLAN range for HPE Synergy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVReservedVlanRange [-Start] &lt;int&gt; [-Length] &lt;int&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVReservedVlanRange [-Start] &lt;int&gt; [-Length] &lt;int&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 By default, HPE Synergy reserves VLANs 3967-4095.  In order to modify the default range, Tunnel, untagged and FC networks must not exist.  The -Length parameter must not exceed 128.  The reserved VLAN range is concurrent.
 
@@ -166,11 +164,11 @@ Change the reserved VLAN range to start at 2700, and end at 2828.
 <p>
 Modify the reserved VLAN range for HPE Synergy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVReservedVlanRange [-Start] &lt;int&gt; [-Length] &lt;int&gt;[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVReservedVlanRange [-Start] &lt;int&gt; [-Length] &lt;int&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 By default, HPE Synergy reserves VLANs 3967-4095.  In order to modify the default range, Tunnel, untagged and FC networks must not exist.  The -Length parameter must not exceed 128.  The reserved VLAN range is concurrent.
 

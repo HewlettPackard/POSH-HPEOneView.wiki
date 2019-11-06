@@ -10,11 +10,11 @@
 <p>
 Remove Scope from appliance
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove a specific Scope.
 
@@ -24,8 +24,6 @@ Minimum required privileges: Infrastructure administrator
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -94,11 +92,11 @@ Remove the specified scope.
 <p>
 Remove Scope from appliance
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove a specific Scope.
 
@@ -178,11 +176,11 @@ Remove the specified scope.
 <p>
 Remove Scope from appliance
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;[ [-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will remove a specific Scope.
 

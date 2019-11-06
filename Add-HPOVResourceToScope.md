@@ -8,26 +8,37 @@
 
 ## Add-HPOVResourceToScope
 <p>
-Add supported resource to Scope.
+Add supported resource(s) to a Scope.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVResourceToScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVResourceToScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
-This Cmdlet will add supported resources to a specified Scope..  All the resources in these categories can be added to or removed from a scope:
+This Cmdlet will add supported resources to a specified Scope.  All the resources in these categories can be added to or removed from a scope:
 
+	* Enclosure Groups
 	* Enclosures
+	* Logical Enclosures
 	* Server Hardware
+	* Rack Managers
+	* Server Profiles
+	* Server Profile Templates
+	* OS Deployment Plans
 	* Networks (Ethernet, FC, and FCoE)
 	* Network Sets
+	* Hypervisor Cluster Profiles, Hypervisor Profiles, Hypervisor Managers
 	* Interconnects, excluding SAS resources
 	* Logical Interconnects, excluding SAS resources
 	* Logical Interconnect Groups, excluding SAS resources
 	* Switches
 	* Logical Switches
 	* Logical Switch Groups
+	* Storage Pools
+	* Volume Sets
+	* Volume Templates
+	* Volumes
 
 NOTE: Resources in other categories are considered to be included in all scopes, and they cannot be removed.
 
@@ -36,9 +47,7 @@ Minimum required privileges: Infrastructure administrator
 
 ### Parameters
 
--ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
+-ApplianceConnection &lt;Object&gt;<p>
 Specify one HPOneView.Appliance.Connection object or Name property value.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
@@ -51,7 +60,7 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Specify to return asyncronous task after file upload has completed.
+The supported resource object to add to the intended scope provided in the -Scope parameter.
 
 <table><tbody><tr><td>Aliases</td><td>Resource</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -95,6 +104,7 @@ Add the resources collected to the MyScope scope.
 
 ### Related Links
 
+* [Remove-HPOVResourceFromScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceFromScope)
 
 
 ***
@@ -107,11 +117,11 @@ Add the resources collected to the MyScope scope.
 <p>
 Add supported resource to Scope.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVResourceToScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVResourceToScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will add supported resources to a specified Scope..  All the resources in these categories can be added to or removed from a scope:
 
@@ -204,11 +214,11 @@ Add the resources collected to the MyScope scope.
 <p>
 Add supported resource to Scope.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Add-HPOVResourceToScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVResourceToScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This Cmdlet will add supported resources to a specified Scope..  All the resources in these categories can be added to or removed from a scope:
 

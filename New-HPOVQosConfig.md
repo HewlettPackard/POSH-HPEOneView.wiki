@@ -10,12 +10,12 @@
 <p>
 Create QoS Configuration Object
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [-UplinkClassificationType] &lt;String&gt; [-DownlinkClassificationType] &lt;String&gt; [-TrafficClassifiers] &lt;ArrayList&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This helper CMDLET provides the capability to create a new Logical Interconnect Group or Logical Interconnect QoS Configuration object.  TrafficClassifiers are created using the New-HPOVQosTrafficClass helper CMDLET.
 
@@ -101,12 +101,12 @@ Create a new QOS Configuration object,and use the created object to add to a new
 <p>
 Create QoS Configuration Object
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [-UplinkClassificationType] &lt;String&gt; [-DownlinkClassificationType] &lt;String&gt; [-TrafficClassifiers] &lt;ArrayList&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This helper CMDLET provides the capability to create a new Logical Interconnect Group or Logical Interconnect QoS Configuration object.  TrafficClassifiers are created using the New-HPOVQosTrafficClass helper CMDLET.
 
@@ -192,12 +192,12 @@ Create a new QOS Configuration object,and use the created object to add to a new
 <p>
 Create QoS Configuration Object
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [-UplinkClassificationType] &lt;String&gt; [-DownlinkClassificationType] &lt;String&gt; [-TrafficClassifiers] &lt;ArrayList&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 This helper CMDLET provides the capability to create a new Logical Interconnect Group or Logical Interconnect QoS Configuration object.  TrafficClassifiers are created using the New-HPOVQosTrafficClass helper CMDLET.
 

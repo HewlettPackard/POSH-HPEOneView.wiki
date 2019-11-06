@@ -10,41 +10,42 @@
 <p>
 Wait for a task to start.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Wait-HPOVTaskStart [-InputObject] &lt;Object&gt; [-resourceName] &lt;String&gt; [-Timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Wait-HPOVTaskStart [-InputObject] &lt;Object&gt; [[-resourceName] &lt;String&gt;] [[-Timeout] &lt;TimeSpan&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
-Wait for the given task to "start" (get beyond validation phase) or timeout.
+HPE OneView utilizes a task subsystem for operations that will take longer than 200ms, and will execute them Asyncrounously. An async task resource object is created and returned to the caller once the request has passed validation.
+
+This blocking Cmdlet assists a caller with waiting for the given task to "start" (get beyond validation phase) or timeout.
+
+Once the task enters the running state, the Cmdlet will return the task resource object. The caller could then use Wait-HPOVTaskComplete to further monitor the task progression.
 
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Aliases [-taskuri, -task]
-The uri or object of the task resource to wait for.
+The object of the task resource to wait for.
 
 <table><tbody><tr><td>Aliases</td><td>taskuri, task</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Timeout &lt;TimeSpan&gt;<p>
 The time or object to wait for the task to start.  Default is to wait for 20 minutes.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>$script:defaultTimeout</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>$script:defaultTimeout</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -resourceName &lt;String&gt;<p>
-Specify the associated ResourceName to the task to display in the Write-Progress -activity parameter.
+Specify the associated ResourceName to the task in order to display in the Write-Progress -activity parameter.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -71,7 +72,7 @@ Task async object
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-$Task = Add-HPOVServer MyiLO.domain.com Administrator password | Wait-HPOVTaskstart
+$Task = Add-HPOVServer -Hostname MyiLO.domain.com -Username Administrator -Password password | Wait-HPOVTaskStart
 </pre>
 Add a new Server Device to the appliance, wait for the asyncronous task to enter Starting State, and save the task object.
 
@@ -79,6 +80,8 @@ Add a new Server Device to the appliance, wait for the asyncronous task to enter
 
 ### Related Links
 
+* [Get-HPOVTask](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVTask)
+* [Wait-HPOVTaskComplete](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Wait-HPOVTaskComplete)
 
 
 ***
@@ -91,11 +94,11 @@ Add a new Server Device to the appliance, wait for the asyncronous task to enter
 <p>
 Wait for a task to start.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Wait-HPOVTaskStart [-InputObject] &lt;Object&gt; [-resourceName] &lt;String&gt; [-Timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Wait for the given task to "start" (get beyond validation phase) or timeout.
 
@@ -172,11 +175,11 @@ Add a new Server Device to the appliance, wait for the asyncronous task to enter
 <p>
 Wait for a task to start.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Wait-HPOVTaskStart [-InputObject] &lt;Object&gt; [-resourceName] &lt;String&gt; [-Timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Wait for the given task to "start" (get beyond validation phase) or timeout.
 

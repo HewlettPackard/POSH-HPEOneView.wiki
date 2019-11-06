@@ -10,13 +10,13 @@
 <p>
 Refresh or reconnect a rack manager resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [-Hostname] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Update-HPOVRackManager[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Update-HPOVRackManager [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A rack manager platform is a multinode system. The nodes are housed within a rack or across racks, and are centrally managed by a management controller. The Rack Managers screen enables you to manage and visualize the physical location of rack manager platforms within a rack.
  This Cmdlet will perform a refresh of the claimed rack manager.  If there is a communication issue, the -Hostname and -Crednetial parameters will need to be provided, which will then re-establish communication to the rack manager.
@@ -26,9 +26,7 @@ A rack manager platform is a multinode system. The nodes are housed within a rac
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -116,13 +114,13 @@ Refresh the specified rack manager resource, and provide the credentials to rest
 <p>
 Refresh or reconnect a rack manager resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [-Hostname] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Update-HPOVRackManager[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Update-HPOVRackManager [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A rack manager platform is a multinode system. The nodes are housed within a rack or across racks, and are centrally managed by a management controller. The Rack Managers screen enables you to manage and visualize the physical location of rack manager platforms within a rack.
  This Cmdlet will perform a refresh of the claimed rack manager.  If there is a communication issue, the -Hostname and -Crednetial parameters will need to be provided, which will then re-establish communication to the rack manager.
@@ -222,13 +220,13 @@ Refresh the specified rack manager resource, and provide the credentials to rest
 <p>
 Refresh or reconnect a rack manager resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt;[ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [-Hostname] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-Force] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Update-HPOVRackManager[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Update-HPOVRackManager [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A rack manager platform is a multinode system. The nodes are housed within a rack or across racks, and are centrally managed by a management controller. The Rack Managers screen enables you to manage and visualize the physical location of rack manager platforms within a rack.
  This Cmdlet will perform a refresh of the claimed rack manager.  If there is a communication issue, the -Hostname and -Crednetial parameters will need to be provided, which will then re-establish communication to the rack manager.

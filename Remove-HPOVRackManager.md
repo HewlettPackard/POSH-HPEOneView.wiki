@@ -10,11 +10,11 @@
 <p>
 Remove rack manager from appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager&gt;[ [-ApplianceConnection] &lt;Array&gt;][ [-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A rack manager platform is a multinode system. The nodes are housed within a rack or across racks, and are centrally managed by a management controller. The Rack Managers screen enables you to manage and visualize the physical location of rack manager platforms within a rack.
  This Cmdlet will remove a claimed rack manager resource from the appliance.
@@ -24,9 +24,7 @@ A rack manager platform is a multinode system. The nodes are housed within a rac
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -99,11 +97,11 @@ Remove the provided rack manager resource from the appliance.
 <p>
 Remove rack manager from appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager&gt;[ [-ApplianceConnection] &lt;Array&gt;][ [-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A rack manager platform is a multinode system. The nodes are housed within a rack or across racks, and are centrally managed by a management controller. The Rack Managers screen enables you to manage and visualize the physical location of rack manager platforms within a rack.
  This Cmdlet will remove a claimed rack manager resource from the appliance.
@@ -188,11 +186,11 @@ Remove the provided rack manager resource from the appliance.
 <p>
 Remove rack manager from appliance.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Remove-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager&gt;[ [-ApplianceConnection] &lt;Array&gt;][ [-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 A rack manager platform is a multinode system. The nodes are housed within a rack or across racks, and are centrally managed by a management controller. The Rack Managers screen enables you to manage and visualize the physical location of rack manager platforms within a rack.
  This Cmdlet will remove a claimed rack manager resource from the appliance.

@@ -10,11 +10,11 @@
 <p>
 Rename or set a description to a Server Hardware Type resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVServerHardwareType [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt;[ [-Description] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVServerHardwareType [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to rename or set a description to one or more Server Hardware Type resource(s).
 
@@ -24,9 +24,7 @@ Required permissions: Server administrator
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -93,11 +91,11 @@ Rename the default "BL460c Gen9 1" server hardware type resource to a new name.
 <p>
 Rename or set a description to a Server Hardware Type resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVServerHardwareType [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt;[ [-Description] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVServerHardwareType [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to rename or set a description to one or more Server Hardware Type resource(s).
 
@@ -176,11 +174,11 @@ Rename the default "BL460c Gen9 1" server hardware type resource to a new name.
 <p>
 Rename or set a description to a Server Hardware Type resource.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVServerHardwareType [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt;[ [-Description] &lt;String&gt;][ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVServerHardwareType [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to rename or set a description to one or more Server Hardware Type resource(s).
 

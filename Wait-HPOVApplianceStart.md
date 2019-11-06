@@ -10,11 +10,11 @@
 <p>
 Wait for Appliance services to start.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Wait-HPOVApplianceStart [-Hostname] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Internal module helper function to wait for the appliance services to start.  This helper function will be called by Send-HPOVRequest when the [System.Net.WebRequest] GetResponse() client generates an [Net.WebException] exception.  Then, this function will be called to provide the caller with an indication that the appliance is starting its services.  This will display two prompts:
 
@@ -29,8 +29,6 @@ When the appliance successfully starts, this function will return.
 ### Parameters
 
 -Hostname &lt;String&gt;<p>
-Aliases [-Appliance]
-
 Specify the appliance FQDN or IP Address without a valid connection created by using Connect-HPOVMgmt.
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -79,11 +77,11 @@ Wait for the appliance to start, and specify the appliance name.
 <p>
 Wait for Appliance services to start.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Wait-HPOVApplianceStart [-Hostname] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Internal module helper function to wait for the appliance services to start.  This helper function will be called by Send-HPOVRequest when the [System.Net.WebRequest] GetResponse() client generates an [Net.WebException] exception.  Then, this function will be called to provide the caller with an indication that the appliance is starting its services.  This will display two prompts:
 
@@ -148,11 +146,11 @@ Wait for the appliance to start, and specify the appliance name.
 <p>
 Wait for Appliance services to start.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Wait-HPOVApplianceStart [-Hostname] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Internal module helper function to wait for the appliance services to start.  This helper function will be called by Send-HPOVRequest when the [System.Net.WebRequest] GetResponse() client generates an [Net.WebException] exception.  Then, this function will be called to provide the caller with an indication that the appliance is starting its services.  This will display two prompts:
 

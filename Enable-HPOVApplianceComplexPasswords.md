@@ -10,11 +10,11 @@
 <p>
 Enable appliance complex password policy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Enable-HPOVApplianceComplexPasswords[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVApplianceComplexPasswords [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Enables whether users are required to have complex passwords.  This option does not force existing users to change their passwords, nor has any impact on directory accounts.  By default, the appliance does not enforce complex passwords during creating or modifying internal user account passwords.  Use this Cmdlet to enable the policy.
 
@@ -32,9 +32,7 @@ Complex passwords must contain the following:
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -86,11 +84,11 @@ Enable appliance complex password policy.
 <p>
 Enable appliance complex password policy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Enable-HPOVApplianceComplexPasswords[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVApplianceComplexPasswords [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Enables whether users are required to have complex passwords.  This option does not force existing users to change their passwords, nor has any impact on directory accounts.  By default, the appliance does not enforce complex passwords during creating or modifying internal user account passwords.  Use this Cmdlet to enable the policy.
 
@@ -162,11 +160,11 @@ Enable appliance complex password policy.
 <p>
 Enable appliance complex password policy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Enable-HPOVApplianceComplexPasswords[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVApplianceComplexPasswords [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Enables whether users are required to have complex passwords.  This option does not force existing users to change their passwords, nor has any impact on directory accounts.  By default, the appliance does not enforce complex passwords during creating or modifying internal user account passwords.  Use this Cmdlet to enable the policy.
 

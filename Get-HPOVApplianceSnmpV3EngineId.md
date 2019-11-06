@@ -10,11 +10,11 @@
 <p>
 Get appliance SNMPv3 Engine ID.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceSnmpV3EngineId[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceSnmpV3EngineId [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to get the appliance SNMPv3 Engine ID.
 
@@ -22,9 +22,7 @@ Use this Cmdlet to get the appliance SNMPv3 Engine ID.
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -76,11 +74,11 @@ Get the SNMPv3 Engine ID of the connected appliance.
 <p>
 Get appliance SNMPv3 Engine ID.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceSnmpV3EngineId[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceSnmpV3EngineId [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to get the appliance SNMPv3 Engine ID.
 
@@ -142,11 +140,11 @@ Get the SNMPv3 Engine ID of the connected appliance.
 <p>
 Get appliance SNMPv3 Engine ID.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVApplianceSnmpV3EngineId[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceSnmpV3EngineId [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Use this Cmdlet to get the appliance SNMPv3 Engine ID.
 

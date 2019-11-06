@@ -10,12 +10,12 @@
 <p>
 Update SAN Manager configuration
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVSanManager [-InputObject] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt;[ [-Hostname] &lt;String&gt;][ [-Port] &lt;Int32&gt;][ [-EnableSsl] &lt;SwitchParameter&gt;][ [-DisableSsl] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVSanManager [-InputObject] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt;[ [-Hostname] &lt;String&gt;][ [-Port] &lt;Int32&gt;][ [-SnmpUserName] &lt;String&gt;][ [-SnmpAuthLevel] &lt;String&gt;][ [-SnmpAuthProtocol] &lt;String&gt;][ [-SnmpAuthPassword] &lt;Object&gt;][ [-SnmpPrivProtocol] &lt;String&gt;][ [-SnmpPrivPassword] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVSanManager [-InputObject] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-EnableSsl] &lt;SwitchParameter&gt;] [[-DisableSsl] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVSanManager [-InputObject] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-SnmpUserName] &lt;String&gt;] [[-SnmpAuthLevel] &lt;String&gt;] [[-SnmpAuthProtocol] &lt;String&gt;] [[-SnmpAuthPassword] &lt;Object&gt;] [[-SnmpPrivProtocol] &lt;String&gt;] [[-SnmpPrivPassword] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Updates an existing SAN Manager configuration.  Can update the hostname/IP Address and credentials.  At least one optional parameter must be provided.
 
@@ -23,8 +23,6 @@ Updates an existing SAN Manager configuration.  Can update the hostname/IP Addre
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
 Default Value: ${Global:ConnectSessions} | ? Default
@@ -52,7 +50,6 @@ Updated Hostname or IP Address of the SAN Manager.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Aliases [-name]
 Resource Object (from Get-HPOVSanManager) or Name of the SAN Manager to update.  If specifying a resource Name, the ApplianceConnection parameter is required.
 
 <table><tbody><tr><td>Aliases</td><td>name, Resource</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -173,12 +170,12 @@ Update the existing Brocade Network Advisor SAN Manager"s username and password.
 <p>
 Update SAN Manager configuration
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVSanManager [-InputObject] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt;[ [-Hostname] &lt;String&gt;][ [-Port] &lt;Int32&gt;][ [-EnableSsl] &lt;SwitchParameter&gt;][ [-DisableSsl] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVSanManager [-InputObject] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt;[ [-Hostname] &lt;String&gt;][ [-Port] &lt;Int32&gt;][ [-SnmpUserName] &lt;String&gt;][ [-SnmpAuthLevel] &lt;String&gt;][ [-SnmpAuthProtocol] &lt;String&gt;][ [-SnmpAuthPassword] &lt;Object&gt;][ [-SnmpPrivProtocol] &lt;String&gt;][ [-SnmpPrivPassword] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVSanManager [-InputObject] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-EnableSsl] &lt;SwitchParameter&gt;] [[-DisableSsl] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVSanManager [-InputObject] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-SnmpUserName] &lt;String&gt;] [[-SnmpAuthLevel] &lt;String&gt;] [[-SnmpAuthProtocol] &lt;String&gt;] [[-SnmpAuthPassword] &lt;Object&gt;] [[-SnmpPrivProtocol] &lt;String&gt;] [[-SnmpPrivPassword] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Updates an existing SAN Manager configuration.  Can update the hostname/IP Address and credentials.  At least one optional parameter must be provided.
 
@@ -336,12 +333,12 @@ Update the existing Brocade Network Advisor SAN Manager"s username and password.
 <p>
 Update SAN Manager configuration
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVSanManager [-InputObject] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt;[ [-Hostname] &lt;String&gt;][ [-Port] &lt;Int32&gt;][ [-EnableSsl] &lt;SwitchParameter&gt;][ [-DisableSsl] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVSanManager [-InputObject] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt;[ [-Hostname] &lt;String&gt;][ [-Port] &lt;Int32&gt;][ [-SnmpUserName] &lt;String&gt;][ [-SnmpAuthLevel] &lt;String&gt;][ [-SnmpAuthProtocol] &lt;String&gt;][ [-SnmpAuthPassword] &lt;Object&gt;][ [-SnmpPrivProtocol] &lt;String&gt;][ [-SnmpPrivPassword] &lt;Object&gt;][ [-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVSanManager [-InputObject] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-EnableSsl] &lt;SwitchParameter&gt;] [[-DisableSsl] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVSanManager [-InputObject] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Hostname] &lt;String&gt;] [[-Port] &lt;Int32&gt;] [[-SnmpUserName] &lt;String&gt;] [[-SnmpAuthLevel] &lt;String&gt;] [[-SnmpAuthProtocol] &lt;String&gt;] [[-SnmpAuthPassword] &lt;Object&gt;] [[-SnmpPrivProtocol] &lt;String&gt;] [[-SnmpPrivPassword] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Updates an existing SAN Manager configuration.  Can update the hostname/IP Address and credentials.  At least one optional parameter must be provided.
 

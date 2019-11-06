@@ -8,13 +8,13 @@
 
 ## Get-HPOVStorageVolumeTemplatePolicy
 <p>
-Retreive Storage Volume Template Global Policy.
+Retrieve Storage Volume Template Global Policy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageVolumeTemplatePolicy[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolumeTemplatePolicy [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 By default, Storage Volumes can be created without reference to a Storage Volume Template.  This cmdlet will display the global policy setting.  Use Set-HPOVStorageVolumeTemplatePolicy to modify the global policy setting.
 
@@ -22,9 +22,7 @@ By default, Storage Volumes can be created without reference to a Storage Volume
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -81,11 +79,11 @@ Get the Storage Volume Template Global Policy setting from all connected applian
 <p>
 Retreive Storage Volume Template Global Policy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageVolumeTemplatePolicy[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolumeTemplatePolicy [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 By default, Storage Volumes can be created without reference to a Storage Volume Template.  This cmdlet will display the global policy setting.  Use Set-HPOVStorageVolumeTemplatePolicy to modify the global policy setting.
 
@@ -152,11 +150,11 @@ Get the Storage Volume Template Global Policy setting from all connected applian
 <p>
 Retreive Storage Volume Template Global Policy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Get-HPOVStorageVolumeTemplatePolicy[ [-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolumeTemplatePolicy [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 By default, Storage Volumes can be created without reference to a Storage Volume Template.  This cmdlet will display the global policy setting.  Use Set-HPOVStorageVolumeTemplatePolicy to modify the global policy setting.
 

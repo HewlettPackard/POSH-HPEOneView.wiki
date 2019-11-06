@@ -10,21 +10,19 @@
 <p>
 Get appliancce Login Message.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVLoginMessage [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
-Retreive the current Login Message for the connected appliance(s).
+Retrieve the current Login Message for the connected appliance(s).
 
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -94,11 +92,11 @@ Get the Login Message from all connected appliances.
 <p>
 Get appliancce Login Message.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVLoginMessage [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retreive the current Login Message for the connected appliance(s).
 
@@ -178,11 +176,11 @@ Get the Login Message from all connected appliances.
 <p>
 Get appliancce Login Message.
 
-### SYNTAX
+### Synatx
 <p>
 <pre><code>Get-HPOVLoginMessage [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 Retreive the current Login Message for the connected appliance(s).
 

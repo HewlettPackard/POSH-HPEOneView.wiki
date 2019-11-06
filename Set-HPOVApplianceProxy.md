@@ -10,12 +10,12 @@
 <p>
 Configure appliance web proxy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt;[ [-Https] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-Https] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [[-Https] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Https] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 When configuring Remote Support, a Web Proxy may be required.  This Cmdlet will assist in defining an HTTPS web proxy for Remote Support outbound connectivity.  Proxy configuration does not support SOCKS.
 
@@ -23,9 +23,7 @@ When configuring Remote Support, a Web Proxy may be required.  This Cmdlet will 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
+Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
@@ -114,12 +112,12 @@ Configure the appliance proxy server by providing the required Hostname and Port
 <p>
 Configure appliance web proxy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt;[ [-Https] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-Https] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [[-Https] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Https] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 When configuring Remote Support, a Web Proxy may be required.  This Cmdlet will assist in defining an HTTPS web proxy for Remote Support outbound connectivity.  Proxy configuration does not support SOCKS.
 
@@ -218,12 +216,12 @@ Configure the appliance proxy server by providing the required Hostname and Port
 <p>
 Configure appliance web proxy.
 
-### SYNTAX
+### Synatx
 <p>
-<pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt;[ [-Https] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt;[ [-Https] &lt;SwitchParameter&gt;][ [-Async] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [[-Https] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Https] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Detailed Description
+### Description
 <p>
 When configuring Remote Support, a Web Proxy may be required.  This Cmdlet will assist in defining an HTTPS web proxy for Remote Support outbound connectivity.  Proxy configuration does not support SOCKS.
 
