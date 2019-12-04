@@ -10,7 +10,7 @@
 <p>
 Remove an HPE Synergy Image Streamer OS Deployment server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVOSDeploymentServer [-InputObject] &lt;HPOneView.Appliance.OSDeploymentServer&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -101,7 +101,7 @@ Remove OS Deployment Servers from the appliance.
 <p>
 Remove an HPE Synergy Image Streamer OS Deployment server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVOSDeploymentServer [-InputObject] &lt;HPOneView.Appliance.OSDeploymentServer&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -194,7 +194,7 @@ Remove OS Deployment Servers from the appliance.
 <p>
 Remove an HPE Synergy Image Streamer OS Deployment server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVOSDeploymentServer [-InputObject] &lt;HPOneView.Appliance.OSDeploymentServer&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

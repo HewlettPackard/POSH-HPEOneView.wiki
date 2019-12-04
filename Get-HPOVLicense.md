@@ -10,7 +10,7 @@
 <p>
 Gets the installed licenses on the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLicense [-Type] &lt;String&gt; [-State] &lt;String&gt; [[-Summary] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -105,7 +105,7 @@ Retrieve all installed license objects on the connected appliance(s).
 <p>
 Gets the installed licenses on the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLicense [-Type] &lt;String&gt; [-State] &lt;String&gt; [[-Summary] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -202,7 +202,7 @@ Retrieve all installed license objects on the connected appliance(s).
 <p>
 Gets the installed licenses on the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLicense [-Type] &lt;String&gt; [-State] &lt;String&gt; [[-Summary] &lt;SwitchParameter&gt;] [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

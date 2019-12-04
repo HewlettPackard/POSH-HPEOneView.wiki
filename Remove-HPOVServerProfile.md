@@ -10,13 +10,13 @@
 <p>
 Delete Server Profile Resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVServerProfile [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will remove Server Profile resources from one or more appliance connections.  Server Profile objects or names are supported.  Server Profile resources can only be removed when the BladeSystem (BL) Server Hardware device is powered off.
+This Cmdlet will remove Server Profile resources from one or more appliance connections.  Server Profile objects or names are supported.  Server Profile resources can only be removed when the BladeSystem (BL) Server Hardware device is powered off.
 
 
 ### Parameters
@@ -140,7 +140,7 @@ Search for all profiles and remove them from appliance.
 <p>
 Delete Server Profile Resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVServerProfile [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -273,7 +273,7 @@ Search for all profiles and remove them from appliance.
 <p>
 Delete Server Profile Resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVServerProfile [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

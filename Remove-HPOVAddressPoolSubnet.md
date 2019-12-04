@@ -10,13 +10,13 @@
 <p>
 Delete an IPv4 Subnet Pool from an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVAddressPoolSubnet [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This Cmdlet provides the ability to remove one or more IPv4 Subnet Pools and associated Address Pool Ranges from one or more appliances.
+This Cmdlet provides the ability to remove one or more IPv4 Subnet Pools and associated address pool ranges from one or more appliances.
 
 
 ### Parameters
@@ -71,13 +71,13 @@ Result of resource removal
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-HPOVAddressPoolSubnet | Remove-HPOVAddressPoolSubnet
 </pre>
-Remove all IPv4 Subnet Address Pools from any connected appliance.
+Remove all IPv4 Subnet address pools from any connected appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 Get-HPOVAddressPoolSubnet 192.168.20.0 | Remove-HPOVAddressPoolSubnet
 </pre>
-Remove "192.168.20.0" IPv4 Subnet Address Pool from MyAppliance.domain.com.
+Remove "192.168.20.0" IPv4 Subnet address pool from MyAppliance.domain.com.
 
 
 
@@ -98,7 +98,7 @@ Remove "192.168.20.0" IPv4 Subnet Address Pool from MyAppliance.domain.com.
 <p>
 Delete an IPv4 Subnet Pool from an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVAddressPoolSubnet [-IPv4Subnet] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -188,7 +188,7 @@ Remove "192.168.20.0" IPv4 Subnet Address Pool from MyAppliance.domain.com.
 <p>
 Delete an IPv4 Subnet Pool from an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVAddressPoolSubnet [-IPv4Subnet] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

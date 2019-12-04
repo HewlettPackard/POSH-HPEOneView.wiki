@@ -10,14 +10,36 @@
 <p>
 Import a physical server.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Add-HPOVServer [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt; [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVServer [-Hostname] &lt;String&gt; [[-Monitored] &lt;SwitchParameter&gt;] [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVServer [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [-Credential] &lt;PSCredential&gt; [-LicensingIntent] &lt;String&gt; [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVServer [-Hostname] &lt;String&gt; [[-Monitored] &lt;SwitchParameter&gt;] [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [-Credential] &lt;PSCredential&gt; [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Import a physical server.  This cmdlet is not used to add a Blade Server to the appliance, only supported DL Gen 8/9 servers.  A BL server will automatically be discovered once it inserted into an enclosure being managed by the appliance.
+A server hardware resource represents an instance of a server being managed or monitored by HPE OneView.
+
+For a managed server hardware resource, the configuration can be applied by assigning a server profile to it.
+
+Servers are associated with a server hardware type. A server hardware type captures the details of the relevant physical configuration for server hardware and defines which settings are available to server profiles that are to be assigned to that type of server hardware.
+
+Servers can be added into HPE OneView as either Managed or Monitored.
+
+Managed
+
+HPE OneView manages the server enabling you to apply configurations, assign server profiles, monitor operation status, collect statistics, and alert users to specific conditions. Server blades that are in a managed enclosure will automatically be added as managed. Managed servers require an HPE OneView Advanced or an HPE OneView Advanced w/o iLO license.
+
+For HPE Superdome Flex Server, server chassis that are in a rack manager will automatically be added as managed if the firmware installed on the rack manager supports managed mode features.
+
+Monitored
+
+HPE OneView monitors the hardware for inventory and hardware status only. The server is managed outside of HPE OneView. Server blades that are in a monitored enclosure are added as monitored. Monitored servers use a free license called HPE OneView Standard.
+
+For HPE Superdome Flex Server, server chassis that are in a rack manager are added as monitored if the firmware installed on the rack manager does not support managed mode features.
+
+You cannot remove a server that is part of an enclosure or rack manager from the appliance using either Remove-HPOVServer. You must remove the rack manager instead using Remove-HPOVRackManager. Removing a rack manager from management removes its partitions and associations.  To remove a HPE BladeSystem or HPE Synergy server, it must be physically removed from the enclosure it is hosted within.
+
+Minimum required privileges: Infrastructure administrator or Server administrator.
 
 
 ### Parameters
@@ -42,15 +64,15 @@ When attempting to add a Server to the appliance, the appliance will validate th
  -Credential &lt;PSCredential&gt;<p>
 Use this parameter if you want to provide a PSCredential object instead.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Hostname &lt;String&gt;<p>
-Hostname of the server"s iLO, either IP Address or FQDN.
+Hostname of the server's iLO, either IP Address or FQDN.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -LicensingIntent &lt;String&gt;<p>
-Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses to the server being imported.  This is only required when the -Monitored paraemter switch is not provided.  If you include the -Monitored switch, LicenseIntent is not required and should not be provided.
+Specifies whether the intent is to apply either OneView or OneView w/o iLO licenses to the server being imported. This is only required when the -Managed parameter switch is provided. If you include the -Monitored switch, LicenseIntent should not be provided.
 
 Accepted values are
 
@@ -65,9 +87,11 @@ Add the specified server for monitor only management.  You can view hardware for
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Password &lt;Object&gt;<p>
+This parameter is now deprecated.  Please transition to using the -Credential parameter.
+
 Account password of the iLO specified.  Can be String or SecureString.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Scope &lt;Array&gt;<p>
 Provide an array of <HPOneView.Appliance.ScopeResource> Scope resource(s) to initially add.
@@ -75,6 +99,8 @@ Provide an array of <HPOneView.Appliance.ScopeResource> Scope resource(s) to ini
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Username &lt;String&gt;<p>
+This parameter is now deprecated.  Please transition to using the -Credential parameter.
+
 Administrator account of the target iLO.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -90,7 +116,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -109,13 +135,13 @@ Returns an async task resource to monitor.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Add-HPOVServer -hostname serverilo.contoso.com -username Administrator -password password -licenseintent OneView
+Add-HPOVServer -Hostname serverilo.contoso.com -Credential (Get-Credential) -LicenseIntent OneView
 </pre>
 Add serverilo.contoso.com to the appliance, with the OneView license.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Add-HPOVServer serverilo2.contoso.com Administrator password -monitored
+Add-HPOVServer -Hostname serverilo2.contoso.com -Credential (Get-Credential) -Monitored
 </pre>
 Add serverilo2.contoso.com to the appliance as a monitored only device.
 
@@ -168,7 +194,7 @@ Add serverilo2.contoso.com to the appliance as a monitored only device.
 <p>
 Import a physical server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVServer [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt; [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVServer [-Hostname] &lt;String&gt; [[-Monitored] &lt;SwitchParameter&gt;] [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -328,7 +354,7 @@ Add serverilo2.contoso.com to the appliance as a monitored only device.
 <p>
 Import a physical server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVServer [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt; [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVServer [-Hostname] &lt;String&gt; [[-Monitored] &lt;SwitchParameter&gt;] [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

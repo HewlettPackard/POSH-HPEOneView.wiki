@@ -10,7 +10,7 @@
 <p>
 Delete network from appliance configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVNetwork [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -120,7 +120,7 @@ Search for all networks and remove them from appliance.
 <p>
 Delete network from appliance configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVNetwork [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -234,7 +234,7 @@ Search for all networks and remove them from appliance.
 <p>
 Delete network from appliance configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVNetwork [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

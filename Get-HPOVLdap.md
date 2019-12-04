@@ -10,14 +10,14 @@
 <p>
 List Global Authentication Directory settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLdap [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLdap [[-Export] &lt;SwitchParameter&gt;] [-Save] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will display the global authentication directory settings configured on the appliance.  It will show if local logins are enabled, default authentication directory name, and configured authentication directory names.
+This Cmdlet will display the global authentication directory settings configured on the appliance.  It will show if local logins are enabled, default authentication directory name, and configured authentication directory names.
 
 
 ### Parameters
@@ -45,7 +45,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -109,7 +109,7 @@ Export the Global Authentication Directory configuration settings.
 <p>
 List Global Authentication Directory settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLdap [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLdap [[-Export] &lt;SwitchParameter&gt;] [-Save] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -212,7 +212,7 @@ Export the Global Authentication Directory configuration settings.
 <p>
 List Global Authentication Directory settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLdap [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLdap [[-Export] &lt;SwitchParameter&gt;] [-Save] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

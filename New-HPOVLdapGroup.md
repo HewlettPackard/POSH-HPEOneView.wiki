@@ -10,14 +10,14 @@
 <p>
 Add a new Directory Group to appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLdapGroup [-Directory] &lt;Object&gt; [-Group] &lt;Object&gt; [-Roles] &lt;Array&gt; [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLdapGroup [-Directory] &lt;Object&gt; [-Group] &lt;Object&gt; [[-ScopePermissions] &lt;Array&gt;] [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet provides the ability to add a new Directory Group to the appliance.  You can use the Show-HPOVLdapGroups to retrieve a list of avialable Directory Groups from the specified Directory.
+This Cmdlet provides the ability to add a new Directory Group to the appliance.  You can use the Show-HPOVLdapGroups to retrieve a list of avialable Directory Groups from the specified Directory.
 
 
 ### Parameters
@@ -131,7 +131,7 @@ Add the new directory group with specific scope permissions, and using a PSCrede
 <p>
 Add a new Directory Group to appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLdapGroup [-Directory] &lt;Object&gt; [-Group] &lt;Object&gt; [-Roles] &lt;Array&gt; [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLdapGroup [-Directory] &lt;Object&gt; [-Group] &lt;Object&gt; [[-ScopePermissions] &lt;Array&gt;] [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -259,7 +259,7 @@ Add the new directory group with specific scope permissions, and using a PSCrede
 <p>
 Add a new Directory Group to appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLdapGroup [-Directory] &lt;Object&gt; [-Group] &lt;Object&gt; [-Roles] &lt;Array&gt; [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLdapGroup [-Directory] &lt;Object&gt; [-Group] &lt;Object&gt; [[-ScopePermissions] &lt;Array&gt;] [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

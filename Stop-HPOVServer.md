@@ -10,7 +10,7 @@
 <p>
 Power off Server Resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Stop-HPOVServer [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Stop-HPOVServer [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -156,7 +156,7 @@ Power off the specific server device by passing the Server Object via pipeline, 
 <p>
 Power off Server Resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Stop-HPOVServer [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Stop-HPOVServer [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -304,7 +304,7 @@ Power off the specific server device by passing the Server Object via pipeline, 
 <p>
 Power off Server Resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Stop-HPOVServer [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Stop-HPOVServer [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

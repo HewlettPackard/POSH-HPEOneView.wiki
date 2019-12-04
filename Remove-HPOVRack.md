@@ -10,7 +10,7 @@
 <p>
 Remove a rack resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVRack [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -109,7 +109,7 @@ Remove rack resources from the appliance.
 <p>
 Remove a rack resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVRack [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -210,7 +210,7 @@ Remove rack resources from the appliance.
 <p>
 Remove a rack resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVRack [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Disable appliance TLS/SSL certificate validation.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVCertificateValidation [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -41,7 +41,7 @@ WARNING: Modifying the appliance setting will require the appliance to be reboot
 
 WARNING: If 2-factor authentication is configured, this policy cannot be disabled.
 
-Required: Infrastructure administrator
+Required privileges: Infrastructure administrator
 
 
 ### Parameters
@@ -69,7 +69,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -109,7 +109,7 @@ Disable certificate validation on the appliance.
 <p>
 Disable appliance TLS/SSL certificate validation.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVCertificateValidation [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -210,7 +210,7 @@ Disable certificate validation on the appliance.
 <p>
 Disable appliance TLS/SSL certificate validation.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVCertificateValidation [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

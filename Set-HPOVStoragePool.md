@@ -10,7 +10,7 @@
 <p>
 Modify storage pool managed state.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVStoragePool [-InputObject] &lt;HPOneView.Storage.StoragePool[]&gt; [-Managed] &lt;bool&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -94,7 +94,7 @@ Change the managed state to "unmanaged" of the specified storage pools.
 <p>
 Modify storage pool managed state.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVStoragePool [-InputObject] &lt;HPOneView.Storage.StoragePool[]&gt; [-Managed] &lt;bool&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -180,7 +180,7 @@ Change the managed state to "unmanaged" of the specified storage pools.
 <p>
 Modify storage pool managed state.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVStoragePool [-InputObject] &lt;HPOneView.Storage.StoragePool[]&gt; [-Managed] &lt;bool&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

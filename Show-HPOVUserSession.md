@@ -10,13 +10,13 @@
 <p>
 Display user logon sessions.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVUserSession [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet is decprecated as of v2.0.  Please use the $ConnectedSessions Global variable for appliance session information.
+This Cmdlet is decprecated as of v2.0.  Please use the $ConnectedSessions Global variable for appliance session information.
 
 
 ### Parameters
@@ -60,7 +60,7 @@ None
 <p>
 Display user logon sessions.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVUserSession [&lt;CommonParameters&gt;]</code></pre>
 
@@ -110,7 +110,7 @@ None
 <p>
 Display user logon sessions.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVUserSession [&lt;CommonParameters&gt;]</code></pre>
 

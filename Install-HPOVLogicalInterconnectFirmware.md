@@ -10,15 +10,15 @@
 <p>
 Install Logical Interconnect Firmware.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Install-HPOVLogicalInterconnectFirmware [-LogicalInterconnect] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Method] &lt;String&gt; [-EthernetActivateOrder] &lt;String&gt; [-EthernetActivateDelay] &lt;Int32&gt; [-FCActivateOrder] &lt;String&gt; [-FCActivateDelay] &lt;Int32&gt; [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Use this cmdlet to install/update the Logical Interconnect (i.e. Virtual Connect) firmware.  You can provide the Logical Interconnect Name, URI or Object and must specify a valid SPP Baseline present on the appliance.
+Use this Cmdlet to install/update the Logical Interconnect (i.e. Virtual Connect) firmware.  You can provide the Logical Interconnect Name, URI or Object and must specify a valid SPP Baseline present on the appliance.
 
-This cmdlet will default to performing an Update (Stage + Activate), which will cause an outage.  If you wish to avoid an outage, first stage the update usind -method stage, then -method activate.  Interconnect activation can be controlled with the -ActivateOrder parameter, which defaults to Odd interconnects.  Once the specified interconnect activation is complete, you must then call the cmdlet again with the alternate ActivateOrder value (i.e. even.)
+This Cmdlet will default to performing an Update (Stage + Activate), which will cause an outage.  If you wish to avoid an outage, first stage the update usind -method stage, then -method activate.  Interconnect activation can be controlled with the -ActivateOrder parameter, which defaults to Odd interconnects.  Once the specified interconnect activation is complete, you must then call the Cmdlet again with the alternate ActivateOrder value (i.e. even.)
 
 
 ### Parameters
@@ -158,7 +158,7 @@ Perform a firmware update of the Encl1-LI Logical Interconnect, do not prompt fo
 <p>
 Install Logical Interconnect Firmware.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Install-HPOVLogicalInterconnectFirmware [-LogicalInterconnect] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Method] &lt;String&gt; [-EthernetActivateOrder] &lt;String&gt; [-EthernetActivateDelay] &lt;Int32&gt; [-FCActivateOrder] &lt;String&gt; [-FCActivateDelay] &lt;Int32&gt; [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -310,7 +310,7 @@ Perform a firmware update of the Encl1-LI Logical Interconnect, do not prompt fo
 <p>
 Install Logical Interconnect Firmware.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Install-HPOVLogicalInterconnectFirmware [-LogicalInterconnect] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Method] &lt;String&gt; [-EthernetActivateOrder] &lt;String&gt; [-EthernetActivateDelay] &lt;Int32&gt; [-FCActivateOrder] &lt;String&gt; [-FCActivateDelay] &lt;Int32&gt; [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

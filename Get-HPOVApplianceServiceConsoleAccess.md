@@ -10,7 +10,7 @@
 <p>
 Get the appliance service console access configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceServiceConsoleAccess [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -18,7 +18,9 @@ Get the appliance service console access configuration.
 <p>
 HPE OneView contains a technical feature that you can use to allow an authorized technical support to access your system, through the system console, to assess and troubleshoot problems that you have reported. This access is controlled by a password generated and provided by you to the authorized technical support. You can disable the access at any time while the system is running. Hewlett Packard Enterprise recommends that you enable service console access so that an authorized technical support can diagnose your system in the event of a system failure.
 
-Minimum required privileges: Infrastructure administrator
+This Cmdlet will return the existing configuration state of the appliance service console.
+
+Minimum required privileges: Read only
 
 
 ### Parameters
@@ -36,7 +38,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -77,7 +79,7 @@ Get the service console access status.
 <p>
 Get the appliance service console access configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceServiceConsoleAccess [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -146,7 +148,7 @@ Get the service console access status.
 <p>
 Get the appliance service console access configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceServiceConsoleAccess [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

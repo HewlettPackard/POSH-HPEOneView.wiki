@@ -10,7 +10,7 @@
 <p>
 Delete a baseline or hotfix from an appliance repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVBaseline [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -103,7 +103,7 @@ Remove the specified "My Custom Baseline" baseline.
 <p>
 Delete a baseline or hotfix from an appliance repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVBaseline [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -199,7 +199,7 @@ Remove the specified "My Custom Baseline" baseline.
 <p>
 Delete a Baseline from an appliance repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVBaseline [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

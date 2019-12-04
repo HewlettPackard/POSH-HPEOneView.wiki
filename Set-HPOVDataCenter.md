@@ -10,7 +10,7 @@
 <p>
 Modify an existing Datacenter resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVDataCenter [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Width] &lt;Float&gt; [-Depth] &lt;Float&gt; [[-Millimeters] &lt;SwitchParameter&gt;] [[-ElectricalDerating] &lt;Int&gt;] [[-ElectricalDeratingType] &lt;String&gt;] [[-DefaultVoltage] &lt;Int&gt;] [[-Currency] &lt;String&gt;] [[-PowerCosts] &lt;Float&gt;] [[-CoolingCapacity] &lt;Int&gt;] [[-CoolingMultiplier] &lt;Float&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -111,7 +111,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -190,7 +190,7 @@ Create a new datacenter with Remote Support settings.
 <p>
 Modify an existing Datacenter resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVDataCenter [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Width] &lt;Float&gt; [-Depth] &lt;Float&gt; [[-Millimeters] &lt;SwitchParameter&gt;] [[-ElectricalDerating] &lt;Int&gt;] [[-ElectricalDeratingType] &lt;String&gt;] [[-DefaultVoltage] &lt;Int&gt;] [[-Currency] &lt;String&gt;] [[-PowerCosts] &lt;Float&gt;] [[-CoolingCapacity] &lt;Int&gt;] [[-CoolingMultiplier] &lt;Float&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -372,7 +372,7 @@ Create a new datacenter with Remote Support settings.
 <p>
 Modify an existing Datacenter resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVDataCenter [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Width] &lt;Float&gt; [-Depth] &lt;Float&gt; [[-Millimeters] &lt;SwitchParameter&gt;] [[-ElectricalDerating] &lt;Int&gt;] [[-ElectricalDeratingType] &lt;String&gt;] [[-DefaultVoltage] &lt;Int&gt;] [[-Currency] &lt;String&gt;] [[-PowerCosts] &lt;Float&gt;] [[-CoolingCapacity] &lt;Int&gt;] [[-CoolingMultiplier] &lt;Float&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

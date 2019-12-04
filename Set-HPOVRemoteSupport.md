@@ -10,7 +10,7 @@
 <p>
 Configure Remote Support and authorize appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [[-OptimizeOptIn] &lt;SwitchParameter&gt;] [[-AutoEnableDevices] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [[-InsightOnlineUsername] &lt;String&gt;] [[-InsightOnlinePassword] &lt;SecureString&gt;] [[-OptimizeOptIn] &lt;SwitchParameter&gt;] [[-AutoEnableDevices] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -88,7 +88,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -109,13 +109,13 @@ The appliance Remote Support configuration applied.
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Set-HPOVRemoteSupport -CompanyName MyCompany
 </pre>
-Configure and register the applinace for Remote Support.
+Configure and register the appliance for Remote Support.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 Set-HPOVRemoteSupport -CompanyName MyCompany -InsightOnlineUsername mypassport@domain.local -InsightOnlinePassword (ConvertTo-SecureString -String MyPassword -AsPlainText -Force)
 </pre>
-Configure and register the applinace for Remote Support, and enable Insight Online portal registration.
+Configure and register the appliance for Remote Support, and enable Insight Online portal registration.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
@@ -164,7 +164,7 @@ Enable Remote Support after it was previously disabled for the specific applianc
 <p>
 Configure Remote Support and authorize appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [[-OptimizeOptIn] &lt;SwitchParameter&gt;] [[-AutoEnableDevices] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [[-InsightOnlineUsername] &lt;String&gt;] [[-InsightOnlinePassword] &lt;SecureString&gt;] [[-OptimizeOptIn] &lt;SwitchParameter&gt;] [[-AutoEnableDevices] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -320,7 +320,7 @@ Enable Remote Support after it was previously disabled for the specific applianc
 <p>
 Configure Remote Support and authorize appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [[-OptimizeOptIn] &lt;SwitchParameter&gt;] [[-AutoEnableDevices] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVRemoteSupport [-CompanyName] &lt;String&gt; [-InsightOnlineUsername] &lt;String&gt; [-InsightOnlinePassword] &lt;SecureString&gt; [[-OptimizeOptIn] &lt;SwitchParameter&gt;] [[-AutoEnableDevices] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

@@ -10,7 +10,7 @@
 <p>
 Retrieve Logical Switch Group resources.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLogicalSwitchGroup [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-exportFile] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -118,7 +118,7 @@ Get the "My Logical Switch Group Policy 1" resource.
 <p>
 Retrieve Logical Switch Group resources.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLogicalSwitchGroup [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-exportFile] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -228,7 +228,7 @@ Get the "My Logical Switch Group Policy 1" resource.
 <p>
 Retrieve Logical Switch Group resources.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLogicalSwitchGroup [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-exportFile] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

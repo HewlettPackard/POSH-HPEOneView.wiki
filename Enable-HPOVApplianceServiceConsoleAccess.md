@@ -10,7 +10,7 @@
 <p>
 Enable appliance service console access.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVApplianceServiceConsoleAccess [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -38,7 +38,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -79,7 +79,7 @@ Enable appliance service console access.
 <p>
 Enable appliance service console access.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVApplianceServiceConsoleAccess [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -150,7 +150,7 @@ Enable appliance service console access.
 <p>
 Enable appliance service console access.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVApplianceServiceConsoleAccess [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Create a new Network Set.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVNetworkSet [-Name] &lt;String&gt; [-Networks] &lt;Object&gt; [-UntaggedNetwork] &lt;Object&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -59,7 +59,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -121,7 +121,7 @@ Create a new Network Set called "Production Networks", adding Ethernet Networks 
 <p>
 Create a new Network Set.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVNetworkSet [-Name] &lt;String&gt; [-Networks] &lt;Object&gt; [-UntaggedNetwork] &lt;Object&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -236,7 +236,7 @@ Create a new Network Set called "Production Networks", adding Ethernet Networks 
 <p>
 Create a new Network Set.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVNetworkSet [-Name] &lt;String&gt; [-Networks] &lt;Object&gt; [-UntaggedNetwork] &lt;Object&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

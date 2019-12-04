@@ -10,7 +10,7 @@
 <p>
 Modify an existing rack member U location.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRackMemberLocation [-InputObject] &lt;HPOneView.Facilities.RackMember&gt; [-ULocation] &lt;Int&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -90,7 +90,7 @@ Update the "DL380 1" rack member raising its current rack unit location by 5.
 <p>
 Modify an existing rack member U location.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRackMemberLocation [-InputObject] &lt;HPOneView.Facilities.RackMember&gt; [-ULocation] &lt;Int&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -172,7 +172,7 @@ Update the "DL380 1" rack member raising its current rack unit location by 5.
 <p>
 Modify an existing rack member U location.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRackMemberLocation [-InputObject] &lt;HPOneView.Facilities.RackMember&gt; [-ULocation] &lt;Int&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

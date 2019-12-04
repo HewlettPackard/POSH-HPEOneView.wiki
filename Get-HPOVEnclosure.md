@@ -10,15 +10,19 @@
 <p>
 Retrieve Enclosure resource(s).
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Get-HPOVEnclosure [-Name] &lt;String&gt; [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVEnclosure [-Name] &lt;String&gt; [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVEnclosure [-Name] &lt;String&gt; [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVEnclosure [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVEnclosure [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVEnclosure [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Obtain a collection of enclosure hardware resources which have the specified name.
+An enclosure (HPE c-Class BladeSystem enclosure or Synergy frame) is a physical structure with device bays supporting compute, networking, and storage building blocks. These building blocks share the enclosure's common power, cooling, and management infrastructure.
+
+This Cmdlet will get the managed and/or monitored enclosure resources from an appliance.  This can include HPE BladeSystem c7000, HPE Synergy or HPE Superdome X enclosure resources.
+
+Minimum required privileges: Read only
 
 
 ### Parameters
@@ -38,7 +42,7 @@ Specify the label associated with resources.
  -Name &lt;String&gt;<p>
 The name of the enclosure hardware resource to be returned.  All enclosure hardware resources will be returned if omitted.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Report &lt;SwitchParameter&gt;<p>
 Generate report of enclosure, including device bays, interconnect bays, and reported firmware for components.
@@ -56,7 +60,7 @@ Filter resources based on provided Scope membership.  By default, all resources 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>AllResourcesInScope</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -exportFile &lt;String&gt;<p>
-Full path and file name to save the output of Get-HPOVEnclosure.
+Full path and file name to save the output .
 
 <table><tbody><tr><td>Aliases</td><td>x, export</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -66,7 +70,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -104,6 +108,7 @@ Return the enclosure hardware resource with name "A".
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 Get-HPOVEnclosure
+
 Enclosure Name Serial Number Enclosure Model                Rack Name State      EG          Populated Bays
 -------------- ------------- ---------------                --------- -----      --          --------------
 Encl1          SGH100X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 16/16
@@ -115,6 +120,7 @@ Display a brief list of the enclosures managed or monitored by the appliance.
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 Get-HPOVEnclosure -Name Encl1 -report
+
 Enclosure Name Serial Number Enclosure Model                Rack Name FW Managed Baseline Name
 -------------- ------------- ---------------                --------- ---------- -------------
 Encl1          SGH100X6J1    BladeSystem c7000 Enclosure G2 Rack-173       False
@@ -185,7 +191,7 @@ Generate a report of Encl1.
 <p>
 Retrieve Enclosure resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVEnclosure [-Name] &lt;String&gt; [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVEnclosure [-Name] &lt;String&gt; [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -363,7 +369,7 @@ Generate a report of Encl1.
 <p>
 Retrieve Enclosure resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVEnclosure [-Name] &lt;String&gt; [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVEnclosure [-Name] &lt;String&gt; [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

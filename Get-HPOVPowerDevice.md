@@ -10,7 +10,7 @@
 <p>
 Retrieve Power Device (iPDU) resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVPowerDevice [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -50,7 +50,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -105,7 +105,7 @@ Return the power device resource with name "iPDU_A".
 <p>
 Retrieve Power Device (iPDU) resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVPowerDevice [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -202,7 +202,7 @@ Return the power device resource with name "iPDU_A".
 <p>
 Retrieve Power Device (iPDU) resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVPowerDevice [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

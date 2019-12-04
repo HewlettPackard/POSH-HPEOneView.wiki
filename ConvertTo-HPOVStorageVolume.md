@@ -10,13 +10,17 @@
 <p>
 Convert an existing Storage Volume Snapshot to a Storage Volume.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>ConvertTo-HPOVStorageVolume [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-SharingMode] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>ConvertTo-HPOVStorageVolume [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [-SharingMode] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Storage Volume Snapshots can be converted to assignable and managed Storage Volume resources.  When converting a Snapshot to a Storag Volume, it will lose its parent/child relationship.
+Storage volume snapshots can be converted to assignable and managed storage volume resources. You can create a full copy of a volume based on the data in the snapshot. For large volumes, this can take a long time, depending on storage system resources available for the copy action.  When converting a snapshot to a storage volume, it will lose its parent/child relationship.
+
+NOTE:  You cannot create a volume from an HPE Nimble storage system snapshot from HPE OneView.
+
+Minimum required Permissions: Infrastructure administrator or Storage administrator.
 
 
 ### Parameters
@@ -26,7 +30,7 @@ Specify one HPOneView.Appliance.Connection object or Name property value. If Res
 
 Default Value: ${Global:ConnectSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>4</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>4</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Async &lt;SwitchParameter&gt;<p>
 Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
@@ -36,11 +40,9 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
  -Description &lt;String&gt;<p>
 The description of the storage volume.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-Aliases [-Snapshot]
-
 Provide the snapshot resource object to convert managed by the appliance.
 
 <table><tbody><tr><td>Aliases</td><td>Snapshot</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -86,9 +88,9 @@ Create Storage Volume async task.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVStorageVolume
-</pre>
-Return all storage volume resource objects.
+$Volume = Get-HPOVStorageVolume -Name PrivVolume1 | Get-HPOVStorageVolumeSnapshot | Select-Object -Last 1
+ConvertTo-HPOVStorageVolume -Name "Copy of PrivVolume1"</pre>
+Get the most recent snapshot of PrivVolume1 and convert it to a volume.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
@@ -129,7 +131,7 @@ Get all of the available storage volume snapshots for "Volume 1", then convert t
 <p>
 Convert an existing Storage Volume Snapshot to a Storage Volume.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>ConvertTo-HPOVStorageVolume [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-SharingMode] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -250,7 +252,7 @@ Get all of the available storage volume snapshots for "Volume 1", then convert t
 <p>
 Convert an existing Storage Volume Snapshot to a Storage Volume.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>ConvertTo-HPOVStorageVolume [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-SharingMode] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Retrieve an HPE Synergy Image Streamer OS Deployment Plan.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVOSDeploymentPlan [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -49,7 +49,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -99,7 +99,7 @@ Retrieve the specified OS Deployment Plan on the appliance.
 <p>
 Retreive an HPE Synergy Image Streamer OS Deployment Plan.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVOSDeploymentPlan [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -190,7 +190,7 @@ Retrieve the specified OS Deployment Plan on the appliance.
 <p>
 Retreive an HPE Synergy Image Streamer OS Deployment Plan.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVOSDeploymentPlan [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

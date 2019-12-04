@@ -8,7 +8,7 @@
 <p>
 Get the HPE Synergy D3940 drive enclosure inventory.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVDriveEnclosureInventory [[-Name] &lt;string&gt;] [[-DriveEnclosure] &lt;Object&gt;] [[-SasLogicalInterconnect] &lt;Object&gt;] [[-Count] &lt;int&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVDriveEnclosureInventory [[-Name] &lt;string&gt;] [[-DriveEnclosure] &lt;Object&gt;] [[-SasLogicalInterconnect] &lt;Object&gt;] [[-Assigned] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

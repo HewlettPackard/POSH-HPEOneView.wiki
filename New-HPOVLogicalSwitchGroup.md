@@ -10,7 +10,7 @@
 <p>
 Create a new Logical Switch Group resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLogicalSwitchGroup [-Name] &lt;String&gt; [[-SwitchType] &lt;HPOneView.Networking.SwitchType&gt;] [[-NumberOfSwitches] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -103,7 +103,7 @@ Create a Logical Switch Group fro the "Cisco Nexus 5600" series, specifying 2 ex
 <p>
 Create a new Logical Switch Group resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLogicalSwitchGroup [-Name] &lt;String&gt; [[-SwitchType] &lt;HPOneView.Networking.SwitchType&gt;] [[-NumberOfSwitches] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -198,7 +198,7 @@ Create a Logical Switch Group fro the "Cisco Nexus 5600" series, specifying 2 ex
 <p>
 Create a new Logical Switch Group resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLogicalSwitchGroup [-Name] &lt;String&gt; [[-SwitchType] &lt;SwitchParameter&gt;] [[-NumberOfSwitches] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

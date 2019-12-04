@@ -10,7 +10,7 @@
 <p>
 Display Server Profile alert messages.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerProfileMessage [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -84,7 +84,7 @@ Display the Server Profile messages for the provided resource.
 <p>
 Display Server Profile alert messages.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerProfileMessage [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -160,7 +160,7 @@ Display the Server Profile messages for the provided resource.
 <p>
 Display Server Profile alert messages.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerProfileMessage [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Retrieve Switch Type resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSwitchType [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVSwitchType [[-PartNumber] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -45,7 +45,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -96,7 +96,7 @@ Returns just the partnumber "DCS-7060X-SERIES" Switch Type object to standard ou
 <p>
 Retrieve Switch Type resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSwitchType [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVSwitchType [[-PartNumber] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -184,7 +184,7 @@ Returns just the partnumber "DCS-7060X-SERIES" Switch Type object to standard ou
 <p>
 Retrieve Switch Type resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSwitchType [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVSwitchType [-PartNumber] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

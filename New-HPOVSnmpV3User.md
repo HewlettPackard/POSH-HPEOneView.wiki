@@ -10,7 +10,7 @@
 <p>
 Create a new SNMPv3 user from appliance or Logical Interconnect/Switch resoure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [[-SecurityLevel] &lt;String&gt;] [[-AuthProtocol] &lt;String&gt;] [[-AuthPassword] &lt;SecureString&gt;] [[-PrivProtocol] &lt;String&gt;] [[-PrivPassword] &lt;SecureString&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [-ApplianceSnmpUser] &lt;SwitchParameter&gt; [[-SecurityLevel] &lt;String&gt;] [[-AuthProtocol] &lt;String&gt;] [[-AuthPassword] &lt;SecureString&gt;] [[-PrivProtocol] &lt;String&gt;] [[-PrivPassword] &lt;SecureString&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -98,7 +98,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -146,7 +146,7 @@ Create a new SNMPv3 user for the appliance.
 <p>
 Create a new SNMPv3 user from appliance or Logical Interconnect/Switch resoure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [[-SecurityLevel] &lt;String&gt;] [[-AuthProtocol] &lt;String&gt;] [[-AuthPassword] &lt;SecureString&gt;] [[-PrivProtocol] &lt;String&gt;] [[-PrivPassword] &lt;SecureString&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [-ApplianceSnmpUser] &lt;SwitchParameter&gt; [[-SecurityLevel] &lt;String&gt;] [[-AuthProtocol] &lt;String&gt;] [[-AuthPassword] &lt;SecureString&gt;] [[-PrivProtocol] &lt;String&gt;] [[-PrivPassword] &lt;SecureString&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -284,7 +284,7 @@ Create a new SNMPv3 user for the appliance.
 <p>
 Create a new SNMPv3 user from appliance or Logical Interconnect/Switch resoure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [[-SecurityLevel] &lt;String&gt;] [[-AuthProtocol] &lt;String&gt;] [[-AuthPassword] &lt;SecureString&gt;] [[-PrivProtocol] &lt;String&gt;] [[-PrivPassword] &lt;SecureString&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSnmpV3User [-Username] &lt;String&gt; [-ApplianceSnmpUser] &lt;SwitchParameter&gt; [[-SecurityLevel] &lt;String&gt;] [[-AuthProtocol] &lt;String&gt;] [[-AuthPassword] &lt;SecureString&gt;] [[-PrivProtocol] &lt;String&gt;] [[-PrivPassword] &lt;SecureString&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>

@@ -9,7 +9,7 @@
 <p>
 Show available Nimble Performance Policies.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVStorageSystemPerformancePolicy [-InputObject] &lt;Object&gt; [[-Name] &lt;string&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -75,7 +75,7 @@ Default example
 <p>
 Show available Nimble Performance Policies.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVStorageSystemPerformancePolicy [-InputObject] &lt;Object&gt; [[-Name] &lt;string&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,14 +10,14 @@
 <p>
 Update or Refresh an enclosure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVEnclosure [[-Refresh] &lt;SwitchParameter&gt;] [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVEnclosure [[-Reapply] &lt;SwitchParameter&gt;] [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will update or refresh an enclosure.  An Enclosure Refresh will instruct HPE OneView to go inventory the enclosure and update any missing management configurations.
+This Cmdlet will update or refresh an enclosure.  An Enclosure Refresh will instruct HPE OneView to go inventory the enclosure and update any missing management configurations.
 
 Use the -Refresh switch for scenarios where adding an enclosure results in a warning or critical error when a BL server cannot be managed due to an existing _HPOneViewAdmin account that cannot be reset or too many HP SSO Certificates are configured (iLO supports no more than 5) and you have manually cleared the HP SSO list and/or removed the _HPOneViewAdmin account.
 
@@ -153,7 +153,7 @@ Refresh "Enclosure1" enclosure, supplying the updated OA FQDN and administrator 
 <p>
 Update or Refresh an enclosure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVEnclosure [[-Refresh] &lt;SwitchParameter&gt;] [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVEnclosure [[-Reapply] &lt;SwitchParameter&gt;] [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -298,7 +298,7 @@ Refresh "Enclosure1" enclosure, supplying the updated OA FQDN and administrator 
 <p>
 Update or Refresh an enclosure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVEnclosure [[-Refresh] &lt;SwitchParameter&gt;] [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVEnclosure [[-Reapply] &lt;SwitchParameter&gt;] [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

@@ -10,7 +10,7 @@
 <p>
 Start HPOV Library Verbose Trace.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Start-HPOVLibraryTrace [[-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -72,7 +72,7 @@ Transcript stopped, output file is C:\Users\Administrator\1604251128_HPOV_transc
 <p>
 Start HPOV Library Verbose Trace.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Start-HPOVLibraryTrace [[-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -134,7 +134,7 @@ Transcript stopped, output file is C:\Users\Administrator\1604251128_HPOV_transc
 <p>
 Start HPOV Library Verbose Trace.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Start-HPOVLibraryTrace [[-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

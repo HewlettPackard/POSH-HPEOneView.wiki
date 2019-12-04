@@ -10,14 +10,18 @@
 <p>
 Retrieve Interconnect Type resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVInterconnectType [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVInterconnectType [[-PartNumber] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Retrieves a list of all Interconnect Types or just specific ones via a query if the name or partnumber parameters are provided.
+Interconnects enable communication between the server hardware in the enclosure and the data center networks. Interconnects and their configuration are derived from either a Logical Switch Group or Logical Interconnect Group.  When configuring either resource, you will need to specify an interconnect type that is supported by the appliance.
+
+This Cmdlet will retrieve a list of all supported interconnect types (Ethernet, FC, Converged Network, and/or SAS) or specific ones via a query if the name parameter is provided. The output can be sent to a file using the Export parameter.
+
+Minimum required privileges: Read-only
 
 
 ### Parameters
@@ -45,7 +49,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -82,13 +86,13 @@ Returns all Interconnect Types available from all connected appliances to standa
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVInterconnect -name "HP VC FlexFabric 10Gb/24-Port Module"
+Get-HPOVInterconnect -Name "HP VC FlexFabric 10Gb/24-Port Module"
 </pre>
 Returns just the "HP VC FlexFabric 10Gb/24-Port Module" Interconnect Type object to standard output.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-Get-HPOVInterconnect -name "571956-B21"
+Get-HPOVInterconnect -Partnumber "571956-B21"
 </pre>
 Returns just the partnumber "571956-B21" Interconnect Type object to standard output.
 
@@ -108,7 +112,7 @@ Returns just the partnumber "571956-B21" Interconnect Type object to standard ou
 <p>
 Retrieve Interconnect Type resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVInterconnectType [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVInterconnectType [[-PartNumber] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -208,7 +212,7 @@ Returns just the partnumber "571956-B21" Interconnect Type object to standard ou
 <p>
 Retrieve Interconnect Type resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVInterconnectType [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVInterconnectType [[-PartNumber] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

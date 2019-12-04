@@ -10,7 +10,7 @@
 <p>
 Return created label resources.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLabel [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -19,6 +19,8 @@ Return created label resources.
 Labels identify resources so you can organize them into groups. For example, you might want to identify the servers that are used primarily by the Finance team, or identify the storage systems assigned to the Asia/Pacific division.
 
 This Cmdlet will return all of the created labels on the specifed appliance.
+
+
 
 
 ### Parameters
@@ -41,7 +43,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -79,7 +81,7 @@ Return all labels from the appliance.
 <p>
 Return created label resources.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLabel [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -150,7 +152,7 @@ Return all labels from the appliance.
 <p>
 Return created label resources.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLabel [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

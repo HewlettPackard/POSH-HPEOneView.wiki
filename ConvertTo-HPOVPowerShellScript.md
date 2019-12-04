@@ -10,7 +10,7 @@
 <p>
 Create PowerShell script from resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>ConvertTo-HPOVPowerShellScript [-InputObject] &lt;Object&gt; [[-Export] &lt;System.IO.FileInfo&gt;] [[-Append] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -21,8 +21,8 @@ This Cmdlet will assist administrators or scripters to help generate script code
 The following resources are supported by this Cmdlet:
 
 	* Baselines (Get-HPOVBaseline)
-	* Appliance Address Pool Ranges (Get-HPOVAddressPoolRange)
-	* Appliance Address Pool Subnets (Get-HPOVAddressPoolSubnet)
+	* Appliance address pool ranges (Get-HPOVAddressPoolRange)
+	* Appliance address pool Subnets (Get-HPOVAddressPoolSubnet)
 	* Appliance Date Time and Locale (Get-HPOVApplianceDateTime)
 	* Appliance LDAP Directory (Get-HPOVLdapDirectory)
 	* Appliance LDAP Directory Group (Get-HPOVLdapGroup)
@@ -109,7 +109,7 @@ Generate PowerShell script code for the returned server profile objects.
 <p>
 Create PowerShell script from resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>ConvertTo-HPOVPowerShellScript [-InputObject] &lt;Object&gt; [[-Export] &lt;System.IO.FileInfo&gt;] [[-Append] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -208,7 +208,7 @@ Generate PowerShell script code for the returned server profile objects.
 <p>
 Create PowerShell script from resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>ConvertTo-HPOVPowerShellScript [-InputObject] &lt;Object&gt; [[-Export] &lt;System.IO.FileInfo&gt;] [[-Append] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

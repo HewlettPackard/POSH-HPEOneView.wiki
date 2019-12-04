@@ -10,7 +10,7 @@
 <p>
 Delete Server Profile Template Resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVServerProfileTemplate [-ServerProfileTemplate] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -124,7 +124,7 @@ Search for all profile template resources and remove them from appliance.
 <p>
 Delete Server Profile Template Resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVServerProfileTemplate [-ServerProfileTemplate] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -241,7 +241,7 @@ Search for all profile template resources and remove them from appliance.
 <p>
 Delete Server Profile Template Resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVServerProfileTemplate [-ServerProfileTemplate] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

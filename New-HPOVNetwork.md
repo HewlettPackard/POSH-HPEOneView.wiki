@@ -10,7 +10,7 @@
 <p>
 Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [[-NetworkSet] &lt;Object[]&gt;] [-Subnet] &lt;Object&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-VlanRange] &lt;String&gt; [-Type] &lt;String&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -20,7 +20,7 @@ Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
 ### Description
 <p>
-Create a new network resource, including its default connection type.  Network definitions can be supplied as direct CmdLet parameters or as input from a file containing the network definition in JSON format.
+Create a new network resource, including its default connection type.  Network definitions can be supplied as direct Cmdlet parameters or as input from a file containing the network definition in JSON format.
 
 To create an Ethernet Network for Image Streamer, use the following paramters:
 
@@ -271,7 +271,7 @@ Creates the network(s) defined in the input file myNewNets.json
 <p>
 Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [[-NetworkSet] &lt;Object[]&gt;] [-Subnet] &lt;Object&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-VlanRange] &lt;String&gt; [-Type] &lt;String&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -534,7 +534,7 @@ Creates the network(s) defined in the input file myNewNets.json
 <p>
 Creates one or more new Ethernet or Fibre-Channel networks on the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-VlanId] &lt;Int32&gt; [[-NetworkSet] &lt;Object[]&gt;] [-Subnet] &lt;Object&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVNetwork [-Name] &lt;String&gt; [-VlanRange] &lt;String&gt; [-Type] &lt;String&gt; [-VLANType] &lt;String&gt; [-Purpose] &lt;String&gt; [-SmartLink] &lt;Boolean&gt; [-PrivateNetwork] &lt;Boolean&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

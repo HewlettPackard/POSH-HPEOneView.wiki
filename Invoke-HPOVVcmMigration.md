@@ -10,7 +10,7 @@
 <p>
 Migrate Virtual Connect Manager to HPE OneView.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-VCEMUser] &lt;String&gt;] [[-VCEMPassword] &lt;String&gt;] [[-VCEMCredential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -18,7 +18,7 @@ Migrate Virtual Connect Manager to HPE OneView.
 
 ### Description
 <p>
-This function is used to migrate an existing Virtual Connect Manager configuration to HPE OneView.  If an enclosure was added to an HPE OneView appliance as Monitor-Only, then you must first remove the enclosure from the appliance, and then use this cmdlet to migrate the enclosure.
+This function is used to migrate an existing Virtual Connect Manager configuration to HPE OneView.  If an enclosure was added to an HPE OneView appliance as Monitor-Only, then you must first remove the enclosure from the appliance, and then use this Cmdlet to migrate the enclosure.
     
 Using the -VCEMCMS, -VCEMUser and -VCEMPassword parameters, the targeted Virtual Connect Domain can be removed from a Virual Connect Enterprise Manager Domain Group first before initiating the VC Migration tool within the HPE OneView appliance.
     
@@ -214,7 +214,7 @@ Perform a migration of a VCEM managed enclosure to HPE OneView.
 <p>
 Migrate Virtual Connect Manager to HPE OneView.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-VCEMUser] &lt;String&gt;] [[-VCEMPassword] &lt;String&gt;] [[-VCEMCredential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -428,7 +428,7 @@ Perform a migration of a VCEM managed enclosure to HPE OneView.
 <p>
 Migrate Virtual Connect Manager to HPE OneView.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Invoke-HPOVVcmMigration [-OAIPAddress] &lt;String&gt; [-LicensingIntent] &lt;String&gt; [-VCEMCMS] &lt;String&gt; [[-OAUserName] &lt;String&gt;] [[-OAPassword] &lt;String&gt;] [[-OACredential] &lt;PSCredential&gt;] [[-VCMUserName] &lt;String&gt;] [[-VCMPassword] &lt;String&gt;] [[-VCMCredential] &lt;PSCredential&gt;] [-EnclosureGroup] &lt;Object&gt; [-LogicalInterconnectGroup] &lt;Object&gt; [[-VCEMUser] &lt;String&gt;] [[-VCEMPassword] &lt;String&gt;] [[-VCEMCredential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>

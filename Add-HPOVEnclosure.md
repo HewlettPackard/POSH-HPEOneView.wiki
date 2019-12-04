@@ -10,7 +10,7 @@
 <p>
 Import a support HPE BladeSystem c-Class enclosure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [-LicensingIntent] &lt;String&gt; [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt; [[-Baseline] &lt;Object&gt;] [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -19,11 +19,13 @@ Import a support HPE BladeSystem c-Class enclosure.
 
 ### Description
 <p>
-This cmdlet will import an enclosure for HPE OneView management.  The Onboard Administrator needs to have at least an IP Address for each OA module, and a valid Administrator account.  An Enclosure Group must also be created.
+This Cmdlet will import an enclosure for HPE OneView management.  The Onboard Administrator needs to have at least an IP Address for each OA module, and a valid Administrator account.  An Enclosure Group must also be created.
 	
 Add-HPOVEnclosure will attempt a connection to the XML Reply interface to examine if an existing VC Domain is present.  If so, you are prompted if you wish to continue and force import the enclosure.  FORCE IMPORT OF AN ENCLOSURE WILL DELETE ANY EXISTING VC DOMAIN CONFIGURATION, AND NOT PERFORM ANY VC DOMAIN CONFIGURATION MIGRATION.  PLEASE BACKUP YOUR VC DOMAIN IF YOU WISH TO RESTORE TO ITS ORIGINAL CONFIGURATION.
 
 If you wish to migrate the enclosure from a Virtual Connect Manager or Virtual Connect Enterprise Manager configuration, please use the Invoke-HPOVVcmMigration Cmdlet.
+
+Minimum required privileges: Infrastructure administrator or Server administrator.
 
 
 ### Parameters
@@ -180,7 +182,7 @@ Add a new enclosure to the appliance for monitoring only.
 <p>
 Import an enclosure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [-LicensingIntent] &lt;String&gt; [-Baseline] &lt;Object&gt; [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt; [-Baseline] &lt;Object&gt; [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -362,7 +364,7 @@ Add a new enclosure to the appliance for monitoring only.
 <p>
 Import an enclosure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [-LicensingIntent] &lt;String&gt; [-Baseline] &lt;Object&gt; [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVEnclosure [-Hostname] &lt;String&gt; [-EnclosureGroup] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [-LicensingIntent] &lt;String&gt; [-Baseline] &lt;Object&gt; [[-ForceInstallFirmware] &lt;SwitchParameter&gt;] [[-Scope] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

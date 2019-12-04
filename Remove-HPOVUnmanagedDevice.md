@@ -10,7 +10,7 @@
 <p>
 Remove an Unmanaged Device.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVUnmanagedDevice [-UnmanagedDevice] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -111,7 +111,7 @@ Get all Unmanaged Devices on the appliance and remove them.
 <p>
 Remove an Unmanaged Device.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVUnmanagedDevice [-UnmanagedDevice] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -214,7 +214,7 @@ Get all Unmanaged Devices on the appliance and remove them.
 <p>
 Remove an Unmanaged Device.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVUnmanagedDevice [-UnmanagedDevice] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

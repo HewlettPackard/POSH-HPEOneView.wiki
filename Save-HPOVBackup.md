@@ -10,7 +10,7 @@
 <p>
 Save existing backups on an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Save-HPOVBackup [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -21,7 +21,7 @@ HPE OneView provides the ability to save your configuration settings and managem
 
 The backup process involves creating a backup file and then downloading that file so that you can store it to a safe and secure (off-appliance) location for future use. You can schedule automatic backup operations and designate a remote location for the backup file.
 
-Use this cmdlet to save the created appliance backup files.  Use the -SaveRemoteOnly parameter to save the backup file(s) to the remote location if configured on the appliance.
+Use this Cmdlet to save the created appliance backup files.  Use the -SaveRemoteOnly parameter to save the backup file(s) to the remote location if configured on the appliance.
 
 
 ### Parameters
@@ -49,7 +49,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -102,7 +102,7 @@ Save the found backup file to the specified location.
 <p>
 Save existing backups on an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Save-HPOVBackup [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -196,7 +196,7 @@ Save the found backup file to the specified location.
 <p>
 Save existing backups on an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Save-HPOVBackup [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Save-HPOVBackup [-SaveRemoteOnly] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>

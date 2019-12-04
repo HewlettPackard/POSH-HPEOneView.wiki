@@ -10,7 +10,7 @@
 <p>
 Updates a Logical Interconnect.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVLogicalInterconnect [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVLogicalInterconnect [-FactoryReset] &lt;SwitchParameter&gt; [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -18,7 +18,7 @@ Updates a Logical Interconnect.
 
 ### Description
 <p>
-When a Logical Interconnect is inconsistent with its parent Logical Interconnect Group, it can be made consistent with this CMDLET.  Updating the Logical Interconnect with its parent could cause an network outage depending on the changes about to be applied.
+When a Logical Interconnect is inconsistent with its parent Logical Interconnect Group, it can be made consistent with this Cmdlet.  Updating the Logical Interconnect with its parent could cause an network outage depending on the changes about to be applied.
 
 
 ### Parameters
@@ -175,7 +175,7 @@ Refresh "LogicalEnclosure1" Logical Enclosure.
 <p>
 Updates a Logical Interconnect.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVLogicalInterconnect [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVLogicalInterconnect [-FactoryReset] &lt;SwitchParameter&gt; [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -343,7 +343,7 @@ Refresh "LogicalEnclosure1" Logical Enclosure.
 <p>
 Updates a Logical Interconnect.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVLogicalInterconnect [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVLogicalInterconnect [[-Reapply] &lt;SwitchParameter&gt;] [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

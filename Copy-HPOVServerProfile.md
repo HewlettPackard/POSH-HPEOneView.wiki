@@ -8,16 +8,19 @@
 
 ## Copy-HPOVServerProfile
 <p>
-Copy Server Profile
+Copy or clone a server profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Copy-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-DestinationName] &lt;String&gt;] [[-Assign] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will copy a source Server Profile to a new instance  You can assign the copy to an existing Server Device, or 
-specify "unassigned".
+You can copy a server profile to server hardware of the same server hardware type and in the same enclosure group (for servers). If you are deploying multiple servers of the same type into the same enclosure, you can create a server profile template to streamline server provisioning.
+
+This Cmdlet will copy a source Server Profile to a new instance You can assign the copy to an existing Server Device, or specify "unassigned".
+
+Privileges: Infrastructure administrator or Server administrator
 
 
 ### Parameters
@@ -30,7 +33,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Assign &lt;Object&gt;<p>
-The name, URI, or object of the target server to assign the new profile to.  If omitted, profile will be "unassigned"
+The object of the target server to assign the new profile to.  If omitted, profile will be "unassigned"
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>unassigned</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -46,7 +49,7 @@ prefixed to the source name.
 <table><tbody><tr><td>Aliases</td><td>dname, dst</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-The Name or Resource Object of the source server profile to be copied.
+The object of the source server profile to be copied.
 
 <table><tbody><tr><td>Aliases</td><td>sname, src, SourceName</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -80,31 +83,28 @@ Profile Create async task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Copy-HPOVServerProfile -SourceName "Profile 1"
+Get-HPOVServerProfile -Name "Profile 1" | Copy-HPOVServerProfile
 </pre>
 Copy "Profile 1" to a new Server Profile that is unassigned and named "Copy of Profile 1".
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Copy-HPOVServerProfile -SourceName "Profile 1" -DestinationName "Profile 2"
+Copy-HPOVServerProfile -InputObject (Get-HPOVServerProfile -Name "Profile 1") -DestinationName "Profile 2"
 </pre>
 Copy "Profile 1" to a new Server Profile that is unassigned and named "Profile 2".
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-Copy-HPOVServerProfile -SourceName "Profile 1" -DestinationName "Profile 2" -assign "Encl1, Bay 9"
+$ServerProfile = Get-HPOVServerProfile -Name "Profile 1"
+$Server = Get-HPOVServer -Name "Encl1, Bay 9"
+Copy-HPOVServerProfile -InputObject $ServerProfile -DestinationName "Profile 2" -assign $Server
 </pre>
 Copy "Profile 1" to a new Server Profile that is assigned to "Encl1, Bay 9" named "Profile 2".
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-Get-HPOVServerProfile -Name "Profile 1" | Copy-HPOVServerProfile
-</pre>
-Use the Get-HPOVServerProfile CMDLET and pipe to Copy-HPOVServerProfile, where the copied profile name will be "Copy of Profile 1" and unassigned.
-
-
- <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-11.16 | % { Copy-HPOVServerProfile -SourceName "Profile Template" -DestinationName "Profile $_" -Assign "Encl1, bay $_" }
+$ServerProfile = Get-HPOVServerProfile -Name "Profile Template"
+11.16 | % { Copy-HPOVServerProfile -InputObject $ServerProfile -DestinationName "Profile $_" -Assign "Encl1, bay $_" }
 </pre>
 Copy 5 Server Profiles from "Profile Template" that will be assigned to bays 11 - 16 of Encl1.
 
@@ -146,7 +146,7 @@ Copy 5 Server Profiles from "Profile Template" that will be assigned to bays 11 
 <p>
 Copy Server Profile
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Copy-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-DestinationName] &lt;String&gt;] [[-Assign] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -286,7 +286,7 @@ Copy 5 Server Profiles from "Profile Template" that will be assigned to bays 11 
 <p>
 Copy Server Profile
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Copy-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-DestinationName] &lt;String&gt;] [[-Assign] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

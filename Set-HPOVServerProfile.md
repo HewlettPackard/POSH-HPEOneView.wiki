@@ -10,7 +10,7 @@
 <p>
 Not implemented.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVServerProfile [&lt;CommonParameters&gt;]</code></pre>
 
@@ -78,7 +78,7 @@ Default example
 <p>
 Not implemented.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVServerProfile [&lt;CommonParameters&gt;]</code></pre>
 
@@ -146,7 +146,7 @@ Default example
 <p>
 Not implemented.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVServerProfile [&lt;CommonParameters&gt;]</code></pre>
 

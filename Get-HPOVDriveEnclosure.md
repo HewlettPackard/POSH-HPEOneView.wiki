@@ -10,13 +10,19 @@
 <p>
 List Synergy DAS Enclosures.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVDriveEnclosure [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This Cmdlet will help display the avialable Synergy DAS Enclosures, and their associated inventory data.
+Drive enclosures are hardware devices that contain a set of drive bays. A drive enclosure is installed in a device bay of an enclosure, and provides composable storage to servers. Composable storage is a group of physical drives that you can dynamically define as virtual drives. These virtual drives are called logical JBODs. A JBOD (just a bunch of disks) is a group of physical disk drives that are assigned to server hardware. Unlike a RAID configuration, a JBOD is a not redundant configuration. You can specify a RAID configuration when you create a logical JBOD.
+
+Logical JBODs are created and assigned to server hardware from server profiles or server profile templates.
+
+This Cmdlet will help display the available  Synergy DAS Enclosures, and their associated inventory data.
+
+Minimum required privileges: Read only
 
 
 ### Parameters
@@ -29,7 +35,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
-The name of the Synergy DAS enclosure.  Omitt to return all devices.
+The name of the Synergy DAS enclosure.  Omit to return all devices.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -39,7 +45,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -51,13 +57,7 @@ _**HPOneView.Storage.DriveEnclosure [System.Management.Automation.PSCustomObject
 
  
 
-Single resource object.
-
- _**System.Collections.ArrayList &lt;HPOneView.Storage.DriveEnclosure&gt;**_
-
- 
-
-Multiple resource objects.
+DAS enclosure resource object.
 
 
 
@@ -78,6 +78,10 @@ Get all available Synergy Drive Enclosures.
 
 ### Related Links
 
+* [Get-HPOVAvailableDriveType](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAvailableDriveType)
+* [Get-HPOVDriveEnclosureInventory](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDriveEnclosureInventory)
+* [Get-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
+* [Get-HPOVLogicalJBOD](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalJBOD)
 
 
 ***
@@ -90,7 +94,7 @@ Get all available Synergy Drive Enclosures.
 <p>
 List Synergy DAS Enclosures.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVDriveEnclosure [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -172,7 +176,7 @@ Get all available Synergy Drive Enclosures.
 <p>
 List Synergy DAS Enclosures.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVDriveEnclosure [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

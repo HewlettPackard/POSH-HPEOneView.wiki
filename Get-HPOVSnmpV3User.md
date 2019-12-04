@@ -10,7 +10,7 @@
 <p>
 Get defined SNMPv3 user from appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSnmpV3User [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -47,7 +47,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -88,7 +88,7 @@ Get the defined SNMPv3 users on the appliance.
 <p>
 Get defined SNMPv3 user from appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSnmpV3User [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -168,7 +168,7 @@ Get the defined SNMPv3 users on the appliance.
 <p>
 Get defined SNMPv3 user from appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSnmpV3User [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

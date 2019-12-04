@@ -10,7 +10,7 @@
 <p>
 Create SNMP LIG Configuration Object
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVSnmpConfiguration [-ReadCommunity] &lt;String&gt; [-SnmpV1] &lt;bool&gt; [-SnmpV3] &lt;bool&gt; [-Contact] &lt;String&gt; [-AccessList] &lt;Array&gt; [-TrapDestinations] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSnmpConfiguration [-ReadCommunity] &lt;String&gt; [-SnmpV3] &lt;bool&gt; [-SnmpV3Users] &lt;SnmpV3User[]&gt; [-SnmpV1] &lt;bool&gt; [-Contact] &lt;String&gt; [-AccessList] &lt;Array&gt; [-TrapDestinations] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -102,7 +102,7 @@ Create a new QOS Configuration object,and use the created object to add to a new
 <p>
 Create SNMP LIG Configuration Object
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVSnmpConfiguration [-ReadCommunity] &lt;String&gt; [-SnmpV1] &lt;bool&gt; [-SnmpV3] &lt;bool&gt; [-Contact] &lt;String&gt; [-AccessList] &lt;Array&gt; [-TrapDestinations] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSnmpConfiguration [-ReadCommunity] &lt;String&gt; [-SnmpV3] &lt;bool&gt; [-SnmpV3Users] &lt;SnmpV3User[]&gt; [-SnmpV1] &lt;bool&gt; [-Contact] &lt;String&gt; [-AccessList] &lt;Array&gt; [-TrapDestinations] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -194,7 +194,7 @@ Create a new QOS Configuration object,and use the created object to add to a new
 <p>
 Create SNMP LIG Configuration Object
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVSnmpConfiguration [-ReadCommunity] &lt;String&gt; [-SnmpV1] &lt;bool&gt; [-SnmpV3] &lt;bool&gt; [-Contact] &lt;String&gt; [-AccessList] &lt;Array&gt; [-TrapDestinations] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSnmpConfiguration [-ReadCommunity] &lt;String&gt; [-SnmpV3] &lt;bool&gt; [-SnmpV3Users] &lt;SnmpV3User[]&gt; [-SnmpV1] &lt;bool&gt; [-Contact] &lt;String&gt; [-AccessList] &lt;Array&gt; [-TrapDestinations] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>

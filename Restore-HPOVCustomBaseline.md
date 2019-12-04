@@ -10,7 +10,7 @@
 <p>
 Restore a Custom Baseline after Restore of a Backup File.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Restore-HPOVCustomBaseline [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -73,7 +73,7 @@ Restore all Custom Baselines that were previously created on all connected appli
 <p>
 Restore a Custom Baseline after Restore of a Backup File.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Restore-HPOVCustomBaseline [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -138,7 +138,7 @@ Restore all Custom Baselines that were previously created on all connected appli
 <p>
 Restore a Custom Baseline after Restore of a Backup File.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Restore-HPOVCustomBaseline [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

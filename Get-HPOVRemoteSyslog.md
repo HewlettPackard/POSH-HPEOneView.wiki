@@ -10,7 +10,7 @@
 <p>
 Get the configured remote syslog settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSyslog [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -97,7 +97,7 @@ Get the current configuration from specified connected appliance.
 <p>
 Get the configured remote syslog settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSyslog [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -186,7 +186,7 @@ Get the current configuration from specified connected appliance.
 <p>
 Get the configured remote syslog settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSyslog [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Configure automatic appliance backup.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVAutomaticBackupConfig [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [-HostSSHKey] &lt;String&gt; [-Directory] &lt;String&gt; [-Protocol] &lt;String&gt; [-Interval] &lt;String&gt; [-Days] &lt;Array&gt; [-Time] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVAutomaticBackupConfig [[-Disabled] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -120,7 +120,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -177,7 +177,7 @@ This command will configure automatic appliance backup, based on a weekly Monday
 <p>
 Configure automatic appliance backup.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVAutomaticBackupConfig [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [-HostSSHKey] &lt;String&gt; [-Directory] &lt;String&gt; [-Protocol] &lt;String&gt; [-Interval] &lt;String&gt; [-Days] &lt;Array&gt; [-Time] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVAutomaticBackupConfig [[-Disabled] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -346,7 +346,7 @@ This command will configure automatic appliance backup, based on a weekly Monday
 <p>
 Configure automatic appliance backup.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVAutomaticBackupConfig [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [-HostSSHKey] &lt;String&gt; [-Directory] &lt;String&gt; [-Protocol] &lt;String&gt; [-Interval] &lt;String&gt; [-Days] &lt;Array&gt; [-Time] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVAutomaticBackupConfig [[-Disabled] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

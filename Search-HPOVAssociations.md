@@ -10,7 +10,7 @@
 <p>
 Search the association index.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Search-HPOVAssociations [-AssociationName] &lt;String&gt; [-Parent] &lt;Object&gt; [-Child] &lt;Object&gt; [-Count] &lt;Int32&gt; [-Start] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -122,7 +122,7 @@ Return any BLADE_TO_PROFILE associations that have an end object with the specif
 <p>
 Search the association index.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Search-HPOVAssociations [-AssociationName] &lt;String&gt; [-Parent] &lt;Object&gt; [-Child] &lt;Object&gt; [-Count] &lt;Int32&gt; [-Start] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -240,7 +240,7 @@ Return any BLADE_TO_PROFILE associations that have an end object with the specif
 <p>
 Search the association index.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Search-HPOVAssociations [-AssociationName] &lt;String&gt; [-Parent] &lt;Object&gt; [-Child] &lt;Object&gt; [-Count] &lt;Int32&gt; [-Start] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

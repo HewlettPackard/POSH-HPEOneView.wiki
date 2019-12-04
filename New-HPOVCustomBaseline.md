@@ -10,7 +10,7 @@
 <p>
 Create Custom Baseline from Hotfixes and Source Baseline.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVCustomBaseline [-SourceBaseline] &lt;Object&gt; [-Hotfixes] &lt;Array&gt; [-BaselineName] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -75,7 +75,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task object to monitor.
+Asynchronous task object to monitor.
 
 
 
@@ -105,7 +105,7 @@ Upload hotfixes to appliance, then create a new custom baseline from the "MyBase
 <p>
 Create Custom Baseline from Hotfixes and Source Baseline.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVCustomBaseline [-SourceBaseline] &lt;Object&gt; [-Hotfixes] &lt;Array&gt; [-BaselineName] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -202,7 +202,7 @@ Upload hotfixes to appliance, then create a new custom baseline from the "MyBase
 <p>
 Create Custom Baseline from Hotfixes and Source Baseline.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVCustomBaseline [-SourceBaseline] &lt;Object&gt; [-Hotfixes] &lt;Array&gt; [-BaselineName] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

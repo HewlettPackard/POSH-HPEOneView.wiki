@@ -10,7 +10,7 @@
 <p>
 Display library component versions.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;] [[-CheckOnline] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVVersion [[-CheckOnline] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -45,7 +45,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -95,7 +95,7 @@ download)?
 [Y] Yes  [N] No  [?] Help (default is "Y"):
 
 </pre>
-Display the installed library version, and check for availability of an updated version online. If an updated version is found, the CMDLET will prompt if the user would like to download it now. If so, browser window will be opened to current version to download.
+Display the installed library version, and check for availability of an updated version online. If an updated version is found, the Cmdlet will prompt if the user would like to download it now. If so, browser window will be opened to current version to download.
 
 
 
@@ -113,7 +113,7 @@ Display the installed library version, and check for availability of an updated 
 <p>
 Display library component versions.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;] [[-CheckOnline] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVVersion [[-CheckOnline] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -218,7 +218,7 @@ Display the installed library version, and check for availability of an updated 
 <p>
 Display library component versions.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVVersion [[-ApplianceVer] &lt;SwitchParameter&gt;] [[-CheckOnline] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVVersion [[-CheckOnline] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

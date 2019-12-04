@@ -10,7 +10,7 @@
 <p>
 Get a member device from a defined Rack.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRackMember [-InputObject] &lt;String&gt; [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -97,7 +97,7 @@ Retrieve rack members that begin with "ProdDL380" within the "Rack-221" rack res
 <p>
 Get a member device from a defined Rack.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRackMember [-InputObject] &lt;String&gt; [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -186,7 +186,7 @@ Retrieve rack members that begin with "ProdDL380" within the "Rack-221" rack res
 <p>
 Get a member device from a defined Rack.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRackMember [-InputObject] &lt;String&gt; [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

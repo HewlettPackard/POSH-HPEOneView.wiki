@@ -10,7 +10,7 @@
 <p>
 Retrieve Server Hardware resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServer [[-Name] &lt;String&gt;] [[-ServerName] &lt;String&gt;] [[-Status] &lt;String[]&gt;] [[-NoProfile] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Count] &lt;int&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -274,7 +274,7 @@ Return only servers that are currently reporting Warning or Critical status.
 <p>
 Retrieve Server Hardware resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServer [[-Name] &lt;String&gt;] [[-ServerName] &lt;String&gt;] [[-Status] &lt;String[]&gt;] [[-NoProfile] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Count] &lt;int&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -538,7 +538,7 @@ Return only servers that are currently reporting Warning or Critical status.
 <p>
 Retrieve Server Hardware resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServer [[-Name] &lt;String&gt;] [[-ServerName] &lt;String&gt;] [[-NoProfile] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Count] &lt;int&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

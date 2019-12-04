@@ -10,7 +10,7 @@
 <p>
 Retrieve SAS Interconnect Type resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSasInterconnectType [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVSasInterconnectType [-PartNumber] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -45,7 +45,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -102,7 +102,7 @@ Returns just the "Synergy 12Gb SAS Connection Module" SAS Interconnect Type obje
 <p>
 Retrieve SAS Interconnect Type resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSasInterconnectType [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVSasInterconnectType [-PartNumber] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -196,7 +196,7 @@ Returns just the "Synergy 12Gb SAS Connection Module" SAS Interconnect Type obje
 <p>
 Retrieve SAS Interconnect Type resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSasInterconnectType [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVSasInterconnectType [-PartNumber] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

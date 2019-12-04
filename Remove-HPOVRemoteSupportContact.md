@@ -10,7 +10,7 @@
 <p>
 Remove a Remote Support contact.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVRemoteSupportContact [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -90,7 +90,7 @@ Configure a new user who is the default contact.
 <p>
 Remove a Remote Support contact.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVRemoteSupportContact [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -173,7 +173,7 @@ Configure a new user who is the default contact.
 <p>
 Remove a Remote Support contact.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVRemoteSupportContact [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

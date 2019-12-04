@@ -10,7 +10,7 @@
 <p>
 Restart Server Resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt; [[-ColdBoot] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -155,7 +155,7 @@ Restart the specific server device by passing the Server Object via pipeline, an
 <p>
 Restart Server Resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt; [[-ColdBoot] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -301,7 +301,7 @@ Restart the specific server device by passing the Server Object via pipeline, an
 <p>
 Restart Server Resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Restart-HPOVServer [-Server] &lt;Object&gt; [[-ColdBoot] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

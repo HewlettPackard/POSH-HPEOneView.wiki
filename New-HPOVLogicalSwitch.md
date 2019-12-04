@@ -10,7 +10,7 @@
 <p>
 Create a new Logical Switch resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLogicalSwitch [[-Name] &lt;String&gt;] [-LogicalSwitchGroup] &lt;Object&gt; [-Managed] &lt;SwitchParameter&gt; [-Switch1Address] &lt;String&gt; [-SshUserName] &lt;String&gt; [-SshPassword] &lt;Object&gt; [-SnmpCommunity] &lt;String&gt; [[-Switch2Address] &lt;String&gt;] [[-SnmpPort] &lt;int&gt;] [-SnmpV1] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLogicalSwitch [[-Name] &lt;String&gt;] [-LogicalSwitchGroup] &lt;Object&gt; [-Monitored] &lt;SwitchParameter&gt; [-Switch1Address] &lt;String&gt; [-SshUserName] &lt;String&gt; [-SshPassword] &lt;Object&gt; [[-Switch2Address] &lt;String&gt;] [[-SnmpPort] &lt;int&gt;] [-SnmpV3] &lt;SwitchParameter&gt; [-SnmpUserName] &lt;String&gt; [-SnmpAuthLevel] &lt;String&gt; [-SnmpAuthProtocol] &lt;String&gt; [-SnmpAuthPassword] &lt;Object&gt; [-SnmpPrivProtocol] &lt;String&gt; [-SnmpPrivPassword] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -216,7 +216,7 @@ Create the "My Logical Switch 2" as a Managed Logical Switch resource.
 <p>
 Create a new Logical Switch resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLogicalSwitch [[-Name] &lt;String&gt;] [-LogicalSwitchGroup] &lt;Object&gt; [-Managed] &lt;SwitchParameter&gt; [-Switch1Address] &lt;String&gt; [-SshUserName] &lt;String&gt; [-SshPassword] &lt;Object&gt; [-SnmpCommunity] &lt;String&gt; [[-Switch2Address] &lt;String&gt;] [[-SnmpPort] &lt;int&gt;] [-SnmpV1] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLogicalSwitch [[-Name] &lt;String&gt;] [-LogicalSwitchGroup] &lt;Object&gt; [-Monitored] &lt;SwitchParameter&gt; [-Switch1Address] &lt;String&gt; [-SshUserName] &lt;String&gt; [-SshPassword] &lt;Object&gt; [[-Switch2Address] &lt;String&gt;] [[-SnmpPort] &lt;int&gt;] [-SnmpV3] &lt;SwitchParameter&gt; [-SnmpUserName] &lt;String&gt; [-SnmpAuthLevel] &lt;String&gt; [-SnmpAuthProtocol] &lt;String&gt; [-SnmpAuthPassword] &lt;Object&gt; [-SnmpPrivProtocol] &lt;String&gt; [-SnmpPrivPassword] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -424,7 +424,7 @@ Create the "My Logical Switch 2" as a Managed Logical Switch resource.
 <p>
 Create a new Logical Switch resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLogicalSwitch [[-Name] &lt;String&gt;] [-LogicalSwitchGroup] &lt;Object&gt; [-Managed] &lt;SwitchParameter&gt; [-Switch1Address] &lt;String&gt; [-SshUserName] &lt;String&gt; [-SshPassword] &lt;Object&gt; [-SnmpCommunity] &lt;String&gt; [[-Switch2Address] &lt;String&gt;] [[-SnmpPort] &lt;int&gt;] [-SnmpV1] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLogicalSwitch [[-Name] &lt;String&gt;] [-LogicalSwitchGroup] &lt;Object&gt; [-Monitored] &lt;SwitchParameter&gt; [-Switch1Address] &lt;String&gt; [-SshUserName] &lt;String&gt; [-SshPassword] &lt;Object&gt; [[-Switch2Address] &lt;String&gt;] [[-SnmpPort] &lt;int&gt;] [-SnmpV3] &lt;SwitchParameter&gt; [-SnmpUserName] &lt;String&gt; [-SnmpAuthLevel] &lt;String&gt; [-SnmpAuthProtocol] &lt;String&gt; [-SnmpAuthPassword] &lt;Object&gt; [-SnmpPrivProtocol] &lt;String&gt; [-SnmpPrivPassword] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

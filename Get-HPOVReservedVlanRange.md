@@ -10,7 +10,7 @@
 <p>
 Get the reserved VLAN range for HPE Synergy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVReservedVlanRange [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -34,7 +34,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -74,7 +74,7 @@ Get the defined reserved VLAN range on the connected HPE Synergy appliance.
 <p>
 Get the reserved VLAN range for HPE Synergy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVReservedVlanRange [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -140,7 +140,7 @@ Get the defined reserved VLAN range on the connected HPE Synergy appliance.
 <p>
 Get the reserved VLAN range for HPE Synergy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVReservedVlanRange [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

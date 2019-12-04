@@ -10,7 +10,7 @@
 <p>
 Modify an existing enclosure group policy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVEnclosureGroup [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-ConfigurationScript] &lt;String&gt; [-PowerRedundantMode] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -133,7 +133,7 @@ Update the configuration script of the provided enclosure group.
 <p>
 Modify an existing enclosure group policy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVEnclosureGroup [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-ConfigurationScript] &lt;String&gt; [-PowerRedundantMode] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -258,7 +258,7 @@ Update the configuration script of the provided enclosure group.
 <p>
 Modify an existing enclosure group policy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVEnclosureGroup [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-ConfigurationScript] &lt;String&gt; [-PowerRedundantMode] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,13 +10,21 @@
 <p>
 Add a new cluster member to an existing cluster.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVClusterNode [-ComputerName] &lt;string&gt; [-Credential] &lt;PSCredential&gt; [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Use this Cmdlet to add a new cluster member to an existing cluster.
+A hypervisor is software deployed on a server node that creates and runs virtual machines. Hypervisors are clustered to ensure high availability, to optimize resource utilization, and to be fault tolerant. A hypervisor cluster profile enables you to deploy and manage a cluster of hypervisors running on servers managed by HPE OneView and orchestrates consistent configuration on cluster of server nodes to share the same workload.
+
+A hypervisor cluster profile and the associated server profile template are used to define a consistent configuration from server nodes to hypervisors in the cluster. The server profiles define physical server configurations for server nodes in the cluster, which are derived from hypervisor cluster profile and the associated server profile template. The hypervisor profiles define network and storage configurations for hypervisors in the cluster, which are derived from hypervisor cluster profile. Hypervisor network and storage configurations in the hypervisor cluster profile are defined based on physical server configuration to ensure consistent configuration from server node to hypervisor.
+
+You can import additional hypervisors into the hypervisor cluster profile by adding existing hypervisors. Use this option if you are deploying the hypervisor OS on the server nodes outside of HPE OneView. This option helps you to deploy and manage hypervisor clusters using the hypervisor OS deployment tool of your choice.
+
+To add a node to an existing cluster, a server profile must be assigned to a server resource, created from the same server profile template the cluster was created from.  The hypervisor OS must be installed and host added to the hypervisor manager using its management interface.
+
+Privileges: Infrastructure administrator, Server administrator, Server profile architect, or Server profile administrator.
 
 
 ### Parameters
@@ -88,7 +96,7 @@ Default example
 <p>
 Add a new cluster member to an existing cluster.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVClusterNode [-ComputerName] &lt;string&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -168,7 +176,7 @@ Default example
 <p>
 Add a new cluster member to an existing cluster.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVClusterNode [-ComputerName] &lt;string&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

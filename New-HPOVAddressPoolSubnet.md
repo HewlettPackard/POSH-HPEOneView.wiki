@@ -10,15 +10,15 @@
 <p>
 Create an IPv4 Subnet Pool.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVAddressPoolSubnet [-NetworkId] &lt;IPAddress&gt; [-SubnetMask] &lt;String&gt; [-Gateway] &lt;IPAddress&gt; [-Domain] &lt;String&gt; [-DNSServers] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will assist with creating a new IPv4 Address Pool.  When creating a new IPv4 Address Subnet, you must provide the Network ID, Subnet Mask (CIDR [e.g. 24] or IPv4 Address Value [e.g. 255.255.255.0]), Gateway and Domain Name.  DNS Servers are optional.
+This Cmdlet will assist with creating a new IPv4 address pool.  When creating a new IPv4 Address Subnet, you must provide the Network ID, Subnet Mask (CIDR [e.g. 24] or IPv4 Address Value [e.g. 255.255.255.0]), Gateway and Domain Name.  DNS Servers are optional.
 	
-To add IPv4 Address Ranges to a Subnet after creating it, please use the New-HPOVAddressPoolRange CMDLET.
+To add IPv4 Address Ranges to a Subnet after creating it, please use the New-HPOVAddressPoolRange Cmdlet.
 
 
 ### Parameters
@@ -61,7 +61,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -82,7 +82,7 @@ Newly created IPv4 Address Subnet
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:> New-HPOVAddressPoolSubnet -NetworkID 192.168.10.0 -Subnetmask 24 -Gateway 192.168.10.254 -Domain vlan10.domain.com -DNSServers 10.250.33.12,10.250.34.80
 </pre>
-Create a new IPv4 Address Pool with the specified values.
+Create a new IPv4 address pool with the specified values.
 
 
 
@@ -103,7 +103,7 @@ Create a new IPv4 Address Pool with the specified values.
 <p>
 Create an IPv4 Subnet Pool.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVAddressPoolSubnet [-NetworkId] &lt;IPAddress&gt; [-SubnetMask] &lt;String&gt; [-Gateway] &lt;IPAddress&gt; [-Domain] &lt;String&gt; [-DNSServers] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -198,7 +198,7 @@ Create a new IPv4 Address Pool with the specified values.
 <p>
 Create an IPv4 Subnet Pool.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVAddressPoolSubnet [-NetworkId] &lt;IPAddress&gt; [-SubnetMask] &lt;String&gt; [-Gateway] &lt;IPAddress&gt; [-Domain] &lt;String&gt; [-DNSServers] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

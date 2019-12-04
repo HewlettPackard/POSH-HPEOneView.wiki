@@ -10,7 +10,7 @@
 <p>
 Retrieve Logical Interconnect Group resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLogicalInterconnectGroup [[-Name] &lt;String&gt;] [-Type] &lt;String&gt; [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLogicalInterconnectGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -142,7 +142,7 @@ Returns the Get-HPOVLogicalInterconnectGroup query results to the file c:\myAppl
 <p>
 Retrieve Logical Interconnect Group resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLogicalInterconnectGroup [[-Name] &lt;String&gt;] [-Type] &lt;String&gt; [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLogicalInterconnectGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -277,7 +277,7 @@ Returns the Get-HPOVLogicalInterconnectGroup query results to the file c:\myAppl
 <p>
 Retrieve Logical Interconnect Group resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLogicalInterconnectGroup [[-Name] &lt;String&gt;] [-Type] &lt;String&gt; [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLogicalInterconnectGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

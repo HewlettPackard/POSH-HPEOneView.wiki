@@ -10,7 +10,7 @@
 <p>
 Change appliance connection active permissions.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Push-HPOVAppliancePermission [-SetActivePermissions] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -39,7 +39,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -100,7 +100,7 @@ Change active permissions by filtering for a specific Scope.
 <p>
 Change appliance connection active permissions.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Push-HPOVAppliancePermission [-SetActivePermissions] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -192,7 +192,7 @@ Change active permissions by filtering for a specific Scope.
 <p>
 Change appliance connection active permissions.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Push-HPOVAppliancePermission [-SetActivePermissions] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Enable port monitoring for a logical interconnect.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [-AnalyzerPort] &lt;Object&gt; [-MonitoredPorts] &lt;Hashtable&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -31,7 +31,7 @@ Required Privileges: Network administrator
 ### Parameters
 
 -AnalyzerPort &lt;Object&gt;<p>
-Specifies the network analyzer port (the mirrored-to uplink port) for the downlink server ports within a single enclosure. There is a single ï¿½mirrored-to portï¿½ per logical interconnect.
+Specifies the network analyzer port (the mirrored-to uplink port) for the downlink server ports within a single enclosure. There is a single "mirrored-to port" per logical interconnect.
 
 Allowed string value:  "Bay1:X6" or "Enclosure1:Bay6:Q1.1"
 
@@ -89,7 +89,8 @@ Async task Resource object for configuring port monitoring on the requested logi
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVLogicalInterconnect -Name "Encl1-Default VC FF LIG" | Enable-HPOVLogicalInterconnectPortMonitoring -AnalyzerPort "Bay1:Q1.1" -MonitoredPorts @{Port = "Bay1:d2"; Direction = "toserver"}, @{Port = "Bay1:D3"; Direction = "MonitoredFromServer"}, @{Port = "Bay2:D7"; Direction = "Both"}
+$LogicalInterconnect = Get-HPOVLogicalInterconnect -Name "Encl1-Default VC FF LIG"
+Enable-HPOVLogicalInterconnectPortMonitoring -InputObject $LogicalInterconnect -AnalyzerPort "Bay1:Q1.1" -MonitoredPorts @{Port = "Bay1:d2"; Direction = "toserver"}, @{Port = "Bay1:D3"; Direction = "MonitoredFromServer"}, @{Port = "Bay2:D7"; Direction = "Both"}
 </pre>
 Enable port monitoring for the specific logical interconnect.
 
@@ -117,7 +118,7 @@ Enable port monitoring for the specific logical interconnect.
 <p>
 Enable port monitoring for a logical interconnect.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [-AnalyzerPort] &lt;Object&gt; [-MonitoredPorts] &lt;Hashtable&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -226,7 +227,7 @@ Enable port monitoring for the specific logical interconnect.
 <p>
 Enable port monitoring for a logical interconnect.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [-AnalyzerPort] &lt;Object&gt; [-MonitoredPorts] &lt;Hashtable&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

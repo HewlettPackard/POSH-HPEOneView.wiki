@@ -10,14 +10,14 @@
 <p>
 Create QoS Configuration Object
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [-UplinkClassificationType] &lt;String&gt; [-DownlinkClassificationType] &lt;String&gt; [-TrafficClassifiers] &lt;ArrayList&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This helper CMDLET provides the capability to create a new Logical Interconnect Group or Logical Interconnect QoS Configuration object.  TrafficClassifiers are created using the New-HPOVQosTrafficClass helper CMDLET.
+This helper Cmdlet provides the capability to create a new Logical Interconnect Group or Logical Interconnect QoS Configuration object.  TrafficClassifiers are created using the New-HPOVQosTrafficClass helper Cmdlet.
 
 
 ### Parameters
@@ -60,7 +60,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -101,7 +101,7 @@ Create a new QOS Configuration object,and use the created object to add to a new
 <p>
 Create QoS Configuration Object
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [-UplinkClassificationType] &lt;String&gt; [-DownlinkClassificationType] &lt;String&gt; [-TrafficClassifiers] &lt;ArrayList&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -192,7 +192,7 @@ Create a new QOS Configuration object,and use the created object to add to a new
 <p>
 Create QoS Configuration Object
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVQosConfig [-ConfigType] &lt;String&gt; [-UplinkClassificationType] &lt;String&gt; [-DownlinkClassificationType] &lt;String&gt; [-TrafficClassifiers] &lt;ArrayList&gt; [&lt;CommonParameters&gt;]</code></pre>

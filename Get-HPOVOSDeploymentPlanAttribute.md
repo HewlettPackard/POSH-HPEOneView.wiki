@@ -10,7 +10,7 @@
 <p>
 Get HPE Synergy Image Streamer deployment plan parameters.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVOSDeploymentPlanAttribute [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -91,7 +91,7 @@ Get OS deployment plan attributes, and set DHCP for the two network connections.
 <p>
 Get HPE Synergy Image Streamer deployment plan parameters.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVOSDeploymentPlanAttribute [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -174,7 +174,7 @@ Get OS deployment plan attributes, and set DHCP for the two network connections.
 <p>
 Get HPE Synergy Image Streamer deployment plan parameters.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVOSDeploymentPlanAttribute [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

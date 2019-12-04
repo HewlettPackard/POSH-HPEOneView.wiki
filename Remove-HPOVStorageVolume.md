@@ -10,13 +10,13 @@
 <p>
 Remove a Storage Volume
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStorageVolume [-InputObject] &lt;Object&gt; [[-ExportOnly] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will remove storage volumes from the HPE OneView appliance.  Volumes must first be removed from attached Server Profiles prior to deleting the Storage Volume.
+This Cmdlet will remove storage volumes from the HPE OneView appliance.  Volumes must first be removed from attached Server Profiles prior to deleting the Storage Volume.
 
 
 ### Parameters
@@ -121,7 +121,7 @@ Remove export of volume named "TestVol1" only, which leaves the volume still pro
 <p>
 Remove a Storage Volume
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStorageVolume [-InputObject] &lt;Object&gt; [[-ExportOnly] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -235,7 +235,7 @@ Remove export of volume named "TestVol1" only, which leaves the volume still pro
 <p>
 Remove a Storage Volume
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStorageVolume [-InputObject] &lt;Object&gt; [[-ExportOnly] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Retrieve Remote Support Default Site.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportDefaultSite [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -34,7 +34,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -74,7 +74,7 @@ Get the configured Remote Support default site.
 <p>
 Retrieve Remote Support Default Site.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportDefaultSite [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -140,7 +140,7 @@ Get the configured Remote Support default site.
 <p>
 Retrieve Remote Support Default Site.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportDefaultSite [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

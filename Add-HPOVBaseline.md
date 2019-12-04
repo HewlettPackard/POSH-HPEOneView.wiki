@@ -10,15 +10,25 @@
 <p>
 Upload new SPP Baseline or hotfix to appliance firmware repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVBaseline [-File] &lt;String&gt; [[-CompSigFile] &lt;String&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This Cmdlet provides the ability to upload a new SPP Baseline into the appliance.  It will return after the upload has completed but before the SPP file has been imported into the firmware repository.
+The appliance provides reliable and simplified firmware management across the data center. Using the firmware management features built in to the appliance, you can define firmware baselines and perform firmware updates across many resources. When you add a resource to the appliance, the appliance automatically updates the resource firmware to the minimum version required to be managed by the appliance or version defined to be a baseline.
 
-After upload the baseline ISO, any . (period character) within the filename will be chaned to the _ (underscore character) by the appliance.  So, if a baseline ISo file name is "bp.2016.04.custom.ISo", the appliance will change the filename to "bp_2016_04_custom.iso".
+A firmware bundle, also known as an HPE Service Pack for ProLiant (SPP), is a comprehensive collection of firmware and system software components, all tested together as a single solution stack that includes drivers, agents, utilities, and firmware packages. Firmware bundles enable you to update firmware on HPE ProLiant servers, controllers, storage, servers, interconnects, and enclosures.
+
+NOTE: If you attempt to add a firmware bundle that does not contain the required firmware version and components, the firmware bundle is uploaded with a warning message in the appliance firmware repository. The warning message displays the missing components in the firmware bundle. All the components below the minimum required versions are considered as missing.
+
+Retrieve the list of SPPs or hotfixes which have been uploaded to the appliance, and their detail. You can examine the included components and their versions reported by the baseline.
+
+Please note that any file name that contains the . (period, CHAR46) character will be replaced with _ (underscore, CHAR95).
+
+Example: My.Spp.To.Upload.201605.iso will become My_Spp_To_Upload_201605.iso.
+
+Minimum required privileges: Infrastructure administrator, Network administrator, or Server administrator
 
 
 ### Parameters
@@ -113,7 +123,7 @@ Upload the specified Gen10 hotfix and its associated compsig file to all connect
 <p>
 Upload new SPP Baseline or hotfix to appliance firmware repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVBaseline [-File] &lt;String&gt; [[-CompSigFile] &lt;String&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -220,7 +230,7 @@ Upload the specified Gen10 hotfix and its associated compsig file to all connect
 <p>
 Upload new SPP Baseline to appliance firmware repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVBaseline [-File] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,14 +10,14 @@
 <p>
 Add a new Directory for Authentication
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [[-AD] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [[-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [[-OpenLDAP] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt; [[-UserNamingAttribute] &lt;string&gt;] [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [[-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will create a new Directory for appliance authentication.  HPE OneView currently supports either Active Directory or LDAP (e.g. OpenLDAP) for user authentication.  The New-HPOVLdapServer cmdlet is used to assist defining directory servers address, public SSL certificate and LDAP over SSL TCP port.
+This Cmdlet will create a new Directory for appliance authentication.  HPE OneView currently supports either Active Directory or LDAP (e.g. OpenLDAP) for user authentication.  The New-HPOVLdapServer Cmdlet is used to assist defining directory servers address, public SSL certificate and LDAP over SSL TCP port.
 
 
 ### Parameters
@@ -153,7 +153,7 @@ Add a new Active Directory authentication directory, using SRV domain name, and 
 <p>
 Add a new Directory for Authentication
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [[-AD] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [[-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [[-OpenLDAP] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt; [[-UserNamingAttribute] &lt;string&gt;] [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [[-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -304,7 +304,7 @@ Add a new Active Directory authentication directory, using SRV domain name, and 
 <p>
 Add a new Directory for Authentication
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [[-AD] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-Servers] &lt;Array&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [[-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLdapDirectory [-Name] &lt;String&gt; [[-OpenLDAP] &lt;SwitchParameter&gt;] [-BaseDN] &lt;String&gt; [-OrganizationalUnits] &lt;Array&gt; [-Servers] &lt;Array&gt; [[-UserNamingAttribute] &lt;string&gt;] [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [[-ServiceAccount] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

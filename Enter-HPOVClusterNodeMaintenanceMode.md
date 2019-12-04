@@ -10,13 +10,13 @@
 <p>
 Request a cluster node member to enter maintenance mode.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Enter-HPOVClusterNodeMaintenanceMode [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;SwitchParameter&gt; [-Confirm] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enter-HPOVClusterNodeMaintenanceMode [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-A cluster in an active state runs a shared workload, like virtual machines within a Hypervisor Cluser. When you place a cluster node into maintenance mode, the workload running on the cluster member is migrated to other available cluster member.  While in maintenance state the server administrator can perform updates on the host software, server hardware, or both, preventing business downtime.
+A cluster in an active state runs a shared workload, like virtual machines within a Hypervisor Cluster. When you place a cluster node into maintenance mode, the workload running on the cluster member is migrated to other available cluster member.  While in maintenance state the server administrator can perform updates on the host software, server hardware, or both, preventing business downtime.
 
 After the maintenance operation on the cluster member completes, you must release it from maintenance mode to resume hosting the shared workload.
 
@@ -40,7 +40,7 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
  -Confirm &lt;SwitchParameter&gt;<p>
 Use to override the confirmation prompt.
 
-<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
 The cluster member from Get-HPOVClusterNode
@@ -50,7 +50,7 @@ The cluster member from Get-HPOVClusterNode
  -WhatIf &lt;SwitchParameter&gt;<p>
 
 
-<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -70,7 +70,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor.
+Asynchronous task resource to monitor.
 
 
 
@@ -98,7 +98,7 @@ Request to put the specific node into maintenance mode.
 <p>
 Request a cluster node member to enter maintenance mode.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enter-HPOVClusterNodeMaintenanceMode [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;SwitchParameter&gt; [-Confirm] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -188,7 +188,7 @@ Request to put the specific node into maintenance mode.
 <p>
 Request a cluster node member to enter maintenance mode.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enter-HPOVClusterNodeMaintenanceMode [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;SwitchParameter&gt; [-Confirm] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre>
 

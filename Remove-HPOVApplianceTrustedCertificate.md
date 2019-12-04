@@ -10,7 +10,7 @@
 <p>
 Remove X.509 SSL certificates from the appliace trusted store.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVApplianceTrustedCertificate [[-InputObject] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -58,7 +58,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**HPOneView.Appliance.TrustedCertificate**_
 
- A trusted certificate from Get-HPOVApplinaceTrustedCertificate.
+ A trusted certificate from Get-HPOVApplianceTrustedCertificate.
 
 
 
@@ -97,7 +97,7 @@ Remove the specific trusted certificate from the appliances trusted certificate 
 <p>
 Remove X.509 SSL certificates from the appliace trusted store.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVApplianceTrustedCertificate [[-InputObject] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -186,7 +186,7 @@ Remove the specific trusted certificate from the appliances trusted certificate 
 <p>
 Remove X.509 SSL certificates from the appliace trusted store.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVApplianceTrustedCertificate [[-InputObject] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

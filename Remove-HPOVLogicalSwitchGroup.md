@@ -10,7 +10,7 @@
 <p>
 Remove a new Logical Switch Group resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -106,7 +106,7 @@ Remove the "My Logical SwitchGroup Policy 1" resource.
 <p>
 Remove a new Logical Switch Group resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -204,7 +204,7 @@ Remove the "My Logical SwitchGroup Policy 1" resource.
 <p>
 Remove a new Logical Switch Group resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLogicalSwitchGroup [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

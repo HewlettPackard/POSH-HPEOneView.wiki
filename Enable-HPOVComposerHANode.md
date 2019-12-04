@@ -10,13 +10,19 @@
 <p>
 Promote Standby Composer node to Active.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Enable-HPOVComposerHANode [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVComposerHANode [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This Cmdlet will help transition the Standby Composer node to the Active Role.  Use this Cmdlet in order to perform maintenance on the Active node, or to remove the Active node from the Synergy management ring.
+This Cmdlet will help transition the Standby Composer node to the Active Role.  Use this Cmdlet in order to perform maintenance on the Active node, or to remove the Active node from the Synergy management ring.  The standby appliance must be accessible to and fully synchronized with the active appliance.
+
+NOTE: The appliance is unavailable during the role exchange and unable to respond to requests while services are reassigned.
+
+HPE OneView services will be stopped on the active appliance and restarted on the standby appliance. Operations in progress might fail and need to be restarted.
+
+Minimum required privileges: Infrastructure administrator or Software administrator.
 
 
 ### Parameters
@@ -26,7 +32,7 @@ Specify one HPOneView.Appliance.Connection object or Name property value.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Async &lt;SwitchParameter&gt;<p>
 Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
@@ -49,7 +55,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -63,12 +69,6 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
 The Async task resource of the role transition request
 
- _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
-
- 
-
-Multiple Async task resources.
-
 
 
 ### Examples
@@ -77,12 +77,6 @@ Multiple Async task resources.
 Enable-HPOVComposerHANode
 </pre>
 Transition the Standby Composer node in the default Appliance Connection.
-
-
- <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Enable-HPOVComposerHANode
-</pre>
-Transition the Standby Composer node in the specific Appliance Connection.
 
 
 
@@ -100,7 +94,7 @@ Transition the Standby Composer node in the specific Appliance Connection.
 <p>
 Promote Standby Composer node to Active.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVComposerHANode [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -192,7 +186,7 @@ Transition the Standby Composer node in the specific Appliance Connection.
 <p>
 Promote Standby Composer node to Active.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVComposerHANode [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,13 +10,13 @@
 <p>
 Create a new appliance Self-Signed Certificate.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVApplianceSelfSignedCertificate [-Country] &lt;String&gt; [-State] &lt;String&gt; [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [-City] &lt;String&gt; [-OrganizationalUnit] &lt;String&gt; [-AlternativeName] &lt;String&gt; [-ContactName] &lt;String&gt; [-Email] &lt;String&gt; [-Surname] &lt;String&gt; [-GivenName] &lt;String&gt; [-Initials] &lt;String&gt; [-DNQualifier] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Use thid CMDLET to create or recreate a Self-Signed Certificate for the appliance.
+Use thid Cmdlet to create or recreate a Self-Signed Certificate for the appliance.
 
 
 ### Parameters
@@ -113,7 +113,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -162,7 +162,7 @@ Generate Self-Signed Certificate for the appliance.
 <p>
 Create a new appliance Self-Signed Certificate.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVApplianceSelfSignedCertificate [-Country] &lt;String&gt; [-State] &lt;String&gt; [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [-City] &lt;String&gt; [-OrganizationalUnit] &lt;String&gt; [-AlternativeName] &lt;String&gt; [-ContactName] &lt;String&gt; [-Email] &lt;String&gt; [-Surname] &lt;String&gt; [-GivenName] &lt;String&gt; [-Initials] &lt;String&gt; [-DNQualifier] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -326,7 +326,7 @@ Generate Self-Signed Certificate for the appliance.
 <p>
 Create a new appliance Self-Signed Certificate.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVApplianceSelfSignedCertificate [-Country] &lt;String&gt; [-State] &lt;String&gt; [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [-City] &lt;String&gt; [-OrganizationalUnit] &lt;String&gt; [-AlternativeName] &lt;String&gt; [-ContactName] &lt;String&gt; [-Email] &lt;String&gt; [-Surname] &lt;String&gt; [-GivenName] &lt;String&gt; [-Initials] &lt;String&gt; [-DNQualifier] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

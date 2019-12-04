@@ -10,7 +10,7 @@
 <p>
 Modify an existing Storage Volume Template resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Description] &lt;String&gt;] [[-SnapshotStoragePool] &lt;Object&gt;] [[-LockSnapShotStoragePool] &lt;SwitchParameter&gt;] [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-LockCapacity] &lt;SwitchParameter&gt;] [[-Thin] &lt;SwitchParameter&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-ProvisioningType] &lt;String&gt;] [[-LockProvisionType] &lt;SwitchParameter&gt;] [[-Shared] &lt;Boolean&gt;] [[-LockProvisionMode] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Description] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-LockCapacity] &lt;SwitchParameter&gt;] [[-ProvisioningType] &lt;String&gt;] [[-PerformancePolicy] &lt;HPOneView.Storage.PerformancePolicy&gt;] [[-LockPerformancePolicy] &lt;SwitchParameter&gt;] [[-EnableEncryption] &lt;bool&gt;] [[-LockEnableEncryption] &lt;SwitchParameter&gt;] [[-CachePinning] &lt;bool&gt;] [[-LockCachePinning] &lt;SwitchParameter&gt;] [[-VolumeSet] &lt;HPOneView.Storage.VolumeSet&gt;] [[-LockVolumeSet] &lt;SwitchParameter&gt;] [[-EnableIOPSLimit] &lt;bool&gt;] [[-IOPSLimit] &lt;int&gt;] [[-LockIOPSLimit] &lt;SwitchParameter&gt;] [[-EnableDataTransferLimit] &lt;bool&gt;] [[-DataTransferLimit] &lt;int&gt;] [[-LockDataTransferLimit] &lt;SwitchParameter&gt;] [[-Folder] &lt;HPOneView.Storage.NimbleFolder&gt;] [[-LockFolder] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -18,7 +18,7 @@ Modify an existing Storage Volume Template resource.
 
 ### Description
 <p>
-This cmdlet will help modify an existing Storage Volume Template resource.  Only the Volume Name, Description, Capcity, Snapshot Storage Pool, volume shared state and permenance can be modified.
+This Cmdlet will help modify an existing Storage Volume Template resource.  Only the Volume Name, Description, Capcity, Snapshot Storage Pool, volume shared state and permenance can be modified.
 
 
 ### Parameters
@@ -285,7 +285,7 @@ Update "MyProdVolTemplate" volume size to 160GB.
 <p>
 Modify an existing Storage Volume Template resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Description] &lt;String&gt;] [[-SnapshotStoragePool] &lt;Object&gt;] [[-LockSnapShotStoragePool] &lt;SwitchParameter&gt;] [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-LockCapacity] &lt;SwitchParameter&gt;] [[-Thin] &lt;SwitchParameter&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-ProvisioningType] &lt;String&gt;] [[-LockProvisionType] &lt;SwitchParameter&gt;] [[-Shared] &lt;Boolean&gt;] [[-LockProvisionMode] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Description] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-Capacity] &lt;Int64&gt;] [[-LockCapacity] &lt;SwitchParameter&gt;] [[-ProvisioningType] &lt;String&gt;] [[-PerformancePolicy] &lt;HPOneView.Storage.PerformancePolicy&gt;] [[-LockPerformancePolicy] &lt;SwitchParameter&gt;] [[-EnableEncryption] &lt;bool&gt;] [[-LockEnableEncryption] &lt;SwitchParameter&gt;] [[-CachePinning] &lt;bool&gt;] [[-LockCachePinning] &lt;SwitchParameter&gt;] [[-VolumeSet] &lt;HPOneView.Storage.VolumeSet&gt;] [[-LockVolumeSet] &lt;SwitchParameter&gt;] [[-EnableIOPSLimit] &lt;bool&gt;] [[-IOPSLimit] &lt;int&gt;] [[-LockIOPSLimit] &lt;SwitchParameter&gt;] [[-EnableDataTransferLimit] &lt;bool&gt;] [[-DataTransferLimit] &lt;int&gt;] [[-LockDataTransferLimit] &lt;SwitchParameter&gt;] [[-Folder] &lt;HPOneView.Storage.NimbleFolder&gt;] [[-LockFolder] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -565,7 +565,7 @@ Update "MyProdVolTemplate" volume size to 160GB.
 <p>
 Modify an existing Storage Volume Template resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [[-Capacity] &lt;Int64&gt;] [[-Name] &lt;String&gt;] [[-Description] &lt;String&gt;] [[-SnapshotStoragePool] &lt;Object&gt;] [[-LockSnapShotStoragePool] &lt;SwitchParameter&gt;] [[-StorageSystem] &lt;Object&gt;] [[-LockCapacity] &lt;SwitchParameter&gt;] [[-Thin] &lt;SwitchParameter&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-LockProvisionType] &lt;SwitchParameter&gt;] [[-Shared] &lt;Boolean&gt;] [[-LockProvisionMode] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [[-Capacity] &lt;Int64&gt;] [[-Name] &lt;String&gt;] [[-Description] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-LockCapacity] &lt;SwitchParameter&gt;] [[-Thin] &lt;SwitchParameter&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-LockProvisionType] &lt;SwitchParameter&gt;] [[-Shared] &lt;Boolean&gt;] [[-LockProvisionMode] &lt;SwitchParameter&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-LockProtectionLevel] &lt;SwitchParameter&gt;] [[-EnableAdaptiveOptimization] &lt;SwitchParameter&gt;] [[-LockAdaptiveOptimization] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

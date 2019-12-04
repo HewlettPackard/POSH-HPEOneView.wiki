@@ -10,14 +10,14 @@
 <p>
 Retrieve Storage Volume resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageVolume [[-Name] &lt;String&gt;] [[-StorageVolumeTemplate] &lt;Object&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVStorageVolume [[-InputObject] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will display all or a specific storage volume(s) created on the HPE OneView appliance.  A specific storage volume can be searched for by using the Name.  Use the List switch to display a report of the requested volume(s), including any assignments to Server Profiles.
+This Cmdlet will display all or a specific storage volume(s) created on the HPE OneView appliance.  A specific storage volume can be searched for by using the Name.  Use the List switch to display a report of the requested volume(s), including any assignments to Server Profiles.
 
 
 ### Parameters
@@ -70,7 +70,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -130,7 +130,7 @@ Return all storage volume resource objects.
 <p>
 Retrieve Storage Volume resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageVolume [[-Name] &lt;String&gt;] [[-StorageVolumeTemplate] &lt;Object&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVStorageVolume [[-InputObject] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -253,7 +253,7 @@ Return all storage volume resource objects.
 <p>
 Retrieve Storage Volume resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageVolume [[-Name] &lt;String&gt;] [[-StorageVolumeTemplate] &lt;Object&gt;] [[-Available] &lt;SwitchParameter&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVStorageVolume [[-InputObject] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>

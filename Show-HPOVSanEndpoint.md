@@ -10,7 +10,7 @@
 <p>
 View Managed SAN FC Endpoints.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVSanEndpoint [-SAN] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVSanEndpoint [-WWN] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -128,7 +128,7 @@ Return the specific SAN Endpoint from the appliance.
 <p>
 View Managed SAN FC Endpoints.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVSanEndpoint [-SAN] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVSanEndpoint [-WWN] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -248,7 +248,7 @@ Return the specific SAN Endpoint from the appliance.
 <p>
 View Managed SAN FC Endpoints.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVSanEndpoint [-SAN] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVSanEndpoint [-WWN] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

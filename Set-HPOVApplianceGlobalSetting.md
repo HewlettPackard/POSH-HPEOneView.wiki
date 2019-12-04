@@ -10,7 +10,7 @@
 <p>
 (Reserved for future use) Update appliance global settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceGlobalSetting [-Name] &lt;String&gt; [-Value] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceGlobalSetting [-InputObject] &lt;HPOneView.Appliance.GlobalSetting&gt; [-Value] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -92,7 +92,7 @@ Returns the "alertMax" setting object with the updated value of 75000
 <p>
 (Reserved for future use) Update appliance global settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceGlobalSetting [-Name] &lt;String&gt; [-Value] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceGlobalSetting [-InputObject] &lt;HPOneView.Appliance.GlobalSetting&gt; [-Value] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -176,7 +176,7 @@ Returns the "alertMax" setting object with the updated value of 75000
 <p>
 (Reserved for future use) Update appliance global settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceGlobalSetting [-Name] &lt;String&gt; [-Value] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceGlobalSetting [-InputObject] &lt;HPOneView.Appliance.GlobalSetting&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

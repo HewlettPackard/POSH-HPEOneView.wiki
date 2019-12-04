@@ -10,13 +10,17 @@
 <p>
 Retrieve Enclosure Group resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVEnclosureGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Obtain a collection of Enclosure Group resources, or a single Enclosure Group with the specified name.
+An enclosure group is a logical resource that defines a consistent configuration for an enclosure or a set of enclosures making up a logical enclosure. The network connectivity for an enclosure group is defined by the logical interconnect groups associated with the enclosure group.
+
+This Cmdlet will get all available enclosure group resources configured on an appliance.
+
+Minimum required privileges: Read only
 
 
 ### Parameters
@@ -44,7 +48,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -56,13 +60,7 @@ _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
 
  
 
-Single Enclosure Group
-
- _**System.Collections.ArrayList**_
-
- 
-
-The matching enclosure group resources.
+Enclosure Group resource.
 
 
 
@@ -83,9 +81,15 @@ Return the enclosure group resource with name "A".
 
 ### Related Links
 
+* [Add-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVEnclosure)
+* [Get-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
+* [Get-HPOVLogicalEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalEnclosure)
+* [New-HPOVLogicalEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLogicalEnclosure)
 * [New-HPOVEnclosureGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVEnclosureGroup)
+* [Remove-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVEnclosure)
 * [Remove-HPOVEnclosureGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVEnclosureGroup)
 * [Set-HPOVEnclosureGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVEnclosureGroup)
+* [Update-HPOVLogicalEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalEnclosure)
 
 
 ***
@@ -98,7 +102,7 @@ Return the enclosure group resource with name "A".
 <p>
 Retrieve Enclosure Group resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVEnclosureGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -189,7 +193,7 @@ Return the enclosure group resource with name "A".
 <p>
 Retrieve Enclosure Group resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVEnclosureGroup [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Update Appliance Date/Time Configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceDateTime [[-SyncWithHost] &lt;SwitchParameter&gt;] [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceDateTime [-NTPServers] &lt;Array&gt; [-PollingInterval] &lt;Int32&gt; [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -61,7 +61,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -73,7 +73,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor
+Asynchronous task resource to monitor
 
 
 
@@ -107,7 +107,7 @@ This example passes in updated values to set for the appliance networking config
 <p>
 Update Appliance Date/Time Configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceDateTime [[-SyncWithHost] &lt;SwitchParameter&gt;] [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceDateTime [-NTPServers] &lt;Array&gt; [-PollingInterval] &lt;Int32&gt; [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -206,7 +206,7 @@ This example passes in updated values to set for the appliance networking config
 <p>
 Update Appliance Date/Time Configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceDateTime [[-SyncWithHost] &lt;SwitchParameter&gt;] [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceDateTime [-NTPServers] &lt;Array&gt; [-PollingInterval] &lt;Int32&gt; [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

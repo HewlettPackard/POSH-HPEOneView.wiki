@@ -10,13 +10,17 @@
 <p>
 Retrieves the configuration of the primary NIC of the appliance
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceNetworkConfig [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Retrieves the configuration parameters of the primary network interface on the appliance, which can be captured into a customer object for further operation, or captured to a text file in json format.
+This Cmdlet will return the appliance network settings configuration parameters of the primary network interface on the appliance, which can be captured into a customer object for further operation, or captured to a text file in JSON format.
+
+IMPORTANT: Any time the IP address or hostname of the appliance changes, any CA-signed appliance certificate associated with the appliance is erased, and a new self-signed appliance certificate is generated. In this case, you must generate a new Certificate Signing Request (CSR), have it signed by a CA, and import it into the appliance.
+
+Minimum required privileges: Read-only
 
 
 ### Parameters
@@ -29,8 +33,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Location &lt;String&gt;<p>
-Aliases [-ExportFile]
-Directory to where the applinace network configuration will be exported to.
+Directory to where the appliance network configuration will be exported to.
 Exported file name will be "{$ApplianceConnection.Name}_ApplianceNetConf.json".
 
 <table><tbody><tr><td>Aliases</td><td>x, export, exportFile</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -41,7 +44,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -128,7 +131,7 @@ Outputs the configuration of the primary network interface of the appliance to t
 <p>
 Retrieves the configuration of the primary NIC of the appliance
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceNetworkConfig [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -248,7 +251,7 @@ Outputs the configuration of the primary network interface of the appliance to t
 <p>
 Retrieves the configuration of the primary NIC of the appliance
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceNetworkConfig [[-Location] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

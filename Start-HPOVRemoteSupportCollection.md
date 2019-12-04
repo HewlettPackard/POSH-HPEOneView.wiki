@@ -10,7 +10,7 @@
 <p>
 Begin Remote Support collection from endpoints.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Start-HPOVRemoteSupportCollection [-InputObject] &lt;Object&gt; [-Type] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -69,7 +69,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor
+Asynchronous task resource to monitor
 
 
 
@@ -100,7 +100,7 @@ Start the collection of basic server configuration immediately.
 <p>
 Begin Remote Support collection from endpoints.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Start-HPOVRemoteSupportCollection [-InputObject] &lt;Object&gt; [-Type] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -192,7 +192,7 @@ Start the collection of basic server configuration immediately.
 <p>
 Begin Remote Support collection from endpoints.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Start-HPOVRemoteSupportCollection [-InputObject] &lt;Object&gt; [-Type] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

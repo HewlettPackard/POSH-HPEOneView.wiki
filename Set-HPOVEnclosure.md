@@ -10,7 +10,7 @@
 <p>
 Rename Synergy Frame Name or Rack Name.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-RackName] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -110,7 +110,7 @@ Set the provided Synergy Frame resource Name and RackName to a new value.
 <p>
 Rename Synergy Frame Name or Rack Name.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-RackName] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -214,7 +214,7 @@ Set the provided Synergy Frame resource Name and RackName to a new value.
 <p>
 Rename Synergy Frame Name or Rack Name.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-RackName] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

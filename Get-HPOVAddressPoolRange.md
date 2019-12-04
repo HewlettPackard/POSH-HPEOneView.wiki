@@ -8,16 +8,29 @@
 
 ## Get-HPOVAddressPoolRange
 <p>
-Retrieve Address Pool Range information.
+Retrieve address pool range information.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Get-HPOVAddressPoolRange [-Type] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAddressPoolRange [[-Type] &lt;String[]&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVAddressPoolRange [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-THis Cmdlet will display configured Address Pool Ranges defined on an HPE OneView appliance.
+An ID pool is a collection of one or more ranges that you can be randomly generate or specify to provide large address spaces. By default, one virtual ID pool each of contiguous MAC addresses, WWNs, and serial numbers are created automatically when you initialize the appliance. The pools are composed of address and ID ranges. You can individually enable or disable a range, or delete any unused ranges. ID pool ranges do not conflict with physical IDs, provided the virtual ranges you create exclude the physical ID ranges.
+
+This Cmdlet will display configured address pool ranges defined on an HPE OneView appliance. Currently, the appliance supports the following address pool ranges:
+
+    * VMAC
+    * VWWN
+    * VSN
+    * IPv6
+    * IPv4
+
+You can specify one, some or all of the pool types.
+
+Required Privileges: Network administrator (virtual MAC addresses and virtual WWNs), Infrastructure administrator (all ID types)
+
 
 
 ### Parameters
@@ -31,7 +44,13 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
  -InputObject &lt;Object&gt;<p>
 
-Specify the type of Address Range Pool, or the Address Pool object fro Get-HPOVAddressPool.  Allowed values are:
+Specify the address pool object from Get-HPOVAddressPool.
+
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+
+ -Type &lt;String[]&gt;<p>
+
+Specify the type of address pool.  Allowed values are:
 
 	* IPv4
 	* VMAC
@@ -39,23 +58,7 @@ Specify the type of Address Range Pool, or the Address Pool object fro Get-HPOVA
 	* VSN
 	* All
 
-Default: All
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>all</td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Type &lt;Object&gt;<p>
-
-Specify the type of Address Range Pool, or the Address Pool object fro Get-HPOVAddressPool.  Allowed values are:
-
-	* IPv4
-	* VMAC
-	* VWWN
-	* VSN
-	* All
-
-Default: All
-
-<table><tbody><tr><td>Aliases</td><td>Pool</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>all</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Pool</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>all</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -65,7 +68,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]**_
 
- Address Pool resource object.
+ Address pool resource object.
 
 
 
@@ -75,13 +78,7 @@ _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomOb
 
  
 
-Single Address Pool Range object.
-
- _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPoolRange&gt;**_
-
- 
-
-Collection of Address Pool Range(s).
+Address pool range object.
 
 
 
@@ -89,6 +86,7 @@ Collection of Address Pool Range(s).
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 [PS] C:\> Get-HPOVAddressPoolRange
+
 Name Enabled Category  Total   Allocated Available Reserved Start                   End
 ---- ------- --------  -----   --------- --------- -------- -----                   ---
 VMAC True    Generated 1048576 2         1048574   0        62:79:84:50:00:00       62:79:84:5F:FF:FF
@@ -99,18 +97,19 @@ VWWN True    Generated 1048576 0         1048576   0        10:00:ce:58:fa:50:00
 VSN  True    Generated 46656   0         46656     0        VCGA290000              VCGA290ZZZ
 
 </pre>
-Get all configured Address Pool Ranges from all connected appliances.
+Get all configured address pool ranges from all connected appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-[PS] C:\> Get-HPOVAddressPoolRange vmac
+[PS] C:\> Get-HPOVAddressPoolRange -Type vmac
+
 Name Enabled Category  Total   Allocated Available Reserved Start             End
 ---- ------- --------  -----   --------- --------- -------- -----             ---
 VMAC True    Generated 1048576 2         1048574   0        62:79:84:50:00:00 62:79:84:5F:FF:FF
 VMAC True    Generated 1048576 0         1048576   0        F6:38:E6:90:00:00 F6:38:E6:9F:FF:FF
 
 </pre>
-Get a specific Address Pool Range type (VMAC) from all connected appliances.
+Get a specific address pool range type (VMAC) from all connected appliances.
 
 
 
@@ -130,7 +129,7 @@ Get a specific Address Pool Range type (VMAC) from all connected appliances.
 <p>
 Retrieve Address Pool Range information.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAddressPoolRange [-Type] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVAddressPoolRange [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -254,7 +253,7 @@ Get a specific Address Pool Range type (VMAC) from all connected appliances.
 <p>
 Retrieve Address Pool Range information.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAddressPoolRange [-Type] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVAddressPoolRange [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

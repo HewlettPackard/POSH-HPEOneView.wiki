@@ -10,7 +10,7 @@
 <p>
 Create an Enclosure Group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [[-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [-LigPrefix] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -75,7 +75,7 @@ Specify the number of Synergy Frames will participate within the Enclosure Group
  -IPv4AddressRange &lt;Object&gt;<p>
 [Alias -AddressPool]
 
-The IPv4 Address Pool object from Get-HPOVAddressPoolRange.
+The IPv4 address pool object from Get-HPOVAddressPoolRange.
 
 <table><tbody><tr><td>Aliases</td><td>AddressPool</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -91,7 +91,7 @@ Default: DHCP
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>DHCP</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -IPv6AddressRange &lt;Object&gt;<p>
-The IPv6 Address Pool object from Get-HPOVAddressPoolRange.
+The IPv6 address pool object from Get-HPOVAddressPoolRange.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -286,7 +286,7 @@ Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Gro
 <p>
 Create an Enclosure Group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [[-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [-LigPrefix] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -548,7 +548,7 @@ Create a 3-Frame Synergy Enclosure Group using multiple Logical Interconnect Gro
 <p>
 Create an Enclosure Group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [-LogicalInterconnectGroupMapping] &lt;Object&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVEnclosureGroup [-Name] &lt;String&gt; [[-DiscoverFromEnclosure] &lt;SwitchParameter&gt;] [-OAAddress] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;String&gt; [[-PowerRedundantMode] &lt;String&gt;] [[-ConfigurationScript] &lt;String&gt;] [-LigPrefix] &lt;String&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

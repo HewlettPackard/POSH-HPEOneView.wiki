@@ -10,7 +10,7 @@
 <p>
 Modify the reserved VLAN range for HPE Synergy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVReservedVlanRange [-Start] &lt;int&gt; [-Length] &lt;int&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -46,7 +46,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -86,7 +86,7 @@ Change the reserved VLAN range to start at 2700, and end at 2828.
 <p>
 Modify the reserved VLAN range for HPE Synergy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVReservedVlanRange [-Start] &lt;int&gt; [-Length] &lt;int&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -164,7 +164,7 @@ Change the reserved VLAN range to start at 2700, and end at 2828.
 <p>
 Modify the reserved VLAN range for HPE Synergy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVReservedVlanRange [-Start] &lt;int&gt; [-Length] &lt;int&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

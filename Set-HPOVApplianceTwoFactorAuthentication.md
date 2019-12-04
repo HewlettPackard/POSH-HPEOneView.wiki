@@ -10,7 +10,7 @@
 <p>
 Configure appliance two-factor authentication settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceTwoFactorAuthentication [[-SmartCardLoginOnly] &lt;Bool&gt;] [[-EnableEmergencyLocalLogin] &lt;Bool&gt;] [[-EmergencyLoginAllowType] &lt;String&gt;] [[-SubjectAlternativeNamePatterns] &lt;Array&gt;] [[-SubjectPatterns] &lt;String&gt;] [[-ValidationOids] &lt;Array&gt;] [[-DirectoryDomainType] &lt;String&gt;] [[-DirectoryDomain] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -20,7 +20,7 @@ Enabling two-factor authentication allows you to use smart cards ï¿½ for exam
 
 When two-factor authentication is enabled, HPE OneView uses a Microsoft Active Directory service account set up and owned by the user to access an Active Directory entry for the user, rather than using an account associated with the user name received during first time login.
 
-Use this Cmdlet to configure two factor authentication state of the connected appliance.  An Active Directory authentication directoyr must be configured, with a Service Account, and the root or issuing certificate authority Base64 certificate must be uploaded to appliance.
+Use this Cmdlet to configure two factor authentication state of the connected appliance.  An Active Directory authentication directory must be configured, with a Service Account, and the root or issuing certificate authority Base64 certificate must be uploaded to appliance.
 
 Required: Infrastructure administrator
 
@@ -170,7 +170,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -211,7 +211,7 @@ Configured two-factory authentication using default validation OIDs.
 <p>
 Configure appliance two-factor authentication settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceTwoFactorAuthentication [[-SmartCardLoginOnly] &lt;Bool&gt;] [[-EnableEmergencyLocalLogin] &lt;Bool&gt;] [[-EmergencyLoginAllowType] &lt;String&gt;] [[-SubjectAlternativeNamePatterns] &lt;Array&gt;] [[-SubjectPatterns] &lt;String&gt;] [[-ValidationOids] &lt;Array&gt;] [[-DirectoryDomainType] &lt;String&gt;] [[-DirectoryDomain] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -414,7 +414,7 @@ Configured two-factory authentication using default validation OIDs.
 <p>
 Configure appliance two-factor authentication settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceTwoFactorAuthentication [[-SmartCardLoginOnly] &lt;Bool&gt;] [[-EnableEmergencyLocalLogin] &lt;Bool&gt;] [[-EmergencyLoginAllowType] &lt;String&gt;] [[-SubjectAlternativeNamePatterns] &lt;Array&gt;] [[-SubjectPatterns] &lt;String&gt;] [[-ValidationOids] &lt;Array&gt;] [[-DirectoryDomainType] &lt;String&gt;] [[-DirectoryDomain] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

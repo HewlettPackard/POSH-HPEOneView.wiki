@@ -10,7 +10,7 @@
 <p>
 Enable remote syslog.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVRemoteSyslog [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -93,7 +93,7 @@ Enable remote syslog configuration on the specific connected appliance.
 <p>
 Enable remote syslog.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVRemoteSyslog [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -178,7 +178,7 @@ Enable remote syslog configuration on the specific connected appliance.
 <p>
 Enable remote syslog.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVRemoteSyslog [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,15 +10,17 @@
 <p>
 Get the current SSH console access state.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceSshAccess [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-You can configure the appliance to allow or deny remote access to the HPE OneView appliance using SSH.  This Cmdlet will return the current SSH console access state on the appliance.
+HPE OneView supports Secure Shell (SSH) to remotely access the appliance to perform maintenance and recovery operations. Without SSH access, you must access the virtual machine system console. To avoid requiring a console access, SSH access is enabled by default. However, remote access to maintenance and recovery operations is considered a security risk by some users. Therefore, HPE OneView provides the option to disable remote access to the appliance via SSH.
 
-Privileges: Infrastructure administrator
+Use this Cmdlet to enable appliance SSH access.
+
+Minimum required privileges: Read only
 
 
 ### Parameters
@@ -36,7 +38,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -77,7 +79,7 @@ Get the current state of the appliance SSH console.
 <p>
 Get the current SSH console access state.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceSshAccess [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -146,7 +148,7 @@ Get the current state of the appliance SSH console.
 <p>
 Get the current SSH console access state.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceSshAccess [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,13 +10,13 @@
 <p>
 Create QoS Traffic Classifier Object
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVQosTrafficClass [-Name] &lt;String&gt; [-MaxBandwidth] &lt;Int32&gt; [-BandwidthShare] &lt;String&gt; [-EgressDot1pValue] &lt;Int32&gt; [-IngressDot1pClassMapping] &lt;Array&gt; [-IngressDscpClassMapping] &lt;Array&gt; [[-RealTime] &lt;SwitchParameter&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This helper CMDLET provides the capability to create a new QoS Traffic Classifier Object, which can then be added to either a Logical Interconnect Group, or Logica Interconnect resource.
+This helper Cmdlet provides the capability to create a new QoS Traffic Classifier Object, which can then be added to either a Logical Interconnect Group, or Logica Interconnect resource.
 
 Only non-FCoE Traffic Classifiers are allowed to be created.  When creating the "Best effort" Traffic Classifier, only the MaxBandwidth parameter is allowed to be modified.
 
@@ -105,7 +105,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -168,7 +168,7 @@ Create new traffic class objects "Class1" and "Class2", creating a new collectio
 <p>
 Create QoS Traffic Classifier Object
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVQosTrafficClass [-Name] &lt;String&gt; [-MaxBandwidth] &lt;Int32&gt; [-BandwidthShare] &lt;String&gt; [-EgressDot1pValue] &lt;Int32&gt; [-IngressDot1pClassMapping] &lt;Array&gt; [-IngressDscpClassMapping] &lt;Array&gt; [[-RealTime] &lt;SwitchParameter&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -327,7 +327,7 @@ Create new traffic class objects "Class1" and "Class2", creating a new collectio
 <p>
 Create QoS Traffic Classifier Object
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVQosTrafficClass [-Name] &lt;String&gt; [-MaxBandwidth] &lt;Int32&gt; [-BandwidthShare] &lt;String&gt; [-EgressDot1pValue] &lt;Int32&gt; [-IngressDot1pClassMapping] &lt;Array&gt; [-IngressDscpClassMapping] &lt;Array&gt; [[-RealTime] &lt;SwitchParameter&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

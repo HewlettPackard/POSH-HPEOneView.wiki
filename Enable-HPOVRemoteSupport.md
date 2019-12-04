@@ -10,13 +10,17 @@
 <p>
 Enable Remote Support for a supported resource.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Enable-HPOVRemoteSupport [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVRemoteSupport [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This Cmdlet will enable Remote Support for a compute or enclosure resource.  If remote support has not been globally enabled and configured on the appliance, this Cmdlet will fail.
+Register with Hewlett Packard Enterprise to allow automatic case creation for hardware failures on servers and enclosures and to enable Proactive Care. Once enabled, all eligible devices added in the future will be automatically enabled for remote support.
+Hewlett Packard Enterprise recommends enabling all features and benefits provided by HPE OneView Remote Support so you can receive fast, accurate 'phone home' support and service per your contractual terms with Hewlett Packard Enterprise. Hewlett Packard Enterprise securely collects your HPE IT hardware diagnostics, configuration and telemetry information to provide you with remote support and services. The data is handled and managed to respect your privacy. For more information, Hewlett Packard Enterprise's Privacy Statement can be found at http://privacy.hpe.com.
+Enabling Remote Support configures your devices being remotely supported to securely send support or service events, IT configuration information, diagnostic, and telemetry information to Hewlett Packard Enterprise, together with your support contact information. No other business information is collected and the data is managed according to the Hewlett Packard Enterprise's Privacy Statement.
+This Cmdlet will enable Remote Support for a compute or enclosure resource.  Remote Support must be enabled globally on the appliance in order to use this Cmdlet.
+Privileges: Infrastructure administrator, Server administrator, or Server firmware operator
 
 
 ### Parameters
@@ -26,7 +30,7 @@ Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property 
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Async &lt;SwitchParameter&gt;<p>
 Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
@@ -73,10 +77,10 @@ Get the servers with their name matching "Prod" and enable Remote Support for th
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$Enclosure = Get-HPOVEnclousre -Name Enclosure-1A
+$Enclosure = Get-HPOVEnclosure -Name Enclosure-1A
 Enable-HPOVRemoteSupport -InputObject $Enclusre
 </pre>
-Get the specific enclosure reousrce and enable Remote Support.
+Get the specific enclosure resource and enable Remote Support.
 
 
 
@@ -113,7 +117,7 @@ Get the specific enclosure reousrce and enable Remote Support.
 <p>
 Enable Remote Support for a supported resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVRemoteSupport [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -218,7 +222,7 @@ Get the specific enclosure reousrce and enable Remote Support.
 <p>
 Enable Remote Support for a supported resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVRemoteSupport [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,13 +10,13 @@
 <p>
 Remove a SAN Manager.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVSanManager [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet is used to remove the specified SAN Manager from the appliance.  Before removing a SAN Manager, the Managed SAN resource must be removed from any configured FC or FCoE Network resources.
+This Cmdlet is used to remove the specified SAN Manager from the appliance.  Before removing a SAN Manager, the Managed SAN resource must be removed from any configured FC or FCoE Network resources.
 
 
 ### Parameters
@@ -98,7 +98,7 @@ Remove all SAN Managers from all connected appliances.
 <p>
 Remove a SAN Manager.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVSanManager [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -190,7 +190,7 @@ Remove all SAN Managers from all connected appliances.
 <p>
 Remove a SAN Manager.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVSanManager [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

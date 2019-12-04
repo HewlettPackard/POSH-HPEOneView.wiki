@@ -9,15 +9,23 @@
 <p>
 Get the appliance remote Syslog audit log forwarding configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceAuditLogForwarding [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-HPE OneView can forward the internal audit log entries to a remote syslog server, in standard Syslog format.  This cmdlet will return the current status, remote Syslog destination and port currently configured on the appliance.
+Audit log forwarding enables the Infrastructure administrator to forward audit logs to remote Security Information and Event Management (SIEM) systems. Such systems enable centralized audit compliance, monitoring, log analysis, and controlled retention policies.
 
-Required permissions: Infrastructure administrator
+The forwarding protocol used is the standard UDP-based syslog protocol described in RFC5424 and RFC5426. The syslog protocol is supported by all common syslog servers such as rsyslog, syslog-ng and SIEM products.
+
+NOTE:  Ensure that any firewalls between HPE OneView and the remote syslog server allow UDP traffic. The default UDP port used is 514.
+
+As audit log entries are forwarded over UDP, the entries are not encrypted and delivery is not guaranteed. Even when you have HPE OneView and all managed devices on a dedicated, isolated management LAN, forwarding audit log entries to external systems can pose a security risk. In an environment where encryption is required, use the REST API /rest/audit-logs to schedule a job to download the appliance audit logs. 
+
+This Cmdlet will return the current status, remote Syslog destination and port currently configured on the appliance.
+
+Privileges: Infrastructure administrator.
 
 
 ### Parameters
@@ -35,7 +43,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -76,7 +84,7 @@ Get the appliance audit log configuration.
 <p>
 Get the appliance remote Syslog audit log forwarding configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceAuditLogForwarding [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

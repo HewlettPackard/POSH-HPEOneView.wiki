@@ -10,7 +10,7 @@
 <p>
 Initiate a connection to an HPE OneView appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-UserName] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Password] &lt;Object&gt; [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [[-Certificate] &lt;Object&gt;] [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -68,7 +68,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -157,7 +157,7 @@ Connect to a specific appliance using a digital badge.
 <p>
 Initiate a connection to an HPE OneView appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-UserName] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Password] &lt;Object&gt; [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [[-Certificate] &lt;Object&gt;] [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -312,7 +312,7 @@ Connect to a specific appliance using a digital badge.
 <p>
 Initiate a connection to an HPE OneView appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [-UserName] &lt;String&gt; [-AuthLoginDomain] &lt;String&gt; [-Password] &lt;Object&gt; [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Connect-HPOVMgmt [-Hostname] &lt;String&gt; [[-Certificate] &lt;Object&gt;] [[-LoginAcknowledge] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

@@ -10,7 +10,7 @@
 <p>
 Retrieve HPE Synergy OS Deployment Server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVOSDeploymentServer [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -45,7 +45,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -92,7 +92,7 @@ List all HPE Synergy OS Deployment servers.
 <p>
 Retrieve HPE Synergy OS Deployment Server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVOSDeploymentServer [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -176,7 +176,7 @@ List all HPE Synergy OS Deployment servers.
 <p>
 Retrieve HPE Synergy OS Deployment Server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVOSDeploymentServer [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

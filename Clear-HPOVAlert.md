@@ -10,7 +10,7 @@
 <p>
 [DEPRECATED] Clear an Alert status.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Clear-HPOVAlert [&lt;CommonParameters&gt;]</code></pre>
 
@@ -63,7 +63,7 @@ _**None**_
 <p>
 [DEPRECATED] Clear an Alert status.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Clear-HPOVAlert [&lt;CommonParameters&gt;]</code></pre>
 
@@ -116,7 +116,7 @@ _**None**_
 <p>
 [DEPRECATED] Clear an Alert status.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Clear-HPOVAlert [&lt;CommonParameters&gt;]</code></pre>
 

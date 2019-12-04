@@ -10,7 +10,7 @@
 <p>
 Remove configured hypervisor managers. 
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVClusterManager [-InputObject] &lt;HPOneView.ClusterProfile.HypervisorManager&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -70,7 +70,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor.
+Asynchronous task resource to monitor.
 
 
 
@@ -99,7 +99,7 @@ Remove the specified hypervisor manager.
 <p>
 Remove configured hypervisor managers. 
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVClusterManager [-InputObject] &lt;HPOneView.ClusterProfile.HypervisorManager&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -190,7 +190,7 @@ Remove the specified hypervisor manager.
 <p>
 Remove configured hypervisor managers. 
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVClusterManager [-InputObject] &lt;HPOneView.ClusterProfile.HypervisorManager&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

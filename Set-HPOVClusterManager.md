@@ -10,7 +10,7 @@
 <p>
 Modify an existing hypervisor manager.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVClusterManager [-InputObject] &lt;HypervisorManager&gt; [[-Hostname] &lt;string&gt;] [[-DisplayName] &lt;string&gt;] [[-Port] &lt;int&gt;] [[-Credential] &lt;PSCredential&gt;] [[-VirtualSwitchType] &lt;string&gt;] [[-DistributedSwitchUsage] &lt;string&gt;] [-DistributedSwitchVersion] &lt;string&gt; [[-HAEnabled] &lt;bool&gt;] [[-DRSEnabled] &lt;bool&gt;] [[-MultiNicVMotionEnabled] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -116,7 +116,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor.
+Asynchronous task resource to monitor.
 
 
 
@@ -146,7 +146,7 @@ Default example
 <p>
 Modify an existing hypervisor manager.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVClusterManager [-InputObject] &lt;HypervisorManager&gt; [[-Hostname] &lt;string&gt;] [[-DisplayName] &lt;string&gt;] [[-Port] &lt;int&gt;] [[-Credential] &lt;PSCredential&gt;] [[-VirtualSwitchType] &lt;string&gt;] [[-DistributedSwitchUsage] &lt;string&gt;] [-DistributedSwitchVersion] &lt;string&gt; [[-HAEnabled] &lt;bool&gt;] [[-DRSEnabled] &lt;bool&gt;] [[-MultiNicVMotionEnabled] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -284,7 +284,7 @@ Default example
 <p>
 Modify an existing hypervisor manager.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVClusterManager [-InputObject] &lt;HPOneView.Cluster.HypervisorManager&gt; [[-Hostname] &lt;String&gt;] [[-DisplayName] &lt;String&gt;] [[-Port] &lt;int&gt;] [[-Credential] &lt;PSCredential&gt;] [[-VirtualSwitchType] &lt;String&gt;] [[-DistributedSwitchUsage] &lt;String&gt;] [[-DistributedSwitchVersion] &lt;String&gt;] [[-HAEnabled] &lt;bool&gt;] [[-DRSEnabled] &lt;bool&gt;] [[-MultiNicVMotionEnabled] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Remove a user account.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVUser [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -94,7 +94,7 @@ Retrieve "Sally" user account using Get-HPOVUser, then pipe it to Remove-HPOVUse
 <p>
 Remove a user account.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVUser [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -180,7 +180,7 @@ Retrieve "Sally" user account using Get-HPOVUser, then pipe it to Remove-HPOVUse
 <p>
 Remove a user account.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVUser [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

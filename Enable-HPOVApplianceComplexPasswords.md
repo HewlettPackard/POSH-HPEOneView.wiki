@@ -10,7 +10,7 @@
 <p>
 Enable appliance complex password policy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVApplianceComplexPasswords [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -27,6 +27,7 @@ Complex passwords must contain the following:
 	* Minimum of one special character. For example: !@#$^*_-=+,.?
 	* No whitespace
 
+Privileges: Infrastructure administrator
 
 
 ### Parameters
@@ -44,7 +45,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -84,7 +85,7 @@ Enable appliance complex password policy.
 <p>
 Enable appliance complex password policy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVApplianceComplexPasswords [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -160,7 +161,7 @@ Enable appliance complex password policy.
 <p>
 Enable appliance complex password policy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVApplianceComplexPasswords [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

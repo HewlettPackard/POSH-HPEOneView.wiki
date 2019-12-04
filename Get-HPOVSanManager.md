@@ -10,13 +10,13 @@
 <p>
 Retrieve SAN Manager resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSanManager [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will return the configured SAN Manager(s).
+This Cmdlet will return the configured SAN Manager(s).
 
 
 ### Parameters
@@ -39,7 +39,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -92,7 +92,7 @@ Display all SAN Managers.
 <p>
 Retrieve SAN Manager resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSanManager [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -177,7 +177,7 @@ Display all SAN Managers.
 <p>
 Retrieve SAN Manager resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSanManager [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

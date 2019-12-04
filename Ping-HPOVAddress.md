@@ -10,13 +10,13 @@
 <p>
 Validate IP Connectivity to resources.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Ping-HPOVAddress [-Address] &lt;String&gt; [-Packets] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This CMDLET provides the administrator the capability to PING (ICMP "echo request") to a resource the appliance is or is not managing, to help validate L2 and/or L3 connectivity from the appliance.
+This Cmdlet provides the administrator the capability to PING (ICMP "echo request") to a resource the appliance is or is not managing, to help validate L2 and/or L3 connectivity from the appliance.
 
 
 ### Parameters
@@ -104,7 +104,7 @@ PING host.domain.com (192.168.1.100) 56(84) bytes of data.
 <p>
 Validate IP Connectivity to resources.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Ping-HPOVAddress [-Address] &lt;String&gt; [-Packets] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -200,7 +200,7 @@ PING host.domain.com (192.168.1.100) 56(84) bytes of data.
 <p>
 Validate IP Connectivity to resources.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Ping-HPOVAddress [-Address] &lt;String&gt; [-Packets] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

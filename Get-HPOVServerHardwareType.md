@@ -10,13 +10,13 @@
 <p>
 Retrieve Server Hardware Type resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerHardwareType [[-Name] &lt;String&gt;] [[-Model] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Obtain a collection of server hardware types.  This includes information about the type of server, adapter layout and features, and possible server BIOS settings.  This cmdlet is also used with the New-HPOVServerProfile cmdlet to retrieve the list of BIOS settings and adapters to configure.
+Obtain a collection of server hardware types.  This includes information about the type of server, adapter layout and features, and possible server BIOS settings.  This Cmdlet is also used with the New-HPOVServerProfile Cmdlet to retrieve the list of BIOS settings and adapters to configure.
 
 
 ### Parameters
@@ -49,7 +49,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -101,7 +101,7 @@ Return the "BL460 Gen8 1" server hardware type on the appliance.
 <p>
 Retrieve Server Hardware Type resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerHardwareType [[-Name] &lt;String&gt;] [[-Model] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -196,7 +196,7 @@ Return the "BL460 Gen8 1" server hardware type on the appliance.
 <p>
 Retrieve Server Hardware Type resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerHardwareType [[-Name] &lt;String&gt;] [[-Model] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

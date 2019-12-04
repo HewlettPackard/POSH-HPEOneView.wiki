@@ -10,7 +10,7 @@
 <p>
 Remove a new Logical Switch resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLogicalSwitch [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -115,7 +115,7 @@ Remove the "My Logical Switch 1" resource.
 <p>
 Remove a new Logical Switch resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLogicalSwitch [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -222,7 +222,7 @@ Remove the "My Logical Switch 1" resource.
 <p>
 Remove a new Logical Switch resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLogicalSwitch [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

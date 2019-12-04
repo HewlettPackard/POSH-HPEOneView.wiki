@@ -8,22 +8,27 @@
 
 ## Get-HPOVAddressPool
 <p>
-Retrieve Address Pool information.
+Retrieve address pool information.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Get-HPOVAddressPool [-Type] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAddressPool [[-Type] &lt;String[]&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will get the avilable and configured Address Pools, and their associated Ranges from the appliance.  Currently, the appliance supports the following Address Pools:
-    
-	* VMAC
-	* VWWN
-	* VSN
-	* IPv4
-    
-You can specify one, some or all of the Pool types.  A Range switch is provided to include the associated Range objects.  A report switch is provided to display a report of each Address Pool type.
+An ID pool is a collection of one or more ranges that you can be randomly generate or specify to provide large address spaces. By default, one virtual ID pool each of contiguous MAC addresses, WWNs, and serial numbers are created automatically when you initialize the appliance. The pools are composed of address and ID ranges. You can individually enable or disable a range, or delete any unused ranges. ID pool ranges do not conflict with physical IDs, provided the virtual ranges you create exclude the physical ID ranges.
+
+This Cmdlet will get the available and configured address pools, and their associated Ranges from the appliance. Currently, the appliance supports the following address pools:
+
+    * VMAC
+    * VWWN
+    * VSN
+    * IPv6
+    * IPv4
+
+You can specify one, some or all of the Pool types. A Range switch is provided to include the associated Range objects. A report switch is provided to display a report of each address pool type.
+
+Required Privileges: Network administrator (virtual MAC addresses and virtual WWNs), Infrastructure administrator (all ID types)
 
 
 ### Parameters
@@ -33,12 +38,12 @@ Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property 
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Type &lt;Array&gt;<p>
-The Address Pool type.  Accepted values are VMAC, VWWN, VSN, IPv4, or All.
+ -Type &lt;String[]&gt;<p>
+The address pool type.  Accepted values are VMAC, VWWN, VSN, IPv4, IPv6, or All.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>all</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>all</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -46,7 +51,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -58,13 +63,13 @@ _**HPOneView.Appliance.AddressPool [System.Management.Automation.PSCustomObject]
 
  
 
-Single Address Pool and its contents.
+Single address pool and its contents.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.AddressPool&gt;**_
 
  
 
-Collection of Address Pools and their contents.
+Collection of address pools and their contents.
 
 
 
@@ -104,7 +109,7 @@ Get the vmac address pool.
 <p>
 Retrieve Address Pool information.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAddressPool [-Type] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -200,7 +205,7 @@ Get the vmac address pool.
 <p>
 Retrieve Address Pool information.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAddressPool [-Type] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

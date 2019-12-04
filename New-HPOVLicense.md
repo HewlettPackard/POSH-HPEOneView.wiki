@@ -10,14 +10,14 @@
 <p>
 Install license on the appliance
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLicense [-LicenseKey] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLicense [-File] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will install licenses on the appliance.
+This Cmdlet will install licenses on the appliance.
 
 
 ### Parameters
@@ -98,7 +98,7 @@ Install licenses read from a file by Get-Content.
 <p>
 Install license on the appliance
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLicense [-LicenseKey] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLicense [-File] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -188,7 +188,7 @@ Install licenses read from a file by Get-Content.
 <p>
 Install license on the appliance
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLicense [-LicenseKey] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLicense [-File] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

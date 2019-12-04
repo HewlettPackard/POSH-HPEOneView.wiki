@@ -10,7 +10,7 @@
 <p>
 Removes an enclosure and associated devices.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVEnclosure [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -131,7 +131,7 @@ Search for all enclosures and remove them from appliance.
 <p>
 Removes an enclosure and associated devices.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVEnclosure [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -255,7 +255,7 @@ Search for all enclosures and remove them from appliance.
 <p>
 Removes an enclosure and associated devices.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVEnclosure [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

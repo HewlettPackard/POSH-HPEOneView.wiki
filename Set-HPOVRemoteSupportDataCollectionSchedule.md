@@ -10,7 +10,7 @@
 <p>
 Modify Remote Support Schedule settings on an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupportDataCollectionSchedule [-DateTime] &lt;DateTime&gt; [[-Type] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -54,7 +54,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -100,7 +100,7 @@ Set a new schedule to collect AHS logs every Monday of every week, at 20:00 (8:0
 <p>
 Modify Remote Support Schedule settings on an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupportDataCollectionSchedule [-DateTime] &lt;DateTime&gt; [[-Type] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -192,7 +192,7 @@ Set a new schedule to collect AHS logs every Monday of every week, at 20:00 (8:0
 <p>
 Modify Remote Support Schedule settings on an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupportDataCollectionSchedule [-DateTime] &lt;DateTime&gt; [[-Type] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

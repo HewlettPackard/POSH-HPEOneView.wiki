@@ -10,7 +10,7 @@
 <p>
 Change the initial password of the Administrator user account.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVInitialPassword [-OldPassword] &lt;String&gt; [-NewPassword] &lt;String&gt; [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -42,7 +42,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -80,7 +80,7 @@ Change the Administrator password, and prompted for both the original and new pa
 <p>
 Change the initial password of the Administrator user account.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVInitialPassword [-OldPassword] &lt;String&gt; [-NewPassword] &lt;String&gt; [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -150,7 +150,7 @@ Change the Administrator password, and prompted for both the original and new pa
 <p>
 Change the initial password of the Administrator user account.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVInitialPassword [-OldPassword] &lt;String&gt; [-NewPassword] &lt;String&gt; [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Remove Remote Support support and reseller partners.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVRemoteSupportPartner [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -89,7 +89,7 @@ Remove the specified remote support partner from the appliance.
 <p>
 Remove Remote Support support and reseller partners.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVRemoteSupportPartner [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -170,7 +170,7 @@ Remove the specified remote support partner from the appliance.
 <p>
 Remove Remote Support support and reseller partners.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVRemoteSupportPartner [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

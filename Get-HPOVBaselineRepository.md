@@ -10,13 +10,25 @@
 <p>
 Retrieve available baseline repository information.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVBaselineRepository [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This Cmdlet will return all configured baseline repositoryies by default.  Only a single External Repository can be defined per appliance.
+A firmware repository enables you to store firmware file and deploy them across your environment. Selecting a firmware file from the repository displays its release date, supported languages and operating systems, and the file components. The screen also displays the amount of storage space available for additional firmware file on the appliance. You cannot add a firmware file that is larger than the amount of space available in the repository.
+
+Two types of repositories are supported:
+
+    * Internal Repository: The internal embedded firmware repository in an HPE Synergy Composer has a maximum size limit of 12 GB to store and upload firmware files for use by components managed by HPE OneView.
+
+    NOTE: You cannot add, edit, or remove the internal repository.
+
+    * External Repository: An additional externally managed HTTP/HTTPS web server can be added to the appliance as a repository. It is a user-maintained HTTP/HTTPS web server. You can upload firmware file in a specific directory and then register the HTTP/HTTPS server with HPE OneView. This functionality is supported for Linux and Windows systems.
+
+The Cmdlet will get the appliance repositories.
+
+Minimum required privileges: Read only
 
 
 ### Parameters
@@ -56,19 +68,7 @@ _**HPOneView.Appliance.BaselineRepository [System.Management.Automation.PSCustom
 
  
 
-Either and Internal or External repository object
-
- _**System.Collections.ArrayList &lt;HPOneView.Appliance.BaselineRepository&gt;**_
-
- 
-
-Multiple resource objects
-
- _**The configured baseline repositories are returned if no parameters are provided.**_
-
- 
-
-
+Either and Internal or External repository object.
 
 
 
@@ -102,7 +102,7 @@ Retrieves only the configured external repository on the appliance.
 <p>
 Retrieve available baseline repository information.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVBaselineRepository [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -196,7 +196,7 @@ Retrieves only the configured external repository on the appliance.
 <p>
 Retrieve available baseline repository information.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVBaselineRepository [[-Name] &lt;String&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

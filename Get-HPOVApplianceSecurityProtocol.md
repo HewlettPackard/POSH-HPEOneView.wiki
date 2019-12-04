@@ -8,15 +8,17 @@
 
 ## Get-HPOVApplianceSecurityProtocol
 <p>
-Get appliance supported security protocols and cyphers.
+Get appliance supported security protocols and ciphers.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceSecurityProtocol [[-TlsVersion] &lt;String[]&gt;] [[-SecurityMode] &lt;String[]&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Get the appliance available security protocols, and their active state. By default the appliance current security mode will return the available security protocols and their configuration state. Use the -SecurityMode parameter to specify one or more modes. Use the -TlsVersion to specifify one or more security protocols to return.
+Get the appliance available security protocols, and their active state. By default the appliance current security mode will return the available security protocols and their configuration state. Use the -SecurityMode parameter to specify one or more modes. Use the -TlsVersion to specify one or more security protocols to return.
+
+Required permissions: Read only
 
 
 ### Parameters
@@ -29,7 +31,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SecurityMode &lt;String[]&gt;<p>
-Specify the Security Mode to return supported security protocols and encryption cyphers. By default, will return the current appliance security mode. Allowed values:
+Specify the Security Mode to return supported security protocols and encryption ciphers. By default, will return the current appliance security mode. Allowed values:
 
 	* Legacy
 	* FIPS
@@ -52,7 +54,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -64,7 +66,7 @@ _**HPOneView.Appliance.SecurityProtocol**_
 
  
 
-Available appliance security protocol, mode enabled and associated encryption cyphers.n
+Available appliance security protocol, mode enabled and associated encryption ciphers.n
 
 
 
@@ -98,7 +100,7 @@ Get the appliance FIPS security mode and TLSv1.1 and TLSv1.2 security protocols.
 <p>
 Get appliance supported security protocols and cyphers.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceSecurityProtocol [[-TlsVersion] &lt;String[]&gt;] [[-SecurityMode] &lt;String[]&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -188,7 +190,7 @@ Get the appliance FIPS security mode and TLSv1.1 and TLSv1.2 security protocols.
 <p>
 Get appliance supported security protocols and cyphers.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceSecurityProtocol [[-TlsVersion] &lt;String[]&gt;] [[-SecurityMode] &lt;String[]&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

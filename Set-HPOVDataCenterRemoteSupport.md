@@ -10,7 +10,7 @@
 <p>
 Modify an existing Datacenter Remote Support setting.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVDataCenterRemoteSupport [-InputObject] &lt;Object&gt; [[-PrimaryContact] &lt;Object&gt;] [[-SecondaryContact] &lt;Object&gt;] [[-Address1] &lt;String&gt;] [[-Address2] &lt;String&gt;] [[-City] &lt;String&gt;] [[-State] &lt;String&gt;] [-PostCode] &lt;String&gt; [[-Country] &lt;String&gt;] [[-TimeZone] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -106,7 +106,7 @@ _**HPOneView.Appliance.AyncTask**_
 
  
 
-Modified datacenter Remote Support location asyncronous task.
+Modified datacenter Remote Support location Asynchronous task.
 
 
 
@@ -133,7 +133,7 @@ Modify "LA DC 12" datacenter with new Primary Contact.
 <p>
 Modify an existing Datacenter Remote Support setting.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVDataCenterRemoteSupport [-InputObject] &lt;Object&gt; [[-PrimaryContact] &lt;Object&gt;] [[-SecondaryContact] &lt;Object&gt;] [[-Address1] &lt;String&gt;] [[-Address2] &lt;String&gt;] [[-City] &lt;String&gt;] [[-State] &lt;String&gt;] [-PostCode] &lt;String&gt; [[-Country] &lt;String&gt;] [[-TimeZone] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -258,7 +258,7 @@ Modify "LA DC 12" datacenter with new Primary Contact.
 <p>
 Modify an existing Datacenter Remote Support setting.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVDataCenterRemoteSupport [-InputObject] &lt;Object&gt; [[-PrimaryContact] &lt;Object&gt;] [[-SecondaryContact] &lt;Object&gt;] [[-Address1] &lt;String&gt;] [[-Address2] &lt;String&gt;] [[-City] &lt;String&gt;] [[-State] &lt;String&gt;] [-PostCode] &lt;String&gt; [[-Country] &lt;String&gt;] [[-TimeZone] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

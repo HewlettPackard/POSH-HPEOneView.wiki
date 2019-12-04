@@ -10,14 +10,14 @@
 <p>
 Set Storage Volume Template Global Policy
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-Enable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-Disable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-By default, Storage Volumes can be created without reference to a Storage Volume Template.  This cmdlet will allow the administrator to change the global policy setting.  Use with caution, as this will prevent copying Server Profiles that contain attached Storage Volumes.
+By default, Storage Volumes can be created without reference to a Storage Volume Template.  This Cmdlet will allow the administrator to change the global policy setting.  Use with caution, as this will prevent copying Server Profiles that contain attached Storage Volumes.
 
 
 ### Parameters
@@ -45,7 +45,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -95,7 +95,7 @@ Get the Storage Volume Template Global Policy setting, then disable it for all c
 <p>
 Set Storage Volume Template Global Policy
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-Enable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-Disable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -182,7 +182,7 @@ Get the Storage Volume Template Global Policy setting, then disable it for all c
 <p>
 Set Storage Volume Template Global Policy
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-Enable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVStorageVolumeTemplatePolicy [[-Disable] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>

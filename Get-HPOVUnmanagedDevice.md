@@ -10,13 +10,13 @@
 <p>
 Get Unmanaged Devices.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVUnmanagedDevice [-Name] &lt;String&gt; [[-List] &lt;SwitchParameter&gt;] [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-HPE OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  This cmdlet will retrieve all or a specified Unmanaged Device.  A report switch is provided to display the output in an easier to read format.
+HPE OneView provides administrators with the capability to define unmanaged devices to them place within Racks, in order to provide a more realistic and complete data center layout.  This Cmdlet will retrieve all or a specified Unmanaged Device.  A report switch is provided to display the output in an easier to read format.
 
 
 ### Parameters
@@ -34,7 +34,7 @@ Specify the label associated with resources.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -List &lt;SwitchParameter&gt;<p>
-Deprecated parameter.  CMDLET now defaults to Format-Table output.
+Deprecated parameter.  Cmdlet now defaults to Format-Table output.
 
 <table><tbody><tr><td>Aliases</td><td>report</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -49,7 +49,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -96,7 +96,7 @@ Get all unmanaged devices.
 <p>
 Get Unmanaged Devices.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVUnmanagedDevice [-Name] &lt;String&gt; [[-List] &lt;SwitchParameter&gt;] [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -184,7 +184,7 @@ Get all unmanaged devices.
 <p>
 Get Unmanaged Devices.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVUnmanagedDevice [-Name] &lt;String&gt; [[-List] &lt;SwitchParameter&gt;] [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

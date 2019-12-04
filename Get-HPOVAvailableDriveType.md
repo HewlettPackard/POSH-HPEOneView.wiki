@@ -10,13 +10,15 @@
 <p>
 Return a collection of available D3940 disks.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAvailableDriveType [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This helper CMDLET will return a collection of available disk drives from a specified SAS Logical Interconnect or Drive Enclosure.  The object can then be used to define the drive selection criteria for New-HPOVServerProfileLogicalDisk using the -AvailableDriveType parameter.
+This helper Cmdlet will return a collection of available disk drives from a specified SAS Logical Interconnect or Drive Enclosure. The returned value will contain available quantity of drives based on interface, media type and capacity, organized by SAS Logical Interconnect.  The object can then be used to define the drive selection criteria for New-HPOVServerProfileLogicalDisk using the -AvailableDriveType parameter.
+
+Minimum required permissions: Read only
 
 
 ### Parameters
@@ -92,7 +94,7 @@ Return all available disk drives from the specific D3940 Drive Enclosure.
 <p>
 Return a collection of available D3940 disks.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAvailableDriveType [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -175,7 +177,7 @@ Return all available disk drives from the specific D3940 Drive Enclosure.
 <p>
 Return a collection of available D3940 disks.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAvailableDriveType [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

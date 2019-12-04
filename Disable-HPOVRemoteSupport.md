@@ -10,13 +10,21 @@
 <p>
 Disable Remote Support for a supported resource.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Disable-HPOVRemoteSupport [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Disable-HPOVRemoteSupport [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This Cmdlet will disable Remote Support for a compute or enclosure resource.  If Remote Support has been disabled globally on the appliance, this Cmdlet is uncessary.
+Register with Hewlett Packard Enterprise to allow automatic case creation for hardware failures on servers and enclosures and to enable Proactive Care. Once enabled, all eligible devices added in the future will be automatically enabled for remote support.
+
+Hewlett Packard Enterprise recommends enabling all features and benefits provided by HPE OneView Remote Support so you can receive fast, accurate 'phone home' support and service per your contractual terms with Hewlett Packard Enterprise. Hewlett Packard Enterprise securely collects your HPE IT hardware diagnostics, configuration and telemetry information to provide you with remote support and services. The data is handled and managed to respect your privacy. For more information, Hewlett Packard Enterprise's Privacy Statement can be found at http://privacy.hpe.com.
+
+Enabling Remote Support configures your devices being remotely supported to securely send support or service events, IT configuration information, diagnostic, and telemetry information to Hewlett Packard Enterprise, together with your support contact information. No other business information is collected and the data is managed according to the Hewlett Packard Enterprise's Privacy Statement.
+
+This Cmdlet will disable Remote Support for a compute or enclosure resource.  If Remote Support has been disabled globally on the appliance, this Cmdlet is unnecessary.
+
+Privileges: Infrastructure administrator, Server administrator, or Server firmware operator
 
 
 ### Parameters
@@ -26,7 +34,7 @@ Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property 
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Async &lt;SwitchParameter&gt;<p>
 Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
@@ -50,7 +58,7 @@ _**HPOneView.ServerHardware [System.Management.Automation.PSCustomObject]**_
 
  _**HPOneView.Enclosure [System.Management.Automation.PSCustomObject]**_
 
- A Gen8 or newer generation server hardware resource object from Get-HPOVServer.
+ An enclosure from Get-HPOVEnclosure.
 
 
 
@@ -73,10 +81,10 @@ Get the servers with their name matching "Prod" and disable Remote Support for t
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$Enclosure = Get-HPOVEnclousre -Name Enclosure-1A
-Disable-HPOVRemoteSupport -InputObject $Enclusre
+$Enclosure = Get-HPOVEnclosure -Name Enclosure-1A
+Disable-HPOVRemoteSupport -InputObject $Enclosure
 </pre>
-Get the specific enclosure reousrce and disable Remote Support.
+Get the specific enclosure resource and disable Remote Support.
 
 
 
@@ -113,7 +121,7 @@ Get the specific enclosure reousrce and disable Remote Support.
 <p>
 Disable Remote Support for a supported resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVRemoteSupport [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -218,7 +226,7 @@ Get the specific enclosure reousrce and disable Remote Support.
 <p>
 Disable Remote Support for a supported resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVRemoteSupport [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

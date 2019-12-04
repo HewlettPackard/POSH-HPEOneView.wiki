@@ -10,16 +10,20 @@
 <p>
 Import a supported Storage System
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-Domain] &lt;String&gt;] [[-Ports] &lt;Object&gt;] [[-PortGroups] &lt;Hashtable&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-VIPS] &lt;Hashtable&gt; [-Credential] &lt;PSCredential PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-Domain] &lt;String&gt;] [[-Ports] &lt;Object&gt;] [[-PortGroups] &lt;Hashtable&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-VIPS] &lt;Hashtable&gt; [-Credential] &lt;PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will assist with importing a supported Storage System. In order for the Storage Ports to be mapped to Expected Networks, either a Supported SAN Manager will need to be configured, or 3PAR Direct Attach networks will have to exist.
+A storage system is a storage device from which logical disks (volumes) can be provisioned and presented to servers through Fibre Channel ports or iSCSI IP addresses. Bringing SAN storage systems under management of the appliance enables you to add and create volumes. You can then attach volumes to server profiles through volume attachments. This enables the server hardware assigned to the server profiles to access the SAN storage system. StorveServe, StoreVirtual, and Nimble are the supported storage system types.
+
+This Cmdlet will assist with importing a supported Storage System. In order for the Storage Ports to be mapped to Expected Networks, either a Supported SAN Manager will need to be configured, or Fibre Channel Direct Attach networks will have to exist.
 
 When adding supported HP 3PAR storage systems, please make sure "startwsapi" has been executed from the HP 3PAR CLI, which enables the HP 3PAR REST API that is required by HPE OneView.
+
+Privileges: Infrastructure administrator or Storage administrator.
 
 
 ### Parameters
@@ -31,27 +35,29 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Credential &lt;PSCredential PSCredential&gt;<p>
-Use this parameter if you want to provide a PSCredential object instead. Use this parameter if you want to provide a PSCredential object instead.
+ -Credential &lt;PSCredential&gt;<p>
+Provide the credentials to authenticate to the storage system.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Domain &lt;String&gt;<p>
-Specify the HP 3PAR Virtual Domain name.  Default is "NO DOMAIN". The value provided is CAsesEnSItive.
+Specify the HPE 3PAR Virtual Domain name.  Default is "NO DOMAIN". The value provided is CAsesEnSItive.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>NO DOMAIN</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Family &lt;String&gt;<p>
-Specify the type of Storage System to add: StorageVirtual or StoreServ.
+Specify the type of Storage System to add: Nimble, StorageVirtual or StoreServ.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>StoreServ</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Hostname &lt;String&gt;<p>
-IP Address of FQDN of the storage systems.
+IP Address or FQDN of the storage systems.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Password &lt;Object&gt;<p>
+NOTE: This parameter is now deprecated.  Please update to the -Credential parameter.
+
 Password of administrator account password.  Can either be String or System.Security.SecureString.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -76,12 +82,14 @@ By default, the Cmdlet will no longer display the details about the Storage Syst
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Username &lt;String&gt;<p>
+NOTE: This parameter is now deprecated.  Please update to the -Credential parameter.
+
 Administrator account of the target storage system.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -VIPS &lt;Hashtable&gt;<p>
-Specify the StoreVirtual VIP(s) and associated Ethernet Network. 
+Specify the StoreVirtual or Nimble VIP(s) and associated Ethernet Network. 
 	
 Example:
 
@@ -99,7 +107,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -118,8 +126,8 @@ Add Storage System Async Task.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-$task = Add-HPOVStorageSystem -hostname "3par-array.consoto.com" -username 3paradm -password 3pardata -Async
-Wait-HPOVTaskComplete $task
+$task = Add-HPOVStorageSystem -hostname "3par-array.consoto.com" -Credential (Get-Credential) -Async
+Wait-HPOVTaskComplete -InputObject $task
 
 </pre>
 Add the Storage System using default settings, and let the appliance detect the connected Storage System Ports.  (A supported SAN Manager must first be added, and Managed SANs mapped to the specific FC Network resources.)
@@ -135,16 +143,19 @@ Add the Storage System using default settings, and specify the Storage System Po
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 $IscsiNetwork = Get-HPOVNetwork -Name "IscsiNetwork" -ErrorAction Stop
-$StoreVirtualAddress = "storevirtual1.domain.com"
+$NimbleAddress = "nimble.domain.com"
 $StorageSystemPSCredential = Get-Credential -Username administrator
-Add-HPOVStorageSystem -Family StoreVirtual -Hostname $StoreVirtualAddress -Credential $StorageSystemPSCredential -VIPS @{ "192.168.191.22" = $IscsiNetwork }</pre>
-Add a StoreVirtual storage system with PSCredential object.
+Add-HPOVStorageSystem -Family Nimble -Hostname $NimbleAddress -Credential $StorageSystemPSCredential -VIPS @{ "192.168.191.22" = $IscsiNetwork }</pre>
+Add a Nimble iSCSI storage system with PSCredential object.
 
 
 
 ### Related Links
 
 * [Get-HPOVStorageSystem](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStorageSystem)
+* [Get-HPOVStoragePool](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStoragePool)
+* [Set-HPOVStoragePool](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVStoragePool)
+* [Get-HPOVStorageVolumeSet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVStorageVolumeSet)
 * [Remove-HPOVStorageSystem](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStorageSystem)
 * [Show-HPOVStorageSystemPerformancePolicy](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVStorageSystemPerformancePolicy)
 * [Update-HPOVStorageSystem](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVStorageSystem)
@@ -160,7 +171,7 @@ Add a StoreVirtual storage system with PSCredential object.
 <p>
 Import a supported Storage System
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-Domain] &lt;String&gt;] [[-Ports] &lt;Object&gt;] [[-PortGroups] &lt;Hashtable&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-VIPS] &lt;Hashtable&gt; [-Credential] &lt;PSCredential PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -314,7 +325,7 @@ Add a StoreVirtual storage system with PSCredential object.
 <p>
 Import a supported Storage System
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-Domain] &lt;String&gt;] [[-Ports] &lt;Object&gt;] [[-PortGroups] &lt;Hashtable&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVStorageSystem [-Hostname] &lt;String&gt; [-VIPS] &lt;Hashtable&gt; [-Credential] &lt;PSCredential PSCredential&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;Object&gt;] [[-Family] &lt;String&gt;] [[-ShowSystemDetails] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>

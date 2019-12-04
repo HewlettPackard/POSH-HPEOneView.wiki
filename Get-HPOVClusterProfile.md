@@ -10,13 +10,13 @@
 <p>
 Get a deployed cluster profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVClusterProfile [[-Name] &lt;String&gt;] [[-NonCompliant] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-A cluster profile enables you to deploy and manage a cluster of servers (nodes) managed by HPE OneView and orchestrates consistent configuration on cluster of server nodes to share the same workload.  A cluster profile and the associated server profile template are used to define a consistent configuration from server nodes to members in the cluster. The associated server profiles define physical server configurations for server nodes in the cluster, which are derived from parent cluster profile and its associated server profile template. 
+A cluster profile enables you to deploy and manage a cluster of servers (nodes) managed by HPE OneView and orchestrates consistent configuration on cluster of server nodes to share the same workload. A cluster profile and the associated server profile template are used to define a consistent configuration from server nodes to members in the cluster. The associated server profiles define physical server configurations for server nodes in the cluster, which are derived from parent cluster profile and its associated server profile template.
 
 NOTE: The server profile template must have a configured connection to the hypervisor management network for the template to be valid for use by a hypervisor cluster profile.
 
@@ -24,9 +24,9 @@ The cluster profile helps you manage life cycle operations, such as growing or s
 
 A cluster profile can manage VMware ESXi-based hypervisor clusters by leveraging VMware vCenter server. A hypervisor cluster must be managed by one instance of HPE OneView to avoid inconsistencies.
 
-Use this Cmdlet to create a new cluster profile within OneView.  Any new created clusters within OneView cannot be removed from OneView withour destroying the cluster within the cluster manager.
+Use this Cmdlet to get created cluster profiles within OneView.
 
-Privileges: Infrastructure administrator, Server administrator, Server profile architect, or Server profile administrator.
+Minimum required privileges: Read only
 
 
 ### Parameters
@@ -54,7 +54,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -75,7 +75,13 @@ The returned cluster profile resource.
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-HPOVClusterProfile
 </pre>
-Default example
+Get the available and managed cluster profiles.
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+Get-HPOVClusterProfile -NonCompliant
+</pre>
+Get the non compliant and managed cluster profiles.
 
 
 
@@ -97,7 +103,7 @@ Default example
 <p>
 Get a deployed cluster profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVClusterProfile [[-Name] &lt;String&gt;] [[-NonCompliant] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -186,7 +192,7 @@ Default example
 <p>
 Get a deployed cluster profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVClusterProfile [[-Name] &lt;String&gt;] [[-NonCompliant] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

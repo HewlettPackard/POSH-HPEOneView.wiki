@@ -10,7 +10,7 @@
 <p>
 Wait for a task to complete.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Wait-HPOVTaskComplete [-InputObject] &lt;Object&gt; [[-Timeout] &lt;TimeSpan&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-ApplianceWillReboot] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -18,7 +18,7 @@ Wait for a task to complete.
 <p>
 HPE OneView utilizes a task subsystem for operations that will take longer than 200ms, and will execute them Asyncrounously.  An async task resource object is created and returned to the caller once the request has passed validation.
 
-This blocking cmdlet assists a caller with monitoring a specific task resource, and will wait for the given task to "complete" (get to a terminal state, including error) or timeout.  The cmdlet accepts either the task URI or resource object via pipeline.  
+This blocking Cmdlet assists a caller with monitoring a specific task resource, and will wait for the given task to "complete" (get to a terminal state, including error) or timeout.  The Cmdlet accepts either the task URI or resource object via pipeline.  
 
 Once the task is no longer in a running state, the cmlet will return the task resource object.  The caller should examine the taskState property/key for the final task status.
 
@@ -108,7 +108,7 @@ Retrieve the server details for ServerA, create a Server Profile and pass via pi
 <p>
 Wait for a task to complete.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Wait-HPOVTaskComplete [-InputObject] &lt;Object&gt; [-Timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [[-ApplianceWillReboot] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -215,7 +215,7 @@ Retreive the server details for ServerA, create a Server Profile and pass via pi
 <p>
 Wait for a task to complete.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Wait-HPOVTaskComplete [-InputObject] &lt;Object&gt; [-Timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [[-ApplianceWillReboot] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

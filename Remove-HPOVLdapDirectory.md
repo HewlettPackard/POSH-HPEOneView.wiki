@@ -10,7 +10,7 @@
 <p>
 Remove authentication Directory.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLdapDirectory [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -105,7 +105,7 @@ Get all Directories and remove them from the default connected appliance.
 <p>
 Remove authentication Directory.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLdapDirectory [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -203,7 +203,7 @@ Get all Directories and remove them from the default connected appliance.
 <p>
 Remove authentication Directory.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLdapDirectory [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

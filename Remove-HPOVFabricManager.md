@@ -10,7 +10,7 @@
 <p>
 Remove a configured Fabric Manager and associated tenants.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVFabricManager [-InputObject] &lt;HPOneView.Networking.FabricManager[]&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -96,7 +96,7 @@ Remove the specified fabric manager.
 <p>
 Remove a configured Fabric Manager and associated tenants.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVFabricManager [-InputObject] &lt;HPOneView.Networking.FabricManager[]&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -184,7 +184,7 @@ Remove the specified fabric manager.
 <p>
 Remove a configured Fabric Manager and associated tenants.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVFabricManager [-InputObject] &lt;HPOneView.Networking.FabricManager[]&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

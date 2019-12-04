@@ -10,7 +10,7 @@
 <p>
 Delete storage volume template(s) from appliance configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -127,7 +127,7 @@ Search for all storage volume templates and remove them from appliance.
 <p>
 Delete storage volume template(s) from appliance configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -248,7 +248,7 @@ Search for all storage volume templates and remove them from appliance.
 <p>
 Delete storage volume template(s) from appliance configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStorageVolumeTemplate [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

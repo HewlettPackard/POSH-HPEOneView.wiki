@@ -10,13 +10,13 @@
 <p>
 Refresh SAN Manager and it"s configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVSanManager [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet is used to refresh a SAN Managers configuration.  You can provide the Name or Object of a single or multiple SAN Managers.
+This Cmdlet is used to refresh a SAN Managers configuration.  You can provide the Name or Object of a single or multiple SAN Managers.
 
 
 ### Parameters
@@ -96,7 +96,7 @@ Refreshes all SAN Managers on the appliance.
 <p>
 Refresh SAN Manager and it"s configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVSanManager [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -185,7 +185,7 @@ Refreshes all SAN Managers on the appliance.
 <p>
 Refresh SAN Manager and it"s configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVSanManager [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

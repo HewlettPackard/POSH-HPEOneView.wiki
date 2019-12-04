@@ -8,15 +8,27 @@
 
 ## Get-HPOVAlert
 <p>
-List alerts logged.
+Get an alert.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAlert [[-InputObject] &lt;Object&gt;] [[-Severity] &lt;String&gt;] [[-HealthCategory] &lt;String&gt;] [[-AssignedToUser] &lt;String&gt;] [[-AlertState] &lt;String&gt;] [[-Count] &lt;String&gt;] [[-TimeSpan] &lt;Timespan&gt;] [[-Start] &lt;DateTime&gt;] [[-End] &lt;DateTime&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Obtain all the alerts for the specified resource and/or with the specified severity.
+The appliance uses alert messages to report issues with the resources it manages and monitors. The resources generate alerts to notify you that some meaningful event occurred and that an action might be required.
+
+An event describes a single problem or change that occurred on a resource. For example, an event might be an SNMP trap received from a server's (iLO) management processor.
+
+Each alert includes the following information about the event it reports: severity, state, description, and urgency. You can clear alerts, assign owners to alerts, and add notes to alerts.
+
+While alerts have an active or locked state, they contribute to the overall displayed status for a resource. After you change their state to Cleared, they no longer affect the displayed status.
+
+You can filter the display of the activity list to help you locate and view specific activities. However, you cannot customize filters to otherwise manage the display of the activities.
+
+This Cmdlet allows the administrator to get an alert. Alerts can be filtered by using the -State parameter.  If a resource object is supplied using the -InputObject parameter, all associated alerts will be returned.  This Cmdlet also supports additional filtering by state, assigned to user, severity, count and date range.
+
+Privileges: Network administrator, Server administrator, Infrastructure administrator, Backup administrator, Read only
 
 
 ### Parameters
@@ -106,11 +118,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**System.String**_
-
- Resource URI.
-
- _**System.Management.Automation.PSCustomObject**_
+_**System.Management.Automation.PSCustomObject**_
 
  Resource object (i.e. Get-HPOVServer).
 
@@ -122,13 +130,7 @@ _**HPOneView.Alert [System.Management.Automation.PSCustomObject]**_
 
  
 
-Singel HPE OneView Alert.
-
- _**System.Collections.ArrayList**_
-
- 
-
-Collection of HPE OneView Alerts.
+HPE OneView alert.
 
 
 
@@ -141,25 +143,25 @@ Return all the critical alerts.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVServer "Encl1, Bay 2" | Get-HPOVAlert -severity CRITICAL
+Get-HPOVServer -Name "Encl1, Bay 2" | Get-HPOVAlert -severity CRITICAL
 </pre>
 Return all the critical alerts for server "Encl1, Bay 2".
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-Get-HPOVServerProfile "Profile 1" | Get-HPOVAlert
+Get-HPOVServerProfile -Name "Profile 1" | Get-HPOVAlert
 </pre>
 Return all the alerts for server profile "Profile 1".
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert
+Get-HPOVInterconnect -Name "Encl1, interconnect 2" | Get-HPOVAlert
 </pre>
 Get all alerts for "Encl1, interconnect 2" interconnect module.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-Get-HPOVInterconnect "Encl1, interconnect 2" | Get-HPOVAlert -severity Critical
+Get-HPOVInterconnect -Name "Encl1, interconnect 2" | Get-HPOVAlert -severity Critical
 </pre>
 Get "critical" severity alerts for "Encl1, interconnect 2" interconnect module.
 
@@ -206,7 +208,7 @@ Return all alerts Starting at 2016-12-01 to 2016-12-09.
 <p>
 List alerts logged.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAlert [[-InputObject] &lt;Object&gt;] [[-Severity] &lt;String&gt;] [[-HealthCategory] &lt;String&gt;] [[-AssignedToUser] &lt;String&gt;] [[-AlertState] &lt;String&gt;] [[-Count] &lt;String&gt;] [[-TimeSpan] &lt;Timespan&gt;] [[-Start] &lt;DateTime&gt;] [[-End] &lt;DateTime&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -405,7 +407,7 @@ Return all alerts Starting at 2016-12-01 to 2016-12-09.
 <p>
 List alerts logged.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAlert [[-InputObject] &lt;Object&gt;] [[-Severity] &lt;String&gt;] [[-HealthCategory] &lt;String&gt;] [[-AssignedToUser] &lt;String&gt;] [[-AlertState] &lt;String&gt;] [[-Count] &lt;String&gt;] [[-TimeSpan] &lt;Timespan&gt;] [[-Start] &lt;DateTime&gt;] [[-End] &lt;DateTime&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

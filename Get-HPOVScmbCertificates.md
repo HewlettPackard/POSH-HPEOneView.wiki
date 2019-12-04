@@ -10,7 +10,7 @@
 <p>
 Get State Change Message Bus certificates.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt; [[-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVScmbCertificates [-Password] &lt;SecureString&gt; [-Location] &lt;String&gt; [[-ConvertToPFx] &lt;SwitchParameter&gt;] [[-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -109,7 +109,7 @@ Prompt for secure password input and pipe the value to Get-HPOVScmbCertificates 
 <p>
 Get State Change Message Bus certificates.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt; [[-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVScmbCertificates [-Password] &lt;SecureString&gt; [-Location] &lt;String&gt; [[-ConvertToPFx] &lt;SwitchParameter&gt;] [[-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -211,7 +211,7 @@ Prompt for secure password input and pipe the value to Get-HPOVScmbCertificates 
 <p>
 Get State Change Message Bus certificates.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVScmbCertificates [-Location] &lt;String&gt; [[-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVScmbCertificates [-Password] &lt;SecureString&gt; [-Location] &lt;String&gt; [[-ConvertToPFx] &lt;SwitchParameter&gt;] [[-InstallApplianceRootCA] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>

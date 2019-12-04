@@ -9,7 +9,7 @@
 <p>
 Get available storage volume sets.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageVolumeSet [[-Name] &lt;string&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -50,7 +50,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -95,7 +95,7 @@ Get the specified "VolumeSets" storage sets.
 <p>
 Get available storage volume sets.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageVolumeSet [[-Name] &lt;string&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

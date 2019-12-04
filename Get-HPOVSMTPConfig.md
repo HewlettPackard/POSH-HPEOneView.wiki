@@ -10,13 +10,13 @@
 <p>
 Configure appliance SMTP Reporting settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSMTPConfig [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will retrieve the SMTP settings for the appliance.
+This Cmdlet will retrieve the SMTP settings for the appliance.
 
 
 ### Parameters
@@ -34,7 +34,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None. You cannot pipe objects to this cmdlet.**_
+_**None. You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -73,7 +73,7 @@ Get SMTP Email Alert configuration from the default appliance connection.
 <p>
 Configure appliance SMTP Reporting settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSMTPConfig [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -138,7 +138,7 @@ Get SMTP Email Alert configuration from the default appliance connection.
 <p>
 Configure appliance SMTP Reporting settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSMTPConfig [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

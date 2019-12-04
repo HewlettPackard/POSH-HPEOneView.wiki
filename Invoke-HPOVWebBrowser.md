@@ -10,7 +10,7 @@
 <p>
 Start default web browser opened to appliance dashboard.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Invoke-HPOVWebBrowser [[-Resource] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -56,7 +56,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -95,7 +95,7 @@ Connect to the appliance, then launch default web browser to the appliance dashb
 <p>
 Start default web browser opened to appliance dashboard.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Invoke-HPOVWebBrowser [[-Resource] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -182,7 +182,7 @@ Connect to the appliance, then launch default web browser to the appliance dashb
 <p>
 Start default web browser opened to appliance dashboard.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Invoke-HPOVWebBrowser [[-Resource] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

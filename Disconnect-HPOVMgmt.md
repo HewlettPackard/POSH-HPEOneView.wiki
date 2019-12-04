@@ -8,15 +8,15 @@
 
 ## Disconnect-HPOVMgmt
 <p>
-Disconnect from the appliance.
+Logoff from the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disconnect-HPOVMgmt [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet disconnects the specified or all HPE OneView appliance session(s).
+This Cmdlet will logoff the current user, which terminates the user session, on the specified HPE OneView appliance.
 
 
 ### Parameters
@@ -34,7 +34,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None. You cannot pipe objects to this cmdlet.**_
+_**None. You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -88,7 +88,7 @@ Disconnect all appliance sessions.
 <p>
 Disconnect from the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disconnect-HPOVMgmt [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -168,7 +168,7 @@ Disconnect all appliance sessions.
 <p>
 Disconnect from the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disconnect-HPOVMgmt [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

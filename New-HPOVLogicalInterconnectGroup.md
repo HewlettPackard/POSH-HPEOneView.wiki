@@ -10,7 +10,7 @@
 <p>
 Create new Logical Interconnect Group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [[-InterconnectConsistencyChecking] &lt;string&gt;] [-EnableIgmpSnooping] &lt;Boolean&gt; [-IgmpIdleTimeoutInterval] &lt;Int32&gt; [-EnableFastMacCacheFailover] &lt;Boolean&gt; [-MacRefreshInterval] &lt;Int32&gt; [-EnableNetworkLoopProtection] &lt;Boolean&gt; [-EnablePauseFloodProtection] &lt;Boolean&gt; [-EnableLLDPTagging] &lt;Boolean&gt; [-EnableEnhancedLLDPTLV] &lt;Boolean&gt; [-LldpAddressingMode] &lt;Boolean&gt; [-SNMP] &lt;Object&gt; [[-SNMPConsistencyChecking] &lt;string&gt;] [[-SnmpV1] &lt;SwitchParameter&gt;] [[-SnmpV3] &lt;SwitchParameter&gt;] [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [-InternalNetworks] &lt;Array&gt; [[-InternalNetworkConsistencyChecking] &lt;string&gt;] [-QosConfiguration] &lt;Object&gt; [[-QoSConsistencyChecking] &lt;string&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-FrameCount] &lt;Int32&gt; [-InterconnectBaySet] &lt;Int32&gt; [-FabricModuleType] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [[-InterconnectConsistencyChecking] &lt;string&gt;] [-FabricRedundancy] &lt;String&gt; [-EnableIgmpSnooping] &lt;Boolean&gt; [-IgmpIdleTimeoutInterval] &lt;Int32&gt; [-EnableNetworkLoopProtection] &lt;Boolean&gt; [-EnableLLDPTagging] &lt;Boolean&gt; [-EnableEnhancedLLDPTLV] &lt;Boolean&gt; [-LldpAddressingMode] &lt;Boolean&gt; [-SNMP] &lt;Object&gt; [[-SNMPConsistencyChecking] &lt;string&gt;] [[-SnmpV1] &lt;SwitchParameter&gt;] [[-SnmpV3] &lt;SwitchParameter&gt;] [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [-InternalNetworks] &lt;Array&gt; [[-InternalNetworkConsistencyChecking] &lt;string&gt;] [-QosConfiguration] &lt;Object&gt; [[-QoSConsistencyChecking] &lt;string&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -18,7 +18,7 @@ Create new Logical Interconnect Group.
 
 ### Description
 <p>
-This cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1 and 2 are required, and need to be identical.
+This Cmdlet provides the ability to create a Logical Interconnect Group.  Bays 1 and 2 are required, and need to be identical.
 
 
 ### Parameters
@@ -238,7 +238,7 @@ Default: Exact
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -QosConfiguration &lt;Object&gt;<p>
-A collection of QOS configurations that are created using the New-HPOVQosConfig helper CMDLET.
+A collection of QOS configurations that are created using the New-HPOVQosConfig helper Cmdlet.
 
 <table><tbody><tr><td>Aliases</td><td>qos, QosConfig</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -360,7 +360,7 @@ Create a Logical Interconnect Group by using a JSON formatted input file.
 <p>
 Create new Logical Interconnect Group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [-EnableIgmpSnooping] &lt;Boolean&gt; [-IgmpIdleTimeoutInterval] &lt;Int32&gt; [-EnableFastMacCacheFailover] &lt;Boolean&gt; [-MacRefreshInterval] &lt;Int32&gt; [-EnableNetworkLoopProtection] &lt;Boolean&gt; [-EnablePauseFloodProtection] &lt;Boolean&gt; [-EnableLLDPTagging] &lt;Boolean&gt; [-EnableEnhancedLLDPTLV] &lt;Boolean&gt; [-LldpAddressingMode] &lt;Boolean&gt; [-SNMP] &lt;Object&gt; [[-SnmpV1] &lt;SwitchParameter&gt;] [[-SnmpV3] &lt;SwitchParameter&gt;] [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [-InternalNetworks] &lt;Array&gt; [-QosConfiguration] &lt;Object&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-InterconnectBaySet] &lt;Int32&gt; [-FabricModuleType] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [-FrameCount] &lt;Int32&gt; [-FabricRedundancy] &lt;String&gt; [-EnableIgmpSnooping] &lt;Boolean&gt; [-IgmpIdleTimeoutInterval] &lt;Int32&gt; [-EnableNetworkLoopProtection] &lt;Boolean&gt; [-EnableLLDPTagging] &lt;Boolean&gt; [-EnableEnhancedLLDPTLV] &lt;Boolean&gt; [-LldpAddressingMode] &lt;Boolean&gt; [-SNMP] &lt;Object&gt; [[-SnmpV1] &lt;SwitchParameter&gt;] [[-SnmpV3] &lt;SwitchParameter&gt;] [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [-InternalNetworks] &lt;Array&gt; [-QosConfiguration] &lt;Object&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -677,7 +677,7 @@ Create a Logical Interconnect Group by using a JSON formatted input file.
 <p>
 Create new Logical Interconnect Group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [-EnableIgmpSnooping] &lt;Boolean&gt; [-IgmpIdleTimeoutInterval] &lt;Int32&gt; [-EnableFastMacCacheFailover] &lt;Boolean&gt; [-MacRefreshInterval] &lt;Int32&gt; [-EnableNetworkLoopProtection] &lt;Boolean&gt; [-EnablePauseFloodProtection] &lt;Boolean&gt; [-EnableLLDPTagging] &lt;Boolean&gt; [-EnableEnhancedLLDPTLV] &lt;Boolean&gt; [-LldpAddressingMode] &lt;Boolean&gt; [-SNMP] &lt;Object&gt; [[-SnmpV1] &lt;SwitchParameter&gt;] [[-SnmpV3] &lt;SwitchParameter&gt;] [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [-InternalNetworks] &lt;Array&gt; [-QosConfiguration] &lt;Object&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVLogicalInterconnectGroup [-Name] &lt;String&gt; [-FrameCount] &lt;Int32&gt; [-InterconnectBaySet] &lt;Int32&gt; [-FabricModuleType] &lt;String&gt; [-Bays] &lt;Hashtable&gt; [-FabricRedundancy] &lt;String&gt; [-EnableIgmpSnooping] &lt;Boolean&gt; [-IgmpIdleTimeoutInterval] &lt;Int32&gt; [-EnableNetworkLoopProtection] &lt;Boolean&gt; [-EnableLLDPTagging] &lt;Boolean&gt; [-EnableEnhancedLLDPTLV] &lt;Boolean&gt; [-LldpAddressingMode] &lt;Boolean&gt; [-SNMP] &lt;Object&gt; [[-SnmpV1] &lt;SwitchParameter&gt;] [[-SnmpV3] &lt;SwitchParameter&gt;] [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [-InternalNetworks] &lt;Array&gt; [-QosConfiguration] &lt;Object&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

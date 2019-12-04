@@ -10,7 +10,7 @@
 <p>
 Change the appliance current security mode.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceCurrentSecurityMode [-SecurityMode] &lt;HPOVApplianceAvailableSecurityMode&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -51,7 +51,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**HPOneView.Appliance.SecurityMode**_
 
- The specified applinace security mode from Get-HPOVApplianceAvailableSecurityMode.
+ The specified appliance security mode from Get-HPOVApplianceAvailableSecurityMode.
 
 
 
@@ -76,7 +76,9 @@ Put the appliance into CNSA mode. After confirmation prompt, appliance will imme
 
 ### Related Links
 
+* [Get-HPOVApplianceAvailableSecurityMode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceAvailableSecurityMode)
 * [Get-HPOVApplianceCurrentSecurityMode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceCurrentSecurityMode)
+* [Show-HPOVApplianceSecurityModeCompatibilityReport](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVApplianceSecurityModeCompatibilityReport)
 
 
 ***
@@ -89,7 +91,7 @@ Put the appliance into CNSA mode. After confirmation prompt, appliance will imme
 <p>
 Change the appliance current security mode.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceCurrentSecurityMode [-SecurityMode] &lt;HPOVApplianceAvailableSecurityMode&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -170,7 +172,7 @@ Put the appliance into CNSA mode. After confirmation prompt, appliance will imme
 <p>
 Change the appliance current security mode.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceCurrentSecurityMode [-SecurityMode] &lt;HPOVApplianceAvailableSecurityMode&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

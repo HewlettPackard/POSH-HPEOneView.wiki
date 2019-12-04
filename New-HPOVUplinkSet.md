@@ -10,7 +10,7 @@
 <p>
 Create a new Uplink Set.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVUplinkSet [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-Networks] &lt;Array&gt; [-NativeEthNetwork] &lt;Object&gt; [[-NetworkSets] &lt;array&gt;] [[-CopyNetworksFromNetworkSet] &lt;SwitchParameter&gt;] [-UplinkPorts] &lt;Array&gt; [[-EthMode] &lt;String&gt;] [[-LacpTimer] &lt;String&gt;] [[-LacpLoadbalancingMode] &lt;String&gt;] [[-PrimaryPort] &lt;String&gt;] [[-ConsistencyChecking] &lt;string&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVUplinkSet [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-Networks] &lt;Array&gt; [-UplinkPorts] &lt;Array&gt; [-fcUplinkSpeed] &lt;String&gt; [[-EnableTrunking] &lt;Boolean&gt;] [[-ConsistencyChecking] &lt;string&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -238,7 +238,7 @@ Create a Synergy ImageStreamer Uplink Set.
 <p>
 Create a new Uplink Set.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVUplinkSet [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-Networks] &lt;Array&gt; [-NativeEthNetwork] &lt;Object&gt; [-UplinkPorts] &lt;Array&gt; [[-EthMode] &lt;String&gt;] [[-LacpTimer] &lt;String&gt;] [[-PrimaryPort] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVUplinkSet [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Type] &lt;String&gt;] [-Networks] &lt;Array&gt; [-UplinkPorts] &lt;Array&gt; [-fcUplinkSpeed] &lt;String&gt; [[-EnableTrunking] &lt;Boolean&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -450,7 +450,7 @@ Create a Synergy ImageStreamer Uplink Set.
 <p>
 Create a new Uplink Set.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVUplinkSet [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-Networks] &lt;Array&gt; [-NativeEthNetwork] &lt;Object&gt; [-UplinkPorts] &lt;Array&gt; [-EthMode] &lt;String&gt; [-LacpTimer] &lt;String&gt; [-PrimaryPort] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVUplinkSet [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-Networks] &lt;Array&gt; [-UplinkPorts] &lt;Array&gt; [-fcUplinkSpeed] &lt;String&gt; [[-EnableTrunking] &lt;bool&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

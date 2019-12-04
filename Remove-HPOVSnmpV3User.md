@@ -10,7 +10,7 @@
 <p>
 Remove SNMPv3 user from appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVSnmpV3User [-InputObject] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -98,7 +98,7 @@ Remove the specific SNMPv3 user account on the appliance.
 <p>
 Remove SNMPv3 user from appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVSnmpV3User [-InputObject] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -188,7 +188,7 @@ Remove the specific SNMPv3 user account on the appliance.
 <p>
 Remove SNMPv3 user from appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVSnmpV3User [-InputObject] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

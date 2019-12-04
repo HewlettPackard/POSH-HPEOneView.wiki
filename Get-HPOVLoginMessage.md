@@ -10,7 +10,7 @@
 <p>
 Get appliancce Login Message.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLoginMessage [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -92,7 +92,7 @@ Get the Login Message from all connected appliances.
 <p>
 Get appliancce Login Message.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLoginMessage [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -176,7 +176,7 @@ Get the Login Message from all connected appliances.
 <p>
 Get appliancce Login Message.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLoginMessage [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

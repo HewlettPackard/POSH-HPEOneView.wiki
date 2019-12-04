@@ -8,17 +8,19 @@
 
 ## Get-HPOVEulaStatus
 <p>
-Retrieve EULA status.
+Get the appliance end user license agreement (EULA) status.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVEulaStatus [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Determine if the EULA for the specified appliance needs to be accepted.  This is typically called during First Time Setup of the appliance.
+The appliance has a EULA (End-User License agreement) that you must accept before using the appliance for the first time. 
 
-This Cmdlet supports an unauthenticated request.  If attempting to get the EULA status of an appliance not yet configured, provide the IP Address or FQDN of the appliance.  A temporary ApplianceConnection will be created then removed in the ${Global:ConnectedSessions} tracker.
+This Cmdlet supports an unauthenticated request. If attempting to get the EULA status of an appliance not yet configured, provide the IP Address or FQDN of the appliance. A temporary ApplianceConnection will be created then removed in the ${Global:ConnectedSessions} tracker.
+
+Minimum required privileges: None
 
 
 ### Parameters
@@ -34,7 +36,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -68,7 +70,7 @@ Get-HPOVEulaStatus -Appliance $Connection
 Appliance              Accepted
 ---------              --------
 myappliance.domain.com    False</pre>
-COnnecto to an appliance, then get the EULA status from myappliance.domain.com
+Connect to an appliance, then get the EULA status from myappliance.domain.com
 
 
 
@@ -87,7 +89,7 @@ COnnecto to an appliance, then get the EULA status from myappliance.domain.com
 <p>
 Retrieve EULA status.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVEulaStatus [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -164,7 +166,7 @@ COnnecto to an appliance, then get the EULA status from myappliance.domain.com
 <p>
 Retrieve EULA status.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVEulaStatus [-Appliance] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

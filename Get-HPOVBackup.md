@@ -10,9 +10,9 @@
 <p>
 List appliance backups.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Get-HPOVBackup [[-Before] &lt;DateTime&gt;] [[-After] &lt;DateTime&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVBackup [[-Before] &lt;DateTime&gt;] [[-After] &lt;DateTime&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
@@ -20,7 +20,9 @@ HPE OneView provides the ability to save your configuration settings and managem
 
 The backup process involves creating a backup file and then downloading that file so that you can store it to a safe and secure (off-appliance) location for future use. You can schedule automatic backup operations and designate a remote location for the backup file.
 
-Use this cmdlet to return any existing backups that have not been downloaded or offloaded on the appliance.
+Use this Cmdlet to return any existing backups that have not been downloaded or offloaded on the appliance.
+
+Minimum required privileges: Read only
 
 
 ### Parameters
@@ -35,7 +37,7 @@ Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property 
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Before &lt;DateTime&gt;<p>
 Specify the DateTime object of when to locate backups created before.
@@ -48,7 +50,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -74,7 +76,7 @@ This command will return any appliance backs present on the appliance.
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 Get-HPOVBackup -Before [datetime]"2017/01/01"</pre>
-This command will return applinace backups that were created before 2017/01/01.
+This command will return appliance backups that were created before 2017/01/01.
 
 
 
@@ -94,7 +96,7 @@ This command will return applinace backups that were created before 2017/01/01.
 <p>
 List appliance backups.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVBackup [[-Before] &lt;DateTime&gt;] [[-After] &lt;DateTime&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -180,7 +182,7 @@ This command will return applinace backups that were created before 2017/01/01.
 <p>
 List appliance backups.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVBackup [[-Before] &lt;DateTime&gt;] [[-After] &lt;DateTime&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 

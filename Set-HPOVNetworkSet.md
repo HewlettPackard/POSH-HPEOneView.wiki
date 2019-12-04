@@ -10,7 +10,7 @@
 <p>
 Modify an existing network set.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVNetworkSet [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Networks] &lt;Object[]&gt;] [[-AddNetwork] &lt;Object[]&gt;] [[-RemoveNetwork] &lt;Object&gt;] [[-UntaggedNetwork] &lt;Object&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -140,7 +140,7 @@ Remove the specified networks from the existing network set.
 <p>
 Modify an existing network set.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVNetworkSet [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Networks] &lt;Object[]&gt;] [[-AddNetwork] &lt;Object[]&gt;] [[-RemoveNetwork] &lt;Object&gt;] [[-UntaggedNetwork] &lt;Object&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -274,7 +274,7 @@ Remove the specified networks from the existing network set.
 <p>
 Modify an existing network set.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVNetworkSet [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Networks] &lt;Object&gt; [[-AddNetwork] &lt;Object[]&gt;] [[-RemoveNetwork] &lt;Object&gt;] [-UntaggedNetwork] &lt;Object&gt; [-TypicalBandwidth] &lt;Int32&gt; [-MaximumBandwidth] &lt;Int32&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

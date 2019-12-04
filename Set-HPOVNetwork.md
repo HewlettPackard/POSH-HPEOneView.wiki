@@ -10,14 +10,14 @@
 <p>
 Modify an existing network.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-Smartlink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-IPv4Subnet] &lt;Object&gt;] [[-IPv6Subnet] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Modify a network and it"s attributes information.  Use this cmdlet to change the Network Name, Purpose, Enable or Disable Smartlink, Enable or Disable Private Network, and adjust the allocated bandwidth.
+Modify a network and it"s attributes information.  Use this Cmdlet to change the Network Name, Purpose, Enable or Disable Smartlink, Enable or Disable Private Network, and adjust the allocated bandwidth.
 
 
 ### Parameters
@@ -184,7 +184,7 @@ Get all Ethernet networks, and add a Suffix to their names.
 <p>
 Modify an existing network.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-Smartlink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-IPv4Subnet] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -358,7 +358,7 @@ Get all Ethernet networks, and add a Suffix to their names.
 <p>
 Modify an existing network.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-Purpose] &lt;String&gt;] [[-Smartlink] &lt;Boolean&gt;] [[-PrivateNetwork] &lt;Boolean&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-IPv4Subnet] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVNetwork [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Prefix] &lt;String&gt;] [[-Suffix] &lt;String&gt;] [[-TypicalBandwidth] &lt;Int32&gt;] [[-MaximumBandwidth] &lt;Int32&gt;] [[-LinkStabilityTime] &lt;Int32&gt;] [[-AutoLoginRedistribution] &lt;Boolean&gt;] [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

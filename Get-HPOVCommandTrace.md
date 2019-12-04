@@ -10,9 +10,9 @@
 <p>
 Start an HPOV Library Verbose Trace.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Get-HPOVCommandTrace [-ScriptBlock] &lt;ScriptBlock&gt; [-Location] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVCommandTrace [-ScriptBlock] &lt;ScriptBlock&gt; [[-Location] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
@@ -32,7 +32,7 @@ Specify the directory where the output file will be created.  A file with the fo
 
 Default Value: (PWD).Path
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(pwd).path</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(pwd).path</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ScriptBlock &lt;ScriptBlock&gt;<p>
 The command within a ScriptBlock to execute.  The Cmdlet will add the -Verbose switch end of the command.
@@ -64,9 +64,9 @@ FileInfo object where the "{Date}_HPOV_transcript.log" file is generated.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVCommandTrace C:	emp
+Get-HPOVCommandTrace C:\temp
 </pre>
-Start a new library trace, which will create a file in the `C:	emp` directory.
+Start a new library trace, which will create a file in the `C:\temp` directory.
 
 
 
@@ -84,7 +84,7 @@ Start a new library trace, which will create a file in the `C:	emp` directory.
 <p>
 Start an HPOV Library Verbose Trace.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVCommandTrace [-ScriptBlock] &lt;ScriptBlock&gt; [-Location] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -158,7 +158,7 @@ Start a new library trace, which will create a file in the `C:	emp` directory.
 <p>
 Start an HPOV Library Verbose Trace.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVCommandTrace [-ScriptBlock] &lt;ScriptBlock&gt; [-Location] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 

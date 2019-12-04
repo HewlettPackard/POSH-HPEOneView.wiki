@@ -10,7 +10,7 @@
 <p>
 Refresh an existing external baseline repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVExternalRepository [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVExternalRepository [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -112,7 +112,7 @@ Refresh an existing external repository.
 <p>
 Refresh an existing external baseline repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVExternalRepository [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVExternalRepository [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -216,7 +216,7 @@ Refresh an existing external repository.
 <p>
 Refresh an existing external baseline repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVExternalRepository [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVExternalRepository [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>

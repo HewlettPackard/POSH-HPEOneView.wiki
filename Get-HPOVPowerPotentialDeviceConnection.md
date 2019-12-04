@@ -10,7 +10,7 @@
 <p>
 Retrieve Power Device (mPDU/Rack PDU) Potentail Connections
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVPowerPotentialDeviceConnection [-PowerDevice] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -84,7 +84,7 @@ Return the potential power device connections for the "iPDU_A" power delivery de
 <p>
 Retrieve Power Device (mPDU/Rack PDU) Potentail Connections
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVPowerPotentialDeviceConnection [-PowerDevice] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -161,7 +161,7 @@ Return the potential power device connections for the "iPDU_A" power delivery de
 <p>
 Retrieve Power Device (mPDU/Rack PDU) Potentail Connections
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVPowerPotentialDeviceConnection [-PowerDevice] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

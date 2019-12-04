@@ -10,7 +10,7 @@
 <p>
 Power reset Enclosure component.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVEnclosureActiveFLM [-Enclosure] &lt;Object&gt; [-BayID] &lt;Int32&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -52,7 +52,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -109,7 +109,7 @@ Display a brief list of the enclosures managed or monitored by the appliance.
 <p>
 Power reset Enclosure component.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVEnclosureActiveFLM [-Enclosure] &lt;Object&gt; [-BayID] &lt;Int32&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -208,7 +208,7 @@ Display a brief list of the enclosures managed or monitored by the appliance.
 <p>
 Power reset Enclosure component.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVEnclosureActiveFLM [-Enclosure] &lt;Object&gt; [-BayID] &lt;Int32&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

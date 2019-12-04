@@ -10,19 +10,21 @@
 <p>
 Get configured hypervisor managers.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVClusterManager [[-Name] &lt;String&gt;] [[-Version] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-You can register a hypervisor manager with HPE OneView by providing hostname and credentials in the Hypervisor Managers user interface. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences using the edit operation. You can override these values in a hypervisor cluster profile. 
+A hypervisor is software deployed on a server node that creates and runs virtual machines. Hypervisors are clustered to ensure high availability, to optimize resource utilization, and to be fault tolerant. A hypervisor cluster profile enables you to deploy and manage a cluster of hypervisors running on servers managed by HPE OneView and orchestrates consistent configuration on cluster of server nodes to share the same workload.
 
-A valid hypervisor manager certificate must be added to HPE OneView trust store to be able to successfully communicate with a hypervisor manager.
+A hypervisor cluster profile and the associated server profile template are used to define a consistent configuration from server nodes to hypervisors in the cluster. The server profiles define physical server configurations for server nodes in the cluster, which are derived from hypervisor cluster profile and the associated server profile template. The hypervisor profiles define network and storage configurations for hypervisors in the cluster, which are derived from hypervisor cluster profile. Hypervisor network and storage configurations in the hypervisor cluster profile are defined based on physical server configuration to ensure consistent configuration from server node to hypervisor.
 
-The user must have an infrastructure administrator privilege to register or update the hypervisor manager resource in HPE OneView. You can assign scopes to the hypervisor manager resource in HPE OneView.
+You can register a hypervisor manager with HPE OneView by using Add-HPOVClusterManager. The registered hypervisor manager contains preferences, which are used as default hypervisor or cluster settings during hypervisor cluster profile creation. You can modify the hypervisor manager preferences when adding, or using Set-HPOVClusterManager. You can override these values when creating a hypervisor cluster profile.
 
-Privileges: Infrastructure administrator, Server administrator, Server profile architect, or Server profile administrator.
+This Cmdlet will get the configured hypervisor cluster manager on the appliance.
+
+Minimum required privileges: Read only
 
 
 ### Parameters
@@ -65,7 +67,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -113,7 +115,7 @@ Get all of the configured hypervisor managers that are vSphere 5.5.0.
 <p>
 Get configured hypervisor managers.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVClusterManager [[-Name] &lt;String&gt;] [[-Version] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -218,7 +220,7 @@ Get all of the configured hypervisor managers that are vSphere 5.5.0.
 <p>
 Get configured hypervisor managers.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVClusterManager [[-Name] &lt;String&gt;] [[-Version] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

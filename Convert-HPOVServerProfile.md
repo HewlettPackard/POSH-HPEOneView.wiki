@@ -10,7 +10,7 @@
 <p>
 Migrate Server Profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Convert-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-ServerHardwareType] &lt;Object&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -156,7 +156,7 @@ Transform the specified server profile object to a different enclosure group and
 <p>
 Migrate Server Profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Convert-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-ServerHardwareType] &lt;Object&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -304,7 +304,7 @@ Transform the specified server profile object to a different enclosure group and
 <p>
 Migrate Server Profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Convert-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-ServerHardwareType] &lt;Object&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Update Server Profile from Template
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-Reapply] &lt;SwitchParameter&gt;] [[-Baseline] &lt;SwitchParameter&gt;] [[-AdapterAndBoot] &lt;SwitchParameter&gt;] [[-Connections] &lt;SwitchParameter&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-SANStorage] &lt;SwitchParameter&gt;] [[-BIOS] &lt;SwitchParameter&gt;] [[-OSDeployment] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -178,7 +178,7 @@ Get all Server Profile resources and perform the Update from Server Profile Temp
 <p>
 Update Server Profile from Template
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-Reapply] &lt;SwitchParameter&gt;] [[-Baseline] &lt;SwitchParameter&gt;] [[-AdapterAndBoot] &lt;SwitchParameter&gt;] [[-Connections] &lt;SwitchParameter&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-SANStorage] &lt;SwitchParameter&gt;] [[-BIOS] &lt;SwitchParameter&gt;] [[-OSDeployment] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -349,7 +349,7 @@ Get all Server Profile resources and perform the Update from Server Profile Temp
 <p>
 Update Server Profile from Template
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-Reapply] &lt;SwitchParameter&gt;] [[-Baseline] &lt;SwitchParameter&gt;] [[-AdapterAndBoot] &lt;SwitchParameter&gt;] [[-Connections] &lt;SwitchParameter&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-SANStorage] &lt;SwitchParameter&gt;] [[-BIOS] &lt;SwitchParameter&gt;] [[-OSDeployment] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

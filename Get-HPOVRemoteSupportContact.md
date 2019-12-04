@@ -10,7 +10,7 @@
 <p>
 Retrieve configured Remote Support contacts.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportContact [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -39,7 +39,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -86,7 +86,7 @@ List all contacts with the name Bob, using the * wildcard character.
 <p>
 Retrieve configured Remote Support contacts.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportContact [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -164,7 +164,7 @@ List all contacts with the name Bob, using the * wildcard character.
 <p>
 Retrieve configured Remote Support contacts.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportContact [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

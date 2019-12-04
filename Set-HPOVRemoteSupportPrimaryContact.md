@@ -9,7 +9,7 @@
 <p>
 Set HPE OneView Remote Support default primary contact.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupportPrimaryContact [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -64,7 +64,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor
+Asynchronous task resource to monitor
 
 
 
@@ -92,7 +92,7 @@ Set a new HPE OneView Remote Support primary contact on the appliance.
 <p>
 Set HPE OneView Remote Support default primary contact.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupportPrimaryContact [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,13 +10,13 @@
 <p>
 Stop an HPE OneView appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Stop-HPOVAppliance [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will allow the administrator to stop/shutdown the appliance.  Shutdown of the appliance will cause all users to be disconnected and all ongoing tasks to be interrupted.
+This Cmdlet will allow the administrator to stop/shutdown the appliance.  Shutdown of the appliance will cause all users to be disconnected and all ongoing tasks to be interrupted.
 
 Only the Infrastructure (Full) Administrator may restart the appliance.
 
@@ -150,7 +150,7 @@ Shutdown all connected appliances, disable confirmation.
 <p>
 Stop an HPE OneView appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Stop-HPOVAppliance [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -292,7 +292,7 @@ Shutdown all connected appliances, disable confirmation.
 <p>
 Stop an HPE OneView appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Stop-HPOVAppliance [-ApplianceConnection] &lt;Array&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

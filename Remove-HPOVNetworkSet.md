@@ -10,7 +10,7 @@
 <p>
 Remove a network set.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVNetworkSet [-NetworkSet] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -34,7 +34,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -NetworkSet &lt;Object&gt;<p>
-The network set object(s), name(s) or uri(s) to be deleted.  If providing a URI, you must specify an Applinace Connection.
+The network set object(s), name(s) or uri(s) to be deleted.  If providing a URI, you must specify an Appliance Connection.
 
 <table><tbody><tr><td>Aliases</td><td>uri, name</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -105,7 +105,7 @@ Search for all network sets and remove them from appliance.
 <p>
 Remove a network set.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVNetworkSet [-NetworkSet] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -203,7 +203,7 @@ Search for all network sets and remove them from appliance.
 <p>
 Remove a network set.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVNetworkSet [-NetworkSet] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

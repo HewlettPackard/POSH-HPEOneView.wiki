@@ -10,7 +10,7 @@
 <p>
 Remove State Change Message Bus certificate from appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVScmbCertificate [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVScmbCertificate [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -45,7 +45,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -85,7 +85,7 @@ Remove the SCMB (rabbitmq_readonly) certificate key pair from an appliance.
 <p>
 Remove State Change Message Bus certificate from appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVScmbCertificate [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVScmbCertificate [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -162,7 +162,7 @@ Remove the SCMB (rabbitmq_readonly) certificate key pair from an appliance.
 <p>
 Remove State Change Message Bus certificate from appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVScmbCertificate [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVScmbCertificate [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>

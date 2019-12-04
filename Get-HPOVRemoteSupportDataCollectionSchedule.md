@@ -10,7 +10,7 @@
 <p>
 Retrieve Remote Support Schedule settings on an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportDataCollectionSchedule [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVRemoteSupportDataCollectionSchedule [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -43,7 +43,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -83,7 +83,7 @@ Get the Remote Support data collection schedules.
 <p>
 Retrieve Remote Support Schedule settings on an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportDataCollectionSchedule [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVRemoteSupportDataCollectionSchedule [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -158,7 +158,7 @@ Get the Remote Support data collection schedules.
 <p>
 Retrieve Remote Support Schedule settings on an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportDataCollectionSchedule [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVRemoteSupportDataCollectionSchedule [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

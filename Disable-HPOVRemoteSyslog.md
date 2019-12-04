@@ -10,13 +10,15 @@
 <p>
 Disable remote syslog.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVRemoteSyslog [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 The remoteSyslog API provides the ability to configure remote logging on devices managed by OneView.  This Cmdlet handles disabling the remote syslog configuration.  Only a single destination can be set.  When configured, the HPE OneView appliance will deploy the SysLog settings to managed resources automatically.
+
+Minimum required privileges: Infrastructure administrator, Server administrator
 
 
 ### Parameters
@@ -93,7 +95,7 @@ Disable remote syslog configuration on the specific connected appliance.
 <p>
 Disable remote syslog.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVRemoteSyslog [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -178,7 +180,7 @@ Disable remote syslog configuration on the specific connected appliance.
 <p>
 Disable remote syslog.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVRemoteSyslog [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

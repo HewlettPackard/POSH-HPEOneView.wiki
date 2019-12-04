@@ -10,7 +10,7 @@
 <p>
 Add supported resource(s) to a Scope.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVResourceToScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -42,7 +42,7 @@ This Cmdlet will add supported resources to a specified Scope.  All the resource
 
 NOTE: Resources in other categories are considered to be included in all scopes, and they cannot be removed.
 
-Minimum required privileges: Infrastructure administrator
+Minimum required privileges: Infrastructure administrator, scope administrator, scope operator
 
 
 ### Parameters
@@ -87,7 +87,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource that updates the Scope and associated resources.
+Asynchronous task resource that updates the Scope and associated resources.
 
 
 
@@ -117,7 +117,7 @@ Add the resources collected to the MyScope scope.
 <p>
 Add supported resource to Scope.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVResourceToScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -214,7 +214,7 @@ Add the resources collected to the MyScope scope.
 <p>
 Add supported resource to Scope.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVResourceToScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

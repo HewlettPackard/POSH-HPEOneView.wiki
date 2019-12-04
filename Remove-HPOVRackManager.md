@@ -10,7 +10,7 @@
 <p>
 Remove rack manager from appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -97,7 +97,7 @@ Remove the provided rack manager resource from the appliance.
 <p>
 Remove rack manager from appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -186,7 +186,7 @@ Remove the provided rack manager resource from the appliance.
 <p>
 Remove rack manager from appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-Force] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

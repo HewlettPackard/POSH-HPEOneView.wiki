@@ -10,7 +10,7 @@
 <p>
 Retrieve Logical Enclosure resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLogicalEnclosure [-Name] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -59,7 +59,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -115,7 +115,7 @@ Return all found Logical Enclosure resources on MyAppliance.domain.com appliance
 <p>
 Retrieve Logical Enclosure resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLogicalEnclosure [-Name] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -222,7 +222,7 @@ Return all found Logical Enclosure resources on MyAppliance.domain.com appliance
 <p>
 Retrieve Logical Enclosure resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLogicalEnclosure [-Name] &lt;String&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 

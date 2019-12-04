@@ -10,13 +10,13 @@
 <p>
 Update current user account password.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVUserPassword [-Current] &lt;String&gt; [-New] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet provides the ability to update the current user account password.  Only HPE OneView appliance local account passwords will be changed.  This cmdlet does not assist with modifying or updating an LDAP or Active Directory user account"s password.
+This Cmdlet provides the ability to update the current user account password.  Only HPE OneView appliance local account passwords will be changed.  This Cmdlet does not assist with modifying or updating an LDAP or Active Directory user account"s password.
 
 
 ### Parameters
@@ -30,12 +30,12 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Current &lt;String&gt;<p>
-The current password of the user account. If omitted, the cmdlet will prompt for the users password as a secure string.
+The current password of the user account. If omitted, the Cmdlet will prompt for the users password as a secure string.
 
 <table><tbody><tr><td>Aliases</td><td>CurrentPassword</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -New &lt;String&gt;<p>
-The new password to be set for the user account. If omitted, the cmdlet will prompt for the users password as a secure string.
+The new password to be set for the user account. If omitted, the Cmdlet will prompt for the users password as a secure string.
 
 <table><tbody><tr><td>Aliases</td><td>NewPassword</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -74,7 +74,7 @@ Update your HPE OneView account password to the new value on all connected appli
 <p>
 Update current user account password.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVUserPassword [-Current] &lt;String&gt; [-New] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -143,7 +143,7 @@ Update your HPE OneView account password to the new value on all connected appli
 <p>
 Update current user account password.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVUserPassword [-Current] &lt;String&gt; [-New] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

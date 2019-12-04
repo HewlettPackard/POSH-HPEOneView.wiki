@@ -10,7 +10,7 @@
 <p>
 Retrieve Server Profile resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt; [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfile [[-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -18,7 +18,7 @@ Retrieve Server Profile resource(s).
 
 ### Description
 <p>
-This cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
+This Cmdlet will obtain a collection of Server Profile resources, or a specific Server Profile the specified name. It returns all aspects of the Server Profile.
     
 This will also provide the ability to export Server Profile objects to their own JSON encoded file.  All appliance unique properties (minus the Server Hardware Type, Enclosure Group, and Connection Network assignment) are removed.  Connection layout, assigned addresses, networks, bandwidth, BIOS, Boot Order, Firmware settings will all be retained.  Assigned Address types will change from Virtual to UserDefined in order to retain their assignment.
 
@@ -88,7 +88,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -207,7 +207,7 @@ Save Profile1 Server Profile object to its own backup file in C:\profiles.
 <p>
 Retrieve Server Profile resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt; [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfile [[-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -407,7 +407,7 @@ Save Profile1 Server Profile object to its own backup file in C:\profiles.
 <p>
 Retrieve Server Profile resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerProfile [-Name] &lt;String&gt; [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Unassigned] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfile [[-export] &lt;SwitchParameter&gt;] [-location] &lt;String&gt; [-Name] &lt;String&gt; [[-Unassigned] &lt;SwitchParameter&gt;] [[-InputObject] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

@@ -10,7 +10,7 @@
 <p>
 Remove an enclosure group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVEnclosureGroup [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -57,7 +57,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**System.Collections.ArrayList**_
 
- Collection of Enclousre Resource Objects
+ Collection of Enclosure Resource Objects
 
  _**HPOneView.EnclosureGroup [System.Management.Automation.PSCustomObject]**_
 
@@ -115,7 +115,7 @@ Search for all enclosure groups and remove them from appliance.
 <p>
 Remove an enclosure group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVEnclosureGroup [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -224,7 +224,7 @@ Search for all enclosure groups and remove them from appliance.
 <p>
 Remove an enclosure group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVEnclosureGroup [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

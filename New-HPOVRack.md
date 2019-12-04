@@ -10,7 +10,7 @@
 <p>
 Create a new facilities Rack.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVRack [-Name] &lt;String&gt; [[-ThermalLimit] &lt;Int&gt;] [[-SerialNumber] &lt;String&gt;] [[-PartNumber] &lt;String&gt;] [[-Model] &lt;&gt;] [[-Depth] &lt;Int&gt;] [[-Height] &lt;Int&gt;] [[-UHeight] &lt;Int&gt;] [[-Width] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -95,7 +95,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -155,7 +155,7 @@ Create new "Rack-230" rack resource.
 <p>
 Create a new facilities Rack.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVRack [-Name] &lt;String&gt; [[-ThermalLimit] &lt;Int&gt;] [[-SerialNumber] &lt;String&gt;] [[-PartNumber] &lt;String&gt;] [[-Model] &lt;&gt;] [[-Depth] &lt;Int&gt;] [[-Height] &lt;Int&gt;] [[-UHeight] &lt;Int&gt;] [[-Width] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -302,7 +302,7 @@ Create new "Rack-230" rack resource.
 <p>
 Create a new facilities Rack.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVRack [-Name] &lt;String&gt; [[-ThermalLimit] &lt;Int&gt;] [[-SerialNumber] &lt;String&gt;] [[-PartNumber] &lt;String&gt;] [[-Model] &lt;&gt;] [[-Depth] &lt;Int&gt;] [[-Height] &lt;Int&gt;] [[-UHeight] &lt;Int&gt;] [[-Width] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

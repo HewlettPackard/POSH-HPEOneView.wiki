@@ -10,7 +10,7 @@
 <p>
 Delete alerts.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVAlert [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -98,7 +98,7 @@ Remove all cleared alerts on the appliance.
 <p>
 Delete alerts.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVAlert [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -188,7 +188,7 @@ Remove all cleared alerts on the appliance.
 <p>
 Delete alerts.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVAlert [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,15 +10,17 @@
 <p>
 Get appliance configured HTTP proxy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceProxy [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-The setting an appliance proxy allows you to set the HTTP/HTTPS proxy, port number for client connections, and whether authentication requires a username and a password.
+The setting an appliance proxy allows you to set the HTTP/HTTPS proxy, port number for client connections, and whether authentication requires a username and a password.  The appliance HTTP or HTTPS proxy configuration is used for HPE OneView Remote Support, and HPE OneView Remote Technician.
 
-Required permissions: Infrastructure administrator
+This Cmdlet will return the configured appliance HTTP/HTTPS proxy configuration.
+
+Required permissions: Read only
 
 
 ### Parameters
@@ -36,7 +38,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -77,7 +79,7 @@ Get the appliance configured HTTP/HTTPS proxy configuration.
 <p>
 Get appliance configured HTTP proxy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceProxy [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -146,7 +148,7 @@ Get the appliance configured HTTP/HTTPS proxy configuration.
 <p>
 Get appliance configured HTTP proxy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceProxy [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

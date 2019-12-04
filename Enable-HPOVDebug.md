@@ -10,13 +10,13 @@
 <p>
 Enable specific appliance-level component debug logging.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-FOR HP SUPPORT USE ONLY.  This cmdlet will enable appliance level component debug logging for during issue triage.  Do not use this cmdlet unless otherwise instructed by HP Support.
+FOR HP SUPPORT USE ONLY.  This Cmdlet will enable appliance level component debug logging for during issue triage.  Do not use this Cmdlet unless otherwise instructed by HP Support.
 
 
 ### Parameters
@@ -26,7 +26,7 @@ Specify one HPOneView.Appliance.Connection object or Name property value.
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Level &lt;String&gt;<p>
 The verbose level to enable.  Allowed values are:
@@ -88,7 +88,7 @@ _**System.Management.Automation.PSCustomObject**_
 <p>
 Enable specific appliance-level component debug logging.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -168,7 +168,7 @@ _**System.Management.Automation.PSCustomObject**_
 <p>
 Enable specific appliance-level component debug logging.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-Level] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

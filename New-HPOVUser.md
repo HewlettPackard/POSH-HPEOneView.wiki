@@ -10,7 +10,7 @@
 <p>
 Create a new user account.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -84,7 +84,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None. You cannot pipe objects to this cmdlet.**_
+_**None. You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -129,7 +129,7 @@ Create the Sally user account, and assigning to the Server Administrator and Net
 <p>
 Create a new user account.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -251,7 +251,7 @@ Create the Sally user account, and assigning to the Server Administrator and Net
 <p>
 Create a new user account.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

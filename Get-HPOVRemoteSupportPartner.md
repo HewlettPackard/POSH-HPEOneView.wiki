@@ -10,7 +10,7 @@
 <p>
 Retrieve defined Support and Reseller partners.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportPartner [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -39,7 +39,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -80,7 +80,7 @@ Get all configured report support partners.
 <p>
 Retrieve defined Support and Reseller partners.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportPartner [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -152,7 +152,7 @@ Get all configured report support partners.
 <p>
 Retrieve defined Support and Reseller partners.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportPartner [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

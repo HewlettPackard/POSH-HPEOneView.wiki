@@ -10,13 +10,13 @@
 <p>
 Test appliance Email Alerting configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt; [[-Subject] &lt;String&gt;] [-Body] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will generate a test email message. 
+This Cmdlet will generate a test email message. 
 
 
 ### Parameters
@@ -49,7 +49,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None. You cannot pipe objects to this cmdlet.**_
+_**None. You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -81,6 +81,7 @@ Generate a test email message to multiple recipients with a custom subject.
 
 ### Related Links
 
+* [Add-HPOVSmtpAlertEmailFilter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
 
 
 ***
@@ -93,7 +94,7 @@ Generate a test email message to multiple recipients with a custom subject.
 <p>
 Test appliance Email Alerting configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt; [[-Subject] &lt;String&gt;] [-Body] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -178,7 +179,7 @@ Generate a test email message to multiple recipients with a custom subject.
 <p>
 Test appliance Email Alerting configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt; [[-Subject] &lt;String&gt;] [-Body] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

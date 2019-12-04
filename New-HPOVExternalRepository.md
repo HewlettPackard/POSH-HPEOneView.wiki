@@ -10,7 +10,7 @@
 <p>
 Create a new external baseline repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVExternalRepository [-Name] &lt;String&gt; [-Hostname] &lt;String&gt; [-Directory] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;SecureString&gt;] [[-Http] &lt;SwitchParameter&gt;] [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVExternalRepository [-Name] &lt;String&gt; [-Hostname] &lt;String&gt; [-Directory] &lt;String&gt; [-Credential] &lt;String&gt; [[-Http] &lt;SwitchParameter&gt;] [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -150,7 +150,7 @@ Configure an external repository using anonymous authentication, and HTTP protoc
 <p>
 Create a new external baseline repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVExternalRepository [-Name] &lt;String&gt; [-Hostname] &lt;String&gt; [-Directory] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;SecureString&gt;] [[-Http] &lt;SwitchParameter&gt;] [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVExternalRepository [-Name] &lt;String&gt; [-Hostname] &lt;String&gt; [-Directory] &lt;String&gt; [-Credential] &lt;String&gt; [[-Http] &lt;SwitchParameter&gt;] [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -292,7 +292,7 @@ Configure an external repository using anonymous authentication, and HTTP protoc
 <p>
 Create a new external baseline repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVExternalRepository [-Name] &lt;String&gt; [-Hostname] &lt;String&gt; [-Directory] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;SecureString&gt;] [[-Http] &lt;SwitchParameter&gt;] [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVExternalRepository [-Name] &lt;String&gt; [-Hostname] &lt;String&gt; [-Directory] &lt;String&gt; [-Credential] &lt;String&gt; [[-Http] &lt;SwitchParameter&gt;] [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>

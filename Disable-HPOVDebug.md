@@ -10,13 +10,13 @@
 <p>
 Disable specific appliance-level component debug logging.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-FOR HP SUPPORT USE ONLY.  This cmdlet will disable appliance level component debug logging for during issue triage, by setting the Level to INFO.  Do not use this cmdlet unless otherwise instructed by HP Support.
+FOR HP SUPPORT USE ONLY.  This Cmdlet will disable appliance level component debug logging for during issue triage, by setting the Level to INFO.  Do not use this Cmdlet unless otherwise instructed by HP Support.
 
 
 ### Parameters
@@ -76,7 +76,7 @@ _**System.Management.Automation.PSCustomObject**_
 <p>
 Disable specific appliance-level component debug logging.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -144,7 +144,7 @@ _**System.Management.Automation.PSCustomObject**_
 <p>
 Disable specific appliance-level component debug logging.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVDebug [-Scope] &lt;String&gt; [-LoggerName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

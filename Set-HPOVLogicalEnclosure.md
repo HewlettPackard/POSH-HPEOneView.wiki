@@ -10,7 +10,7 @@
 <p>
 Modify a configured Logical Enclosure resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-ConfigurationScript] &lt;String[]&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-PowerMode] &lt;String&gt;] [[-AmbientTemperatureSetting] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -100,7 +100,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor
+Asynchronous task resource to monitor
 
 
 
@@ -138,7 +138,7 @@ Change the Logical Enclosure ambient temperature setting.
 <p>
 Modify a configured Logical Enclosure resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-ConfigurationScript] &lt;String[]&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-PowerMode] &lt;String&gt;] [[-AmbientTemperatureSetting] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -268,7 +268,7 @@ Change the Logical Enclosure ambient temperature setting.
 <p>
 Modify a configured Logical Enclosure resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-ConfigurationScript] &lt;String[]&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-PowerMode] &lt;String&gt;] [[-AmbientTemperatureSetting] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>

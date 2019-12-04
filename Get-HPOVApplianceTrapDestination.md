@@ -10,15 +10,17 @@
 <p>
 Get configured appliance SNMP trap destinations.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Get-HPOVApplianceTrapDestination [[-Destination] &lt;String&gt;] [[-Type] &lt;Array&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVApplianceTrapDestination [[-Destination] &lt;String&gt;] [[-Type] &lt;String[]&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Use this Cmdlet to retrieve configured SNMPv1 and/or SNMPv3 trap destinations.
+HPE OneView can be used as a proxy to forward device traps from servers, enclosures, and Synergy compute modules to other SNMP-enabled applications on the network. HPE OneView can forward traps, as SNMPv3 or SNMPv1 traps, to configured destinations. Additionally, HPE OneView will also send alerts received from a Synergy Frame Link Module (FLM) as SNMPv1 or SNMPv3 traps to the configured destinations.
 
-Required permissions: Infrastructure administrator
+Use this Cmdlet to retrieve configured SNMPv1 and/or SNMPv3 appliance trap destinations, configured by an Infrastructure Administrator.
+
+Minimum required privileges: Read only
 
 
 ### Parameters
@@ -35,7 +37,7 @@ Filter trap destinations by the destination value.  Supports wildcard.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Type &lt;Array&gt;<p>
+ -Type &lt;String[]&gt;<p>
 Filter based on SNMP version.  Supported values:
 
 	* SNMPv1
@@ -50,7 +52,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -77,7 +79,13 @@ Appliance SNMPv3 trap destination, including type, SNMPv3 user and target.
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-HPOVApplianceTrapDestination
 </pre>
-Default example
+Get trap destinations from the appliance.
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+Get-HPOVApplianceTrapDestination -Destination 172.17.8.8
+</pre>
+Get the specific appliance trap destination.
 
 
 
@@ -97,7 +105,7 @@ Default example
 <p>
 Get configured appliance SNMP trap destinations.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceTrapDestination [[-Destination] &lt;String&gt;] [[-Type] &lt;Array&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -186,7 +194,7 @@ Default example
 <p>
 Get configured appliance SNMP trap destinations.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceTrapDestination [[-Destination] &lt;String&gt;] [[-Type] &lt;Array&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

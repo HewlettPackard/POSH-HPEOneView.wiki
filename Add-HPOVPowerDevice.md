@@ -10,13 +10,15 @@
 <p>
 Import a power device.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVPowerDevice [-Hostname] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;] [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 Import a power device (iPDU) to be managed by an HPE OneView appliance.
+
+Minimum required privileges: Infrastructure administrator or Server administrator.
 
 
 ### Parameters
@@ -54,7 +56,7 @@ Hostname of the iPDU, either IP Address or FQDN.
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Password &lt;String&gt;<p>
-Warning: This parameter is being deprecated. Please transition to the -Credential parameter.
+Warning: This parameter is deprecated. Please transition to the -Credential parameter.
 
 Account password of the iPDU specified.
 
@@ -66,7 +68,7 @@ If the iPDU SSL certificate is not trusted, use this Cmdlet to add the certifica
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Username &lt;String&gt;<p>
-Warning: This parameter is being deprecated. Please transition to the -Credential parameter.
+Warning: This parameter is deprecated. Please transition to the -Credential parameter.
 
 Administrator account of the target iPDU.
 
@@ -83,7 +85,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -102,7 +104,7 @@ Async Task resource to monitor progress.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Add-HPOVPowerDevice ipdu24.example.com admin password
+Add-HPOVPowerDevice -Hostname ipdu24.example.com -Credential (Get-Credential)
 </pre>
 Add the iPDU to the appliance.
 
@@ -126,7 +128,7 @@ Add the iPDU to the appliance.
 <p>
 Import a power device.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVPowerDevice [-Hostname] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;] [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -244,7 +246,7 @@ Add the iPDU to the appliance.
 <p>
 Import a power device.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVPowerDevice [-Hostname] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;String&gt;] [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -9,13 +9,13 @@
 <p>
 Reset HPE Synergy Virtual Connect NetOp account password.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Reset-HPOVInterconnectNetOpPassword [-InputObject] &lt;Object&gt; [-Password] &lt;System.Security.SecureString&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-*** THIS CMDLET SHOULD NOT BE EXECUTED WITHOUT GUIDANCE FROM HPE CUSTOMER SUPPORT CENTER ***
+*** THIS Cmdlet SHOULD NOT BE EXECUTED WITHOUT GUIDANCE FROM HPE CUSTOMER SUPPORT CENTER ***
 
 This Cmdlet will reset the HPE Synergy Virtual Connect NetOp account password to the specified value.
 
@@ -93,7 +93,7 @@ Set the NetOp password to the new value, for the specific Logical Interconnect.
 <p>
 Reset HPE Synergy Virtual Connect NetOp account password.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Reset-HPOVInterconnectNetOpPassword [-InputObject] &lt;Object&gt; [-Password] &lt;System.Security.SecureString&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -9,14 +9,14 @@
 <p>
 Modify remote Syslog audit log forwarding.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceAuditLogForwarding [[-Enable] &lt;SwitchParameter&gt;] [-ComputerName] &lt;string[]&gt; [[-Port] &lt;int&gt;] [[-RemoveComputerName] &lt;string[]&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceAuditLogForwarding [-Disable] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-HPE OneView can forward the internal audit log entries to a remote syslog server, in standard Syslog format.  This cmdlet will chnage the current status, remote Syslog destination and port to be configured on the appliance.
+HPE OneView can forward the internal audit log entries to a remote syslog server, in standard Syslog format.  This Cmdlet will chnage the current status, remote Syslog destination and port to be configured on the appliance.
 
 Required permissions: Infrastructure administrator
 
@@ -61,7 +61,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -120,7 +120,7 @@ Disable remote Syslog audit log forwarding configuration.
 <p>
 Modify remote Syslog audit log forwarding.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceAuditLogForwarding [[-Enable] &lt;SwitchParameter&gt;] [-ComputerName] &lt;string[]&gt; [[-Port] &lt;int&gt;] [[-RemoveComputerName] &lt;string[]&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceAuditLogForwarding [-Disable] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

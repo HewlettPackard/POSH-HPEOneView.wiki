@@ -10,7 +10,7 @@
 <p>
 Accept the EULA and set support access for the specified appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVEulaStatus [-Appliance] &lt;Object&gt; [-SupportAccess] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -22,7 +22,7 @@ Accept the EULA and set support access for the specified appliance.
 ### Parameters
 
 -Appliance &lt;Object&gt;<p>
-The FQDN or IP Address of an HPE OneView appliance or HPOneView.Applinace.Connection must be provided.
+The FQDN or IP Address of an HPE OneView appliance or HPOneView.Appliance.Connection must be provided.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -37,7 +37,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -77,7 +77,7 @@ Connects to a specific appliance, accepting the EULA and enable Support Access.
 <p>
 Accept the EULA and set support access for the specified appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVEulaStatus [-Appliance] &lt;Object&gt; [-SupportAccess] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -144,7 +144,7 @@ Connects to a specific appliance, accepting the EULA and enable Support Access.
 <p>
 Accept the EULA and set support access for the specified appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVEulaStatus [-Appliance] &lt;Object&gt; [-SupportAccess] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 

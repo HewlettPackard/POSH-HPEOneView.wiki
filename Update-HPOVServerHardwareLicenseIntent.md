@@ -10,7 +10,7 @@
 <p>
 Change the license intent of a server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVServerHardwareLicenseIntent [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -97,7 +97,7 @@ Get server resources with "OneViewNoIlo" license, and attempt upgrading the lice
 <p>
 Change the license intent of a server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVServerHardwareLicenseIntent [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -186,7 +186,7 @@ Get server resources with "OneViewNoIlo" license, and attempt upgrading the lice
 <p>
 Change the license intent of a server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVServerHardwareLicenseIntent [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

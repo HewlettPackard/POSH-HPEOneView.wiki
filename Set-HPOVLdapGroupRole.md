@@ -10,7 +10,7 @@
 <p>
 Assign or change roles for LDAP Groups.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVLdapGroupRole [-InputObject] &lt;Object&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVLdapGroupRole [-InputObject] &lt;Object&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -134,7 +134,7 @@ Change the Scope permissions for the specified authentication directory group by
 <p>
 Assign or change roles for LDAP Groups.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVLdapGroupRole [-InputObject] &lt;Object&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVLdapGroupRole [-InputObject] &lt;Object&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -267,7 +267,7 @@ Change the Scope permissions for the specified authentication directory group by
 <p>
 Assign or change roles for LDAP Groups.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVLdapGroupRole [-InputObject] &lt;Object&gt; [-Roles] &lt;Array&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVLdapGroupRole [-InputObject] &lt;Object&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Credential] &lt;PSCredential&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

@@ -10,7 +10,7 @@
 <p>
 Default content
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVClusterProfile [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;SwitchParameter&gt; [-Confirm] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -87,7 +87,7 @@ Default example
 <p>
 Default content
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVClusterProfile [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;SwitchParameter&gt; [-Confirm] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -166,7 +166,7 @@ Default example
 <p>
 Default content
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVClusterProfile [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;SwitchParameter&gt; [-Confirm] &lt;SwitchParameter&gt; [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Retrieve Server Profile Connections
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerProfileConnectionList [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -39,7 +39,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -82,7 +82,7 @@ List Server Profile connections for Test.
 <p>
 Retrieve Server Profile Connections
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerProfileConnectionList [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -156,7 +156,7 @@ List Server Profile connections for Test.
 <p>
 Retrieve Server Profile Connections
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerProfileConnectionList [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

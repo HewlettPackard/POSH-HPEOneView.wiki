@@ -10,7 +10,7 @@
 <p>
 Remove Scope from appliance
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -92,7 +92,7 @@ Remove the specified scope.
 <p>
 Remove Scope from appliance
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -176,7 +176,7 @@ Remove the specified scope.
 <p>
 Remove Scope from appliance
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

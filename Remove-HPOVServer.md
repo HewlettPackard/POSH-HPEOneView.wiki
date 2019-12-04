@@ -10,7 +10,7 @@
 <p>
 Remove a rackmount server from the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVServer [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -161,7 +161,7 @@ Search for all rackmount servers and remove them from appliance.
 <p>
 Remove a rackmount server from the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVServer [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -314,7 +314,7 @@ Search for all rackmount servers and remove them from appliance.
 <p>
 Remove a rackmount server from the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVServer [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

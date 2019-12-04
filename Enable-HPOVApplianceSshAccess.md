@@ -10,7 +10,7 @@
 <p>
 Enable appliance SSH access.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVApplianceSshAccess [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -43,7 +43,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -55,7 +55,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor
+Asynchronous task resource to monitor
 
 
 
@@ -84,7 +84,7 @@ Enable appliance SSH access.
 <p>
 Enable appliance SSH access.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVApplianceSshAccess [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -160,7 +160,7 @@ Enable appliance SSH access.
 <p>
 Enable appliance SSH access.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVApplianceSshAccess [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

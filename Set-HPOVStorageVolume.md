@@ -10,13 +10,13 @@
 <p>
 Modify an existing Storage Volume resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVStorageVolume [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Description] &lt;String&gt;] [-Capacity] &lt;Int64&gt; [[-SnapShotStoragePool] &lt;Object&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-PermitAdaptiveOptimization] &lt;Boolean&gt;] [[-Shared] &lt;Boolean&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will help modify an existing Storage Volume resource.  Only the Volume Name, Description, Capcity, volume shared state and permenance can be modified.
+This Cmdlet will help modify an existing Storage Volume resource.  Only the Volume Name, Description, Capcity, volume shared state and permenance can be modified.
 
 
 ### Parameters
@@ -141,7 +141,7 @@ Update "ProdVol1" volume size to 160GB.
 <p>
 Modify an existing Storage Volume resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVStorageVolume [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Description] &lt;String&gt;] [-Capacity] &lt;Int64&gt; [[-SnapShotStoragePool] &lt;Object&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-PermitAdaptiveOptimization] &lt;Boolean&gt;] [[-Shared] &lt;Boolean&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -278,7 +278,7 @@ Update "ProdVol1" volume size to 160GB.
 <p>
 Modify an existing Storage Volume resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVStorageVolume [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-Description] &lt;String&gt;] [-Capacity] &lt;Int64&gt; [[-SnapShotStoragePool] &lt;Object&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-PermitAdaptiveOptimization] &lt;Boolean&gt;] [[-Shared] &lt;Boolean&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

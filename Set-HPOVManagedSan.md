@@ -10,7 +10,7 @@
 <p>
 Enable or Disable Automated SAN Zoning.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVManagedSan [-InputObject] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [-ZoningPolicy] &lt;String&gt; [[-EnableAliasing] &lt;SwitchParameter&gt;] [[-InitiatorNameFormat] &lt;String&gt;] [[-TargetGroupNameFormat] &lt;String&gt;] [[-TargetNameFormat] &lt;String&gt;] [[-ZoneNameFormat] &lt;String&gt;] [[-UpdateZoneNames] &lt;Boolean&gt;] [[-UpdateInitiatorAliases] &lt;Boolean&gt;] [[-UpdateTargetAliases] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVManagedSan [-InputObject] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [-ZoningPolicy] &lt;String&gt; [[-DisableAliasing] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -18,7 +18,7 @@ Enable or Disable Automated SAN Zoning.
 
 ### Description
 <p>
-This cmdlet is used to Enable or Disable a Managed SAN resource on the appliance.  Disabling a Managed SAN will prevent the appliance from configuring FC Zones.
+This Cmdlet is used to Enable or Disable a Managed SAN resource on the appliance.  Disabling a Managed SAN will prevent the appliance from configuring FC Zones.
 
 
 ### Parameters
@@ -181,7 +181,7 @@ Enable Automated SAN Zoning for all managed SAN Fabrics
 <p>
 Enable or Disable Automated SAN Zoning.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVManagedSan [-InputObject] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [-ZoningPolicy] &lt;String&gt; [[-EnableAliasing] &lt;SwitchParameter&gt;] [[-InitiatorNameFormat] &lt;String&gt;] [[-TargetGroupNameFormat] &lt;String&gt;] [[-TargetNameFormat] &lt;String&gt;] [[-ZoneNameFormat] &lt;String&gt;] [[-UpdateZoneNames] &lt;Boolean&gt;] [[-UpdateInitiatorAliases] &lt;Boolean&gt;] [[-UpdateTargetAliases] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVManagedSan [-InputObject] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [-ZoningPolicy] &lt;String&gt; [[-DisableAliasing] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -356,7 +356,7 @@ Enable Automated SAN Zoning for all managed SAN Fabrics
 <p>
 Enable or Disable Automated SAN Zoning.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVManagedSan [-InputObject] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [-ZoningPolicy] &lt;String&gt; [[-EnableAliasing] &lt;SwitchParameter&gt;] [[-InitiatorNameFormat] &lt;String&gt;] [[-TargetGroupNameFormat] &lt;String&gt;] [[-TargetNameFormat] &lt;String&gt;] [[-ZoneNameFormat] &lt;String&gt;] [[-UpdateZoneNames] &lt;Boolean&gt;] [[-UpdateInitiatorAliases] &lt;Boolean&gt;] [[-UpdateTargetAliases] &lt;Boolean&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVManagedSan [-InputObject] &lt;Object&gt; [[-EnableAutomatedZoning] &lt;SwitchParameter&gt;] [-ZoningPolicy] &lt;String&gt; [[-DisableAliasing] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

@@ -10,7 +10,7 @@
 <p>
 Disable port monitoring for a logical interconnect.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -89,7 +89,7 @@ Disable port monitoring for the specified logical interconnect resource.
 <p>
 Disable port monitoring for a logical interconnect.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -170,7 +170,7 @@ Disable port monitoring for the specified logical interconnect resource.
 <p>
 Disable port monitoring for a logical interconnect.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVLogicalInterconnectPortMonitoring [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

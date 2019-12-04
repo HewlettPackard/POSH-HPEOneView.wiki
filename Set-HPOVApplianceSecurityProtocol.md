@@ -10,7 +10,7 @@
 <p>
 Change the appliance current security protocols. 
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceSecurityProtocol [-EnableTlsVersion] &lt;String[]&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -61,7 +61,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -100,7 +100,7 @@ Set the appliance to only enable TLSv1.2. After confirmation prompt, appliance w
 <p>
 Change the appliance current security protocols. 
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceSecurityProtocol [-EnableTlsVersion] &lt;String[]&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -192,7 +192,7 @@ Set the appliance to only enable TLSv1.2. After confirmation prompt, appliance w
 <p>
 Change the appliance current security protocols. 
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceSecurityProtocol [-EnableTlsVersion] &lt;String[]&gt; [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

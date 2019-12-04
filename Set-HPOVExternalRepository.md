@@ -10,7 +10,7 @@
 <p>
 Modify an existing external baseline repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;SecureString&gt;] [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Credential] &lt;String&gt; [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -151,7 +151,7 @@ Modify an existing repository with new Base64 SSL public certificate.
 <p>
 Modify an existing external baseline repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;SecureString&gt;] [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Credential] &lt;String&gt; [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -294,7 +294,7 @@ Modify an existing repository with new Base64 SSL public certificate.
 <p>
 Modify an existing external baseline repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Username] &lt;String&gt;] [[-Password] &lt;SecureString&gt;] [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVExternalRepository [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Credential] &lt;String&gt; [[-Certificate] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>

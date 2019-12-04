@@ -10,7 +10,7 @@
 <p>
 Stop HPOV Library Verbose Trace.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Stop-HPOVLibraryTrace [&lt;CommonParameters&gt;]</code></pre>
 
@@ -67,7 +67,7 @@ Transcript stopped, output file is C:\Users\Administrator\1604251128_HPOV_transc
 <p>
 Stop HPOV Library Verbose Trace.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Stop-HPOVLibraryTrace [&lt;CommonParameters&gt;]</code></pre>
 
@@ -124,7 +124,7 @@ Transcript stopped, output file is C:\Users\Administrator\1604251128_HPOV_transc
 <p>
 Stop HPOV Library Verbose Trace.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Stop-HPOVLibraryTrace [&lt;CommonParameters&gt;]</code></pre>
 

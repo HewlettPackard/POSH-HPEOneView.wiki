@@ -10,7 +10,7 @@
 <p>
 Retrieve Storage Volume Snapshot resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageVolumeSnapShot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -103,7 +103,7 @@ Get available storage volume snapshots from a specific Storage Volume.
 <p>
 Retrieve Storage Volume Snapshot resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageVolumeSnapShot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -198,7 +198,7 @@ Get available storage volume snapshots from a specific Storage Volume.
 <p>
 Retrieve Storage Volume Snapshot resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageVolumeSnapShot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

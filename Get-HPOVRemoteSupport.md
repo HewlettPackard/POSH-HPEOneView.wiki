@@ -10,7 +10,7 @@
 <p>
 Retrieve appliance Remote Support configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupport [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -46,7 +46,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -106,7 +106,7 @@ Returns the existing Remote Support configuration of the appliance.
 <p>
 Retrieve appliance Remote Support configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupport [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -204,7 +204,7 @@ Returns the existing Remote Support configuration of the appliance.
 <p>
 Retrieve appliance Remote Support configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupport [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 

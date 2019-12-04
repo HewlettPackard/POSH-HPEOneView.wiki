@@ -10,7 +10,7 @@
 <p>
 Associate resource with new or existing Label.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVResourceToLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -19,6 +19,8 @@ Associate resource with new or existing Label.
 Labels identify resources so you can organize them into groups. For example, you might want to identify the servers that are used primarily by the Finance team, or identify the storage systems assigned to the Asia/Pacific division.
 
 This Cmdlet will allow you to add resources to a new label.  If the Label does not exist, a new one will be created.
+
+Minimum Privileges: Edit privileges for the resource
 
 
 ### Parameters
@@ -74,6 +76,7 @@ Collect various resources for Finance, creating a new label called "Finance".
 
 ### Related Links
 
+* [Get-HPOVLabel](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLabel)
 
 
 ***
@@ -86,7 +89,7 @@ Collect various resources for Finance, creating a new label called "Finance".
 <p>
 Associate resource with new or existing Label.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVResourceToLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -164,7 +167,7 @@ Collect various resources for Finance, creating a new label called "Finance".
 <p>
 Associate resource with new or existing Label.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVResourceToLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

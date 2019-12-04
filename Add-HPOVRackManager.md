@@ -8,15 +8,15 @@
 
 ## Add-HPOVRackManager
 <p>
-Add support Rack Manager (HPE Superdome Flex) resource
+Add supported Rack Manager (HPE Superdome Flex) resource.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Add-HPOVRackManager [-ComputerName] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVRackManager [-ComputerName] &lt;String&gt; [-Credential] &lt;PSCredential&gt; [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-A rack manager platform is a multinode system. The nodes are housed within a rack or across racks, and are centrally managed by a management controller. The Rack Managers screen enables you to manage and visualize the physical location of rack manager platforms within a rack.
+A rack manager platform is a multi-node system. The nodes are housed within a rack or across racks, and are centrally managed by a management controller. The Rack Managers screen enables you to manage and visualize the physical location of rack manager platforms within a rack.
  A rack manager platform consists of the following:
  	* One or more chassis - The chassis are individual nodes that are used to build logical components such as systems or partitions. Each chassis is a physical container for system components like the compute, storage, or network nodes.
  	 In an HPE Superdome Flex Server, the chassis are 5U nodes that represent the compute nodes with CPU, memory, I/O, power supplies, and fans.
@@ -50,10 +50,10 @@ The IP/Address of the supported rack manager
  -Credential &lt;PSCredential&gt;<p>
 Use this parameter if you want to provide a PSCredential object instead.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Force &lt;SwitchParameter&gt;<p>
-Force add the resource.
+Force add the resource.  Use if you need to override the claim of a resource, and force the connected appliance to add.  Do know if the resource was claimed or added to a different appliance, it will no longer be able to monitor and/or manage the resource.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -68,7 +68,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -109,7 +109,7 @@ Add the specified rack manager.
 <p>
 Add support Rack Manager (HPE Superdome Flex) resource
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVRackManager [-ComputerName] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -210,7 +210,7 @@ Add the specified rack manager.
 <p>
 Add support Rack Manager (HPE Superdome Flex) resource
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVRackManager [-ComputerName] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

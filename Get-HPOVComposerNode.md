@@ -10,13 +10,17 @@
 <p>
 Retrieve Synergy Composer node information.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVComposerNode [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Obtain a collection of Synergy Composer node resources.  This includes status, state, model, firmware version, and role.
+The Composer is an appliance that runs HPE OneView and manages the group of Synergy frames cabled together. You select the initial, active Composer during hardware setup by connecting the Synergy monitor port to a frame link module in the same bay number as the Composer you want to configure. A second Composer is automatically selected to create a high-availability (HA) cluster for managing the Synergy frame in a standby role. If the active Composer fails, the standby Composer automatically becomes the active Composer.
+
+This Cmdlet will report the installed and configured Synergy Composer nodes. This includes status, state, model, firmware version, and role.
+
+Minimum required privileges: Read only
 
 
 ### Parameters
@@ -34,7 +38,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -46,13 +50,7 @@ _**HPOneView.ComposerNode [System.Management.Automation.PSCustomObject]**_
 
  
 
-Single Synergy Compose node.
-
- _**System.Collections.ArrayList &lt;HPOneView.ComposerNode&gt;**_
-
- 
-
-Multiple Synergy Compose nodes.
+Synergy Compose node.
 
 
 
@@ -60,6 +58,7 @@ Multiple Synergy Compose nodes.
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-HPOVComposerNode
+
 Appliance                              Name                       State Status Model            Version         Role
 ---------                              ----                       ----- ------ -----            -------         ----
 zpo-s18r18s3-ov.vse.rdlabs.hpecorp.net CN75160607 appliance bay 1 OK    OK     Synergy Composer 3.00.00-0251673 Active
@@ -72,6 +71,8 @@ Return all Synergy Composer nodes
 
 ### Related Links
 
+* [Get-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
+* [Reset-HPOVEnclosureDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Reset-HPOVEnclosureDevice)
 
 
 ***
@@ -84,7 +85,7 @@ Return all Synergy Composer nodes
 <p>
 Retrieve Synergy Composer node information.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVComposerNode [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -160,7 +161,7 @@ Return all Synergy Composer nodes
 <p>
 Retrieve Synergy Composer node information.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVComposerNode [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

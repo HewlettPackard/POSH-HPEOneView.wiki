@@ -10,13 +10,15 @@
 <p>
 Add remote HPE Synergy Frame to Composer.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVRemoteFrame [-Hostname] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-HPE Synergy Frames are automatically discovered after the initital Hardware Setup task has been completed.  Remote frames outside of the HPE Synergy management ring must be added manually.  Use this Cmdlet to specify the IPv6 Link Local address of the remote frame to add.
+HPE Synergy Frames are automatically discovered after the initial Hardware Setup task has been completed.  Remote frames outside of the HPE Synergy management ring must be added manually.  Use this Cmdlet to specify the IPv6 Link Local address of the remote frame to add.
+
+Minimum required privileges: Infrastructure administrator or Server administrator.
 
 
 ### Parameters
@@ -34,7 +36,7 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Hostname &lt;String&gt;<p>
-The name of the Label associated with the resource.
+The IPv6 Link Local address of the remote frame.  This can be viewed from the Frame Link Module (FLM) console using a crash cart.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -44,7 +46,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -70,6 +72,7 @@ Add the specified remote HPE Synergy Frame.
 
 ### Related Links
 
+* [Get-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
 
 
 ***
@@ -82,7 +85,7 @@ Add the specified remote HPE Synergy Frame.
 <p>
 Add remote HPE Synergy Frame to Composer.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVRemoteFrame [-Hostname] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -156,7 +159,7 @@ Add the specified remote HPE Synergy Frame.
 <p>
 Add remote HPE Synergy Frame to Composer.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVRemoteFrame [-Hostname] &lt;String&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

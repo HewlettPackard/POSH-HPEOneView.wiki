@@ -10,7 +10,7 @@
 <p>
 Create a new appliance SNMP trap destiation.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-CommunityString] &lt;String&gt; [[-Port] &lt;int&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-Port] &lt;int&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -69,7 +69,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -123,7 +123,7 @@ Define a new SNMPv3 user, and associate it with the new SNMPv3 trap destination 
 <p>
 Create a new appliance SNMP trap destiation.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-CommunityString] &lt;String&gt; [[-Port] &lt;int&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-Port] &lt;int&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -238,7 +238,7 @@ Define a new SNMPv3 user, and associate it with the new SNMPv3 trap destination 
 <p>
 Create a new appliance SNMP trap destiation.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-CommunityString] &lt;String&gt; [[-Port] &lt;int&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVApplianceTrapDestination [-Destination] &lt;String&gt; [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-Port] &lt;int&gt;] [[-Type] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>

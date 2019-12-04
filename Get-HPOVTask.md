@@ -10,7 +10,7 @@
 <p>
 Retrieve Task resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVTask [[-Name] &lt;String&gt;] [[-InputObject] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVTask [[-Name] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -153,7 +153,7 @@ Display the 10 most recent tasks from the specified appliance connection.
 <p>
 Retrieve Task resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVTask [[-Name] &lt;String&gt;] [[-InputObject] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVTask [[-Name] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -300,7 +300,7 @@ Display the 10 most recent tasks from the specified appliance connection.
 <p>
 Retrieve Task resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVTask [[-Name] &lt;String&gt;] [[-InputObject] &lt;Object&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVTask [[-Name] &lt;String&gt;] [[-ResourceCategory] &lt;String&gt;] [[-State] &lt;String&gt;] [[-Count] &lt;Int32&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

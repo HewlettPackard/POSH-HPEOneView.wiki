@@ -10,7 +10,7 @@
 <p>
 Add new hypervisor manager.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVClusterManager [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential&gt; [[-DisplayName] &lt;String&gt;] [[-Port] &lt;int&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -73,7 +73,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -115,7 +115,7 @@ Add hypervisor manager by providing prompted PSCredential.
 <p>
 Add new hypervisor manager.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVClusterManager [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-DisplayName] &lt;String&gt;] [[-Port] &lt;int&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -222,7 +222,7 @@ Add hypervisor manager by providing prompted PSCredential.
 <p>
 Add new hypervisor manager.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVClusterManager [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-DisplayName] &lt;String&gt;] [[-Port] &lt;int&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,14 +10,14 @@
 <p>
 Configure appliance SMTP Reporting settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVSmtpConfig [[-SenderEmailAddress] &lt;String&gt;] [[-Server] &lt;String&gt;] [-Port] &lt;Int32&gt; [[-ConnectionSecurity] &lt;&gt;] [-Password] &lt;String&gt; [[-AlertEmailEnabled] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVSmtpConfig [-AlertEmailDisabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet configures the SMTP settings for the appliance.  SMTP settings include deining the Sender EMAIL Address, SMTP relay server address, SMTP relay server TCP port, optional password, and if SMTP alerting is enabled or disabled.
+This Cmdlet configures the SMTP settings for the appliance.  SMTP settings include deining the Sender EMAIL Address, SMTP relay server address, SMTP relay server TCP port, optional password, and if SMTP alerting is enabled or disabled.
 
 Currently, HPE OneView does not support Secure SMTP, even though the TCP Port can be modified.  Using the SmtpPort parameter is to specify an alternate TCP Port than the default TCP/25.
 
@@ -81,7 +81,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None. You cannot pipe objects to this cmdlet.**_
+_**None. You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -133,7 +133,7 @@ Set the appliance"s SMTP Sender Email Address to "hpov-alerts@contoso.com", enab
 <p>
 Configure appliance SMTP Reporting settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVSmtpConfig [[-SenderEmailAddress] &lt;String&gt;] [[-Server] &lt;String&gt;] [-Port] &lt;Int32&gt; [[-ConnectionSecurity] &lt;&gt;] [-Password] &lt;String&gt; [[-AlertEmailEnabled] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVSmtpConfig [-AlertEmailDisabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -260,7 +260,7 @@ Set the appliance"s SMTP Sender Email Address to "hpov-alerts@contoso.com", enab
 <p>
 Configure appliance SMTP Reporting settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVSmtpConfig [[-SenderEmailAddress] &lt;String&gt;] [[-Server] &lt;String&gt;] [-Port] &lt;Int32&gt; [[-ConnectionSecurity] &lt;&gt;] [-Password] &lt;String&gt; [[-AlertEmailEnabled] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVSmtpConfig [-AlertEmailDisabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

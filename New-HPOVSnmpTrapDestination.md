@@ -10,7 +10,7 @@
 <p>
 Create SNMP Trap Destination Object
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVSnmpTrapDestination [-Destination] &lt;String&gt; [-Community] &lt;String&gt; [[-Port] &lt;Int&gt;] [-SnmpFormat] &lt;String&gt; [-TrapSeverities] &lt;Array&gt; [-VCMTrapCategories] &lt;Array&gt; [-EnetTrapCategories] &lt;Array&gt; [-FCTrapCategories] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSnmpTrapDestination [-Destination] &lt;String&gt; [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-Port] &lt;Int&gt;] [-SnmpFormat] &lt;String&gt; [[-NotificationType] &lt;String&gt;] [-EngineID] &lt;String&gt; [-TrapSeverities] &lt;Array&gt; [-VCMTrapCategories] &lt;Array&gt; [-EnetTrapCategories] &lt;Array&gt; [-FCTrapCategories] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -154,7 +154,7 @@ Create a new SNMP Configuration object, with the specified Trap Destinations, an
 <p>
 Create SNMP Trap Destination Object
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVSnmpTrapDestination [-Destination] &lt;String&gt; [-Community] &lt;String&gt; [[-Port] &lt;Int&gt;] [-SnmpFormat] &lt;String&gt; [-TrapSeverities] &lt;Array&gt; [-VCMTrapCategories] &lt;Array&gt; [-EnetTrapCategories] &lt;Array&gt; [-FCTrapCategories] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSnmpTrapDestination [-Destination] &lt;String&gt; [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-Port] &lt;Int&gt;] [-SnmpFormat] &lt;String&gt; [[-NotificationType] &lt;String&gt;] [-EngineID] &lt;String&gt; [-TrapSeverities] &lt;Array&gt; [-VCMTrapCategories] &lt;Array&gt; [-EnetTrapCategories] &lt;Array&gt; [-FCTrapCategories] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -298,7 +298,7 @@ Create a new SNMP Configuration object, with the specified Trap Destinations, an
 <p>
 Create SNMP Trap Destination Object
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVSnmpTrapDestination [-Destination] &lt;String&gt; [-Community] &lt;String&gt; [[-Port] &lt;Int&gt;] [-SnmpFormat] &lt;String&gt; [-TrapSeverities] &lt;Array&gt; [-VCMTrapCategories] &lt;Array&gt; [-EnetTrapCategories] &lt;Array&gt; [-FCTrapCategories] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSnmpTrapDestination [-Destination] &lt;String&gt; [-SnmpV3User] &lt;HPOneView.Appliance.SnmpV3User&gt; [[-Port] &lt;Int&gt;] [-SnmpFormat] &lt;String&gt; [[-NotificationType] &lt;String&gt;] [-EngineID] &lt;String&gt; [-TrapSeverities] &lt;Array&gt; [-VCMTrapCategories] &lt;Array&gt; [-EnetTrapCategories] &lt;Array&gt; [-FCTrapCategories] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>

@@ -10,17 +10,19 @@
 <p>
 Get appliance two-factor configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceTwoFactorAuthentication [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Enabling two-factor authentication allows you to use smart cards ï¿½ for example, Common Access Cards (CAC), or Personal Identity Verification (PIV) cards ï¿½ to authenticate within HPE OneView. The client certificate embedded in the smart card is presented to HPE OneView by the library. The client certificate must be signed by a root or intermediate Certificate Authority (CA) that has been previously imported into the HPE OneView appliance. The appliance authenticates the client certificate to validate that the user name specified in the certificate is that of a valid user recognized by the directory server configuration in HPE OneView.
+Enabling two-factor authentication allows you to use smart cards - for example, Common Access Cards (CAC), or Personal Identity Verification (PIV) cards - to authenticate within HPE OneView. The client certificate embedded in the smart card is presented to HPE OneView by the library. The client certificate must be signed by a root or intermediate Certificate Authority (CA) that has been previously imported into the HPE OneView appliance. The appliance authenticates the client certificate to validate that the user name specified in the certificate is that of a valid user recognized by the directory server configuration in HPE OneView.
 
 When two-factor authentication is enabled, HPE OneView uses a Microsoft Active Directory service account set up and owned by the user to access an Active Directory entry for the user, rather than using an account associated with the user name received during first time login.
 
-Use this Cmdlet to get two factor authentication state of the connected appliance.  Infrastructure administrator role is required.
+Use this Cmdlet to get two factor authentication state of the connected appliance. Infrastructure administrator role is required.
+
+Minimum required permissions: Read only
 
 
 ### Parameters
@@ -38,7 +40,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -79,7 +81,7 @@ Get the appliance two-factor authentication configuration.
 <p>
 Get appliance two-factor configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceTwoFactorAuthentication [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -150,7 +152,7 @@ Get the appliance two-factor authentication configuration.
 <p>
 Get appliance two-factor configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceTwoFactorAuthentication [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

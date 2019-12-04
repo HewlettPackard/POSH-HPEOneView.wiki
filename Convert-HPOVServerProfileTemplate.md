@@ -10,22 +10,20 @@
 <p>
 Migrate Server Profile Template.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Convert-HPOVServerProfileTemplate [-InputObject] &lt;Object&gt; [[-ServerHardwareType] &lt;Object&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Use this Cmdlet to change the Server Hardware Type and/or Enclosure Group set within the Server Profile Template.  Changing to a different server hardware type may change the capabilities available to the server profile. Changing the enclosure group may change the connections which are available for the profile.
+Use this Cmdlet to change the Server Hardware Type and/or Enclosure Group set within the Server Profile Template. Changing to a different server hardware type may change the capabilities available to the server profile. Changing the enclosure group may change the connections which are available for the profile template.
 
-	* The server hardware field will be set to "unassigned", requiring re-seletion of server hardware.
-	* It may also cause incompatibilities with the current configuration.
-	* All deployed connections will have their port assignment set to "Auto".
-	* Any incompatibilities will be flagged when the server profile is committed.
-	* If the new server hardware type does not support the local storage configuration, some storage may be lost.
-	* If the enclosure group is changed, mezzanine storage for HPE Synergy is lost and the disk drives are released.
-	* To prevent data loss, cancel this operation and backup data before applying the profile.
-	* Any change in the server hardware type will lead to the associated volume loss.
+    * It may also cause incompatibilities with the current configuration.
+    * All defined connections will have their port assignment set to "Auto".
+    * Any incompatibilities will be flagged when the server profile template is committed.
+    * If the new server hardware type does not support the local storage configuration, some storage may not be configurable.
+    * If the enclosure group is changed, mezzanine storage for HPE Synergy is lost and the disk drives are released.
+    * Any change in the server hardware type will lead to the associated volume loss.
 
 Required Permissions: Infrastructure administrator or Server administrator.
 
@@ -139,7 +137,7 @@ Transform the specified server profile template object to a different enclosure 
 <p>
 Migrate Server Profile Template.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Convert-HPOVServerProfileTemplate [-InputObject] &lt;Object&gt; [[-ServerHardwareType] &lt;Object&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -270,7 +268,7 @@ Transform the specified server profile template object to a different enclosure 
 <p>
 Migrate Server Profile Template.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Convert-HPOVServerProfileTemplate [-InputObject] &lt;Object&gt; [[-ServerHardwareType] &lt;Object&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

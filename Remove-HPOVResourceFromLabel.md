@@ -10,7 +10,7 @@
 <p>
 Remove association of resource with existing Label.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVResourceFromLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVResourceFromLabel [-InputObject] &lt;Object&gt; [-RemoveAllLabelsFromResource] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -105,7 +105,7 @@ Remove all label associations from network resources.
 <p>
 Remove association of resource with existing Label.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVResourceFromLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVResourceFromLabel [-InputObject] &lt;Object&gt; [-RemoveAllLabelsFromResource] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -202,7 +202,7 @@ Remove all label associations from network resources.
 <p>
 Remove association of resource with existing Label.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVResourceFromLabel [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVResourceFromLabel [-InputObject] &lt;Object&gt; [-RemoveAllLabelsFromResource] &lt;SwitchParameter&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>

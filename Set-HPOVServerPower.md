@@ -10,7 +10,7 @@
 <p>
 [DEPRECATED] Set the power state of a server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVServerPower [-Server] &lt;Object&gt; [-State] &lt;String&gt; [-powerControl] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -90,7 +90,7 @@ None
 <p>
 [DEPRECATED] Set the power state of a server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVServerPower [-Server] &lt;Object&gt; [-State] &lt;String&gt; [-powerControl] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -173,7 +173,7 @@ None
 <p>
 [DEPRECATED] Set the power state of a server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVServerPower [-Server] &lt;Object&gt; [-State] &lt;String&gt; [-powerControl] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

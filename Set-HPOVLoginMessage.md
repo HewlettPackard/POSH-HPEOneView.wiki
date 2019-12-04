@@ -10,7 +10,7 @@
 <p>
 Set appliancce Login Message.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVLoginMessage [-Message] &lt;String&gt; [-Acknowledgment] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVLoginMessage [-Acknowledgment] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -103,7 +103,7 @@ Set the Login Message from the specified appliance connection.
 <p>
 Set appliancce Login Message.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVLoginMessage [-Message] &lt;String&gt; [-Acknowledgment] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVLoginMessage [-Acknowledgment] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -198,7 +198,7 @@ Set the Login Message from the specified appliance connection.
 <p>
 Set appliancce Login Message.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVLoginMessage [-Message] &lt;String&gt; [-Acknowledgment] &lt;Boolean&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

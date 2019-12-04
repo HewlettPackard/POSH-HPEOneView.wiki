@@ -10,13 +10,13 @@
 <p>
 Enable Microsoft DSC Support
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVMSDSC [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Using this cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 1 (True).  By enabling support, the module will overload Write-Host, and instead issue Write-Verbose commands.
+Using this Cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 1 (True).  By enabling support, the module will overload Write-Host, and instead issue Write-Verbose commands.
 
 Use Disable-HPOVMsDSC to disable support.
 
@@ -29,7 +29,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None. You cannot pipe objects to this cmdlet.**_
+_**None. You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -69,7 +69,7 @@ Configures Registry value to overload Write-Host, which then uses Write-Verbose.
 <p>
 Enable Microsoft DSC Support
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVMSDSC [&lt;CommonParameters&gt;]</code></pre>
 
@@ -128,7 +128,7 @@ Configures Registry value to overload Write-Host, which then uses Write-Verbose.
 <p>
 Enable Microsoft DSC Support
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVMSDSC [&lt;CommonParameters&gt;]</code></pre>
 

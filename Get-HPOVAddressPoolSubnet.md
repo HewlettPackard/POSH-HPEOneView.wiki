@@ -8,15 +8,24 @@
 
 ## Get-HPOVAddressPoolSubnet
 <p>
-Retrieve Address Subnet Pool information.
+Retrieve address pool subnet information.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Get-HPOVAddressPoolSubnet [-NetworkId] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAddressPoolSubnet [[-NetworkId] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Using this Cmdlet will display the configured IPv4 Subnet Address Pool(s) configured on an HPE OneView appliance.
+An ID pool is a collection of one or more ranges that you can be randomly generate or specify to provide large address spaces. By default, one virtual ID pool each of contiguous MAC addresses, WWNs, and serial numbers are created automatically when you initialize the appliance. The pools are composed of address and ID ranges. You can individually enable or disable a range, or delete any unused ranges. ID pool ranges do not conflict with physical IDs, provided the virtual ranges you create exclude the physical ID ranges.
+
+IPv4 or IPv6 address pools can be used in a variety of application.  Create an IPv4 or IPv6 subnet with one or more IPv4 or IPv6 address ranges you define. To assign static IP addresses to device bays, associate these IP ranges with an enclosure group, in which case IP addresses are assigned to the iLOs of server hardware populating these bays. IP ranges are also associated with interconnect bays, in which case IP addresses are assigned to the interconnect modules. Interconnects and iLOs share the same IP address pool.
+
+Associate an IPv4 or IPv6 subnet with an Ethernet network. If this is an iSCSI network used as a deployment network, Image Streamer appliances can consume an IP address from one of the ranges for management of the appliance.
+
+Use this Cmdlet to retrieve the configured IPv4 or IPv6 address pool subnets.
+
+Required Privileges: Network administrator, Infrastructure administrator
+
 
 
 ### Parameters
@@ -31,7 +40,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
  -NetworkId &lt;String&gt;<p>
 Specify the Network ID of the subnet in order to filter the results.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -51,13 +60,13 @@ _**HPOneView.Appliance.IPAddressSubnet [System.Management.Automation.PSCustomObj
 
  
 
-Single IPv4 Subnet Address Pool Range.
+Single IPv4 Subnet address pool range.
 
  _**System.Collections.ArrayList &lt;HPOneView.Appliance.IPAddressSubnet&gt;**_
 
  
 
-Collection of IPv4 Subnet Address Pool Range(s).
+Collection of IPv4 Subnet address pool range(s).
 
 
 
@@ -65,24 +74,14 @@ Collection of IPv4 Subnet Address Pool Range(s).
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-HPOVAddressPoolSubnet
-Appliance            Network ID   Subnet Mask   Gateway        DNS Server                   Domain Name       Ranges
----------            ----------   -----------   -------        ----------                   -----------       ------
-hpov-tot1.domain.com 172.20.0.0   255.255.0.0   172.20.0.1     {10.250.33.12, 10.250.34.80} domain.com        Prod1
-hpov-tot1.domain.com 192.168.20.0 255.255.255.0 192.168.20.254 {10.250.33.12, 10.250.34.80} vlan20.domain.lab VLAN20Prod
-hpov-tot1.domain.com 192.168.10.0 255.255.255.0 192.168.10.254 {10.250.33.12, 10.250.34.80} domain.lab        VLAN10 Prod
-
 </pre>
-Get the configured IPv4 Address Pools from all appliances.
+Get the configured IPv4 and IPv6 address pools.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 Get-HPOVAddressPoolSubnet -NetworkId 192.168.20.0
-Appliance            Network ID   Subnet Mask   Gateway        DNS Server                   Domain Name       Ranges
----------            ----------   -----------   -------        ----------                   -----------       ------
-hpov-tot1.domain.com 192.168.20.0 255.255.255.0 192.168.20.254 {10.250.33.12, 10.250.34.80} vlan20.domain.lab VLAN20Prod
-
 </pre>
-Get the specified IPv4 Address Pool from all appliances.
+Get the specified IPv4 address pool.
 
 
 
@@ -103,7 +102,7 @@ Get the specified IPv4 Address Pool from all appliances.
 <p>
 Retrieve Address Subnet Pool information.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAddressPoolSubnet [-NetworkId] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -198,7 +197,7 @@ Get the specified IPv4 Address Pool from all appliances.
 <p>
 Retrieve Address Subnet Pool information.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAddressPoolSubnet [-NetworkId] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

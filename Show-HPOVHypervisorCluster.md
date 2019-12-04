@@ -10,7 +10,7 @@
 <p>
 Default content
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVHypervisorCluster [-Name] &lt;string&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -68,7 +68,7 @@ Default example
 <p>
 Default content
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVHypervisorCluster [-Name] &lt;string&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -128,7 +128,7 @@ Default example
 <p>
 Default content
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVHypervisorCluster [-Name] &lt;string&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

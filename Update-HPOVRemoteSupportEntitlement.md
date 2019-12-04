@@ -10,7 +10,7 @@
 <p>
 Refresh Remote Support entitlement for a supported resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVRemoteSupportEntitlement [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -73,10 +73,10 @@ Get the servers with their name matching "Prod" and refresh their Remote Support
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$Enclosure = Get-HPOVEnclousre -Name Enclosure-1A
+$Enclosure = Get-HPOVEnclosure -Name Enclosure-1A
 Update-HPOVRemoteSupportEntitlement -InputObject $Enclusre
 </pre>
-Get the specific enclosure reousrce and refresh Remote Support entitlement.
+Get the specific enclosure resource and refresh Remote Support entitlement.
 
 
 
@@ -95,7 +95,7 @@ Get the specific enclosure reousrce and refresh Remote Support entitlement.
 <p>
 Refresh Remote Support entitlement for a supported resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVRemoteSupportEntitlement [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -182,7 +182,7 @@ Get the specific enclosure reousrce and refresh Remote Support entitlement.
 <p>
 Refresh Remote Support entitlement for a supported resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVRemoteSupportEntitlement [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

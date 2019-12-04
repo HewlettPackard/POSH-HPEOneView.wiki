@@ -10,7 +10,7 @@
 <p>
 Get supported resource Remote Support settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -91,7 +91,7 @@ Return all PROD servers, and return only those where remote support is not enabl
 <p>
 Get supported resource Remote Support settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -174,7 +174,7 @@ Return all PROD servers, and return only those where remote support is not enabl
 <p>
 Get supported resource Remote Support settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

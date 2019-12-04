@@ -10,7 +10,7 @@
 <p>
 Create new Scope.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVScope [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -70,7 +70,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -123,7 +123,7 @@ Create a "MyFinanceScope" with a descrition for all appliance connections.
 <p>
 Create new Scope.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVScope [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -238,7 +238,7 @@ Create a "MyFinanceScope" with a descrition for all appliance connections.
 <p>
 Create new Scope.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVScope [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

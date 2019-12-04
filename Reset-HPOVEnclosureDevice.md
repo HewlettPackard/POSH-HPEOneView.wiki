@@ -10,7 +10,7 @@
 <p>
 Power reset or EFuse HPS Synergy Frame component.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt; [[-Efuse] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt; [[-Reset] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -96,7 +96,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor
+Asynchronous task resource to monitor
 
 
 
@@ -130,7 +130,7 @@ Reset the device in bay 4 by requesting it to reset itself.
 <p>
 Power reset or EFuse HPS Synergy Frame component.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt; [[-Efuse] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt; [[-Reset] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -252,7 +252,7 @@ Reset the device in bay 4 by requesting it to reset itself.
 <p>
 Power reset or EFuse HPS Synergy Frame component.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt; [[-Efuse] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Reset-HPOVEnclosureDevice [-Enclosure] &lt;Object&gt; [-Component] &lt;String&gt; [-DeviceID] &lt;Int32&gt; [[-Reset] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

@@ -10,13 +10,13 @@
 <p>
 Request a cluster node member to exit maintenance mode.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Exit-HPOVClusterNodeMaintenanceMode [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-A cluster in an active state runs a shared workload, like virtual machines within a Hypervisor Cluser. When you place a cluster node into maintenance mode, the workload running on the cluster member is migrated to other available cluster member.  While in maintenance state the server administrator can perform updates on the host software, server hardware, or both, preventing business downtime.
+A cluster in an active state runs a shared workload, like virtual machines within a Hypervisor Cluster. When you place a cluster node into maintenance mode, the workload running on the cluster member is migrated to other available cluster member.  While in maintenance state the server administrator can perform updates on the host software, server hardware, or both, preventing business downtime.
 
 After the maintenance operation on the cluster member completes, you must release it from maintenance mode to resume hosting the shared workload.
 
@@ -70,7 +70,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor.
+Asynchronous task resource to monitor.
 
 
 
@@ -98,7 +98,7 @@ Request to the specific node exit maintenance mode.
 <p>
 Request a cluster node member to exit maintenance mode.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Exit-HPOVClusterNodeMaintenanceMode [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -188,7 +188,7 @@ Request to the specific node exit maintenance mode.
 <p>
 Request a cluster node member to exit maintenance mode.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Exit-HPOVClusterNodeMaintenanceMode [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

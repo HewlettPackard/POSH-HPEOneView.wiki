@@ -10,7 +10,7 @@
 <p>
 Remove an existing LDAP Directory Server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -111,7 +111,7 @@ Remove the specified LDAP Directory server from "MyDirectory".  Will be prompted
 <p>
 Remove an existing LDAP Directory Server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -217,7 +217,7 @@ Remove the specified LDAP Directory server from "MyDirectory".  Will be prompted
 <p>
 Remove an existing LDAP Directory Server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [-Username] &lt;String&gt; [[-Password] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVLdapServer [-InputObject] &lt;Object&gt; [-DirectoryServerName] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>

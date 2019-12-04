@@ -10,7 +10,7 @@
 <p>
 Updates the configuration parameters for the primary network interface on the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceNetworkConfig [-Hostname] &lt;String&gt; [-IPv4Type] &lt;String&gt; [-IPv4Addr] &lt;IPAddress&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;IPAddress&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;IPAddress&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [[-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;] [[-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4NameServers] &lt;Array&gt; [-IPv6NameServers] &lt;Array&gt; [-NtpServers] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceNetworkConfig [-Hostname] &lt;String&gt; [-IPv4Addr] &lt;IPAddress&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;IPAddress&gt; [-ServiceIPv4Node1] &lt;IPAddress&gt; [-ServiceIPv4Node2] &lt;IPAddress&gt; [-IPv4Type] &lt;String&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;IPAddress&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [[-ServiceIPv6Node1] &lt;IPAddress&gt;] [[-ServiceIPv6Node2] &lt;IPAddress&gt;] [[-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;] [[-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4NameServers] &lt;Array&gt; [-IPv6NameServers] &lt;Array&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -141,7 +141,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -187,7 +187,7 @@ This example passes the name of an input file containing JSON formatted properti
 <p>
 Updates the configuration parameters for the primary network interface on the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceNetworkConfig [-Hostname] &lt;String&gt; [-IPv4Type] &lt;String&gt; [-IPv4Addr] &lt;IPAddress&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;IPAddress&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;IPAddress&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [[-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;] [[-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4NameServers] &lt;Array&gt; [-IPv6NameServers] &lt;Array&gt; [-NtpServers] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceNetworkConfig [-Hostname] &lt;String&gt; [-IPv4Addr] &lt;IPAddress&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;IPAddress&gt; [-ServiceIPv4Node1] &lt;IPAddress&gt; [-ServiceIPv4Node2] &lt;IPAddress&gt; [-IPv4Type] &lt;String&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;IPAddress&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [[-ServiceIPv6Node1] &lt;IPAddress&gt;] [[-ServiceIPv6Node2] &lt;IPAddress&gt;] [[-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;] [[-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4NameServers] &lt;Array&gt; [-IPv6NameServers] &lt;Array&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -369,7 +369,7 @@ This example passes the name of an input file containing JSON formatted properti
 <p>
 Updates the configuration parameters for the primary network interface on the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceNetworkConfig [-Hostname] &lt;String&gt; [-IPv4Type] &lt;String&gt; [-IPv4Addr] &lt;IPAddress&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;IPAddress&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;IPAddress&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [[-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;] [[-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4NameServers] &lt;Array&gt; [-IPv6NameServers] &lt;Array&gt; [-NtpServers] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceNetworkConfig [-Hostname] &lt;String&gt; [-IPv4Addr] &lt;IPAddress&gt; [-IPv4Subnet] &lt;String&gt; [-IPv4Gateway] &lt;IPAddress&gt; [-ServiceIPv4Node1] &lt;IPAddress&gt; [-ServiceIPv4Node2] &lt;IPAddress&gt; [-IPv4Type] &lt;String&gt; [-IPv6Type] &lt;String&gt; [-IPv6Addr] &lt;IPAddress&gt; [-IPv6Subnet] &lt;String&gt; [-IPv6Gateway] &lt;String&gt; [[-ServiceIPv6Node1] &lt;IPAddress&gt;] [[-ServiceIPv6Node2] &lt;IPAddress&gt;] [[-OverrideIPv4DhcpDns] &lt;SwitchParameter&gt;] [[-OverrideIPv6DhcpDns] &lt;SwitchParameter&gt;] [-DomainName] &lt;String&gt; [-SearchDomains] &lt;Array&gt; [-IPv4NameServers] &lt;Array&gt; [-IPv6NameServers] &lt;Array&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

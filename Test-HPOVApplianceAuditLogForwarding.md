@@ -9,7 +9,7 @@
 <p>
 Generate test audit log forward message.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Test-HPOVApplianceAuditLogForwarding [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -35,7 +35,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None. You cannot pipe objects to this cmdlet.**_
+_**None. You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -69,7 +69,7 @@ Generate audit log test message.
 <p>
 Generate test audit log forward message.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Test-HPOVApplianceAuditLogForwarding [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

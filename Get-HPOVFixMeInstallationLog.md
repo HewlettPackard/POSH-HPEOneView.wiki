@@ -7,15 +7,17 @@
 
 ## Get-HPOVFixMeInstallationLog
 <p>
-Get fixme installation log
+Get fixme installation log file.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVFixMeInstallationLog [[-Location] &lt;System.IO.DirectoryInfo&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 This Cmdlet will Retrieve any fixme patch installation log files needed by HPE Support to analyze for installation completion or errors.
+
+Minimum required privileges: Infrastructure Administrator
 
 
 ### Parameters
@@ -38,7 +40,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -77,7 +79,7 @@ Get the fixme installation logs for the connected appliance.
 <p>
 Get fixme installation log
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVFixMeInstallationLog [[-Location] &lt;System.IO.DirectoryInfo&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

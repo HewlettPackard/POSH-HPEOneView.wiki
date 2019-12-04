@@ -10,7 +10,7 @@
 <p>
 Remove a datacenter resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVDataCenter [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -101,7 +101,7 @@ Remove Datacenter resources from the appliance.
 <p>
 Remove a datacenter resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVDataCenter [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -194,7 +194,7 @@ Remove Datacenter resources from the appliance.
 <p>
 Remove a datacenter resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVDataCenter [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

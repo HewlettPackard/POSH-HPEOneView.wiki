@@ -10,7 +10,7 @@
 <p>
 Retrieve Server Profile Template resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerProfileTemplate [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfileTemplate [[-Export] &lt;SwitchParameter&gt;] [[-Location] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -18,7 +18,7 @@ Retrieve Server Profile Template resource(s).
 
 ### Description
 <p>
-This cmdlet will obtain a collection of Server Profile Template resources, or a specific Server Profile Template with the specified name. It 
+This Cmdlet will obtain a collection of Server Profile Template resources, or a specific Server Profile Template with the specified name. It 
 returns all aspects of the Server Profile Template.
     
 This will also provide the ability to export Server Profile Template objects to their own JSON encoded file.  All appliance unique properties (minus the Server Hardware Type, Enclosure Group, and Connection Network assignment) are removed.  Connection layout, assigned addresses, networks, bandwidth, BIOS, Boot Order, Firmware settings will all be retained.  Assigned Address types will change from Virtual to UserDefined in order to retain their assignment.
@@ -168,7 +168,7 @@ Save Profile1 Server Profile  template object to its own backup file in C:\pro
 <p>
 Retrieve Server Profile Template resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerProfileTemplate [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfileTemplate [[-Export] &lt;SwitchParameter&gt;] [[-Location] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -330,7 +330,7 @@ Save Profile1 Server Profile  template object to its own backup file in C:\pro
 <p>
 Retrieve Server Profile Template resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVServerProfileTemplate [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVServerProfileTemplate [[-Export] &lt;SwitchParameter&gt;] [[-Location] &lt;String&gt;] [[-Name] &lt;String&gt;] [[-ServerHardwareType] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

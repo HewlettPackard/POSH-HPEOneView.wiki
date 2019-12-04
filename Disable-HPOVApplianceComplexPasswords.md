@@ -10,13 +10,15 @@
 <p>
 Disable appliance complex password policy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVApplianceComplexPasswords [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 Disables whether users are required to have complex passwords.  This option does not force existing users to change their passwords, nor has any impact on directory accounts.  By default, the appliance does not enforce complex passwords during creating or modifying internal user account passwords.  Use this Cmdlet to disable the policy.
+
+Privileges: Infrastructure administrator
 
 
 ### Parameters
@@ -44,7 +46,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -84,7 +86,7 @@ Disable complex password policy on the appliance.
 <p>
 Disable appliance complex password policy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVApplianceComplexPasswords [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -160,7 +162,7 @@ Disable complex password policy on the appliance.
 <p>
 Disable appliance complex password policy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVApplianceComplexPasswords [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

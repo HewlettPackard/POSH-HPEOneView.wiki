@@ -10,13 +10,13 @@
 <p>
 Update an IPv4 Subnet Pool configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVAddressPoolSubnet [-InputObject] &lt;Object&gt; [[-SubnetMask] &lt;IPAddress&gt;] [[-Gateway] &lt;IPAddress&gt;] [[-Domain] &lt;String&gt;] [[-DNSServers] &lt;Array&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will assist with updating an existing IPv4 Address Pool.  When updating an IPv4 Address Subnet, you must provide the Subnet Object or Name to modify. Only the Gateway, Domain Name, and DNS Servers can be updated once an IPv4 Subnet has been assigned to a resoruce.
+This Cmdlet will assist with updating an existing IPv4 address pool.  When updating an IPv4 Address Subnet, you must provide the Subnet Object or Name to modify. Only the Gateway, Domain Name, and DNS Servers can be updated once an IPv4 Subnet has been assigned to a resoruce.
 
 
 ### Parameters
@@ -82,7 +82,7 @@ Updated IPv4 Address Subnet
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 PS C:> Get-HPOVAddressPoolSubnet 192.168.20.0 | Set-HPOVAddressPoolSubnet -Gateway 192.168.20.1
 </pre>
-Update the IPv4 Subnet Address Pool"s default gateway to the new address.
+Update the IPv4 Subnet address pool"s default gateway to the new address.
 
 
 
@@ -103,7 +103,7 @@ Update the IPv4 Subnet Address Pool"s default gateway to the new address.
 <p>
 Update an IPv4 Subnet Pool configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVAddressPoolSubnet [-InputObject] &lt;Object&gt; [[-SubnetMask] &lt;IPAddress&gt;] [[-Gateway] &lt;IPAddress&gt;] [[-Domain] &lt;String&gt;] [[-DNSServers] &lt;Array&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -198,7 +198,7 @@ Update the IPv4 Subnet Address Pool"s default gateway to the new address.
 <p>
 Update an IPv4 Subnet Pool configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVAddressPoolSubnet [-InputObject] &lt;Object&gt; [[-SubnetMask] &lt;IPAddress&gt;] [[-Gateway] &lt;IPAddress&gt;] [[-Domain] &lt;String&gt;] [[-DNSServers] &lt;Array&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

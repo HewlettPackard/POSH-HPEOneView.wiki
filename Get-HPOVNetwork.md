@@ -10,7 +10,7 @@
 <p>
 Retrieve Network resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-Purpose] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -238,7 +238,7 @@ Get all available networks.
 <p>
 Retrieve Network resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-Purpose] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -468,7 +468,7 @@ Get all available networks.
 <p>
 Retrieve Network resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVNetwork [-Name] &lt;String&gt; [-Type] &lt;String&gt; [[-Purpose] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [-Label] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 

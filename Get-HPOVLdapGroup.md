@@ -10,14 +10,14 @@
 <p>
 List Directory Group role assignment.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLdapGroup [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLdapGroup [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will display the configured directory groups on the appliance, and display their assigned role(s).  The default display will include the URI of each configured group. Use the Report switch to display only the Directory Group Name, Login Domain and assigned role(s).
+This Cmdlet will display the configured directory groups on the appliance, and display their assigned role(s).  The default display will include the URI of each configured group. Use the Report switch to display only the Directory Group Name, Login Domain and assigned role(s).
 
 
 ### Parameters
@@ -45,7 +45,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -115,7 +115,7 @@ Export configured Directory Groups to c:\dir\directorygroups.json
 <p>
 List Directory Group role assignment.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLdapGroup [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLdapGroup [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -223,7 +223,7 @@ Export configured Directory Groups to c:\dir\directorygroups.json
 <p>
 List Directory Group role assignment.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLdapGroup [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLdapGroup [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

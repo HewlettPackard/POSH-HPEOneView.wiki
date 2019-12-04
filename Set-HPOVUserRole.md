@@ -10,13 +10,13 @@
 <p>
 (Deprecated) Assign or change roles for an existing user.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVUserRole [-Name] &lt;Object&gt; [-Roles] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This CMDLET is now deprecated. Please use the Set-HPOVUser CMDLET to modify user accounts and associated roles/permissions
+This Cmdlet is now deprecated. Please use the Set-HPOVUser Cmdlet to modify user accounts and associated roles/permissions
 
 
 ### Parameters
@@ -48,7 +48,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
 
- HPE OneView applinace user account
+ HPE OneView appliance user account
 
 
 
@@ -85,7 +85,7 @@ Set the Server Administrator role for Sally"s user account.
 <p>
 (Deprecated) Assign or change roles for an existing user.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVUserRole [-Name] &lt;Object&gt; [-Roles] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -164,7 +164,7 @@ Set the Server Administrator role for Sally"s user account.
 <p>
 (Deprecated) Assign or change roles for an existing user.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVUserRole [-Name] &lt;Object&gt; [-Roles] &lt;Array&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

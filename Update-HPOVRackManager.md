@@ -10,7 +10,7 @@
 <p>
 Refresh or reconnect a rack manager resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -114,7 +114,7 @@ Refresh the specified rack manager resource, and provide the credentials to rest
 <p>
 Refresh or reconnect a rack manager resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -220,7 +220,7 @@ Refresh the specified rack manager resource, and provide the credentials to rest
 <p>
 Refresh or reconnect a rack manager resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVRackManager [-InputObject] &lt;HPOneView.Servers.RackManager[]&gt; [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

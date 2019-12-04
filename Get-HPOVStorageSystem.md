@@ -10,14 +10,14 @@
 <p>
 Retrieve Storage System resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageSystem [[-Name] &lt;String&gt;] [[-Hostname] &lt;String&gt;] [[-Family] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-Family] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will display all or a specific storage system configured on the HPE OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.  Use the List switch to display a report of the requested storage system(s).
+This Cmdlet will display all or a specific storage system configured on the HPE OneView appliance.  A specific Storage System can be searched for by using the System Name (not FQDN) or Serial Number.  Use the List switch to display a report of the requested storage system(s).
 
 
 ### Parameters
@@ -60,7 +60,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -154,7 +154,7 @@ Show a report of the managed storage system(s).
 <p>
 Retrieve Storage System resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageSystem [[-Name] &lt;String&gt;] [[-Hostname] &lt;String&gt;] [[-Family] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-Family] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -305,7 +305,7 @@ Show a report of the managed storage system(s).
 <p>
 Retrieve Storage System resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageSystem [[-Name] &lt;String&gt;] [[-Hostname] &lt;String&gt;] [[-Family] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVStorageSystem [[-SerialNumber] &lt;String&gt;] [[-Family] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-List] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

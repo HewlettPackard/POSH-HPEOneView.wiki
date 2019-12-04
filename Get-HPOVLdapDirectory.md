@@ -10,14 +10,14 @@
 <p>
 Get configured Authentication Directories
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLdapDirectory [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLdapDirectory [[-Export] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will retrieve the configured authentication directory(ies) configured on the appliance.
+This Cmdlet will retrieve the configured authentication directory(ies) configured on the appliance.
 
 
 ### Parameters
@@ -45,7 +45,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -105,7 +105,7 @@ Export the Global Directory Configuration settings.
 <p>
 Get configured Authentication Directories
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLdapDirectory [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLdapDirectory [[-Export] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -203,7 +203,7 @@ Export the Global Directory Configuration settings.
 <p>
 Get configured Authentication Directories
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLdapDirectory [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVLdapDirectory [[-Export] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

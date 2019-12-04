@@ -10,7 +10,7 @@
 <p>
 Generate and download Support Dumps.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVSupportDump [-Type] &lt;String&gt; [-Location] &lt;String&gt; [[-Encrypted] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSupportDump [-LogicalInterconnect] &lt;Object&gt; [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -102,13 +102,13 @@ This command will save the Logical Interconnect ENC1-LI to C:	emp.
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 Get-HPOVlogicalinterconnect ENC1-LI | New-HPOVSupportDump c:	emp
 </pre>
-Accepting the response from Get-HPOVLogicalInterconnect CMDLET.
+Accepting the response from Get-HPOVLogicalInterconnect Cmdlet.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 Get-HPOVlogicalinterconnect | New-HPOVSupportDump c:	emp
 </pre>
-Accepting the response from Get-HPOVLogicalInterconnect CMDLET for all Logical Interconnects and creating support dumps for all.
+Accepting the response from Get-HPOVLogicalInterconnect Cmdlet for all Logical Interconnects and creating support dumps for all.
 
 
 
@@ -126,7 +126,7 @@ Accepting the response from Get-HPOVLogicalInterconnect CMDLET for all Logical I
 <p>
 Generate and download Support Dumps.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVSupportDump [-Type] &lt;String&gt; [-Location] &lt;String&gt; [[-Encrypted] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSupportDump [-LogicalInterconnect] &lt;Object&gt; [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -248,7 +248,7 @@ Accepting the response from Get-HPOVLogicalInterconnect CMDLET for all Logical I
 <p>
 Generate and download Support Dumps.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVSupportDump [-Type] &lt;String&gt; [-Location] &lt;String&gt; [[-Encrypted] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVSupportDump [-LogicalInterconnect] &lt;Object&gt; [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>

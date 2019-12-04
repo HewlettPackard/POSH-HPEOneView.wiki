@@ -10,13 +10,17 @@
 <p>
 Get appliance SNMPv3 Engine ID.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceSnmpV3EngineId [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Use this Cmdlet to get the appliance SNMPv3 Engine ID.
+HPE OneView can be used as a proxy to forward device traps from servers, enclosures, and Synergy compute modules to other SNMP-enabled applications on the network. HPE OneView can forward traps, as SNMPv3 or SNMPv1 traps, to configured destinations. Additionally, HPE OneView will also send alerts received from a Synergy Frame Link Module (FLM) as SNMPv1 or SNMPv3 traps to the configured destinations.
+
+Use this Cmdlet to get the appliance SNMPv3 Engine ID that is automatically generated upon first time boot of the appliance, or configured by an Infrastructure Administrator.
+
+Minimum required privileges: Read only
 
 
 ### Parameters
@@ -34,7 +38,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -74,7 +78,7 @@ Get the SNMPv3 Engine ID of the connected appliance.
 <p>
 Get appliance SNMPv3 Engine ID.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceSnmpV3EngineId [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -140,7 +144,7 @@ Get the SNMPv3 Engine ID of the connected appliance.
 <p>
 Get appliance SNMPv3 Engine ID.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceSnmpV3EngineId [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

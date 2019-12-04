@@ -10,13 +10,21 @@
 <p>
 Import an existing Storage Volume resource.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-StorageDeviceName] &lt;String&gt; [-VolumeName] &lt;String&gt; [-VolumeID] &lt;String&gt; [-Description] &lt;String&gt; [[-Shared] &lt;SwitchParameter&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-StorageDeviceName] &lt;String&gt; [-VolumeName] &lt;String&gt; [[-VolumeID] &lt;String&gt;] [[-Description] &lt;String&gt;] [[-Shared] &lt;SwitchParameter&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will help add an existing storage volume that was provisioned on the Storage System.  The volume should not be exported or assigned to a server or groups of servers.  The Storage Volume also must reside in the Managed Domain of the Stroage System that the appliance managed.  The Storage Volume"s WWN will be needed.
+This Cmdlet will help add an existing storage volume that was provisioned on the Storage System.  In order to import an existing storage volume, the following prerequisites must be met:
+
+* The storage system that contains the volume you want to add is being managed by the appliance, and the volume must be within the same 3Par virtual domain as the managed storage system.
+* The storage pool that contains the volume you want to add is being managed by the appliance.
+* The snapshot storage pool defined for the volume you want to add is being managed by the appliance.
+
+The Storage Volume's WWN or device name will be needed, which can be retrieved from the storage system management console.
+
+Privileges: Infrastructure administrator or Storage administrator.
 
 
 ### Parameters
@@ -26,12 +34,12 @@ Specify one HPOneView.Appliance.Connection object or Name property value. If Res
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Description &lt;String&gt;<p>
 Provide a description for the volume.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Scope &lt;HPOneView.Appliance.ScopeCollection&gt;<p>
 Provide an HPOneView.Appliance.ScopeCollection resource object to initially associate with.  Resource can also be added to scope using the Add-HPOVResourceToScope Cmdlet.
@@ -45,7 +53,7 @@ Default: Private
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -StorageDeviceName &lt;String&gt;<p>
-The Storage Systems Device Name of the volume.  This can be found in either the 3PAR IMC, CLI or HPE SSMC by looking at the provisionined volume and copying the "Name" property.
+The Storage Systems Device Name of the volume.  This can be found in either the 3PAR IMC, CLI or HPE SSMC by looking at the provisioned volume and copying the "Name" property.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -55,9 +63,11 @@ The Storage System where the volume will be imported from.  Volume to be importe
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -VolumeID &lt;String&gt;<p>
+Warning: This parameter is deprecated. Please use the -StorageDeviceName parameter.
+
 The 128bit WWN FC address of the volume to be imported.  Address must be in the following format: AA:BB:CC:DD:EE:AA:BB:CC:DD:EE:AA:BB:CC:DD:EE:AA
 
-<table><tbody><tr><td>Aliases</td><td>volid, id, wwn</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>volid, id, wwn</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -VolumeName &lt;String&gt;<p>
 Specify the Storage Volume Name.
@@ -89,21 +99,21 @@ Async create task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Add-HPOVStorageVolume -StorageSystem 3ParSys1 -VolumeID 50:00:2A:C0:03:1E:15:2C -VolumeName "MyStorageVol1"
+Add-HPOVStorageVolume -StorageSystem (Get-HPOVStorageSystem -Name 3ParSys1) -StorageDeviceName MyStorageVol1 -VolumeName MyStorageVol1
 </pre>
-Import the volume "50:00:2A:C0:03:1E:15:2C" from the "3ParSys1" Storage System.
+Import the volume "MyStorageVol1" from the "3ParSys1" Storage System.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVStorageSystem 3ParSys1 | Add-HPOVStorageVolume -VolumeID 50:00:2A:C0:03:1E:15:2C -VolumeName "MyStorageVol1"
+Get-HPOVStorageSystem -Name 3ParSys1 | Add-HPOVStorageVolume -StorageDeviceName MyStorageVol1 -VolumeName MyStorageVol1
 </pre>
-Import the volume "50:00:2A:C0:03:1E:15:2C" from the "3ParSys1" Storage System.
+Import the volume "MyStorageVol1" from the "3ParSys1" Storage System using the pipeline.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-Get-HPOVStorageSystem 3ParSys1 | Add-HPOVStorageVolume -StorageDeviceName "MyStorageVolName1" -VolumeName "MyStorageVol1"
+Get-HPOVStorageSystem -Name 3ParSys1 | Add-HPOVStorageVolume -StorageDeviceName ClusterSharedVol1 -VolumeName ClusterSharedVol1 -Shared
 </pre>
-Import a volume using the storage device name "MyStorageVolName1" on the "3ParSys1" Storage System.
+Import a volume using the storage device name "ClusterSharedVol1" on the "3ParSys1" Storage System.
 
 
 
@@ -136,7 +146,7 @@ Import a volume using the storage device name "MyStorageVolName1" on the "3ParSy
 <p>
 Import an existing Storage Volume resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-StorageDeviceName] &lt;String&gt; [-VolumeName] &lt;String&gt; [-VolumeID] &lt;String&gt; [-Description] &lt;String&gt; [[-Shared] &lt;SwitchParameter&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -266,7 +276,7 @@ Import a volume using the storage device name "MyStorageVolName1" on the "3ParSy
 <p>
 Import an existing Storage Volume resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVStorageVolume [-StorageSystem] &lt;Object&gt; [-StorageDeviceName] &lt;String&gt; [-VolumeName] &lt;String&gt; [-VolumeID] &lt;String&gt; [-Description] &lt;String&gt; [[-Shared] &lt;SwitchParameter&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

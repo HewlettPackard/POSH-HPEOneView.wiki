@@ -10,13 +10,15 @@
 <p>
 Add rack resource to DataCenter.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVRackToDataCenter [-InputObject] &lt;Object&gt; [-DataCenter] &lt;Object&gt; [[-X] &lt;Int32&gt;] [[-Y] &lt;Int32&gt;] [[-Millimeters] &lt;SwitchParameter&gt;] [[-Rotate] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 Add a rack resource to a defined DataCenter object.
+
+Minimum required privileges: Infrastructure administrator or Server administrator.
 
 
 ### Parameters
@@ -50,12 +52,12 @@ Allowed range 0 to 360
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -X &lt;Int32&gt;<p>
-The X coordinate in the DC.  Value can be in US Feet or Millimeters.  If specying Millimeters, you need to include the -Millimeters switch parameter.  Feet will be converted to Millimeters.
+The X coordinate in the DC.  Value can be in US Feet or Millimeters.  If specifying Millimeters, you need to include the -Millimeters switch parameter.  Feet will be converted to Millimeters.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Y &lt;Int32&gt;<p>
-The Y coordinate in the DC.  Value can be in US Feet or Millimeters.  If specying Millimeters, you need to include the -Millimeters switch parameter.  Feet will be converted to Millimeters.
+The Y coordinate in the DC.  Value can be in US Feet or Millimeters.  If specifying Millimeters, you need to include the -Millimeters switch parameter.  Feet will be converted to Millimeters.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -94,6 +96,9 @@ Add "MyRack" to "Houston_DC1" datacenter object, located at 10",12".
 
 ### Related Links
 
+* [Get-HPOVDataCenter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDataCenter)
+* [Get-HPOVRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRack)
+* [Add-HPOVResourceToRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVResourceToRack)
 
 
 ***
@@ -106,7 +111,7 @@ Add "MyRack" to "Houston_DC1" datacenter object, located at 10",12".
 <p>
 Add rack resource to DataCenter.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVRackToDataCenter [-InputObject] &lt;Object&gt; [-DataCenter] &lt;Object&gt; [[-X] &lt;Int32&gt;] [[-Y] &lt;Int32&gt;] [[-Millimeters] &lt;SwitchParameter&gt;] [[-Rotate] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -204,7 +209,7 @@ Add "MyRack" to "Houston_DC1" datacenter object, located at 10",12".
 <p>
 Add rack resource to DataCenter.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVRackToDataCenter [-InputObject] &lt;Object&gt; [-DataCenter] &lt;Object&gt; [[-X] &lt;Int32&gt;] [[-Y] &lt;Int32&gt;] [[-Millimeters] &lt;SwitchParameter&gt;] [[-Rotate] &lt;Int&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

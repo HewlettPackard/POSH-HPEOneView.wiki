@@ -10,7 +10,7 @@
 <p>
 Define the Remote Support Default Site.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupportDefaultSite [-AddressLine1] &lt;String&gt; [-City] &lt;String&gt; [-State] &lt;String&gt; [-Country] &lt;String&gt; [-TimeZone] &lt;String&gt; [-AddressLine2] &lt;String&gt; [[-PostalCode] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -72,7 +72,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -112,7 +112,7 @@ Get the configured Remote Support default site.
 <p>
 Define the Remote Support Default Site.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupportDefaultSite [-AddressLine1] &lt;String&gt; [-City] &lt;String&gt; [-State] &lt;String&gt; [-Country] &lt;String&gt; [-TimeZone] &lt;String&gt; [-AddressLine2] &lt;String&gt; [[-PostalCode] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -216,7 +216,7 @@ Get the configured Remote Support default site.
 <p>
 Define the Remote Support Default Site.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupportDefaultSite [-AddressLine1] &lt;String&gt; [-City] &lt;String&gt; [-State] &lt;String&gt; [-Country] &lt;String&gt; [-TimeZone] &lt;String&gt; [-AddressLine2] &lt;String&gt; [[-PostalCode] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

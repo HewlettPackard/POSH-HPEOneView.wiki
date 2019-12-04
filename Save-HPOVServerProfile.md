@@ -10,7 +10,7 @@
 <p>
 Save the contents of a Server Profile to the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Save-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -107,7 +107,7 @@ Get a Server Profile, update its name, then save.
 <p>
 Save the contents of a Server Profile to the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Save-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -206,7 +206,7 @@ Get a Server Profile, update its name, then save.
 <p>
 Save the contents of a Server Profile to the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Save-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

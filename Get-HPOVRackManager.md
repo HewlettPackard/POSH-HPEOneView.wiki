@@ -10,7 +10,7 @@
 <p>
 Get claimed rack manage resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRackManager [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -63,7 +63,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -109,7 +109,7 @@ Get the specified rack manager resource.
 <p>
 Get claimed rack manage resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRackManager [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -210,7 +210,7 @@ Get the specified rack manager resource.
 <p>
 Get claimed rack manage resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRackManager [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

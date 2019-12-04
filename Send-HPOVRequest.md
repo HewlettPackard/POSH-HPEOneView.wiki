@@ -10,13 +10,13 @@
 <p>
 Sends a request to the management appliance
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-AddHeader] &lt;Hashtable&gt; [[-OverrideContentType] &lt;String&gt;] [[-OverrideTimeout] &lt;Int&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Receives the request input, properly constructs and formats the request header and body and sends the request to the management appliance.  This is the main cmdlet that interacts with the appliance.
+Receives the request input, properly constructs and formats the request header and body and sends the request to the management appliance.  This is the main Cmdlet that interacts with the appliance.
 
 The message body can contain valid JSON data, with the correct URI and accepted HTTP method accepted by the target resource manager.  Please see the on-appliance Resource Model for more information (https://[appliance_IP]/help/cic/en/content/images/api/.)
 
@@ -84,7 +84,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None. You cannot pipe objects to this cmdlet.**_
+_**None. You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -160,7 +160,7 @@ Updates the name of the enclosure object specified by the uri and Appliance Conn
 <p>
 Sends a request to the management appliance
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-AddHeader] &lt;Hashtable&gt; [[-OverrideContentType] &lt;String&gt;] [[-OverrideTimeout] &lt;Int&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -310,7 +310,7 @@ Updates the name of the enclosure object specified by the uri and Appliance Conn
 <p>
 Sends a request to the management appliance
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Send-HPOVRequest [-uri] &lt;String&gt; [-method] &lt;String&gt; [-body] &lt;Object&gt; [-start] &lt;Int32&gt; [-count] &lt;Int32&gt; [-AddHeader] &lt;Hashtable&gt; [[-OverrideContentType] &lt;String&gt;] [[-OverrideTimeout] &lt;Int&gt;] [-Hostname] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

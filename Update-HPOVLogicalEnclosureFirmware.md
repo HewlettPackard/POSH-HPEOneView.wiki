@@ -10,7 +10,7 @@
 <p>
 Initiate Logical Enclosure Firmware update.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVLogicalEnclosureFirmware [-InputObject] &lt;Object&gt; [-Baseline] &lt;HPOneView.Appliance.Baseline&gt; [-FirmwareUpdateProcess] &lt;String&gt; [[-InterconnectActivationMode] &lt;String&gt;] [[-ForceInstallation] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -131,7 +131,7 @@ Get the specified baseline, and update the specified logical enclosure's shared 
 <p>
 Initiate Logical Enclosure Firmware update.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVLogicalEnclosureFirmware [-InputObject] &lt;Object&gt; [-Baseline] &lt;HPOneView.Appliance.Baseline&gt; [-FirmwareUpdateProcess] &lt;String&gt; [[-InterconnectActivationMode] &lt;String&gt;] [[-ForceInstallation] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -254,7 +254,7 @@ Get the specified baseline, and update the specified logical enclosure's shared 
 <p>
 Initiate Logical Enclosure Firmware update.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVLogicalEnclosureFirmware [-InputObject] &lt;Object&gt; [-Baseline] &lt;HPOneView.Appliance.Baseline&gt; [-FirmwareUpdateProcess] &lt;String&gt; [[-InterconnectActivationMode] &lt;String&gt;] [[-ForceInstallation] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

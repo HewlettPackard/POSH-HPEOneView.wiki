@@ -8,15 +8,15 @@
 
 ## Remove-HPOVAddressPoolRange
 <p>
-Delete Address Pool Range from an appliance.
+Delete address pool range from an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVAddressPoolRange [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This Cmdlet provides the ability to remove one or more IPv4 Subnet Pools and associated Address Pool Ranges from one or more appliances.
+This Cmdlet provides the ability to remove one or more IPv4 Subnet Pools and associated address pool ranges from one or more appliances.
 
 
 ### Parameters
@@ -34,7 +34,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-The Address Pool Range resource Object.  Can be accepted via pipeline input.
+The address pool range resource Object.  Can be accepted via pipeline input.
 
 <table><tbody><tr><td>Aliases</td><td>AddressPool</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -51,7 +51,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**HPOneView.Appliance.AddressPoolRange [System.Management.Automation.PSCustomObject]**_
 
- Address Pool Range from Get-HPOVAddressPoolRange
+ address pool range from Get-HPOVAddressPoolRange
 
 
 
@@ -70,13 +70,13 @@ Result of resource removal
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-HPOVAddressPoolRange | Remove-HPOVAddressPoolSubnet
 </pre>
-Remove all Address Pool ranges the default connected appliance.
+Remove all address pool ranges the default connected appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 Get-HPOVAddressPoolSubnet | Where startAddress -eq "11:11:11:11:11:11" | Remove-HPOVAddressPoolSubnet
 </pre>
-Remove "192.168.20.0" IPv4 Subnet Address Pool from MyAppliance.domain.com.
+Remove "192.168.20.0" IPv4 Subnet address pool from MyAppliance.domain.com.
 
 
 
@@ -96,7 +96,7 @@ Remove "192.168.20.0" IPv4 Subnet Address Pool from MyAppliance.domain.com.
 <p>
 Delete Address Pool Range from an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVAddressPoolRange [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -185,7 +185,7 @@ Remove "192.168.20.0" IPv4 Subnet Address Pool from MyAppliance.domain.com.
 <p>
 Delete Address Pool Range from an appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVAddressPoolRange [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

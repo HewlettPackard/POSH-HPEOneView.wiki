@@ -10,7 +10,7 @@
 <p>
 Create new Storage Volume Snapshot resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVStorageVolumeSnapshot [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -57,13 +57,13 @@ _**HPOneView.Storage.Volume [System.Management.Automation.PSCustomObject]**_
 
 ### Return Values
 
-_**HPOneView.Applinace.TaskResource [System.Management.Automation.PSCustomObject]**_
+_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
 
  
 
 Async task to create storage volume snapshot
 
- _**System.Collections.ArrayList &lt;HPOneView.Applinace.TaskResource&gt;**_
+ _**System.Collections.ArrayList &lt;HPOneView.Appliance.TaskResource&gt;**_
 
  
 
@@ -96,7 +96,7 @@ Create a new storage volume snapshot using the default values.
 <p>
 Create new Storage Volume Snapshot resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVStorageVolumeSnapshot [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -186,7 +186,7 @@ Create a new storage volume snapshot using the default values.
 <p>
 Create new Storage Volume Snapshot resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVStorageVolumeSnapshot [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [-Description] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

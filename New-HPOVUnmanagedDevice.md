@@ -10,7 +10,7 @@
 <p>
 Create an Unmanaged Device.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [-MaxPower] &lt;Int32&gt; [-Height] &lt;Int32&gt; [-MacAddress] &lt;String&gt; [-IPv4Address] &lt;String&gt; [-IPv6Address] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -69,7 +69,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -115,7 +115,7 @@ Create a new unmanaged switch device.
 <p>
 Create an Unmanaged Device.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [-MaxPower] &lt;Int32&gt; [-Height] &lt;Int32&gt; [-MacAddress] &lt;String&gt; [-IPv4Address] &lt;String&gt; [-IPv6Address] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -222,7 +222,7 @@ Create a new unmanaged switch device.
 <p>
 Create an Unmanaged Device.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVUnmanagedDevice [-Name] &lt;String&gt; [-Model] &lt;String&gt; [-MaxPower] &lt;Int32&gt; [-Height] &lt;Int32&gt; [-MacAddress] &lt;String&gt; [-IPv4Address] &lt;String&gt; [-IPv6Address] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

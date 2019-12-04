@@ -10,7 +10,7 @@
 <p>
 Remove a cluster profile resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVClusterProfile [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -78,7 +78,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor.
+Asynchronous task resource to monitor.
 
 
 
@@ -109,7 +109,7 @@ Remove the specified cluster profile.
 <p>
 Remove a cluster profile resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVClusterProfile [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -210,7 +210,7 @@ Remove the specified cluster profile.
 <p>
 Remove a cluster profile resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVClusterProfile [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

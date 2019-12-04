@@ -10,14 +10,14 @@
 <p>
 Display Interconnect Port Statistics.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVPortStatistics [-Interconnect] &lt;Object&gt; [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVPortStatistics [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will display the utilization (Format-Table view) or error (Format-List) statistics of a given Interconnect or Interconnect Port.  The default view is Format-Table.  Piping output to Format-List will display error statistics.
+This Cmdlet will display the utilization (Format-Table view) or error (Format-List) statistics of a given Interconnect or Interconnect Port.  The default view is Format-Table.  Piping output to Format-List will display error statistics.
 
 
 ### Parameters
@@ -179,7 +179,7 @@ Display all available ports of the provided Interconnect, using an Interconnect 
 <p>
 Display Interconnect Port Statistics.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVPortStatistics [-Interconnect] &lt;Object&gt; [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVPortStatistics [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -350,7 +350,7 @@ Display all available ports of the provided Interconnect, using an Interconnect 
 <p>
 Display Interconnect Port Statistics.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVPortStatistics [-Interconnect] &lt;Object&gt; [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVPortStatistics [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

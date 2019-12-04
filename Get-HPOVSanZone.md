@@ -10,7 +10,7 @@
 <p>
 View Managed SAN Zones.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSanZone [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -117,7 +117,7 @@ Get the Zone information from the specific Managed SAN, then display the associa
 <p>
 View Managed SAN Zones.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSanZone [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -226,7 +226,7 @@ Get the Zone information from the specific Managed SAN, then display the associa
 <p>
 View Managed SAN Zones.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSanZone [[-ManagedSan] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

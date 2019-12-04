@@ -10,7 +10,7 @@
 <p>
 Display active and connected users.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVActiveUser [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -34,7 +34,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -72,7 +72,7 @@ Display connected active users to the appliance.
 <p>
 Display active and connected users.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVActiveUser [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -136,7 +136,7 @@ Display connected active users to the appliance.
 <p>
 Display active and connected users.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVActiveUser [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

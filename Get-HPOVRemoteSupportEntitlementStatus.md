@@ -10,7 +10,7 @@
 <p>
 Disable Remote Support for a supported resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportEntitlementStatus [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -68,10 +68,10 @@ Get the servers with their name matching "Prod" and get their Remote Support ent
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$Enclosure = Get-HPOVEnclousre -Name Enclosure-1A
+$Enclosure = Get-HPOVEnclosure -Name Enclosure-1A
 Get-HPOVRemoteSupportEntitlementStatus -InputObject $Enclusre
 </pre>
-Get the specific enclosure reousrce and get Remote Support entitlement status.
+Get the specific enclosure resource and get Remote Support entitlement status.
 
 
 
@@ -89,7 +89,7 @@ Get the specific enclosure reousrce and get Remote Support entitlement status.
 <p>
 Disable Remote Support for a supported resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportEntitlementStatus [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -170,7 +170,7 @@ Get the specific enclosure reousrce and get Remote Support entitlement status.
 <p>
 Disable Remote Support for a supported resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVRemoteSupportEntitlementStatus [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Configure remote syslog.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSyslog [-Destination] &lt;IPAddress&gt; [-Port] &lt;Int32&gt; [[-SendTestMessage] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -103,7 +103,7 @@ Set the remote syslog to the provided destination, using the default destination
 <p>
 Configure remote syslog.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSyslog [-Destination] &lt;IPAddress&gt; [-Port] &lt;Int32&gt; [[-SendTestMessage] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -198,7 +198,7 @@ Set the remote syslog to the provided destination, using the default destination
 <p>
 Configure remote syslog.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSyslog [-Destination] &lt;IPAddress&gt; [-Port] &lt;Int32&gt; [[-SendTestMessage] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

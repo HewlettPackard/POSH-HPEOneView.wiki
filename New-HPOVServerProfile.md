@@ -10,7 +10,7 @@
 <p>
 Create or Import a Server Profile
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [-ServerHardwareType] &lt;Object&gt; [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-FirmwareInstallMode] &lt;String&gt;] [[-FirmwareActivationMode] &lt;String&gt;] [[-FirmwareActivateDateTime] &lt;DateTime&gt;] [-ForceInstallFirmware] &lt;SwitchParameter SwitchParameter&gt; [[-Bios] &lt;SwitchParameter&gt;] [-BiosSettings] &lt;Array&gt; [-BootMode] &lt;String&gt; [-PxeBootPolicy] &lt;String&gt; [[-ManageBoot] &lt;SwitchParameter&gt;] [-BootOrder] &lt;Array&gt; [[-SecureBoot] &lt;String&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-StorageController] &lt;Object&gt;] [-Affinity] &lt;String&gt; [-MacAssignment] &lt;String&gt; [-WwnAssignment] &lt;String&gt; [-SnAssignment] &lt;String&gt; [-SerialNumber] &lt;String&gt; [-Uuid] &lt;String&gt; [-HideUnusedFlexNics] &lt;Boolean&gt; [[-OSDeploymentPlan] &lt;Object&gt;] [[-OSDeploymentAttributes] &lt;Array&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-Passthru] &lt;SwitchParameter&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [[-ServerProfileTemplate] &lt;Object&gt;] [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-FCConnectionAddresses] &lt;Hashtable&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-FirmwareInstallMode] &lt;String&gt;] [[-FirmwareActivationMode] &lt;String&gt;] [[-FirmwareActivateDateTime] &lt;DateTime&gt;] [-ForceInstallFirmware] &lt;SwitchParameter SwitchParameter&gt; [[-ManageBoot] &lt;SwitchParameter&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-StorageController] &lt;Object&gt;] [-MacAssignment] &lt;String&gt; [-WwnAssignment] &lt;String&gt; [-SnAssignment] &lt;String&gt; [-SerialNumber] &lt;String&gt; [-Uuid] &lt;String&gt; [-HideUnusedFlexNics] &lt;Boolean&gt; [-IscsiIPv4Address] &lt;Array&gt; [-ISCSIInitatorName] &lt;String&gt; [-ChapSecret] &lt;SecureString&gt; [-MutualChapSecret] &lt;SecureString&gt; [[-OSDeploymentPlan] &lt;Object&gt;] [[-OSDeploymentAttributes] &lt;Array&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-Passthru] &lt;SwitchParameter&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -19,7 +19,7 @@ Create or Import a Server Profile
 
 ### Description
 <p>
-This cmdlet is used to create or import an HPE OneView Server Profile.
+This Cmdlet is used to create or import an HPE OneView Server Profile.
 
 A server profile is the configuration for a server instance. Server profiles capture the entire server configuration in one place, enabling you to consistently replicate new server profiles and to rapidly modify them to reflect changes in your data center.
             
@@ -284,7 +284,7 @@ Enable local storage settings to be managed on the server.  Will only enable emb
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -MacAssignment &lt;String&gt;<p>
-Optional setting for MAC address assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVServerProfileConnection helper CMDLET.
+Optional setting for MAC address assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVServerProfileConnection helper Cmdlet.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Virtual</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -397,7 +397,7 @@ A collection (System.Collections.ArrayList  or System.Collections.ArrayList) of 
 <table><tbody><tr><td>Aliases</td><td>LogicalDisk</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -StorageVolume &lt;Object&gt;<p>
-Optional. Array of Storage Volume resources to attach.  Can be created by using the New-HPOVServerProfileAttachVolume cmdlet.  This parameter does not accept a Storage Volume resource from the Get-HPOVStorageVolume cmdlet.
+Optional. Array of Storage Volume resources to attach.  Can be created by using the New-HPOVServerProfileAttachVolume Cmdlet.  This parameter does not accept a Storage Volume resource from the Get-HPOVStorageVolume Cmdlet.
 
 The format of the Storage Volume resource should be a PsCustomObject PowerShell resource with the following keys and values:
 
@@ -413,7 +413,7 @@ The format of the Storage Volume resource should be a PsCustomObject PowerShell 
                                             enabled or disabled.
         @(
             [System.Int]connectionId      - FC Connection ID.  If using New-HPOVServerProfileAttachVolume helper
-                                            cmdlet, New-HPOVServerProfile will automatically determine the FC
+                                            Cmdlet, New-HPOVServerProfile will automatically determine the FC
                                             connection ID.
             [System.Boolean]isEnabled     - Enable or disable the path
         )
@@ -432,7 +432,7 @@ When specifying snAssignment parameter to UserDefined, you can provide a user de
 <table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td></td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -WwnAssignment &lt;String&gt;<p>
-Optional setting for WWN assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVServerProfileConnection helper CMDLET.
+Optional setting for WWN assignment.  May be Virtual or Physical.  Use Virtual if you need to specify a UserDefined value when using the New-HPOVServerProfileConnection helper Cmdlet.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Virtual</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -688,7 +688,7 @@ Retrieve list of all JSON files in C:\profiles, then pass each file and its full
 <p>
 Create or Import a Server Profile
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [-ServerHardwareType] &lt;Object&gt; [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-FirmwareInstallMode] &lt;String&gt;] [[-FirmwareActivationMode] &lt;String&gt;] [[-FirmwareActivateDateTime] &lt;DateTime&gt;] [-ForceInstallFirmware] &lt;SwitchParameter SwitchParameter&gt; [[-Bios] &lt;SwitchParameter&gt;] [-BiosSettings] &lt;Array&gt; [-BootMode] &lt;String&gt; [-PxeBootPolicy] &lt;String&gt; [[-ManageBoot] &lt;SwitchParameter&gt;] [-BootOrder] &lt;Array&gt; [[-SecureBoot] &lt;String&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-StorageController] &lt;Object&gt;] [-Affinity] &lt;String&gt; [-MacAssignment] &lt;String&gt; [-WwnAssignment] &lt;String&gt; [-SnAssignment] &lt;String&gt; [-SerialNumber] &lt;String&gt; [-Uuid] &lt;String&gt; [-HideUnusedFlexNics] &lt;Boolean&gt; [[-OSDeploymentPlan] &lt;Object&gt;] [[-OSDeploymentAttributes] &lt;Array&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-Passthru] &lt;SwitchParameter&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [[-ServerProfileTemplate] &lt;Object&gt;] [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-FirmwareInstallMode] &lt;String&gt;] [[-FirmwareActivationMode] &lt;String&gt;] [[-FirmwareActivateDateTime] &lt;DateTime&gt;] [-ForceInstallFirmware] &lt;SwitchParameter SwitchParameter&gt; [[-ManageBoot] &lt;SwitchParameter&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-StorageController] &lt;Object&gt;] [-IscsiIPv4Address] &lt;Array&gt; [-ISCSIInitatorName] &lt;String&gt; [-ChapSecret] &lt;SecureString&gt; [-MutualChapSecret] &lt;SecureString&gt; [[-OSDeploymentPlan] &lt;Object&gt;] [[-OSDeploymentAttributes] &lt;Array&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-Passthru] &lt;SwitchParameter&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -1392,7 +1392,7 @@ Retrieve list of all JSON files in C:\profiles, then pass each file and its full
 <p>
 Create or Import a Server Profile
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-EnclosureGroup] &lt;Object&gt;] [-ServerHardwareType] &lt;Object&gt; [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-FirmwareInstallMode] &lt;String&gt;] [[-FirmwareActivationMode] &lt;String&gt;] [[-FirmwareActivateDateTime] &lt;DateTime&gt;] [-ForceInstallFirmware] &lt;SwitchParameter SwitchParameter&gt; [[-Bios] &lt;SwitchParameter&gt;] [-BiosSettings] &lt;Array&gt; [-BootMode] &lt;String&gt; [-PxeBootPolicy] &lt;String&gt; [[-ManageBoot] &lt;SwitchParameter&gt;] [-BootOrder] &lt;Array&gt; [[-SecureBoot] &lt;String&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-StorageController] &lt;Object&gt;] [-Affinity] &lt;String&gt; [-MacAssignment] &lt;String&gt; [-WwnAssignment] &lt;String&gt; [-SnAssignment] &lt;String&gt; [-SerialNumber] &lt;String&gt; [-Uuid] &lt;String&gt; [-HideUnusedFlexNics] &lt;Boolean&gt; [[-OSDeploymentPlan] &lt;Object&gt;] [[-OSDeploymentAttributes] &lt;Array&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-Passthru] &lt;SwitchParameter&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfile [-Name] &lt;String&gt; [[-ServerProfileTemplate] &lt;Object&gt;] [-AssignmentType] &lt;String&gt; [[-Enclosure] &lt;Object&gt;] [[-EnclosureBay] &lt;Int32&gt;] [[-Server] &lt;Object&gt;] [[-Description] &lt;String&gt;] [[-Connections] &lt;Array&gt;] [[-Firmware] &lt;SwitchParameter&gt;] [[-Baseline] &lt;Object&gt;] [[-FirmwareInstallMode] &lt;String&gt;] [[-FirmwareActivationMode] &lt;String&gt;] [[-FirmwareActivateDateTime] &lt;DateTime&gt;] [-ForceInstallFirmware] &lt;SwitchParameter SwitchParameter&gt; [[-ManageBoot] &lt;SwitchParameter&gt;] [[-LocalStorage] &lt;SwitchParameter&gt;] [[-StorageController] &lt;Object&gt;] [-IscsiIPv4Address] &lt;Array&gt; [-ISCSIInitatorName] &lt;String&gt; [-ChapSecret] &lt;SecureString&gt; [-MutualChapSecret] &lt;SecureString&gt; [[-OSDeploymentPlan] &lt;Object&gt;] [[-OSDeploymentAttributes] &lt;Array&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [-Passthru] &lt;SwitchParameter&gt; [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>

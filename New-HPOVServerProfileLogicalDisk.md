@@ -10,14 +10,14 @@
 <p>
 Create Server Profile Logical Disk object.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt; [[-RAID] &lt;String&gt;] [[-NumberofDrives] &lt;Int32&gt;] [[-DriveType] &lt;String&gt;] [[-StorageLocation] &lt;String&gt;] [[-Accelerator] &lt;String&gt;] [[-Bootable] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt; [[-RAID] &lt;String&gt;] [[-NumberofDrives] &lt;Int32&gt;] [[-DriveType] &lt;String&gt;] [[-DriveSelectionBy] &lt;String&gt;] [[-AvailableDriveType] &lt;HPOneView.Storage.AvailableDriveType&gt;] [[-StorageLocation] &lt;String&gt;] [-MinDriveSize] &lt;Int32&gt; [[-MaxDriveSize] &lt;Int32&gt;] [[-EraseDataOnDelete] &lt;SwitchParameter&gt;] [[-Bootable] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This helper CMDLET will create a Logical Disk object to then be assigned to a Server Profile Template or Server Profile using the -LogicalDisk parameter.  The LogicalDisk configuration is supported with the embedded (or Slot 0) HPE SmartArray controller for DL and BL class systems only.
+This helper Cmdlet will create a Logical Disk object to then be assigned to a Server Profile Template or Server Profile using the -LogicalDisk parameter.  The LogicalDisk configuration is supported with the embedded (or Slot 0) HPE SmartArray controller for DL and BL class systems only.
 
 
 ### Parameters
@@ -182,7 +182,7 @@ Create logical JBOD to then be attached to either a Gen10 Mixed Mode or Gen9 or 
 <p>
 Create Server Profile Logical Disk object.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt; [[-RAID] &lt;String&gt;] [[-NumberofDrives] &lt;Int32&gt;] [[-DriveType] &lt;String&gt;] [[-StorageLocation] &lt;String&gt;] [[-Accelerator] &lt;String&gt;] [[-Bootable] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt; [[-RAID] &lt;String&gt;] [[-NumberofDrives] &lt;Int32&gt;] [[-DriveType] &lt;String&gt;] [[-DriveSelectionBy] &lt;String&gt;] [[-AvailableDriveType] &lt;HPOneView.Storage.AvailableDriveType&gt;] [[-StorageLocation] &lt;String&gt;] [-MinDriveSize] &lt;Int32&gt; [[-MaxDriveSize] &lt;Int32&gt;] [[-EraseDataOnDelete] &lt;SwitchParameter&gt;] [[-Bootable] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -354,7 +354,7 @@ Create logical JBOD to then be attached to either a Gen10 Mixed Mode or Gen9 or 
 <p>
 Create Server Profile Logical Disk object.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt; [[-RAID] &lt;String&gt;] [[-NumberofDrives] &lt;Int32&gt;] [[-DriveType] &lt;String&gt;] [[-StorageLocation] &lt;String&gt;] [[-Accelerator] &lt;String&gt;] [[-Bootable] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileLogicalDisk [-Name] &lt;String&gt; [[-RAID] &lt;String&gt;] [[-NumberofDrives] &lt;Int32&gt;] [[-DriveType] &lt;String&gt;] [[-DriveSelectionBy] &lt;String&gt;] [[-AvailableDriveType] &lt;HPOneView.Storage.AvailableDriveType&gt;] [[-StorageLocation] &lt;String&gt;] [-MinDriveSize] &lt;Int32&gt; [[-MaxDriveSize] &lt;Int32&gt;] [[-EraseDataOnDelete] &lt;SwitchParameter&gt;] [[-Bootable] &lt;Boolean&gt;] [&lt;CommonParameters&gt;]</code></pre>

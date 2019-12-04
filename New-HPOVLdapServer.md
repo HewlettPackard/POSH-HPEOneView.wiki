@@ -10,19 +10,19 @@
 <p>
 Define LDAP Directory Server object.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLdapServer [-Hostname] &lt;String&gt; [-SSLPort] &lt;Int32&gt; [-Certificate] &lt;Object&gt; [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-A helper cmdlet that will define an LDAP Directory Server object to be used with the New-HPOVLdapDirectory cmdlet.
+A helper Cmdlet that will define an LDAP Directory Server object to be used with the New-HPOVLdapDirectory Cmdlet.
 
 
 ### Parameters
 
 -Certificate &lt;Object&gt;<p>
-Directory Server SSL Certificate, either location to Base64 Cert or multi-line string value.  If omitted, the CMDLET will attempt to retrieve the Directory Servers Secure LDAP Certiciate.
+Directory Server SSL Certificate, either location to Base64 Cert or multi-line string value.  If omitted, the Cmdlet will attempt to retrieve the Directory Servers Secure LDAP Certiciate.
 
 <table><tbody><tr><td>Aliases</td><td>cert</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -63,7 +63,7 @@ _**HPOneView.Appliance.AuthDirectoryServer [System.Management.Automation.PSCusto
 
  
 
-New LDAP Server Resource Object to be used with New-HPOVLdap CMDLET
+New LDAP Server Resource Object to be used with New-HPOVLdap Cmdlet
 
 
 
@@ -84,7 +84,7 @@ Define a new Directory Server, ServerA, specifying the Base64 Public Certificate
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 $dc1,$dc2 = "dc1.mydomain.com","dc2.mydomain.com" | New-HPOVLdapServer
 </pre>
-Create two new authentication directory servers, with the CMDLET retrieving the certificate directly from the auth servers.
+Create two new authentication directory servers, with the Cmdlet retrieving the certificate directly from the auth servers.
 
 
 
@@ -104,7 +104,7 @@ Create two new authentication directory servers, with the CMDLET retrieving the 
 <p>
 Define LDAP Directory Server object.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLdapServer [-Hostname] &lt;String&gt; [-SSLPort] &lt;Int32&gt; [-Certificate] &lt;Object&gt; [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -201,7 +201,7 @@ Create two new authentication directory servers, with the CMDLET retrieving the 
 <p>
 Define LDAP Directory Server object.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLdapServer [-Hostname] &lt;String&gt; [-SSLPort] &lt;Int32&gt; [-Certificate] &lt;Object&gt; [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

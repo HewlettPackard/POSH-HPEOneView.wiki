@@ -10,10 +10,9 @@
 <p>
 Add a supported SAN Manager
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Add-HPOVSanManager [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [[-UseSsl] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [[-UseSsl] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [-SnmpUserName] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-SnmpAuthLevel] &lt;String&gt; [-SnmpAuthProtocol] &lt;String&gt; [-SnmpAuthPassword] &lt;Object&gt; [-SnmpPrivProtocol] &lt;String&gt; [-SnmpPrivPassword] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
@@ -29,6 +28,8 @@ Supported SAN Managers are:
 	* Cisco MDS (FC-only)
 	
 Please see the HPE OneView Support Matrix for supported versions.
+
+Minimum required privileges: Infrastructure administrator or Storage administrator.
 
 
 ### Parameters
@@ -108,14 +109,19 @@ The SNMPv3 Community User Name.
  -Type &lt;String&gt;<p>
 SAN Manager type to add.  Accepted values are:
 
-	* bna or Brocade Network Advisor
-	* HP (HPN 5900CP or HPN 5900AF)
+	* Brocade
+	* BNA
+	* Brocade Network Advisor
+	* BrocadeFOS
+	* FOS
+	* HP
+	* HPE
 	* Cisco
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -UseSsl &lt;SwitchParameter&gt;<p>
-Use to enable SSL communication with the SAN Manager (specifically for the BNA SAN Manager type.)
+Use to enable SSL communication with the SAN Manager (specifically for the Brocade Network Advisor or BrocadeFOS SAN Manager type
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -130,7 +136,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -142,18 +148,57 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Async task.
+Asynchronous task resource to monitor.
 
 
 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-$task = Add-HPOVSanManager -type BNA -hostname BNA.contoso.com -username Administrator -password password -usessl
-Wait-HPOVTaskComplete $task
-                        
+$task = Add-HPOVSanManager -type BNA -hostname BNA.contoso.com -Credential (Get-Credential) -usessl
+Wait-HPOVTaskComplete -InputObject $task
 </pre>
 Add a new Brocade Network Advisor SAN Manager.
+
+
+ <pre> -------------------------- EXAMPLE 2 --------------------------<p>
+# Define the SNMPv3 auth protocol and levels
+$CiscoSanManagerSnmpUserName = "ssh-user-SHA-AES128"
+$CiscoSanManagerSnmpAuthLevel = "AuthAndPriv"
+$CiscoSanManagerSnmpAuthProtocol = "SHA"
+$CiscoSanManagerSnmpPrivProtocol = "aes-128"
+$CiscoSanManagerSnmpAuthPassword = ConvertTo-SecureString -String "MyPassword" -AsPlainText -Force
+$CiscoSanManagerSnmpPrivPassword = ConvertTo-SecureString -String "MyPassword" -AsPlainText -Force
+
+# Define the parameters for the two SAN fabric switches to add
+$Params = @(@{
+
+    Hostname         = "172.18.20.1";
+    Type             = "Cisco";
+    SnmpUsername     = $CiscoSanManagerSnmpUserName;
+    SnmpAuthLevel    = $CiscoSanManagerSnmpAuthLevel;
+    SnmpAuthProtocol = $CiscoSanManagerSnmpAuthProtocol;
+    SnmpAuthPassword = $CiscoSanManagerSnmpAuthPassword;
+    SnmpPrivProtocol = $CiscoSanManagerSnmpPrivProtocol; 
+    SnmpPrivPassword = $CiscoSanManagerSnmpPrivPassword
+
+}, @{
+
+    Hostname         = "172.18.20.2";
+    Type             = "Cisco";
+    SnmpUsername     = $CiscoSanManagerSnmpUserName;
+    SnmpAuthLevel    = $CiscoSanManagerSnmpAuthLevel;
+    SnmpAuthProtocol = $CiscoSanManagerSnmpAuthProtocol;
+    SnmpAuthPassword = $CiscoSanManagerSnmpAuthPassword;
+    SnmpPrivProtocol = $CiscoSanManagerSnmpPrivProtocol; 
+    SnmpPrivPassword = $CiscoSanManagerSnmpPrivPassword
+
+})    
+
+# Add the SAN fabric switches as SAN managers
+$Params | % { Add-HPOVSanManager @_ | Wait-HPOVTaskComplete }
+</pre>
+Add two Cisco FC SAN switches as SAN Managers.
 
 
 
@@ -175,7 +220,7 @@ Add a new Brocade Network Advisor SAN Manager.
 <p>
 Add a supported SAN Manager
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Port] &lt;Int32&gt;] [[-UseSsl] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [-SnmpUserName] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-SnmpAuthLevel] &lt;String&gt; [-SnmpAuthProtocol] &lt;String&gt; [-SnmpAuthPassword] &lt;Object&gt; [-SnmpPrivProtocol] &lt;String&gt; [-SnmpPrivPassword] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -336,7 +381,7 @@ Add a new Brocade Network Advisor SAN Manager.
 <p>
 Add a supported SAN Manager
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [-Password] &lt;Object&gt; [[-Port] &lt;Int32&gt;] [[-UseSsl] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVSanManager [-Type] &lt;String&gt; [-Hostname] &lt;String&gt; [-SnmpUserName] &lt;String&gt; [[-Port] &lt;Int32&gt;] [-SnmpAuthLevel] &lt;String&gt; [-SnmpAuthProtocol] &lt;String&gt; [-SnmpAuthPassword] &lt;Object&gt; [-SnmpPrivProtocol] &lt;String&gt; [-SnmpPrivPassword] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>

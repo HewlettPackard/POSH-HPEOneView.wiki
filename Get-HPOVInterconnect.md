@@ -10,13 +10,15 @@
 <p>
 Retrieve Interconnect resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVInterconnect [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Export] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Retrieves a list of all Interconnects (Ethernet, FC, Converged Network, and/or SAS) or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the Export parameter.
+Interconnects enable communication between the server hardware in the enclosure and the data center networks. Interconnects that are managed are put in a Configured state when the Synergy frame is configured by creating a logical enclosure. An unmanaged interconnect remains in the Monitored state when the Synergy frame is configured by creating a logical enclosure.
+Retrieves a list of all Interconnects (Ethernet, FC, Converged Network, and/or SAS) or just specific ones via a query if the name parameter is provided. The output can be sent to a file using the Export parameter.
+Minimum required privileges: Read-only
 
 
 ### Parameters
@@ -59,7 +61,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -102,18 +104,12 @@ Returns all Interconnects managed by all connected appliances to standard output
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVInterconnect "Encl1, Interconnect 1"
+Get-HPOVInterconnect -Name "Encl1, Interconnect 1"
 </pre>
 Returns just the Encl1, Interconnect 1 Interconnect object to standard output.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-$myICs = Get-HPOVInterconnect
-</pre>
-Returns the Get-HPOVInterconnect query and stores it in the object $myICs
-
-
- <pre> -------------------------- EXAMPLE 4 --------------------------<p>
 Get-HPOVInterconnect -exportFile "c:\myApplianceConfig\ICs.json"
 </pre>
 Returns the Get-HPOVInterconnect query results to the file c:\myApplianceConfig\ICs.json
@@ -136,7 +132,7 @@ Returns the Get-HPOVInterconnect query results to the file c:\myApplianceConfig\
 <p>
 Retrieve Interconnect resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVInterconnect [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Export] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -265,7 +261,7 @@ Returns the Get-HPOVInterconnect query results to the file c:\myApplianceConfig\
 <p>
 Retrieve Interconnect resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVInterconnect [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Export] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

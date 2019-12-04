@@ -10,13 +10,13 @@
 <p>
 Verify pending appliance update has been staged.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVPendingUpdate [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Use this cmdlet to validate a pending update has been staged on an appliance.  If one is present, the update details will be returned to the caller.
+Use this Cmdlet to validate a pending update has been staged on an appliance.  If one is present, the update details will be returned to the caller.
 
 
 ### Parameters
@@ -34,7 +34,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -74,7 +74,7 @@ Retrieve pending update from all connected appliance sessions.
 <p>
 Verify pending appliance update has been staged.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVPendingUpdate [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -140,7 +140,7 @@ Retrieve pending update from all connected appliance sessions.
 <p>
 Verify pending appliance update has been staged.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVPendingUpdate [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

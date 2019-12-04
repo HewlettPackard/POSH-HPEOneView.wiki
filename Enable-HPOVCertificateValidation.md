@@ -10,7 +10,7 @@
 <p>
 Enable appliance TLS/SSL certificate validation.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVCertificateValidation [[-CheckForSelfSignedExpiry] &lt;Bool&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -52,7 +52,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -CheckForSelfSignedExpiry &lt;Bool&gt;<p>
-Enable ($true) or Disable ($false) the option to check for expiration of self-signed certificates if you want to perform expiration checks for self-signed certificates.  By default, self-signed certiifcate expiry is not enabled.
+Enable ($true) or Disable ($false) the option to check for expiration of self-signed certificates if you want to perform expiration checks for self-signed certificates.  By default, self-signed certificate expiry is not enabled.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -72,7 +72,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -112,7 +112,7 @@ Enable certificate validation setting on the appliance.
 <p>
 Enable appliance TLS/SSL certificate validation.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVCertificateValidation [[-CheckForSelfSignedExpiry] &lt;Bool&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -216,7 +216,7 @@ Enable certificate validation setting on the appliance.
 <p>
 Enable appliance TLS/SSL certificate validation.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Enable-HPOVCertificateValidation [[-CheckForSelfSignedExpiry] &lt;Bool&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

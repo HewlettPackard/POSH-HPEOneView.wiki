@@ -10,13 +10,13 @@
 <p>
 Remove a Storage System
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStorageSystem [-InputObject] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will assist with removing a discovered and managed storage system from the appliance.
+This Cmdlet will assist with removing a discovered and managed storage system from the appliance.
 
 
 ### Parameters
@@ -99,7 +99,7 @@ Remove "HP3PAR_2" storage system from the appliance.
 <p>
 Remove a Storage System
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStorageSystem [-InputObject] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -191,7 +191,7 @@ Remove "HP3PAR_2" storage system from the appliance.
 <p>
 Remove a Storage System
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStorageSystem [-InputObject] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

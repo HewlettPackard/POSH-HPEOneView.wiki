@@ -10,7 +10,7 @@
 <p>
 Wait for Appliance services to start.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Wait-HPOVApplianceStart [-Hostname] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -39,7 +39,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -50,7 +50,7 @@ _**Write-Progress**_
 
  
 
-The Write-Progress cmdlet is used to display the startup progress
+The Write-Progress Cmdlet is used to display the startup progress
 
 
 
@@ -77,7 +77,7 @@ Wait for the appliance to start, and specify the appliance name.
 <p>
 Wait for Appliance services to start.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Wait-HPOVApplianceStart [-Hostname] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -146,7 +146,7 @@ Wait for the appliance to start, and specify the appliance name.
 <p>
 Wait for Appliance services to start.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Wait-HPOVApplianceStart [-Hostname] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 

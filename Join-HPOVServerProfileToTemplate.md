@@ -10,7 +10,7 @@
 <p>
 Attach an existing server profile to a server profile template
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Join-HPOVServerProfileToTemplate [-Template] &lt;Object&gt; [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -97,7 +97,7 @@ Attaches the server profile template named MyTemplate to the server profile name
 <p>
 Attach an existing server profile to a server profile template
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Join-HPOVServerProfileToTemplate [-Template] &lt;Object&gt; [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -187,7 +187,7 @@ Attaches the server profile template named MyTemplate to the server profile name
 <p>
 Attach an existing server profile to a server profile template
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Join-HPOVServerProfileToTemplate [-Template] &lt;Object&gt; [-ServerProfile] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

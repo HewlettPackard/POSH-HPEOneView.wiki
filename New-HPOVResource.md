@@ -10,7 +10,7 @@
 <p>
 Create a new resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVResource [-Uri] &lt;String&gt; [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -90,7 +90,7 @@ Create a new Ethernet Network, "VLAN 2000".
 <p>
 Create a new resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVResource [-Uri] &lt;String&gt; [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -172,7 +172,7 @@ Create a new Ethernet Network, "VLAN 2000".
 <p>
 Create a new resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVResource [-Uri] &lt;String&gt; [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Remove power device (iPDU)
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVPowerDevice [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -124,7 +124,7 @@ Search for all power devices and remove them from appliance.
 <p>
 Remove power device (iPDU)
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVPowerDevice [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -240,7 +240,7 @@ Search for all power devices and remove them from appliance.
 <p>
 Remove power device (iPDU)
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVPowerDevice [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

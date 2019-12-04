@@ -10,7 +10,7 @@
 <p>
 Set the Default Appliance Connection.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceDefaultConnection [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -103,7 +103,7 @@ Display the current appliance connections, then set the new default to "Applianc
 <p>
 Set the Default Appliance Connection.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceDefaultConnection [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -196,7 +196,7 @@ Display the current appliance connections, then set the new default to "Applianc
 <p>
 Set the Default Appliance Connection.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceDefaultConnection [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

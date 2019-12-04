@@ -10,7 +10,7 @@
 <p>
 Helper Cmdlet to create proper add host request for New-HPOVClusterProfile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVClusterProfileMember [-InputObject] &lt;Object&gt; [[-IPv4Address] &lt;IPAaddress&gt;] [[-OSDeploymentAttributes] &lt;OSDeploymentParameter[]&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -73,7 +73,7 @@ Create a basic add host object for New-HPOVClusterProfile.
 $Server = Get-HPOVServer -Name "Encl1, Bay 1"
 New-HPOVClusterProfileMember -InputObject $Server -IPAddress 192.168.10.1
 </pre>
-Create anadd host object for New-HPOVClusterProfile and specify its managmenet IP Address if the associated Server Profile Template management network is not associated with an IP Address Pool.
+Create anadd host object for New-HPOVClusterProfile and specify its managmenet IP Address if the associated Server Profile Template management network is not associated with an IP address pool.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
@@ -101,7 +101,7 @@ Create a basic add host object for New-HPOVClusterProfile.
 <p>
 Helper Cmdlet to create proper add host request for New-HPOVClusterProfile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVClusterProfileMember [-InputObject] &lt;Object&gt; [[-IPv4Address] &lt;IPAaddress&gt;] [[-OSDeploymentAttributes] &lt;OSDeploymentParameter[]&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -192,7 +192,7 @@ Create a basic add host object for New-HPOVClusterProfile.
 <p>
 Helper Cmdlet to create proper add host request for New-HPOVClusterProfile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVClusterProfileMember [-InputObject] &lt;Object&gt; [[-IPv4Address] &lt;IPAaddress&gt;] [[-OSDeploymentAttributes] &lt;OSDeploymentParameter[]&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

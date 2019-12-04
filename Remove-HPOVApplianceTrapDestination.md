@@ -10,7 +10,7 @@
 <p>
 Remove configured appliance SNMP trap destinations.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVApplianceTrapDestination [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -53,11 +53,11 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**HPOneView.Appliance.SnmpV1TrapDestination**_
 
- Appliance SNMPv1 trap destination from Get-HPOVHPOVApplianceTrapDestination.
+ Appliance SNMPv1 trap destination from Get-HPOVApplianceTrapDestination.
 
  _**HPOneView.Appliance.SnmpV3TrapDestination**_
 
- Appliance SNMPv3 trap destination from Get-HPOVHPOVApplianceTrapDestination.
+ Appliance SNMPv3 trap destination from Get-HPOVApplianceTrapDestination.
 
 
 
@@ -74,13 +74,13 @@ Success message of deleted resource.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVHPOVApplianceTrapDestination -Destination 10.45.110.76 -ErrorAction Stop | Remove-HPOVApplianceTrapDestination
+Get-HPOVApplianceTrapDestination -Destination 10.45.110.76 -ErrorAction Stop | Remove-HPOVApplianceTrapDestination
 </pre>
 Remove the specified trap destination.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVHPOVApplianceTrapDestination -Type SNMPv3 | Remove-HPOVApplianceTrapDestination
+Get-HPOVApplianceTrapDestination -Type SNMPv3 | Remove-HPOVApplianceTrapDestination
 </pre>
 Remove all of the SNMPv3 trap destinations.
 
@@ -102,7 +102,7 @@ Remove all of the SNMPv3 trap destinations.
 <p>
 Remove configured appliance SNMP trap destinations.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVApplianceTrapDestination [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -196,7 +196,7 @@ Remove all of the SNMPv3 trap destinations.
 <p>
 Remove configured appliance SNMP trap destinations.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVApplianceTrapDestination [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

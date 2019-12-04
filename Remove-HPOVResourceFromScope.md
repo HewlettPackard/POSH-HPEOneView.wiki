@@ -10,7 +10,7 @@
 <p>
 Remove supported resource(s) from Scope.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVResourceFromScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -76,7 +76,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource that updates the Scope and associated resources.
+Asynchronous task resource that updates the Scope and associated resources.
 
 
 
@@ -105,7 +105,7 @@ Add the resources collected to the MyScope scope.
 <p>
 Remove supported resource(s) from Scope.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVResourceFromScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -202,7 +202,7 @@ Add the resources collected to the MyScope scope.
 <p>
 Remove supported resource(s) from Scope.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVResourceFromScope [-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt; [-InputObject] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Create a new HPE Synergy OS Deployment Server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVOSDeploymentServer [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [-ManagementNetwork] &lt;Object&gt; [[-Description] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -19,7 +19,7 @@ Create a new HPE Synergy OS Deployment Server.
 An OS deployment server is a resource that enables you to deploy (install and configure) operating systems for use by servers. HPE OneView connects to an OS deployment server and configures it for deploying operating systems.
 HPE OneView manages the OS deployment server after it is configured and displays the list of attributes, management settings, the OS deployment plans, and the server profiles that reference the available OS deployment plans.
 
-To create an OS Deployment Server, HPE Synergy Image Streamer appliances must be installed into managed or monitored Synergy Frames, a Management Network created with an association to an IPv4 Address Pool Subnet, and available IP Addresses within the pool.
+To create an OS Deployment Server, HPE Synergy Image Streamer appliances must be installed into managed or monitored Synergy Frames, a Management Network created with an association to an IPv4 address pool Subnet, and available IP Addresses within the pool.
 
 
 ### Parameters
@@ -47,7 +47,7 @@ HPE Synergy Image Streamer appliance.  Can be any Image Streamer resource object
 <table><tbody><tr><td>Aliases</td><td>ImageStreamer, I3S</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ManagementNetwork &lt;Object&gt;<p>
-Either a Tagged or Untagged Ethernet Network associated with an IPv4 Address Pool Subnet.  Subnet must be in the same IPv4 Address Network ID as the HPE Synergy Composer IPv4 Address(es).
+Either a Tagged or Untagged Ethernet Network associated with an IPv4 address pool Subnet.  Subnet must be in the same IPv4 Address Network ID as the HPE Synergy Composer IPv4 Address(es).
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -103,7 +103,7 @@ Get the Ethernet network resource object, then pass via the pipeline the first H
 <p>
 Create a new HPE Synergy OS Deployment Server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVOSDeploymentServer [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [-ManagementNetwork] &lt;Object&gt; [[-Description] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -198,7 +198,7 @@ Get the Ethernet network resource object, then pass via the pipeline the first H
 <p>
 Create a new HPE Synergy OS Deployment Server.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVOSDeploymentServer [-Name] &lt;String&gt; [-InputObject] &lt;Object&gt; [-ManagementNetwork] &lt;Object&gt; [[-Description] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

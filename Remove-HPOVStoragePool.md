@@ -10,7 +10,7 @@
 <p>
 Delete storage pool resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [-StorageSystem] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -117,7 +117,7 @@ Search for all storage pools and remove them from appliance.
 <p>
 Delete storage pool resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [-StorageSystem] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -228,7 +228,7 @@ Search for all storage pools and remove them from appliance.
 <p>
 Delete storage pool resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Remove-HPOVStoragePool [-InputObject] &lt;Object&gt; [-StorageSystem] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

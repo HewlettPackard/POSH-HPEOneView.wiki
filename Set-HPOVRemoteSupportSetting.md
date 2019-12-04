@@ -10,7 +10,7 @@
 <p>
 Configure supported resource Remote Support settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-PrimaryContact] &lt;Object&gt; [[-SecondaryContact] &lt;Object&gt;] [[-ServicePartner] &lt;Object&gt;] [[-Reseller] &lt;Object&gt;] [[-ContractType] &lt;String&gt;] [[-SupportID] &lt;String&gt;] [[-NewSerialNumber] &lt;String&gt;] [[-NewProductNumber] &lt;String&gt;] [-Enabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-Disabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -114,7 +114,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor
+Asynchronous task resource to monitor
 
 
 
@@ -157,7 +157,7 @@ Update the Enclosures with new primary and secondary contacts, returning async t
 <p>
 Configure supported resource Remote Support settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-PrimaryContact] &lt;Object&gt; [[-SecondaryContact] &lt;Object&gt;] [[-ServicePartner] &lt;Object&gt;] [[-Reseller] &lt;Object&gt;] [[-ContractType] &lt;String&gt;] [[-SupportID] &lt;String&gt;] [[-NewSerialNumber] &lt;String&gt;] [[-NewProductNumber] &lt;String&gt;] [-Enabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-Disabled] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -306,7 +306,7 @@ Update the Enclosures with new primary and secondary contacts, returning async t
 <p>
 Configure supported resource Remote Support settings.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVRemoteSupportSetting [-InputObject] &lt;Object&gt; [-PrimaryContact] &lt;Object&gt; [[-SecondaryContact] &lt;Object&gt;] [[-ServicePartner] &lt;Object&gt;] [[-Reseller] &lt;Object&gt;] [[-ContractType] &lt;String&gt;] [[-SupportID] &lt;String&gt;] [[-NewSerialNumber] &lt;String&gt;] [[-NewProductNumber] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

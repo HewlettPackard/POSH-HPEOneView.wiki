@@ -10,13 +10,13 @@
 <p>
 Generate appliance CSR
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVApplianceCsr [-Country] &lt;String&gt; [-State] &lt;String&gt; [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [-City] &lt;String&gt; [-OrganizationalUnit] &lt;String&gt; [-AlternativeName] &lt;String&gt; [-ContactName] &lt;String&gt; [-Email] &lt;String&gt; [-Surname] &lt;String&gt; [-GivenName] &lt;String&gt; [-Initials] &lt;String&gt; [-DNQualifier] &lt;String&gt; [-ChallengePassword] &lt;String&gt; [-UnstructuredName] &lt;String&gt; [[-CnsaCompliantRequest] &lt;bool&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will create the CSR for an given appliance, to then be submitted to a CA.
+This Cmdlet will create the CSR for an given appliance, to then be submitted to a CA.
 
 
 ### Parameters
@@ -118,7 +118,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -168,7 +168,7 @@ Create a CSR request to submit to CA.
 <p>
 Generate appliance CSR
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVApplianceCsr [-Country] &lt;String&gt; [-State] &lt;String&gt; [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [-City] &lt;String&gt; [-OrganizationalUnit] &lt;String&gt; [-AlternativeName] &lt;String&gt; [-ContactName] &lt;String&gt; [-Email] &lt;String&gt; [-Surname] &lt;String&gt; [-GivenName] &lt;String&gt; [-Initials] &lt;String&gt; [-DNQualifier] &lt;String&gt; [-ChallengePassword] &lt;String&gt; [-UnstructuredName] &lt;String&gt; [[-CnsaCompliantRequest] &lt;bool&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -339,7 +339,7 @@ Create a CSR request to submit to CA.
 <p>
 Generate appliance CSR
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVApplianceCsr [-Country] &lt;String&gt; [-State] &lt;String&gt; [-Organization] &lt;String&gt; [-CommonName] &lt;String&gt; [-City] &lt;String&gt; [-OrganizationalUnit] &lt;String&gt; [-AlternativeName] &lt;String&gt; [-ContactName] &lt;String&gt; [-Email] &lt;String&gt; [-Surname] &lt;String&gt; [-GivenName] &lt;String&gt; [-Initials] &lt;String&gt; [-DNQualifier] &lt;String&gt; [-ChallengePassword] &lt;String&gt; [-UnstructuredName] &lt;String&gt; [[-CnsaCompliantRequest] &lt;bool&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

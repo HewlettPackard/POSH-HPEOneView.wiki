@@ -10,7 +10,7 @@
 <p>
 Disable appliance service console access.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVApplianceServiceConsoleAccess [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -20,7 +20,7 @@ HPE OneView contains a technical feature that will allow an on-site Authorized t
 
 Use this Cmdlet to disable service console access.
 
-Required: Infrastructure administrator
+Privileges: Infrastructure administrator
 
 
 ### Parameters
@@ -48,7 +48,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -60,7 +60,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor
+Asynchronous task resource to monitor
 
 
 
@@ -89,7 +89,7 @@ Disable service console access on the appliance.
 <p>
 Disable appliance service console access.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVApplianceServiceConsoleAccess [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -170,7 +170,7 @@ Disable service console access on the appliance.
 <p>
 Disable appliance service console access.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Disable-HPOVApplianceServiceConsoleAccess [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

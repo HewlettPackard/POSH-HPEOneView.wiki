@@ -10,7 +10,7 @@
 <p>
 Remove Directory Group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLdapGroup [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -102,7 +102,7 @@ Get all groups and remove them from all connected appliances.
 <p>
 Remove Directory Group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLdapGroup [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -198,7 +198,7 @@ Get all groups and remove them from all connected appliances.
 <p>
 Remove Directory Group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLdapGroup [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

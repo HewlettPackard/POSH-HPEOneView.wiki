@@ -10,7 +10,7 @@
 <p>
 Generate firmware report
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVFirmwareReport [-InputObject] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-Export] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -107,7 +107,7 @@ Display a firmware report of the "Production EG" resource, and components (serve
 <p>
 Generate firmware report
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVFirmwareReport [-InputObject] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-Export] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -206,7 +206,7 @@ Display a firmware report of the "Production EG" resource, and components (serve
 <p>
 Generate firmware report
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVFirmwareReport [-InputObject] &lt;Object&gt; [-Baseline] &lt;Object&gt; [-Location] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [[-Export] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

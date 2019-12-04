@@ -10,7 +10,7 @@
 <p>
 Generate or show security mode compatability report. 
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVApplianceSecurityModeCompatibilityReport [-TargetSecurityMode] &lt;HPOneView.Appliance.SecurityMode&gt; [[-UpdateReport] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -79,6 +79,9 @@ Generate a compatibility report for changing the appliance mode to CNSA.
 
 ### Related Links
 
+* [Get-HPOVApplianceAvailableSecurityMode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceAvailableSecurityMode)
+* [Get-HPOVApplianceCurrentSecurityMode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceCurrentSecurityMode)
+* [Set-HPOVApplianceCurrentSecurityMode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceCurrentSecurityMode)
 
 
 ***
@@ -91,7 +94,7 @@ Generate a compatibility report for changing the appliance mode to CNSA.
 <p>
 Generate or show security mode compatability report. 
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVApplianceSecurityModeCompatibilityReport [-TargetSecurityMode] &lt;HPOneView.Appliance.SecurityMode&gt; [[-UpdateReport] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -174,7 +177,7 @@ Generate a compatibility report for changing the appliance mode to CNSA.
 <p>
 Generate or show security mode compatability report. 
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVApplianceSecurityModeCompatibilityReport [-TargetSecurityMode] &lt;HPOneView.Appliance.SecurityMode&gt; [[-UpdateReport] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,13 +10,13 @@
 <p>
 Update existing resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVResource [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [-Force] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This CMDLET will assist the user to update an existing resource.  The resource should first be retrieved with a "Get-HPOV[resourcename]" CMDLET.  The PowerShell resource may then be modified, followed by this "Set-HPOVResource" cmdlet.
+This Cmdlet will assist the user to update an existing resource.  The resource should first be retrieved with a "Get-HPOV[resourcename]" Cmdlet.  The PowerShell resource may then be modified, followed by this "Set-HPOVResource" Cmdlet.
 
 
 ### Parameters
@@ -46,7 +46,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 _**System.Management.Automation.PSCustomObject**_
 
- Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET CMDLET
+ Resource Object to modify by either using Send-HPOVRequest with the resource URI, or the resource GET Cmdlet
 
 
 
@@ -93,7 +93,7 @@ Updates the name of the Server Profile resource.
 <p>
 Update existing resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVResource [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [-Force] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -178,7 +178,7 @@ Updates the name of the Server Profile resource.
 <p>
 Update existing resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVResource [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [-Force] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 

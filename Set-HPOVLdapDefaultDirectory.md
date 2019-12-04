@@ -10,13 +10,13 @@
 <p>
 Configure Authentication Directory default directory.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVLdapDefaultDirectory [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-DisableLocalLogin] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Use this cmdlet to set the default Authentication Directory on the appliance.  Use Get-HPOVLdapDirectory to pass in the directory to configure as the default.  Once the Default Directory is set, the CMDLET will configure a Registry Key (HKCU:\Software\Hewlett-Packard\HPOneView) called "AuthProvider#{ApplianceConnectionName}".  The Library will read this value upon load and use it as the default value for the -AuthDirectory parameter in Connect-HPOVMgmt.
+Use this Cmdlet to set the default Authentication Directory on the appliance.  Use Get-HPOVLdapDirectory to pass in the directory to configure as the default.  Once the Default Directory is set, the Cmdlet will configure a Registry Key (HKCU:\Software\Hewlett-Packard\HPOneView) called "AuthProvider#{ApplianceConnectionName}".  The Library will read this value upon load and use it as the default value for the -AuthDirectory parameter in Connect-HPOVMgmt.
 
 
 ### Parameters
@@ -75,11 +75,11 @@ Appliance Authentication Directory setting
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Set-HPOVLdapDefaultDirectory -InputObject "Domain1"
-# CMDLET will create:
+# Cmdlet will create:
 # HKCU:\Software\Hewlett-Packard\HPOneView\AuthProvider#MyAppliance.domain.com REG_SZ, value = "Domain1"
 
 </pre>
-Set "Domain1" as the default authentication directory for the appliance.  Then, the CMDLET will create the REG_SZ "AuthProvider#MyAppliance.domain.com" with a value of "Domain1".
+Set "Domain1" as the default authentication directory for the appliance.  Then, the Cmdlet will create the REG_SZ "AuthProvider#MyAppliance.domain.com" with a value of "Domain1".
 
 
 
@@ -97,7 +97,7 @@ Set "Domain1" as the default authentication directory for the appliance.  Then, 
 <p>
 Configure Authentication Directory default directory.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVLdapDefaultDirectory [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-DisableLocalLogin] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -186,7 +186,7 @@ Set "Domain1" as the default authentication directory for the appliance.  Then, 
 <p>
 Configure Authentication Directory default directory.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVLdapDefaultDirectory [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-DisableLocalLogin] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,13 +10,13 @@
 <p>
 Remove a Logical Enclosure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet willRemove a Logical Enclosure.  Removing a Logical Enclosure is only supported with Synergy.  If a C7000 Enclosure needs to be removed, use the Remove-HPOVEnclosure Cmdlet.
+This Cmdlet willRemove a Logical Enclosure.  Removing a Logical Enclosure is only supported with Synergy.  If a C7000 Enclosure needs to be removed, use the Remove-HPOVEnclosure Cmdlet.
 
 
 ### Parameters
@@ -102,7 +102,7 @@ Remove "LogicalEnclosure1" Logical Enclosure resource.
 <p>
 Remove a Logical Enclosure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -198,7 +198,7 @@ Remove "LogicalEnclosure1" Logical Enclosure resource.
 <p>
 Remove a Logical Enclosure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Array&gt; [[-Force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

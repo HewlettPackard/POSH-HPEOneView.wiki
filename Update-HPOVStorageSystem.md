@@ -10,13 +10,13 @@
 <p>
 Update/Refresh available Storage Systems
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVStorageSystem [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will update or refresh the specific storage system(s) configured on the HPE OneView appliance.  Refreshing the storage system will cause HPE OneView to validate connectivity, the addition of any new CPG"s, and any Storage System Host Port configuration changes.
+This Cmdlet will update or refresh the specific storage system(s) configured on the HPE OneView appliance.  Refreshing the storage system will cause HPE OneView to validate connectivity, the addition of any new CPG"s, and any Storage System Host Port configuration changes.
 
 
 ### Parameters
@@ -98,7 +98,7 @@ Get the "MyStorageSystem" managed Storage Systems and refresh it.
 <p>
 Update/Refresh available Storage Systems
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVStorageSystem [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -190,7 +190,7 @@ Get the "MyStorageSystem" managed Storage Systems and refresh it.
 <p>
 Update/Refresh available Storage Systems
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVStorageSystem [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

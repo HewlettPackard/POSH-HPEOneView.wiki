@@ -9,7 +9,7 @@
 <p>
 Refresh a storage pool.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVStoragePool [-InputObject] &lt;HPOneView.Storage.StoragePool[]&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -50,7 +50,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor.
+Asynchronous task resource to monitor.
 
 
 
@@ -81,7 +81,7 @@ Update the Nimble storage pool 'default' to refresh available policies.
 <p>
 Refresh a storage pool.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVStoragePool [-InputObject] &lt;HPOneView.Storage.StoragePool[]&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

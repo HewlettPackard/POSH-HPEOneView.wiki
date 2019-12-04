@@ -10,7 +10,7 @@
 <p>
 Retrieve Storage Volume Template (SVT) resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageVolumeTemplate [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -54,7 +54,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -116,7 +116,7 @@ Get the "R5SVT-1" template.
 <p>
 Retrieve Storage Volume Template (SVT) resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageVolumeTemplate [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -225,7 +225,7 @@ Get the "R5SVT-1" template.
 <p>
 Retrieve Storage Volume Template (SVT) resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStorageVolumeTemplate [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

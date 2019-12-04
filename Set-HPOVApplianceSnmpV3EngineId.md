@@ -9,7 +9,7 @@
 <p>
 Change the appliance SNMPv3 Engine ID
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceSnmpV3EngineId [-EngineID] &lt;string&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -40,7 +40,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -80,7 +80,7 @@ Default example
 <p>
 Change the appliance SNMPv3 Engine ID
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceSnmpV3EngineId [-EngineID] &lt;string&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,17 +10,19 @@
 <p>
 Get Appliance Date/Time Configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceDateTime [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This CMDLET displays the appliance or connected appliancces Date and Time configuration.  Part of this is the actual Date and Time of the appliance, Time Zone, NTP Servers, NTP polling, and Locale.
+This Cmdlet displays the appliance or connected appliances Date and Time configuration. Part of this is the actual Date and Time of the appliance, Time Zone, NTP Servers, NTP polling, and Locale.
 
-When queriying a Virtual Machine Appliance and the NTPServers property or field is Null, the appliance will retrieve its Date and Time from the Hypervisor Host.
+When querying a Virtual Machine Appliance and the NTPServersproperty or field is Null, the appliance will retrieve its Date and Time from the Hypervisor Host.
 
-When queriying a Synergy Composer appliance and the NTPServers property or field is Null, the appliance will retrieve its Date and Time from the System ROM.
+When querying a Synergy Composer appliance and the NTPServersproperty or field is Null, the appliance will retrieve its Date and Time from the System ROM.
+
+Minimum required privileges: Read-only
 
 
 ### Parameters
@@ -38,7 +40,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -83,7 +85,7 @@ This example passes in updated values to set for the appliance networking config
 <p>
 Get Appliance Date/Time Configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceDateTime [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -158,7 +160,7 @@ This example passes in updated values to set for the appliance networking config
 <p>
 Get Appliance Date/Time Configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVApplianceDateTime [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

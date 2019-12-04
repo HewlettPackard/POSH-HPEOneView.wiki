@@ -10,7 +10,7 @@
 <p>
 Update appliance certificate authority revocation list.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [-Path] &lt;FileInfo&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -100,7 +100,7 @@ Update the built-in certificate authority resource.
 <p>
 Update appliance certificate authority revocation list.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [-Path] &lt;FileInfo&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -192,7 +192,7 @@ Update the built-in certificate authority resource.
 <p>
 Update appliance certificate authority revocation list.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Update-HPOVApplianceTrustedAuthorityCrl [-InputObject] &lt;HPOneView.Appliance.TrustedCertificateAuthority[]&gt; [-Path] &lt;FileInfo&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>

@@ -10,7 +10,7 @@
 <p>
 Remove an existing external baseline repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVExternalRepository [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -116,7 +116,7 @@ Remove the existing external repository from the appliance.
 <p>
 Remove an existing external baseline repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVExternalRepository [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -224,7 +224,7 @@ Remove the existing external repository from the appliance.
 <p>
 Remove an existing external baseline repository.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVExternalRepository [-InputObject] &lt;Object&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [-Confirm] &lt;&gt; [&lt;CommonParameters&gt;]</code></pre>
 

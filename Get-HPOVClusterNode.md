@@ -10,7 +10,7 @@
 <p>
 Default content
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVClusterNode [-Name] &lt;string&gt; [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -83,7 +83,7 @@ Default example
 <p>
 Default content
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVClusterNode [-Name] &lt;string&gt; [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -158,7 +158,7 @@ Default example
 <p>
 Default content
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVClusterNode [-Name] &lt;string&gt; [[-Label] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Remove Standby Composer node.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStandbyComposerNode [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -49,7 +49,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -93,7 +93,7 @@ Remove the Standby Composer node in the default Appliance Connection.
 <p>
 Remove Standby Composer node.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStandbyComposerNode [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -178,7 +178,7 @@ Remove the Standby Composer node in the default Appliance Connection.
 <p>
 Remove Standby Composer node.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStandbyComposerNode [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

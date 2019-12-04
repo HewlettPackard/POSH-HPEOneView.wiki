@@ -10,7 +10,7 @@
 <p>
 Create a new cluster profile resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVClusterProfile [-Name] &lt;string&gt; [-ClusterManager] &lt;HPOneView.Cluster.ClusterManager&gt; [-ClusterManagerLocation] &lt;String&gt; [-ServerProfileTemplate] &lt;Object&gt; [-ClusterPassword] &lt;SecureString&gt; [[-Description] &lt;String&gt;] [[-ClusterPrefix] &lt;String&gt;] [[-Servers] &lt;HPOneView.Cluster.AddHostRequest[]&gt;] [[-UseIPAddressAsHostName] &lt;bool&gt;] [-LeaveHostsInMaintenanceMode] &lt;bool&gt; [[-StorageVolume] &lt;Object&gt;] [[-StorageVolumeFileSystem] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVClusterProfile [-Name] &lt;string&gt; [-ClusterManager] &lt;HPOneView.Cluster.ClusterManager&gt; [-ClusterManagerLocation] &lt;String&gt; [-ServerProfileTemplate] &lt;Object&gt; [-ClusterPassword] &lt;SecureString&gt; [-UnmanageVSwitch] &lt;SwitchParameter&gt; [[-Description] &lt;String&gt;] [[-ClusterPrefix] &lt;String&gt;] [[-Servers] &lt;HPOneView.Cluster.AddHostRequest[]&gt;] [[-HAEnabled] &lt;Bool&gt;] [[-DRSEnabled] &lt;Bool&gt;] [[-MultiNicVMotionEnabled] &lt;bool&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -94,12 +94,12 @@ If overriding the distributed virtual switch configuring set by the cluster mana
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Domain &lt;String&gt;<p>
-Optional - When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the domain name if the management network is not configured to use an IP Address Pool.
+Optional - When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the domain name if the management network is not configured to use an IP address pool.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Gateway &lt;IPAddress&gt;<p>
-When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the gateway if the management network is not configured to use an IP Address Pool.
+When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the gateway if the management network is not configured to use an IP address pool.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -148,7 +148,7 @@ Use to specify what the PortGroup name override should be.  By default, PortGrou
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -PrimaryDNS &lt;IPAddress&gt;<p>
-Optional - When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the primary DNS if the management network is not configured to use an IP Address Pool.
+Optional - When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the primary DNS if the management network is not configured to use an IP address pool.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -158,7 +158,7 @@ Provide an HPOneView.Appliance.ScopeCollection resource object to initially asso
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>AllResourcesInScope</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SecondaryDNS &lt;IPAddress&gt;<p>
-Optional - When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the secondary DNS if the management network is not configured to use an IP Address Pool.
+Optional - When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the secondary DNS if the management network is not configured to use an IP address pool.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -186,12 +186,12 @@ Specify if the storage volume(s) in the StorageVolume parameter should be format
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Unmanaged</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SubnetMask &lt;IPAddress&gt;<p>
-When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the subnet mask if the management network is not configured to use an IP Address Pool.
+When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the subnet mask if the management network is not configured to use an IP address pool.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -TertiaryDNS &lt;IPAddress&gt;<p>
-Optional - When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the tertiary DNS if the management network is not configured to use an IP Address Pool.
+Optional - When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the tertiary DNS if the management network is not configured to use an IP address pool.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -228,7 +228,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -240,7 +240,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Asyncronous task resource to monitor.
+Asynchronous task resource to monitor.
 
 
 
@@ -318,7 +318,7 @@ Create a new cluster profile, overriding clsuter manager settings.
 <p>
 Create a new cluster profile resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVClusterProfile [-Name] &lt;string&gt; [-ClusterManager] &lt;HPOneView.Cluster.ClusterManager&gt; [-ClusterManagerLocation] &lt;String&gt; [-ServerProfileTemplate] &lt;Object&gt; [-ClusterPassword] &lt;SecureString&gt; [[-Description] &lt;String&gt;] [[-ClusterPrefix] &lt;String&gt;] [[-Servers] &lt;HPOneView.Cluster.AddHostRequest[]&gt;] [[-UseIPAddressAsHostName] &lt;bool&gt;] [-LeaveHostsInMaintenanceMode] &lt;bool&gt; [[-StorageVolume] &lt;Object&gt;] [[-StorageVolumeFileSystem] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVClusterProfile [-Name] &lt;string&gt; [-ClusterManager] &lt;HPOneView.Cluster.ClusterManager&gt; [-ClusterManagerLocation] &lt;String&gt; [-ServerProfileTemplate] &lt;Object&gt; [-ClusterPassword] &lt;SecureString&gt; [-UnmanageVSwitch] &lt;SwitchParameter&gt; [[-Description] &lt;String&gt;] [[-ClusterPrefix] &lt;String&gt;] [[-Servers] &lt;HPOneView.Cluster.AddHostRequest[]&gt;] [[-HAEnabled] &lt;Bool&gt;] [[-DRSEnabled] &lt;Bool&gt;] [[-MultiNicVMotionEnabled] &lt;bool&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -628,7 +628,7 @@ Create a new cluster profile, overriding clsuter manager settings.
 <p>
 Create a new cluster profile resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVClusterProfile [-Name] &lt;string&gt; [-ClusterManager] &lt;HPOneView.Cluster.ClusterManager&gt; [-ClusterManagerLocation] &lt;String&gt; [-ServerProfileTemplate] &lt;Object&gt; [-ClusterPassword] &lt;SecureString&gt; [[-Description] &lt;String&gt;] [[-ClusterPrefix] &lt;String&gt;] [[-Servers] &lt;HPOneView.Cluster.AddHostRequest[]&gt;] [-LeaveHostsInMaintenanceMode] &lt;bool&gt; [[-StorageVolume] &lt;Object&gt;] [[-StorageVolumeFileSystem] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVClusterProfile [-Name] &lt;string&gt; [-ClusterManager] &lt;HPOneView.Cluster.ClusterManager&gt; [-ClusterManagerLocation] &lt;String&gt; [-ServerProfileTemplate] &lt;Object&gt; [-ClusterPassword] &lt;SecureString&gt; [-UnmanageVSwitch] &lt;SwitchParameter&gt; [[-Description] &lt;String&gt;] [[-ClusterPrefix] &lt;String&gt;] [[-Servers] &lt;HPOneView.Cluster.AddHostRequest[]&gt;] [[-HAEnabled] &lt;Bool&gt;] [[-DRSEnabled] &lt;Bool&gt;] [[-MultiNicVMotionEnabled] &lt;bool&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

@@ -10,7 +10,7 @@
 <p>
 Refresh a new Logical Switch resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVLogicalSwitch [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -110,7 +110,7 @@ Update the "My Logical Switch 1" resource.
 <p>
 Refresh a new Logical Switch resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVLogicalSwitch [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -212,7 +212,7 @@ Update the "My Logical Switch 1" resource.
 <p>
 Refresh a new Logical Switch resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Update-HPOVLogicalSwitch [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

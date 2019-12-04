@@ -10,7 +10,7 @@
 <p>
 Show the MAC Table for Logical Interconnect resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVLogicalInterconnectMacTable [-InputObject] &lt;Object&gt; [-network] &lt;String&gt; [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVLogicalInterconnectMacTable [-InputObject] &lt;Object&gt; [-network] &lt;String&gt; [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -18,7 +18,7 @@ Show the MAC Table for Logical Interconnect resource(s).
 
 ### Description
 <p>
-This cmdlet will help show the MAC Table of Logical Interconnect resources.  The REST API currently limits the first 100 MAC addresses from the MAC table, regardless of the number of MAC Addresses learned in the table.
+This Cmdlet will help show the MAC Table of Logical Interconnect resources.  The REST API currently limits the first 100 MAC addresses from the MAC table, regardless of the number of MAC Addresses learned in the table.
 
 Use the -Network parameter to specify the Network Name to display learned MAC Addresses.  You can export the results to a CSV file, by providing the full path and filename to export to, using the -ExportFile parameter.
 
@@ -121,7 +121,7 @@ Retrieve the available MAC Addresses learned in "VLAN100" network, and export to
 <p>
 Show the MAC Table for Logical Interconnect resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVLogicalInterconnectMacTable [-InputObject] &lt;Object&gt; [-network] &lt;String&gt; [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVLogicalInterconnectMacTable [-InputObject] &lt;Object&gt; [-network] &lt;String&gt; [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -236,7 +236,7 @@ Retrieve the available MAC Addresses learned in "VLAN100" network, and export to
 <p>
 Show the MAC Table for Logical Interconnect resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVLogicalInterconnectMacTable [-InputObject] &lt;Object&gt; [-network] &lt;String&gt; [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVLogicalInterconnectMacTable [-InputObject] &lt;Object&gt; [-network] &lt;String&gt; [-Export] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

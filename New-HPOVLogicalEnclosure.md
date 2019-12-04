@@ -10,7 +10,7 @@
 <p>
 Create a Logical Enclosure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLogicalEnclosure [-Name] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureGroup] &lt;Object&gt; [-FirmwareBaseline] &lt;String&gt; [-ForceFirmwareBaseline] &lt;Boolean&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -119,7 +119,7 @@ Create a new Logical Enclosure, "My Synergy LE 1", using the specified Enclosure
 <p>
 Create a Logical Enclosure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLogicalEnclosure [-Name] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureGroup] &lt;Object&gt; [-FirmwareBaseline] &lt;String&gt; [-ForceFirmwareBaseline] &lt;Boolean&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -230,7 +230,7 @@ Create a new Logical Enclosure, "My Synergy LE 1", using the specified Enclosure
 <p>
 Create a Logical Enclosure.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVLogicalEnclosure [-Name] &lt;String&gt; [-Enclosure] &lt;Object&gt; [-EnclosureGroup] &lt;Object&gt; [-FirmwareBaseline] &lt;String&gt; [-ForceFirmwareBaseline] &lt;Boolean&gt; [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

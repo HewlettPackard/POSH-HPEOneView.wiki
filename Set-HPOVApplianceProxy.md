@@ -10,7 +10,7 @@
 <p>
 Configure appliance web proxy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [[-Https] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Https] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -65,7 +65,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -112,7 +112,7 @@ Configure the appliance proxy server by providing the required Hostname and Port
 <p>
 Configure appliance web proxy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [[-Https] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Https] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -216,7 +216,7 @@ Configure the appliance proxy server by providing the required Hostname and Port
 <p>
 Configure appliance web proxy.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [[-Https] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVApplianceProxy [-Hostname] &lt;String&gt; [-Port] &lt;Int&gt; [-Username] &lt;String&gt; [-Password] &lt;SecureString&gt; [[-Https] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

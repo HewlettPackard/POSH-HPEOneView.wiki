@@ -10,7 +10,7 @@
 <p>
 Retrieve Logical Interconnect resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLogicalInterconnect [-Name] &lt;String&gt; [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [-Export] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -64,7 +64,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -142,7 +142,7 @@ Returns the Get-HPOVLogicalInterconnect query results to the file c:\myAppliance
 <p>
 Retrieve Logical Interconnect resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLogicalInterconnect [-Name] &lt;String&gt; [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [-Export] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -277,7 +277,7 @@ Returns the Get-HPOVLogicalInterconnect query results to the file c:\myAppliance
 <p>
 Retrieve Logical Interconnect resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVLogicalInterconnect [-Name] &lt;String&gt; [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [-Export] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 

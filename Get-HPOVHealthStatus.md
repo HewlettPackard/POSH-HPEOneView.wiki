@@ -10,13 +10,15 @@
 <p>
 Display appliance health.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVHealthStatus [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 Display the HPE OneView appliance health status.  This includes CPU, Memory and Disk Space.
+
+Minimum required privileges: Read-only
 
 
 ### Parameters
@@ -34,7 +36,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -73,7 +75,7 @@ Get the HPE OneView appliance health.
 <p>
 Display appliance health.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVHealthStatus [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -138,7 +140,7 @@ Get the HPE OneView appliance health.
 <p>
 Display appliance health.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVHealthStatus [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

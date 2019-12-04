@@ -10,7 +10,7 @@
 <p>
 Retrieve user account resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVUser [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -39,7 +39,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -102,7 +102,7 @@ List Sally"s user account from MyAppliance.domain.com.
 <p>
 Retrieve user account resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVUser [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -196,7 +196,7 @@ List Sally"s user account from MyAppliance.domain.com.
 <p>
 Retrieve user account resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVUser [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

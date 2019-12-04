@@ -10,7 +10,7 @@
 <p>
 Create network connection for a server profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [[-ConnectionType] &lt;String&gt;] [-PortId] &lt;String&gt; [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [[-UserDefined] &lt;SwitchParameter&gt;] [[-MAC] &lt;String&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-LagName] &lt;String&gt;] [-BootVolumeSource] &lt;String&gt; [[-Priority] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [[-ConnectionType] &lt;String&gt;] [-PortId] &lt;String&gt; [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [[-UserDefined] &lt;SwitchParameter&gt;] [[-MAC] &lt;String&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-LagName] &lt;String&gt;] [-BootVolumeSource] &lt;String&gt; [[-Priority] &lt;String&gt;] [[-LUN] &lt;Int32&gt;] [[-IscsiIPv4AddressSource] &lt;String&gt;] [[-ISCSIInitatorName] &lt;String&gt;] [[-IscsiIPv4Address] &lt;IPAddress&gt;] [[-IscsiIPv4SubnetMask] &lt;String&gt;] [[-IscsiIPv4Gateway] &lt;IPAddress&gt;] [[-IscsiBootTargetIqn] &lt;String&gt;] [-IscsiPrimaryBootTargetAddress] &lt;IPAddress&gt; [[-IscsiPrimaryBootTargetPort] &lt;Int32&gt;] [[-IscsiSecondaryBootTargetAddress] &lt;IPAddress&gt;] [[-IscsiSecondaryBootTargetPort] &lt;Int32&gt;] [[-IscsiAuthenticationProtocol] &lt;String&gt;] [[-ChapName] &lt;String&gt;] [[-ChapSecret] &lt;SecureString&gt;] [[-MutualChapName] &lt;String&gt;] [[-MutualChapSecret] &lt;SecureString&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -232,7 +232,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -244,7 +244,7 @@ _**System.Management.Automation.PSCustomObject**_
 
  
 
-Returns a connection object which may be used during profile creation with the New-HPOVServerProfile CMDLET
+Returns a connection object which may be used during profile creation with the New-HPOVServerProfile Cmdlet
 
 
 
@@ -331,7 +331,7 @@ Create an HPE Synergy Image Streamer compliant connection.
 <p>
 Create network connection for a server profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [[-ConnectionType] &lt;String&gt;] [-PortId] &lt;String&gt; [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [[-UserDefined] &lt;SwitchParameter&gt;] [[-MAC] &lt;String&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-LagName] &lt;String&gt;] [-BootVolumeSource] &lt;String&gt; [[-Priority] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [[-ConnectionType] &lt;String&gt;] [-PortId] &lt;String&gt; [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [[-UserDefined] &lt;SwitchParameter&gt;] [[-MAC] &lt;String&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-LagName] &lt;String&gt;] [-BootVolumeSource] &lt;String&gt; [[-Priority] &lt;String&gt;] [[-LUN] &lt;Int32&gt;] [[-IscsiIPv4AddressSource] &lt;String&gt;] [[-ISCSIInitatorName] &lt;String&gt;] [[-IscsiIPv4Address] &lt;IPAddress&gt;] [[-IscsiIPv4SubnetMask] &lt;String&gt;] [[-IscsiIPv4Gateway] &lt;IPAddress&gt;] [[-IscsiBootTargetIqn] &lt;String&gt;] [-IscsiPrimaryBootTargetAddress] &lt;IPAddress&gt; [[-IscsiPrimaryBootTargetPort] &lt;Int32&gt;] [[-IscsiSecondaryBootTargetAddress] &lt;IPAddress&gt;] [[-IscsiSecondaryBootTargetPort] &lt;Int32&gt;] [[-IscsiAuthenticationProtocol] &lt;String&gt;] [[-ChapName] &lt;String&gt;] [[-ChapSecret] &lt;SecureString&gt;] [[-MutualChapName] &lt;String&gt;] [[-MutualChapSecret] &lt;SecureString&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -658,7 +658,7 @@ Create an HPE Synergy Image Streamer compliant connection.
 <p>
 Create network connection for a server profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [[-ConnectionType] &lt;String&gt;] [-PortId] &lt;String&gt; [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [[-UserDefined] &lt;SwitchParameter&gt;] [[-MAC] &lt;String&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-LagName] &lt;String&gt;] [-BootVolumeSource] &lt;String&gt; [[-Priority] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileConnection [-ConnectionID] &lt;Int32&gt; [-Network] &lt;Object&gt; [[-ConnectionType] &lt;String&gt;] [-PortId] &lt;String&gt; [[-Name] &lt;String&gt;] [[-RequestedBW] &lt;Int32&gt;] [[-UserDefined] &lt;SwitchParameter&gt;] [[-MAC] &lt;String&gt;] [[-Bootable] &lt;SwitchParameter&gt;] [[-LagName] &lt;String&gt;] [-BootVolumeSource] &lt;String&gt; [[-Priority] &lt;String&gt;] [[-LUN] &lt;Int32&gt;] [[-IscsiIPv4AddressSource] &lt;String&gt;] [[-ISCSIInitatorName] &lt;String&gt;] [[-IscsiIPv4Address] &lt;IPAddress&gt;] [[-IscsiIPv4SubnetMask] &lt;String&gt;] [[-IscsiIPv4Gateway] &lt;IPAddress&gt;] [[-IscsiBootTargetIqn] &lt;String&gt;] [-IscsiPrimaryBootTargetAddress] &lt;IPAddress&gt; [[-IscsiPrimaryBootTargetPort] &lt;Int32&gt;] [[-IscsiSecondaryBootTargetAddress] &lt;IPAddress&gt;] [[-IscsiSecondaryBootTargetPort] &lt;Int32&gt;] [[-IscsiAuthenticationProtocol] &lt;String&gt;] [[-ChapName] &lt;String&gt;] [[-ChapSecret] &lt;SecureString&gt;] [[-MutualChapName] &lt;String&gt;] [[-MutualChapSecret] &lt;SecureString&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

@@ -10,14 +10,14 @@
 <p>
 List Directory Groups from the configured LDAP Directory.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVLdapGroups [-Directory] &lt;Object&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [-GroupName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVLdapGroups [-Directory] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [-GroupName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will display the available Authentication Directory security groups.  The displayed Directory Groups can then be used to define new Directory Group Role assignment on the appliance with the New-HPOVLdapGroup cmdlet.
+This Cmdlet will display the available Authentication Directory security groups.  The displayed Directory Groups can then be used to define new Directory Group Role assignment on the appliance with the New-HPOVLdapGroup Cmdlet.
 
 
 ### Parameters
@@ -123,7 +123,7 @@ Automate list of Directory Groups from Domain99 with the provided password, sear
 <p>
 List Directory Groups from the configured LDAP Directory.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVLdapGroups [-Directory] &lt;Object&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [-GroupName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVLdapGroups [-Directory] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [-GroupName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -244,7 +244,7 @@ Automate list of Directory Groups from Domain99 with the provided password, sear
 <p>
 List Directory Groups from the configured LDAP Directory.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Show-HPOVLdapGroups [-Directory] &lt;Object&gt; [-UserName] &lt;String&gt; [-Password] &lt;SecureString&gt; [-GroupName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Show-HPOVLdapGroups [-Directory] &lt;Object&gt; [[-Credential] &lt;PSCredential&gt;] [-GroupName] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

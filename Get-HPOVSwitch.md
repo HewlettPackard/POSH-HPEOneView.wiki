@@ -10,7 +10,7 @@
 <p>
 Get a Switch resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSwitch [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVSwitch [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -106,7 +106,7 @@ Get the "10.1.1.1" switch resource.
 <p>
 Get a Switch resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSwitch [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVSwitch [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -204,7 +204,7 @@ Get the "10.1.1.1" switch resource.
 <p>
 Get a Switch resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVSwitch [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVSwitch [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>

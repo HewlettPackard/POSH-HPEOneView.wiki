@@ -10,7 +10,7 @@
 <p>
 Create volume attachment for a server profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfileAttachVolume [-Volume] &lt;Array&gt; [-VolumeID] &lt;Int32&gt; [-LunIdType] &lt;String&gt; [[-BootVolume] &lt;SwitchParameter&gt;] [[-TargetPortAssignment] &lt;SwitchParameter&gt;] [[-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileAttachVolume [-Name] &lt;Object&gt; [-ServerProfile] &lt;Object&gt; [[-PassThru] &lt;SwitchParameter&gt;] [-VolumeID] &lt;Int32&gt; [[-VolumeTemplate] &lt;Object&gt;] [-StoragePool] &lt;Object&gt; [[-SnapshotStoragePool] &lt;Object&gt;] [-StorageSystem] &lt;Object&gt; [-Capacity] &lt;Int64&gt; [[-ProvisioningType] &lt;String&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-EnableAdaptiveOptimization] &lt;Bool&gt;] [[-PerformancePolicy] &lt;HPOneView.Storage.PerformancePolicy&gt;] [[-EnableEncryption] &lt;bool&gt;] [[-CachePinning] &lt;bool&gt;] [[-VolumeSet] &lt;HPOneView.Storage.VolumeSet&gt;] [[-EnableIOPSLimit] &lt;bool&gt;] [[-IOPSLimit] &lt;int&gt;] [[-EnableDataTransferLimit] &lt;bool&gt;] [[-DataTransferLimit] &lt;int&gt;] [[-Folder] &lt;HPOneView.Storage.NimbleFolder&gt;] [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [-HostOStype] &lt;String&gt; [[-BootVolume] &lt;SwitchParameter&gt;] [[-TargetPortAssignment] &lt;SwitchParameter&gt;] [[-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -343,7 +343,7 @@ Create a new ephemeral storage volume attachment, using a storage volume templat
 <p>
 Create volume attachment for a server profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfileAttachVolume [-Volume] &lt;Array&gt; [-VolumeID] &lt;Int32&gt; [-LunIdType] &lt;String&gt; [[-BootVolume] &lt;SwitchParameter&gt;] [[-TargetPortAssignment] &lt;SwitchParameter&gt;] [[-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileAttachVolume [-Name] &lt;Object&gt; [-ServerProfile] &lt;Object&gt; [[-PassThru] &lt;SwitchParameter&gt;] [-VolumeID] &lt;Int32&gt; [[-VolumeTemplate] &lt;Object&gt;] [-StoragePool] &lt;Object&gt; [[-SnapshotStoragePool] &lt;Object&gt;] [-StorageSystem] &lt;Object&gt; [-Capacity] &lt;Int64&gt; [[-ProvisioningType] &lt;String&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-EnableAdaptiveOptimization] &lt;Bool&gt;] [[-PerformancePolicy] &lt;HPOneView.Storage.PerformancePolicy&gt;] [[-EnableEncryption] &lt;bool&gt;] [[-CachePinning] &lt;bool&gt;] [[-VolumeSet] &lt;HPOneView.Storage.VolumeSet&gt;] [[-EnableIOPSLimit] &lt;bool&gt;] [[-IOPSLimit] &lt;int&gt;] [[-EnableDataTransferLimit] &lt;bool&gt;] [[-DataTransferLimit] &lt;int&gt;] [[-Folder] &lt;HPOneView.Storage.NimbleFolder&gt;] [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [-HostOStype] &lt;String&gt; [[-BootVolume] &lt;SwitchParameter&gt;] [[-TargetPortAssignment] &lt;SwitchParameter&gt;] [[-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -684,7 +684,7 @@ Create a new ephemeral storage volume attachment, using a storage volume templat
 <p>
 Create volume attachment for a server profile.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfileAttachVolume [-Volume] &lt;Array&gt; [-VolumeID] &lt;Int32&gt; [-LunIdType] &lt;String&gt; [[-BootVolume] &lt;SwitchParameter&gt;] [[-TargetPortAssignment] &lt;SwitchParameter&gt;] [[-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileAttachVolume [-Name] &lt;Object&gt; [-ServerProfile] &lt;Object&gt; [[-PassThru] &lt;SwitchParameter&gt;] [-VolumeID] &lt;Int32&gt; [[-VolumeTemplate] &lt;Object&gt;] [-StoragePool] &lt;Object&gt; [-SnapshotStoragePool] &lt;Object&gt; [-StorageSystem] &lt;Object&gt; [-Capacity] &lt;Int64&gt; [[-ProvisioningType] &lt;String&gt;] [[-Full] &lt;SwitchParameter&gt;] [[-Permanent] &lt;SwitchParameter&gt;] [[-DataProtectionLevel] &lt;String&gt;] [[-EnableAdaptiveOptimization] &lt;Bool&gt;] [-LunIdType] &lt;String&gt; [-LunID] &lt;Int32&gt; [-HostOStype] &lt;String&gt; [[-BootVolume] &lt;SwitchParameter&gt;] [[-TargetPortAssignment] &lt;SwitchParameter&gt;] [[-TargetAddresses] &lt;Array&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>

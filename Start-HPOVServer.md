@@ -10,7 +10,7 @@
 <p>
 Power on Server Resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Start-HPOVServer [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -140,7 +140,7 @@ Power on the specific server device by passing the Server Profile Object via pip
 <p>
 Power on Server Resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Start-HPOVServer [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -272,7 +272,7 @@ Power on the specific server device by passing the Server Profile Object via pip
 <p>
 Power on Server Resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Start-HPOVServer [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

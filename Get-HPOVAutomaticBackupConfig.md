@@ -10,9 +10,9 @@
 <p>
 Retrieve automatic appliance backup configuration.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>Get-HPOVAutomaticBackupConfig [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVAutomaticBackupConfig [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
@@ -20,7 +20,9 @@ HPE OneView provides the ability to save your configuration settings and managem
 
 The backup process involves creating a backup file and then downloading that file so that you can store it to a safe and secure (off-appliance) location for future use. You can schedule automatic backup operations and designate a remote location for the backup file.
 
-This Cmdlet will get the automatic backup configuration from the connected appliance(s).  Use Set-HPOVAutomaticBackupConfig to set a new automatic backup policy for the appliance(s).
+This Cmdlet will get the automatic backup configuration from the connected appliance(s). Use Set-HPOVAutomaticBackupConfig to set a new automatic backup policy for the appliance(s).
+
+Minimum required permissions: Read only
 
 
 ### Parameters
@@ -30,7 +32,7 @@ Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property 
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -38,7 +40,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -64,6 +66,7 @@ Multiple appliance automatic backup configuration objects.
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-HPOVAutomaticBackupConfig
+
 Appliance Enabled Server             Protocol Directory Interval Days         Time
 --------- ------- ------             -------- --------- -------- ----         ----
 Appliance True    scphost.domain.com SCP                WEEKLY   {MO, WE, FR} 18:00
@@ -88,7 +91,7 @@ Get the configured automatic backup setting of the appliance.
 <p>
 Retrieve automatic appliance backup configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAutomaticBackupConfig [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -168,7 +171,7 @@ Get the configured automatic backup setting of the appliance.
 <p>
 Retrieve automatic appliance backup configuration.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVAutomaticBackupConfig [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 

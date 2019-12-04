@@ -10,14 +10,14 @@
 <p>
 Create Server Profile disk controller policy object.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfileLogicalDiskController [-ControllerID] &lt;Object&gt; [-Mode] &lt;String&gt; [[-Initialize] &lt;SwitchParameter&gt;] [[-WriteCache] &lt;String&gt;] [-LogicalDisk] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileLogicalDiskController [-ControllerID] &lt;Object&gt; [-Mode] &lt;String&gt; [[-Initialize] &lt;SwitchParameter&gt;] [[-WriteCache] &lt;String&gt;] [[-ImportExistingConfiguration] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This helper CMDLET will create a Logical Disk controller object to then be assigned to a Server Profile Template or Server Profile using the -LogicalDisk parameter.
+This helper Cmdlet will create a Logical Disk controller object to then be assigned to a Server Profile Template or Server Profile using the -LogicalDisk parameter.
 
 
 ### Parameters
@@ -153,7 +153,7 @@ Create a RAID5 Logical Disk for a Server Profile using D3940 storage, and a spec
 <p>
 Create Server Profile disk controller policy object.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfileLogicalDiskController [-ControllerID] &lt;Object&gt; [-Mode] &lt;String&gt; [[-Initialize] &lt;SwitchParameter&gt;] [[-WriteCache] &lt;String&gt;] [-LogicalDisk] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileLogicalDiskController [-ControllerID] &lt;Object&gt; [-Mode] &lt;String&gt; [[-Initialize] &lt;SwitchParameter&gt;] [[-WriteCache] &lt;String&gt;] [[-ImportExistingConfiguration] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -296,7 +296,7 @@ Create a RAID5 Logical Disk for a Server Profile using D3940 storage, and a spec
 <p>
 Create Server Profile disk controller policy object.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVServerProfileLogicalDiskController [-ControllerID] &lt;Object&gt; [-Mode] &lt;String&gt; [[-Initialize] &lt;SwitchParameter&gt;] [[-WriteCache] &lt;String&gt;] [-LogicalDisk] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVServerProfileLogicalDiskController [-ControllerID] &lt;Object&gt; [-Mode] &lt;String&gt; [[-Initialize] &lt;SwitchParameter&gt;] [[-WriteCache] &lt;String&gt;] [[-ImportExistingConfiguration] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>

@@ -10,14 +10,14 @@
 <p>
 Retrieve Uplink Set resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVUplinkSet [-Name] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt; [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVUplinkSet [-LogicalInterconnect] &lt;Object&gt; [-Type] &lt;String&gt; [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet will retrieve the list of all Uplink Sets or specific by the name.  The cmdlet will only display provisioned Uplink Sets that are members of a Logical Interconnect resource.  To view Uplink Sets of a Logical Interconnect Group, use the Get-HPOVLogicalInterconnectGroup CMDLET.
+This Cmdlet will retrieve the list of all Uplink Sets or specific by the name.  The Cmdlet will only display provisioned Uplink Sets that are members of a Logical Interconnect resource.  To view Uplink Sets of a Logical Interconnect Group, use the Get-HPOVLogicalInterconnectGroup Cmdlet.
 
 
 ### Parameters
@@ -63,7 +63,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -133,7 +133,7 @@ Get the "Production Networks" Uplink Set that is associated with "Encl1-LI" Logi
 <p>
 Retreive Uplink Set resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVUplinkSet [-Name] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt; [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVUplinkSet [-LogicalInterconnect] &lt;Object&gt; [-Type] &lt;String&gt; [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
@@ -259,7 +259,7 @@ Get the "Production Networks" Uplink Set that is associated with "Encl1-LI" Logi
 <p>
 Retreive Uplink Set resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVUplinkSet [-Name] &lt;String&gt; [-LogicalInterconnect] &lt;Object&gt; [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVUplinkSet [-LogicalInterconnect] &lt;Object&gt; [-Type] &lt;String&gt; [[-Report] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [-ExportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>

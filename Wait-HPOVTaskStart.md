@@ -10,7 +10,7 @@
 <p>
 Wait for a task to start.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Wait-HPOVTaskStart [-InputObject] &lt;Object&gt; [[-resourceName] &lt;String&gt;] [[-Timeout] &lt;TimeSpan&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -74,7 +74,7 @@ Task async object
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $Task = Add-HPOVServer -Hostname MyiLO.domain.com -Username Administrator -Password password | Wait-HPOVTaskStart
 </pre>
-Add a new Server Device to the appliance, wait for the asyncronous task to enter Starting State, and save the task object.
+Add a new Server Device to the appliance, wait for the Asynchronous task to enter Starting State, and save the task object.
 
 
 
@@ -94,7 +94,7 @@ Add a new Server Device to the appliance, wait for the asyncronous task to enter
 <p>
 Wait for a task to start.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Wait-HPOVTaskStart [-InputObject] &lt;Object&gt; [-resourceName] &lt;String&gt; [-Timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -175,7 +175,7 @@ Add a new Server Device to the appliance, wait for the asyncronous task to enter
 <p>
 Wait for a task to start.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Wait-HPOVTaskStart [-InputObject] &lt;Object&gt; [-resourceName] &lt;String&gt; [-Timeout] &lt;TimeSpan&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

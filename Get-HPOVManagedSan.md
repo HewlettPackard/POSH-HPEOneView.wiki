@@ -10,13 +10,13 @@
 <p>
 Retrieve Managed SAN resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVManagedSan [-Name] &lt;String&gt; [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-This cmdlet is used to display or list the available Managed SAN resources in the appliance.
+This Cmdlet is used to display or list the available Managed SAN resources in the appliance.
 
 
 ### Parameters
@@ -44,7 +44,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -99,7 +99,7 @@ Show the "Fabric A" Managed SAN resource object.
 <p>
 Retrieve Managed SAN resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVManagedSan [-Name] &lt;String&gt; [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -191,7 +191,7 @@ Show the "Fabric A" Managed SAN resource object.
 <p>
 Retrieve Managed SAN resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVManagedSan [-Name] &lt;String&gt; [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 

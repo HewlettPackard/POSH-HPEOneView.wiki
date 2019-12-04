@@ -10,7 +10,7 @@
 <p>
 Configure new Remote Support contact.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVRemoteSupportContact [-Firstname] &lt;String&gt; [-Lastname] &lt;String&gt; [-Email] &lt;String&gt; [-PrimaryPhone] &lt;String&gt; [[-AlternatePhone] &lt;String&gt;] [[-Language] &lt;String&gt;] [[-Notes] &lt;String&gt;] [[-Default] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -74,7 +74,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -115,7 +115,7 @@ Configure a new user who is the default contact.
 <p>
 Configure new Remote Support contact.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVRemoteSupportContact [-Firstname] &lt;String&gt; [-Lastname] &lt;String&gt; [-Email] &lt;String&gt; [-PrimaryPhone] &lt;String&gt; [[-AlternatePhone] &lt;String&gt;] [[-Language] &lt;String&gt;] [[-Notes] &lt;String&gt;] [[-Default] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -222,7 +222,7 @@ Configure a new user who is the default contact.
 <p>
 Configure new Remote Support contact.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVRemoteSupportContact [-Firstname] &lt;String&gt; [-Lastname] &lt;String&gt; [-Email] &lt;String&gt; [-PrimaryPhone] &lt;String&gt; [[-AlternatePhone] &lt;String&gt;] [[-Language] &lt;String&gt;] [[-Notes] &lt;String&gt;] [[-Default] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

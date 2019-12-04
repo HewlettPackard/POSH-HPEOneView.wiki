@@ -10,7 +10,7 @@
 <p>
 REmove installed licenses on the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLicense [-InputObject] &lt;HPOneView.Appliance.License&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -104,7 +104,7 @@ Get all installed licenses and remove them.
 <p>
 REmove installed licenses on the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLicense [-InputObject] &lt;HPOneView.Appliance.License&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -202,7 +202,7 @@ Get all installed licenses and remove them.
 <p>
 REmove installed licenses on the appliance.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLicense [-InputObject] &lt;HPOneView.Appliance.License&gt; [-ApplianceConnection] &lt;Object&gt; [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

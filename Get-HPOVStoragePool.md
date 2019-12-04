@@ -10,7 +10,7 @@
 <p>
 Retrieve Storage Pool resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStoragePool [[-Name] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-Label] &lt;Object&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Managed] &lt;SwitchParameter&gt;] [[-Unmanaged] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -184,7 +184,7 @@ Returns the storage pool resource "HP_CPG1" on the storage system "HP_3PAR_1"
 <p>
 Retrieve Storage Pool resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStoragePool [[-Name] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-Label] &lt;Object&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Managed] &lt;SwitchParameter&gt;] [[-Unmanaged] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -362,7 +362,7 @@ Returns the storage pool resource "HP_CPG1" on the storage system "HP_3PAR_1"
 <p>
 Retrieve Storage Pool resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVStoragePool [[-Name] &lt;String&gt;] [[-StorageSystem] &lt;Object&gt;] [[-Label] &lt;Object&gt;] [[-Scope] &lt;Object&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Managed] &lt;SwitchParameter&gt;] [[-Unmanaged] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,7 +10,7 @@
 <p>
 Rename or set a description to a Server Hardware Type resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVServerHardwareType [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -91,7 +91,7 @@ Rename the default "BL460c Gen9 1" server hardware type resource to a new name.
 <p>
 Rename or set a description to a Server Hardware Type resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVServerHardwareType [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -174,7 +174,7 @@ Rename the default "BL460c Gen9 1" server hardware type resource to a new name.
 <p>
 Rename or set a description to a Server Hardware Type resource.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVServerHardwareType [-InputObject] &lt;Object&gt; [-Name] &lt;String&gt; [[-Description] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

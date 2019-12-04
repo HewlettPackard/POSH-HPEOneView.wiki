@@ -10,7 +10,7 @@
 <p>
 Remove a Logical Interconnect Group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLogicalInterconnectGroup [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -107,7 +107,7 @@ Search for all logical interconnect groups and remove them from all connected ap
 <p>
 Remove a Logical Interconnect Group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLogicalInterconnectGroup [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -207,7 +207,7 @@ Search for all logical interconnect groups and remove them from all connected ap
 <p>
 Remove a Logical Interconnect Group.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVLogicalInterconnectGroup [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

@@ -10,9 +10,9 @@
 <p>
 Generate and download or remote save appliance backup.
 
-### Synatx
+### Syntax
 <p>
-<pre><code>New-HPOVBackup [-Location] &lt;String&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVBackup [-Location] &lt;String&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
@@ -20,7 +20,7 @@ HPE OneView provides the ability to save your configuration settings and managem
 
 The backup process involves creating a backup file and then downloading that file so that you can store it to a safe and secure (off-appliance) location for future use. You can schedule automatic backup operations and designate a remote location for the backup file.
 
-Use this cmdlet to generate and download an appliance configuration backup file for backup purposes.  The backup file does not contain user account passwords.  The backup file is not meant to restore to other appliance for quick provisioning, as it is an encrypted TAR GZIP file.
+Use this Cmdlet to generate and download an appliance configuration backup file for backup purposes.  The backup file does not contain user account passwords.  The backup file is not meant to restore to other appliance for quick provisioning, as it is an encrypted TAR GZIP file.
 
 If an automatic backup policy is configured on the appliance, the Cmdlet is instruct the appliance to offload the newly created backup to the remote location.  If you wish to download the backup, use the -Location and -Force parameters, which will initiate a download to the value provided.
 
@@ -32,7 +32,7 @@ Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property 
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Async &lt;SwitchParameter&gt;<p>
 Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
@@ -55,7 +55,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -86,15 +86,16 @@ This command will generate a new backup, and if a remote location is configured,
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-New-HPOVBackup "c:	emp" -Force
+New-HPOVBackup -Location C:\Temp -Force
 </pre>
-This command will save the Appliance backup file to C:	emp
+This command will save the Appliance backup file to C:\temp
 
 
 
 ### Related Links
 
 * [Get-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVBackup)
+* [New-HPOVRestore](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVRestore)
 * [Save-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVBackup)
 
 
@@ -108,7 +109,7 @@ This command will save the Appliance backup file to C:	emp
 <p>
 Generate and download or remote save appliance backup.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVBackup [-Location] &lt;String&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -210,7 +211,7 @@ This command will save the Appliance backup file to C:	emp
 <p>
 Generate and download or remote save appliance backup.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVBackup [-Location] &lt;String&gt; [[-Force] &lt;SwitchParameter&gt;] [[-Async] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
 

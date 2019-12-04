@@ -10,14 +10,20 @@
 <p>
 Generate iLO SSO Token.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt; [[-RemoteConsoleOnly] &lt;SwitchParameter&gt;] [[-IloRestSession] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt; [[-IloRestSession] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Obtain an iLO SSO Token URL to authenticate to an iLO.  If the server hardware is unsupported, the resulting URL will not use SSO and the iLO web interface will prompt for credentials. Note, this is not supported on G7 or earlier servers.
+Obtain an iLO SSO Token URL to authenticate to an iLO.  If the server hardware is unsupported, the resulting URL will not use SSO and the iLO web interface will prompt for credentials.
+
+Note: this is not supported on G7 or earlier servers.
+
+The generated SSO object or URL can be used with other HPE libraries that support iLO session tokens.
+
+Minimum required privileges: Read-only. Know that your user account role within OneView will be mapped to a specific iLO role.  Please review the HPE OneView online help for more information, searching for "Mapping of SSO roles".
 
 
 ### Parameters
@@ -105,6 +111,8 @@ Generate iLO SSO Object that can then be used with the HPRESTCmdlets.
 
 ### Related Links
 
+* [Get-HPOVServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServer)
+* [Get-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVServerProfile)
 
 
 ***
@@ -117,7 +125,7 @@ Generate iLO SSO Object that can then be used with the HPRESTCmdlets.
 <p>
 Generate iLO SSO Token.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt; [[-RemoteConsoleOnly] &lt;SwitchParameter&gt;] [[-IloRestSession] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt; [[-IloRestSession] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
@@ -226,7 +234,7 @@ Generate iLO SSO Object that can then be used with the HPRESTCmdlets.
 <p>
 Generate iLO SSO Token.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt; [[-RemoteConsoleOnly] &lt;SwitchParameter&gt;] [[-IloRestSession] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVIloSso [-InputObject] &lt;Object&gt; [[-IloRestSession] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>

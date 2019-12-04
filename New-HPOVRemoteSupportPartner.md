@@ -10,7 +10,7 @@
 <p>
 Retrieve Remote Support Default Site.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVRemoteSupportPartner [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-PartnerId] &lt;Int&gt; [[-Default] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -54,7 +54,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -101,7 +101,7 @@ Define a new authorized HPE Support partner, and make it the default appliance S
 <p>
 Retrieve Remote Support Default Site.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVRemoteSupportPartner [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-PartnerId] &lt;Int&gt; [[-Default] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -194,7 +194,7 @@ Define a new authorized HPE Support partner, and make it the default appliance S
 <p>
 Retrieve Remote Support Default Site.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>New-HPOVRemoteSupportPartner [-Name] &lt;String&gt; [-Type] &lt;String&gt; [-PartnerId] &lt;Int&gt; [[-Default] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 

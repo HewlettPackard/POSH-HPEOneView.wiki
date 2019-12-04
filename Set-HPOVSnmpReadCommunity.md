@@ -10,7 +10,7 @@
 <p>
 Set SNMP Read Community.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVSnmpReadCommunity [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -39,7 +39,7 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**None.  You cannot pipe objects to this cmdlet.**_
+_**None.  You cannot pipe objects to this Cmdlet.**_
 
  
 
@@ -78,7 +78,7 @@ Set the appliance SNMP Read Community string to the new value.
 <p>
 Set SNMP Read Community.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVSnmpReadCommunity [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
@@ -148,7 +148,7 @@ Set the appliance SNMP Read Community string to the new value.
 <p>
 Set SNMP Read Community.
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Set-HPOVSnmpReadCommunity [-Name] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 

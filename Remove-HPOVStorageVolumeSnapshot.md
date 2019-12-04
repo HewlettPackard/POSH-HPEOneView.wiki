@@ -10,7 +10,7 @@
 <p>
 Remove storage volume snapshot resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStorageVolumeSnapshot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -109,7 +109,7 @@ Remove all Storage Volume Snapshots managed by HPE OneView.
 <p>
 Remove storage volume snapshot resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStorageVolumeSnapshot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
@@ -212,7 +212,7 @@ Remove all Storage Volume Snapshots managed by HPE OneView.
 <p>
 Remove storage volume snapshot resource(s).
 
-### Synatx
+### Syntax
 <p>
 <pre><code>Remove-HPOVStorageVolumeSnapshot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
