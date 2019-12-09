@@ -1,4 +1,6 @@
-﻿<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+<a name="top"></a>
  <h4><a href="#1.20">Library Version 1.20</a></h4>
  <a name="1.20"></a>
 

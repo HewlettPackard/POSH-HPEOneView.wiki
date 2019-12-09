@@ -1,4 +1,6 @@
-﻿<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+    
+<a name="top"></a>
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
@@ -8,7 +10,7 @@
 
 ## Get-HPOVOSDeploymentPlanAttribute
 <p>
-Get HPE Synergy Image Streamer deployment plan parameters.
+Get OS deployment plan parameters and attributes.
 
 ### Syntax
 <p>
@@ -16,7 +18,11 @@ Get HPE Synergy Image Streamer deployment plan parameters.
 
 ### Description
 <p>
-HPE Synergy Image Streamer allows administrators to rapidly provision stateless operating systems along with bare metal provisioning.  An OS Deployment Plan dicates the characteristics of the OS, including vendor, version, boot disk size, and OS personalization parameters.  This Cmdlet will return OS Deployment Plan available and editable parameters.
+An OS Deployment Plan is a recipe on how to deploy and configure an operating system, which has been created and is managed from on the associated OS deployment server.  It will contain custom attributes that are necessary to personalize the OS deployment plan.  The supported OS deployment server is HPE Image Streamer for Synergy.
+
+Use this Cmdlet to return defined OS deployment plan custom attributes from a specified OS deployment plan.
+
+Minimum required privileges: Read-only
 
 
 ### Parameters
@@ -51,7 +57,7 @@ _**HPOneView.ServerProfile.OSDeployment.OSDeploymentParameter**_
 
  
 
-The object containined the Name of the parameter, and its default Value.
+The object contained the Name of the parameter, and its default Value.
 
 
 
@@ -79,6 +85,7 @@ Get OS deployment plan attributes, and set DHCP for the two network connections.
 
 ### Related Links
 
+* [Get-HPOVOSDeploymentPlan](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVOSDeploymentPlan)
 
 
 ***

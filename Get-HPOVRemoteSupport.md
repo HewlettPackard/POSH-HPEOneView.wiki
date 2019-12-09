@@ -1,4 +1,6 @@
-﻿<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+    
+<a name="top"></a>
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
@@ -12,14 +14,15 @@ Retrieve appliance Remote Support configuration.
 
 ### Syntax
 <p>
-<pre><code>Get-HPOVRemoteSupport [-ApplianceConnection] &lt;Array&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVRemoteSupport [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 Register with Hewlett Packard Enterprise to allow automatic case creation for hardware failures on servers and enclosures and to enable Proactive Care. Once enabled, all eligible devices added in the future will be automatically enabled for remote support.
 
-Eligible devices are Gen8 and newer blades and enclosures.
-NOTE: Servers must be at iLO 2.1 firmware level or above to be enabled for remote support
+Eligible devices are Gen8 and newer blades and enclosures. 
+
+WARNING: Servers must be at iLO 2.1 firmware level or above to be enabled for remote support
 
 Hewlett Packard Enterprise will contact you to ship a replacement part or send an engineer for devices that are under warranty or support contract.
 
@@ -27,8 +30,11 @@ Remote support enables Proactive Care services including Proactive Scan reports 
 
 Remote support is secure. No business data is collected, only device-specific configuration and fault data. All communications are outbound only and use industry standard TLS encryption ensuring confidentiality and integrity of the information.
 
- Once the appliance is configured, it cannot be unauthorized or disabled.
- Use this Cmdlet to get the appliance"s current Remote Support configuration.  This Cmdlet does not return device collection data or schedules.
+Once the appliance is configured, it cannot be unauthorized or disabled.
+
+Use this Cmdlet to get the appliance"s current Remote Support configuration. This Cmdlet does not return device collection data or schedules.
+
+Minimum required privileges: Read-only
 
 
 ### Parameters
@@ -38,7 +44,7 @@ Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property 
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -54,11 +60,11 @@ _**None.  You cannot pipe objects to this Cmdlet.**_
 
 ### Return Values
 
-_**The setting object with updated parameters.**_
+_**HPOneView.Appliance.RemoteSupport.Configuration**_
 
  
 
-
+The setting object with updated parameters.
 
 
 
@@ -66,6 +72,7 @@ _**The setting object with updated parameters.**_
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-HPOVRemoteSupport
+
 Appliance              Enabled Company   AutoEnableDevices MarketingOptIn InsightOnlineEnabled
 ---------              ------- -------   ----------------- -------------- --------------------
 myappliance.domain.com True    MyCompany False             False          False</pre>

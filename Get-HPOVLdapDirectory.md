@@ -1,4 +1,6 @@
-﻿<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+    
+<a name="top"></a>
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
@@ -17,7 +19,16 @@ Get configured Authentication Directories
 
 ### Description
 <p>
+You can configure HPE OneView to use an external enterprise directory service for user authentication. HPE OneView supports the following enterprise directory services:
+
+    * Active Directory
+    * OpenLDAP
+
+When you use a directory service, directory users are granted HPE OneView permissions using their group membership in the directory. After defining a directory service, use the User and Groups screen to define permissions for directory groups. Directory groups are assigned one or more HPE OneView permissions. A directory user is assigned the HPE OneView permissions that represent the union of the permissions for all the directory groups that the user is a member of. Only after permissions are defined for directory groups, directory users are authenticated into the appliance.
+
 This Cmdlet will retrieve the configured authentication directory(ies) configured on the appliance.
+
+Minimum required privileges: Read-only
 
 
 ### Parameters
@@ -71,6 +82,7 @@ Multiple Authentication Directory settings objects
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-HPOVLdapDirectory
+
 Appliance    Name    Type Root              Search Context         Directory Servers
 ---------    ----    ---- ----              --------------         -----------------
 MyAppliance1 domain1 AD   dc=domain1,dc=com ou=Admins,ou=domain1.. {dc1.domain1.com:636, dc2.domain1.com:636}

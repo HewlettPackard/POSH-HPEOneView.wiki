@@ -1,4 +1,6 @@
-﻿<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+    
+<a name="top"></a>
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
@@ -16,7 +18,16 @@ View Managed SAN Zones.
 
 ### Description
 <p>
-This Cmdlet will dispay the Managed SAN Zone details, which include Zone Name, state, status, Managed SAN and Alias members with their WWN(s).  By default, all SAN Zones will be returned.  You can filter the results based on Managed SAN resource.
+SANs are Fibre Channel (FC) or Fibre Channel over Ethernet (FCoE) storage area networks that connect servers to storage systems. The possible states for SANs are:
+
+    * Discovered - A SAN that is not associated with a network. SANs are automatically discovered when a SAN manager is added to HPE OneView.
+    * Managed - A SAN that is associated with one or more networks in HPE OneView. Only managed SANs can be configured to be automatically zoned by HPE OneView.
+
+The SAN Endpoints, or SAN zones, contain all device ports actively logged into or configured to log in to a SAN.
+
+This Cmdlet will display the Managed SAN Zone details, which include Zone Name, state, status, Managed SAN and Alias members with their WWN(s). By default, all SAN Zones will be returned. You can filter the results based on Managed SAN resource.
+
+Minimum required privileges: Read-only
 
 
 ### Parameters
@@ -60,6 +71,7 @@ Managed SAN Zone resource object
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 Get-HPOVSanZone
 Appliance SAN    Name       State   Status Members
+
 --------- ---    ----       -----   ------ -------
 appliance SAN1_1 dummy_zone Managed OK
 appliance SAN1_0 dummy_zone Managed OK
@@ -71,7 +83,8 @@ Return all SAN Zones from the appliance(s).
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVManagedSan SAN1_0 | Get-HPOVSanZone
+Get-HPOVManagedSan -Name SAN1_0 | Get-HPOVSanZone
+
 Appliance SAN    Name       State   Status Members
 --------- ---    ----       -----   ------ -------
 appliance SAN1_0 dummy_zone Managed OK
@@ -82,8 +95,7 @@ Return the specific SAN Zone for the specified Managed SAN resource from the app
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-Get-HPOVManagedSan SAN1_0 | Get-HPOVSanZone
-$Zones = Get-HPOVManagedSan SAN1_0 | Get-HPOVSanZone
+$Zones = Get-HPOVManagedSan -Name SAN1_0 | Get-HPOVSanZone
 $Zones | ? Name -eq "Node_1_7"
 
 Appliance SAN    Name     State   Status Members
@@ -105,6 +117,7 @@ Get the Zone information from the specific Managed SAN, then display the associa
 
 ### Related Links
 
+* [Get-HPOVManagedSan](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVManagedSan)
 
 
 ***

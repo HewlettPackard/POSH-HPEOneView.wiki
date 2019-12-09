@@ -1,4 +1,6 @@
-﻿<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+    
+<a name="top"></a>
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
@@ -16,7 +18,24 @@ Retrieve Power Device (iPDU) resource(s).
 
 ### Description
 <p>
-Obtain a collection of power device resources which have the specified name, and display the information about the power device.
+Power delivery devices provide power to IT hardware. A typical power topology in a data center includes power delivery devices such as power feeds, breaker panels, branch circuits, and power distribution units (PDUs), as well as the load segments, outlet bars, and outlet components of these devices. Adding your power delivery devices to the appliance enables power management using thermal limits, rated capacity, and derated capacity.
+
+This Cmdlet will retrieve the following classes of devices:
+
+    * Intelligent Power Distribution Units (iPDUs), which the appliance can automatically discover and control.
+    * Other power delivery devices that the appliance cannot discover. By manually adding these devices to the appliance, they become available for tracking, inventory, and power management purposes.
+
+Regardless of how power delivery devices are added to the appliance, the appliance automatically generates the same types of analysis (capacity, redundancy, and configuration). For iPDUs, the appliance gathers statistical data and reports errors.
+
+Connectivity and synchronization with the appliance
+
+The appliance monitors the connectivity status of iPDUs. If the appliance loses connectivity with an iPDU, an alert displays until connectivity is restored. The appliance will try to resolve connectivity issues and clear the alert automatically, but if it cannot, you must resolve the issue and manually refresh the iPDU to bring it in synchronization with the appliance.
+
+The appliance also monitors iPDU to remain synchronized with changes to hardware and power connections. However, some changes to devices made outside of the control of the appliance (from iLO or the OA, for example) may cause them to become out of synchronization with the appliance. You may have to manually refresh devices that lose synchronization with the appliance.
+
+NOTE:  Hewlett Packard Enterprise recommends that you do not use iLO or the OA to make changes to a device. Making changes to a device from its iLO or OA could cause it to lose synchronization with the appliance.
+
+Minimum required privileges: Read-only
 
 
 ### Parameters
@@ -81,7 +100,7 @@ Return all the power devices managed by this appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$powerDeviceA = Get-HPOVPowerDevice "iPDU_A"
+$powerDeviceA = Get-HPOVPowerDevice -Name "iPDU_A"
 </pre>
 Return the power device resource with name "iPDU_A".
 

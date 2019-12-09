@@ -1,4 +1,6 @@
-﻿<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+    
+<a name="top"></a>
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
@@ -12,11 +14,28 @@ Retrieve Logical Interconnect resource(s).
 
 ### Syntax
 <p>
-<pre><code>Get-HPOVLogicalInterconnect [-Name] &lt;String&gt; [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [-ApplianceConnection] &lt;Object&gt; [-Export] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVLogicalInterconnect [[-Name] &lt;String&gt;] [[-NonCompliant] &lt;SwitchParameter&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [[-Export] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Retrieves a list of all Logical Interconnect or just specific ones via a query if the name parameter is provided.  The output can be sent to a file using the exportFile parameter.
+A logical interconnect is a single administrative entity that consists of the configuration for a set of interconnects in a single enclosure or an HPE Synergy frame link topology, and includes:
+
+    * The uplink sets, which connect to data center networks.
+    * The mapping of networks to physical uplink ports, which is defined by the uplink sets for a logical interconnect.
+    * The internal networks, which are used for server-to-server communications without traffic egressing any uplinks.
+    * The downlink ports, which connect through the enclosure midplane to the servers in the enclosure.
+    * The connections between interconnects, which are called stacking links.
+    * Stacking links can be internal cables (through the enclosure) or external cables between the external ports of interconnects.
+
+See the appropriate support or compatibility matrix on the Hewlett Packard Enterprise Information Library for the maximum number of networks that can be provisioned on a logical interconnect.
+
+A logical interconnect derives its configuration from a logical interconnect group, which serves as a template to ensure that the logical interconnects being created are configured consistently.
+
+For a server administrator, a logical interconnect represents the available networks through the interconnect uplinks and the interconnect downlink capabilities through a physical server?s interfaces. For a network administrator, a logical interconnect represents an Ethernet stacking configuration, aggregation layer connectivity, stacking topology, network reachability, statistics, and troubleshooting tools.
+
+This Cmdlet retrieves a list of all Logical Interconnect or just specific ones via a query if the name parameter is provided. The output can be sent to a file using the exportFile parameter.
+
+Minimum required privileges: Read-only
 
 
 ### Parameters
@@ -26,12 +45,12 @@ Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property 
 
 Default Value: ${Global:ConnectedSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Export &lt;String&gt;<p>
 The full path and file name to export the contents retrieved from the call to Get-HPOVLogicalInterconnect.
 
-<table><tbody><tr><td>Aliases</td><td>x, ExportFile</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>x, ExportFile</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Label &lt;String&gt;<p>
 Specify the label associated with resources.
@@ -41,7 +60,7 @@ Specify the label associated with resources.
  -Name &lt;String&gt;<p>
 The name of the Logical Interconnect to retrieve.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -NonCompliant &lt;SwitchParameter&gt;<p>
 Filter resources based on their non-compliant state.
@@ -101,21 +120,21 @@ Returns all Logical Interconnect defined on the appliance to standard output.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVLogicalInterconnect "Production"
+Get-HPOVLogicalInterconnect -Name "Production"
 </pre>
 Returns just the Production Logical Interconnect object to standard output.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-$myLogicalICs = Get-HPOVLogicalInterconnect
+$myLogicalICs = Get-HPOVLogicalInterconnect -NonCompliant
 </pre>
-Returns the Get-HPOVLogicalInterconnect query and stores it in the object $myLogicalICs
+Returns non-compliant logical interconnect resources.
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-Get-HPOVLogicalInterconnect -Export "c:\myApplianceConfig\LogicaICs.json"
+Get-HPOVLogicalInterconnect -Export "c:\myApplianceConfig\LogicalInterconnects.json"
 </pre>
-Returns the Get-HPOVLogicalInterconnect query results to the file c:\myApplianceConfig\LogicaICs.json
+Returns the query results to the file c:\myApplianceConfig\LogicalInterconnects.json
 
 
 
