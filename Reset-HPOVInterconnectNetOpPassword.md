@@ -39,7 +39,7 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-The Logical Interconnect from Get-HPOVLogicalInterconnect Cmdlet.
+An Interconnect object from Get-HPOVInterconnect Cmdlet.
 
 <table><tbody><tr><td>Aliases</td><td>Interconnect</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -54,9 +54,9 @@ This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVa
 
 ### Input Types
 
-_**HPOneView.Networking.LogicalInterconnect [System.Management.Automation.PSCustomObject]**_
+_**HPOneView.Networking.Interconnect [System.Management.Automation.PSCustomObject]**_
 
- Logical interconnect resource from Get-HPOVLogicalInterconnect.
+ Interconnect resource from Get-HPOVInterconnect.
 
 
 
@@ -74,25 +74,23 @@ Async task that tracks the power state change
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $NetOpPassword = Read-Host -Message "New password: " -AsSecureString
-$LiObject = Get-HPOVLogicalInterconnect -Name MyEncl1-Ethernet-LIG1
-Reset-HPOVInterconnectNetOpPassword -InputObject $LiObject -Password $NetOpPassword
+$InterconnectObject = Get-HPOVInterconnect -Name "Encl-1, interconnect 1"
+Reset-HPOVInterconnectNetOpPassword -InputObject $InterconnectObject -Password $NetOpPassword
 </pre>
+<p>
 Set the NetOp password to the new value, for the specific Logical Interconnect.
-
-
 
 ### Related Links
 
-
-
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+
+<a name="4.20"></a>
 
 ### <u>HPE OneView 4.20 Library</u>
 
 ## Reset-HPOVInterconnectNetOpPassword
-<p>
+
 Reset HPE Synergy Virtual Connect NetOp account password.
 
 ### Syntax
@@ -125,7 +123,7 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-The Logical Interconnect from Get-HPOVLogicalInterconnect Cmdlet.
+The Interconnect from Get-HPOVInterconnect Cmdlet.
 
 <table><tbody><tr><td>Aliases</td><td>Interconnect</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -160,8 +158,8 @@ Async task that tracks the power state change
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $NetOpPassword = Read-Host -Message "New password: " -AsSecureString
-$LiObject = Get-HPOVLogicalInterconnect -Name MyEncl1-Ethernet-LIG1
-Reset-HPOVInterconnectNetOpPassword -InputObject $LiObject -Password $NetOpPassword
+$InterconnectObject = Get-HPOVInterconnect -Name "Encl1, Interconnect 1"
+Reset-HPOVInterconnectNetOpPassword -InputObject $InterconnectObject  -Password $NetOpPassword
 </pre>
 Set the NetOp password to the new value, for the specific Logical Interconnect.
 
