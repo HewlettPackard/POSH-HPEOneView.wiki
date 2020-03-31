@@ -1,21 +1,23 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVLdap
+## 5.00
 <p>
-List Global Authentication Directory settings.
+Get-HPOVLdap
 
 ### Syntax
 <p>
 <pre><code>Get-HPOVLdap [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVLdap [[-Export] &lt;SwitchParameter&gt;] [-Save] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVLdap [-Export] &lt;SwitchParameter&gt; [-Save] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
@@ -30,25 +32,22 @@ This Cmdlet will display the global authentication directory settings configured
 
 Minimum required privileges: Read-only
 
-
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Export &lt;SwitchParameter&gt;<p>
 Export the configured directories to individual files.
 
-<table><tbody><tr><td>Aliases</td><td>x</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>x</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Save &lt;String&gt;<p>
 Directory where the exported configured directories will be saved to.  A filename of "{appliance_name}_globalSettings.json" will be created.
 
-<table><tbody><tr><td>Aliases</td><td>location</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>location</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -79,15 +78,12 @@ Get-HPOVLdap
 Allow Local Login Default Directory Configured Directories
 ----------------- ----------------- ----------------------
 True              domain1           {domain1, domain2}
-True              domain2           {domain1, domain2}
-
-</pre>
+True              domain2           {domain1, domain2}</pre>
 View the Global Authentication Directory configuration for all connected appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVLdap -export -save c:\directory
-</pre>
+Get-HPOVLdap -export -save c:\directory</pre>
 Export the Global Authentication Directory configuration settings.
 
 
@@ -108,17 +104,20 @@ Export the Global Authentication Directory configuration settings.
 * [Set-HPOVLdapDefaultDirectory](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVLdapDefaultDirectory)
 * [Set-HPOVLdapGroupRole](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVLdapGroupRole)
 * [Show-HPOVLdapGroups](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVLdapGroups)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVLdap
+## 4.20
 <p>
-List Global Authentication Directory settings.
+Get-HPOVLdap
 
 ### Syntax
 <p>
@@ -128,7 +127,6 @@ List Global Authentication Directory settings.
 ### Description
 <p>
 This cmdlet will display the global authentication directory settings configured on the appliance.  It will show if local logins are enabled, default authentication directory name, and configured authentication directory names.
-
 
 ### Parameters
 
@@ -215,13 +213,15 @@ Export the Global Authentication Directory configuration settings.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVLdap
+## 4.10
 <p>
-List Global Authentication Directory settings.
+Get-HPOVLdap
 
 ### Syntax
 <p>
@@ -231,7 +231,6 @@ List Global Authentication Directory settings.
 ### Description
 <p>
 This cmdlet will display the global authentication directory settings configured on the appliance.  It will show if local logins are enabled, default authentication directory name, and configured authentication directory names.
-
 
 ### Parameters
 

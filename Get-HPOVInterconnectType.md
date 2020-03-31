@@ -1,21 +1,23 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVInterconnectType
+## 5.00
 <p>
-Retrieve Interconnect Type resource(s).
+Get-HPOVInterconnectType
 
 ### Syntax
 <p>
 <pre><code>Get-HPOVInterconnectType [[-Name] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVInterconnectType [[-PartNumber] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVInterconnectType [-PartNumber] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
@@ -25,25 +27,22 @@ This Cmdlet will retrieve a list of all supported interconnect types (Ethernet, 
 
 Minimum required privileges: Read-only
 
-
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
 The name of the interconnect type model name to retrieve.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -PartNumber &lt;String&gt;<p>
 The Part Number of an Interconnect Type to search for.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -82,37 +81,37 @@ Multiple Interconnect Type resources or formatted table dispalying basic Interco
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVInterconnectType
-</pre>
+Get-HPOVInterconnectType</pre>
 Returns all Interconnect Types available from all connected appliances to standard output.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVInterconnect -Name "HP VC FlexFabric 10Gb/24-Port Module"
-</pre>
+Get-HPOVInterconnect -Name "HP VC FlexFabric 10Gb/24-Port Module"</pre>
 Returns just the "HP VC FlexFabric 10Gb/24-Port Module" Interconnect Type object to standard output.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-Get-HPOVInterconnect -Partnumber "571956-B21"
-</pre>
+Get-HPOVInterconnect -Partnumber "571956-B21"</pre>
 Returns just the partnumber "571956-B21" Interconnect Type object to standard output.
 
 
 
 ### Related Links
 
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVInterconnectType
+## 4.20
 <p>
-Retrieve Interconnect Type resource(s).
+Get-HPOVInterconnectType
 
 ### Syntax
 <p>
@@ -122,7 +121,6 @@ Retrieve Interconnect Type resource(s).
 ### Description
 <p>
 Retrieves a list of all Interconnect Types or just specific ones via a query if the name or partnumber parameters are provided.
-
 
 ### Parameters
 
@@ -206,13 +204,15 @@ Returns just the partnumber "571956-B21" Interconnect Type object to standard ou
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVInterconnectType
+## 4.10
 <p>
-Retrieve Interconnect Type resource(s).
+Get-HPOVInterconnectType
 
 ### Syntax
 <p>
@@ -222,7 +222,6 @@ Retrieve Interconnect Type resource(s).
 ### Description
 <p>
 Retrieves a list of all Interconnect Types or just specific ones via a query if the name or partnumber parameters are provided.
-
 
 ### Parameters
 

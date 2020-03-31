@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVCommandTrace
+## 5.00
 <p>
-Start an HPOV Library Verbose Trace.
+Get-HPOVCommandTrace
 
 ### Syntax
 <p>
@@ -24,17 +26,16 @@ Cmdlet output will be captured using the built-in Microsoft PowerShell Start-Tra
 
 Please know that this Cmdlet is currently not supported in the Windows PowerShell ISE, unless using PowerShell v5 or newer.
 
-
 ### Parameters
 
 -Location &lt;String&gt;<p>
 Specify the directory where the output file will be created.  A file with the following format will be created:
 
-	"{Date}_HPOV_transcript.log", where date is derived from `Get-Date -UFormat %y%m%d%H%M`
+    "{Date}_HPOV_transcript.log", where date is derived from `Get-Date -UFormat %y%m%d%H%M`
 
 Default Value: (PWD).Path
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(pwd).path</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(pwd).path</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ScriptBlock &lt;ScriptBlock&gt;<p>
 The command within a ScriptBlock to execute.  The Cmdlet will add the -Verbose switch end of the command.
@@ -66,25 +67,27 @@ FileInfo object where the "{Date}_HPOV_transcript.log" file is generated.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVCommandTrace C:\temp
-</pre>
-Start a new library trace, which will create a file in the `C:\temp` directory.
+Get-HPOVCommandTrace C:\Temp</pre>
+Start a new library trace, which will create a file in the `C:\Temp` directory.
 
 
 
 ### Related Links
 
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVCommandTrace
+## 4.20
 <p>
-Start an HPOV Library Verbose Trace.
+Get-HPOVCommandTrace
 
 ### Syntax
 <p>
@@ -97,7 +100,6 @@ This Cmdlet will assist the user in setting up the PowerShell environment to gen
 Cmdlet output will be captured using the built-in Microsoft PowerShell Start-Transcript provider.  A transcript trace file will be saved in either the current working directory, or specified using the `-Location` parameter.
 
 Please know that this Cmdlet is currently not supported in the Windows PowerShell ISE, unless using PowerShell v5 or newer.
-
 
 ### Parameters
 
@@ -152,13 +154,15 @@ Start a new library trace, which will create a file in the `C:	emp` directory.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVCommandTrace
+## 4.10
 <p>
-Start an HPOV Library Verbose Trace.
+Get-HPOVCommandTrace
 
 ### Syntax
 <p>
@@ -171,7 +175,6 @@ This Cmdlet will assist the user in setting up the PowerShell environment to gen
 Cmdlet output will be captured using the built-in Microsoft PowerShell Start-Transcript provider.  A transcript trace file will be saved in either the current working directory, or specified using the `-Location` parameter.
 
 Please know that this Cmdlet is currently not supported in the Windows PowerShell ISE, unless using PowerShell v5 or newer.
-
 
 ### Parameters
 

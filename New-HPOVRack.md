@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVRack
+## 5.00
 <p>
-Create a new facilities Rack.
+New-HPOVRack
 
 ### Syntax
 <p>
@@ -28,29 +30,26 @@ The appliance automatically discovers the rack height and rack model for a ProLi
 
 This Cmdlet will create a new Rack resource.
 
-
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Depth &lt;Int&gt;<p>
 Rack depth, in millimeters.
 
 Default: 1000
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>1000</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>1000</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Height &lt;Int&gt;<p>
 Height of rack, in millimeters.
 
 Default: 2004
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>2004</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>2004</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Model &lt;&gt;<p>
 Provide the model of the rack to add.
@@ -60,36 +59,36 @@ Provide the model of the rack to add.
  -Name &lt;String&gt;<p>
 Name of resource.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -PartNumber &lt;String&gt;<p>
 Part number of the rack resource.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SerialNumber &lt;String&gt;<p>
 Serial number of the rack resource.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ThermalLimit &lt;Int&gt;<p>
 Thermal limit supported by the rack, in BTU"s.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -UHeight &lt;Int&gt;<p>
 The rack unit height of the rack.
 
 Default: 40
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>220</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>220</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Width &lt;Int&gt;<p>
 Width of rack, in millimeters.
 
 Default: 600
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>600</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>600</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -118,14 +117,14 @@ Newly created rack.
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $Params = @{
 
-	Name         = "Rack-230";
-	ThermalLimit = 10000;
-	SerialNumber = "AABB1122CCDD";
-	PartNumber   = "AF046A";
-	Depth        = 1075;
-	Height       = 2032;
-	UHeight      = 42;
-	Width        = 600
+    Name         = "Rack-230";
+    ThermalLimit = 10000;
+    SerialNumber = "AABB1122CCDD";
+    PartNumber   = "AF046A";
+    Depth        = 1075;
+    Height       = 2032;
+    UHeight      = 42;
+    Width        = 600
 
 }
 New-HPOVRack @Params</pre>
@@ -145,17 +144,20 @@ Create new "Rack-230" rack resource.
 * [Remove-HPOVRackMember](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVRackMember)
 * [Set-HPOVRackMemberLocation](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVRackMemberLocation)
 * [Update-HPOVRackManager](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVRackManager)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVRack
+## 4.20
 <p>
-Create a new facilities Rack.
+New-HPOVRack
 
 ### Syntax
 <p>
@@ -172,7 +174,6 @@ You can use the appliance to view and manage your rack configuration and power d
 The appliance automatically discovers the rack height and rack model for a ProLiant server with Location Discovery Services and updates the physical locations of devices when they are relocated within and between racks for c7000 enclosures.
 
 This Cmdlet will create a new Rack resource.
-
 
 ### Parameters
 
@@ -296,13 +297,15 @@ Create new "Rack-230" rack resource.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVRack
+## 4.10
 <p>
-Create a new facilities Rack.
+New-HPOVRack
 
 ### Syntax
 <p>
@@ -319,7 +322,6 @@ You can use the appliance to view and manage your rack configuration and power d
 The appliance automatically discovers the rack height and rack model for a ProLiant server with Location Discovery Services and updates the physical locations of devices when they are relocated within and between racks for c7000 enclosures.
 
 This Cmdlet will create a new Rack resource.
-
 
 ### Parameters
 

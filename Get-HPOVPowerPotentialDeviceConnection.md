@@ -1,39 +1,38 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVPowerPotentialDeviceConnection
+## 5.00
 <p>
-Retrieve power device (mPDU/Rack PDU) potential connections.
+Get-HPOVPowerPotentialDeviceConnection
 
 ### Syntax
 <p>
-<pre><code>Get-HPOVPowerPotentialDeviceConnection [[-PowerDevice] &lt;Object&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVPowerPotentialDeviceConnection [-PowerDevice] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 Obtain a collection of potential managed and unmanaged device power connections for the provided power device resource.  The returned value(s) will include the potential power connections that can be manually associated when not using iPDU devices.
-
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -PowerDevice &lt;Object&gt;<p>
 The name of the power device resource.  Can provide Name, URI or Object.
 
-<table><tbody><tr><td>Aliases</td><td>uri, name</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>uri, name</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -60,14 +59,12 @@ Collection of matching potential power device connection objects
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVPowerDevice "iPDU_A" | Get-HPOVPowerPotentialDeviceConnection
-</pre>
+Get-HPOVPowerDevice "iPDU_A" | Get-HPOVPowerPotentialDeviceConnection</pre>
 Return the potential power device connections for the "iPDU_A" power delivery device.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVPowerPotentialDeviceConnection "iPDU_A"
-</pre>
+Get-HPOVPowerPotentialDeviceConnection "iPDU_A"</pre>
 Return the potential power device connections for the "iPDU_A" power delivery device.
 
 
@@ -75,17 +72,20 @@ Return the potential power device connections for the "iPDU_A" power delivery de
 ### Related Links
 
 * [Get-HPOVPowerDevice](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVPowerDevice)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVPowerPotentialDeviceConnection
+## 4.20
 <p>
-Retrieve Power Device (mPDU/Rack PDU) Potentail Connections
+Get-HPOVPowerPotentialDeviceConnection
 
 ### Syntax
 <p>
@@ -94,7 +94,6 @@ Retrieve Power Device (mPDU/Rack PDU) Potentail Connections
 ### Description
 <p>
 Obtain a collection of potential managed and unmanaged device power connections for the provided power device resoruce.  The returned value(s) will include the potential power connections that can be manually associated when not using iPDU devices.
-
 
 ### Parameters
 
@@ -156,13 +155,15 @@ Return the potential power device connections for the "iPDU_A" power delivery de
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVPowerPotentialDeviceConnection
+## 4.10
 <p>
-Retrieve Power Device (mPDU/Rack PDU) Potentail Connections
+Get-HPOVPowerPotentialDeviceConnection
 
 ### Syntax
 <p>
@@ -171,7 +172,6 @@ Retrieve Power Device (mPDU/Rack PDU) Potentail Connections
 ### Description
 <p>
 Obtain a collection of potential managed and unmanaged device power connections for the provided power device resoruce.  The returned value(s) will include the potential power connections that can be manually associated when not using iPDU devices.
-
 
 ### Parameters
 

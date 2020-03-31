@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Disable-HPOVMSDSC
+## 5.00
 <p>
-Disable Microsoft DSC Support
+Disable-HPOVMSDSC
 
 ### Syntax
 <p>
@@ -21,7 +23,6 @@ Disable Microsoft DSC Support
 Using this Cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
 
 Use Enable-HPOVMsDSC to enable support.
-
 
 ### Parameters
 
@@ -50,8 +51,7 @@ _**None.**_
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Disable-HPOVMSDSC
-</pre>
+Disable-HPOVMSDSC</pre>
 Configures Registry value to no longer overload Write-Host.
 
 
@@ -59,17 +59,20 @@ Configures Registry value to no longer overload Write-Host.
 ### Related Links
 
 * [Enable-HPOVMSDSC](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Enable-HPOVMSDSC)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Disable-HPOVMSDSC
+## 4.20
 <p>
-Disable Microsoft DSC Support
+Disable-HPOVMSDSC
 
 ### Syntax
 <p>
@@ -80,7 +83,6 @@ Disable Microsoft DSC Support
 Using this cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
 
 Use Enable-HPOVMsDSC to enable support.
-
 
 ### Parameters
 
@@ -122,13 +124,15 @@ Configures Registry value to no longer overload Write-Host.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Disable-HPOVMSDSC
+## 4.10
 <p>
-Disable Microsoft DSC Support
+Disable-HPOVMSDSC
 
 ### Syntax
 <p>
@@ -139,7 +143,6 @@ Disable Microsoft DSC Support
 Using this cmdlet will create and/or modify UseMSDSC (REG_DWORD) located at HKCU:\Software\Hewlett-Packard\HPOneView, to 0 (False).  By disabling support, the module will no longer overload Write-Host.
 
 Use Enable-HPOVMsDSC to enable support.
-
 
 ### Parameters
 

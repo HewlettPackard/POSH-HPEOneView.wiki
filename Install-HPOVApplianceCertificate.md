@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Install-HPOVApplianceCertificate
+## 5.00
 <p>
-Install signed private key.
+Install-HPOVApplianceCertificate
 
 ### Syntax
 <p>
@@ -20,23 +22,22 @@ Install signed private key.
 <p>
 After using New-HPOVApplianceCSR to generate a Certificate Signing Request (CSR), this Cmdlet will install the CA signed and approved SSL private key to the appliance.
 
-
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify the HPOneView.Appliance.Connection object or Name property value.
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Async &lt;SwitchParameter&gt;<p>
 Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Path &lt;System.IO.FileInfo&gt;<p>
 The private key certificate for the appliance. The source CER file can be passed to the Cmdlet via pipeline or this parameter.
 
-<table><tbody><tr><td>Aliases</td><td>PrivateKey, Certificate</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>PrivateKey, Certificate</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -63,17 +64,14 @@ Async task resource object to monitor committing certificate, and deploying HPE 
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-$Task = C:\dir\hpov.cer | Install-HPOVApplianceCertificate
-
-</pre>
+$Task = C:\dir\hpov.cer | Install-HPOVApplianceCertificate</pre>
 Read the signed SSL certificate private key and install it on the appliance, and wait for the task to complete.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 $cert = Get-ChildItem C:\dir\hpov.cer 
 $TaskToMonitor = Install-HPOVApplianceCertificate -Path $Cert -Async
-C:\> $TaskToMonitor | Wait-HPOVTaskComplete
-</pre>
+C:\> $TaskToMonitor | Wait-HPOVTaskComplete</pre>
 Read the signed SSL certificate private key and install it on the appliance, and wait for the task to complete.
 
 
@@ -81,17 +79,20 @@ Read the signed SSL certificate private key and install it on the appliance, and
 ### Related Links
 
 * [Get-HPOVApplianceCertificateStatus](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceCertificateStatus)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Install-HPOVApplianceCertificate
+## 4.20
 <p>
-Install signed private key.
+Install-HPOVApplianceCertificate
 
 ### Syntax
 <p>
@@ -100,7 +101,6 @@ Install signed private key.
 ### Description
 <p>
 After using New-HPOVApplianceCSR to generate a Certificate Signing Request (CSR), this CMDLET will install the CA signed and approved SSL private key to the appliance.
-
 
 ### Parameters
 
@@ -154,7 +154,7 @@ Read the signed SSL certificate private key and install it on the appliance, and
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$cert = Get-ChildItem C:\dir\hpov.cer 
+$cert = Get-ChildItem C:\dir\hpov.cer
 $TaskToMonitor = Install-HPOVApplianceCertificate -Path $Cert -Async
 C:\> $TaskToMonitor | Wait-HPOVTaskComplete
 </pre>
@@ -169,13 +169,15 @@ Read the signed SSL certificate private key and install it on the appliance, and
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Install-HPOVApplianceCertificate
+## 4.10
 <p>
-Install signed private key.
+Install-HPOVApplianceCertificate
 
 ### Syntax
 <p>
@@ -184,7 +186,6 @@ Install signed private key.
 ### Description
 <p>
 After using New-HPOVApplianceCSR to generate a Certificate Signing Request (CSR), this CMDLET will install the CA signed and approved SSL private key to the appliance.
-
 
 ### Parameters
 
@@ -246,7 +247,7 @@ Read the signed SSL certificate private key and install it on the appliance, and
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$cert = Get-Content C:\dir\hpov.cer -Raw 
+$cert = Get-Content C:\dir\hpov.cer -Raw
 $TaskToMonitor = Install-HPOVApplianceCertificate -Path $Cert -Async
 C:\> $TaskToMonitor | Wait-HPOVTaskComplete
 </pre>

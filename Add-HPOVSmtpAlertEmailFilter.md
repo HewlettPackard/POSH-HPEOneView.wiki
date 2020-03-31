@@ -1,20 +1,22 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Add-HPOVSmtpAlertEmailFilter
+## 5.00
 <p>
-Add SMTP email alert filter
+Add-HPOVSmtpAlertEmailFilter
 
 ### Syntax
 <p>
-<pre><code>Add-HPOVSmtpAlertEmailFilter [-Name] &lt;String&gt; [-Emails] &lt;Net.Mail.MailAddress[]&gt; [[-Filter] &lt;String&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection&gt;] [[-ScopeMatchPreference] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVSmtpAlertEmailFilter [-Name] &lt;String&gt; [-Emails] &lt;Net.Mail.MailAddress[]&gt; [[-Filter] &lt;String&gt;] [[-Scope] &lt;HPOneView.Appliance.ScopeCollection[]&gt;] [[-ScopeMatchPreference] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Add-HPOVSmtpAlertEmailFilter [-RemoteSupportFilter] &lt;SwitchParameter&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
@@ -33,52 +35,49 @@ This Cmdlet will help create an advanced alert to the specified recipient(s).  Y
 
 Minimum required privileges: Infrastructure administrator.
 
-
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Async &lt;SwitchParameter&gt;<p>
 Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Emails &lt;Net.Mail.MailAddress[]&gt;<p>
 Destination EMail address(es).
 
-<table><tbody><tr><td>Aliases</td><td>recipients</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>recipients</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Filter &lt;String&gt;<p>
 REST API filter specifying the resource category, URI, name, and severity.  
-	
+    
 Example:  CPU status:"warning" or status:"critical"
 
-<table><tbody><tr><td>Aliases</td><td>query</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>query</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
 Name of the Filter you are creating.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -RemoteSupportFilter &lt;SwitchParameter&gt;<p>
 Use to create the HPE OneView Remote Support email filter for service events.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
- -Scope &lt;HPOneView.Appliance.ScopeCollection&gt;<p>
+ -Scope &lt;HPOneView.Appliance.ScopeCollection[]&gt;<p>
 Scope(s) the Filter should apply to.  Omitting parameter will apply filter to all resources.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ScopeMatchPreference &lt;String&gt;<p>
 If providing multiple Scope resources, specify AND or OR to indicate match preference.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>OR</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>OR</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -105,20 +104,17 @@ Returns an async task resource to monitor.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Add-HPOVSmtpAlertEmailFilter -Name "Monitor CPU Error and Warning conditions" -query "CPU status:warning or status:critical" -emails admin1@domain.com,admin2@domain.com
-</pre>
+Add-HPOVSmtpAlertEmailFilter -Name "Monitor CPU Error and Warning conditions" -query "CPU status:warning or status:critical" -emails admin1@domain.com,admin2@domain.com</pre>
 Set SMTP Alert to notify when system CPU status is either "warning" or "critical", and email 2 addresses.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Add-HPOVSmtpAlertEmailFilter -Name "My Test Filter 3" -Filter "status:critical" -Emails "user1@domain.com","user2@domain.com" -Scope "My new Scope","My new Scope2" -Async
-</pre>
+Add-HPOVSmtpAlertEmailFilter -Name "My Test Filter 3" -Filter "status:critical" -Emails "user1@domain.com","user2@domain.com" -Scope "My new Scope","My new Scope2" -Async</pre>
 Create a new email critical alert for the two scope names, and return the Async Task object without waiting.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-Add-HPOVSmtpAlertEmailFilter -RemoteSupportFilter
-</pre>
+Add-HPOVSmtpAlertEmailFilter -RemoteSupportFilter</pre>
 Create OneView Remote Support filter on the appliance.
 
 
@@ -128,17 +124,20 @@ Create OneView Remote Support filter on the appliance.
 * [Get-HPOVSMTPConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVSMTPConfig)
 * [Set-HPOVSMTPConfig](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVSMTPConfig)
 * [Test-HPOVEmailAlert](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Test-HPOVEmailAlert)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Add-HPOVSmtpAlertEmailFilter
+## 4.20
 <p>
-Add SMPT Email Alert Filter
+Add-HPOVSmtpAlertEmailFilter
 
 ### Syntax
 <p>
@@ -148,7 +147,6 @@ Add SMPT Email Alert Filter
 ### Description
 <p>
 SMTP Email Filters can be created using this CMDLET.
-
 
 ### Parameters
 
@@ -174,8 +172,8 @@ Destination EMail address(es).
  -Filter &lt;String&gt;<p>
 Aliases [-query]
 
-REST API filter specifying the resource category, URI, name, and severity.  
-	
+REST API filter specifying the resource category, URI, name, and severity.
+
 Example:  CPU status:"warning" or status:"critical"
 
 <table><tbody><tr><td>Aliases</td><td>query</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
@@ -243,13 +241,15 @@ Create a new email critical alert for the two scope names, and return the Async 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Add-HPOVSmtpAlertEmailFilter
+## 4.10
 <p>
-Add SMPT Email Alert Filter
+Add-HPOVSmtpAlertEmailFilter
 
 ### Syntax
 <p>
@@ -259,7 +259,6 @@ Add SMPT Email Alert Filter
 ### Description
 <p>
 SMTP Email Filters can be created using this CMDLET.
-
 
 ### Parameters
 
@@ -285,8 +284,8 @@ Destination EMail address(es).
  -Filter &lt;String&gt;<p>
 Aliases [-query]
 
-REST API filter specifying the resource category, URI, name, and severity.  
-	
+REST API filter specifying the resource category, URI, name, and severity.
+
 Example:  CPU status:"warning" or status:"critical"
 
 <table><tbody><tr><td>Aliases</td><td>query</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>

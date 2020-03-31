@@ -1,22 +1,24 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVEnclosure
+## 5.00
 <p>
-Retrieve Enclosure resource(s).
+Get-HPOVEnclosure
 
 ### Syntax
 <p>
 <pre><code>Get-HPOVEnclosure [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Get-HPOVEnclosure [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-Report] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Get-HPOVEnclosure [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-exportFile] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Get-HPOVEnclosure [[-Name] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-exportFile] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
@@ -26,45 +28,42 @@ This Cmdlet will get the managed and/or monitored enclosure resources from an ap
 
 Minimum required privileges: Read only
 
-
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Label &lt;String&gt;<p>
 Specify the label associated with resources.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
 The name of the enclosure hardware resource to be returned.  All enclosure hardware resources will be returned if omitted.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Report &lt;SwitchParameter&gt;<p>
 Generate report of enclosure, including device bays, interconnect bays, and reported firmware for components.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Scope &lt;Object&gt;<p>
 Filter resources based on provided Scope membership.  By default, all resources for the accounts Active Permissions will be displayed.  Allowed values:
 
-	* AllResources
-	* AllResourcesInScope
-	* HPOneView.Appliance.ScopeCollection
-	* HPOneView.Appliance.ConnectionPermission
+    * AllResources
+    * AllResourcesInScope
+    * HPOneView.Appliance.ScopeCollection
+    * HPOneView.Appliance.ConnectionPermission
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>AllResourcesInScope</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>AllResourcesInScope</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -exportFile &lt;String&gt;<p>
 Full path and file name to save the output .
 
-<table><tbody><tr><td>Aliases</td><td>x, export</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>x, export</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -97,14 +96,12 @@ The matching enclosure hardware resources.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-$enclosures = Get-HPOVEnclosure
-</pre>
+$enclosures = Get-HPOVEnclosure</pre>
 Return all the enclosure hardware managed by this appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$enclosure = Get-HPOVEnclosure -Name "A"
-</pre>
+$enclosure = Get-HPOVEnclosure -Name "A"</pre>
 Return the enclosure hardware resource with name "A".
 
 
@@ -114,9 +111,7 @@ Get-HPOVEnclosure
 Enclosure Name Serial Number Enclosure Model                Rack Name State      EG          Populated Bays
 -------------- ------------- ---------------                --------- -----      --          --------------
 Encl1          SGH100X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 16/16
-Encl2          SGH102X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 9/16
-
-</pre>
+Encl2          SGH102X6J1    BladeSystem c7000 Enclosure G2 Rack-173  Monitored  Default EG1 9/16</pre>
 Display a brief list of the enclosures managed or monitored by the appliance.
 
 
@@ -163,8 +158,7 @@ Encl1, interconnect 2 HP VC FlexFabric 10Gb/24-Port Module WECFSED101    4.10
         Encl1, interconnect 1 Encl1-LI             Configured OK     Consistent
         Encl1, interconnect 2 Encl1-LI             Configured OK     Consistent
         
-        
-</pre>
+        </pre>
 Generate a report of Encl1.
 
 
@@ -181,17 +175,20 @@ Generate a report of Encl1.
 * [Set-HPOVEnclosureActiveFLM](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVEnclosureActiveFLM)
 * [Set-HPOVEnclosureGroup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVEnclosureGroup)
 * [Update-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVEnclosure)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVEnclosure
+## 4.20
 <p>
-Retrieve Enclosure resource(s).
+Get-HPOVEnclosure
 
 ### Syntax
 <p>
@@ -202,7 +199,6 @@ Retrieve Enclosure resource(s).
 ### Description
 <p>
 Obtain a collection of enclosure hardware resources which have the specified name.
-
 
 ### Parameters
 
@@ -340,8 +336,8 @@ Encl1, interconnect 2 HP VC FlexFabric 10Gb/24-Port Module WECFSED101    4.10
 ----- -----------------     -------------------- -----      ------ -----------------
         Encl1, interconnect 1 Encl1-LI             Configured OK     Consistent
         Encl1, interconnect 2 Encl1-LI             Configured OK     Consistent
-        
-        
+
+
 </pre>
 Generate a report of Encl1.
 
@@ -363,13 +359,15 @@ Generate a report of Encl1.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVEnclosure
+## 4.10
 <p>
-Retrieve Enclosure resource(s).
+Get-HPOVEnclosure
 
 ### Syntax
 <p>
@@ -380,7 +378,6 @@ Retrieve Enclosure resource(s).
 ### Description
 <p>
 Obtain a collection of enclosure hardware resources which have the specified name.
-
 
 ### Parameters
 
@@ -518,8 +515,8 @@ Encl1, interconnect 2 HP VC FlexFabric 10Gb/24-Port Module WECFSED101    4.10
 ----- -----------------     -------------------- -----      ------ -----------------
         Encl1, interconnect 1 Encl1-LI             Configured OK     Consistent
         Encl1, interconnect 2 Encl1-LI             Configured OK     Consistent
-        
-        
+
+
 </pre>
 Generate a report of Encl1.
 

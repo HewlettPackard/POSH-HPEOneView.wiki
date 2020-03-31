@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVRemoteSupport
+## 5.00
 <p>
-Retrieve appliance Remote Support configuration.
+Get-HPOVRemoteSupport
 
 ### Syntax
 <p>
@@ -36,15 +38,12 @@ Use this Cmdlet to get the appliance"s current Remote Support configuration. Thi
 
 Minimum required privileges: Read-only
 
-
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -101,17 +100,20 @@ Returns the existing Remote Support configuration of the appliance.
 * [Set-HPOVRemoteSupportSetting](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVRemoteSupportSetting)
 * [Start-HPOVRemoteSupportCollection](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Start-HPOVRemoteSupportCollection)
 * [Update-HPOVRemoteSupportEntitlement](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVRemoteSupportEntitlement)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVRemoteSupport
+## 4.20
 <p>
-Retrieve appliance Remote Support configuration.
+Get-HPOVRemoteSupport
 
 ### Syntax
 <p>
@@ -132,7 +134,6 @@ Remote support is secure. No business data is collected, only device-specific co
 
  Once the appliance is configured, it cannot be unauthorized or disabled.
  Use this Cmdlet to get the appliance"s current Remote Support configuration.  This Cmdlet does not return device collection data or schedules.
-
 
 ### Parameters
 
@@ -203,13 +204,15 @@ Returns the existing Remote Support configuration of the appliance.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVRemoteSupport
+## 4.10
 <p>
-Retrieve appliance Remote Support configuration.
+Get-HPOVRemoteSupport
 
 ### Syntax
 <p>
@@ -230,7 +233,6 @@ Remote support is secure. No business data is collected, only device-specific co
 
  Once the appliance is configured, it cannot be unauthorized or disabled.
  Use this Cmdlet to get the appliance"s current Remote Support configuration.  This Cmdlet does not return device collection data or schedules.
-
 
 ### Parameters
 

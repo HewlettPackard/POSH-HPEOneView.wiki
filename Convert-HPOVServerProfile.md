@@ -1,44 +1,44 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Convert-HPOVServerProfile
+## 5.00
 <p>
-Migrate Server Profile.
+Convert-HPOVServerProfile
 
 ### Syntax
 <p>
-<pre><code>Convert-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-ServerHardwareType] &lt;Object&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [-WhatIf] &lt;&gt; [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Convert-HPOVServerProfile [-InputObject] &lt;Object&gt; [[-ServerHardwareType] &lt;Object&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [[-WhatIf] &lt;&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
-Use this Cmdlet to change the Server Hardware Type and/or Enclosure Group set within the Server Profile.  Changing to a different server hardware type may change the capabilities available to the server profile. Changing the enclosure group may change the connections which are available for the profile.
+Use this Cmdlet to change the Server Hardware Type and/or Enclosure Group set within the Server Profile.  Changing to
+a different server hardware type may change the capabilities available to the server profile. Changing the enclosure group may change the connections which are available for the profile.
 
-	* The server hardware field will be set to "unassigned", requiring re-seletion of server hardware.
-	* It may also cause incompatibilities with the current configuration.
-	* All deployed connections will have their port assignment set to "Auto".
-	* Any incompatibilities will be flagged when the server profile is committed.
-	* If the new server hardware type does not support the local storage configuration, some storage may be lost.
-	* If the enclosure group is changed, mezzanine storage is lost and the disk drives are released.
-	* To prevent data loss, cancel this operation and backup data before applying the profile.
-	* Any change in the server hardware type will lead to the associated volume loss.
-	* If the server profile is associated with a server profile template, the server profile will become inconsistent with the template.  The server profile should be unassociated with the template before or after the migration.
+    * The server hardware field will be set to "unassigned", requiring re-seletion of server hardware.
+    * It may also cause incompatibilities with the current configuration.
+    * All deployed connections will have their port assignment set to "Auto".
+    * Any incompatibilities will be flagged when the server profile is committed.
+    * If the new server hardware type does not support the local storage configuration, some storage may be lost.
+    * If the enclosure group is changed, mezzanine storage is lost and the disk drives are released.
+    * To prevent data loss, cancel this operation and backup data before applying the profile.
+    * Any change in the server hardware type will lead to the associated volume loss.
+    * If the server profile is associated with a server profile template, the server profile will become inconsistent with the template.  The server profile should be unassociated with the template before or after the migration.
 
-Required Permissions: Infrastructure administrator or Server administrator.
-
+Minimum required privileges: Infrastructure administrator or Server administrator.
 
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
-
-Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -50,27 +50,27 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
  -Confirm &lt;SwitchParameter&gt;<p>
 Override confirmation prompt.
 
-<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -EnclosureGroup &lt;Object&gt;<p>
 Specify the target HPOneView.EnclosureGroup resource object.  By changing the Enclosure Group, assigned Networks with Connections that do not exist on in the associated Logical Interconnect Group(s), the Connection may not be assigned to an available FlexNIC.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
 The HPOneView.ServerProfile object from Get-HPOVServerProfile.
 
-<table><tbody><tr><td>Aliases</td><td>ServerProfile, Profile</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>ServerProfile, Profile</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ServerHardwareType &lt;Object&gt;<p>
 Specify the HPOneView.ServerHardwareType object to transform to.  BIOS Settings will be reset to defaults, and Connection FlexNIC assignment will be reset back to Auto.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -WhatIf &lt;&gt;<p>
 
 
-<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td></td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -99,16 +99,14 @@ Async Task resource to monitor progress of the Server Profile transformation.
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $ServerProfile = Get-HPOVServerProfile -Name "Prod Server 1" -ErrorAction Stop
 $NewServerHardwareType = Get-HPOVServerHardwareType -Name "BL460 Gen9 3" -ErrorAction Stop
-Convert-HPOVServerProfile -InputObject $ServerProfile -ServerHardwareType $NewServerHardwareType
-</pre>
+Convert-HPOVServerProfile -InputObject $ServerProfile -ServerHardwareType $NewServerHardwareType</pre>
 Transform the specified server profile object to a different server hardware type resource.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 $ServerProfile = Get-HPOVServerProfile -Name "Prod Server 1" -ErrorAction Stop
 $NewEnclosureGroup = Get-HPOVEnclosureGroup -Name "Dev EG 1" -ErrorAction Stop
-Convert-HPOVServerProfile -InputObject $ServerProfile -EnclosureGroup $NewEnclosureGroup
-</pre>
+Convert-HPOVServerProfile -InputObject $ServerProfile -EnclosureGroup $NewEnclosureGroup</pre>
 Transform the specified server profile object to a different enclosure group resource.
 
 
@@ -116,8 +114,7 @@ Transform the specified server profile object to a different enclosure group res
 $ServerProfile = Get-HPOVServerProfile -Name "Prod Server 1" -ErrorAction Stop
 $NewEnclosureGroup = Get-HPOVEnclosureGroup -Name "Dev EG 1" -ErrorAction Stop
 $NewServerHardwareType = Get-HPOVServerHardwareType -Name "BL460 Gen9 3" -ErrorAction Stop
-Convert-HPOVServerProfile -InputObject $ServerProfile -EnclosureGroup $NewEnclosureGroup -ServerHardwareType $NewServerHardwareType
-</pre>
+Convert-HPOVServerProfile -InputObject $ServerProfile -EnclosureGroup $NewEnclosureGroup -ServerHardwareType $NewServerHardwareType</pre>
 Transform the specified server profile object to a different enclosure group and server hardware type resource.
 
 
@@ -146,17 +143,20 @@ Transform the specified server profile object to a different enclosure group and
 * [Set-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfile)
 * [Set-HPOVServerProfileTemplate](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVServerProfileTemplate)
 * [Update-HPOVServerProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVServerProfile)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Convert-HPOVServerProfile
+## 4.20
 <p>
-Migrate Server Profile.
+Convert-HPOVServerProfile
 
 ### Syntax
 <p>
@@ -177,7 +177,6 @@ Use this Cmdlet to change the Server Hardware Type and/or Enclosure Group set wi
 	* If the server profile is associated with a server profile template, the server profile will become inconsistent with the template.  The server profile should be unassociated with the template before or after the migration.
 
 Required Permissions: Infrastructure administrator or Server administrator.
-
 
 ### Parameters
 
@@ -298,13 +297,15 @@ Transform the specified server profile object to a different enclosure group and
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Convert-HPOVServerProfile
+## 4.10
 <p>
-Migrate Server Profile.
+Convert-HPOVServerProfile
 
 ### Syntax
 <p>
@@ -325,7 +326,6 @@ Use this Cmdlet to change the Server Hardware Type and/or Enclosure Group set wi
 	* If the server profile is associated with a server profile template, the server profile will become inconsistent with the template.  The server profile should be unassociated with the template before or after the migration.
 
 Required Permissions: Infrastructure administrator or Server administrator.
-
 
 ### Parameters
 

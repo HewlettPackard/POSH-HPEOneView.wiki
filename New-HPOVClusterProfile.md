@@ -1,22 +1,24 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVClusterProfile
+## 5.00
 <p>
-Create a new cluster profile resource.
+New-HPOVClusterProfile
 
 ### Syntax
 <p>
-<pre><code>New-HPOVClusterProfile [-Name] &lt;string&gt; [-ClusterManager] &lt;HPOneView.Cluster.ClusterManager&gt; [-ClusterManagerLocation] &lt;String&gt; [-ServerProfileTemplate] &lt;Object&gt; [-ClusterPassword] &lt;SecureString&gt; [[-Description] &lt;String&gt;] [[-ClusterPrefix] &lt;String&gt;] [[-Servers] &lt;HPOneView.Cluster.AddHostRequest[]&gt;] [[-UseIPAddressAsHostName] &lt;bool&gt;] [-LeaveHostsInMaintenanceMode] &lt;bool&gt; [[-StorageVolume] &lt;Object&gt;] [[-StorageVolumeFileSystem] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVClusterProfile [-Name] &lt;string&gt; [-ClusterManager] &lt;HPOneView.Cluster.ClusterManager&gt; [-ClusterManagerLocation] &lt;String&gt; [-ServerProfileTemplate] &lt;Object&gt; [-ClusterPassword] &lt;SecureString&gt; [[-Description] &lt;String&gt;] [[-ClusterPrefix] &lt;String&gt;] [[-Servers] &lt;HPOneView.Cluster.AddHostRequest[]&gt;] [[-UseIPAddressAsHostName] &lt;bool&gt;] [[-LeaveHostsInMaintenanceMode] &lt;bool&gt;] [[-StorageVolume] &lt;Object&gt;] [[-StorageVolumeFileSystem] &lt;String&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>New-HPOVClusterProfile [-Name] &lt;string&gt; [-ClusterManager] &lt;HPOneView.Cluster.ClusterManager&gt; [-ClusterManagerLocation] &lt;String&gt; [-ServerProfileTemplate] &lt;Object&gt; [-ClusterPassword] &lt;SecureString&gt; [-UnmanageVSwitch] &lt;SwitchParameter&gt; [[-Description] &lt;String&gt;] [[-ClusterPrefix] &lt;String&gt;] [[-Servers] &lt;HPOneView.Cluster.AddHostRequest[]&gt;] [[-HAEnabled] &lt;Bool&gt;] [[-DRSEnabled] &lt;Bool&gt;] [[-MultiNicVMotionEnabled] &lt;bool&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>New-HPOVClusterProfile [-Name] &lt;string&gt; [-ClusterManager] &lt;HPOneView.Cluster.ClusterManager&gt; [-ClusterManagerLocation] &lt;String&gt; [-ServerProfileTemplate] &lt;Object&gt; [-ClusterPassword] &lt;SecureString&gt; [[-Description] &lt;String&gt;] [[-ClusterPrefix] &lt;String&gt;] [[-Servers] &lt;HPOneView.Cluster.AddHostRequest[]&gt;] [-OverrideManagementAddressAssignmet] &lt;SwitchParameter&gt; [-SubnetMask] &lt;IPAddress&gt; [-Gateway] &lt;IPAddress&gt; [[-PrimaryDNS] &lt;IPAddress&gt;] [[-SecondaryDNS] &lt;IPAddress&gt;] [[-TertiaryDNS] &lt;IPAddress&gt;] [-Domain] &lt;String&gt; [[-UseIPAddressAsHostName] &lt;bool&gt;] [-LeaveHostsInMaintenanceMode] &lt;bool&gt; [[-StorageVolume] &lt;Object&gt;] [[-StorageVolumeFileSystem] &lt;String&gt;] [-OverrideNetworkingConfig] &lt;SwitchParameter&gt; [-ConfigurePortGroups] &lt;bool&gt; [[-VSwitchNameOverride] &lt;hashtable&gt;] [-PortGroupNameOverride] &lt;Hashtable&gt; [-OverrideClusterManagerConfig] &lt;SwitchParameter&gt; [-VirtualSwitchType] &lt;string&gt; [[-DistributedSwitchUsage] &lt;String&gt;] [[-DistributedSwitchVersion] &lt;String&gt;] [[-HAEnabled] &lt;Bool&gt;] [[-DRSEnabled] &lt;Bool&gt;] [[-MultiNicVMotionEnabled] &lt;bool&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>New-HPOVClusterProfile [-Name] &lt;string&gt; [-ClusterManager] &lt;HPOneView.Cluster.ClusterManager&gt; [-ClusterManagerLocation] &lt;String&gt; [-ServerProfileTemplate] &lt;Object&gt; [-ClusterPassword] &lt;SecureString&gt; [[-Description] &lt;String&gt;] [[-ClusterPrefix] &lt;String&gt;] [[-Servers] &lt;HPOneView.Cluster.AddHostRequest[]&gt;] [[-OverrideManagementAddressAssignmet] &lt;SwitchParameter&gt;] [[-SubnetMask] &lt;IPAddress&gt;] [[-Gateway] &lt;IPAddress&gt;] [[-PrimaryDNS] &lt;IPAddress&gt;] [[-SecondaryDNS] &lt;IPAddress&gt;] [[-TertiaryDNS] &lt;IPAddress&gt;] [[-Domain] &lt;String&gt;] [[-UseIPAddressAsHostName] &lt;bool&gt;] [[-LeaveHostsInMaintenanceMode] &lt;bool&gt;] [[-StorageVolume] &lt;Object&gt;] [[-StorageVolumeFileSystem] &lt;String&gt;] [[-OverrideNetworkingConfig] &lt;SwitchParameter&gt;] [[-ConfigurePortGroups] &lt;bool&gt;] [[-VSwitchNameOverride] &lt;hashtable&gt;] [[-PortGroupNameOverride] &lt;Hashtable&gt;] [[-OverrideClusterManagerConfig] &lt;SwitchParameter&gt;] [[-VirtualSwitchType] &lt;string&gt;] [[-DistributedSwitchUsage] &lt;String&gt;] [[-DistributedSwitchVersion] &lt;String&gt;] [[-HAEnabled] &lt;Bool&gt;] [[-DRSEnabled] &lt;Bool&gt;] [[-MultiNicVMotionEnabled] &lt;bool&gt;] [[-Scope] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
@@ -30,15 +32,12 @@ A cluster profile can manage VMware ESXi-based hypervisor clusters by leveraging
 
 Use this Cmdlet to create a new cluster profile within OneView.  Any new created clusters within OneView cannot be removed from OneView withour destroying the cluster within the cluster manager.
 
-Privileges: Infrastructure administrator, Server administrator, Server profile architect, or Server profile administrator.
-
+Minimum required privileges: Infrastructure administrator, Server administrator, Server profile architect, or Server profile administrator.
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
-
-Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -65,7 +64,7 @@ Specify the cluster administrator/root account password.
  -ClusterPrefix &lt;String&gt;<p>
 Specify the cluster member hostname prefix that will be used.  A unique numerical value will be appended to the end.  If omitted, the clsuter name will be used as the prefix.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ConfigurePortGroups &lt;bool&gt;<p>
 Specify if port groups should also be configured when configuring host networking.
@@ -75,25 +74,25 @@ Specify if port groups should also be configured when configuring host networkin
  -DRSEnabled &lt;Bool&gt;<p>
 Specify if DRS (if supported) should be enabled ($True) or disabled ($false).
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Description &lt;String&gt;<p>
 Provide a description of the cluster.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -DistributedSwitchUsage &lt;String&gt;<p>
 If overriding the distributed virtual switch configuring set by the cluster manager, specify the switch usage.  Allowed values:
 
-	* Standard
-	* Distributed
+    * Standard
+    * Distributed
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -DistributedSwitchVersion &lt;String&gt;<p>
 If overriding the distributed virtual switch configuring set by the cluster manager, specify the version.  To identify the supported versions, look at the AvailableDvsVersions property of the returned cluster manager from Get-HPOVClusterManager.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Domain &lt;String&gt;<p>
 Optional - When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the domain name if the management network is not configured to use an IP address pool.
@@ -108,7 +107,7 @@ When deploying a new cluster profile with HPE Synergy and Image Streamer, specif
  -HAEnabled &lt;Bool&gt;<p>
 Specify if VMware HA (if supported) should be enabled ($True) or disabled ($false).
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -LeaveHostsInMaintenanceMode &lt;bool&gt;<p>
 Specify if the host should be left in maintenance mode (if applicable) before servicing the cluster.
@@ -118,7 +117,7 @@ Specify if the host should be left in maintenance mode (if applicable) before se
  -MultiNicVMotionEnabled &lt;bool&gt;<p>
 Specify if multi-NIC VMotion (if supported) should be enabled ($True) or disabled ($false).
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;string&gt;<p>
 Provide the cluster profile name.  If -Prefix is omitted, this value will become the cluster node prefix value.
@@ -143,7 +142,7 @@ Use to indicate if network naming will be overridden.
  -PortGroupNameOverride &lt;Hashtable&gt;<p>
 Use to specify what the PortGroup name override should be.  By default, PortGroup names will be automatically assigned based on the network name, removing unique character strings.  Specify an Array of Hashtable with the following format:
 
-	@{ "NetworkName" = "OverrideName" }
+    @{ "NetworkName" = "OverrideName" }
 
  Where "NetworkName" is the name of the Ethernet Network assigned to the connection.
 
@@ -152,7 +151,7 @@ Use to specify what the PortGroup name override should be.  By default, PortGrou
  -PrimaryDNS &lt;IPAddress&gt;<p>
 Optional - When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the primary DNS if the management network is not configured to use an IP address pool.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Scope &lt;Object&gt;<p>
 Provide an HPOneView.Appliance.ScopeCollection resource object to initially associate with.  Resource can also be added to scope using the Add-HPOVResourceToScope Cmdlet.
@@ -162,7 +161,7 @@ Provide an HPOneView.Appliance.ScopeCollection resource object to initially asso
  -SecondaryDNS &lt;IPAddress&gt;<p>
 Optional - When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the secondary DNS if the management network is not configured to use an IP address pool.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ServerProfileTemplate &lt;Object&gt;<p>
 The server profile template from Get-HPOVServerProfileTemplate that the cluster configuration will be derived from and follow cluster consistency with.
@@ -172,20 +171,20 @@ The server profile template from Get-HPOVServerProfileTemplate that the cluster 
  -Servers &lt;HPOneView.Cluster.AddHostRequest[]&gt;<p>
 One or more server resource objects from New-HPOVClusterProfileMember.  Value can be empty to create an empty cluster, if the target cluster manager supports that type of configuration, like VMware vSphere.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -StorageVolume &lt;Object&gt;<p>
 One or more storage volumes to assign.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -StorageVolumeFileSystem &lt;String&gt;<p>
 Specify if the storage volume(s) in the StorageVolume parameter should be formatted with a specific filesystem.  Allowed values:
 
-	* VMFS
-	* Unmanaged
+    * VMFS
+    * Unmanaged
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Unmanaged</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>Unmanaged</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SubnetMask &lt;IPAddress&gt;<p>
 When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the subnet mask if the management network is not configured to use an IP address pool.
@@ -195,7 +194,7 @@ When deploying a new cluster profile with HPE Synergy and Image Streamer, specif
  -TertiaryDNS &lt;IPAddress&gt;<p>
 Optional - When deploying a new cluster profile with HPE Synergy and Image Streamer, specify the tertiary DNS if the management network is not configured to use an IP address pool.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -UnmanageVSwitch &lt;SwitchParameter&gt;<p>
 Use to configure the cluster profile to not manage host networking.
@@ -205,22 +204,22 @@ Use to configure the cluster profile to not manage host networking.
  -UseIPAddressAsHostName &lt;bool&gt;<p>
 Use to indicate if the IP Address allocated or assigned should be used for the cluster manager registration instead of the hostname or FQDN.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -VSwitchNameOverride &lt;hashtable&gt;<p>
 Use to specify what the vSwitch name override should be.  By default, vSwitch names will be automatically assigned based on the network name, removing unique character strings.  Specify an Array of Hashtable with the following format:
 
-	@{ "NetworkName" = "OverrideName" }
+    @{ "NetworkName" = "OverrideName" }
 
  Where "NetworkName" is the name of the Ethernet Network assigned to the connection.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -VirtualSwitchType &lt;string&gt;<p>
 Use to indicate which vSiwtch type to configure when overriding cluster manager networking settings.  Allowed values are:
 
-	* Standard
-	* Distributed
+    * Standard
+    * Distributed
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -308,17 +307,20 @@ Create a new cluster profile, overriding clsuter manager settings.
 * [New-HPOVClusterProfileMember](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVClusterProfileMember)
 * [Remove-HPOVClusterProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVClusterProfile)
 * [Update-HPOVClusterProfile](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVClusterProfile)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVClusterProfile
+## 4.20
 <p>
-Create a new cluster profile resource.
+New-HPOVClusterProfile
 
 ### Syntax
 <p>
@@ -328,7 +330,7 @@ Create a new cluster profile resource.
 
 ### Description
 <p>
-A cluster profile enables you to deploy and manage a cluster of servers (nodes) managed by HPE OneView and orchestrates consistent configuration on cluster of server nodes to share the same workload.  A cluster profile and the associated server profile template are used to define a consistent configuration from server nodes to members in the cluster. The associated server profiles define physical server configurations for server nodes in the cluster, which are derived from parent cluster profile and its associated server profile template. 
+A cluster profile enables you to deploy and manage a cluster of servers (nodes) managed by HPE OneView and orchestrates consistent configuration on cluster of server nodes to share the same workload.  A cluster profile and the associated server profile template are used to define a consistent configuration from server nodes to members in the cluster. The associated server profiles define physical server configurations for server nodes in the cluster, which are derived from parent cluster profile and its associated server profile template.
 
 NOTE: The server profile template must have a configured connection to the hypervisor management network for the template to be valid for use by a hypervisor cluster profile.
 
@@ -339,7 +341,6 @@ A cluster profile can manage VMware ESXi-based hypervisor clusters by leveraging
 Use this Cmdlet to create a new cluster profile within OneView.  Any new created clusters within OneView cannot be removed from OneView withour destroying the cluster within the cluster manager.
 
 Privileges: Infrastructure administrator, Server administrator, Server profile architect, or Server profile administrator.
-
 
 ### Parameters
 
@@ -622,13 +623,15 @@ Create a new cluster profile, overriding clsuter manager settings.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVClusterProfile
+## 4.10
 <p>
-Create a new cluster profile resource.
+New-HPOVClusterProfile
 
 ### Syntax
 <p>
@@ -638,7 +641,7 @@ Create a new cluster profile resource.
 
 ### Description
 <p>
-A cluster profile enables you to deploy and manage a cluster of servers (nodes) managed by HPE OneView and orchestrates consistent configuration on cluster of server nodes to share the same workload.  A cluster profile and the associated server profile template are used to define a consistent configuration from server nodes to members in the cluster. The associated server profiles define physical server configurations for server nodes in the cluster, which are derived from parent cluster profile and its associated server profile template. 
+A cluster profile enables you to deploy and manage a cluster of servers (nodes) managed by HPE OneView and orchestrates consistent configuration on cluster of server nodes to share the same workload.  A cluster profile and the associated server profile template are used to define a consistent configuration from server nodes to members in the cluster. The associated server profiles define physical server configurations for server nodes in the cluster, which are derived from parent cluster profile and its associated server profile template.
 
 NOTE: The server profile template must have a configured connection to the hypervisor management network for the template to be valid for use by a hypervisor cluster profile.
 
@@ -649,7 +652,6 @@ A cluster profile can manage VMware ESXi-based hypervisor clusters by leveraging
 Use this Cmdlet to create a new cluster profile within OneView.  Any new created clusters within OneView cannot be removed from OneView withour destroying the cluster within the cluster manager.
 
 Privileges: Infrastructure administrator, Server administrator, Server profile architect, or Server profile administrator.
-
 
 ### Parameters
 

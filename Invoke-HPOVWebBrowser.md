@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Invoke-HPOVWebBrowser
+## 5.00
 <p>
-Start default web browser opened to appliance dashboard.
+Invoke-HPOVWebBrowser
 
 ### Syntax
 <p>
@@ -20,37 +22,34 @@ Start default web browser opened to appliance dashboard.
 <p>
 This Cmdlet will open the default web browser to the specified appliance, logged in with the same credentials as the PowerShell library connection is authenticated with.  To open multiple browser windows to each appliance connection, use the global $ConnectedSessions variable to override the -ApplianceConnection parameter.
 
-
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Resource &lt;String&gt;<p>
 Use to quickly jump to the specific UI section of the connected appliance.  Allowed values:
 
-	* Dashboard
-	* Enclosures
-	* LogicaInterconnectGroups
-	* LogicalEnclosures
-	* LogicalInterconnects
-	* Networks
-	* RackManagers
-	* ServerHardware
-	* ServerProfiles
-	* ServerProfileTemplates
-	* Settings
-	* StoragePools
-	* StorageSystems
-	* StorageVolumes
+    * Dashboard
+    * Enclosures
+    * LogicaInterconnectGroups
+    * LogicalEnclosures
+    * LogicalInterconnects
+    * Networks
+    * RackManagers
+    * ServerHardware
+    * ServerProfiles
+    * ServerProfileTemplates
+    * Settings
+    * StoragePools
+    * StorageSystems
+    * StorageVolumes
 
 By default, the Cmdlet will open your default web browser to the appliance dashboard.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -85,17 +84,20 @@ Connect to the appliance, then launch default web browser to the appliance dashb
 
 ### Related Links
 
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Invoke-HPOVWebBrowser
+## 4.20
 <p>
-Start default web browser opened to appliance dashboard.
+Invoke-HPOVWebBrowser
 
 ### Syntax
 <p>
@@ -104,7 +106,6 @@ Start default web browser opened to appliance dashboard.
 ### Description
 <p>
 This Cmdlet will open the default web browser to the specified appliance, logged in with the same credentials as the PowerShell library connection is authenticated with.  To open multiple browser windows to each appliance connection, use the global $ConnectedSessions variable to override the -ApplianceConnection parameter.
-
 
 ### Parameters
 
@@ -176,13 +177,15 @@ Connect to the appliance, then launch default web browser to the appliance dashb
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Invoke-HPOVWebBrowser
+## 4.10
 <p>
-Start default web browser opened to appliance dashboard.
+Invoke-HPOVWebBrowser
 
 ### Syntax
 <p>
@@ -191,7 +194,6 @@ Start default web browser opened to appliance dashboard.
 ### Description
 <p>
 This Cmdlet will open the default web browser to the specified appliance, logged in with the same credentials as the PowerShell library connection is authenticated with.  To open multiple browser windows to each appliance connection, use the global $ConnectedSessions variable to override the -ApplianceConnection parameter.
-
 
 ### Parameters
 

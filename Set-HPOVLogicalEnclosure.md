@@ -1,20 +1,22 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Set-HPOVLogicalEnclosure
+## 5.00
 <p>
-Modify a configured Logical Enclosure resource.
+Set-HPOVLogicalEnclosure
 
 ### Syntax
 <p>
-<pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-EnclosureGroup] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [-EnclosureGroup] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
  <pre><code>Set-HPOVLogicalEnclosure [-InputObject] &lt;Object&gt; [[-Name] &lt;String&gt;] [[-ConfigurationScript] &lt;String[]&gt;] [[-EnclosureGroup] &lt;Object&gt;] [[-PowerMode] &lt;String&gt;] [[-AmbientTemperatureSetting] &lt;String&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Array&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
@@ -25,7 +27,6 @@ A logical enclosure is automatically created when a c7000 enclosure is added.
 
 Use this Cmdlet to modify an existing Logical Enclosure.
 
-
 ### Parameters
 
 -AmbientTemperatureSetting &lt;String&gt;<p>
@@ -33,18 +34,15 @@ The ambient temperature mode describing the environment in which the logical enc
 
 Allowed values:
 
-	* ASHRAE_A3 - Extended ambient temperatures up to 40C/104F degrees.
-	* ASHRAE_A4 - Extended ambient temperatures up to 45C/113F degrees.
-	* Standard - Expected ambient temperatures up to 35C/95F degrees.
-	* Telco - Extended ambient temperatures up to 40C/104F degrees and operation extremes up to 55C/131F degrees.
+    * ASHRAE_A3 - Extended ambient temperatures up to 40C/104F degrees.
+    * ASHRAE_A4 - Extended ambient temperatures up to 45C/113F degrees.
+    * Standard - Expected ambient temperatures up to 35C/95F degrees.
+    * Telco - Extended ambient temperatures up to 40C/104F degrees and operation extremes up to 55C/131F degrees.
 
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Array&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
-
-Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -56,33 +54,32 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
  -ConfigurationScript &lt;String[]&gt;<p>
 Specify a new HPE BladeSystem c-Class Onboard Administrator configuration script to set.  This is not supported with HPE Synergy.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -EnclosureGroup &lt;Object&gt;<p>
 Associate the Logical Enclosure with a new Enclosure Group.
 
-<table><tbody><tr><td>Aliases</td><td>eg</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>eg</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
 Logical Enclosure resource from Get-HPOVLogicalEnclosure.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
 Specify a new Logical Enclosure name.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -PowerMode &lt;String&gt;<p>
 Change the Power Mode of the Logical Enclosure.
 
 Allowed values:
 
-	* RedundantPowerFeed - There are at least twice as many power supplies as are necessary (n + n).
-	* RedundantPowerSupply - There is at least 1 more power supply than is necessary (n + 1).
+    * RedundantPowerFeed - There are at least twice as many power supplies as are necessary (n + n).
+    * RedundantPowerSupply - There is at least 1 more power supply than is necessary (n + 1).
 
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -109,14 +106,12 @@ Asynchronous task resource to monitor
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVLogicalEnclosure -Name OriginalName | Set-HPOVLogicalEnclosure -Name NewName
-</pre>
+Get-HPOVLogicalEnclosure -Name OriginalName | Set-HPOVLogicalEnclosure -Name NewName</pre>
 Change the Logical Enclosure name.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVLogicalEnclosure -Name OriginalName | Set-HPOVLogicalEnclosure -AmbientTemperatureSetting ASHRAE_A3
-</pre>
+Get-HPOVLogicalEnclosure -Name OriginalName | Set-HPOVLogicalEnclosure -AmbientTemperatureSetting ASHRAE_A3</pre>
 Change the Logical Enclosure ambient temperature setting.
 
 
@@ -128,17 +123,20 @@ Change the Logical Enclosure ambient temperature setting.
 * [Remove-HPOVLogicalEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLogicalEnclosure)
 * [Update-HPOVLogicalEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalEnclosure)
 * [Update-HPOVLogicalEnclosureFirmware](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalEnclosureFirmware)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Set-HPOVLogicalEnclosure
+## 4.20
 <p>
-Modify a configured Logical Enclosure resource.
+Set-HPOVLogicalEnclosure
 
 ### Syntax
 <p>
@@ -152,7 +150,6 @@ A logical enclosure represents a logical view of a single enclosure with an encl
 A logical enclosure is automatically created when a c7000 enclosure is added.
 
 Use this Cmdlet to modify an existing Logical Enclosure.
-
 
 ### Parameters
 
@@ -262,13 +259,15 @@ Change the Logical Enclosure ambient temperature setting.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Set-HPOVLogicalEnclosure
+## 4.10
 <p>
-Modify a configured Logical Enclosure resource.
+Set-HPOVLogicalEnclosure
 
 ### Syntax
 <p>
@@ -282,7 +281,6 @@ A logical enclosure represents a logical view of a single enclosure with an encl
 A logical enclosure is automatically created when a c7000 enclosure is added.
 
 Use this Cmdlet to modify an existing Logical Enclosure.
-
 
 ### Parameters
 

@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Add-HPOVResourceToRack
+## 5.00
 <p>
-Add supported resource to rack.
+Add-HPOVResourceToRack
 
 ### Syntax
 <p>
@@ -26,35 +28,36 @@ You can use the appliance to view and manage your rack configuration and power d
 
 The appliance automatically discovers the rack height and rack model for a ProLiant server with Location Discovery Services and updates the physical locations of devices when they are relocated within and between racks for c7000 enclosures.
 
-Using this Cmdlet will add a server, enclosure, unmanaged device or power device reource to a rack object.
+NOTE:  When the appliance discovers Intelligent Series Racks, it sets the rack height automatically using the Intelligent Rack Location Discovery Services for c7000 enclosures. For non-intelligent racks or for empty racks, the default rack height is 42U.
 
-Minimum required privileges: Infrastructure administrator or Server administrator.
+After adding a rack to the appliance for management, you can add the rack to a data center to visualize the data center layout and to monitor device power and cooling data.
 
+After the rack is under management, you can configure the power delivery topology with redundant and uninterruptible power supplies to the devices in the rack.
+
+Minimum required privileges: Edit privileges for the resource.
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
 The supported resource object to add.
 Supported resource objects are:
-	* Enclosures
-	* Servers
-	* Rack manager
-	* Power device
-	* Unmanaged device
+    * Enclosures
+    * Servers
+    * Rack manager
+    * Power device
+    * Unmanaged device
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Rack &lt;Object&gt;<p>
 The Rack object from Get-HPOVRack.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ULocation &lt;Int32&gt;<p>
 The rack unit location where the resource is located.
@@ -90,8 +93,8 @@ $Rack = Get-HPOVRack -Name MyRack221 -ErrorAction Stop
 $Servers = Get-HPOVServers -Name Prod221* -ErrorAction Stop
 $_U = 1
 ForEach ($Server in $Servers) {
-	Add-HPOVResourceToRack -InputObject $Server -Rack $Rack -ULocation $_U
-	$_U += $Server.formFactor.Replace("U",$null)
+    Add-HPOVResourceToRack -InputObject $Server -Rack $Rack -ULocation $_U
+    $_U += $Server.formFactor.Replace("U",$null)
 }</pre>
 Add "Prod221" (DL) servers to "MyRack221" rack object, starting at Rack U 1, and increasing the location based on the form factor of the DL servers.
 
@@ -101,8 +104,8 @@ $Rack = Get-HPOVRack -Name MyRack222 -ErrorAction Stop
 $Enclosures = Get-HPOVEnclosures -Name Encl-Prod* -ErrorAction Stop | ? rackName -eq $Rack.name
 $_U = 1
 ForEach ($Enclosure in $Enclosures) {
-	Add-HPOVResourceToRack -InputObject $Enclosure -Rack $Rack -ULocation $_U
-	$_U += 10
+    Add-HPOVResourceToRack -InputObject $Enclosure -Rack $Rack -ULocation $_U
+    $_U += 10
 }</pre>
 Add Enclosures which the Onboard Administrators report are in "MyRack222", and add them to "MyRack222" rack object, starting at Rack U 1, and increasing the location by 10U.
 
@@ -113,17 +116,20 @@ Add Enclosures which the Onboard Administrators report are in "MyRack222", and a
 * [Get-HPOVDataCenter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDataCenter)
 * [Get-HPOVRack](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVRack)
 * [Add-HPOVRackToDataCenter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVRackToDataCenter)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Add-HPOVResourceToRack
+## 4.20
 <p>
-Add supported resource to rack.
+Add-HPOVResourceToRack
 
 ### Syntax
 <p>
@@ -132,7 +138,6 @@ Add supported resource to rack.
 ### Description
 <p>
 Add a supported resource to a rack resource object.
-
 
 ### Parameters
 
@@ -217,13 +222,15 @@ Add Enclosures which the Onboard Administrators report are in "MyRack222", and a
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Add-HPOVResourceToRack
+## 4.10
 <p>
-Add supported resource to rack.
+Add-HPOVResourceToRack
 
 ### Syntax
 <p>
@@ -232,7 +239,6 @@ Add supported resource to rack.
 ### Description
 <p>
 Add a supported resource to a rack resource object.
-
 
 ### Parameters
 

@@ -1,15 +1,17 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Reset-HPOVInterconnectNetOpPassword
+## 5.00
 <p>
-Reset HPE Synergy Virtual Connect NetOp account password.
+Reset-HPOVInterconnectNetOpPassword
 
 ### Syntax
 <p>
@@ -17,19 +19,16 @@ Reset HPE Synergy Virtual Connect NetOp account password.
 
 ### Description
 <p>
-*** THIS Cmdlet SHOULD NOT BE EXECUTED WITHOUT GUIDANCE FROM HPE CUSTOMER SUPPORT CENTER ***
+*** THIS CMDLET SHOULD NOT BE EXECUTED WITHOUT GUIDANCE FROM HPE CUSTOMER SUPPORT CENTER ***
 
 This Cmdlet will reset the HPE Synergy Virtual Connect NetOp account password to the specified value.
 
-Required permissions: Infrastructure administrator, Network administrator
-
+Minimum required privileges: Infrastructure administrator, Network administrator
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
-
-Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -39,7 +38,7 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-An Interconnect object from Get-HPOVInterconnect Cmdlet.
+The Interconnect from Get-HPOVInterconnect Cmdlet.
 
 <table><tbody><tr><td>Aliases</td><td>Interconnect</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -66,7 +65,7 @@ _**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject
 
  
 
-Async task that tracks the power state change
+Async task that tracks the operation.
 
 
 
@@ -74,24 +73,29 @@ Async task that tracks the power state change
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $NetOpPassword = Read-Host -Message "New password: " -AsSecureString
-$InterconnectObject = Get-HPOVInterconnect -Name "Encl-1, interconnect 1"
-Reset-HPOVInterconnectNetOpPassword -InputObject $InterconnectObject -Password $NetOpPassword
-</pre>
-<p>
-Set the NetOp password to the new value, for the specific Logical Interconnect.
+$InterconnectObject = Get-HPOVInterconnect -Name MyEncl1-Ethernet-LIG1
+Reset-HPOVInterconnectNetOpPassword -InputObject $InterconnectObject -Password $NetOpPassword</pre>
+Set the NetOp password to the new value, for the specific Interconnect.
+
+
 
 ### Related Links
 
+* [Get-HPOVInterconnect](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVInterconnect)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
+
+
 ***
 <div align=right><a href="#Top">Top</a></div>
+ <a name="
+"></a>
 
-<a name="4.20"></a>
+### <u>HPE OneView 
+ Library</u>
 
-### <u>HPE OneView 4.20 Library</u>
-
-## Reset-HPOVInterconnectNetOpPassword
-
-Reset HPE Synergy Virtual Connect NetOp account password.
+## 4.20
+<p>
+Reset-HPOVInterconnectNetOpPassword
 
 ### Syntax
 <p>
@@ -104,7 +108,6 @@ Reset HPE Synergy Virtual Connect NetOp account password.
 This Cmdlet will reset the HPE Synergy Virtual Connect NetOp account password to the specified value.
 
 Required permissions: Infrastructure administrator, Network administrator
-
 
 ### Parameters
 
@@ -123,7 +126,7 @@ Use this parameter to immediately return the async task.  By default, the Cmdlet
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
-The Interconnect from Get-HPOVInterconnect Cmdlet.
+The Logical Interconnect from Get-HPOVLogicalInterconnect Cmdlet.
 
 <table><tbody><tr><td>Aliases</td><td>Interconnect</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -158,8 +161,8 @@ Async task that tracks the power state change
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $NetOpPassword = Read-Host -Message "New password: " -AsSecureString
-$InterconnectObject = Get-HPOVInterconnect -Name "Encl1, Interconnect 1"
-Reset-HPOVInterconnectNetOpPassword -InputObject $InterconnectObject  -Password $NetOpPassword
+$LiObject = Get-HPOVLogicalInterconnect -Name MyEncl1-Ethernet-LIG1
+Reset-HPOVInterconnectNetOpPassword -InputObject $LiObject -Password $NetOpPassword
 </pre>
 Set the NetOp password to the new value, for the specific Logical Interconnect.
 

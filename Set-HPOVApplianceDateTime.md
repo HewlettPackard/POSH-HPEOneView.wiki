@@ -1,28 +1,31 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Set-HPOVApplianceDateTime
+## 5.00
 <p>
-Update Appliance Date/Time Configuration.
+Set-HPOVApplianceDateTime
 
 ### Syntax
 <p>
-<pre><code>Set-HPOVApplianceDateTime [[-SyncWithHost] &lt;SwitchParameter&gt;] [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Set-HPOVApplianceDateTime [-NTPServers] &lt;Array&gt; [-PollingInterval] &lt;Int32&gt; [-Locale] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVApplianceDateTime [-SyncWithHost] &lt;SwitchParameter&gt; [[-Locale] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Set-HPOVApplianceDateTime [-NTPServers] &lt;Array&gt; [[-PollingInterval] &lt;Int32&gt;] [[-Locale] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 Update the appliance Date and Time configuration, including Locale, NTP Servers, and NTP Polling.
 
-Using the -SyncWithHost parameter will set the NTPServers property to null.
+Using the -SyncWithHost parameter will set the NTPServers property to null, and is only applicable to a virtual machine applinace.
 
+Minimum required privileges: Infrastructure administrator
 
 ### Parameters
 
@@ -31,31 +34,31 @@ Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property 
 
 Default Value: ${Global:ConnectSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Locale &lt;String&gt;<p>
 Specify the language local for the appliance
 
-	* en_US - US English
-	* zh_CN - Simplified Chinese
-	* ja_JP - Japanese
+    * en_US - US English
+    * zh_CN - Simplified Chinese
+    * ja_JP - Japanese
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -NTPServers &lt;Array&gt;<p>
-Parameter is deprecated.  Please use the Set-HPOVApplianceDateTime Cmdlet.
+An array of IPv4 Addresses or Fully Qualified Domain Names.  You must ensure DNS is configured on the appliance correctly..
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -PollingInterval &lt;Int32&gt;<p>
 The polling interval in seconds the NTP client will use to verify time drift.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>0</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SyncWithHost &lt;SwitchParameter&gt;<p>
-Specify to configure the embedded hypervisor integration agent to sync time with the hypervisor host.
+Specify to configure the embedded hypervisor integration agent to sync time with the hypervisor host.  Only used with a virtual machine appliance.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -82,14 +85,12 @@ Asynchronous task resource to monitor
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Set-HPOVApplianceDateTime -NTPServers 10.55.1.1,10.54.1.1 -PollingInterval 60
-</pre>
+Set-HPOVApplianceDateTime -NTPServers 10.55.1.1, 10.54.1.1 -PollingInterval 60</pre>
 This example passes in updated values to set for the appliance networking configuration.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Set-HPOVApplianceDateTime -SyncWithHost
-</pre>
+Set-HPOVApplianceDateTime -SyncWithHost</pre>
 This example passes in updated values to set for the appliance networking configuration.
 
 
@@ -97,17 +98,20 @@ This example passes in updated values to set for the appliance networking config
 ### Related Links
 
 * [Get-HPOVApplianceDateTime](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceDateTime)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Set-HPOVApplianceDateTime
+## 4.20
 <p>
-Update Appliance Date/Time Configuration.
+Set-HPOVApplianceDateTime
 
 ### Syntax
 <p>
@@ -119,7 +123,6 @@ Update Appliance Date/Time Configuration.
 Update the appliance Date and Time configuration, including Locale, NTP Servers, and NTP Polling.
 
 Using the -SyncWithHost parameter will set the NTPServers property to null.
-
 
 ### Parameters
 
@@ -200,13 +203,15 @@ This example passes in updated values to set for the appliance networking config
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Set-HPOVApplianceDateTime
+## 4.10
 <p>
-Update Appliance Date/Time Configuration.
+Set-HPOVApplianceDateTime
 
 ### Syntax
 <p>
@@ -218,7 +223,6 @@ Update Appliance Date/Time Configuration.
 Update the appliance Date and Time configuration, including Locale, NTP Servers, and NTP Polling.
 
 Using the -SyncWithHost parameter will set the NTPServers property to null.
-
 
 ### Parameters
 

@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVScope
+## 5.00
 <p>
-Create new Scope.
+New-HPOVScope
 
 ### Syntax
 <p>
@@ -20,51 +22,48 @@ Create new Scope.
 <p>
 A scope is a grouping of resources that can be used to restrict the range of an operation or action. For example, you can create scopes based on:
 
-	* Organizations (Marketing, Research and Development, Finance)
-	* Usage (Production, Development, Testing)
-	* Skills (Linux, Windows)
+    * Organizations (Marketing, Research and Development, Finance)
+    * Usage (Production, Development, Testing)
+    * Skills (Linux, Windows)
 
 The resources are arranged by categories. All the resources in these categories can be added to or removed from a scope:
 
-	* Enclosures
-	* Server Hardware
-	* Networks (Ethernet, FC, and FCoE)
-	* Network Sets
-	* Interconnects, excluding SAS resources
-	* Logical Interconnects, excluding SAS resources
-	* Logical Interconnect Groups, excluding SAS resources
-	* Switches
-	* Logical Switches
-	* Logical Switch Groups
+    * Enclosures
+    * Server Hardware
+    * Networks (Ethernet, FC, and FCoE)
+    * Network Sets
+    * Interconnects, excluding SAS resources
+    * Logical Interconnects, excluding SAS resources
+    * Logical Interconnect Groups, excluding SAS resources
+    * Switches
+    * Logical Switches
+    * Logical Switch Groups
 
 NOTE: Resources in other categories are considered to be included in all scopes, and they cannot be removed.
 
 When scopes are defined and resources assigned to them, you can:
 
-	* Restrict your view of the user interface (UI) to the resources in the scope.
-	* Filter email notifications for alerts based on the scope of the associated resources.
+    * Restrict your view of the user interface (UI) to the resources in the scope.
+    * Filter email notifications for alerts based on the scope of the associated resources.
 
 Minimum required privileges: Infrastructure administrator
-
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Description &lt;String&gt;<p>
 Administrator account of the target iLO.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
 Name of the scope to create.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -91,20 +90,17 @@ Appliance Scope resource object.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-New-HPOVScope -Name MyFinanceScope
-</pre>
+New-HPOVScope -Name MyFinanceScope</pre>
 Create a "MyFinanceScope" for the default appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-New-HPOVScope -Name MyFinanceScope -Descrition "Finance Scope of resources"
-</pre>
+New-HPOVScope -Name MyFinanceScope -Descrition "Finance Scope of resources"</pre>
 Create a "MyFinanceScope" with a descrition for the default appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-New-HPOVScope -Name MyFinanceScope -Descrition "Finance Scope of resources" -ApplianceConnection $ConnectedSessions
-</pre>
+New-HPOVScope -Name MyFinanceScope -Descrition "Finance Scope of resources" -ApplianceConnection $ConnectedSessions</pre>
 Create a "MyFinanceScope" with a descrition for all appliance connections.
 
 
@@ -113,17 +109,20 @@ Create a "MyFinanceScope" with a descrition for all appliance connections.
 
 * [Get-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVScope)
 * [Remove-HPOVScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVScope)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVScope
+## 4.20
 <p>
-Create new Scope.
+New-HPOVScope
 
 ### Syntax
 <p>
@@ -158,7 +157,6 @@ When scopes are defined and resources assigned to them, you can:
 	* Filter email notifications for alerts based on the scope of the associated resources.
 
 Minimum required privileges: Infrastructure administrator
-
 
 ### Parameters
 
@@ -232,13 +230,15 @@ Create a "MyFinanceScope" with a descrition for all appliance connections.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVScope
+## 4.10
 <p>
-Create new Scope.
+New-HPOVScope
 
 ### Syntax
 <p>
@@ -273,7 +273,6 @@ When scopes are defined and resources assigned to them, you can:
 	* Filter email notifications for alerts based on the scope of the associated resources.
 
 Minimum required privileges: Infrastructure administrator
-
 
 ### Parameters
 

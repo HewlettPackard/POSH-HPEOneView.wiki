@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVRestore
+## 5.00
 <p>
-Upload appliance backup file to restore its configuration.
+New-HPOVRestore
 
 ### Syntax
 <p>
@@ -22,49 +24,46 @@ Using this Cmdlet will initiate a restore of the appliance to the backup file sp
 
 Restoring from a backup is a disruptive action:
 
-	* The appliance restarts and users cannot log in to the appliance during the restore process. All users are
+    * The appliance restarts and users cannot log in to the appliance during the restore process. All users are
   logged out and their work is lost.
-	* To prevent duplicate identifiers on the network, server hardware configurations are cleared if an associated
+    * To prevent duplicate identifiers on the network, server hardware configurations are cleared if an associated
   server profile is not in the backup.
-	* Server profiles that have been modified since the backup was taken are flagged with this message: "Server
+    * Server profiles that have been modified since the backup was taken are flagged with this message: "Server
   profile settings conflict with the server hardware configuration". To reapply the server profile
   configuration and restore network connectivity, you must unassign all flagged server profiles and then
   individually reassign the server profiles to the server hardware.
-	* To prevent unintentional assignment of duplicate addresses or identifiers, all address and identifier ranges
+    * To prevent unintentional assignment of duplicate addresses or identifiers, all address and identifier ranges
   are disabled after the post-restore process completes. The appliance automatically re-creates replacement
   address and identifier ranges.
 
-Required permissions: Infrastructure administrator, Software administrator
-
+Minimum required privileges: Infrastructure administrator, Software administrator
 
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Confirm &lt;SwitchParameter&gt;<p>
 
 
-<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -EncryptionKey &lt;Object&gt;<p>
 Provide the encryption key file path or file object.  When restoring an appliance backup, and after the appliance has been factory reset, the prior encryption key is needed to decrypt the backup file.  This is only supported with HPE Synergy Composer 2 appliances.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -FileName &lt;System.IO.FileInfo&gt;<p>
 The full path and file name of the appliance configuration backup file.
 
-<table><tbody><tr><td>Aliases</td><td>File</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>File</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -WhatIf &lt;SwitchParameter&gt;<p>
 
 
-<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -91,14 +90,12 @@ The restore process object.  This is not an Async Task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-New-HPOVRestore -FileName "C:\Users\me\Documents\appliance_backup_2013-11-01_110203.bkp"
-</pre>
+New-HPOVRestore -FileName "C:\Users\me\Documents\appliance_backup_2013-11-01_110203.bkp"</pre>
 Upload a backup file to restore in the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-New-HPOVRestore -FileName "C:\Users\me\Documents\appliance_backup_2013-11-01_110203.bkp -EncryptionKey "C:\Path\to\encryptionkey.aek""
-</pre>
+New-HPOVRestore -FileName "C:\Users\me\Documents\appliance_backup_2013-11-01_110203.bkp -EncryptionKey "C:\Path\To\encryptionkey.aek""</pre>
 Upload a backup file to restore in the appliance, supplying the path to the encryption key file.
 
 
@@ -107,17 +104,20 @@ Upload a backup file to restore in the appliance, supplying the path to the encr
 
 * [New-HPOVBackup](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVBackup)
 * [Save-HPOVApplianceDataAtRestEncryptionKey](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Save-HPOVApplianceDataAtRestEncryptionKey)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVRestore
+## 4.20
 <p>
-Upload appliance backup file to restore its configuration.
+New-HPOVRestore
 
 ### Syntax
 <p>
@@ -140,7 +140,6 @@ Restoring from a backup is a disruptive action:
 	* To prevent unintentional assignment of duplicate addresses or identifiers, all address and identifier ranges
   are disabled after the post-restore process completes. The appliance automatically re-creates replacement
   address and identifier ranges.
-
 
 ### Parameters
 
@@ -207,13 +206,15 @@ Upload a backup file to restore in the appliance.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVRestore
+## 4.10
 <p>
-Upload appliance backup file to restore its configuration.
+New-HPOVRestore
 
 ### Syntax
 <p>
@@ -236,7 +237,6 @@ Restoring from a backup is a disruptive action:
 	* To prevent unintentional assignment of duplicate addresses or identifiers, all address and identifier ranges
   are disabled after the post-restore process completes. The appliance automatically re-creates replacement
   address and identifier ranges.
-
 
 ### Parameters
 

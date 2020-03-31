@@ -1,15 +1,17 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Show-HPOVStorageSystemPerformancePolicy
+## 5.00
 <p>
-Show available Nimble Performance Policies.
+Show-HPOVStorageSystemPerformancePolicy
 
 ### Syntax
 <p>
@@ -18,7 +20,6 @@ Show available Nimble Performance Policies.
 ### Description
 <p>
 Use this Cmdlet to show available Nimble Performance Policies in order to set a desired perforamnce policy value when provisioning a new volume or creating a new volume template.
-
 
 ### Parameters
 
@@ -57,25 +58,27 @@ One or more available storage system performance policy objects.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Show-HPOVStorageSystemPerformancePolicy
-</pre>
+Show-HPOVStorageSystemPerformancePolicy</pre>
 Default example
 
 
 
 ### Related Links
 
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Show-HPOVStorageSystemPerformancePolicy
+## 4.20
 <p>
-Show available Nimble Performance Policies.
+Show-HPOVStorageSystemPerformancePolicy
 
 ### Syntax
 <p>
@@ -84,7 +87,6 @@ Show available Nimble Performance Policies.
 ### Description
 <p>
 Use this Cmdlet to show available Nimble Performance Policies in order to set a desired perforamnce policy value when provisioning a new volume or creating a new volume template.
-
 
 ### Parameters
 

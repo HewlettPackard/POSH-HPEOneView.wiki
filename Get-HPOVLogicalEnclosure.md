@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVLogicalEnclosure
+## 5.00
 <p>
-Retrieve Logical Enclosure resource(s).
+Get-HPOVLogicalEnclosure
 
 ### Syntax
 <p>
@@ -28,15 +30,12 @@ This Cmdlet will retrieve a collection of Logical Enclosure resources, or a sing
 
 Minimum required privileges: Read-only
 
-
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -EnclosureGroup &lt;Object&gt;<p>
 Filter resources based on provided EnclosureGroup association.
@@ -46,7 +45,7 @@ Filter resources based on provided EnclosureGroup association.
  -Name &lt;String&gt;<p>
 The name of the Logical Enclosure resource to be returned.  All Logical Enclosure resources will be returned if omitted.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -NonCompliant &lt;SwitchParameter&gt;<p>
 Filter resources based on their non-compliant state.
@@ -56,10 +55,10 @@ Filter resources based on their non-compliant state.
  -Scope &lt;Object&gt;<p>
 Filter resources based on provided Scope membership.  By default, all resources for the accounts Active Permissions will be displayed.  Allowed values:
 
-	* AllResources
-	* AllResourcesInScope
-	* HPOneView.Appliance.ScopeCollection
-	* HPOneView.Appliance.ConnectionPermission
+    * AllResources
+    * AllResourcesInScope
+    * HPOneView.Appliance.ScopeCollection
+    * HPOneView.Appliance.ConnectionPermission
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>AllResourcesInScope</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -94,15 +93,13 @@ Multiple Enclosure Groups
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVLogicalEnclosure
-</pre>
+Get-HPOVLogicalEnclosure</pre>
 Return all the Logical Enclosure resources managed by all appliances.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 $EnclosureGroup = Get-HPOVEnclosureGroup -Name CorpEG1
-Get-HPOVLogicalEnclosure -EnclosureGroup $EnclosureGroup
-</pre>
+Get-HPOVLogicalEnclosure -EnclosureGroup $EnclosureGroup</pre>
 Return the associated logical enclosures that were created from the specific enclosure group.
 
 
@@ -114,17 +111,20 @@ Return the associated logical enclosures that were created from the specific enc
 * [Set-HPOVLogicalEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVLogicalEnclosure)
 * [Update-HPOVLogicalEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalEnclosure)
 * [Update-HPOVLogicalEnclosureFirmware](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVLogicalEnclosureFirmware)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVLogicalEnclosure
+## 4.20
 <p>
-Retrieve Logical Enclosure resource(s).
+Get-HPOVLogicalEnclosure
 
 ### Syntax
 <p>
@@ -133,7 +133,6 @@ Retrieve Logical Enclosure resource(s).
 ### Description
 <p>
 Obtain a collection of Logical Enclosure resources, or a single Logical Enclosure with the specified name.
-
 
 ### Parameters
 
@@ -225,13 +224,15 @@ Return all found Logical Enclosure resources on MyAppliance.domain.com appliance
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVLogicalEnclosure
+## 4.10
 <p>
-Retrieve Logical Enclosure resource(s).
+Get-HPOVLogicalEnclosure
 
 ### Syntax
 <p>
@@ -240,7 +241,6 @@ Retrieve Logical Enclosure resource(s).
 ### Description
 <p>
 Obtain a collection of Logical Enclosure resources, or a single Logical Enclosure with the specified name.
-
 
 ### Parameters
 

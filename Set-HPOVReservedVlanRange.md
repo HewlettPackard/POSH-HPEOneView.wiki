@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Set-HPOVReservedVlanRange
+## 5.00
 <p>
-Modify the reserved VLAN range for HPE Synergy.
+Set-HPOVReservedVlanRange
 
 ### Syntax
 <p>
@@ -18,17 +20,31 @@ Modify the reserved VLAN range for HPE Synergy.
 
 ### Description
 <p>
-By default, HPE Synergy reserves VLANs 3967-4095.  In order to modify the default range, Tunnel, untagged and FC networks must not exist.  The -Length parameter must not exceed 128.  The reserved VLAN range is concurrent.
+A reserved VLAN pool is a range of VLANs used for allocation of non-tagged networks:
 
-Required permissions:  Network administrator, Infrastructure administrator
+    * Tunnel
+    * Untagged
 
+Tagged networks and FCoE networks use VLANs outside of the reserved pool. You cannot use a reserved VLAN for tagged or FCoE networks.
+
+The VLAN pool allows the number of available VLANs to be segregated between tagged and non-tagged networks. Because non-tagged networks use VLANs for internal translation resources, a reserved VLAN pool can provide a sufficient number of VLANs available for allocation of those internal VLANs. In addition, the reserved pool range removes the need for translation resources to be used on tagged networks.
+
+For the maximum number of VLANs per physical downlink port, see the HPE OneView Support Matrix for HPE Synergy.
+
+Creating and managing a reserved VLAN pool
+
+A reserved VLAN pool is unique within a fabric, but independently allocated within each logical interconnect. The reserved range is identical across all logical interconnects within a fabric. The remaining VLANs (outside of the pool) are shared among all the logical interconnects within the fabric.
+
+For HPE OneView running embedded on a HPE Synergy 12000 Frame, the default range starts at 3967 and the size is 128. The minimum size of the pool must be 60 VLANs to ensure the pool is not exhausted.
+
+The size of the pool cannot exceed 128 VLANs.
+
+Minimum required privileges:  Infrastructure administrator, Network administrator
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
-
-Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -67,8 +83,7 @@ Async task Resource object for configuring port monitoring on the requested logi
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Set-HPOVReservedVlanRange -Start 2700 -Length 128
-</pre>
+Set-HPOVReservedVlanRange -Start 2700 -Length 128</pre>
 Change the reserved VLAN range to start at 2700, and end at 2828.
 
 
@@ -76,17 +91,20 @@ Change the reserved VLAN range to start at 2700, and end at 2828.
 ### Related Links
 
 * [Get-HPOVReservedVlanRange](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVReservedVlanRange)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Set-HPOVReservedVlanRange
+## 4.20
 <p>
-Modify the reserved VLAN range for HPE Synergy.
+Set-HPOVReservedVlanRange
 
 ### Syntax
 <p>
@@ -97,7 +115,6 @@ Modify the reserved VLAN range for HPE Synergy.
 By default, HPE Synergy reserves VLANs 3967-4095.  In order to modify the default range, Tunnel, untagged and FC networks must not exist.  The -Length parameter must not exceed 128.  The reserved VLAN range is concurrent.
 
 Required permissions:  Network administrator, Infrastructure administrator
-
 
 ### Parameters
 
@@ -158,13 +175,15 @@ Change the reserved VLAN range to start at 2700, and end at 2828.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Set-HPOVReservedVlanRange
+## 4.10
 <p>
-Modify the reserved VLAN range for HPE Synergy.
+Set-HPOVReservedVlanRange
 
 ### Syntax
 <p>
@@ -175,7 +194,6 @@ Modify the reserved VLAN range for HPE Synergy.
 By default, HPE Synergy reserves VLANs 3967-4095.  In order to modify the default range, Tunnel, untagged and FC networks must not exist.  The -Length parameter must not exceed 128.  The reserved VLAN range is concurrent.
 
 Required permissions:  Network administrator, Infrastructure administrator
-
 
 ### Parameters
 

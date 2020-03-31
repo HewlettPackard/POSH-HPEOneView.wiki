@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVNetwork
+## 5.00
 <p>
-Retrieve Network resource(s).
+Get-HPOVNetwork
 
 ### Syntax
 <p>
@@ -24,7 +26,7 @@ A virtual connect interconnect in an enclosure supports the following types of d
     * Ethernet for data networks, including tagged, untagged, or tunnel networks.
     * Fibre Channel over Ethernet (FCoE) for storage networks where storage traffic is carried over a dedicated Ethernet VLAN.
 
-IMPORTANT: The networking features described here apply to enclosures and servers only. The appliance does not monitor or manage the network features and hardware for rack mount servers or networking equipment outside the enclosures without using a supported logical switch or fabric manager.
+NOTE: The networking features described here apply to enclosures and servers only. The appliance does not monitor or manage the network features and hardware for rack mount servers or networking equipment outside the enclosures without using a supported logical switch or fabric manager.
 
 NOTE: You can associate a network to both an IPv4 subnet.
 
@@ -48,60 +50,57 @@ This Cmdlet is used to retrieve a collection of network resources which have the
 
 Minimum required privileges: Read-only
 
-
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Label &lt;String&gt;<p>
 Specify the label name the network resource is associated with.  Cannot be combined with Name.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
 The name of the network resource to be returned.  All network resources will be returned if omitted.  Supports "*" wildcard character.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Purpose &lt;String&gt;<p>
 Specify the Ethernet Purpose value to filter on.
 
 Supported Values:
 
-	* General
-	* Management
-	* VMMigration
-	* FaultTolerance
-	* ISCSI
+    * General
+    * Management
+    * VMMigration
+    * FaultTolerance
+    * ISCSI
 
-	Note: When using this parameter, only Ethernet networks will be returned.
+    Note: When using this parameter, only Ethernet networks will be returned.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Scope &lt;Object&gt;<p>
 Filter resources based on provided Scope membership.  By default, all resources for the accounts Active Permissions will be displayed.  Allowed values:
 
-	* AllResources
-	* AllResourcesInScope
-	* HPOneView.Appliance.ScopeCollection
-	* HPOneView.Appliance.ConnectionPermission
+    * AllResources
+    * AllResourcesInScope
+    * HPOneView.Appliance.ScopeCollection
+    * HPOneView.Appliance.ConnectionPermission
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>AllResourcesInScope</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Type &lt;String&gt;<p>
 The type of the network resource to be returned.  Valid types are "Ethernet" for Ethernet networks, "FC" or "FibreChannel" for Fibre Channel networks.  All network resources will be returned if omitted.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -exportFile &lt;String&gt;<p>
 The full path and file name to export the JSON formatted definition of the networks to a file. The directory for the file is validated prior to execution and the function returns an error is the directory does not exist.
 
-<table><tbody><tr><td>Aliases</td><td>x, export</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>x, export</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -146,38 +145,32 @@ Multiple Network Object resources
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-$net41 = Get-HPOVNetwork -name "Net-41"
-</pre>
+$net41 = Get-HPOVNetwork -name "Net-41"</pre>
 Return the network resource with the name "Net-41"
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-$ethNets = Get-HPOVNetwork -type Ethernet
-</pre>
+$ethNets = Get-HPOVNetwork -type Ethernet</pre>
 Return all the Ethernet network resources
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-$ethNets = Get-HPOVNetwork -Name VLAN_19*
-</pre>
+$ethNets = Get-HPOVNetwork -Name VLAN_19*</pre>
 Return all Ethernet Networks that match "VLAN_19*".
 
 
  <pre> -------------------------- EXAMPLE 4 --------------------------<p>
-$ethNets = "Net1","Net2","Net3" | Get-HPOVNetwork -Type Ethernet
-</pre>
+$ethNets = "Net1","Net2","Net3" | Get-HPOVNetwork -Type Ethernet</pre>
 Return Net1, Net2, and Net3 Ethernet Networks from the specified appliance connection.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
-Get-HPOVNetwork -exportFile "c:\myApplianceConfig\myNets.json"
-</pre>
+Get-HPOVNetwork -exportFile "c:\myApplianceConfig\myNets.json"</pre>
 Exports all networks to the file myNets.json in JSON format.
 
 
  <pre> -------------------------- EXAMPLE 6 --------------------------<p>
-Get-HPOVNetwork -x "c:\myApplianceConfig\myNets.json" -type Ethernet
-</pre>
+Get-HPOVNetwork -x "c:\myApplianceConfig\myNets.json" -type Ethernet</pre>
 Exports only the ethernet networks to the file myNets.json.
 
 
@@ -230,7 +223,7 @@ Name              Status Type         Typical Bandwidth Max Bandwidth Auto Login
 3PAR SAN Fabric A OK     FabricAttach 4000              8000          True                      30
 3PAR SAN Fabric B OK     FabricAttach 4000              8000          True                      30
 
-	
+    
     Type: FCoE
 
 
@@ -239,9 +232,7 @@ Name   Status vlanId Typical Bandwidth Max Bandwidth Associated SAN
 fcoe1  OK     134    2500              20000
 FCOE3  OK     11     2500              10000
 FCOE2  OK     10     2500              10000
-FCOE12 OK     12     2500              10000
-
-</pre>
+FCOE12 OK     12     2500              10000</pre>
 Get all available networks.
 
 
@@ -255,17 +246,20 @@ Get all available networks.
 * [Remove-HPOVNetworkSet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVNetworkSet)
 * [Set-HPOVNetwork](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVNetwork)
 * [Set-HPOVNetworkSet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVNetworkSet)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVNetwork
+## 4.20
 <p>
-Retrieve Network resource(s).
+Get-HPOVNetwork
 
 ### Syntax
 <p>
@@ -274,7 +268,6 @@ Retrieve Network resource(s).
 ### Description
 <p>
 Obtain a collection of network resources which have the specified type and/or name.  The default connection information is included in the returned network resources.
-
 
 ### Parameters
 
@@ -460,7 +453,7 @@ Name              Status Type         Typical Bandwidth Max Bandwidth Auto Login
 3PAR SAN Fabric A OK     FabricAttach 4000              8000          True                      30
 3PAR SAN Fabric B OK     FabricAttach 4000              8000          True                      30
 
-	
+
     Type: FCoE
 
 
@@ -489,13 +482,15 @@ Get all available networks.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVNetwork
+## 4.10
 <p>
-Retrieve Network resource(s).
+Get-HPOVNetwork
 
 ### Syntax
 <p>
@@ -504,7 +499,6 @@ Retrieve Network resource(s).
 ### Description
 <p>
 Obtain a collection of network resources which have the specified type and/or name.  The default connection information is included in the returned network resources.
-
 
 ### Parameters
 
@@ -690,7 +684,7 @@ Name              Status Type         Typical Bandwidth Max Bandwidth Auto Login
 3PAR SAN Fabric A OK     FabricAttach 4000              8000          True                      30
 3PAR SAN Fabric B OK     FabricAttach 4000              8000          True                      30
 
-	
+
     Type: FCoE
 
 

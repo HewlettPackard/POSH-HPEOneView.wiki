@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Add-HPOVStoragePool
+## 5.00
 <p>
-Add managed Storage Pools.
+Add-HPOVStoragePool
 
 ### Syntax
 <p>
@@ -33,29 +35,26 @@ A storage system must first be added to the appliance before a storage pool can 
 
 Storage pools are scoped resources. You can associate a scope to a pool to restrict who can use the pool.
 
-Privileges: Infrastructure administrator or Storage administrator.
-
+Minimum required privileges: Infrastructure administrator or Storage administrator.
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Pool &lt;String[]&gt;<p>
 One or more storage pool name resource(s) to be added during storage system import.
 
 Example: $pools = "cpg1","cpg2"
 
-<table><tbody><tr><td>Aliases</td><td>PoolName, spName, cpg</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>PoolName, spName, cpg</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -StorageSystem &lt;Object&gt;<p>
 The Storage System object from Get-HPOVStorageSystem
 
-<table><tbody><tr><td>Aliases</td><td>Hostname, name</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Hostname, name</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -82,16 +81,13 @@ Async task resource.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Add-HPOVStoragePool -StorageSystem HP3PAR_1 -Pool HP_CPG1
-</pre>
+Add-HPOVStoragePool -StorageSystem HP3PAR_1 -Pool HP_CPG1</pre>
 Add the "HP_CPG1" Storage Pool that is managed in the HP3PAR_1 Storage System.  PoolName parameter data type will be converted from System.String to System.Collections.ArrayList .
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 $myPools = "cpg1","cpg2"
-Add-HPOVStoragePool -StorageSystem (Get-HPOVStorageSystem -Name HP3PAR_1) -Pool $myPools
-
-</pre>
+Add-HPOVStoragePool -StorageSystem (Get-HPOVStorageSystem -Name HP3PAR_1) -Pool $myPools</pre>
 Add the "HP_CPG1" Storage Pool that is managed in the HP3PAR_1 Storage System.
 
 
@@ -102,17 +98,20 @@ Add the "HP_CPG1" Storage Pool that is managed in the HP3PAR_1 Storage System.
 * [Remove-HPOVStoragePool](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStoragePool)
 * [Set-HPOVStoragePool](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVStoragePool)
 * [Update-HPOVStoragePool](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Update-HPOVStoragePool)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Add-HPOVStoragePool
+## 4.20
 <p>
-Add managed Storage Pools.
+Add-HPOVStoragePool
 
 ### Syntax
 <p>
@@ -121,7 +120,6 @@ Add managed Storage Pools.
 ### Description
 <p>
 Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes to be provisioned from.  The Storage System must be imported prior to adding Storage Pools.
-
 
 ### Parameters
 
@@ -209,13 +207,15 @@ Add the "HP_CPG1" Stroage Pool that is mananaged in the HP3PAR_1 Storage System.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Add-HPOVStoragePool
+## 4.10
 <p>
-Add managed Storage Pools.
+Add-HPOVStoragePool
 
 ### Syntax
 <p>
@@ -224,7 +224,6 @@ Add managed Storage Pools.
 ### Description
 <p>
 Add new Storage Pools (i.e. HP 3PAR Common Provisioning Group [CPG]) for volumes to be provisioned from.  The Storage System must be imported prior to adding Storage Pools.
-
 
 ### Parameters
 

@@ -1,44 +1,43 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Set-HPOVResource
+## 5.00
 <p>
-Update existing resource(s).
+Set-HPOVResource
 
 ### Syntax
 <p>
-<pre><code>Set-HPOVResource [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [-Force] &lt;String&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Set-HPOVResource [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-Force] &lt;String&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 This Cmdlet will assist the user to update an existing resource.  The resource should first be retrieved with a "Get-HPOV[resourcename]" Cmdlet.  The PowerShell resource may then be modified, followed by this "Set-HPOVResource" Cmdlet.
-
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Force &lt;String&gt;<p>
 Set to $true to force-update the resource.  Not all resources support force-update.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
 The modified resource that is to be updated. Can be resource object, name or URI.
 
-<table><tbody><tr><td>Aliases</td><td>Resource</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Resource</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -67,9 +66,7 @@ The modified resource or async task depending on the resource being modified
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $profile = Get-HPOVServerProfile "Profile 1"
 $profile.name = "New Name"
-Set-HPOVResource $profile
-
-</pre>
+Set-HPOVResource $profile</pre>
 Updates the name of the Server Profile resource.
 
 
@@ -83,17 +80,20 @@ Updates the name of the Server Profile resource.
 * [Remove-HPOVResource](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResource)
 * [Remove-HPOVResourceFromLabel](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceFromLabel)
 * [Remove-HPOVResourceFromScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceFromScope)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Set-HPOVResource
+## 4.20
 <p>
-Update existing resource(s).
+Set-HPOVResource
 
 ### Syntax
 <p>
@@ -102,7 +102,6 @@ Update existing resource(s).
 ### Description
 <p>
 This CMDLET will assist the user to update an existing resource.  The resource should first be retrieved with a "Get-HPOV[resourcename]" CMDLET.  The PowerShell resource may then be modified, followed by this "Set-HPOVResource" cmdlet.
-
 
 ### Parameters
 
@@ -172,13 +171,15 @@ Updates the name of the Server Profile resource.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Set-HPOVResource
+## 4.10
 <p>
-Update existing resource(s).
+Set-HPOVResource
 
 ### Syntax
 <p>
@@ -187,7 +188,6 @@ Update existing resource(s).
 ### Description
 <p>
 This CMDLET will assist the user to update an existing resource.  The resource should first be retrieved with a "Get-HPOV[resourcename]" CMDLET.  The PowerShell resource may then be modified, followed by this "Set-HPOVResource" cmdlet.
-
 
 ### Parameters
 

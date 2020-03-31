@@ -1,46 +1,45 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Remove-HPOVResource
+## 5.00
 <p>
-Remove existing resource(s).
+Remove-HPOVResource
 
 ### Syntax
 <p>
-<pre><code>Remove-HPOVResource [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [[-force] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Remove-HPOVResource [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [[-force] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 Removes a resource identified by either the resource uri or a resource object.  Remove-HPOVResource can be called with either -nameOrUri or -resource.  
 
-	*** This Cmdlet will not prompt for delete confirmation. Please use with caution. ***
-
+    *** This Cmdlet will not prompt for delete confirmation. Please use with caution. ***
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
 A resource to be deleted. Value can be either resource object, Name or URI.
 
-<table><tbody><tr><td>Aliases</td><td>ro, nameOruri, uri, name, Resource</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>ro, nameOruri, uri, name, Resource</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -force &lt;SwitchParameter&gt;<p>
 Invoke switch force-delete the resource when OneView can no longer communicate with the resource and removal is needed.  -Force is not a PowerShell option, rather an HPE OneView API feature.  This does not override the -Confirm PowerShell option. Not all resources support force-delete.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -67,22 +66,18 @@ Removal async task
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Remove-HPOVResource -Resource "/rest/resource/1234-5678-9123"
-</pre>
+Remove-HPOVResource -Resource "/rest/resource/1234-5678-9123"</pre>
 Removes the resource specified by the URI.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Remove-HPOVResource -nameOrUri "ServerProfile-A"
-</pre>
+Remove-HPOVResource -nameOrUri "ServerProfile-A"</pre>
 Removes the resource named "ServerProfile-A".  If multiple resources exist with the name "ServerProfile-A", an error is returned.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
 $MyResourceObject = send-hpovrequest "/rest/resource/1234-5678-9123"
-Remove-HPOVResource -Resource $MyResourceObject
-
-</pre>
+Remove-HPOVResource -Resource $MyResourceObject</pre>
 Removes the resource $MyReSourceObject.
 
 
@@ -96,17 +91,20 @@ Removes the resource $MyReSourceObject.
 * [Remove-HPOVResourceFromLabel](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceFromLabel)
 * [Remove-HPOVResourceFromScope](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVResourceFromScope)
 * [Set-HPOVResource](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVResource)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Remove-HPOVResource
+## 4.20
 <p>
-Remove existing resource(s).
+Remove-HPOVResource
 
 ### Syntax
 <p>
@@ -114,10 +112,9 @@ Remove existing resource(s).
 
 ### Description
 <p>
-Removes a resource identified by either the resource uri or a resource object.  Remove-HPOVResource can be called with either -nameOrUri or -resource.  
+Removes a resource identified by either the resource uri or a resource object.  Remove-HPOVResource can be called with either -nameOrUri or -resource.
 
 	*** This cmdlet will not prompt for delete confirmation. Please use with caution. ***
-
 
 ### Parameters
 
@@ -199,13 +196,15 @@ Removes the resource $MyReSourceObject.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Remove-HPOVResource
+## 4.10
 <p>
-Remove existing resource(s).
+Remove-HPOVResource
 
 ### Syntax
 <p>
@@ -213,10 +212,9 @@ Remove existing resource(s).
 
 ### Description
 <p>
-Removes a resource identified by either the resource uri or a resource object.  Remove-HPOVResource can be called with either -nameOrUri or -resource.  
+Removes a resource identified by either the resource uri or a resource object.  Remove-HPOVResource can be called with either -nameOrUri or -resource.
 
 	*** This cmdlet will not prompt for delete confirmation. Please use with caution. ***
-
 
 ### Parameters
 

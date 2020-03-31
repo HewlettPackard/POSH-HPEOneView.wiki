@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Show-HPOVApplianceSecurityModeCompatibilityReport
+## 5.00
 <p>
-Generate or show security mode compatability report. 
+Show-HPOVApplianceSecurityModeCompatibilityReport
 
 ### Syntax
 <p>
@@ -20,33 +22,30 @@ Generate or show security mode compatability report.
 <p>
 When you are considering switching the cryptography mode for your appliance, Hewlett Packard Enterprise recommends that you run the compatibility report to check for compatibility issues for a chosen cryptography mode. Compatibility reports contain information about the behavior of devices and external servers managed or configured by HPE OneView. The report lists the various resources (storage devices, network devices, servers, enclosures) managed by HPE OneView that are not compatible with the chosen cryptography mode. You can use the compatibility reports to:
 
-	*  Determine the impact of the mode switch on various resources, such as, the appliance certificates, external servers and managed devices. 
-	*  Understand the actions recommended to be taken before switching the cryptography mode of the appliance. Examples: 
+    *  Determine the impact of the mode switch on various resources, such as, the appliance certificates, external servers and managed devices. 
+    *  Understand the actions recommended to be taken before switching the cryptography mode of the appliance. Examples: 
 
-		*  Re-importing a higher strength certificate signed by your certificate authority (CA).
-		*  Configuring the managed device or external server to be compliant with the cryptography mode of HPE OneView.
+        *  Re-importing a higher strength certificate signed by your certificate authority (CA).
+        *  Configuring the managed device or external server to be compliant with the cryptography mode of HPE OneView.
 
-	*  Determine the devices or class of devices that cannot be managed by HPE OneView in the target mode. Running this Cmdlet will generate a new compatibility report if one does not exist. Use the -UpdateReport switch to generate a new report.
-
+    *  Determine the devices or class of devices that cannot be managed by HPE OneView in the target mode. Running this Cmdlet will generate a new compatibility report if one does not exist. Use the -UpdateReport switch to generate a new report.
 
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -TargetSecurityMode &lt;HPOneView.Appliance.SecurityMode&gt;<p>
 Specify the target security mode to test resources from Get-HPOVApplianceAvailableSecurityMode.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -UpdateReport &lt;SwitchParameter&gt;<p>
 Specify to regenerate the report.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -84,17 +83,20 @@ Generate a compatibility report for changing the appliance mode to CNSA.
 * [Get-HPOVApplianceAvailableSecurityMode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceAvailableSecurityMode)
 * [Get-HPOVApplianceCurrentSecurityMode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVApplianceCurrentSecurityMode)
 * [Set-HPOVApplianceCurrentSecurityMode](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVApplianceCurrentSecurityMode)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Show-HPOVApplianceSecurityModeCompatibilityReport
+## 4.20
 <p>
-Generate or show security mode compatability report. 
+Show-HPOVApplianceSecurityModeCompatibilityReport
 
 ### Syntax
 <p>
@@ -104,14 +106,13 @@ Generate or show security mode compatability report.
 <p>
 When you are considering switching the cryptography mode for your appliance, Hewlett Packard Enterprise recommends that you run the compatibility report to check for compatibility issues for a chosen cryptography mode. Compatibility reports contain information about the behavior of devices and external servers managed or configured by HPE OneView. The report lists the various resources (storage devices, network devices, servers, enclosures) managed by HPE OneView that are not compatible with the chosen cryptography mode. You can use the compatibility reports to:
 
-	*  Determine the impact of the mode switch on various resources, such as, the appliance certificates, external servers and managed devices. 
-	*  Understand the actions recommended to be taken before switching the cryptography mode of the appliance. Examples: 
+	*  Determine the impact of the mode switch on various resources, such as, the appliance certificates, external servers and managed devices.
+	*  Understand the actions recommended to be taken before switching the cryptography mode of the appliance. Examples:
 
 		*  Re-importing a higher strength certificate signed by your certificate authority (CA).
 		*  Configuring the managed device or external server to be compliant with the cryptography mode of HPE OneView.
 
 	*  Determine the devices or class of devices that cannot be managed by HPE OneView in the target mode. Running this Cmdlet will generate a new compatibility report if one does not exist. Use the -UpdateReport switch to generate a new report.
-
 
 ### Parameters
 
@@ -171,13 +172,15 @@ Generate a compatibility report for changing the appliance mode to CNSA.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Show-HPOVApplianceSecurityModeCompatibilityReport
+## 4.10
 <p>
-Generate or show security mode compatability report. 
+Show-HPOVApplianceSecurityModeCompatibilityReport
 
 ### Syntax
 <p>
@@ -187,14 +190,13 @@ Generate or show security mode compatability report.
 <p>
 When you are considering switching the cryptography mode for your appliance, Hewlett Packard Enterprise recommends that you run the compatibility report to check for compatibility issues for a chosen cryptography mode. Compatibility reports contain information about the behavior of devices and external servers managed or configured by HPE OneView. The report lists the various resources (storage devices, network devices, servers, enclosures) managed by HPE OneView that are not compatible with the chosen cryptography mode. You can use the compatibility reports to:
 
-	*  Determine the impact of the mode switch on various resources, such as, the appliance certificates, external servers and managed devices. 
-	*  Understand the actions recommended to be taken before switching the cryptography mode of the appliance. Examples: 
+	*  Determine the impact of the mode switch on various resources, such as, the appliance certificates, external servers and managed devices.
+	*  Understand the actions recommended to be taken before switching the cryptography mode of the appliance. Examples:
 
 		*  Re-importing a higher strength certificate signed by your certificate authority (CA).
 		*  Configuring the managed device or external server to be compliant with the cryptography mode of HPE OneView.
 
 	*  Determine the devices or class of devices that cannot be managed by HPE OneView in the target mode. Running this Cmdlet will generate a new compatibility report if one does not exist. Use the -UpdateReport switch to generate a new report.
-
 
 ### Parameters
 

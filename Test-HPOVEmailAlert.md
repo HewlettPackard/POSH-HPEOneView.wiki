@@ -1,49 +1,48 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Test-HPOVEmailAlert
+## 5.00
 <p>
-Test appliance Email Alerting configuration.
+Test-HPOVEmailAlert
 
 ### Syntax
 <p>
-<pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt; [[-Subject] &lt;String&gt;] [-Body] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt; [[-Subject] &lt;String&gt;] [[-Body] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 This Cmdlet will generate a test email message. 
-
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>3</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Body &lt;String&gt;<p>
 Provide a custom message body.  Can be either a plan text or HTML message.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>fasle</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>Test email message from HPE OneView appliance.</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>Test email message from HPE OneView appliance.</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Recipients &lt;Array&gt;<p>
 Specify the Sender Email Address for the appliance.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Subject &lt;String&gt;<p>
 Provide a custom subject for the email message.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>This is a test message.</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>This is a test message.</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -69,14 +68,12 @@ If successful, returns an object with the test message details.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Test-HPOVEmailAlert -Recipients user1@contoso.com
-</pre>
+Test-HPOVEmailAlert -Recipients user1@contoso.com</pre>
 Generate a test email message to "user1@contoso.com".
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Test-HPOVEmailAlert -Recipients user1@contoso.com.,user2@contoso.com -Subject "This is a test email message." 
-</pre>
+Test-HPOVEmailAlert -Recipients user1@contoso.com.,user2@contoso.com -Subject "This is a test email message." </pre>
 Generate a test email message to multiple recipients with a custom subject.
 
 
@@ -84,26 +81,28 @@ Generate a test email message to multiple recipients with a custom subject.
 ### Related Links
 
 * [Add-HPOVSmtpAlertEmailFilter](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Add-HPOVSmtpAlertEmailFilter)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Test-HPOVEmailAlert
+## 4.20
 <p>
-Test appliance Email Alerting configuration.
+Test-HPOVEmailAlert
 
 ### Syntax
 <p>
-<pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt; [[-Subject] &lt;String&gt;] [-Body] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt; [[-Subject] &lt;String&gt;] [[-Body] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 This cmdlet will generate a test email message. 
-
 
 ### Parameters
 
@@ -119,7 +118,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
  -Body &lt;String&gt;<p>
 Provide a custom message body.  Can be either a plan text or HTML message.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>fasle</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>Test email message from HPE OneView appliance.</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>Test email message from HPE OneView appliance.</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Recipients &lt;Array&gt;<p>
 Specify the Sender Email Address for the appliance.
@@ -161,7 +160,7 @@ Generate a test email message to "user1@contoso.com".
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Test-HPOVEmailAlert -Recipients user1@contoso.com.,user2@contoso.com -Subject "This is a test email message." 
+Test-HPOVEmailAlert -Recipients user1@contoso.com.,user2@contoso.com -Subject "This is a test email message."
 </pre>
 Generate a test email message to multiple recipients with a custom subject.
 
@@ -173,22 +172,23 @@ Generate a test email message to multiple recipients with a custom subject.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Test-HPOVEmailAlert
+## 4.10
 <p>
-Test appliance Email Alerting configuration.
+Test-HPOVEmailAlert
 
 ### Syntax
 <p>
-<pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt; [[-Subject] &lt;String&gt;] [-Body] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Test-HPOVEmailAlert [-Recipients] &lt;Array&gt; [[-Subject] &lt;String&gt;] [[-Body] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 This cmdlet will generate a test email message. 
-
 
 ### Parameters
 
@@ -204,7 +204,7 @@ Default Value: ${Global:ConnectedSessions} | ? Default
  -Body &lt;String&gt;<p>
 Provide a custom message body.  Can be either a plan text or HTML message.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>fasle</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>Test email message from HPE OneView appliance.</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>Test email message from HPE OneView appliance.</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Recipients &lt;Array&gt;<p>
 Specify the Sender Email Address for the appliance.
@@ -246,7 +246,7 @@ Generate a test email message to "user1@contoso.com".
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Test-HPOVEmailAlert -Recipients user1@contoso.com.,user2@contoso.com -Subject "This is a test email message." 
+Test-HPOVEmailAlert -Recipients user1@contoso.com.,user2@contoso.com -Subject "This is a test email message."
 </pre>
 Generate a test email message to multiple recipients with a custom subject.
 

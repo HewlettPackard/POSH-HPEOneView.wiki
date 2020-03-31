@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVAddressPoolSubnet
+## 5.00
 <p>
-Retrieve address pool subnet information.
+Get-HPOVAddressPoolSubnet
 
 ### Syntax
 <p>
@@ -26,23 +28,19 @@ Associate an IPv4 or IPv6 subnet with an Ethernet network. If this is an iSCSI n
 
 Use this Cmdlet to retrieve the configured IPv4 or IPv6 address pool subnets.
 
-Required Privileges: Network administrator, Infrastructure administrator
-
-
+Minimum required privileges: Network administrator, Infrastructure administrator
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -NetworkId &lt;String&gt;<p>
 Specify the Network ID of the subnet in order to filter the results.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -75,14 +73,12 @@ Collection of IPv4 Subnet address pool range(s).
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVAddressPoolSubnet
-</pre>
+Get-HPOVAddressPoolSubnet</pre>
 Get the configured IPv4 and IPv6 address pools.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVAddressPoolSubnet -NetworkId 192.168.20.0
-</pre>
+Get-HPOVAddressPoolSubnet -NetworkId 192.168.20.0</pre>
 Get the specified IPv4 address pool.
 
 
@@ -92,17 +88,20 @@ Get the specified IPv4 address pool.
 * [New-HPOVAddressPoolSubnet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVAddressPoolSubnet)
 * [Remove-HPOVAddressPoolSubnet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVAddressPoolSubnet)
 * [Set-HPOVAddressPoolSubnet](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVAddressPoolSubnet)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVAddressPoolSubnet
+## 4.20
 <p>
-Retrieve Address Subnet Pool information.
+Get-HPOVAddressPoolSubnet
 
 ### Syntax
 <p>
@@ -111,7 +110,6 @@ Retrieve Address Subnet Pool information.
 ### Description
 <p>
 Using this Cmdlet will display the configured IPv4 Subnet Address Pool(s) configured on an HPE OneView appliance.
-
 
 ### Parameters
 
@@ -191,13 +189,15 @@ Get the specified IPv4 Address Pool from all appliances.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVAddressPoolSubnet
+## 4.10
 <p>
-Retrieve Address Subnet Pool information.
+Get-HPOVAddressPoolSubnet
 
 ### Syntax
 <p>
@@ -206,7 +206,6 @@ Retrieve Address Subnet Pool information.
 ### Description
 <p>
 Using this Cmdlet will display the configured IPv4 Subnet Address Pool(s) configured on an HPE OneView appliance.
-
 
 ### Parameters
 

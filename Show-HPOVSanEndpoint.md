@@ -1,45 +1,44 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Show-HPOVSanEndpoint
+## 5.00
 <p>
-View Managed SAN FC Endpoints.
+Show-HPOVSanEndpoint
 
 ### Syntax
 <p>
-<pre><code>Show-HPOVSanEndpoint [-SAN] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Show-HPOVSanEndpoint [-WWN] &lt;String&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVSanEndpoint [[-SAN] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Show-HPOVSanEndpoint [-WWN] &lt;String&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 This Cmdlet will dispay the Managed SAN endpoints, or FC addresses, their node information, and Zone Name.  By default, all SAN endpoints will be returned.  You can filter the results based on Managed SAN resource or WWN address.
-
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s). If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -SAN &lt;Object&gt;<p>
 The Managed SAN Resource Object or Name.  Cannot be combined with the WWN parameter.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -WWN &lt;String&gt;<p>
 The WWN of the node you are looking for.  Cannot be combined with the SAN parameter.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -83,9 +82,7 @@ hpov-tot2 00:00:4A:2B:21:E0:00:14 N_Port    True   SAN1_0
 hpov-tot2 00:00:4A:2B:21:E0:00:0D N_Port    True   SAN1_1
 hpov-tot2 20:00:00:02:AC:00:09:00 N_Port    True   SAN1_1
 hpov-tot2 20:00:00:02:AC:00:08:FF N_Port    True   SAN1_0
-hpov-tot2 00:00:4A:2B:21:E0:00:06 N_Port    True   SAN1_0
-
-</pre>
+hpov-tot2 00:00:4A:2B:21:E0:00:06 N_Port    True   SAN1_0</pre>
 Return all SAN Endpoints from the appliance.
 
 
@@ -99,9 +96,7 @@ hpov-tot2 20:00:00:02:AC:00:08:DF N_Port    True   SAN1_1   Node_1_8
 hpov-tot2 00:00:4A:2B:21:E0:00:1B N_Port    True   SAN1_1
 hpov-tot2 20:00:00:02:AC:00:09:04 N_Port    True   SAN1_1
 hpov-tot2 00:00:4A:2B:21:E0:00:0D N_Port    True   SAN1_1
-hpov-tot2 20:00:00:02:AC:00:09:00 N_Port    True   SAN1_1
-
-</pre>
+hpov-tot2 20:00:00:02:AC:00:09:00 N_Port    True   SAN1_1</pre>
 Return all SAN Endpoints for the specified Managed SAN resource from the appliance.
 
 
@@ -109,26 +104,27 @@ Return all SAN Endpoints for the specified Managed SAN resource from the applian
 Show-HPOVSanEndpoint -WWN 10:00:F6:9F:5F:70:00:02
 Appliance WWN                     Port Type Online SAN Name Zone Name
 --------- ---                     --------- ------ -------- ---------
-hpov-tot2 10:00:F6:9F:5F:70:00:02 N_Port    False  SAN1_1   Node_1_8
-
-</pre>
+hpov-tot2 10:00:F6:9F:5F:70:00:02 N_Port    False  SAN1_1   Node_1_8</pre>
 Return the specific SAN Endpoint from the appliance.
 
 
 
 ### Related Links
 
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Show-HPOVSanEndpoint
+## 4.20
 <p>
-View Managed SAN FC Endpoints.
+Show-HPOVSanEndpoint
 
 ### Syntax
 <p>
@@ -138,7 +134,6 @@ View Managed SAN FC Endpoints.
 ### Description
 <p>
 This Cmdlet will dispay the Managed SAN endpoints, or FC addresses, their node information, and Zone Name.  By default, all SAN endpoints will be returned.  You can filter the results based on Managed SAN resource or WWN address.
-
 
 ### Parameters
 
@@ -242,13 +237,15 @@ Return the specific SAN Endpoint from the appliance.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Show-HPOVSanEndpoint
+## 4.10
 <p>
-View Managed SAN FC Endpoints.
+Show-HPOVSanEndpoint
 
 ### Syntax
 <p>
@@ -258,7 +255,6 @@ View Managed SAN FC Endpoints.
 ### Description
 <p>
 This Cmdlet will dispay the Managed SAN endpoints, or FC addresses, their node information, and Zone Name.  By default, all SAN endpoints will be returned.  You can filter the results based on Managed SAN resource or WWN address.
-
 
 ### Parameters
 

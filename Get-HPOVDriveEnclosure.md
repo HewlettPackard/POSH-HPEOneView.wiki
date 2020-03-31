@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVDriveEnclosure
+## 5.00
 <p>
-List Synergy DAS Enclosures.
+Get-HPOVDriveEnclosure
 
 ### Syntax
 <p>
@@ -26,20 +28,17 @@ This Cmdlet will help display the available  Synergy DAS Enclosures, and their a
 
 Minimum required privileges: Read only
 
-
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Name &lt;String&gt;<p>
 The name of the Synergy DAS enclosure.  Omit to return all devices.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -71,9 +70,7 @@ Appliance Name              State Status    Serial Number Drive Bays I/O Adapter
 --------- ----              ----- ------    ------------- ---------- ------------
 appliance 0000A66101, bay 1 On    Monitored SN123100      40/40      2
 appliance 0000A66102, bay 1 On    Monitored SN123101      40/40      2
-appliance 0000A66103, bay 1 On    Monitored SN123102      40/40      2
-
-</pre>
+appliance 0000A66103, bay 1 On    Monitored SN123102      40/40      2</pre>
 Get all available Synergy Drive Enclosures.
 
 
@@ -84,17 +81,20 @@ Get all available Synergy Drive Enclosures.
 * [Get-HPOVDriveEnclosureInventory](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDriveEnclosureInventory)
 * [Get-HPOVEnclosure](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVEnclosure)
 * [Get-HPOVLogicalJBOD](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalJBOD)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVDriveEnclosure
+## 4.20
 <p>
-List Synergy DAS Enclosures.
+Get-HPOVDriveEnclosure
 
 ### Syntax
 <p>
@@ -103,7 +103,6 @@ List Synergy DAS Enclosures.
 ### Description
 <p>
 This Cmdlet will help display the avialable Synergy DAS Enclosures, and their associated inventory data.
-
 
 ### Parameters
 
@@ -166,17 +165,20 @@ Get all available Synergy Drive Enclosures.
 
 ### Related Links
 
+* [Get-HPOVDriveEnclosureInventory](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVDriveEnclosureInventory)
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVDriveEnclosure
+## 4.10
 <p>
-List Synergy DAS Enclosures.
+Get-HPOVDriveEnclosure
 
 ### Syntax
 <p>
@@ -185,7 +187,6 @@ List Synergy DAS Enclosures.
 ### Description
 <p>
 This Cmdlet will help display the avialable Synergy DAS Enclosures, and their associated inventory data.
-
 
 ### Parameters
 

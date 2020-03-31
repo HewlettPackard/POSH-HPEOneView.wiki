@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVClusterProfileMember
+## 5.00
 <p>
-Helper Cmdlet to create proper add host request for New-HPOVClusterProfile.
+New-HPOVClusterProfileMember
 
 ### Syntax
 <p>
@@ -20,15 +22,14 @@ Helper Cmdlet to create proper add host request for New-HPOVClusterProfile.
 <p>
 This is a helper Cmdlet to create a valid resourc object New-HPOVClusterProfile will then use for the -Servers parameter.
 
-Privileges: Infrastructure administrator, Server administrator, Server profile architect, or Server profile administrator.
-
+Minimum required privileges: Infrastructure administrator, Server administrator, Server profile architect, or Server profile administrator.
 
 ### Parameters
 
 -IPv4Address &lt;IPAaddress&gt;<p>
 A valid IPv4 Address for the hypervisor host management interface.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
 A server hardware resource
@@ -38,7 +39,7 @@ A server hardware resource
  -OSDeploymentAttributes &lt;OSDeploymentParameter[]&gt;<p>
 Configured OS Deployment Plan parameters from Get-HPOVOSDeploymentPlanAttribute.  Only applicable for HPE Synergy Image Streamer deployment.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -66,15 +67,13 @@ Properly formatted object for New-HPOVClusterProfile.
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $Server = Get-HPOVServer -Name "Encl1, Bay 1"
-New-HPOVClusterProfileMember -InputObject $Server
-</pre>
+New-HPOVClusterProfileMember -InputObject $Server</pre>
 Create a basic add host object for New-HPOVClusterProfile.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
 $Server = Get-HPOVServer -Name "Encl1, Bay 1"
-New-HPOVClusterProfileMember -InputObject $Server -IPAddress 192.168.10.1
-</pre>
+New-HPOVClusterProfileMember -InputObject $Server -IPAddress 192.168.10.1</pre>
 Create anadd host object for New-HPOVClusterProfile and specify its managmenet IP Address if the associated Server Profile Template management network is not associated with an IP address pool.
 
 
@@ -83,25 +82,27 @@ $MyDeploymentPlan = Get-HPOVOSDeploymentPlan -Name "vSphere 6.5 U3 Corp Standard
 $OSDeploymentAttributes = Get-HPOVOSDeploymentPlanAttributes -InputObject $MyDeploymentPlan
 ($OSDeploymentAttributes | Where-Object name -eq "CustomAttribute1").value = "MySpecialValue"
 $Server = Get-HPOVServer -Name "Encl1, Bay 1"
-New-HPOVClusterProfileMember -InputObject $Server -IPAddress 192.168.10.1 -OSDeploymentParameter $OSDeploymentAttributes
-</pre>
+New-HPOVClusterProfileMember -InputObject $Server -IPAddress 192.168.10.1 -OSDeploymentParameter $OSDeploymentAttributes</pre>
 Create a basic add host object for New-HPOVClusterProfile.
 
 
 
 ### Related Links
 
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVClusterProfileMember
+## 4.20
 <p>
-Helper Cmdlet to create proper add host request for New-HPOVClusterProfile.
+New-HPOVClusterProfileMember
 
 ### Syntax
 <p>
@@ -112,7 +113,6 @@ Helper Cmdlet to create proper add host request for New-HPOVClusterProfile.
 This is a helper Cmdlet to create a valid resourc object New-HPOVClusterProfile will then use for the -Servers parameter.
 
 Privileges: Infrastructure administrator, Server administrator, Server profile architect, or Server profile administrator.
-
 
 ### Parameters
 
@@ -186,13 +186,15 @@ Create a basic add host object for New-HPOVClusterProfile.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## New-HPOVClusterProfileMember
+## 4.10
 <p>
-Helper Cmdlet to create proper add host request for New-HPOVClusterProfile.
+New-HPOVClusterProfileMember
 
 ### Syntax
 <p>
@@ -203,7 +205,6 @@ Helper Cmdlet to create proper add host request for New-HPOVClusterProfile.
 This is a helper Cmdlet to create a valid resourc object New-HPOVClusterProfile will then use for the -Servers parameter.
 
 Privileges: Infrastructure administrator, Server administrator, Server profile architect, or Server profile administrator.
-
 
 ### Parameters
 

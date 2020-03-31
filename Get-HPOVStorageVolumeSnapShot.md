@@ -1,25 +1,26 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVStorageVolumeSnapShot
+## 5.00
 <p>
-Retrieve Storage Volume Snapshot resource(s).
+Get-HPOVStorageVolumeSnapShot
 
 ### Syntax
 <p>
-<pre><code>Get-HPOVStorageVolumeSnapShot [-InputObject] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVStorageVolumeSnapShot [-InputObject] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 This Cmdlet will display all of the avialable snapshots for a given Storage Volume or multiple Storage Volumes.
-
 
 ### Parameters
 
@@ -28,14 +29,14 @@ Specify one HPOneView.Appliance.Connection object or Name property value. If Res
 
 Default Value: ${Global:ConnectSessions} | ? Default
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
 Aliases [-Volume]
 
 Provide the Storage Volume resource object.
 
-<table><tbody><tr><td>Aliases</td><td>Name, Volume</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Name, Volume</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -76,15 +77,12 @@ hpov.domain.com Vol1_20160224235647                        Vol1                 
 hpov.domain.com Vol1_20160224235716                        Vol1                        Configured (None) 10.00 GB
 hpov.domain.com Shared 1_20160224232717                    Shared 1                    Configured (None) 1,000.00 GB
 hpov.domain.com Shared 1_20160224235621                    Shared 1                    Configured (None) 1,000.00 GB
-hpov.domain.com Shared 1 Snapshot Converted_20160225214317 Shared 1 Snapshot Converted Configured (None) 1,000.00 GB
-
-</pre>
+hpov.domain.com Shared 1 Snapshot Converted_20160225214317 Shared 1 Snapshot Converted Configured (None) 1,000.00 GB</pre>
 Return all storage volume snapshot resource objects from all available storage volume resources.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVStorageVolume "Volume 1" | Get-HPOVStorageVolumeSnapShot
-</pre>
+Get-HPOVStorageVolume "Volume 1" | Get-HPOVStorageVolumeSnapShot</pre>
 Get available storage volume snapshots from a specific Storage Volume.
 
 
@@ -93,17 +91,20 @@ Get available storage volume snapshots from a specific Storage Volume.
 
 * [New-HPOVStorageVolumeSnapshot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVStorageVolumeSnapshot)
 * [Remove-HPOVStorageVolumeSnapshot](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVStorageVolumeSnapshot)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVStorageVolumeSnapShot
+## 4.20
 <p>
-Retrieve Storage Volume Snapshot resource(s).
+Get-HPOVStorageVolumeSnapShot
 
 ### Syntax
 <p>
@@ -112,7 +113,6 @@ Retrieve Storage Volume Snapshot resource(s).
 ### Description
 <p>
 This Cmdlet will display all of the avialable snapshots for a given Storage Volume or multiple Storage Volumes.
-
 
 ### Parameters
 
@@ -192,13 +192,15 @@ Get available storage volume snapshots from a specific Storage Volume.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVStorageVolumeSnapShot
+## 4.10
 <p>
-Retrieve Storage Volume Snapshot resource(s).
+Get-HPOVStorageVolumeSnapShot
 
 ### Syntax
 <p>
@@ -207,7 +209,6 @@ Retrieve Storage Volume Snapshot resource(s).
 ### Description
 <p>
 This Cmdlet will display all of the avialable snapshots for a given Storage Volume or multiple Storage Volumes.
-
 
 ### Parameters
 

@@ -1,45 +1,44 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Show-HPOVPortStatistics
+## 5.00
 <p>
-Display Interconnect Port Statistics.
+Show-HPOVPortStatistics
 
 ### Syntax
 <p>
-<pre><code>Show-HPOVPortStatistics [-Interconnect] &lt;Object&gt; [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Show-HPOVPortStatistics [-Port] &lt;Object&gt; [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Show-HPOVPortStatistics [-Interconnect] &lt;Object&gt; [[-Port] &lt;Object&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Show-HPOVPortStatistics [-Port] &lt;Object&gt; [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
 ### Description
 <p>
 This Cmdlet will display the utilization (Format-Table view) or error (Format-List) statistics of a given Interconnect or Interconnect Port.  The default view is Format-Table.  Piping output to Format-List will display error statistics.
-
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 Specify one HPOneView.Appliance.Connection object or Name property value. If Resource object is provided via Pipeline, the ApplianceConnection property of the object will be used.
 
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Interconnect &lt;Object&gt;<p>
 The Interconnect resource the Port ID is a member of.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Port &lt;Object&gt;<p>
 The name of the Interconnect Port ID (i.e. X1 or D5) to retrieve.  If no Port ID is provided, all Ports of the Interconnect will be returned.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -83,9 +82,7 @@ Port Type: Ethernet
 
 Name Rx Kb/s      Tx Kb/s      Rx Packets  Tx Packets  Rx Non-Unicast PPS Tx Non-Unicast PPS
 ---- -------      -------      ----------  ----------  ------------------ ------------------
-X1   5Kbps (1min) 0Kbps (1min) 6pps (1min) 0pps (1min) 6pps (1min)        0pps (1min)
-
-</pre>
+X1   5Kbps (1min) 0Kbps (1min) 6pps (1min) 0pps (1min) 6pps (1min)        0pps (1min)</pre>
 Displays the interface throughput statistics for X1 in a Format-Table display.
 
 
@@ -103,15 +100,12 @@ In Errors                   :
 Out Errors                  :
 CRC Errors Rx/Tx            :
 MTU Exceeded Discards Rx/Tx :
-Giants Rx/Tx                :
-
-</pre>
+Giants Rx/Tx                :</pre>
 Displays the interface error statistics for X1 in a Format-List display.
 
 
  <pre> -------------------------- EXAMPLE 3 --------------------------<p>
-(Get-HPOVInterconnect "Encl1, Interconnect 1").ports | ? name -eq X1 | Show-HPOVPortStatistics
-</pre>
+(Get-HPOVInterconnect "Encl1, Interconnect 1").ports | ? name -eq X1 | Show-HPOVPortStatistics</pre>
 Pipe an Interconnect Port object to Show-HPOVPortStatistics and show the interface throughput statistics.
 
 
@@ -152,34 +146,33 @@ Name Rx Throughput Tx Throughput Rx Frames (Total) Tx Frames (Total) Rx Bytes (T
 ---- ------------- ------------- ----------------- ----------------- ---------------- ----------------
 X1   0 MB/s        0 MB/s        56868             85074             84809592         146546884
 X2   0 MB/s        0 MB/s        7999              7999              579644           622152
-X3   0 MB/s        0 MB/s        0                 0                 0                0
-
-</pre>
+X3   0 MB/s        0 MB/s        0                 0                 0                0</pre>
 Display all available ports of the provided Interconnect, using the Interconnect Name.
 
 
  <pre> -------------------------- EXAMPLE 5 --------------------------<p>
 $Interconnect = Get-HPOVInterconnect "Encl1, Interconnect 1"
-Show-HPOVPortStatistics $Interconnect
-
-</pre>
+Show-HPOVPortStatistics $Interconnect</pre>
 Display all available ports of the provided Interconnect, using an Interconnect PowerShell object.
 
 
 
 ### Related Links
 
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Show-HPOVPortStatistics
+## 4.20
 <p>
-Display Interconnect Port Statistics.
+Show-HPOVPortStatistics
 
 ### Syntax
 <p>
@@ -189,7 +182,6 @@ Display Interconnect Port Statistics.
 ### Description
 <p>
 This cmdlet will display the utilization (Format-Table view) or error (Format-List) statistics of a given Interconnect or Interconnect Port.  The default view is Format-Table.  Piping output to Format-List will display error statistics.
-
 
 ### Parameters
 
@@ -344,13 +336,15 @@ Display all available ports of the provided Interconnect, using an Interconnect 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Show-HPOVPortStatistics
+## 4.10
 <p>
-Display Interconnect Port Statistics.
+Show-HPOVPortStatistics
 
 ### Syntax
 <p>
@@ -360,7 +354,6 @@ Display Interconnect Port Statistics.
 ### Description
 <p>
 This cmdlet will display the utilization (Format-Table view) or error (Format-List) statistics of a given Interconnect or Interconnect Port.  The default view is Format-Table.  Piping output to Format-List will display error statistics.
-
 
 ### Parameters
 

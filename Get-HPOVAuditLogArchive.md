@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVAuditLogArchive
+## 5.00
 <p>
-Download archive of appliance audit logs.
+Get-HPOVAuditLogArchive
 
 ### Syntax
 <p>
@@ -73,20 +75,19 @@ The audit log includes entries for all Maintenance console events except for vie
 
 Use this Cmdlet to retrieve appliance audit log archive, which contains all available audit log entries, in ZIP format.
 
-Minimum required permissions:  Infrastructure administrator
-
+Minimum required privileges:  Infrastructure administrator
 
 ### Parameters
 
 -ApplianceConnection &lt;Object&gt;<p>
 One or more Appliance Connection Objects, Connection ID, or Connection Name.  If omitted, all connected appliances will be processed.
 
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Location &lt;System.IO.DirectoryInfo&gt;<p>
 The full path to where the audit log will be saved to.  If omitted, current directory location will be used.
 
-<table><tbody><tr><td>Aliases</td><td>save</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(get-location).Path</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>save</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(get-location).Path</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -113,26 +114,28 @@ The generated audit log File
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVAuditLogArchive -Location c:\temp
-</pre>
-Save the Appliance audit log archive to C:\temp
+Get-HPOVAuditLogArchive -Location C:\Temp</pre>
+Save the Appliance audit log archive to C:\Temp
 
 
 
 ### Related Links
 
 * [Get-HPOVAuditLog](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVAuditLog)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVAuditLogArchive
+## 4.20
 <p>
-Download appliance audit log.
+Get-HPOVAuditLogArchive
 
 ### Syntax
 <p>
@@ -141,7 +144,6 @@ Download appliance audit log.
 ### Description
 <p>
 Use this Cmdlet to download the on appliance audit log.
-
 
 ### Parameters
 
@@ -192,13 +194,15 @@ Save the Appliance audit log archive to C:	emp
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVAuditLogArchive
+## 4.10
 <p>
-Download appliance audit log.
+Get-HPOVAuditLogArchive
 
 ### Syntax
 <p>
@@ -207,7 +211,6 @@ Download appliance audit log.
 ### Description
 <p>
 Use this Cmdlet to download the on appliance audit log.
-
 
 ### Parameters
 

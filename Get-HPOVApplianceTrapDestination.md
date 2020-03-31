@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVApplianceTrapDestination
+## 5.00
 <p>
-Get configured appliance SNMP trap destinations.
+Get-HPOVApplianceTrapDestination
 
 ### Syntax
 <p>
@@ -24,29 +26,25 @@ Use this Cmdlet to retrieve configured SNMPv1 and/or SNMPv3 appliance trap desti
 
 Minimum required privileges: Read only
 
-
 ### Parameters
 
 -ApplianceConnection &lt;Array&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
-
-Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>2</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Destination &lt;String&gt;<p>
 Filter trap destinations by the destination value.  Supports wildcard.
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -Type &lt;String[]&gt;<p>
 Filter based on SNMP version.  Supported values:
 
-	* SNMPv1
-	*SNMPv3
+    * SNMPv1
+    *SNMPv3
 
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>1</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -79,14 +77,12 @@ Appliance SNMPv3 trap destination, including type, SNMPv3 user and target.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVApplianceTrapDestination
-</pre>
+Get-HPOVApplianceTrapDestination</pre>
 Get trap destinations from the appliance.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVApplianceTrapDestination -Destination 172.17.8.8
-</pre>
+Get-HPOVApplianceTrapDestination -Destination 172.17.8.8</pre>
 Get the specific appliance trap destination.
 
 
@@ -95,17 +91,20 @@ Get the specific appliance trap destination.
 
 * [New-HPOVApplianceTrapDestination](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVApplianceTrapDestination)
 * [Remove-HPOVApplianceTrapDestination](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVApplianceTrapDestination)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVApplianceTrapDestination
+## 4.20
 <p>
-Get configured appliance SNMP trap destinations.
+Get-HPOVApplianceTrapDestination
 
 ### Syntax
 <p>
@@ -116,7 +115,6 @@ Get configured appliance SNMP trap destinations.
 Use this Cmdlet to retrieve configured SNMPv1 and/or SNMPv3 trap destinations.
 
 Required permissions: Infrastructure administrator
-
 
 ### Parameters
 
@@ -188,13 +186,15 @@ Default example
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Get-HPOVApplianceTrapDestination
+## 4.10
 <p>
-Get configured appliance SNMP trap destinations.
+Get-HPOVApplianceTrapDestination
 
 ### Syntax
 <p>
@@ -205,7 +205,6 @@ Get configured appliance SNMP trap destinations.
 Use this Cmdlet to retrieve configured SNMPv1 and/or SNMPv3 trap destinations.
 
 Required permissions: Infrastructure administrator
-
 
 ### Parameters
 

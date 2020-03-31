@@ -1,16 +1,18 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is going through a major change, and will be migrated to a new location.  If you want to preview this new documentation, please go <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-    
-<a name="top"></a>
+﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
+
+Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
  <h4><a href="#5.00">Library Version 5.00</a></h4>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="5.00"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 5.00 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Enable-HPOVLogicalInterconnectPortMonitoring
+## 5.00
 <p>
-Enable port monitoring for a logical interconnect.
+Enable-HPOVLogicalInterconnectPortMonitoring
 
 ### Syntax
 <p>
@@ -20,15 +22,12 @@ Enable port monitoring for a logical interconnect.
 <p>
 Port monitoring enables you to send a copy of every Ethernet or Fibre Channel frame coming in and going out of a downlink (server-facing) port to another port. To evaluate network traffic between ports, you can connect debugging equipment, such as a network analyzer. This capability is important in a server environment where there is limited physical access to the network interfaces on the servers. 
 
+    *  You cannot use Virtual Connect to forward captured traffic to a server. For more information, see the HPE Virtual Connect for c-Class BladeSystem User Guide in the Hewlett Packard Enterprise Information Library. 
+    *  You can configure one network analyzer port (the uplink port) for up to 16 downlink server ports within a logical interconnect. 
+    *  The HPE Virtual Connect 16Gb 24-Port Fibre Channel Module monitors 1 downlink server port. 
+    *  HPE Virtual Connect 16Gb 24-Port Fibre Channel Module firmware must be 4.00 or later 
 
-NOTE: 
-	*  You cannot use Virtual Connect to forward captured traffic to a server. For more information, see the HPE Virtual Connect for c-Class BladeSystem User Guide in the Hewlett Packard Enterprise Information Library. 
-	*  You can configure one network analyzer port (the uplink port) for up to 16 downlink server ports within a logical interconnect. 
-	*  The HPE Virtual Connect 16Gb 24-Port Fibre Channel Module monitors 1 downlink server port. 
-	*  HPE Virtual Connect 16Gb 24-Port Fibre Channel Module firmware must be 4.00 or later 
-
-Required Privileges: Network administrator
-
+Minimum required privileges: Infrastructure administrator or Network administrator
 
 ### Parameters
 
@@ -37,19 +36,17 @@ Specifies the network analyzer port (the mirrored-to uplink port) for the downli
 
 Allowed string value:  "Bay1:X6" or "Enclosure1:Bay6:Q1.1"
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -ApplianceConnection &lt;Array&gt;<p>
 Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
-
-Default Value: ${Global:ConnectedSessions} | ? Default
 
 <table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -InputObject &lt;Object&gt;<p>
 HPOneView.Networking.LogicalInterconnect from Get-HPOVLogicalInterconnect.
 
-<table><tbody><tr><td>Aliases</td><td>uri, li, name, Resource</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>uri, li, name, Resource</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -MonitoredPorts &lt;Hashtable&gt;<p>
 An Array of Hashtable or PSCustomObject with the following format:
@@ -60,11 +57,11 @@ The "Port" property format must be "BayID:ServerDownlinkPortID".  For HPE Synerg
 
 The "Direction" property value must be one of the following:
 
-	* ToServer
-	* FromServer
-	* Both
+    * ToServer
+    * FromServer
+    * Both
 
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>true</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
+<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  &lt;CommonParameters&gt;
 
@@ -92,14 +89,12 @@ Async task Resource object for configuring port monitoring on the requested logi
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
 $LogicalInterconnect = Get-HPOVLogicalInterconnect -Name "Encl1-Default VC FF LIG"
-Enable-HPOVLogicalInterconnectPortMonitoring -InputObject $LogicalInterconnect -AnalyzerPort "Bay1:Q1.1" -MonitoredPorts @{Port = "Bay1:d2"; Direction = "toserver"}, @{Port = "Bay1:D3"; Direction = "MonitoredFromServer"}, @{Port = "Bay2:D7"; Direction = "Both"}
-</pre>
+Enable-HPOVLogicalInterconnectPortMonitoring -InputObject $LogicalInterconnect -AnalyzerPort "Bay1:Q1.1" -MonitoredPorts @{Port = "Bay1:d2"; Direction = "toserver"}, @{Port = "Bay1:D3"; Direction = "MonitoredFromServer"}, @{Port = "Bay2:D7"; Direction = "Both"}</pre>
 Enable port monitoring for the specific logical interconnect.
 
 
  <pre> -------------------------- EXAMPLE 2 --------------------------<p>
-Get-HPOVLogicalInterconnect -Name "LE1-Default VC LIG" | Enable-HPOVLogicalInterconnectPortMonitoring -AnalyzerPort "Enclosure1:Bay3:Q1.1" -MonitoredPorts @{Port = "Enclosure1:Bay3:d1"; Direction = "Both"}, @{Port = "Enclosure1:Bay6:d1"; Direction = "Both"}
-</pre>
+Get-HPOVLogicalInterconnect -Name "LE1-Default VC LIG" | Enable-HPOVLogicalInterconnectPortMonitoring -AnalyzerPort "Enclosure1:Bay3:Q1.1" -MonitoredPorts @{Port = "Enclosure1:Bay3:d1"; Direction = "Both"}, @{Port = "Enclosure1:Bay6:d1"; Direction = "Both"}</pre>
 Enable port monitoring for the specific logical interconnect.
 
 
@@ -108,17 +103,20 @@ Enable port monitoring for the specific logical interconnect.
 
 * [Disable-HPOVLogicalInterconnectPortMonitoring](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Disable-HPOVLogicalInterconnectPortMonitoring)
 * [Get-HPOVLogicalInterconnectPortMonitoring](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVLogicalInterconnectPortMonitoring)
+* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
 
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.20"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.20 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Enable-HPOVLogicalInterconnectPortMonitoring
+## 4.20
 <p>
-Enable port monitoring for a logical interconnect.
+Enable-HPOVLogicalInterconnectPortMonitoring
 
 ### Syntax
 <p>
@@ -126,17 +124,16 @@ Enable port monitoring for a logical interconnect.
 
 ### Description
 <p>
-Port monitoring enables you to send a copy of every Ethernet or Fibre Channel frame coming in and going out of a downlink (server-facing) port to another port. To evaluate network traffic between ports, you can connect debugging equipment, such as a network analyzer. This capability is important in a server environment where there is limited physical access to the network interfaces on the servers. 
+Port monitoring enables you to send a copy of every Ethernet or Fibre Channel frame coming in and going out of a downlink (server-facing) port to another port. To evaluate network traffic between ports, you can connect debugging equipment, such as a network analyzer. This capability is important in a server environment where there is limited physical access to the network interfaces on the servers.
 
 
-NOTE: 
-	*  You cannot use Virtual Connect to forward captured traffic to a server. For more information, see the HPE Virtual Connect for c-Class BladeSystem User Guide in the Hewlett Packard Enterprise Information Library. 
-	*  You can configure one network analyzer port (the uplink port) for up to 16 downlink server ports within a logical interconnect. 
-	*  The HPE Virtual Connect 16Gb 24-Port Fibre Channel Module monitors 1 downlink server port. 
-	*  HPE Virtual Connect 16Gb 24-Port Fibre Channel Module firmware must be 4.00 or later 
+NOTE:
+	*  You cannot use Virtual Connect to forward captured traffic to a server. For more information, see the HPE Virtual Connect for c-Class BladeSystem User Guide in the Hewlett Packard Enterprise Information Library.
+	*  You can configure one network analyzer port (the uplink port) for up to 16 downlink server ports within a logical interconnect.
+	*  The HPE Virtual Connect 16Gb 24-Port Fibre Channel Module monitors 1 downlink server port.
+	*  HPE Virtual Connect 16Gb 24-Port Fibre Channel Module firmware must be 4.00 or later
 
 Required Privileges: Network administrator
-
 
 ### Parameters
 
@@ -221,13 +218,15 @@ Enable port monitoring for the specific logical interconnect.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="4.10"></a>
+ <a name="
+"></a>
 
-### <u>HPE OneView 4.10 Library</u>
+### <u>HPE OneView 
+ Library</u>
 
-## Enable-HPOVLogicalInterconnectPortMonitoring
+## 4.10
 <p>
-Enable port monitoring for a logical interconnect.
+Enable-HPOVLogicalInterconnectPortMonitoring
 
 ### Syntax
 <p>
@@ -235,17 +234,16 @@ Enable port monitoring for a logical interconnect.
 
 ### Description
 <p>
-Port monitoring enables you to send a copy of every Ethernet or Fibre Channel frame coming in and going out of a downlink (server-facing) port to another port. To evaluate network traffic between ports, you can connect debugging equipment, such as a network analyzer. This capability is important in a server environment where there is limited physical access to the network interfaces on the servers. 
+Port monitoring enables you to send a copy of every Ethernet or Fibre Channel frame coming in and going out of a downlink (server-facing) port to another port. To evaluate network traffic between ports, you can connect debugging equipment, such as a network analyzer. This capability is important in a server environment where there is limited physical access to the network interfaces on the servers.
 
 
-NOTE: 
-	*  You cannot use Virtual Connect to forward captured traffic to a server. For more information, see the HPE Virtual Connect for c-Class BladeSystem User Guide in the Hewlett Packard Enterprise Information Library. 
-	*  You can configure one network analyzer port (the uplink port) for up to 16 downlink server ports within a logical interconnect. 
-	*  The HPE Virtual Connect 16Gb 24-Port Fibre Channel Module monitors 1 downlink server port. 
-	*  HPE Virtual Connect 16Gb 24-Port Fibre Channel Module firmware must be 4.00 or later 
+NOTE:
+	*  You cannot use Virtual Connect to forward captured traffic to a server. For more information, see the HPE Virtual Connect for c-Class BladeSystem User Guide in the Hewlett Packard Enterprise Information Library.
+	*  You can configure one network analyzer port (the uplink port) for up to 16 downlink server ports within a logical interconnect.
+	*  The HPE Virtual Connect 16Gb 24-Port Fibre Channel Module monitors 1 downlink server port.
+	*  HPE Virtual Connect 16Gb 24-Port Fibre Channel Module firmware must be 4.00 or later
 
 Required Privileges: Network administrator
-
 
 ### Parameters
 
