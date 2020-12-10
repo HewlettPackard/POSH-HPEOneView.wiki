@@ -1,115 +1,24 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-
-Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
- <h4><a href="#5.00">Library Version 5.00</a></h4>
+﻿<a name="top"></a>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="
-"></a>
+ <h4><a href="#4.00">Library Version 4.00</a></h4>
+  <a name="4.10"></a>
 
-### <u>HPE OneView 
- Library</u>
+### <u>HPE OneView 4.10 Library</u>
 
-## 5.00
+## Get-HPOVOSDeploymentServer
 <p>
-Get-HPOVOSDeploymentServer
+Retrieve HPE Synergy OS Deployment Server.
 
-### Syntax
+### SYNTAX
 <p>
-<pre><code>Get-HPOVOSDeploymentServer [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVOSDeploymentServer[ [-Name] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Description
-<p>
-An OS deployment server is a resource that enables you to deploy (install and configure) operating systems for use by servers. HPE OneView connects to an OS deployment server and configures it for deploying operating systems.
-
-The default selection is HPE Synergy Image Streamer, when an Image Streamer is discovered in an HPE Synergy configuration.
-
-The HPE OneView Infrastructure administrator can add an OS deployment server. HPE OneView manages the OS deployment server after it is configured and displays the list of attributes, management settings, the OS deployment plans, and the server profiles that reference the available OS deployment plans.
-
-This Cmdlet will return the discovered OS deployment servers.
-
-Minimum required privileges: Read-only
-
-### Parameters
-
--ApplianceConnection &lt;Object&gt;<p>
-Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Label &lt;String&gt;<p>
-Specify the label associated with resources.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Name &lt;String&gt;<p>
-OS deployment server resource name.  Supported the * (asterisk) wildcard character.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- &lt;CommonParameters&gt;
-
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
-
-### Input Types
-
-_**None.  You cannot pipe objects to this Cmdlet.**_
-
- 
-
-
-
-### Return Values
-
-_**HPOneView.Appliance.OSDeploymentServer**_
-
- 
-
-An HPE Synergy Image Streamer appliance object.
-
- _**System.Collections.ArrayList&lt;HPOneView.Appliance.OSDeploymentServer&gt;**_
-
- 
-
-A collection of HPE Synergy Image Streamer appliance objects.
-
-
-
-### Examples
-
-<pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVOSDeploymentServer</pre>
-List all HPE Synergy OS Deployment servers.
-
-
-
-### Related Links
-
-* [New-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVOSDeploymentServer)
-* [Remove-HPOVOSDeploymentServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVOSDeploymentServer)
-* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
-
-
-***
-<div align=right><a href="#Top">Top</a></div>
- <a name="
-"></a>
-
-### <u>HPE OneView 
- Library</u>
-
-## 4.20
-<p>
-Get-HPOVOSDeploymentServer
-
-### Syntax
-<p>
-<pre><code>Get-HPOVOSDeploymentServer [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
-
-### Description
+### Detailed Description
 <p>
 Retrieve the created HPE Synergy OS Deployment Server.  An OS deployment server is a resource that enables you to deploy (install and configure) operating systems for use by servers. HPE OneView connects to an OS deployment server and configures it for deploying operating systems.
 HPE OneView manages the OS deployment server after it is configured and displays the list of attributes, management settings, the OS deployment plans, and the server profiles that reference the available OS deployment plans.
+
 
 ### Parameters
 
@@ -177,24 +86,23 @@ List all HPE Synergy OS Deployment servers.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="
-"></a>
+ <a name="4.00"></a>
 
-### <u>HPE OneView 
- Library</u>
+### <u>HPE OneView 4.00 Library</u>
 
-## 4.10
+## Get-HPOVOSDeploymentServer
 <p>
-Get-HPOVOSDeploymentServer
+Retrieve HPE Synergy OS Deployment Server.
 
-### Syntax
+### SYNTAX
 <p>
-<pre><code>Get-HPOVOSDeploymentServer [[-Name] &lt;String&gt;] [[-Label] &lt;String&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVOSDeploymentServer[ [-Name] &lt;String&gt;][ [-Label] &lt;String&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Description
+### Detailed Description
 <p>
 Retrieve the created HPE Synergy OS Deployment Server.  An OS deployment server is a resource that enables you to deploy (install and configure) operating systems for use by servers. HPE OneView connects to an OS deployment server and configures it for deploying operating systems.
 HPE OneView manages the OS deployment server after it is configured and displays the list of attributes, management settings, the OS deployment plans, and the server profiles that reference the available OS deployment plans.
+
 
 ### Parameters
 

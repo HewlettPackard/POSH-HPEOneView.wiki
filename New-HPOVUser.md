@@ -1,146 +1,23 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-
-Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
- <h4><a href="#5.00">Library Version 5.00</a></h4>
+﻿<a name="top"></a>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="
-"></a>
+ <h4><a href="#4.00">Library Version 4.00</a></h4>
+  <a name="4.10"></a>
 
-### <u>HPE OneView 
- Library</u>
+### <u>HPE OneView 4.10 Library</u>
 
-## 5.00
+## New-HPOVUser
 <p>
-New-HPOVUser
+Create a new user account.
 
-### Syntax
+### SYNTAX
 <p>
-<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [[-FullName] &lt;String&gt;] [[-Roles] &lt;Array&gt;] [[-ScopePermissions] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt;[ [-ScopePermissions] &lt;Array&gt;][ [-EmailAddress] &lt;String&gt;][ [-OfficePhone] &lt;String&gt;][ [-MobilePhone] &lt;String&gt;][ [-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Description
-<p>
-Create a new local user account on the management appliance
-
-### Parameters
-
--ApplianceConnection &lt;Object&gt;<p>
-Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
-
-Default Value: ${Global:ConnectSessions}
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -EmailAddress &lt;String&gt;<p>
-Provide the users email address.  This does not set the Email Notification value when configuring SMTP Notifications.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Enabled &lt;SwitchParameter&gt;<p>
-Deprecated parameter.  By default, all new user accounts will be enabled.  In order to disable a user account, use the Set-HPOVUser Cmdlet.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -FullName &lt;String&gt;<p>
-Full name for the user.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -MobilePhone &lt;String&gt;<p>
-Mobile phone number.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -OfficePhone &lt;String&gt;<p>
-Office phone number.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Password &lt;String&gt;<p>
-The initial password to be assigned to the new user.
-Passwords must be at least 8 characters.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Roles &lt;Array&gt;<p>
-The role(s) to assign to the Directroy Group, in System.Collections.ArrayList format.  Accepted values are noted within the ApplianceRoles property of the HPOneView.Appliance.Connection object stored in the $Global:ConnectedSessions variable.
-
-Example: $roles = "Server administrator","Network administrator"
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>@()</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -ScopePermissions &lt;Array&gt;<p>
-Array collection of Hashtable<Role; Scope>.  Will overwrite existing scope to role mappings.
-
-Example: -ScopePermissions @{Role = "Network administrator"; Scope = (Get-HPOVScope -Name CorpNetAdmins -ErrorAction Stop) }
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -UserName &lt;String&gt;<p>
-The name of the new user account to be created.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- &lt;CommonParameters&gt;
-
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
-
-### Input Types
-
-_**None. You cannot pipe objects to this Cmdlet.**_
-
- 
-
-
-
-### Return Values
-
-_**HPOneView.Appliance.User [System.Management.Automation.PSCustomObject]**_
-
- 
-
-If successful, returns a user resource
-
-
-
-### Examples
-
-<pre> -------------------------- EXAMPLE 1 --------------------------<p>
-New-HPOVUser -username Sally -fullName "Sally Smith" -password SallysPassword -roles "server administrator","network administrator"</pre>
-Create the Sally user account, and assigning to the Server Administrator and Network Administrator roles, on all connected appliances.
-
-
-
-### Related Links
-
-* [Get-HPOVUser](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Get-HPOVUser)
-* [Remove-HPOVUser](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVUser)
-* [Set-HPOVUser](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUser)
-* [Set-HPOVUserPassword](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUserPassword)
-* [Set-HPOVUserRole](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVUserRole)
-* [Show-HPOVUserSession](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Show-HPOVUserSession)
-* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
-
-
-***
-<div align=right><a href="#Top">Top</a></div>
- <a name="
-"></a>
-
-### <u>HPE OneView 
- Library</u>
-
-## 4.20
-<p>
-New-HPOVUser
-
-### Syntax
-<p>
-<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
-
-### Description
+### Detailed Description
 <p>
 Create a new local user account on the management appliance
+
 
 ### Parameters
 
@@ -247,23 +124,22 @@ Create the Sally user account, and assigning to the Server Administrator and Net
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="
-"></a>
+ <a name="4.00"></a>
 
-### <u>HPE OneView 
- Library</u>
+### <u>HPE OneView 4.00 Library</u>
 
-## 4.10
+## New-HPOVUser
 <p>
-New-HPOVUser
+Create a new user account.
 
-### Syntax
+### SYNTAX
 <p>
-<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-FullName] &lt;String&gt; [-Roles] &lt;Array&gt; [[-ScopePermissions] &lt;Array&gt;] [[-EmailAddress] &lt;String&gt;] [[-OfficePhone] &lt;String&gt;] [[-MobilePhone] &lt;String&gt;] [[-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>New-HPOVUser [-UserName] &lt;String&gt; [-Password] &lt;String&gt; [-Roles] &lt;Array&gt; [-FullName] &lt;String&gt;[ [-ScopePermissions] &lt;Array&gt;][ [-EmailAddress] &lt;String&gt;][ [-OfficePhone] &lt;String&gt;][ [-MobilePhone] &lt;String&gt;][ [-Enabled] &lt;SwitchParameter&gt;] [-ApplianceConnection] &lt;Object&gt; [&lt;CommonParameters&gt;]</code></pre>
 
-### Description
+### Detailed Description
 <p>
 Create a new local user account on the management appliance
+
 
 ### Parameters
 
@@ -318,7 +194,7 @@ Example: $roles = "Server administrator","Network administrator"
  -ScopePermissions &lt;Array&gt;<p>
 Array collection of Hashtable<Role; Scope>.  Will overwrite existing scope to role mappings.
 
-Example: -ScopePermissions @{Role = "Network administrator"; Scope = (Get-HPOVScope -Name CorpNetAdmins -ErrorAction Stop) }
+Example: -ScopePermissions @{Role = 'Network administrator'; Scope = (Get-HPOVScope -Name CorpNetAdmins -ErrorAction Stop) }
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 

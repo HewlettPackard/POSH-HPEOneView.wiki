@@ -1,163 +1,25 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-
-Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
- <h4><a href="#5.00">Library Version 5.00</a></h4>
+﻿<a name="top"></a>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="
-"></a>
+ <h4><a href="#4.00">Library Version 4.00</a></h4>
+  <a name="4.10"></a>
 
-### <u>HPE OneView 
- Library</u>
+### <u>HPE OneView 4.10 Library</u>
 
-## 5.00
+## Add-HPOVLdapServer
 <p>
-Add-HPOVLdapServer
+Add a new LDAP Directory Server.
 
-### Syntax
+### SYNTAX
 <p>
-<pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [[-Password] &lt;Object&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Credential] &lt;PSCredential&gt; [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt;[ [-SSLPort] &lt;Int32&gt;][ [-Certificate] &lt;Object&gt;][ [-Password] &lt;Object&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-SSLPort] &lt;Int32&gt;][ [-Certificate] &lt;Object&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVLdapServer[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Description
-<p>
-You can configure HPE OneView to use an external enterprise directory service for user authentication. HPE OneView supports the following enterprise directory services:
-
-    * Active Directory
-    * OpenLDAP
-
-When you use a directory service, directory users are granted HPE OneView permissions using their group membership in the directory. After defining a directory service, use the User and Groups screen to define permissions for directory groups.
-Directory groups are assigned one or more HPE OneView permissions. A directory user is assigned the HPE OneView permissions that represent the union of the permissions for all the directory groups that the user is a member of. Only after permissions are defined for directory groups, directory users are authenticated into the appliance.
-
-This Cmdlet will add a new LDAP Directory Server to an existing authentication directory.
-
-When a directory is configured on the appliance, you can specify one or more directory servers that can be accessed for the directory service. If more than one directory server is added for a directory, they are assumed to be replicated servers for high availability or disaster tolerance. If one directory server is not reachable, the other configured servers are accessed for authenticating the user.
-
-NOTE:
-
-    *  If you use a cluster for your directory server configuration, the cluster hostname can be specified as the directory server. Hewlett Packard Enterprise recommends using a cluster for your directory server configuration instead of configuring replicated directory servers in the appliance.
-
-    * Directory search operations can be time consuming depending on your directory configuration and network latency affecting login time. When using Active Directory with many domains, for optimal login performance, configure a global catalog for your directory server.
-
-User login formats used for authentication
-
-To support user login with only the user name specified, the following formats are tried to authenticate with the directory service:
-
-If the user name is not an email address (denoted by the presence of an @ character) or a \ character (to denote the domain\user name format), logins are attempted in the following order:
-
-    * The user name is treated as the logon name, and directory-name gets prepended as directory-name\user-name, for example: example\jane.
-    * The user name is treated as a UID.
-    * The user name is treated as Common Name (CN).
-
-NOTE: If the Active Directory Server Service configured in HPE OneView has a user lock-out policy (defined, for example, on n number of successive failed login attempts), Hewlett Packard Enterprise recommends that you use the email or the domain\user name format to log into HPE OneView. If email or domain\user name format is not used (instead, just the user name is used), HPE OneView internally tries different login formats as described previously. This may result in locking out the user from the GUI on a single failed login attempt (wrong password). To minimize login attempts, configure the directory display name to be the same as the first component of the directories fully qualified domain name. For example, assign the HPE OneView name example for the directory example.com.
-
-Minimum required privileges: Infrastructure administrator.
-
-### Parameters
-
--ApplianceConnection &lt;Object&gt;<p>
-Specify one HPOneView.Appliance.Connection object or Name property value.
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>true (ByPropertyName)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Certificate &lt;Object&gt;<p>
-Directory Server SSL Certificate, either location to Base64 Cert or multi-line string value.  If omitted, the Cmdlet will attempt to retrieve the Directory Servers Secure LDAP Certiciate.
-
-<table><tbody><tr><td>Aliases</td><td>cert</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Credential &lt;PSCredential&gt;<p>
-Use this parameter if you want to provide a PSCredential object instead.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Hostname &lt;String&gt;<p>
-Directory server name or IP Address to add.
-
-<table><tbody><tr><td>Aliases</td><td>Name</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -InputObject &lt;Object&gt;<p>
-The LDAP Directory Object from Get-HPOVLdapDirectory.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>true (ByValue)</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Password &lt;Object&gt;<p>
-Directory User account password in order to validate LDAP configuration.  Can be System.String or System.Security.SecureString object.
-
-<table><tbody><tr><td>Aliases</td><td>p, pass</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -SSLPort &lt;Int32&gt;<p>
-Directory Servers LDAP SSL Port.
-
-<table><tbody><tr><td>Aliases</td><td>port</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>636</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -TrustLeafCertificate &lt;SwitchParameter&gt;<p>
-When adding a new LDAP directory server, the certificate may not be trusted.  Use this switch to force trust the certificate.  Or, use the Add-HPOVApplianceTrustedCertificate to add the enterprise issuing certificate authority"s certificate.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Username &lt;String&gt;<p>
-Directory Username to authenticate with in order to validate LDAP configuration.
-
-<table><tbody><tr><td>Aliases</td><td>u, user</td></tr><tr><td>Required?</td><td>True</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- &lt;CommonParameters&gt;
-
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
-
-### Input Types
-
-_**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
-
- Authentication Directory object that will have the LDAP Server added to.
-
-
-
-### Return Values
-
-_**HPOneView.Appliance.AuthDirectory [System.Management.Automation.PSCustomObject]**_
-
- 
-
-Updated Authentication Directory.
-
-
-
-### Examples
-
-<pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVLdapDirectory -Name MyDirectory | Add-HPOVLdapServer -Name servera.domain.com -Username MyAdminName -Password (ConvertTo-SecureString "MyPAssword" -AsPlanText -Force)</pre>
-Add a new LDAP Directory server.
-
-
-
-### Related Links
-
-* [New-HPOVLdapServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/New-HPOVLdapServer)
-* [Remove-HPOVLdapServer](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Remove-HPOVLdapServer)
-* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
-
-
-***
-<div align=right><a href="#Top">Top</a></div>
- <a name="
-"></a>
-
-### <u>HPE OneView 
- Library</u>
-
-## 4.20
-<p>
-Add-HPOVLdapServer
-
-### Syntax
-<p>
-<pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [[-Password] &lt;Object&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVLdapServer [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
-
-### Description
+### Detailed Description
 <p>
 This Cmdlet will add a new LDAP Directory Server to an existing authentication directory.
+
 
 ### Parameters
 
@@ -254,25 +116,24 @@ Add a new LDAP Directory server.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="
-"></a>
+ <a name="4.00"></a>
 
-### <u>HPE OneView 
- Library</u>
+### <u>HPE OneView 4.00 Library</u>
 
-## 4.10
+## Add-HPOVLdapServer
 <p>
-Add-HPOVLdapServer
+Add a new LDAP Directory Server.
 
-### Syntax
+### SYNTAX
 <p>
-<pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt; [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [[-Password] &lt;Object&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [[-Credential] &lt;PSCredential&gt;] [[-SSLPort] &lt;Int32&gt;] [[-Certificate] &lt;Object&gt;] [[-TrustLeafCertificate] &lt;SwitchParameter&gt;] [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
- <pre><code>Add-HPOVLdapServer [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt; [-Username] &lt;String&gt;[ [-SSLPort] &lt;Int32&gt;][ [-Certificate] &lt;Object&gt;][ [-Password] &lt;Object&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVLdapServer [-InputObject] &lt;Object&gt; [-Hostname] &lt;String&gt;[ [-Credential] &lt;PSCredential&gt;][ [-SSLPort] &lt;Int32&gt;][ [-Certificate] &lt;Object&gt;][ [-TrustLeafCertificate] &lt;SwitchParameter&gt;][ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+ <pre><code>Add-HPOVLdapServer[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Description
+### Detailed Description
 <p>
 This Cmdlet will add a new LDAP Directory Server to an existing authentication directory.
+
 
 ### Parameters
 
@@ -315,12 +176,12 @@ Directory User account password in order to validate LDAP configuration.  Can be
 
  -SSLPort &lt;Int32&gt;<p>
 Aliases [-port]
-Directory Server"s LDAP SSL Port.
+Directory Server's LDAP SSL Port.
 
 <table><tbody><tr><td>Aliases</td><td>port</td></tr><tr><td>Required?</td><td>false</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>636</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
  -TrustLeafCertificate &lt;SwitchParameter&gt;<p>
-When adding a new LDAP directory server, the certificate may not be trusted.  Use this switch to force trust the certificate.  Or, use the Add-HPOVApplianceTrustedCertificate to add the enterprise issuing certificate authority"s certificate.
+When adding a new LDAP directory server, the certificate may not be trusted.  Use this switch to force trust the certificate.  Or, use the Add-HPOVApplianceTrustedCertificate to add the enterprise issuing certificate authority's certificate.
 
 <table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
 
@@ -355,7 +216,7 @@ Updated Authentication Directory.
 ### Examples
 
 <pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVLdapDirectory -Name MyDirectory | Add-HPOVLdapServer -Name servera.domain.com -Username MyAdminName -Password (ConvertTo-SecureString "MyPAssword" -AsPlanText -Force)
+Get-HPOVLdapDirectory -Name MyDirectory | Add-HPOVLdapServer -Name servera.domain.com -Username MyAdminName -Password (ConvertTo-SecureString 'MyPAssword' -AsPlanText -Force)
 </pre>
 Add a new LDAP Directory server.
 

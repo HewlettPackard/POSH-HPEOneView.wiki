@@ -1,109 +1,23 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-
-Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
- <h4><a href="#5.00">Library Version 5.00</a></h4>
+﻿<a name="top"></a>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="
-"></a>
+ <h4><a href="#4.00">Library Version 4.00</a></h4>
+  <a name="4.10"></a>
 
-### <u>HPE OneView 
- Library</u>
+### <u>HPE OneView 4.10 Library</u>
 
-## 5.00
+## Enable-HPOVComposerHANode
 <p>
-Enable-HPOVComposerHANode
+Promote Standby Composer node to Active.
 
-### Syntax
+### SYNTAX
 <p>
-<pre><code>Enable-HPOVComposerHANode [[-ApplianceConnection] &lt;Object&gt;] [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVComposerHANode [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Description
-<p>
-This Cmdlet will help transition the Standby Composer node to the Active Role.  Use this Cmdlet in order to perform maintenance on the Active node, or to remove the Active node from the Synergy management ring.  The standby appliance must be accessible to and fully synchronized with the active appliance.
-
-NOTE: The appliance is unavailable during the role exchange and unable to respond to requests while services are reassigned.
-
-HPE OneView services will be stopped on the active appliance and restarted on the standby appliance. Operations in progress might fail and need to be restarted.
-
-Minimum required privileges: Infrastructure administrator or Software administrator.
-
-### Parameters
-
--ApplianceConnection &lt;Object&gt;<p>
-Specify one HPOneView.Appliance.Connection object or Name property value.
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>0</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Async &lt;SwitchParameter&gt;<p>
-Use this parameter to immediately return the async task.  By default, the Cmdlet will wait for the task to complete.
-
-<table><tbody><tr><td>Aliases</td><td>None</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>False</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -Confirm &lt;SwitchParameter&gt;<p>
-
-
-<table><tbody><tr><td>Aliases</td><td>cf</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- -WhatIf &lt;SwitchParameter&gt;<p>
-
-
-<table><tbody><tr><td>Aliases</td><td>wi</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td></td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- &lt;CommonParameters&gt;
-
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
-
-### Input Types
-
-_**None.  You cannot pipe objects to this Cmdlet.**_
-
- 
-
-
-
-### Return Values
-
-_**HPOneView.Appliance.TaskResource [System.Management.Automation.PSCustomObject]**_
-
- 
-
-The Async task resource of the role transition request
-
-
-
-### Examples
-
-<pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Enable-HPOVComposerHANode</pre>
-Transition the Standby Composer node in the default Appliance Connection.
-
-
-
-### Related Links
-
-* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
-
-
-***
-<div align=right><a href="#Top">Top</a></div>
- <a name="
-"></a>
-
-### <u>HPE OneView 
- Library</u>
-
-## 4.20
-<p>
-Enable-HPOVComposerHANode
-
-### Syntax
-<p>
-<pre><code>Enable-HPOVComposerHANode [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
-
-### Description
+### Detailed Description
 <p>
 This Cmdlet will help transition the Standby Composer node to the Active Role.  Use this Cmdlet in order to perform maintenance on the Active node, or to remove the Active node from the Synergy management ring.
+
 
 ### Parameters
 
@@ -180,23 +94,22 @@ Transition the Standby Composer node in the specific Appliance Connection.
 
 ***
 <div align=right><a href="#Top">Top</a></div>
- <a name="
-"></a>
+ <a name="4.00"></a>
 
-### <u>HPE OneView 
- Library</u>
+### <u>HPE OneView 4.00 Library</u>
 
-## 4.10
+## Enable-HPOVComposerHANode
 <p>
-Enable-HPOVComposerHANode
+Promote Standby Composer node to Active.
 
-### Syntax
+### SYNTAX
 <p>
-<pre><code>Enable-HPOVComposerHANode [-ApplianceConnection] &lt;Object&gt; [[-Async] &lt;SwitchParameter&gt;] [[-WhatIf] &lt;SwitchParameter&gt;] [[-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Enable-HPOVComposerHANode [-ApplianceConnection] &lt;Object&gt;[ [-Async] &lt;SwitchParameter&gt;][ [-WhatIf] &lt;SwitchParameter&gt;][ [-Confirm] &lt;SwitchParameter&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Description
+### Detailed Description
 <p>
 This Cmdlet will help transition the Standby Composer node to the Active Role.  Use this Cmdlet in order to perform maintenance on the Active node, or to remove the Active node from the Synergy management ring.
+
 
 ### Parameters
 

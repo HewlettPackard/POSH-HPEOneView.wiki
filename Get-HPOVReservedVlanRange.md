@@ -1,169 +1,22 @@
-﻿:information_source: <strong>Note:</strong> This Wiki is no longer the source for HPE OneView PowerShell Library documentation.  The new location is <a href="https://hpe-docs.gitbook.io/posh-hponeview/">here</a>.
-
-Please update your local offline help system using `Get-Help <ModuleName>` to dwonload the latest offline help contents.
- <h4><a href="#5.00">Library Version 5.00</a></h4>
+﻿<a name="top"></a>
  <h4><a href="#4.20">Library Version 4.20</a></h4>
  <h4><a href="#4.10">Library Version 4.10</a></h4>
- <a name="
-"></a>
+  <a name="4.10"></a>
 
-### <u>HPE OneView 
- Library</u>
+### <u>HPE OneView 4.10 Library</u>
 
-## 5.00
+## Get-HPOVReservedVlanRange
 <p>
-Get-HPOVReservedVlanRange
+Get the reserved VLAN range for HPE Synergy.
 
-### Syntax
+### SYNTAX
 <p>
-<pre><code>Get-HPOVReservedVlanRange [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
+<pre><code>Get-HPOVReservedVlanRange[ [-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
 
-### Description
-<p>
-A reserved VLAN pool is a range of VLANs used for allocation of non-tagged networks:
-
-    * Tunnel
-    * Untagged
-
-Tagged networks and FCoE networks use VLANs outside of the reserved pool. You cannot use a reserved VLAN for tagged or FCoE networks.
-
-The VLAN pool allows the number of available VLANs to be segregated between tagged and non-tagged networks. Because non-tagged networks use VLANs for internal translation resources, a reserved VLAN pool can provide a sufficient number of VLANs available for allocation of those internal VLANs. In addition, the reserved pool range removes the need for translation resources to be used on tagged networks.
-
-For the maximum number of VLANs per physical downlink port, see the HPE OneView Support Matrix for HPE Synergy (https://www.hpe.com/info/synergy-docs).
-
-Use this Cmdlet to get the configured reserved VLAN range pool.
-
-Minimum required privileges: Read-only
-
-### Parameters
-
--ApplianceConnection &lt;Object&gt;<p>
-Specify one or more [HPOneView.Appliance.Connection] object(s) or Name property value(s).
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- &lt;CommonParameters&gt;
-
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
-
-### Input Types
-
-_**None.  You cannot pipe objects to this Cmdlet.**_
-
- 
-
-
-
-### Return Values
-
-_**HPOneView.Networking.ReservedVlanRange**_
-
- 
-
-The reserved VLAN range object
-
-
-
-### Examples
-
-<pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVReservedVlanRange</pre>
-Get the defined reserved VLAN range on the connected HPE Synergy appliance.
-
-
-
-### Related Links
-
-* [Set-HPOVReservedVlanRange](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVReservedVlanRange)
-* [Online: ](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Online: )
-
-
-***
-<div align=right><a href="#Top">Top</a></div>
- <a name="
-"></a>
-
-### <u>HPE OneView 
- Library</u>
-
-## 4.20
-<p>
-Get-HPOVReservedVlanRange
-
-### Syntax
-<p>
-<pre><code>Get-HPOVReservedVlanRange [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
-
-### Description
+### Detailed Description
 <p>
 By default, HPE Synergy reserves a sepcific VLAN range for Tunnel, untagged and FC networks for HPE Synergy Virtual Connect.  This default range is 3967-4095.  The range can be modified using Set-HPOVReservedVlanRange if none of the specified network resources have been created.
 
-### Parameters
-
--ApplianceConnection &lt;Object&gt;<p>
-Aliases [-Appliance]
-
-Specify one or more HPOneView.Appliance.Connection object(s) or Name property value(s).
-
-Default Value: ${Global:ConnectedSessions} | ? Default
-
-<table><tbody><tr><td>Aliases</td><td>Appliance</td></tr><tr><td>Required?</td><td>False</td></tr><tr><td>Position?</td><td>named</td></tr><tr><td>Default value</td><td>(${Global:ConnectedSessions} | ? Default)</td></tr><tr><td>Accept pipeline input?</td><td>false</td></tr><tr><td>Accept wildcard characters?&nbsp;&nbsp;&nbsp; </td><td>False</td></tr></tbody></table>
-
- &lt;CommonParameters&gt;
-
-This cmdlet supports the common parameters: Verbose, Debug, ErrorAction, ErrorVariable, WarningAction, WarningVariable, OutBuffer, PipelineVariable, and OutVariable. For more information, see about_CommonParameters (<a href="http://go.microsoft.com/fwlink/?LinkID=113216">http://go.microsoft.com/fwlink/?LinkID=113216</a>)<p>
-
-### Input Types
-
-_**None.  You cannot pipe objects to this cmdlet.**_
-
- 
-
-
-
-### Return Values
-
-_**HPOneView.Networking.ReservedVlanRange**_
-
- 
-
-The reserved VLAN range object
-
-
-
-### Examples
-
-<pre> -------------------------- EXAMPLE 1 --------------------------<p>
-Get-HPOVReservedVlanRange
-</pre>
-Get the defined reserved VLAN range on the connected HPE Synergy appliance.
-
-
-
-### Related Links
-
-* [Set-HPOVReservedVlanRange](https://github.com/HewlettPackard/POSH-HPOneView/wiki/Set-HPOVReservedVlanRange)
-
-
-***
-<div align=right><a href="#Top">Top</a></div>
- <a name="
-"></a>
-
-### <u>HPE OneView 
- Library</u>
-
-## 4.10
-<p>
-Get-HPOVReservedVlanRange
-
-### Syntax
-<p>
-<pre><code>Get-HPOVReservedVlanRange [[-ApplianceConnection] &lt;Object&gt;] [&lt;CommonParameters&gt;]</code></pre>
-
-### Description
-<p>
-By default, HPE Synergy reserves a sepcific VLAN range for Tunnel, untagged and FC networks for HPE Synergy Virtual Connect.  This default range is 3967-4095.  The range can be modified using Set-HPOVReservedVlanRange if none of the specified network resources have been created.
 
 ### Parameters
 
